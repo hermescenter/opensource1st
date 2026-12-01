@@ -1,10 +1,10 @@
-# Open Source First — opensource1st.hermescenter.org
+# Open Source First
 
 **Comparative policy research on pre-market software evaluation in European public procurement.**
 
 An ongoing, agentic research project by Hermes Center. It maps, for all 27 EU member states and the EU institutions, what public buyers must do *before* procuring software: comparative assessment, reuse-first, open-source priority, preliminary market consultation, prior ICT approval and interoperability assessment. The site is written so that any public officer in any member state can read it in their own language.
 
-- 🌐 Site: https://opensource1st.hermescenter.org (24 official EU languages)
+- 🌐 Site: https://hermescenter.github.io/opensource1st/ (24 official EU languages; custom domain opensource1st.hermescenter.org planned)
 - 📸 Current snapshot: 2026-11-27, v0.1.0 (seeded from the *EU Software Procurement — Preliminary Evaluation* report)
 
 ## Structure

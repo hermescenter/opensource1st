@@ -55,3 +55,13 @@
   per-jurisdiction agent prompt in `PROTOCOL.md`, opening one PR per jurisdiction, never merging itself.
 - Rule: edit `i18n/en.json` first, then propagate changed keys to the 23 translations; run
   `python3 scripts/check_i18n.py && python3 scripts/build.py` before every push.
+
+## Update 2026-12-01 — live on github.io, custom domain parked
+
+- Repo created, Pages live at **https://hermescenter.github.io/opensource1st/** (custom domain removed from Pages settings for now).
+- `scripts/build.py` uses the github.io base URL unless `OS1ST_DOMAIN` is set.
+- To switch to the custom domain later: add DNS `opensource1st CNAME hermescenter.github.io.`, set
+  `env: { OS1ST_DOMAIN: opensource1st.hermescenter.org }` on the build step in `pages.yml`, run
+  `gh api -X PUT repos/hermescenter/opensource1st/pages -f cname=opensource1st.hermescenter.org`,
+  update README/homepage, then enable Enforce HTTPS.
+- Push from the server via SSH alias `gh-opensource1st` (write deploy key); the gh token lacks the `workflow` scope.

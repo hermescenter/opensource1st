@@ -12,13 +12,16 @@ from __future__ import annotations
 import html
 import json
 import re
+import os
 import shutil
 import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "_site"
-DOMAIN = "opensource1st.hermescenter.org"
+# Custom domain (e.g. opensource1st.hermescenter.org): set OS1ST_DOMAIN once DNS is in place.
+DOMAIN = os.environ.get("OS1ST_DOMAIN", "").strip()
+BASE = f"https://{DOMAIN}" if DOMAIN else "https://hermescenter.github.io/opensource1st"
 REPO = "https://github.com/hermescenter/opensource1st"
 
 
@@ -66,7 +69,7 @@ def page(lang: str, t: dict, data: dict, langs: dict) -> str:
     opts = "".join(
         f'<option value="{c}"{" selected" if c == lang else ""}>{e(nm)}</option>' for c, nm in langs.items()
     )
-    alt = "".join(f'<link rel="alternate" hreflang="{c}" href="https://{DOMAIN}/{c}/">' for c in langs)
+    alt = "".join(f'<link rel="alternate" hreflang="{c}" href="{BASE}/{c}/">' for c in langs)
 
     # --- matrix rows (sorted by localised country name)
     rows = []
@@ -120,8 +123,8 @@ def page(lang: str, t: dict, data: dict, langs: dict) -> str:
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{e(s['doc_title'])}</title>
 <meta name="description" content="{e(s['description'])}">
-<link rel="canonical" href="https://{DOMAIN}/{lang}/">{alt}
-<link rel="alternate" hreflang="x-default" href="https://{DOMAIN}/en/">
+<link rel="canonical" href="{BASE}/{lang}/">{alt}
+<link rel="alternate" hreflang="x-default" href="{BASE}/en/">
 <meta property="og:title" content="{e(s['doc_title'])}"><meta property="og:description" content="{e(s['description'])}">
 <link rel="icon" href="../assets/favicon.svg"><link rel="stylesheet" href="../assets/style.css">
 </head>
@@ -213,10 +216,11 @@ def main() -> int:
         (OUT / code / "index.html").write_text(page(code, t, data, {c: langs[c] for c in langs}), "utf-8")
         avail.append(code)
     (OUT / "index.html").write_text(root_index(langs, avail), "utf-8")
-    (OUT / "CNAME").write_text(DOMAIN + "\n")
+    if DOMAIN:
+        (OUT / "CNAME").write_text(DOMAIN + "\n")
     (OUT / ".nojekyll").write_text("")
     (OUT / "data.json").write_text(json.dumps(data, ensure_ascii=False, indent=1), "utf-8")
-    sm = "".join(f"<url><loc>https://{DOMAIN}/{c}/</loc></url>" for c in avail)
+    sm = "".join(f"<url><loc>{BASE}/{c}/</loc></url>" for c in avail)
     (OUT / "sitemap.xml").write_text(f'<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">{sm}</urlset>')
     print(f"built {len(avail)} languages: {' '.join(avail)}")
     return 0
