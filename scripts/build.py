@@ -3,7 +3,8 @@
 
 Reads ``data.json`` (language-neutral facts) and ``i18n/<lang>.json`` (all
 translatable text), and writes ``_site/<lang>/index.html`` for every
-language plus a root language picker, assets, CNAME and sitemap.
+language plus a root language picker, assets, optional CNAME, a multilingual
+sitemap, robots.txt and llms.txt / llms-full.txt for LLM crawlers.
 Missing keys in a translation fall back to English, so a partial
 translation never breaks the build.
 """
@@ -14,7 +15,9 @@ import json
 import re
 import os
 import shutil
+import subprocess
 import sys
+from html.parser import HTMLParser
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -23,6 +26,53 @@ OUT = ROOT / "_site"
 DOMAIN = os.environ.get("OS1ST_DOMAIN", "").strip()
 BASE = f"https://{DOMAIN}" if DOMAIN else "https://hermescenter.github.io/opensource1st"
 REPO = "https://github.com/hermescenter/opensource1st"
+OG_IMAGE = "assets/og-image.jpg"  # 1200x630, rendered by scripts/og/render.sh
+PUBLISHER = {"@type": "Organization", "name": "Hermes Center for Transparency and Digital Human Rights",
+             "url": "https://www.hermescenter.org/"}
+LICENSE = "https://creativecommons.org/licenses/by/4.0/"
+LOCALES = {"bg": "bg_BG", "cs": "cs_CZ", "da": "da_DK", "de": "de_DE", "el": "el_GR", "en": "en_GB", "es": "es_ES",
+           "et": "et_EE", "fi": "fi_FI", "fr": "fr_FR", "ga": "ga_IE", "hr": "hr_HR", "hu": "hu_HU", "it": "it_IT",
+           "lt": "lt_LT", "lv": "lv_LV", "mt": "mt_MT", "nl": "nl_NL", "pl": "pl_PL", "pt": "pt_PT", "ro": "ro_RO",
+           "sk": "sk_SK", "sl": "sl_SI", "sv": "sv_SE"}
+
+
+def last_modified(fallback: str) -> str:
+    """Date of the last git commit (YYYY-MM-DD), else ``fallback``."""
+    try:
+        out = subprocess.run(["git", "log", "-1", "--format=%cs"], cwd=ROOT, capture_output=True, text=True, check=True)
+        return out.stdout.strip() or fallback
+    except (OSError, subprocess.CalledProcessError):
+        return fallback
+
+
+def social(lang: str, title: str, desc: str, url: str, avail: list[str], modified: str, kind: str = "WebPage") -> str:
+    """Open Graph / Twitter card / JSON-LD tags for link previews and search engines."""
+    img = f"{BASE}/{OG_IMAGE}"
+    alt_loc = "".join(f'<meta property="og:locale:alternate" content="{LOCALES[c]}">' for c in avail if c != lang and c in LOCALES)
+    ld = {"@context": "https://schema.org", "@type": kind, "name": title, "headline": title, "description": desc,
+          "url": url, "inLanguage": lang, "image": img, "dateModified": modified, "license": LICENSE,
+          "publisher": PUBLISHER, "author": PUBLISHER, "isAccessibleForFree": True,
+          "about": ["Public procurement", "Open-source software", "Software reuse", "European Union law"],
+          "isPartOf": {"@type": "WebSite", "name": "Open Source First", "url": f"{BASE}/"}}
+    if kind == "WebPage":
+        ld["mainEntity"] = {"@type": "Dataset", "name": "Open Source First — EU software pre-procurement legal matrix",
+                            "description": desc, "url": url, "license": LICENSE, "creator": PUBLISHER,
+                            "spatialCoverage": "European Union",
+                            "distribution": {"@type": "DataDownload", "encodingFormat": "application/json",
+                                             "contentUrl": f"{BASE}/data.json"}}
+    return (f'<meta name="theme-color" content="#1f3a8a">'
+            f'<meta property="og:type" content="website"><meta property="og:site_name" content="Open Source First">'
+            f'<meta property="og:title" content="{e(title)}"><meta property="og:description" content="{e(desc)}">'
+            f'<meta property="og:url" content="{url}"><meta property="og:locale" content="{LOCALES.get(lang, lang)}">{alt_loc}'
+            f'<meta property="og:image" content="{img}"><meta property="og:image:secure_url" content="{img}">'
+            f'<meta property="og:image:type" content="image/jpeg"><meta property="og:image:width" content="1200">'
+            f'<meta property="og:image:height" content="630"><meta property="og:image:alt" content="{e(title)}">'
+            f'<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="{e(title)}">'
+            f'<meta name="twitter:description" content="{e(desc)}"><meta name="twitter:image" content="{img}">'
+            f'<meta name="twitter:image:alt" content="{e(title)}">'
+            f'<link rel="alternate" type="application/json" href="{BASE}/data.json" title="Data (JSON)">'
+            f'<link rel="alternate" type="text/plain" href="{BASE}/llms-full.txt" title="Full English text for LLMs">'
+            f'<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False).replace("</", "<\\/")}</script>')
 
 
 def merge(base: dict, over: dict) -> dict:
@@ -58,7 +108,7 @@ def table(head: list[str], rows: list[list], cls: str = "") -> str:
     return f'<div class="tw"><table class="{cls}"><thead><tr>{th}</tr></thead><tbody>{body}</tbody></table></div>'
 
 
-def page(lang: str, t: dict, data: dict, langs: dict) -> str:
+def page(lang: str, t: dict, data: dict, langs: dict, avail: list[str], modified: str) -> str:
     """Render one language edition."""
     refs = dict(data["refs"])
     R = lambda s: rich(s, refs)  # noqa: E731
@@ -69,7 +119,7 @@ def page(lang: str, t: dict, data: dict, langs: dict) -> str:
     opts = "".join(
         f'<option value="{c}"{" selected" if c == lang else ""}>{e(nm)}</option>' for c, nm in langs.items()
     )
-    alt = "".join(f'<link rel="alternate" hreflang="{c}" href="{BASE}/{c}/">' for c in langs)
+    alt = "".join(f'<link rel="alternate" hreflang="{c}" href="{BASE}/{c}/">' for c in avail)
 
     # --- matrix rows (sorted by localised country name)
     rows = []
@@ -124,8 +174,8 @@ def page(lang: str, t: dict, data: dict, langs: dict) -> str:
 <title>{e(s['doc_title'])}</title>
 <meta name="description" content="{e(s['description'])}">
 <link rel="canonical" href="{BASE}/{lang}/">{alt}
-<link rel="alternate" hreflang="x-default" href="{BASE}/en/">
-<meta property="og:title" content="{e(s['doc_title'])}"><meta property="og:description" content="{e(s['description'])}">
+<link rel="alternate" hreflang="x-default" href="{BASE}/">
+{social(lang, s['doc_title'], s['description'], f"{BASE}/{lang}/", avail, modified)}
 <link rel="icon" href="../assets/favicon.svg"><link rel="stylesheet" href="../assets/style.css">
 </head>
 <body>
@@ -186,15 +236,154 @@ def page(lang: str, t: dict, data: dict, langs: dict) -> str:
 </body></html>"""
 
 
-def root_index(langs: dict, avail: list[str]) -> str:
+def root_index(langs: dict, avail: list[str], en: dict, modified: str) -> str:
     """Language picker that auto-redirects to the browser's preferred language."""
     links = "".join(f'<li><a href="{c}/" hreflang="{c}" lang="{c}">{e(langs[c])}</a></li>' for c in avail)
+    alts = "".join(f'<link rel="alternate" hreflang="{c}" href="{BASE}/{c}/">' for c in avail)
     return f"""<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Open Source First</title><link rel="icon" href="assets/favicon.svg"><link rel="stylesheet" href="assets/style.css">
+<title>{e(en['site']['doc_title'])}</title><meta name="description" content="{e(en['site']['description'])}">
+<link rel="canonical" href="{BASE}/">{alts}<link rel="alternate" hreflang="x-default" href="{BASE}/">
+{social("en", en['site']['doc_title'], en['site']['description'], f"{BASE}/", avail, modified, "WebSite")}
+<link rel="icon" href="assets/favicon.svg"><link rel="stylesheet" href="assets/style.css">
 <script>(function(){{var a={json.dumps(avail)};if(location.hash==='#pick')return;var l=(navigator.languages||[navigator.language||'en']);
 for(var i=0;i<l.length;i++){{var c=(l[i]||'').slice(0,2).toLowerCase();if(a.indexOf(c)>=0){{location.replace(c+'/');return}}}}location.replace('en/');}})();</script>
 </head><body><main class="wrap picker"><h1><span class="logo">OS<sup>1st</sup></span> Open Source First</h1>
 <p>Pre-market software evaluation in European public procurement — choose your language:</p><ul class="langs">{links}</ul></main></body></html>"""
+
+
+def sitemap(avail: list[str], modified: str) -> str:
+    """XML sitemap with hreflang alternates (Google multilingual format)."""
+    alts = "".join(f'<xhtml:link rel="alternate" hreflang="{c}" href="{BASE}/{c}/"/>' for c in avail)
+    alts += f'<xhtml:link rel="alternate" hreflang="x-default" href="{BASE}/"/>'
+    urls = [f"{BASE}/"] + [f"{BASE}/{c}/" for c in avail]
+    body = "\n".join(f"<url><loc>{u}</loc><lastmod>{modified}</lastmod><changefreq>monthly</changefreq>"
+                      f"<priority>{'1.0' if u.endswith('/en/') else '0.8'}</priority>{alts}</url>" for u in urls)
+    return ('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" '
+            f'xmlns:xhtml="http://www.w3.org/1999/xhtml">\n{body}\n</urlset>\n')
+
+
+def llms_txt(en: dict, data: dict, langs: dict, avail: list[str], modified: str) -> str:
+    """llms.txt (https://llmstxt.org): concise, link-rich Markdown entry point for language models."""
+    s, h = en["site"], en["hero"]
+    tr = "\n".join(f"- [{langs[c]}]({BASE}/{c}/)" for c in avail if c != "en")
+    return f"""# Open Source First
+
+> {s['description']}
+
+{h['lead']}
+
+Publisher: Hermes Center for Transparency and Digital Human Rights. Research snapshot {data['snapshot']}, version {data['version']}, last updated {modified}. Content CC BY 4.0, code EUPL-1.2. Preliminary legal mapping, not legal advice; primary legal texts in their official languages prevail; "no equivalent identified" is a research gap, not proof of absence.
+
+## Main content
+
+- [Full English text (plain text, best for LLMs)]({BASE}/llms-full.txt): executive summary, EU framework, 27-country legal matrix, national models, methodology, platform proposal, research protocol and all {len(data['refs'])} primary sources
+- [English reference edition (HTML)]({BASE}/en/)
+- [Structured data (JSON)]({BASE}/data.json): countries, legal category codes A–E, source IDs and official URLs
+
+## Translations
+
+All official EU languages; the English edition is the reference text.
+
+{tr}
+
+## Optional
+
+- [Source repository]({REPO}): research protocol, backlog, changelog; corrections welcome via issues or pull requests
+- [Sitemap]({BASE}/sitemap.xml)
+"""
+
+
+class _Text(HTMLParser):
+    """Minimal HTML → Markdown-ish text for llms-full.txt (headings, paragraphs, lists, tables, links)."""
+
+    SKIP = {"script", "style", "select", "button", "header", "footer", "nav", "label"}  # void <input> handled separately
+    BLOCK = {"p", "div", "section", "li", "h1", "h2", "h3", "h4", "ol", "ul", "table", "br"}
+
+    def __init__(self) -> None:
+        super().__init__()
+        self.out: list[str] = []
+        self.skip = 0
+        self.href: str | None = None
+        self.cells: list[str] | None = None
+        self.header_row = False
+
+    def handle_starttag(self, tag, attrs):  # noqa: D401
+        a = dict(attrs)
+        if tag in self.SKIP:
+            self.skip += 1
+            return
+        if self.skip:
+            return
+        if tag in self.BLOCK:
+            self.out.append("\n")
+        if tag in ("h1", "h2", "h3", "h4"):
+            self.out.append("\n" + "#" * int(tag[1]) + " ")
+        elif tag == "li":
+            self.out.append("- ")
+        elif tag == "tr":
+            self.cells = []
+        elif tag in ("td", "th"):
+            if self.cells is not None:
+                self.cells.append("")
+            self.header_row = tag == "th"
+        elif tag == "span" and a.get("class") in ("rid", "rt"):
+            self._emit("[" if a["class"] == "rid" else " (")
+        elif tag == "a" and a.get("href", "").startswith("http"):
+            self.href = a["href"]
+            self._emit(" " if self.out and not self.out[-1].endswith((" ", "\n")) else "")
+        elif tag in ("strong", "b"):
+            self._emit("**")
+
+    def handle_endtag(self, tag):
+        if tag in self.SKIP:
+            self.skip -= 1
+            return
+        if self.skip:
+            return
+        if tag == "tr" and self.cells is not None:
+            row = "| " + " | ".join(c.strip().replace("\n", " ") for c in self.cells) + " |"
+            self.out.append(row + "\n")
+            if self.header_row:
+                self.out.append("|" + "---|" * len(self.cells) + "\n")
+            self.cells = None
+        elif tag == "span" and self.out and self.out[-1] and not self.cells:
+            last = "".join(self.out[-3:])
+            if "[" in last and "]" not in last.rsplit("[", 1)[-1]:
+                self._emit("]")
+            elif last.rstrip().count("(") > last.rstrip().count(")"):
+                self._emit(")")
+        elif tag == "a" and self.href:
+            self._emit(f" <{self.href}>")
+            self.href = None
+        elif tag in ("strong", "b"):
+            self._emit("** ")
+        elif tag in self.BLOCK:
+            self.out.append("\n")
+
+    def handle_data(self, data):
+        if not self.skip:
+            self._emit(re.sub(r"\s+", " ", data))
+
+    def _emit(self, txt: str) -> None:
+        if self.cells:
+            self.cells[-1] += txt
+        else:
+            self.out.append(txt)
+
+
+def html_to_text(page_html: str) -> str:
+    """Extract the readable main content of a built page as Markdown-ish text."""
+    m = re.search(r"<main[^>]*>(.*)</main>", page_html, re.S)
+    parser = _Text()
+    parser.feed(m[1] if m else page_html)
+    txt = "".join(parser.out)
+    txt = re.sub(r"[ \t]+\n", "\n", txt)
+    txt = re.sub(r"\n[ \t]+", "\n", txt)
+    txt = txt.replace("**** ", "").replace("** **", "").replace(" ↗ <", " <")
+    txt = re.sub(r"\*\* ([,.;:)])", r"**\1", txt)
+    txt = re.sub(r"(?<=\S)  +", " ", txt)
+    txt = re.sub(r"\n\n(?=\|)", "\n", txt)
+    return re.sub(r"\n{3,}", "\n\n", txt).strip()
 
 
 def main() -> int:
@@ -205,23 +394,27 @@ def main() -> int:
     if OUT.exists():
         shutil.rmtree(OUT)
     shutil.copytree(ROOT / "assets", OUT / "assets")
-    avail = []
+    modified = last_modified(data["snapshot"])
+    avail = [c for c in langs if (ROOT / f"i18n/{c}.json").exists()]
     for code in langs:
-        f = ROOT / f"i18n/{code}.json"
-        if not f.exists():
+        if code not in avail:
             print(f"skip {code}: no translation yet", file=sys.stderr)
-            continue
-        t = merge(en, json.loads(f.read_text("utf-8")))
+    for code in avail:
+        t = merge(en, json.loads((ROOT / f"i18n/{code}.json").read_text("utf-8")))
         (OUT / code).mkdir(parents=True)
-        (OUT / code / "index.html").write_text(page(code, t, data, {c: langs[c] for c in langs}), "utf-8")
-        avail.append(code)
-    (OUT / "index.html").write_text(root_index(langs, avail), "utf-8")
+        (OUT / code / "index.html").write_text(page(code, t, data, {c: langs[c] for c in avail}, avail, modified), "utf-8")
+    (OUT / "index.html").write_text(root_index(langs, avail, en, modified), "utf-8")
     if DOMAIN:
         (OUT / "CNAME").write_text(DOMAIN + "\n")
     (OUT / ".nojekyll").write_text("")
     (OUT / "data.json").write_text(json.dumps(data, ensure_ascii=False, indent=1), "utf-8")
-    sm = "".join(f"<url><loc>{BASE}/{c}/</loc></url>" for c in avail)
-    (OUT / "sitemap.xml").write_text(f'<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">{sm}</urlset>')
+    (OUT / "sitemap.xml").write_text(sitemap(avail, modified), "utf-8")
+    (OUT / "robots.txt").write_text(f"# Search engines and AI crawlers are welcome.\nUser-agent: *\nAllow: /\n\nSitemap: {BASE}/sitemap.xml\n")
+    full = html_to_text((OUT / "en" / "index.html").read_text("utf-8"))
+    (OUT / "llms.txt").write_text(llms_txt(en, data, langs, avail, modified), "utf-8")
+    (OUT / "llms-full.txt").write_text(
+        f"# {en['site']['doc_title']}\n\nSource: {BASE}/en/ · Snapshot {data['snapshot']} · v{data['version']} · "
+        f"License CC BY 4.0 · Publisher: Hermes Center\n\n{full}\n", "utf-8")
     print(f"built {len(avail)} languages: {' '.join(avail)}")
     return 0
 

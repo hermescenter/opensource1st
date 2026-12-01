@@ -1,0 +1,38 @@
+<!doctype html>
+<!-- Source for assets/og-image.png (1200x630). Re-render with scripts/og/render.sh -->
+<html><head><meta charset="utf-8"><style>
+*{box-sizing:border-box;margin:0}
+html,body{width:1200px;height:630px;overflow:hidden}
+body{background:#0f1f4d;color:#fff;font-family:"Liberation Sans","DejaVu Sans",Arial,sans-serif;position:relative}
+.bg{position:absolute;inset:0;background:
+ radial-gradient(circle at 88% 18%,rgba(255,211,77,.18),transparent 38%),
+ linear-gradient(135deg,#1f3a8a 0%,#0f1f4d 70%)}
+.stars{position:absolute;right:70px;top:70px;width:260px;height:260px}
+.wrap{position:absolute;inset:0;padding:64px 80px;display:flex;flex-direction:column}
+.logo{display:inline-block;background:#fff;color:#1f3a8a;font-weight:800;font-size:40px;border-radius:12px;padding:6px 18px;align-self:flex-start}
+.logo sup{color:#b8860b;font-size:24px}
+.kick{margin-top:40px;color:#ffd34d;font-weight:700;letter-spacing:.08em;text-transform:uppercase;font-size:24px}
+h1{font-size:84px;line-height:1.02;margin-top:14px;font-weight:800;letter-spacing:-.01em}
+.tag{font-size:36px;line-height:1.25;margin-top:18px;color:#dbe4ff;max-width:780px;text-wrap:balance}
+.stats{margin-top:auto;display:flex;gap:44px;font-size:24px;color:#c7d3f7}
+.stats b{display:block;font-size:46px;color:#fff;line-height:1.05}
+.by{position:absolute;right:80px;bottom:66px;font-size:22px;color:#c7d3f7;text-align:right}
+.by b{color:#fff}
+</style></head><body><div class="bg"></div>
+<svg class="stars" viewBox="-130 -130 260 260" aria-hidden="true"><g fill="#ffd34d" opacity=".9">
+<script>/* 12 EU-style stars drawn below */</script></g></svg>
+<div class="wrap">
+<span class="logo">OS<sup>1st</sup></span>
+<p class="kick">EU-27 + EU institutions · 24 languages</p>
+<h1>Open Source First</h1>
+<p class="tag">Pre-market software evaluation in European public procurement</p>
+<div class="stats"><div><b>27</b>member states</div><div><b>5</b>legal categories</div><div><b>52</b>sources</div><div><b>24</b>languages</div></div>
+</div>
+<div class="by">Comparative policy research<br>by <b>Hermes Center</b></div>
+<script>
+var g=document.querySelector('.stars g'),p='';
+for(var i=0;i<12;i++){var a=i*Math.PI/6,x=100*Math.sin(a),y=-100*Math.cos(a),s='';
+ for(var k=0;k<10;k++){var r=k%2?7:17,b=k*Math.PI/5;s+=(x+r*Math.sin(b)).toFixed(1)+','+(y-r*Math.cos(b)).toFixed(1)+' '}
+ p+='<polygon points="'+s+'"/>'}
+g.innerHTML=p;
+</script></body></html>
