@@ -1,0 +1,12 @@
+name: Weekly source link check
+on:
+  schedule: [{ cron: '17 5 * * 1' }]
+  workflow_dispatch:
+permissions: { contents: read, issues: write }
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 scripts/check_links.py > linkreport.md || true
+      - run: cat linkreport.md >> "$GITHUB_STEP_SUMMARY"
