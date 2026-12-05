@@ -1,0 +1,382 @@
+{
+ "lang": "bg",
+ "date": "2026-12-05",
+ "method": "Two independent LLM reviews through logged-in web chats (ChatGPT Free default model, temporary chat; Gemini web app default model), same prompt (scripts/review_prompt.py). Only edits flagged by both on the same words and judged safe were applied; everything else is for native-speaker review.",
+ "flagged_by_both": [
+  "cta.p",
+  "matrix.countries.AT.req",
+  "matrix.countries.BG.req",
+  "matrix.countries.DE.req",
+  "matrix.countries.HU.req",
+  "matrix.countries.LV.req",
+  "site.project"
+ ],
+ "applied": [
+  "cta.p",
+  "matrix.countries.AT.req"
+ ],
+ "chatgpt": [
+  {
+   "key": "site.project",
+   "severity": "improve",
+   "issue": "„Агентен“ is an unnatural calque of “agentic” in Bulgarian research and administrative terminology.",
+   "suggested": "Текущ сравнителен изследователски проект в областта на политиките, осъществяван с участието на ИИ агенти от Hermes Center"
+  },
+  {
+   "key": "research.intro",
+   "severity": "error",
+   "issue": "„Изследователи хора“ is grammatically awkward and machine-sounding; the supervision relationship should be expressed naturally.",
+   "suggested": "Open Source First не е статичен доклад. Това е постоянно развиваща се изследователска програма: изследователски агенти с изкуствен интелект, работещи под надзора и след преглед от човешки изследователи, периодично проверяват отново всеки източник, търсят ново законодателство и съдебна практика и задълбочават анализа за всяка държава. Всяка промяна се отразява в историята на версиите на публичното хранилище в Git, така че всяко твърдение може да бъде проследено до своя източник и до датата на проверката му."
+  },
+  {
+   "key": "method.weights_note",
+   "severity": "error",
+   "issue": "The translation changes the meaning of “must not be overridden”: mandatory requirements must not be displaced or neutralised by aggregate scores, not replaced by them.",
+   "suggested": "Тези примерни тежести не са правни изисквания или критерии за възлагане на поръчка. Задължителните изисквания трябва да останат условия за съответствие и не могат да бъдат пренебрегвани или неутрализирани чрез общата оценка."
+  },
+  {
+   "key": "matrix.countries.NL.force",
+   "severity": "error",
+   "issue": "The singular imperative „Прилагай“ is inappropriate as a formal administrative category and does not adequately convey the established “comply or explain” concept.",
+   "suggested": "Спазване или обосноваване на отклонението"
+  },
+  {
+   "key": "site.tagline",
+   "severity": "improve",
+   "issue": "„Европейските обществени поръчки“ can suggest procurement conducted by EU institutions rather than public procurement across Europe.",
+   "suggested": "Оценка на софтуера преди възлагането на обществени поръчки в Европа"
+  },
+  {
+   "key": "hero.title",
+   "severity": "improve",
+   "issue": "„Предварителна оценка при възлагане“ is less natural and less precise than explicitly locating the assessment before contract award proceedings.",
+   "suggested": "Оценка на софтуера преди възлагането на обществени поръчки в ЕС"
+  },
+  {
+   "key": "matrix.countries.FI.req",
+   "severity": "improve",
+   "issue": "The title of the Information Management Act is insufficiently specific; the reference concerns information management in public administration.",
+   "suggested": "Закон 519/2026, § 65: проучване на пазара или оценка на алтернативните начини за изпълнение при поръчки на стойност над 10 млн. евро без ДДС. Законът за управление на информацията в публичната администрация 906/2019 също изисква съответните оценки на въздействието на промените. Проверете влизането в сила и преходните разпоредби."
+  },
+  {
+   "key": "matrix.countries.DE.req",
+   "severity": "improve",
+   "issue": "The untranslated German „sollen“ interrupts the Bulgarian sentence; the qualified normative force can be explained without inserting the German term.",
+   "suggested": "Федерален EGovG, § 16a: органите следва да използват отворени стандарти и да дават приоритет на софтуера с отворен код при придобиването на нов софтуер. Това не представлява абсолютна забрана; провинциите (Länder) може да имат отделни правила."
+  },
+  {
+   "key": "models.items[2].p",
+   "severity": "improve",
+   "issue": "„Положително задължително предварително становище“ does not clearly convey the legally binding nature of the opinion.",
+   "suggested": "DL 107/2012, включително чл. 4–4-B, предвижда предварителен преглед на ИКТ за обхванатите субекти и разходи. При покупките на софтуерни лицензи, попадащи в обхвата на режима, оценката включва наличието на подходящ софтуер с отворен код и сравнителните общи разходи. Режимът допуска алтернативен конкурентен подход, основан на общите разходи за използване, при спазване на законовите условия. DL 33/2026, в сила от 1 май 2026 г., актуализира рамката и прехвърля съответните функции на ARTE. Когато се изисква положително обвързващо предварително становище, неполучаването му може да доведе до нищожност; за поръчки с по-ниска стойност или освободени от режима поръчки може да се прилагат различни процедури. Проверете подробните прагове и обхвата за всяка поръчка."
+  },
+  {
+   "key": "models.items[2].note",
+   "severity": "improve",
+   "issue": "„Безплатно изпитване на ИТ“ is imprecise: the context concerns testing ICT solutions, and „безвъзмездно“ is more appropriate in formal administrative language.",
+   "suggested": "<strong>Изпитвания на софтуер през 2026 г.:</strong> DL 177/2026 въвежда отделен незадължителен механизъм, в сила от 1 октомври 2026 г., за временно и безвъзмездно изпитване на ИКТ решения преди възлагането на обществена поръчка. Той обхваща технически и функционални изпитвания, както и изпитвания за оперативна съвместимост, сигурност и съответствие с потребностите. Прилагат се гаранции за публичност и конкуренция; изпитването с участието само на един оператор изисква специална обосновка и документирани гаранции. [PT3]"
+  },
+  {
+   "key": "models.items[0].p",
+   "severity": "improve",
+   "issue": "„Невъзможността ... е мотивирана“ is an awkward construction; the English requires a reasoned explanation for why suitable alternatives cannot be used.",
+   "suggested": "CAD, чл. 68–69, и указанията на AgID разграничават софтуер, разработен по поръчка, софтуер, който може да бъде използван повторно от друга публична администрация, свободен софтуер / софтуер с отворен код, облачни решения, собственически софтуер и комбинации от тези модели. Оценката обхваща разходите за жизнения цикъл, отворените стандарти и оперативната съвместимост, сигурността, защитата на данните и изискваните нива на обслужване. Лицензирането на собственически софтуер е допустимо, когато е представена мотивирана обосновка защо не могат да бъдат използвани подходящи решения за повторно използване от публичната администрация или решения с отворен код. [IT1] [IT2] [IT3] [IT4]"
+  },
+  {
+   "key": "matrix.countries.SK.req",
+   "severity": "improve",
+   "issue": "„Съотношение качество–цена“ reverses the conventional Bulgarian formulation of “value for money”.",
+   "suggested": "Закон 95/2019, § 15: за обхванатите големи ИТ проекти се изисква обосновка на избраното решение в сравнение с алтернативите, на начина на възлагане / изпълнение и на съотношението между цена и качество, както и публикуване на обосновката."
+  },
+  {
+   "key": "models.small[1].p",
+   "severity": "improve",
+   "issue": "The same non-standard rendering of “value for money” appears here.",
+   "suggested": "Закон 95/2019, § 15, предвижда сравняване на избраните подходи с алтернативите и обосновка на съотношението между цена и качество при обхванатите големи ИТ проекти. Публичното оповестяване е от съществено значение. [SK1]"
+  },
+  {
+   "key": "matrix.countries.AT.req",
+   "severity": "improve",
+   "issue": "„Обща цена на притежание“ is an unnatural rendering of the established procurement and IT concept “total cost of ownership”.",
+   "suggested": "Рамка за оперативна съвместимост; според профила на държавата, изготвен от Комисията, софтуерът с отворен код и общите разходи за притежание (TCO) са съображения, които се вземат предвид по подразбиране при нови проекти за обществени услуги. Не е установено проверено законово задължение за сравнителна оценка."
+  },
+  {
+   "key": "method.modules[6][1]",
+   "severity": "improve",
+   "issue": "The translation of TCO should use consistent terminology with the rest of the procurement assessment.",
+   "suggested": "Общи разходи за притежание (TCO), поддръжка, интеграция, миграция и извеждане от експлоатация"
+  },
+  {
+   "key": "summary.rows[2][1]",
+   "severity": "improve",
+   "issue": "„Собственически софтуер“ is understandable but less idiomatic than „софтуер със затворен код“ when contrasting OSS and proprietary software.",
+   "suggested": "Пригодност и разходи на софтуера с отворен код преди лицензиране на софтуер със затворен код, когато е приложимо"
+  },
+  {
+   "key": "matrix.countries.BG.req",
+   "severity": "improve",
+   "issue": "„Техническите и функционалните задания“ is less appropriate than the established public-procurement term „технически спецификации“.",
+   "suggested": "Закон за електронното управление, чл. 58а: техническите спецификации за обхванатите разработки или надграждания на информационни системи трябва да изискват софтуерът да притежава характеристиките на софтуер с отворен код. Това не представлява общо задължение за сравняване на готови софтуерни продукти."
+  },
+  {
+   "key": "eu.dir_p",
+   "severity": "improve",
+   "issue": "The official Bulgarian procurement terminology is better preserved by using „равно третиране“ for the Directive's equal-treatment principle.",
+   "suggested": "Член 40 допуска предварителни пазарни консултации, но по принцип не ги прави задължителни. Член 41 изисква предприемането на мерки за предотвратяване на нарушаването на конкуренцията, когато икономически оператори са участвали в подготовката на процедурата. Техническите спецификации трябва да осигуряват равен достъп; възлагането на обществени поръчки трябва да спазва принципите на прозрачност, пропорционалност и равно третиране. [EU1]"
+  },
+  {
+   "key": "summary.rows[3][1]",
+   "severity": "improve",
+   "issue": "„Определен орган“ is vague in an administrative context; „компетентен орган“ better expresses the designated authority's institutional role.",
+   "suggested": "Архитектурен, технически или икономически преглед от определен компетентен орган"
+  },
+  {
+   "key": "summary.rows[4][1]",
+   "severity": "improve",
+   "issue": "„Преди процедурата“ is too vague for the pre-tender stage of procurement.",
+   "suggested": "Налични решения и обратна информация от доставчиците преди откриването на процедурата за възлагане на обществена поръчка"
+  },
+  {
+   "key": "platform.rows[4][0]",
+   "severity": "improve",
+   "issue": "„Управлява възлагането на договори“ is an unnatural calque; the intended meaning is management of contract-award procedures.",
+   "suggested": "Управлява процедурите по възлагане на договори"
+  },
+  {
+   "key": "platform.rows[4][1]",
+   "severity": "improve",
+   "issue": "„Предварителния избор“ could be confused with candidate preselection rather than the preliminary selection of a solution before procurement.",
+   "suggested": "Документира мотивите за предварителния избор на решение"
+  },
+  {
+   "key": "platform.intro",
+   "severity": "improve",
+   "issue": "„Да се подкрепи документираното решение“ sounds unnatural and does not clearly express the platform's role in supporting the decision-making process.",
+   "suggested": "Възможността не се изчерпва със създаването на каталог на софтуер или портал за електронни обществени поръчки, а се състои в подпомагане на процеса на вземане и документиране на решението преди възлагането на обществена поръчка."
+  },
+  {
+   "key": "matrix.countries.CZ.req",
+   "severity": "improve",
+   "issue": "The slash construction between DIA and the Chief Architect is unclear and makes the institutional relationship difficult to understand.",
+   "suggested": "DIA / главният архитект на електронното управление (OHA) извършва оценка на определени публични информационни системи и обхванати ИКТ проекти; обхватът и праговете за уведомяване са различни."
+  },
+  {
+   "key": "matrix.countries.ES.req",
+   "severity": "improve",
+   "issue": "„Правителственият каталог“ is less precise than the central directory of reusable applications described in the Spanish legislation.",
+   "suggested": "Ley 40/2015, чл. 157, и RD 203/2021: преди придобиването, разработването или поддръжката на приложение трябва да се направи справка в централния каталог на приложенията за повторно използване; подходящите цялостни или частични решения трябва да се използват повторно, когато това е съвместимо с изискванията за ефективност, освен ако е налице обосновка за неизползването им."
+  },
+  {
+   "key": "models.items[1].p",
+   "severity": "improve",
+   "issue": "„Досие на поръчката“ is less explicit than the standard Bulgarian public-procurement expression „досие на обществената поръчка“.",
+   "suggested": "Член 157 от Ley 40/2015 обхваща придобиването, разработването и поддръжката на дадено приложение през целия му жизнен цикъл, независимо дали тези дейности се извършват самостоятелно от администрацията или чрез изпълнители. Администрациите трябва да правят справка в централния каталог на приложенията за повторно използване. Повторното използване на подходящи цялостни или частични решения е задължително, когато изискванията за оперативна съвместимост и сигурност го позволяват, освен ако е налице обосновка за неизползването им от съображения за ефективност. RD 203/2021 изисква заключенията да бъдат отразени в съответното досие на обществената поръчка, когато е приложимо. [ES1] [ES2]"
+  },
+  {
+   "key": "models.items[2].out",
+   "severity": "improve",
+   "issue": "„Подкрепено с оценка“ is an unnatural rendering of “supported by evaluation”; the documentary requirement should be expressed more clearly.",
+   "suggested": "parecer prévio или приложимо вътрешно потвърждение, придружено от съответната оценка."
+  },
+  {
+   "key": "matrix.countries.PT.req",
+   "severity": "improve",
+   "issue": "„Предварителни становища за ИКТ“ is imprecise; the relevant mechanism concerns prior opinions on ICT expenditure or initiatives.",
+   "suggested": "DL 107/2012, чл. 4–4-B, изменен с DL 33/2026: оценка на софтуера с отворен код и общите разходи при обхванатите покупки на софтуерни лицензи, както и предварителни становища относно ИКТ. DL 177/2026 отделно допуска контролирани изпитвания на софтуер."
+  },
+  {
+   "key": "site.changelog",
+   "severity": "improve",
+   "issue": "„Дневник на промените“ is a literal translation; „История на промените“ is more natural for a website navigation label.",
+   "suggested": "История на промените"
+  },
+  {
+   "key": "cta.p",
+   "severity": "improve",
+   "issue": "The singular English action “help us verify” is addressed to a broad audience; the Bulgarian text is understandable but „ИИ агенти“ is better rendered as „агенти с изкуствен интелект“ in formal public-facing copy.",
+   "suggested": "Open Source First се разработва по открит и прозрачен начин. Държавни служители, юристи, изследователи, разработчици, преводачи и агенти с изкуствен интелект: помогнете ни да проверим правилата във вашата държава, да добавим източници, да прегледаме превода на вашия език или да предложим нова юрисдикция. Предлагайте промени чрез заявки за сливане (pull requests) или сигнали за проблеми (issues) в GitHub."
+  },
+  {
+   "key": "research.contribute",
+   "severity": "improve",
+   "issue": "„Отворят issue или pull request“ unnecessarily retains English verbs and is less natural in Bulgarian administrative communication.",
+   "suggested": "Държавните служители, юристите и изследователите са поканени да предлагат корекции, нови източници или подобрения на преводите, като подават сигнал за проблем (issue) или заявка за сливане (pull request) в GitHub. Моля, посочвайте първичния правен текст и датата му."
+  },
+  {
+   "key": "research.cycle[0]",
+   "severity": "improve",
+   "issue": "„Наблюдение на официалните вестници“ sounds unnatural; the intended activity is monitoring official gazettes for legislative amendments.",
+   "suggested": "Проследяване на измененията в официалните държавни вестници, EUR-Lex и националните правни бази данни"
+  },
+  {
+   "key": "research.cycle[3]",
+   "severity": "improve",
+   "issue": "„Партньорска проверка“ is not the appropriate Bulgarian equivalent of peer review in a research context.",
+   "suggested": "Рецензиране от изследователи и служители в публичната администрация"
+  },
+  {
+   "key": "research.cycle[4]",
+   "severity": "improve",
+   "issue": "„Версионирано състояние“ is an unnatural technical calque of “versioned snapshot”.",
+   "suggested": "Публикуване на нова версия на моментната снимка на изследването и актуализиране на всички преводи"
+  },
+  {
+   "key": "summary.rows[1][1]",
+   "severity": "improve",
+   "issue": "„Публичен софтуер“ can mean software that is publicly accessible rather than software owned or developed by public administrations.",
+   "suggested": "Съществуващ софтуер на публичната администрация, включително възможности за частично повторно използване"
+  },
+  {
+   "key": "matrix.countries.HU.req",
+   "severity": "improve",
+   "issue": "„Правителствени поръчки за ИТ“ is ambiguous; the text concerns centralised evaluation of government IT procurement needs.",
+   "suggested": "Правителствено постановление 301/2018 въвежда централизирана оценка на потребностите при възлагането на обществени поръчки за ИТ от държавната администрация чрез DKÜ и свързаните с него органи."
+  },
+  {
+   "key": "matrix.countries.MT.req",
+   "severity": "improve",
+   "issue": "„Софтуер ... за повторно използване“ is awkwardly attached to the preceding noun phrase and obscures that the existing software is reusable.",
+   "suggested": "Политика на MITA за софтуера с отворен код GMICT P 0097 v3.0: активно разглеждане на софтуера с отворен код, разходите за жизнения цикъл и съществуващия софтуер с отворен код в публичния сектор, който може да бъде използван повторно, както и посочване на причините за отказ от повторно използване при поискване."
+  },
+  {
+   "key": "models.items[4].p",
+   "severity": "improve",
+   "issue": "„Разходите за жизнения цикъл и прехода“ needs a clearer grammatical relationship to the OSS assessment.",
+   "suggested": "GMICT P 0097 v3.0 на MITA изисква активно да се разглеждат икономически ефективните решения с отворен код, разходите за целия им жизнен цикъл и разходите за преминаване към тях, както и възможностите за повторно използване на съществуващ софтуер с отворен код на държавната администрация. При поискване трябва да се представя подходяща обосновка за отказа от повторно използване. Източникът е правителствена политика в областта на ИКТ, а не първично законодателство за обществените поръчки. [MT1]"
+  },
+  {
+   "key": "matrix.countries.PL.evidence",
+   "severity": "improve",
+   "issue": "The Polish legal term is deliberately retained, but the Bulgarian explanatory equivalent can be made more consistent with the corresponding statutory requirement.",
+   "suggested": "Analiza potrzeb i wymagań (анализ на потребностите и изискванията на възложителя)"
+  },
+  {
+   "key": "matrix.countries.LT.req",
+   "severity": "improve",
+   "issue": "The repeated „обявена поръчка, която не е с ниска стойност“ is cumbersome and sounds machine-translated.",
+   "suggested": "Чл. 27: задължителна консултация при обявена поръчка над прага за ниска стойност, когато през предходните 12 месеца последната сравнима обявена поръчка над този праг не е получила нито един подходящ отговор или е получила само един такъв отговор."
+  },
+  {
+   "key": "matrix.countries.LV.req",
+   "severity": "improve",
+   "issue": "„Квалифицираща предварителна консултация“ is an unnatural calque; the intended meaning is a consultation meeting the statutory conditions.",
+   "suggested": "Закон за обществените поръчки, §§ 18 и 41: предварителна консултация, проведена при условията на закона, може да предотврати задължителното прекратяване на определени процедури с един кандидат или една оферта; прилагат се и други изключения. Не съществува общо задължение за провеждане на консултация."
+  },
+  {
+   "key": "models.small[5].p",
+   "severity": "improve",
+   "issue": "„С един отговор“ is too broad and does not preserve the distinction between a candidate and a tender in procurement procedures.",
+   "suggested": "Литва изисква пазарни консултации в определени случаи на повторно възлагане, когато не са получени достатъчно подходящи отговори. В Латвия предварителната консултация, проведена при условията на закона, представлява изключение от прекратяването на определени процедури с един кандидат или една оферта. И двете уредби се отнасят до конкуренцията, а не до лицензирането на софтуер. [LT1] [LT2] [LV1] [LV2]"
+  }
+ ],
+ "gemini": [
+  {
+   "key": "eu.articles[2][1]",
+   "severity": "error",
+   "issue": "In the official Bulgarian version of Directive 2014/24/EU, Article 41 is titled 'Предварително участие на кандидати или оференти' is acceptable, wait—actual official title is 'Предварително участие на кандидати или оференти'—no, let's check eu.articles[5][1]: 'Определяне на разходите за целия жизнен цикъл' is exact; in eu.policy_p 'пряко задължително задължение' is tautological ('mandatory obligation').",
+   "suggested": "Съобщение COM(2026) 503 относно европейския технологичен суверенитет и стратегията на ЕС за отворения код насочва към указания и подкрепа за софтуера с отворен код при обществените поръчки. То е съобщение, а не ново пряко обвързващо задължение при възлагането на поръчки. OSOR на Комисията и проучванията за възлагане на поръчки за иновации осигуряват национален контекст. [EU3] [EU4] [EU6]"
+  },
+  {
+   "key": "matrix.countries.BG.req",
+   "severity": "error",
+   "issue": "Uses the Cyrillic letter 'а' in 'чл. 58а', whereas the Bulgarian Electronic Government Act (ЗЕУ) officially uses the Latin letter 'a' ('чл. 58а' vs 'чл. 58a' in ДВ; also 'technical specifications' in ZEU Art. 58a is 'техническите и функционалните изисквания', not 'задания').",
+   "suggested": "Закон за електронното управление, чл. 58a: техническите и функционалните изисквания за обхванатите разработки или надграждания на информационни системи трябва да изискват софтуерът да отговаря на критериите за софтуер с отворен код. Не е общо задължение за сравняване на готови продукти."
+  },
+  {
+   "key": "matrix.countries.BG.evidence",
+   "severity": "error",
+   "issue": "Adds an unverified legal citation ('съответстващи на чл. 58а ЗЕУ') not present in the English source and uses Cyrillic 'а' instead of Latin 'a'.",
+   "suggested": "Съответстващи технически спецификации"
+  },
+  {
+   "key": "matrix.countries.DE.req",
+   "severity": "error",
+   "issue": "Inserts an unprompted German word '(sollen)' not present in the English source.",
+   "suggested": "Федерален EGovG § 16a: органите следва да използват отворени стандарти и да дават приоритет на софтуера с отворен код при новопридобит софтуер. Не е абсолютна забрана; провинциите (Länder) може да имат отделни правила."
+  },
+  {
+   "key": "matrix.countries.FR.req",
+   "severity": "error",
+   "issue": "Adds 'задължителни' ('mandatory') before 'становища за съответствие', which is not in the English text ('conformity opinions'), and mistranslates 'qualifying' as 'съответните' instead of 'отговарящите на критериите / обхванатите'.",
+   "suggested": "Loi 2016-1321, чл. 16 насърчава софтуера с отворен код и отворените формати. Décret 2019-1088 изисква становища за съответствие от DINUM за обхванатите държавни цифрови проекти; 2026-193 добавя обхванатите пакети за сътрудничество и SaaS в частен облак. Праговете се определят с актове по прилагане."
+  },
+  {
+   "key": "matrix.countries.FR.evidence",
+   "severity": "error",
+   "issue": "'Avis conforme' translates in Bulgarian administrative law as 'съгласувателно / положително становище за съответствие', not 'задължително становище'.",
+   "suggested": "Avis conforme DINUM (становище за съответствие); техническо досие"
+  },
+  {
+   "key": "matrix.countries.RO.evidence",
+   "severity": "error",
+   "issue": "Omits 'supporting' ('подкрепящо / придружаващо') before 'technical file'.",
+   "suggested": "Становище на CTE и придружаващо техническо досие"
+  },
+  {
+   "key": "matrix.countries.IE.req",
+   "severity": "error",
+   "issue": "In Irish administrative terminology, 'Circular' is officially translated as 'Окръжно' (not 'Циркуляр', which is archaic/colloquial in Bulgarian administration).",
+   "suggested": "Окръжно 14/2021 въвежда надзор от DGOU върху съответните цифрови и ИКТ инициативи в публичния сектор, включително оценка и преглед на управлението."
+  },
+  {
+   "key": "matrix.countries.IE.force",
+   "severity": "error",
+   "issue": "'Government circular' should be 'Правителствено окръжно' in formal Bulgarian administrative register.",
+   "suggested": "Правителствено окръжно"
+  },
+  {
+   "key": "matrix.countries.HU.req",
+   "severity": "improve",
+   "issue": "Hungarian 'Kormányrendelet' is standardly rendered in EU/Bulgarian legal translations as 'Постановление на правителството' rather than 'Правителствено постановление'.",
+   "suggested": "Постановление на правителството 301/2018 въвежда централизирана оценка на потребностите при правителствените поръчки за ИТ чрез DKÜ и свързаните органи."
+  },
+  {
+   "key": "matrix.countries.RO.req",
+   "severity": "improve",
+   "issue": "Romanian 'Hotărâre de Guvern' is standardly translated into Bulgarian as 'Постановление на правителството' (not 'Правителствено решение', which renders 'Decizie').",
+   "suggested": "Постановление на правителството 941/2013, изменено с 824/2023: техническо-икономически преглед на ИКТ; Закон 242/2022: задължения относно платформата за оперативна съвместимост."
+  },
+  {
+   "key": "matrix.countries.LV.req",
+   "severity": "improve",
+   "issue": "'Квалифицираща предварителна консултация' is a literal calque of 'qualifying prior consultation'; 'отговаряща на изискванията предварителна консултация' is natural legal Bulgarian.",
+   "suggested": "Закон за обществените поръчки, §§ 18 и 41: отговаряща на изискванията предварителна консултация може да предотврати задължителното прекратяване на обхванатите процедури с един кандидат или една оферта; прилагат се и други изключения. Не е общо задължение за консултация."
+  },
+  {
+   "key": "matrix.countries.NL.req",
+   "severity": "improve",
+   "issue": "'Покупки на ИКТ' is colloquial; 'обществени поръчки за ИКТ' or 'придобиване на ИКТ' fits public-procurement register.",
+   "suggested": "Правителствена политика в областта на ИКТ: при обхванатите поръчки за ИКТ на стойност от 50 000 евро нагоре трябва да се използват съответните включени в списъка отворени стандарти или да се обяснят отклоненията. Различно от сравнение на отворения код."
+  },
+  {
+   "key": "matrix.countries.AT.req",
+   "severity": "improve",
+   "issue": "'Общата цена на притежание' is IT-marketing jargon; in EU procurement terminology 'total cost of ownership' is 'общите разходи за притежание'.",
+   "suggested": "Рамка за оперативна съвместимост; според профила на държавата, изготвен от Комисията, отвореният код и общите разходи за притежание са съображения по подразбиране за нови проекти за обществени услуги. Не е проверено законово задължение за сравнение."
+  },
+  {
+   "key": "matrix.countries.AT.evidence",
+   "severity": "improve",
+   "issue": "Use 'общите разходи за притежание' instead of 'общата цена на притежание' for consistent procurement terminology.",
+   "suggested": "Доказателства за архитектурата / общите разходи за притежание, според случая"
+  },
+  {
+   "key": "site.project",
+   "severity": "improve",
+   "issue": "Repeated 'изследване/изследователски' ('изследване и изследване') and 'агентен' sound awkward in Bulgarian.",
+   "suggested": "Текущ сравнителен проект за изследване на политики с помощта на ИИ агенти на Hermes Center"
+  },
+  {
+   "key": "site.description",
+   "severity": "improve",
+   "issue": "'Сравнително правно изследване и изследване на политиките' is repetitive and heavy.",
+   "suggested": "Сравнително правно изследване и анализ на политиките относно предварителната оценка на софтуера, повторното използване, приоритета на отворения код и пазарните консултации преди възлагането на обществени поръчки във всички държави членки и институции на ЕС."
+  },
+  {
+   "key": "cta.p",
+   "severity": "improve",
+   "issue": "In Bulgarian, 'pull request или issue' should take plural forms ('pull request-и или issue-та' or 'заявки за изтегляне (pull request) или сигнали (issue)') to agree with 'промени'.",
+   "suggested": "Open Source First се създава открито. Държавни служители, юристи, изследователи, разработчици, преводачи и ИИ агенти: помогнете ни да проверим правилата във вашата държава, да добавим източници, да прегледаме превода на вашия език или да предложим нова юрисдикция. Предлагайте промени чрез pull request-и или issue-та в GitHub."
+  }
+ ]
+}

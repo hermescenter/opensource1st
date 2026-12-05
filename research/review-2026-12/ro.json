@@ -1,0 +1,305 @@
+{
+ "lang": "ro",
+ "date": "2026-12-05",
+ "method": "Two independent LLM reviews through logged-in web chats (ChatGPT Free default model, temporary chat; Gemini web app default model), same prompt (scripts/review_prompt.py). Only edits flagged by both on the same words and judged safe were applied; everything else is for native-speaker review.",
+ "flagged_by_both": [
+  "matrix.countries.HR.req",
+  "matrix.countries.RO.req",
+  "matrix.countries.SI.req",
+  "matrix.countries.SK.req",
+  "summary.rows[1][1]"
+ ],
+ "applied": [],
+ "chatgpt": [
+  {
+   "key": "eu.dir_p",
+   "severity": "error",
+   "issue": "The official Romanian version of Directive 2014/24/EU uses the terminology „consultări preliminare ale pieței” in Article 40. The translation should follow the Directive's official wording.",
+   "suggested": "Articolul 40 permite consultări preliminare ale pieței, dar nu le impune cu caracter general. Articolul 41 impune măsuri pentru a preveni denaturarea concurenței în cazul în care operatorii economici au contribuit la pregătirea procedurii. Specificațiile tehnice trebuie să permită accesul egal; achizițiile publice trebuie să respecte principiile transparenței, proporționalității și tratamentului egal. [EU1]"
+  },
+  {
+   "key": "method.weights[1][0]",
+   "severity": "error",
+   "issue": "Total cost of ownership is conventionally translated in Romanian as „costul total de deținere”, not „cost total de proprietate”.",
+   "suggested": "Costul total de deținere"
+  },
+  {
+   "key": "method.modules[6][1]",
+   "severity": "error",
+   "issue": "The translation omits the established Romanian equivalent of TCO and uses an incorrect equivalent for ownership.",
+   "suggested": "Costul total de deținere (TCO), întreținere, integrare, migrare și costuri de ieșire"
+  },
+  {
+   "key": "models.items[3].p",
+   "severity": "improve",
+   "issue": "„Achiziția de open-source” is an unnatural construction because open-source describes the software, not the procurement transaction.",
+   "suggested": "EGovG §16a stabilește o prioritate calificată pentru achiziționarea de software cu sursă deschisă și utilizarea standardelor deschise de către autoritățile federale. Formularea sa cu <em>sollen</em> are o forță normativă mai mare decât o simplă sugestie, dar nu reprezintă o interdicție absolută a software-ului proprietar. Nu prescrie un formular de evaluare în șase categorii, similar celui italian. Normele landurilor trebuie analizate separat. [DE1]"
+  },
+  {
+   "key": "matrix.countries.SK.force",
+   "severity": "error",
+   "issue": "„Evaluare legală” means legal assessment, whereas statutory IT project assessment refers to an assessment required by law.",
+   "suggested": "Evaluare a proiectelor IT prevăzută de lege"
+  },
+  {
+   "key": "matrix.countries.NL.req",
+   "severity": "error",
+   "issue": "„Distinct de” is an incomplete construction here; the Romanian sentence needs an explicit predicate.",
+   "suggested": "Politica guvernamentală TIC: standardele deschise relevante incluse pe listă trebuie utilizate sau abaterile de la acestea trebuie justificate pentru achizițiile TIC vizate, cu o valoare de cel puțin 50 000 EUR. Această cerință este distinctă de o comparație a soluțiilor OSS."
+  },
+  {
+   "key": "matrix.countries.HU.req",
+   "severity": "improve",
+   "issue": "„Necesităților guvernamentale de achiziții IT” is an unnatural construction that obscures the fact that the needs themselves are evaluated.",
+   "suggested": "Decretul guvernamental 301/2018 instituie un mecanism centralizat de evaluare, prin DKÜ și organismele conexe, a necesităților de achiziții IT ale administrației publice."
+  },
+  {
+   "key": "matrix.countries.IE.req",
+   "severity": "improve",
+   "issue": "„Serviciului public” can suggest a public service rather than the public sector as an institutional category.",
+   "suggested": "Circulara 14/2021 instituie supravegherea DGOU asupra inițiativelor digitale și TIC relevante din sectorul public, inclusiv evaluarea și analiza de guvernanță."
+  },
+  {
+   "key": "matrix.countries.RO.req",
+   "severity": "improve",
+   "issue": "The name of the Romanian technical-economic committee should use its full institutional designation rather than the abbreviated generic form.",
+   "suggested": "Hotărârea Guvernului nr. 941/2013, modificată prin HG nr. 824/2023: avizarea tehnico-economică a proiectelor TIC de către Comitetul Tehnico-Economic pentru Societatea Informațională (CTE) din cadrul ADR; Legea nr. 242/2022: obligații privind platforma de interoperabilitate."
+  },
+  {
+   "key": "matrix.countries.SK.req",
+   "severity": "error",
+   "issue": "„Raportul calitate-preț” is not the most accurate procurement equivalent of value for money in this context, which concerns justification of the economic advantage of the selected solution.",
+   "suggested": "Legea 95/2019 §15: proiectele IT de anvergură vizate necesită justificarea soluției alese prin raportare la alternative, a modalității de achiziționare sau implementare și a eficienței utilizării fondurilor, cu publicarea justificării."
+  },
+  {
+   "key": "matrix.countries.ES.req",
+   "severity": "improve",
+   "issue": "„Contractanți” is an unnatural calque in Romanian public-procurement terminology; „operatori economici” is the established term.",
+   "suggested": "Ley 40/2015 art. 157 și RD 203/2021: consultarea directorului guvernamental de reutilizare înainte de achiziție, dezvoltare sau întreținere; reutilizarea soluțiilor adecvate, totale sau parțiale, cu excepția cazului în care nereutilizarea este justificată din motive de eficiență."
+  },
+  {
+   "key": "matrix.countries.HR.req",
+   "severity": "improve",
+   "issue": "The formulation „consultarea cu privire la proiectul documentației, în general cel puțin șapte zile” is ambiguous about the duration of the consultation.",
+   "suggested": "Art. 198, modificat prin NN 48/2026: analiză preliminară a pieței; procedurile vizate de achiziție de produse și servicii de valoare mare impun consultarea proiectului documentației, de regulă pentru o perioadă de cel puțin șapte zile. Verificați excepțiile și regulamentul de punere în aplicare."
+  },
+  {
+   "key": "matrix.countries.SI.req",
+   "severity": "error",
+   "issue": "„Comparație legală” suggests a comparison that is lawful rather than one established by statute.",
+   "suggested": "Adoptarea și orientările privind software-ul cu sursă deschisă sunt descrise în cercetarea OSOR pe țară; nu a fost identificată o obligație legală de evaluare comparativă similară celei din Italia."
+  },
+  {
+   "key": "matrix.countries.PT.force",
+   "severity": "improve",
+   "issue": "„Legală” is not the appropriate equivalent of statutory in this classification; the intended meaning is a requirement established by legislation.",
+   "suggested": "Obligație condiționată de evaluare comparativă și aprobare prevăzută de lege"
+  },
+  {
+   "key": "matrix.countries.BE.req",
+   "severity": "improve",
+   "issue": "„Comparație preliminară specifică software-ului” is understandable but sounds like a comparison between software products rather than a legally required preliminary assessment.",
+   "suggested": "Legea din 17 iunie 2016; se aplică normele generale privind achizițiile publice. Nu a fost identificată la nivel național o obligație de evaluare preliminară specifică software-ului. Normele federale și regionale necesită o analiză suplimentară."
+  },
+  {
+   "key": "summary.rows[1][1]",
+   "severity": "improve",
+   "issue": "„Software public existent” is ambiguous and can mean publicly available software rather than software already owned or developed by public authorities.",
+   "suggested": "Software existent în sectorul public, inclusiv posibilitatea reutilizării parțiale"
+  },
+  {
+   "key": "summary.rows[2][1]",
+   "severity": "improve",
+   "issue": "„Licențierea proprietară” is an unnatural calque; Romanian legal and technical usage refers to licences for proprietary software.",
+   "suggested": "Adecvarea și costul OSS înainte de achiziționarea licențelor pentru software proprietar, după caz"
+  },
+  {
+   "key": "models.items[0].p",
+   "severity": "improve",
+   "issue": "„Software reutilizabil de la o altă administrație publică” is less precise than identifying software available for reuse from another public authority.",
+   "suggested": "Art. 68–69 CAD și ghidurile AgID disting între software dezvoltat la comandă, software disponibil pentru reutilizare de la o altă administrație publică, software liber/cu sursă deschisă, soluții cloud, software proprietar și combinații ale acestor modele. Evaluarea examinează costurile pe ciclul de viață, standardele deschise și interoperabilitatea, securitatea, protecția datelor și nivelurile de servicii necesare. Licențierea software-ului proprietar este permisă atunci când imposibilitatea utilizării unor soluții adecvate de reutilizare publică sau OSS este justificată. [IT1] [IT2] [IT3] [IT4]"
+  },
+  {
+   "key": "models.items[1].p",
+   "severity": "improve",
+   "issue": "„O justificare privind eficiența susține nereutilizarea” is an unnatural construction and obscures the exception's meaning.",
+   "suggested": "Articolul 157 din Ley 40/2015 acoperă achiziția, dezvoltarea și întreținerea unei aplicații pe întregul său ciclu de viață, indiferent dacă acestea sunt realizate intern sau prin intermediul unor operatori economici contractați. Administrațiile trebuie să consulte directorul central al aplicațiilor reutilizabile. Reutilizarea adecvată, totală sau parțială, este obligatorie atunci când interoperabilitatea și securitatea o permit, cu excepția cazului în care nereutilizarea este justificată din motive de eficiență. RD 203/2021 impune consemnarea concluziilor în dosarul de achiziție corespunzător, după caz. [ES1] [ES2]"
+  },
+  {
+   "key": "models.items[1].out",
+   "severity": "improve",
+   "issue": "„OSS al terților” is an awkward and ambiguous construction; it should explicitly identify third-party open-source products.",
+   "suggested": "rezultatele căutării în catalog și justificarea nereutilizării. Aceasta nu este o cerință generală de comparare a fiecărui produs comercial sau a fiecărui produs software cu sursă deschisă furnizat de terți. Separat, articolul 115 din Ley 9/2017 permite consultarea pieței și impune întocmirea unui raport motivat atunci când aceasta este utilizată. [ES3]"
+  },
+  {
+   "key": "models.items[2].note",
+   "severity": "improve",
+   "issue": "„Testarea IT temporară și gratuită” suggests that the testing itself is temporary rather than that temporary testing of ICT solutions is permitted.",
+   "suggested": "<strong>Testarea software-ului în 2026:</strong> DL 177/2026 introduce un mecanism facultativ distinct, aplicabil de la 1 octombrie 2026, pentru testarea gratuită și temporară a soluțiilor TIC înainte de achiziție. Acesta acoperă teste tehnice, funcționale, de interoperabilitate, de securitate și de adecvare la necesități. Se aplică garanții privind publicitatea și concurența; testarea unei soluții oferite de un singur operator necesită o justificare specială și garanții documentate. [PT3]"
+  },
+  {
+   "key": "models.items[4].p",
+   "severity": "improve",
+   "issue": "„OSS eficient din punctul de vedere al costurilor” is awkward and should describe cost-effective solutions rather than the OSS itself.",
+   "suggested": "GMICT P 0097 v3.0 a MITA prevede luarea în considerare activă a soluțiilor OSS eficiente din punctul de vedere al costurilor, a costurilor pe ciclul de viață și a costurilor de tranziție, precum și examinarea prealabilă a soluțiilor OSS reutilizabile existente în administrația publică, cu justificarea adecvată a nereutilizării, la cerere. Sursa acestei obligații este politica guvernamentală TIC, nu legislația primară privind achizițiile publice. [MT1]"
+  },
+  {
+   "key": "models.small[1].p",
+   "severity": "improve",
+   "issue": "„Publicarea are o importanță semnificativă” is an unnatural rendering of public disclosure is significant and fails to identify what must be disclosed.",
+   "suggested": "Legea 95/2019 §15 prevede compararea abordărilor selectate cu soluțiile alternative și justificarea eficienței utilizării fondurilor în cadrul proiectelor IT de anvergură vizate. Publicarea justificării și a informațiilor relevante este un element important al acestui mecanism. [SK1]"
+  },
+  {
+   "key": "method.modules[4][0]",
+   "severity": "improve",
+   "issue": "„Studiu de piață comercial” is an unnatural construction and does not adequately convey commercial market research.",
+   "suggested": "Analiza pieței comerciale"
+  },
+  {
+   "key": "method.modules[5][0]",
+   "severity": "improve",
+   "issue": "„Realizare internă” is too vague for the established make-or-buy concept, which specifically concerns internal development versus external acquisition.",
+   "suggested": "Dezvoltare internă sau achiziție"
+  },
+  {
+   "key": "method.modules[6][0]",
+   "severity": "error",
+   "issue": "„Evaluare economică” omits the established terminology for total cost of ownership used in the corresponding evidence field.",
+   "suggested": "Evaluare economică"
+  },
+  {
+   "key": "platform.rows[0][0]",
+   "severity": "improve",
+   "issue": "„Publică licitații” is narrower than publishes tenders and can incorrectly suggest that the platform publishes auctions rather than procurement notices.",
+   "suggested": "Publică anunțuri de participare"
+  },
+  {
+   "key": "platform.rows[3][1]",
+   "severity": "improve",
+   "issue": "„Înregistrează dovezi” is an unnatural calque in administrative Romanian; the intended meaning is recording supporting documentation.",
+   "suggested": "Înregistrează documentele justificative de natură tehnică, economică și juridică"
+  },
+  {
+   "key": "platform.prio",
+   "severity": "improve",
+   "issue": "„Cazul de utilizare direct” is a machine-sounding calque and does not read naturally in Romanian strategic or administrative prose.",
+   "suggested": "Accentul inițial se pune pe Italia, Spania și Portugalia, unde scenariul de utilizare directă, specific software-ului, este deosebit de clar. Germania și Malta adaugă scenarii privind prioritatea OSS sau politicile în domeniu. Polonia și Slovacia extind aplicarea la analiza de fond a soluțiilor alternative. Croația, Finlanda, Lituania și Letonia permit dezvoltarea unor funcționalități de analiză a pieței și de evaluare a concurenței. Jurisdicțiile cu mecanisme de guvernanță centralizată — Franța, Irlanda, Cehia, Grecia, Ungaria, Danemarca, România și Estonia — oferă oportunități pentru documentarea studiilor de fezabilitate și a evaluărilor arhitecturale."
+  },
+  {
+   "key": "research.intro",
+   "severity": "improve",
+   "issue": "„Program de cercetare viu” and „versionată” are conspicuous English-influenced expressions unsuitable for formal institutional Romanian.",
+   "suggested": "Open Source First nu este un raport static. Este un program de cercetare dinamic: agenți de cercetare bazați pe IA, supravegheați și evaluați de cercetători umani, reverifică periodic fiecare sursă, identifică noi acte normative și hotărâri judecătorești și aprofundează analiza pentru fiecare țară. Fiecare modificare este înregistrată în depozitul public Git, cu păstrarea istoricului versiunilor, astfel încât orice afirmație să poată fi urmărită până la sursa sa și la data verificării."
+  },
+  {
+   "key": "research.cycle[0]",
+   "severity": "improve",
+   "issue": "„Jurnalele oficiale” is a literal translation of official journals; „publicații oficiale” is more natural Romanian legal terminology.",
+   "suggested": "Monitorizarea publicațiilor oficiale, a EUR-Lex și a bazelor de date juridice naționale pentru identificarea modificărilor legislative"
+  },
+  {
+   "key": "research.cycle[4]",
+   "severity": "improve",
+   "issue": "„Instantaneu versionat” is a machine-sounding calque and is unsuitable for a formal description of a new research release.",
+   "suggested": "Publicarea unei noi versiuni datate și numerotate și actualizarea tuturor traducerilor"
+  },
+  {
+   "key": "refs.intro",
+   "severity": "improve",
+   "issue": "„Locațiile lor originale online” is an unnatural literal translation of original online locations.",
+   "suggested": "Referințele trimit direct la paginile web originale. Textele juridice, normele administrative și profilurile secundare de țară sunt etichetate separat."
+  }
+ ],
+ "gemini": [
+  {
+   "key": "cta.p",
+   "severity": "improve",
+   "issue": "Mixed English and Romanian terms ('pull request-uri sau issues', 'agenți de IA') can sound awkward in formal public-sector Romanian.",
+   "suggested": "Open Source First se construiește în mod deschis. Funcționari publici, juriști, cercetători, dezvoltatori, traducători și agenți IA: ajutați-ne să verificăm regulile țării dumneavoastră, să adăugăm surse, să revizuim traducerea în limba dumneavoastră sau să propuneți o nouă jurisdicție. Propuneți modificări prin cereri de extragere (pull request-uri) sau tichete (issues) pe GitHub."
+  },
+  {
+   "key": "site.project",
+   "severity": "improve",
+   "issue": "'Un proiect de cercetare comparativă a politicilor publice, în desfășurare și asistat de agenți IA' reads slightly stiffly compared to natural Romanian.",
+   "suggested": "Un proiect de cercetare comparativă de politici publice, în curs de desfășurare, realizat cu asistența agenților IA de către Hermes Center"
+  },
+  {
+   "key": "summary.p1",
+   "severity": "improve",
+   "issue": "'Specifică software-ului' is slightly calqued; 'privind software-ul' reads more naturally in Romanian.",
+   "suggested": "Dreptul UE nu impune o evaluare comparativă universală, privind software-ul, înainte de achiziție. Normele naționale privind administrația digitală și achizițiile publice adaugă obligații diferite."
+  },
+  {
+   "key": "summary.rows[1][1]",
+   "severity": "improve",
+   "issue": "'Software public existent' is slightly unnatural in Romanian; 'programe informatice publice existente' or 'soluții software publice existente' is cleaner.",
+   "suggested": "Soluții software publice existente, inclusiv reutilizarea parțială"
+  },
+  {
+   "key": "matrix.cat.A",
+   "severity": "improve",
+   "issue": "'Evaluare / reutilizare specifică software-ului' is slightly calqued from English.",
+   "suggested": "Evaluare / reutilizare privind software-ul"
+  },
+  {
+   "key": "matrix.countries.AT.req",
+   "severity": "improve",
+   "issue": "'Obligație legală de comparare verificată' is slightly awkward; 'obligație legală verificată de comparare' is more natural.",
+   "suggested": "Cadru de interoperabilitate; potrivit profilului de țară al Comisiei, OSS și costul total de proprietate sunt considerente implicite pentru noile proiecte de servicii publice. Nu constituie o obligație legală verificată de comparare."
+  },
+  {
+   "key": "matrix.countries.BG.req",
+   "severity": "improve",
+   "issue": "'Dezvoltări sau modernizări vizate' is slightly unnatural; 'dezvoltările sau modernizările avute în vedere' is clearer.",
+   "suggested": "Legea privind guvernarea electronică, art. 58a: specificațiile pentru dezvoltările sau modernizările vizate trebuie să impună caracteristicile software-ului open-source. Nu reprezintă o obligație generală de a compara produse standard."
+  },
+  {
+   "key": "matrix.countries.HR.req",
+   "severity": "improve",
+   "issue": "'Consultarea cu privire la proiectul documentației' is slightly wordy; 'consultarea asupra proiectului de documentație' is more natural in procurement Romanian.",
+   "suggested": "Art. 198, modificat prin NN 48/2026: analiză preliminară a pieței; procedurile vizate de furnizare și de servicii de valoare mare impun consultarea asupra proiectului de documentație, în general timp de cel puțin șapte zile. Verificați excepțiile și regulamentul de punere în aplicare."
+  },
+  {
+   "key": "matrix.countries.EE.req",
+   "severity": "improve",
+   "issue": "'O comparație universală a software-ului' is slightly calqued; 'o evaluare comparativă generală a software-ului' is more idiomatic.",
+   "suggested": "Sistemele informatice publice și bazele de date vizate sunt înregistrate în RIHA, cu aprobări și verificări de conformitate care sprijină arhitectura, reutilizarea și interoperabilitatea. Nu reprezintă o evaluare comparativă generală a software-ului."
+  },
+  {
+   "key": "matrix.countries.FI.req",
+   "severity": "improve",
+   "issue": "'Evaluări relevante ale impactului modificărilor' is slightly stiff; 'evaluări relevante ale impactului schimbărilor' is cleaner.",
+   "suggested": "Legea 519/2026, §65: studiu de piață sau evaluarea alternativelor de implementare pentru achizițiile de peste 10 mil. EUR fără TVA. Legea privind gestionarea informațiilor 906/2019 impune, de asemenea, evaluări relevante ale impactului schimbărilor. Verificați intrarea în vigoare și dispozițiile tranzitorii."
+  },
+  {
+   "key": "matrix.countries.IT.req",
+   "severity": "improve",
+   "issue": "'Justificare motivată' is redundant in Romanian ('justificare' already implies reasons).",
+   "suggested": "Art. 68–69 CAD și ghidurile AgID impun compararea tehnico-economică, prioritatea reutilizării și evaluarea OSS, cu justificare temeinică înainte de licențierea proprietară."
+  },
+  {
+   "key": "matrix.countries.LT.req",
+   "severity": "improve",
+   "issue": "'Care nu era de valoare mică' switches tense unnecessarily ('este' is used earlier in the same sentence).",
+   "suggested": "Art. 27: consultare obligatorie pentru o achiziție anunțată care nu este de mică valoare, atunci când ultima achiziție comparabilă anunțată, care nu este de mică valoare, din ultimele 12 luni nu a primit niciun răspuns adecvat sau a primit doar unul."
+  },
+  {
+   "key": "matrix.countries.RO.req",
+   "severity": "improve",
+   "issue": "Adds 'de către Comitetul Tehnico-Economic (CTE) din cadrul ADR' which is not in the English source text.",
+   "suggested": "Hotărârea Guvernului nr. 941/2013, modificată prin HG nr. 824/2023: analiză tehnico-economică TIC; Legea nr. 242/2022: obligații privind platforma de interoperabilitate."
+  },
+  {
+   "key": "matrix.countries.SK.req",
+   "severity": "improve",
+   "issue": "'Raportului calitate-preț' translates 'value for money' loosely; 'eficienței economice' or 'raportului cost-beneficiu' fits better.",
+   "suggested": "Legea 95/2019 §15: proiectele IT mari vizate impun justificarea soluției alese în raport cu alternativele, cu modalitatea de achiziție / implementare și cu eficiența economică, cu publicare."
+  },
+  {
+   "key": "matrix.countries.SI.req",
+   "severity": "improve",
+   "issue": "'Cercetarea OSOR pe țară' is slightly calqued; 'fișa de țară OSOR' or 'studiul OSOR privind această țară' is more natural.",
+   "suggested": "Adoptarea și orientările privind open-source sunt descrise în studiul de țară OSOR; nu a fost verificată o obligație legală de comparare precum în Italia."
+  }
+ ]
+}

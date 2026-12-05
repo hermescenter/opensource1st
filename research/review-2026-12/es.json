@@ -1,0 +1,248 @@
+{
+ "lang": "es",
+ "date": "2026-12-05",
+ "method": "Two independent LLM reviews through logged-in web chats (ChatGPT Free default model, temporary chat; Gemini web app default model), same prompt (scripts/review_prompt.py). Only edits flagged by both on the same words and judged safe were applied; everything else is for native-speaker review.",
+ "flagged_by_both": [
+  "matrix.countries.LV.req",
+  "site.snapshot"
+ ],
+ "applied": [],
+ "chatgpt": [
+  {
+   "key": "cta.p",
+   "severity": "improve",
+   "issue": "«Se construye en abierto» is an unnatural calque of «built in the open», while «revisar tu idioma» mistranslates the intended meaning of reviewing a language version or translation.",
+   "suggested": "Open Source First se desarrolla de forma abierta. Empleados públicos, juristas, investigadores, desarrolladores, traductores y agentes de IA: ayúdanos a verificar las normas de tu país, añadir fuentes, revisar la traducción a tu idioma o proponer una nueva jurisdicción. Propón cambios mediante pull requests o issues en GitHub."
+  },
+  {
+   "key": "matrix.countries.FI.req",
+   "severity": "error",
+   "issue": "The Finnish legislative reference «§65» is incorrectly converted into «art. 65»; the section symbol must be retained.",
+   "suggested": "Ley 519/2026, §65: estudio de mercado o evaluación de alternativas de ejecución para contratos superiores a 10 millones de euros, IVA excluido. La Ley de Gestión de la Información 906/2019 exige además evaluaciones de impacto de los cambios pertinentes. Compruébense la entrada en vigor y las disposiciones transitorias."
+  },
+  {
+   "key": "models.small[3].p",
+   "severity": "error",
+   "issue": "The reference «§65» is incorrectly translated as «art. 65»; retain the original section numbering.",
+   "suggested": "La Ley 519/2026 modifica el §65: deben evaluarse el mercado o las modalidades alternativas de ejecución en los contratos superiores a 10 millones de euros. El régimen de gestión de la información aborda por separado los impactos y riesgos de los cambios pertinentes. [FI1] [FI2]"
+  },
+  {
+   "key": "refs.items.FI1[1]",
+   "severity": "error",
+   "issue": "The reference to §65 must retain the section symbol rather than use the Spanish abbreviation for article.",
+   "suggested": "Ley 519/2026 — modificación, §65"
+  },
+  {
+   "key": "matrix.countries.LV.req",
+   "severity": "error",
+   "issue": "The Latvian statutory references «§§18 and 41» are incorrectly rendered as articles; preserve the section references.",
+   "suggested": "Ley de Contratación Pública, §§18 y 41: una consulta previa que cumpla los requisitos puede evitar la terminación obligatoria de procedimientos comprendidos con un único candidato o una única oferta; existen otras excepciones. No es una obligación universal de consultar."
+  },
+  {
+   "key": "refs.items.LV1[1]",
+   "severity": "error",
+   "issue": "The source identifies sections (§§), not articles, so the Spanish reference must preserve that distinction.",
+   "suggested": "Ley de Contratación Pública — §§18 y 41, traducción inglesa"
+  },
+  {
+   "key": "matrix.countries.SK.force",
+   "severity": "error",
+   "issue": "«Evaluación legal» suggests an assessment of legality rather than an assessment required by statute; «statutory» must be translated accordingly.",
+   "suggested": "Evaluación legalmente exigida de proyectos de TI"
+  },
+  {
+   "key": "matrix.countries.PT.force",
+   "severity": "error",
+   "issue": "«Legal condicional» is an unnatural and misleading rendering of «statutory»; the intended meaning is a comparison and approval established by legislation, subject to conditions.",
+   "suggested": "Comparación y aprobación legalmente exigidas, con carácter condicional"
+  },
+  {
+   "key": "matrix.countries.ES.req",
+   "severity": "improve",
+   "issue": "«Directorio general de aplicaciones para su reutilización» is the relevant Spanish statutory terminology; the sentence should distinguish the obligation to consult the directory from the obligation to reuse suitable solutions.",
+   "suggested": "Ley 40/2015, art. 157, y RD 203/2021: antes de adquirir, desarrollar o mantener una aplicación, las Administraciones deben consultar el directorio general de aplicaciones para su reutilización y reutilizar las soluciones totales o parciales que resulten adecuadas, salvo que la no reutilización se justifique por razones de eficiencia."
+  },
+  {
+   "key": "models.items[1].p",
+   "severity": "improve",
+   "issue": "«Directorio general de aplicaciones para su libre reutilización» introduces «libre», which is not necessary in the statutory designation and may suggest a different legal concept.",
+   "suggested": "El artículo 157 de la Ley 40/2015 abarca la adquisición, el desarrollo y el mantenimiento de una aplicación a lo largo de su ciclo de vida, tanto si se realizan con medios propios como mediante contratistas. Las Administraciones deben consultar el directorio general de aplicaciones para su reutilización. La reutilización total o parcial de las soluciones adecuadas es obligatoria cuando la interoperabilidad y la seguridad lo permitan, salvo que la no reutilización se justifique por razones de eficiencia. El RD 203/2021 exige que las conclusiones consten en el expediente de contratación correspondiente, cuando proceda. [ES1] [ES2]"
+  },
+  {
+   "key": "models.items[1].out",
+   "severity": "improve",
+   "issue": "The wording «consultas preliminares del mercado» should also be used consistently when describing the Spanish national procurement mechanism.",
+   "suggested": "Resultado de la consulta al directorio y justificación de la no reutilización. No es un requisito general de comparar todos los productos comerciales o de código abierto de terceros. Por otra parte, el artículo 115 de la Ley 9/2017 permite realizar consultas preliminares del mercado y exige un informe motivado cuando se lleven a cabo. [ES3]"
+  },
+  {
+   "key": "eu.articles[1][1]",
+   "severity": "improve",
+   "issue": "The Spanish version of Directive 2014/24/EU uses «consultas preliminares del mercado», which should be reproduced consistently in this table.",
+   "suggested": "Consultas preliminares del mercado"
+  },
+  {
+   "key": "site.snapshot",
+   "severity": "improve",
+   "issue": "«Instantánea de la investigación» is a literal translation of «research snapshot» and sounds unnatural as a public-facing website label.",
+   "suggested": "Estado de la investigación"
+  },
+  {
+   "key": "research.intro",
+   "severity": "improve",
+   "issue": "«Programa de investigación vivo» is an unnatural calque; «programa de investigación en curso» conveys the intended ongoing nature more naturally.",
+   "suggested": "Open Source First no es un informe estático. Es un programa de investigación en curso: agentes de investigación de IA, supervisados y revisados por investigadores humanos, verifican periódicamente cada fuente, buscan nueva legislación y jurisprudencia y profundizan en el análisis de cada país. Cada cambio queda registrado mediante control de versiones en el repositorio Git público, de modo que cualquier afirmación puede rastrearse hasta su fuente y hasta la fecha en que se verificó."
+  },
+  {
+   "key": "models.small[0].p",
+   "severity": "improve",
+   "issue": "«Servir de evidencia» is an English-influenced expression; «servir como medio de acreditación» is more natural in Spanish legal and administrative writing.",
+   "suggested": "El artículo 83 exige a los poderes adjudicadores comprendidos en su ámbito examinar los recursos internos, los medios alternativos para satisfacer las necesidades, las posibilidades que ofrece el mercado, los valores estimados y los riesgos. Un estudio de viabilidad existente y adecuado puede servir como medio de acreditación, siempre que reúna el contenido exigido legalmente. [PL1]"
+  },
+  {
+   "key": "method.modules[5][0]",
+   "severity": "improve",
+   "issue": "«Producir o comprar» is a literal translation of «make-or-buy» and is not the natural terminology for this decision in public-sector procurement.",
+   "suggested": "Desarrollo interno o adquisición externa"
+  },
+  {
+   "key": "method.modules[5][1]",
+   "severity": "improve",
+   "issue": "The evidence description should align with the more natural Spanish formulation of the make-or-buy decision.",
+   "suggested": "Desarrollo interno, externalización, adquisición de licencias y reutilización"
+  },
+  {
+   "key": "models.small[1].p",
+   "severity": "improve",
+   "issue": "«La publicidad es un elemento relevante» is unnecessarily vague for «public disclosure is significant» in a legal context; «la obligación de publicar» is clearer.",
+   "suggested": "La Ley 95/2019, §15, prevé la comparación de las soluciones elegidas con otras alternativas y la justificación de la relación calidad-precio en los grandes proyectos de TI comprendidos en su ámbito. La obligación de publicar la justificación es un elemento relevante. [SK1]"
+  },
+  {
+   "key": "matrix.countries.DE.force",
+   "severity": "improve",
+   "issue": "«Prioridad legal matizada» is an awkward rendering of «qualified statutory priority»; «prioridad legal no absoluta» expresses the qualification more clearly.",
+   "suggested": "Prioridad legal no absoluta"
+  },
+  {
+   "key": "matrix.countries.CZ.req",
+   "severity": "improve",
+   "issue": "«La DIA / el Arquitecto Jefe» is awkward in an administrative description; the institutional body and the office should be presented more naturally.",
+   "suggested": "La DIA / el Arquitecto Jefe de la Administración electrónica (OHA) evalúa los sistemas públicos de información designados y los proyectos de TIC comprendidos en su ámbito; el ámbito de aplicación y los umbrales de notificación varían."
+  },
+  {
+   "key": "matrix.countries.MT.req",
+   "severity": "improve",
+   "issue": "The repetition of «consideración» makes the sentence cumbersome and machine-sounding; use the standard administrative expression «tener en cuenta».",
+   "suggested": "Política de código abierto de MITA GMICT P 0097 v3.0: exige tener activamente en cuenta el software de código abierto, sus costes durante todo el ciclo de vida y los costes de transición, así como el software de código abierto reutilizable existente en el sector público, y justificar debidamente la decisión de no reutilizarlo cuando se solicite."
+  },
+  {
+   "key": "models.items[4].p",
+   "severity": "improve",
+   "issue": "The repeated infinitive «considerar» produces an unnatural construction; the policy requirements should be expressed with parallel administrative terminology.",
+   "suggested": "La política GMICT P 0097 v3.0 de MITA exige evaluar activamente las opciones de software de código abierto que resulten rentables, sus costes durante todo el ciclo de vida y los costes de transición, así como comprobar previamente la existencia de software gubernamental de código abierto reutilizable y justificar adecuadamente la decisión de no reutilizarlo cuando se solicite. Su fundamento es la política gubernamental de TIC, no la legislación primaria en materia de contratación. [MT1]"
+  },
+  {
+   "key": "method.modules[8][2]",
+   "severity": "improve",
+   "issue": "The semicolon is inconsistent with Spanish typographical conventions when separating jurisdictions and their qualification in this table.",
+   "suggested": "Portugal; facultativo en otros países cuando esté permitido"
+  },
+  {
+   "key": "research.contribute",
+   "severity": "improve",
+   "issue": "The formal imperative «Cite» conflicts with the otherwise neutral invitation and the informal address used elsewhere; an impersonal construction is more appropriate.",
+   "suggested": "Se invita a empleados públicos, juristas e investigadores a proponer correcciones, nuevas fuentes o mejoras de traducción mediante la apertura de una issue o una pull request en GitHub. Debe citarse el texto jurídico original y su fecha."
+  },
+  {
+   "key": "platform.prio",
+   "severity": "improve",
+   "issue": "The opening infinitive «Centrarse» reads like an incomplete instruction rather than a description of implementation priorities.",
+   "suggested": "La primera prioridad debe ser Italia, España y Portugal, donde el caso de uso directamente relacionado con el software está especialmente claro. Alemania y Malta añaden casos de uso relacionados con la prioridad del código abierto o con las políticas públicas. Polonia y Eslovaquia amplían la aplicación al análisis sustantivo de alternativas. Croacia, Finlandia, Lituania y Letonia permiten incorporar funcionalidades de inteligencia de mercado y competencia. Los ordenamientos con sistemas de gobernanza central —Francia, Irlanda, Chequia, Grecia, Hungría, Dinamarca, Rumanía y Estonia— ofrecen oportunidades para documentar casos de negocio y arquitectura."
+  },
+  {
+   "key": "site.translation_disclaimer",
+   "severity": "improve",
+   "issue": "«Asistencia automática» is less precise than «asistencia de herramientas de traducción automática» in a translation disclaimer.",
+   "suggested": "Esta traducción se ha elaborado con ayuda de herramientas de traducción automática y se ha revisado desde el punto de vista terminológico. La versión inglesa es el texto de referencia; los textos jurídicos originales en sus respectivas lenguas oficiales prevalecen en todo caso."
+  }
+ ],
+ "gemini": [
+  {
+   "key": "site.contribute",
+   "severity": "error",
+   "issue": "Uses informal second-person 'tu' in other strings like 'ayúdanos' and 'tu país' but switches to formal 'Aporte' here.",
+   "suggested": "Aporta correcciones o nuevas fuentes en GitHub"
+  },
+  {
+   "key": "eu.iea_h",
+   "severity": "error",
+   "issue": "Uses 'Ley de Europa Interoperable' instead of the official Spanish title 'Reglamento de Europa Interoperable'.",
+   "suggested": "Reglamento (UE) 2024/903 — Reglamento de Europa Interoperable"
+  },
+  {
+   "key": "eu.articles[5][1]",
+   "severity": "error",
+   "issue": "Directive 2014/24/EU Article 68 uses 'Cálculo del coste del ciclo de vida' or 'Coste del ciclo de vida', but 'Cálculo del coste del ciclo de vida' is slightly wordy for a table cell; 'Coste del ciclo de vida' matches the directive's heading.",
+   "suggested": "Coste del ciclo de vida"
+  },
+  {
+   "key": "matrix.countries.BE.req",
+   "severity": "error",
+   "issue": "Refers to 'normas ordinarias de contratación' instead of the official Directive 2014/24/EU term 'procedimientos ordinarios de contratación' or 'normas generales de contratación pública'.",
+   "suggested": "Ley de 17 de junio de 2016; se aplican las normas generales de contratación pública. No se ha identificado una comparación previa específica del software de ámbito nacional. Las normas federales y regionales requieren un examen más detenido."
+  },
+  {
+   "key": "matrix.countries.FR.req",
+   "severity": "error",
+   "issue": "Omits 'de 2026' after '2026-193' and translates 'implementing orders' as 'órdenes de desarrollo' rather than 'órdenes de aplicación' or 'disposiciones de desarrollo'.",
+   "suggested": "La Loi 2016-1321, art. 16, fomenta el código abierto y los formatos abiertos. El Décret 2019-1088 exige dictámenes de conformidad de la DINUM para los proyectos digitales del Estado comprendidos; el Décret 2026-193 añade determinadas suites colaborativas y SaaS que utilizan nube privada. Los umbrales se fijan mediante órdenes de aplicación."
+  },
+  {
+   "key": "matrix.countries.RO.req",
+   "severity": "error",
+   "issue": "In Spanish public administration and EU terminology, 'Government Decision' for Romanian acts is more accurately rendered 'Decreto del Gobierno' or 'Acuerdo del Gobierno' rather than 'Decisión del Gobierno'.",
+   "suggested": "Acuerdo del Gobierno 941/2013, modificado por el 824/2023: revisión técnico-económica de las TIC; Ley 242/2022: obligaciones relativas a la plataforma de interoperabilidad."
+  },
+  {
+   "key": "site.project",
+   "severity": "improve",
+   "issue": "Placement of 'continuo y basado en agentes' breaks the noun phrase slightly; moving it after 'de políticas públicas' reads more naturally in Spanish.",
+   "suggested": "Proyecto de investigación comparada de políticas públicas de Hermes Center, continuo y basado en agentes"
+  },
+  {
+   "key": "site.snapshot",
+   "severity": "improve",
+   "issue": "'Instantánea' is a literal calque of 'snapshot' in a policy-research context; 'Edición' or 'Versión instantánea' is more idiomatic.",
+   "suggested": "Edición de la investigación"
+  },
+  {
+   "key": "summary.p1",
+   "severity": "improve",
+   "issue": "'Obligaciones diversas' is slightly vague compared to 'diferentes obligaciones' or 'distintas obligaciones' in a legal summary.",
+   "suggested": "El Derecho de la UE no impone con carácter general una evaluación comparativa específica del software antes de la contratación. Las normas nacionales de administración digital y de contratación pública añaden distintas obligaciones."
+  },
+  {
+   "key": "matrix.countries.DE.req",
+   "severity": "improve",
+   "issue": "Starting with 'EGovG §16a federal' sounds like a direct English word-order calque; '§ 16a de la EGovG federal' is more natural in Spanish legal prose.",
+   "suggested": "§ 16a de la EGovG federal: las autoridades deben utilizar normas abiertas y dar prioridad al código abierto en el software de nueva adquisición. No es una prohibición absoluta; los Länder pueden tener normas propias."
+  },
+  {
+   "key": "matrix.countries.GR.req",
+   "severity": "improve",
+   "issue": "'Acredita su coherencia' is slightly stiff; 'para acreditar su alineación con la estrategia nacional' is closer to the source and natural administrative Spanish.",
+   "suggested": "Ley 4727/2020: la OCDE describe una certificación de pertinencia para los proyectos digitales comprendidos para acreditar su alineación con la estrategia nacional. El ámbito detallado vigente requiere examinar la norma primaria."
+  },
+  {
+   "key": "matrix.countries.LV.req",
+   "severity": "improve",
+   "issue": "'Terminación obligatoria' is a literal translation of 'discontinuation'; in Spanish procurement law, 'cancelación obligatoria' or 'archivo obligatorio' is more idiomatic.",
+   "suggested": "Ley de Contratación Pública, arts. 18 y 41: una consulta previa que cumpla los requisitos puede evitar la cancelación obligatoria de procedimientos comprendidos con un único candidato o una única oferta; existen otras excepciones. No es una obligación universal de consultar."
+  },
+  {
+   "key": "matrix.countries.NL.req",
+   "severity": "improve",
+   "issue": "'Es distinto de una comparación con el código abierto' is slightly awkward; 'Difiere de una evaluación comparativa sobre el código abierto' is clearer and more precise.",
+   "suggested": "Política gubernamental de TIC: en las compras de TIC comprendidas a partir de 50 000 euros deben utilizarse las normas abiertas pertinentes de la lista o explicarse las desviaciones. Difiere de una evaluación comparativa sobre el código abierto."
+  }
+ ]
+}

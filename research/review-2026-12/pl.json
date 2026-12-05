@@ -1,0 +1,379 @@
+{
+ "lang": "pl",
+ "date": "2026-12-05",
+ "method": "Two independent LLM reviews through logged-in web chats (ChatGPT Free default model, temporary chat; Gemini web app default model), same prompt (scripts/review_prompt.py). Only edits flagged by both on the same words and judged safe were applied; everything else is for native-speaker review.",
+ "flagged_by_both": [
+  "matrix.countries.BE.req",
+  "matrix.countries.CZ.req",
+  "matrix.countries.LT.req",
+  "site.project"
+ ],
+ "applied": [
+  "matrix.countries.BE.req",
+  "site.project"
+ ],
+ "chatgpt": [
+  {
+   "key": "site.project",
+   "severity": "improve",
+   "issue": "„Agentowy” is an unnatural calque in Polish research and public-administration terminology.",
+   "suggested": "Projekt porównawczych badań nad polityką publiczną, prowadzony przez Hermes Center i stale rozwijany z wykorzystaniem agentów AI"
+  },
+  {
+   "key": "summary.rows[0][1]",
+   "severity": "improve",
+   "issue": "„Rodzaje oprogramowania i sposoby jego pozyskania” is understandable but does not convey the comparison of different software and acquisition approaches as precisely.",
+   "suggested": "Różne rozwiązania programistyczne i sposoby ich pozyskania"
+  },
+  {
+   "key": "summary.rows[2][1]",
+   "severity": "improve",
+   "issue": "„Przed licencjonowaniem” is an unnatural rendering of the comparison between OSS and proprietary licensing options.",
+   "suggested": "Przydatność i koszt OSS przed wyborem licencji na oprogramowanie własnościowe, w stosownych przypadkach"
+  },
+  {
+   "key": "summary.rows[3][1]",
+   "severity": "improve",
+   "issue": "„Przegląd ekonomiczny” is less natural and precise than the established expression „analiza ekonomiczna” in this context.",
+   "suggested": "Przegląd architektoniczny, techniczny lub analiza ekonomiczna przeprowadzane przez wyznaczony organ"
+  },
+  {
+   "key": "summary.rows[4][1]",
+   "severity": "improve",
+   "issue": "„Informacje zwrotne od dostawców” is a calque; „opinie dostawców” is more natural in procurement terminology.",
+   "suggested": "Dostępne rozwiązania i opinie dostawców przed wszczęciem postępowania"
+  },
+  {
+   "key": "summary.rows[5][1]",
+   "severity": "improve",
+   "issue": "„Zgodność techniczna i organizacyjna” does not fully convey compatibility between systems.",
+   "suggested": "Transgraniczna lub krajowa kompatybilność techniczna i organizacyjna"
+  },
+  {
+   "key": "eu.dir_p",
+   "severity": "error",
+   "issue": "The Polish version of Directive 2014/24/EU uses the established terminology „wstępne konsultacje rynkowe”, but the final sentence should refer to „udzielanie zamówień”, not the broader formulation used here.",
+   "suggested": "Art. 40 dopuszcza wstępne konsultacje rynkowe, ale nie nakłada ogólnego obowiązku ich przeprowadzania. Art. 41 wymaga podjęcia środków zapobiegających zakłóceniu konkurencji, jeżeli wykonawcy uczestniczyli w przygotowaniu postępowania. Specyfikacje techniczne muszą zapewniać równy dostęp do zamówienia, a udzielanie zamówień musi odbywać się z poszanowaniem zasad przejrzystości, proporcjonalności i równego traktowania. [EU1]"
+  },
+  {
+   "key": "eu.iea_p",
+   "severity": "improve",
+   "issue": "„Preferuje rozwiązania bez restrykcyjnych licencji” is imprecise because the provision concerns solutions without restrictive licensing conditions.",
+   "suggested": "Art. 3 wymaga przeprowadzenia oceny przed podjęciem decyzji o nowych lub istotnie zmienionych wiążących wymogach wpływających na transgraniczną interoperacyjność transeuropejskich cyfrowych usług publicznych. Art. 4 określa zasady udostępniania i ponownego wykorzystywania oraz — w zakresie swojego zastosowania — sprzyja wyborowi rozwiązań nieobjętych restrykcyjnymi warunkami licencyjnymi, jeżeli są one równoważne pod względem funkcjonalnym. Nie jest to ogólny obowiązek oceny oprogramowania na potrzeby zamówień publicznych. [EU2]"
+  },
+  {
+   "key": "matrix.countries.BE.req",
+   "severity": "improve",
+   "issue": "„Porównania wstępnego” is an awkward nominal construction in Polish.",
+   "suggested": "Ustawa z dnia 17 czerwca 2016 r.; zastosowanie mają ogólne przepisy dotyczące zamówień publicznych. Nie zidentyfikowano ogólnokrajowego obowiązku wstępnej analizy porównawczej dotyczącej oprogramowania. Przepisy federalne i regionalne wymagają dalszej analizy."
+  },
+  {
+   "key": "matrix.countries.BG.req",
+   "severity": "improve",
+   "issue": "„Specyfikacje objętych prac rozwojowych lub modernizacji” is grammatically awkward and insufficiently clear.",
+   "suggested": "Ustawa o administracji elektronicznej, art. 58a: specyfikacje techniczne dotyczące objętych zakresem ustawy prac rozwojowych lub modernizacyjnych muszą przewidywać wymagania dotyczące cech oprogramowania open source. Nie jest to ogólny obowiązek porównywania gotowych produktów."
+  },
+  {
+   "key": "matrix.countries.CZ.req",
+   "severity": "improve",
+   "issue": "„Główny Architekt eGovernmentu” is an awkward hybrid; a descriptive Polish designation is more appropriate.",
+   "suggested": "DIA / Główny Architekt Administracji Elektronicznej (OHA) ocenia wskazane publiczne systemy informacyjne i objęte zakresem regulacji projekty ICT; zakres obowiązku i progi zgłoszeniowe są zróżnicowane."
+  },
+  {
+   "key": "matrix.countries.FI.req",
+   "severity": "improve",
+   "issue": "„Sposoby realizacji” is too generic for implementation alternatives in the context of procurement.",
+   "suggested": "Ustawa 519/2026, § 65: badanie rynku lub ocena alternatywnych sposobów realizacji zamówienia w przypadku zamówień o wartości przekraczającej 10 mln EUR bez VAT. Ustawa o zarządzaniu informacją 906/2019 wymaga ponadto przeprowadzania odpowiednich ocen skutków zmian. Należy sprawdzić przepisy dotyczące wejścia w życie i przepisy przejściowe."
+  },
+  {
+   "key": "matrix.countries.FR.req",
+   "severity": "improve",
+   "issue": "„Kwalifikujące się pakiety narzędzi do współpracy” is an unnatural calque of qualifying collaboration suites.",
+   "suggested": "Loi 2016-1321, art. 16, zachęca do stosowania OSS i otwartych formatów. Décret 2019-1088 wymaga uzyskania opinii DINUM o zgodności w odniesieniu do objętych zakresem regulacji projektów cyfrowych państwa; Décret 2026-193 rozszerza ten obowiązek na określone pakiety oprogramowania do współpracy i rozwiązania SaaS korzystające z chmury prywatnej. Progi określają akty wykonawcze."
+  },
+  {
+   "key": "matrix.countries.DE.req",
+   "severity": "improve",
+   "issue": "„Federalna EGovG” is grammatically incorrect because the abbreviation refers to a neuter German statute.",
+   "suggested": "Federalna ustawa EGovG, § 16a: organy powinny stosować otwarte standardy i przyznawać pierwszeństwo oprogramowaniu OSS przy nabywaniu nowego oprogramowania. Nie jest to bezwzględny zakaz stosowania oprogramowania własnościowego; kraje związkowe (Länder) mogą mieć odrębne przepisy."
+  },
+  {
+   "key": "matrix.countries.HU.req",
+   "severity": "improve",
+   "issue": "„Scentralizowaną ocenę potrzeb w zakresie rządowych zamówień IT” is an unnatural construction.",
+   "suggested": "Rozporządzenie rządowe 301/2018 ustanawia mechanizm scentralizowanej oceny potrzeb związanych z zamówieniami IT administracji rządowej, prowadzonej za pośrednictwem DKÜ i powiązanych podmiotów."
+  },
+  {
+   "key": "matrix.countries.IT.req",
+   "severity": "improve",
+   "issue": "„Pierwszeństwo ponownego wykorzystania” is less precise than expressing the priority given to reuse.",
+   "suggested": "Art. 68–69 CAD i wytyczne AgID wymagają przeprowadzenia analizy porównawczej o charakterze techniczno-ekonomicznym, priorytetowego rozważenia ponownego wykorzystania oprogramowania oraz oceny rozwiązań OSS, a przed nabyciem licencji na oprogramowanie własnościowe — przedstawienia uzasadnienia."
+  },
+  {
+   "key": "matrix.countries.LT.req",
+   "severity": "error",
+   "issue": "„Zakup o wartości innej niż niska” is an inaccurate and unnatural rendering of „non-low-value purchase”; the distinction should be expressed using the statutory procurement category.",
+   "suggested": "Art. 27: obowiązek przeprowadzenia konsultacji dotyczy ogłoszonego zamówienia niebędącego zamówieniem o niskiej wartości, jeżeli w ostatnim porównywalnym ogłoszonym zamówieniu tej kategorii, przeprowadzonym w ciągu poprzednich 12 miesięcy, nie otrzymano żadnej odpowiedniej oferty albo otrzymano tylko jedną."
+  },
+  {
+   "key": "matrix.countries.MT.req",
+   "severity": "improve",
+   "issue": "„Oprogramowanie OSS sektora publicznego nadające się do ponownego wykorzystania” is cumbersome and obscures that the software already exists.",
+   "suggested": "Polityka OSS MITA GMICT P 0097 v3.0: aktywne rozważanie zastosowania OSS, uwzględnianie kosztów cyklu życia oraz istniejącego oprogramowania OSS sektora publicznego, które można ponownie wykorzystać, a także przedstawianie na żądanie uzasadnienia rezygnacji z ponownego wykorzystania."
+  },
+  {
+   "key": "matrix.countries.PL.req",
+   "severity": "improve",
+   "issue": "„O wartości równej lub przekraczającej progi unijne” should follow the established statutory formulation „o wartości równej lub przekraczającej progi unijne” within a clearer description of the analysis obligation.",
+   "suggested": "Ustawa – Prawo zamówień publicznych, art. 83: analiza potrzeb i wymagań przed wszczęciem postępowania o udzielenie zamówienia klasycznego o wartości równej lub przekraczającej progi unijne, obejmująca możliwość zaspokojenia potrzeb z wykorzystaniem zasobów własnych, rozwiązania alternatywne, rozeznanie rynku, szacunkowe koszty i ryzyka."
+  },
+  {
+   "key": "matrix.countries.SK.req",
+   "severity": "improve",
+   "issue": "„Efektywność kosztowa” is less idiomatic than „efektywność ekonomiczna” in this public-sector assessment context.",
+   "suggested": "Ustawa 95/2019, § 15: w przypadku objętych zakresem regulacji dużych projektów IT wymagane jest uzasadnienie wyboru rozwiązania w porównaniu z rozwiązaniami alternatywnymi, sposobu udzielenia zamówienia lub realizacji projektu oraz efektywności ekonomicznej, a także opublikowanie tego uzasadnienia."
+  },
+  {
+   "key": "matrix.countries.ES.req",
+   "severity": "improve",
+   "issue": "„Wytworzeniem” is less natural than „opracowaniem” for applications in this legal and administrative context.",
+   "suggested": "Ley 40/2015, art. 157, i RD 203/2021: przed nabyciem, opracowaniem lub utrzymaniem aplikacji należy sprawdzić rządowy katalog rozwiązań przeznaczonych do ponownego wykorzystania; odpowiednie rozwiązania należy ponownie wykorzystać w całości lub w części, chyba że względy efektywności uzasadniają odstąpienie od ponownego wykorzystania."
+  },
+  {
+   "key": "models.items[0].p",
+   "severity": "improve",
+   "issue": "„Oprogramowanie nadające się do ponownego wykorzystania pochodzące od innej administracji publicznej” is unnecessarily cumbersome.",
+   "suggested": "Art. 68–69 CAD i wytyczne AgID rozróżniają oprogramowanie tworzone na zamówienie, oprogramowanie udostępnione do ponownego wykorzystania przez inną administrację publiczną, wolne oprogramowanie i oprogramowanie open source, rozwiązania chmurowe, oprogramowanie własnościowe oraz kombinacje tych modeli. Ocena obejmuje koszty cyklu życia, otwarte standardy i interoperacyjność, bezpieczeństwo, ochronę danych i wymagane poziomy usług. Nabycie licencji na oprogramowanie własnościowe jest dopuszczalne, jeżeli uzasadniono brak możliwości wykorzystania odpowiednich publicznych rozwiązań dostępnych do ponownego wykorzystania lub rozwiązań OSS. [IT1] [IT2] [IT3] [IT4]"
+  },
+  {
+   "key": "models.items[0].flow[1]",
+   "severity": "improve",
+   "issue": "„Wyszukaj oprogramowanie do ponownego wykorzystania” sounds like a generic search instruction rather than a search of the named repository.",
+   "suggested": "Sprawdź katalog oprogramowania dostępnego do ponownego wykorzystania — Developers Italia"
+  },
+  {
+   "key": "models.items[0].flow[3]",
+   "severity": "improve",
+   "issue": "„Jeżeli są nieodpowiednie” has an unclear antecedent and sounds unnatural as an administrative instruction.",
+   "suggested": "Jeżeli rozwiązania te nie spełniają wymagań: udokumentuj przyczyny i porównaj inne dopuszczalne sposoby pozyskania oprogramowania"
+  },
+  {
+   "key": "models.items[0].flow[4]",
+   "severity": "improve",
+   "issue": "„Prowadź postępowanie” is an unnecessarily informal imperative in this public-administration context.",
+   "suggested": "Udokumentuj decyzję techniczno-ekonomiczną i przeprowadź postępowanie zgodnie z przepisami o zamówieniach publicznych"
+  },
+  {
+   "key": "models.items[1].p",
+   "severity": "improve",
+   "issue": "„Administracje” is an unnatural standalone designation for public administrations in Polish.",
+   "suggested": "Art. 157 Ley 40/2015 obejmuje nabywanie, opracowywanie i utrzymanie aplikacji w całym cyklu ich życia, niezależnie od tego, czy czynności te są wykonywane samodzielnie, czy przez wykonawców. Podmioty administracji publicznej muszą sprawdzić centralny katalog aplikacji dostępnych do ponownego wykorzystania. Odpowiednie rozwiązania należy ponownie wykorzystać w całości lub w części, jeżeli pozwalają na to względy interoperacyjności i bezpieczeństwa, chyba że względy efektywności uzasadniają odstąpienie od ponownego wykorzystania. RD 203/2021 wymaga, w stosownych przypadkach, odnotowania wniosków w odpowiedniej dokumentacji postępowania o udzielenie zamówienia. [ES1] [ES2]"
+  },
+  {
+   "key": "models.items[1].out",
+   "severity": "improve",
+   "issue": "„Każdego produktu komercyjnego lub OSS pochodzącego od podmiotów trzecich” is cumbersome and unnecessarily repeats the source of the products.",
+   "suggested": "wyniki wyszukiwania w katalogu i uzasadnienie rezygnacji z ponownego wykorzystania. Nie jest to ogólny wymóg porównywania wszystkich produktów komercyjnych ani rozwiązań OSS podmiotów trzecich. Niezależnie od tego art. 115 Ley 9/2017 dopuszcza konsultacje rynkowe i wymaga sporządzenia uzasadnionego sprawozdania w przypadku ich przeprowadzenia. [ES3]"
+  },
+  {
+   "key": "models.items[2].p",
+   "severity": "improve",
+   "issue": "„Alternatywna ścieżka konkurencyjna” is a calque and does not sound like established Polish procurement terminology.",
+   "suggested": "DL 107/2012, w tym art. 4–4-B, przewiduje uprzednią kontrolę w zakresie ICT w odniesieniu do podmiotów i wydatków objętych regulacją. W przypadku objętych regulacją zakupów licencji na oprogramowanie ocena obejmuje dostępność odpowiedniego oprogramowania OSS i porównanie całkowitych kosztów. System dopuszcza alternatywny tryb konkurencyjny oparty na całkowitym koszcie użytkowania, z zastrzeżeniem warunków określonych w ustawie. DL 33/2026, obowiązujący od 1 maja 2026 r., aktualizuje ramy regulacyjne i przekazuje odpowiednie zadania ARTE. Jeżeli wymagane jest uzyskanie pozytywnej, wiążącej opinii uprzedniej, jej brak może skutkować nieważnością czynności; w przypadku zamówień o niższej wartości lub zwolnionych z tego obowiązku mogą obowiązywać inne procedury. Należy sprawdzić szczegółowe progi i zakres zastosowania przepisów w odniesieniu do każdego zakupu. [PT1] [PT2]"
+  },
+  {
+   "key": "models.items[3].p",
+   "severity": "improve",
+   "issue": "„Pierwszeństwo nabywania” is less natural than „pierwszeństwo przy nabywaniu” in Polish.",
+   "suggested": "EGovG, § 16a, ustanawia kwalifikowane pierwszeństwo oprogramowania open source i otwartych standardów przy nabywaniu oprogramowania przez organy federalne. Użycie formy <em>sollen</em> („powinny”) wyraża silniejszą powinność niż zwykła sugestia, ale nie oznacza bezwzględnego zakazu stosowania oprogramowania własnościowego. Przepis nie przewiduje formularza oceny obejmującego sześć kategorii na wzór włoski. Przepisy krajów związkowych (Länder) wymagają odrębnej analizy. [DE1]"
+  },
+  {
+   "key": "models.items[4].p",
+   "severity": "error",
+   "issue": "The possessive pronoun „Jej” has an ambiguous antecedent and incorrectly suggests that the policy itself is the source rather than the governing policy document.",
+   "suggested": "Polityka MITA GMICT P 0097 v3.0 wymaga aktywnego rozważenia zastosowania efektywnych kosztowo rozwiązań OSS, uwzględnienia kosztów cyklu życia i kosztów przejścia, wcześniejszego sprawdzenia możliwości wykorzystania istniejącego rządowego oprogramowania OSS oraz przedstawienia, na żądanie, odpowiedniego uzasadnienia rezygnacji z ponownego wykorzystania. Podstawą tych wymogów jest rządowa polityka ICT, a nie podstawowe ustawodawstwo dotyczące zamówień publicznych. [MT1]"
+  },
+  {
+   "key": "models.small[1].p",
+   "severity": "improve",
+   "issue": "„Efektywność kosztowa” is an awkward calque in the context of value for money.",
+   "suggested": "Ustawa 95/2019, § 15, przewiduje porównanie wybranych sposobów realizacji z rozwiązaniami alternatywnymi oraz uzasadnienie efektywności ekonomicznej w przypadku objętych regulacją dużych projektów IT. Istotnym elementem jest obowiązek publicznego udostępnienia uzasadnienia. [SK1]"
+  },
+  {
+   "key": "models.small[3].p",
+   "severity": "improve",
+   "issue": "„Sposoby realizacji” should specify implementation of the procurement rather than leave the object implicit.",
+   "suggested": "Ustawa 519/2026 zmienia § 65: w przypadku zamówień o wartości przekraczającej 10 mln EUR należy przeprowadzić analizę rynku lub ocenić alternatywne sposoby realizacji zamówienia. Przepisy dotyczące zarządzania informacją odrębnie regulują ocenę skutków i ryzyk związanych z odpowiednimi zmianami. [FI1] [FI2]"
+  },
+  {
+   "key": "models.small[5].p",
+   "severity": "error",
+   "issue": "„Zakończenia postępowań” omits the specific legal consequence of discontinuing a procurement procedure.",
+   "suggested": "Litwa wymaga konsultacji rynkowych w określonych przypadkach ponawiania zamówienia, gdy nie uzyskano wystarczającej liczby odpowiednich ofert. Na Łotwie przeprowadzenie kwalifikujących się konsultacji uprzednich stanowi wyjątek od obowiązku unieważnienia niektórych postępowań, w których wpłynęła tylko jedna odpowiedź. Oba rozwiązania dotyczą konkurencji, a nie licencjonowania oprogramowania. [LT1] [LT2] [LV1] [LV2]"
+  },
+  {
+   "key": "method.intro",
+   "severity": "improve",
+   "issue": "„Model dokumentacji” narzuca węższe znaczenie than the English „evidence model”.",
+   "suggested": "Wspólny model gromadzenia i prezentowania materiału dowodowego może zostać dostosowany do wymogów prawnych poszczególnych państw. Poniższe moduły stanowią proponowaną metodykę, a nie wzór wymagany przez UE."
+  },
+  {
+   "key": "method.modules[1][1]",
+   "severity": "improve",
+   "issue": "„Zdolności” is too vague for organisational capacity in a public-sector context.",
+   "suggested": "Istniejące systemy, potencjał własny i usługi wspólne"
+  },
+  {
+   "key": "method.modules[4][1]",
+   "severity": "improve",
+   "issue": "„Struktura rynku” is correct, but the list would be more natural with a clearer reference to suppliers and SaaS offerings.",
+   "suggested": "Produkty własnościowe, usługi SaaS, dostawcy i struktura rynku"
+  },
+  {
+   "key": "method.modules[5][1]",
+   "severity": "improve",
+   "issue": "„Wytworzenie własne” is less idiomatic than „opracowanie własnymi siłami” in this context.",
+   "suggested": "Opracowanie własnymi siłami, outsourcing, licencjonowanie i ponowne wykorzystanie"
+  },
+  {
+   "key": "method.modules[8][1]",
+   "severity": "improve",
+   "issue": "„Weryfikacja koncepcji” is an imprecise translation of the established technical term proof of concept.",
+   "suggested": "Demonstracje, testy potwierdzające wykonalność koncepcji (proof of concept) i kontrolowane testy"
+  },
+  {
+   "key": "method.modules[8][2]",
+   "severity": "improve",
+   "issue": "„Gdzie indziej” is too informal and imprecise for a legal-methodological statement.",
+   "suggested": "Portugalia; w innych państwach fakultatywnie, o ile jest to prawnie dopuszczalne"
+  },
+  {
+   "key": "method.weights_note",
+   "severity": "error",
+   "issue": "„Nie mogą być zastępowane łączną punktacją” does not accurately express that mandatory compliance requirements cannot be overridden by aggregate scores.",
+   "suggested": "Przykładowe wagi nie stanowią wymogów prawnych ani kryteriów oceny ofert. Wymogi obowiązkowe muszą być traktowane jako warunki zgodności, których spełnienie jest konieczne i których nie można uchylić na podstawie łącznej punktacji."
+  },
+  {
+   "key": "method.weights[5][0]",
+   "severity": "improve",
+   "issue": "„Trwałość” does not fully convey sustainability in the context of software maintenance and long-term viability.",
+   "suggested": "Utrzymanie i długoterminowa stabilność"
+  },
+  {
+   "key": "platform.rows[1][1]",
+   "severity": "improve",
+   "issue": "„Rozpoznanie rynku” is less established than „rozeznanie rynku” in Polish procurement terminology.",
+   "suggested": "Wspiera analizę potrzeb i rozeznanie rynku"
+  },
+  {
+   "key": "platform.rows[3][1]",
+   "severity": "improve",
+   "issue": "„Rejestruje dokumentację” is semantically awkward because evidence is recorded, not documentation itself.",
+   "suggested": "Rejestruje dowody dotyczące aspektów technicznych, ekonomicznych i prawnych"
+  },
+  {
+   "key": "platform.prio",
+   "severity": "improve",
+   "issue": "„Uzasadniają funkcje” incorrectly suggests that the countries justify the features rather than provide use cases for them.",
+   "suggested": "W pierwszej kolejności należy skupić się na Włoszech, Hiszpanii i Portugalii, gdzie bezpośrednie zastosowanie rozwiązań dotyczących oprogramowania jest szczególnie wyraźne. Niemcy i Malta rozszerzają zakres zastosowań o pierwszeństwo OSS lub rozwiązania wynikające z polityki publicznej. Polska i Słowacja poszerzają zastosowanie platformy o merytoryczną analizę rozwiązań alternatywnych. Chorwacja, Finlandia, Litwa i Łotwa wskazują na przydatność funkcji związanych z analizą rynku i ochroną konkurencji. Państwa stosujące scentralizowane mechanizmy zarządzania — Francja, Irlandia, Czechy, Grecja, Węgry, Dania, Rumunia i Estonia — stwarzają możliwości wykorzystania platformy do dokumentowania uzasadnień biznesowych i ocen architektonicznych."
+  },
+  {
+   "key": "research.intro",
+   "severity": "improve",
+   "issue": "„Żywy program badawczy” is a literal calque that sounds unnatural in formal Polish.",
+   "suggested": "Open Source First nie jest statycznym raportem, lecz stale rozwijanym programem badawczym: agenci badawczy AI, nadzorowani i weryfikowani przez badaczy, okresowo ponownie sprawdzają wszystkie źródła, wyszukują nowe przepisy i orzecznictwo oraz pogłębiają analizy dotyczące poszczególnych państw. Każda zmiana jest odnotowywana w historii wersji publicznego repozytorium Git, dzięki czemu każde stwierdzenie można powiązać ze źródłem i datą jego weryfikacji."
+  },
+  {
+   "key": "research.cycle[0]",
+   "severity": "improve",
+   "issue": "„Monitorowanie dzienników urzędowych” is less idiomatic than the established expression „monitorowanie publikacji w dziennikach urzędowych”.",
+   "suggested": "Monitorowanie publikacji w dziennikach urzędowych, EUR-Lex i krajowych bazach aktów prawnych w celu wykrywania zmian"
+  },
+  {
+   "key": "research.cycle[4]",
+   "severity": "improve",
+   "issue": "„Wersjonowany stan badań” is an unnatural calque of versioned snapshot.",
+   "suggested": "Opublikowanie nowej, opatrzonej numerem wersji migawki stanu badań i zaktualizowanie wszystkich tłumaczeń"
+  },
+  {
+   "key": "research.next[4]",
+   "severity": "improve",
+   "issue": "„Sądy obrachunkowe / najwyższe organy kontroli” conflates two distinct institutional categories.",
+   "suggested": "Orzecznictwo i ustalenia organów kontroli państwowej dotyczące nieprzestrzegania przepisów"
+  },
+  {
+   "key": "research.contribute",
+   "severity": "improve",
+   "issue": "„Poprzez utworzenie zgłoszenia” is unnecessarily cumbersome and the English specifically invites contributions by opening an issue or pull request.",
+   "suggested": "Zachęcamy urzędników, prawników i badaczy do zgłaszania poprawek, nowych źródeł lub propozycji ulepszeń tłumaczeń poprzez otwieranie zgłoszeń (issues) lub przesyłanie pull requestów w serwisie GitHub. Prosimy o wskazanie źródłowego aktu prawnego i daty jego wydania."
+  },
+  {
+   "key": "refs.verification",
+   "severity": "improve",
+   "issue": "„Ustalenia negatywne” is an unnatural calque of negative findings in research terminology.",
+   "suggested": "Uwaga dotycząca weryfikacji: zakres weryfikacji jest zróżnicowany. Kluczowe przepisy prawne znajdują potwierdzenie w aktach prawnych lub wytycznych rządowych; niektóre ustalenia dotyczące polityki krajowej oraz wnioski o braku określonych rozwiązań opierają się na wtórnych badaniach instytucjonalnych lub pozostają przedmiotem dalszych badań. Nie twierdzi się, że zweryfikowano wszystkie krajowe akty wykonawcze ani wszystkie przepisy prawa regionalnego."
+  }
+ ],
+ "gemini": [
+  {
+   "key": "matrix.countries.BE.req",
+   "severity": "error",
+   "issue": "Omitted 'publicznych' in 'zamówieniach publicznych' when translating 'procurement rules'.",
+   "suggested": "Ustawa z dnia 17 czerwca 2016 r.; zastosowanie mają zwykłe przepisy o zamówieniach publicznych. Nie zidentyfikowano ogólnokrajowego, specyficznego dla oprogramowania porównania wstępnego. Przepisy federalne i regionalne wymagają dalszej analizy."
+  },
+  {
+   "key": "matrix.countries.LT.req",
+   "severity": "error",
+   "issue": "'O wartości innej niż niska' is a literal calque of 'non-low-value' rather than natural Polish legal phrasing.",
+   "suggested": "Art. 27: obowiązkowe konsultacje przy ogłaszanym zakupie o wartości wyższej niż niska, jeżeli w ostatnim porównywalnym ogłaszanym zakupie o wartości wyższej niż niska w ciągu poprzednich 12 miesięcy nie złożono żadnej lub złożono tylko jedną odpowiednią ofertę."
+  },
+  {
+   "key": "matrix.countries.NL.evidence",
+   "severity": "error",
+   "issue": "Missing 'zasady' and quotation marks before the untranslated Dutch principle name.",
+   "suggested": "Uzasadnienie zasady „Pas toe of leg uit”"
+  },
+  {
+   "key": "cta.p",
+   "severity": "improve",
+   "issue": "Genitive 'pull requestów' and 'zgłoszeń (issues)' read more naturally in Polish than uninflected 'pull requesty lub issues'.",
+   "suggested": "Open Source First powstaje otwarcie. Urzędnicy, prawnicy, badacze, programiści, tłumacze i agenci AI: pomóż nam zweryfikować przepisy w Twoim kraju, dodać źródła, sprawdzić wersję w Twoim języku lub zaproponować nową jurysdykcję. Proponuj zmiany przez pull requesty lub zgłoszenia (issues) na GitHubie."
+  },
+  {
+   "key": "site.project",
+   "severity": "improve",
+   "issue": "'Agentowy' is a direct calque of 'agentic' that sounds unnatural in Polish policy prose.",
+   "suggested": "Bieżący, oparty na agentach AI projekt porównawczych badań nad polityką publiczną prowadzony przez Hermes Center"
+  },
+  {
+   "key": "matrix.cat.A",
+   "severity": "improve",
+   "issue": "Using 'lub' instead of a bare slash reads more smoothly in a category label.",
+   "suggested": "Ocena lub ponowne wykorzystanie specyficzne dla oprogramowania"
+  },
+  {
+   "key": "matrix.countries.HR.req",
+   "severity": "improve",
+   "issue": "'Zmieniony przez NN 48/2026' calques English 'amended by'; 'zmieniony NN 48/2026' is more natural in Polish legal style.",
+   "suggested": "Art. 198, zmieniony NN 48/2026: wstępna analiza rynku; objęte postępowania o dużej wartości na dostawy i usługi wymagają konsultacji projektów dokumentów, co do zasady przez co najmniej siedem dni. Należy sprawdzić wyjątki i rozporządzenie wykonawcze."
+  },
+  {
+   "key": "matrix.countries.CZ.req",
+   "severity": "improve",
+   "issue": "'e-Governmentu' with a hyphen and 'ds.' is more natural in Polish public-administration terminology.",
+   "suggested": "DIA / Główny Architekt ds. e-Governmentu (OHA) ocenia wyznaczone publiczne systemy informacyjne i objęte projekty ICT; zakres i progi zgłoszenia są zróżnicowane."
+  },
+  {
+   "key": "matrix.countries.IE.req",
+   "severity": "improve",
+   "issue": "'W sektorze publicznym' fits 'public-service digital and ICT initiatives' better than 'w służbie publicznej' in Polish.",
+   "suggested": "Okólnik 14/2021 ustanawia nadzór DGOU nad odpowiednimi inicjatywami cyfrowymi i ICT w sektorze publicznym, w tym ocenę i przegląd w zakresie zarządzania."
+  },
+  {
+   "key": "matrix.countries.PT.req",
+   "severity": "improve",
+   "issue": "'Zmieniony przez DL 33/2026' is a calque of 'amended by'; 'zmieniony DL 33/2026' is cleaner in Polish legal phrasing.",
+   "suggested": "DL 107/2012, art. 4–4-B, zmieniony DL 33/2026: ocena OSS i całkowitego kosztu przy objętym licencjonowaniu oprogramowania oraz uprzednie opinie w sprawie ICT. DL 177/2026 odrębnie dopuszcza kontrolowane testy oprogramowania."
+  }
+ ]
+}

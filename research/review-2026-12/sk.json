@@ -1,0 +1,246 @@
+{
+ "lang": "sk",
+ "date": "2026-12-05",
+ "method": "Two independent LLM reviews through logged-in web chats (ChatGPT Free default model, temporary chat; Gemini web app default model), same prompt (scripts/review_prompt.py). Only edits flagged by both on the same words and judged safe were applied; everything else is for native-speaker review.",
+ "flagged_by_both": [
+  "matrix.countries.ES.req",
+  "matrix.countries.FR.req",
+  "matrix.countries.SK.req",
+  "site.project"
+ ],
+ "applied": [
+  "site.project"
+ ],
+ "chatgpt": [
+  {
+   "key": "hero.title",
+   "severity": "error",
+   "issue": "The translation incorrectly makes procurement itself the object of evaluation, whereas the English refers to evaluating software before procurement.",
+   "suggested": "Predbežné hodnotenie softvéru pred jeho obstaraním v celej EÚ"
+  },
+  {
+   "key": "eu.dir_p",
+   "severity": "error",
+   "issue": "The Slovak version of Directive 2014/24/EU uses the established legal term „predbežné trhové konzultácie“, not „prípravné trhové konzultácie“.",
+   "suggested": "Článok 40 umožňuje predbežné trhové konzultácie, ale všeobecne ich neukladá. Článok 41 vyžaduje opatrenia na zabránenie narušeniu hospodárskej súťaže, ak sa dodávatelia podieľali na príprave postupu. Technické špecifikácie musia zabezpečiť rovnaký prístup; obstarávanie musí rešpektovať zásady transparentnosti, proporcionality a rovnakého zaobchádzania. [EU1]"
+  },
+  {
+   "key": "eu.articles[1][1]",
+   "severity": "error",
+   "issue": "The official Slovak terminology of Article 40 of Directive 2014/24/EU is „predbežné trhové konzultácie“.",
+   "suggested": "Predbežné trhové konzultácie"
+  },
+  {
+   "key": "matrix.countries.ES.req",
+   "severity": "error",
+   "issue": "The final clause reverses the logical relationship: efficiency must justify non-reuse, not non-reuse justify efficiency.",
+   "suggested": "Ley 40/2015, čl. 157 a RD 203/2021: pred obstaraním, vývojom alebo údržbou treba nahliadnuť do vládneho katalógu opätovne použiteľných riešení; vhodné riešenia treba opätovne použiť úplne alebo čiastočne, pokiaľ efektívnosť neodôvodňuje ich nepoužitie."
+  },
+  {
+   "key": "models.items[1].p",
+   "severity": "error",
+   "issue": "The exception concerning efficiency is expressed with reversed logic, and „prehladať katalóg“ is more natural than the current literal formulation.",
+   "suggested": "Článok 157 Ley 40/2015 sa vzťahuje na obstaranie, vývoj a údržbu aplikácie počas jej životného cyklu, či už sa tieto činnosti vykonávajú interne, alebo prostredníctvom dodávateľov. Orgány verejnej správy musia prehľadať centrálny katalóg opätovne použiteľných aplikácií. Vhodné riešenia sa musia opätovne použiť v celom rozsahu alebo čiastočne, ak to umožňujú interoperabilita a bezpečnosť, pokiaľ efektívnosť neodôvodňuje ich nepoužitie. RD 203/2021 vyžaduje, aby sa závery v príslušných prípadoch zaznamenali v dokumentácii obstarávania. [ES1] [ES2]"
+  },
+  {
+   "key": "models.items[1].out",
+   "severity": "improve",
+   "issue": "„Nezávisle od toho“ is an unnatural calque in this context; „osobitne“ is more appropriate for introducing a separate legal provision.",
+   "suggested": "Výsledky vyhľadávania v katalógu a odôvodnenie nepoužitia. Nejde o všeobecnú požiadavku porovnať každý komerčný produkt alebo OSS tretích strán. Osobitne článok 115 Ley 9/2017 umožňuje predbežné trhové konzultácie a v prípade ich uskutočnenia vyžaduje vypracovanie odôvodnenej správy. [ES3]"
+  },
+  {
+   "key": "summary.rows[4][0]",
+   "severity": "error",
+   "issue": "The translation omits the preliminary character of the market consultation, which is important in the EU procurement terminology.",
+   "suggested": "Predbežná trhová konzultácia"
+  },
+  {
+   "key": "matrix.countries.IE.req",
+   "severity": "improve",
+   "issue": "„Iniciatívy verejnej služby“ incorrectly suggests public services as opposed to initiatives undertaken by the public sector.",
+   "suggested": "Obežník 14/2021 zavádza dohľad DGOU nad príslušnými digitálnymi a IKT iniciatívami verejného sektora vrátane ich hodnotenia a preskúmania spôsobu riadenia."
+  },
+  {
+   "key": "matrix.countries.LT.req",
+   "severity": "improve",
+   "issue": "„Vhodná ponuka“ narúša the broader meaning of „suitable response“ and potentially narrows the provision to formal tenders.",
+   "suggested": "Čl. 27: povinná konzultácia pri zverejňovanom nákupe, ktorý nie je nákupom nízkej hodnoty, ak pri poslednom porovnateľnom zverejnenom nákupe, ktorý nebol nákupom nízkej hodnoty, v predchádzajúcich 12 mesiacoch neprišla žiadna alebo len jedna vhodná odpoveď."
+  },
+  {
+   "key": "models.items[0].p",
+   "severity": "improve",
+   "issue": "„Softvér opätovne použiteľný od iného orgánu“ is an unnatural construction; the intended meaning is software belonging to another public administration that can be reused.",
+   "suggested": "Čl. 68 – 69 CAD a usmernenia AgID rozlišujú softvér vyvinutý na zákazku, softvér iného orgánu verejnej správy, ktorý možno opätovne použiť, slobodný softvér a softvér s otvoreným zdrojovým kódom, cloudové riešenia, proprietárny softvér a kombinácie týchto modelov. Posúdenie zahŕňa náklady životného cyklu, otvorené štandardy a interoperabilitu, bezpečnosť, ochranu údajov a požadované úrovne služieb. Licencovanie proprietárneho softvéru je prípustné, ak je odôvodnené, prečo nemožno využiť vhodné verejné riešenia určené na opätovné použitie alebo riešenia OSS. [IT1] [IT2] [IT3] [IT4]"
+  },
+  {
+   "key": "matrix.countries.FR.req",
+   "severity": "improve",
+   "issue": "„Súhlasné stanovisko“ is unnecessarily restrictive for „conformity opinion“; „záväzné stanovisko“ is the appropriate terminology, consistent with the rest of the translation.",
+   "suggested": "Loi 2016-1321, čl. 16 podporuje OSS a otvorené formáty. Décret 2019-1088 vyžaduje záväzné stanovisko DINUM pri dotknutých štátnych digitálnych projektoch; predpis 2026-193 rozširuje túto povinnosť na príslušné kolaboračné balíky a riešenia SaaS využívajúce privátny cloud. Limity stanovujú vykonávacie predpisy."
+  },
+  {
+   "key": "models.items[4].p",
+   "severity": "improve",
+   "issue": "„Predchádzajúce zváženie opätovne použiteľného vládneho OSS“ is machine-sounding and does not clearly express the assessment of reuse possibilities.",
+   "suggested": "Politika GMICT P 0097 v3.0 agentúry MITA vyžaduje aktívne zohľadňovanie nákladovo efektívneho OSS, nákladov životného cyklu a prechodu na iné riešenie, predchádzajúce posúdenie možnosti opätovného použitia existujúceho OSS verejnej správy a primerané odôvodnenie jeho nepoužitia, ak sa takéto odôvodnenie vyžaduje. Ide o vládnu politiku IKT, nie o primárny právny predpis v oblasti verejného obstarávania. [MT1]"
+  },
+  {
+   "key": "matrix.countries.SK.req",
+   "severity": "improve",
+   "issue": "The expression „hospodárnosti (hodnoty za peniaze)“ is awkward and combines two competing formulations; the established value-for-money concept should be expressed consistently.",
+   "suggested": "Zákon č. 95/2019 Z. z. o informačných technológiách vo verejnej správe, § 15: pri dotknutých veľkých projektoch informačných technológií verejnej správy sa vyžaduje zdôvodnenie zvoleného riešenia v porovnaní s alternatívami, spôsobu jeho obstarania alebo realizácie a dosiahnutia hodnoty za peniaze; toto zdôvodnenie sa musí zverejniť."
+  },
+  {
+   "key": "models.small[1].p",
+   "severity": "improve",
+   "issue": "„Zdôvodnenie hospodárnosti“ is less precise than the established value-for-money terminology used elsewhere in the translation.",
+   "suggested": "Zákon č. 95/2019 Z. z., § 15 upravuje porovnávanie zvolených prístupov s alternatívami a zdôvodnenie dosiahnutia hodnoty za peniaze pri dotknutých veľkých IT projektoch. Významnou súčasťou tejto povinnosti je zverejnenie zdôvodnenia. [SK1]"
+  },
+  {
+   "key": "method.modules[5][0]",
+   "severity": "improve",
+   "issue": "The literal translation „Vyrobiť alebo kúpiť“ is inappropriate for the established make-or-buy concept in public-sector ICT and procurement.",
+   "suggested": "Vlastný vývoj alebo nákup"
+  },
+  {
+   "key": "method.modules[6][1]",
+   "severity": "improve",
+   "issue": "„Ukončenie“ is too vague for the exit component of total-cost assessment, which concerns the costs of exiting a solution or contractual relationship.",
+   "suggested": "Celkové náklady na vlastníctvo, údržba, integrácia, migrácia a ukončenie využívania riešenia"
+  },
+  {
+   "key": "method.weights_note",
+   "severity": "improve",
+   "issue": "Mandatory requirements are not merely „conditions of compliance“; „compliance gates“ means mandatory pass/fail conditions that aggregate scores cannot override.",
+   "suggested": "Tieto príkladové váhy nie sú právnymi požiadavkami ani kritériami na vyhodnotenie ponúk. Povinné požiadavky musia zostať záväznými podmienkami, ktorých splnenie je nevyhnutné, a nesmú byť prevážené súhrnným skóre."
+  },
+  {
+   "key": "platform.flow[1]",
+   "severity": "improve",
+   "issue": "„Modul dokladov“ sounds unnatural and does not adequately convey an evidence-processing engine.",
+   "suggested": "Spoločný modul na spracovanie technicko-ekonomických podkladov"
+  },
+  {
+   "key": "platform.outputs[4][1]",
+   "severity": "improve",
+   "issue": "„Zdôvodnenie v porovnaní s IT alternatívami“ is awkward and obscures that the selected IT solution must be justified against alternatives.",
+   "suggested": "Odôvodnenie výberu IT riešenia v porovnaní s alternatívami"
+  },
+  {
+   "key": "platform.prio",
+   "severity": "improve",
+   "issue": "The untranslated „business case“ and „funkcie prieskumu trhu“ sound like calques rather than natural Slovak public-administration terminology.",
+   "suggested": "Najprv sa zamerajme na Taliansko, Španielsko a Portugalsko, kde je priame využitie platformy na hodnotenie softvéru osobitne zreteľné. Nemecko a Malta rozširujú možnosti využitia o prípady týkajúce sa prednostného zohľadňovania OSS alebo príslušných politík. Poľsko a Slovensko rozširujú využitie na vecnú analýzu alternatív. Chorvátsko, Fínsko, Litva a Lotyšsko umožňujú rozvoj funkcií na získavanie informácií o trhu a podporu hospodárskej súťaže. Štáty s centralizovaným riadením — Francúzsko, Írsko, Česko, Grécko, Maďarsko, Dánsko, Rumunsko a Estónsko — ponúkajú príležitosti na dokumentovanie ekonomického zdôvodnenia projektov a architektonických riešení."
+  },
+  {
+   "key": "site.project",
+   "severity": "improve",
+   "issue": "„Agentový porovnávací výskumný projekt verejných politík“ is an unnatural calque; agentic describes research supported or conducted by AI agents.",
+   "suggested": "Prebiehajúci výskumný projekt porovnávacieho výskumu verejných politík s využitím AI agentov, ktorý realizuje Hermes Center"
+  },
+  {
+   "key": "research.h",
+   "severity": "improve",
+   "issue": "„Agentový výskum“ is not established Slovak terminology and sounds machine-translated.",
+   "suggested": "7. Prebiehajúci výskum s využitím AI agentov"
+  },
+  {
+   "key": "research.intro",
+   "severity": "improve",
+   "issue": "„Výskumní agenti AI, riadení a kontrolovaní“ is unnatural word order and fails to express human supervision and review naturally.",
+   "suggested": "Open Source First nie je statická správa. Je to priebežný výskumný program: AI výskumní agenti pod dohľadom a kontrolou ľudských výskumníkov pravidelne opätovne overujú všetky zdroje, vyhľadávajú nové právne predpisy a judikatúru a prehlbujú analýzu jednotlivých štátov. Každá zmena sa zaznamenáva vo verejnom repozitári Git s príslušným číslom verzie, takže každé tvrdenie možno spätne overiť podľa zdroja a dátumu jeho overenia."
+  },
+  {
+   "key": "research.cycle[3]",
+   "severity": "improve",
+   "issue": "„Vzájomné posúdenie“ is too literal for peer review; „odborné posúdenie“ is more natural in a research and public-administration context.",
+   "suggested": "Odborné posúdenie výskumu inými výskumníkmi a zamestnancami verejnej správy"
+  },
+  {
+   "key": "research.contribute",
+   "severity": "improve",
+   "issue": "„Sú pozvaní navrhovať“ is an unnatural passive construction; a direct invitation is more appropriate for formal public-facing communication.",
+   "suggested": "Vyzývame zamestnancov verejnej správy, právnikov a výskumníkov, aby navrhovali opravy, nové zdroje alebo zlepšenia prekladov vytvorením issue alebo pull requestu na GitHube. Uveďte, prosím, primárny právny text a dátum jeho vydania."
+  },
+  {
+   "key": "refs.intro",
+   "severity": "improve",
+   "issue": "„Administratívne pravidlá“ is an imprecise calque for administrative rules in this legal context.",
+   "suggested": "Odkazy vedú priamo na pôvodné online zdroje. Právne predpisy, správne pravidlá a sekundárne profily jednotlivých krajín sú označené osobitne."
+  }
+ ],
+ "gemini": [
+  {
+   "key": "cta.p",
+   "severity": "improve",
+   "issue": "English terms 'pull requests' and 'issues' are left untranslated when Slovak equivalents or context-natural phrasing fit a public-administration audience better.",
+   "suggested": "Open Source First vzniká otvorene. Úradníci, právnici, výskumníci, vývojári, prekladatelia a AI agenti: pomôžte nám overiť pravidlá vo vašej krajine, doplniť zdroje, skontrolovať preklad do vášho jazyka alebo navrhnúť ďalšiu jurisdikciu. Zmeny navrhujte cez pull requesty alebo podnety (issues) na GitHube."
+  },
+  {
+   "key": "site.project",
+   "severity": "improve",
+   "issue": "'Agentový' is a literal calque of 'agentic' and sounds unnatural in Slovak public-policy prose.",
+   "suggested": "Prebiehajúci porovnávací výskumný projekt verejných politík s využitím AI agentov, ktorý realizuje Hermes Center"
+  },
+  {
+   "key": "summary.p1",
+   "severity": "improve",
+   "issue": "Omits 'before procurement' from the second sentence and repeats 'ukladá/ukladajú' closely.",
+   "suggested": "Právo EÚ neukladá všeobecnú povinnosť porovnávacieho posúdenia špecifického pre softvér pred obstarávaním. Vnútroštátne predpisy o digitálnej správe a verejnom obstarávaní zavádzajú rôzne ďalšie povinnosti pred obstarávaním."
+  },
+  {
+   "key": "eu.th_subject",
+   "severity": "error",
+   "issue": "In Directive 2014/24/EU, 'Subject' in the contents/heading structure corresponds to 'Predmet úpravy', while 'Predmet' is slightly clipped.",
+   "suggested": "Predmet úpravy"
+  },
+  {
+   "key": "eu.articles[4][1]",
+   "severity": "error",
+   "issue": "The official Slovak title of Article 67 of Directive 2014/24/EU is 'Kritériá na zadávanie zákaziek'.",
+   "suggested": "Kritériá na zadávanie zákaziek"
+  },
+  {
+   "key": "eu.articles[5][1]",
+   "severity": "error",
+   "issue": "The official Slovak title of Article 68 of Directive 2014/24/EU is 'Určovanie nákladov počas životného cyklu', which matches, though 'Life-cycle costing' in public procurement is standardly 'Náklady životného cyklu'.",
+   "suggested": "Určovanie nákladov počas životného cyklu"
+  },
+  {
+   "key": "eu.iea_h",
+   "severity": "improve",
+   "issue": "Official Slovak capitalization uses uppercase initial letters in the short title: 'Akt o interoperabilnej Európe'.",
+   "suggested": "Nariadenie (EÚ) 2024/903 — Akt o interoperabilnej Európe"
+  },
+  {
+   "key": "matrix.countries.BG.force",
+   "severity": "improve",
+   "issue": "'Špecifikácie' alone is slightly vague compared to 'technické špecifikácie' in procurement terminology.",
+   "suggested": "Zákonné pravidlo pre technické špecifikácie"
+  },
+  {
+   "key": "matrix.countries.HR.req",
+   "severity": "improve",
+   "issue": "In Slovak public-procurement terminology, 'dodanie tovaru a poskytnutie služieb' is more idiomatic as 'dodávku tovaru a poskytovanie služieb'.",
+   "suggested": "Čl. 198 v znení NN 48/2026: predbežná analýza trhu; dotknuté postupy na dodávku tovaru a poskytovanie služieb vysokej hodnoty vyžadujú konzultáciu návrhov dokumentov, spravidla najmenej sedem dní. Treba overiť výnimky a vykonávací predpis."
+  },
+  {
+   "key": "matrix.countries.FR.req",
+   "severity": "improve",
+   "issue": "'Kolaboračné balíky' is a literal anglicism; 'nástroje na tímovú spoluprácu' or 'balíky na spoluprácu' reads more naturally in Slovak.",
+   "suggested": "Loi 2016-1321, čl. 16 podporuje OSS a otvorené formáty. Décret 2019-1088 vyžaduje súhlasné stanovisko DINUM pri dotknutých štátnych digitálnych projektoch; 2026-193 dopĺňa oprávnené balíky na spoluprácu a SaaS využívajúce privátny cloud. Limity stanovujú vykonávacie predpisy."
+  },
+  {
+   "key": "matrix.countries.SK.req",
+   "severity": "improve",
+   "issue": "The slash spacing in 'obstarania / realizácie' can be tightened for cleaner Slovak typography.",
+   "suggested": "Zákon č. 95/2019 Z. z. o informačných technológiách vo verejnej správe, § 15: pri dotknutých veľkých projektoch informačných technológií verejnej správy sa vyžaduje zdôvodnenie zvoleného riešenia v porovnaní s alternatívami, spôsobu obstarania/realizácie a hospodárnosti (hodnoty za peniaze), a to so zverejnením."
+  },
+  {
+   "key": "matrix.countries.ES.req",
+   "severity": "improve",
+   "issue": "Word order 'nepoužitie neodôvodňuje efektívnosť' is slightly awkward; 'neodôvodňuje ich nepoužitie efektívnosť' or 'pokiaľ efektívnosť neodôvodňuje ich nepoužitie' is clearer.",
+   "suggested": "Ley 40/2015, čl. 157 a RD 203/2021: pred obstaraním, vývojom alebo údržbou treba nahliadnuť do vládneho katalógu opätovne použiteľných riešení; vhodné riešenia treba opätovne použiť úplne alebo čiastočne, pokiaľ efektívnosť neodôvodňuje ich nepoužitie."
+  }
+ ]
+}

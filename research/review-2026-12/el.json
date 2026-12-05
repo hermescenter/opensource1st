@@ -1,0 +1,249 @@
+{
+ "lang": "el",
+ "date": "2026-12-05",
+ "method": "Two independent LLM reviews through logged-in web chats (ChatGPT Free default model, temporary chat; Gemini web app default model), same prompt (scripts/review_prompt.py). Only edits flagged by both on the same words and judged safe were applied; everything else is for native-speaker review.",
+ "flagged_by_both": [
+  "eu.articles[5][1]",
+  "hero.lead",
+  "matrix.countries.GR.req"
+ ],
+ "applied": [],
+ "chatgpt": [
+  {
+   "key": "cta.p",
+   "severity": "improve",
+   "issue": "«Δημιουργείται ανοιχτά» is an unnatural calque of “built in the open”; the intended meaning is that the project is developed transparently and openly.",
+   "suggested": "Το Open Source First αναπτύσσεται με ανοικτές διαδικασίες. Δημόσιοι υπάλληλοι, νομικοί, ερευνητές, προγραμματιστές, μεταφραστές και πράκτορες τεχνητής νοημοσύνης: βοηθήστε μας να επαληθεύσουμε τους κανόνες της χώρας σας, να προσθέσουμε πηγές, να ελέγξουμε τη μετάφραση στη γλώσσα σας ή να προτείνουμε νέα έννομη τάξη. Προτείνετε αλλαγές μέσω pull requests ή issues στο GitHub."
+  },
+  {
+   "key": "hero.title",
+   "severity": "error",
+   "issue": "«Αξιολόγηση προμηθειών λογισμικού» changes the meaning from evaluating software before procurement to evaluating software purchases.",
+   "suggested": "Προκαταρκτική αξιολόγηση λογισμικού πριν από τη σύναψη δημοσίων συμβάσεων στην ΕΕ"
+  },
+  {
+   "key": "site.tagline",
+   "severity": "improve",
+   "issue": "«Πριν από την προμήθεια» is understandable but less precise in the context of EU public procurement, where the relevant concept is the procedure for concluding a public contract.",
+   "suggested": "Αξιολόγηση λογισμικού πριν από τη σύναψη δημοσίων συμβάσεων στην Ευρώπη"
+  },
+  {
+   "key": "hero.lead",
+   "severity": "improve",
+   "issue": "«Πριν από τη δημόσια σύμβαση» is an imprecise rendering of “before public procurement”; the reference is to the pre-procurement stage.",
+   "suggested": "Ένας διακρατικός οδηγός για την επαναχρησιμοποίηση λογισμικού, τη συγκριτική αξιολόγηση, τη διαβούλευση με την αγορά και την έγκριση ψηφιακών επενδύσεων πριν από τη σύναψη δημόσιας σύμβασης — γραμμένος ώστε κάθε δημόσιος υπάλληλος σε κάθε κράτος μέλος να κατανοεί τι απαιτούν οι κανόνες στη χώρα του και πώς ενεργούν άλλες χώρες."
+  },
+  {
+   "key": "eu.dir_p",
+   "severity": "error",
+   "issue": "The wording for preliminary market consultation should follow the established Greek terminology of Directive 2014/24/EU, «Προκαταρκτικές διαβουλεύσεις της αγοράς».",
+   "suggested": "Το άρθρο 40 επιτρέπει τις προκαταρκτικές διαβουλεύσεις της αγοράς, χωρίς όμως να τις επιβάλλει γενικά. Το άρθρο 41 απαιτεί μέτρα για την αποτροπή στρέβλωσης του ανταγωνισμού εάν οικονομικοί φορείς συνέβαλαν στην προετοιμασία της διαδικασίας. Οι τεχνικές προδιαγραφές πρέπει να εξασφαλίζουν ίση πρόσβαση· οι δημόσιες συμβάσεις πρέπει να σέβονται τις αρχές της διαφάνειας, της αναλογικότητας και της ίσης μεταχείρισης. [EU1]"
+  },
+  {
+   "key": "eu.articles[1][1]",
+   "severity": "error",
+   "issue": "The translation should use the established terminology of the Greek version of Directive 2014/24/EU.",
+   "suggested": "Προκαταρκτικές διαβουλεύσεις της αγοράς"
+  },
+  {
+   "key": "eu.articles[5][1]",
+   "severity": "error",
+   "issue": "«Κοστολόγηση κύκλου ζωής» does not reproduce the terminology used in the Greek version of Article 68 of Directive 2014/24/EU.",
+   "suggested": "Υπολογισμός του κόστους κύκλου ζωής"
+  },
+  {
+   "key": "summary.rows[2][1]",
+   "severity": "error",
+   "issue": "«Κόστος κτήσης» does not accurately express the broader concept of total cost associated with proprietary software licensing.",
+   "suggested": "Καταλληλότητα και κόστος του OSS πριν από την αδειοδότηση ιδιόκτητου λογισμικού, κατά περίπτωση"
+  },
+  {
+   "key": "matrix.countries.AT.req",
+   "severity": "error",
+   "issue": "«Συνολικό κόστος κτήσης» is not the appropriate equivalent of total cost of ownership (TCO), which includes costs beyond acquisition.",
+   "suggested": "Πλαίσιο διαλειτουργικότητας· σύμφωνα με το προφίλ χώρας της Επιτροπής, το OSS και το συνολικό κόστος ιδιοκτησίας αποτελούν προεπιλεγμένες παραμέτρους που πρέπει να λαμβάνονται υπόψη για νέα έργα δημόσιων υπηρεσιών. Δεν πρόκειται για επαληθευμένη νόμιμη υποχρέωση σύγκρισης."
+  },
+  {
+   "key": "matrix.countries.FR.req",
+   "severity": "error",
+   "issue": "The masculine article «Ο» before the French feminine noun «Loi» is grammatically incorrect; the French legislative title should preferably be introduced through the Greek equivalent «ο νόμος».",
+   "suggested": "Ο νόμος 2016-1321, άρθρο 16, ενθαρρύνει τη χρήση OSS και ανοικτών μορφότυπων. Το Décret 2019-1088 απαιτεί σύμφωνη γνώμη της DINUM για τα καλυπτόμενα κρατικά ψηφιακά έργα· το Décret 2026-193 προσθέτει τις επιλέξιμες σουίτες συνεργασίας και τις υπηρεσίες SaaS που χρησιμοποιούν ιδιωτικό νέφος. Τα κατώτατα όρια ορίζονται με εκτελεστικές πράξεις."
+  },
+  {
+   "key": "matrix.countries.GR.req",
+   "severity": "error",
+   "issue": "The translation adds the specific title «Εθνική Στρατηγική Ψηφιακού Μετασχηματισμού (Βίβλος Ψηφιακού Μετασχηματισμού)», which is not stated in the English source.",
+   "suggested": "Ν. 4727/2020: ο ΟΟΣΑ περιγράφει τη βεβαίωση συνάφειας για τα καλυπτόμενα ψηφιακά έργα, με σκοπό να διαπιστωθεί η ευθυγράμμισή τους με την εθνική στρατηγική. Το ισχύον λεπτομερές πεδίο εφαρμογής απαιτεί εξέταση της πρωτογενούς νομοθεσίας."
+  },
+  {
+   "key": "matrix.countries.PT.req",
+   "severity": "improve",
+   "issue": "«Προηγούμενες γνώμες ΤΠΕ» is awkward and does not clearly convey the established Portuguese concept of prior ICT opinions.",
+   "suggested": "DL 107/2012, άρθρα 4–4-B, όπως τροποποιήθηκε με το DL 33/2026: αξιολόγηση OSS και συνολικού κόστους για την καλυπτόμενη αδειοδότηση λογισμικού και έκδοση προηγούμενης γνωμοδότησης για τις ΤΠΕ. Το DL 177/2026 επιτρέπει χωριστά ελεγχόμενες δοκιμές λογισμικού."
+  },
+  {
+   "key": "models.items[2].p",
+   "severity": "improve",
+   "issue": "«Προηγούμενο έλεγχο ΤΠΕ» obscures the specific prior-opinion mechanism; the translation should preserve the distinction between review and the formal opinion.",
+   "suggested": "Το DL 107/2012, συμπεριλαμβανομένων των άρθρων 4–4-B, προβλέπει προηγούμενη αξιολόγηση και γνωμοδότηση για τις ΤΠΕ για τους καλυπτόμενους φορείς και τις σχετικές δαπάνες. Για τις καλυπτόμενες αγορές αδειών λογισμικού, η αξιολόγηση περιλαμβάνει τη διαθεσιμότητα κατάλληλου OSS και το συγκριτικό συνολικό κόστος. Το καθεστώς επιτρέπει εναλλακτική ανταγωνιστική διαδικασία βάσει του συνολικού κόστους χρήσης, υπό τους νόμιμους όρους. Το DL 33/2026, σε ισχύ από την 1η Μαΐου 2026, επικαιροποιεί το πλαίσιο και μεταβιβάζει τις σχετικές αρμοδιότητες στην ARTE. Όταν απαιτείται θετική δεσμευτική προηγούμενη γνώμη, η μη εξασφάλισή της μπορεί να επιφέρει ακυρότητα· οι περιπτώσεις χαμηλότερης αξίας ή οι εξαιρούμενες ενδέχεται να ακολουθούν διαφορετικές διαδικασίες. Ελέγξτε τα αναλυτικά κατώτατα όρια και το πεδίο εφαρμογής για κάθε προμήθεια. [PT1] [PT2]"
+  },
+  {
+   "key": "models.items[3].p",
+   "severity": "improve",
+   "issue": "«Η διατύπωση με sollen» is somewhat unnatural in formal legal Greek; the German modal verb should be identified explicitly as the relevant statutory wording.",
+   "suggested": "Ο EGovG §16a θεσπίζει προτεραιότητα υπό προϋποθέσεις για την προμήθεια λογισμικού ανοικτού κώδικα και τη χρήση ανοικτών προτύπων από τις ομοσπονδιακές αρχές. Η χρήση του όρου <em>sollen</em> εκφράζει ισχυρότερη κανονιστική επιταγή από μια απλή σύσταση, αλλά δεν συνιστά απόλυτη απαγόρευση του ιδιόκτητου λογισμικού. Δεν προβλέπεται έντυπο αξιολόγησης έξι κατηγοριών ιταλικού τύπου. Οι κανόνες των Länder πρέπει να εξετάζονται χωριστά. [DE1]"
+  },
+  {
+   "key": "method.modules[1][1]",
+   "severity": "improve",
+   "issue": "«Ικανότητα» is too generic for organisational capacity in this context; «δυναμικό» is more natural in public-administration terminology.",
+   "suggested": "Υφιστάμενα συστήματα, διαθέσιμο δυναμικό και κοινές υπηρεσίες"
+  },
+  {
+   "key": "method.modules[5][0]",
+   "severity": "error",
+   "issue": "«Ιδιοπαραγωγή» is not an appropriate or established Greek term for the make-or-buy decision in software procurement.",
+   "suggested": "Εσωτερική ανάπτυξη ή αγορά"
+  },
+  {
+   "key": "method.modules[5][1]",
+   "severity": "improve",
+   "issue": "The terminology should distinguish internal software development from outsourcing and licensing more clearly.",
+   "suggested": "Εσωτερική ανάπτυξη, εξωτερική ανάθεση, αδειοδότηση και επαναχρησιμοποίηση"
+  },
+  {
+   "key": "method.modules[6][0]",
+   "severity": "error",
+   "issue": "«Συνολικό κόστος κτήσης» incorrectly narrows total cost of ownership to acquisition cost.",
+   "suggested": "Οικονομική αξιολόγηση"
+  },
+  {
+   "key": "method.weights[1][0]",
+   "severity": "error",
+   "issue": "The translation of total cost of ownership as «συνολικό κόστος κτήσης» is inaccurate because TCO includes operating, maintenance and other lifecycle costs.",
+   "suggested": "Συνολικό κόστος ιδιοκτησίας"
+  },
+  {
+   "key": "method.modules[4][0]",
+   "severity": "improve",
+   "issue": "«Εμπορική έρευνα αγοράς» sounds like research into commercial activity rather than research into the market for commercial software solutions.",
+   "suggested": "Έρευνα αγοράς εμπορικών λύσεων"
+  },
+  {
+   "key": "platform.th_trad",
+   "severity": "improve",
+   "issue": "«Παραδοσιακές ηλεκτρονικές δημόσιες συμβάσεις» refers to contracts rather than the electronic procurement procedures and systems.",
+   "suggested": "Παραδοσιακές ηλεκτρονικές διαδικασίες σύναψης δημοσίων συμβάσεων"
+  },
+  {
+   "key": "platform.prio",
+   "severity": "improve",
+   "issue": "«Η άμεση, ειδική για το λογισμικό, περίπτωση χρήσης» is an unnatural rendering of “direct software-specific use case”.",
+   "suggested": "Αρχικά, έμφαση στην Ιταλία, την Ισπανία και την Πορτογαλία, όπου η περίπτωση χρήσης που αφορά άμεσα και ειδικά το λογισμικό είναι ιδιαίτερα σαφής. Η Γερμανία και η Μάλτα προσθέτουν περιπτώσεις χρήσης σχετικά με την προτεραιότητα του OSS ή την εφαρμογή σχετικής πολιτικής. Η Πολωνία και η Σλοβακία διευρύνουν την εφαρμογή στην ουσιαστική ανάλυση εναλλακτικών λύσεων. Η Κροατία, η Φινλανδία, η Λιθουανία και η Λετονία υποστηρίζουν λειτουργίες πληροφόρησης για την αγορά και τον ανταγωνισμό. Οι έννομες τάξεις με κεντρική διακυβέρνηση — Γαλλία, Ιρλανδία, Τσεχία, Ελλάδα, Ουγγαρία, Δανία, Ρουμανία και Εσθονία — προσφέρουν ευκαιρίες για την τεκμηρίωση επιχειρησιακών περιπτώσεων και αρχιτεκτονικών επιλογών."
+  },
+  {
+   "key": "research.h",
+   "severity": "improve",
+   "issue": "«Έρευνα με πράκτορες τεχνητής νοημοσύνης» is understandable but reads like a literal translation of “agentic research”; a more natural formulation describes research conducted with AI agents.",
+   "suggested": "7. Εν εξελίξει έρευνα με τη χρήση πρακτόρων τεχνητής νοημοσύνης"
+  },
+  {
+   "key": "research.intro",
+   "severity": "improve",
+   "issue": "«Ερευνητικοί πράκτορες» and «ζωντανό ερευνητικό πρόγραμμα» sound machine-translated in this institutional context.",
+   "suggested": "Το Open Source First δεν είναι στατική έκθεση. Είναι ένα διαρκώς εξελισσόμενο ερευνητικό πρόγραμμα: πράκτορες τεχνητής νοημοσύνης που υποστηρίζουν την έρευνα, υπό την εποπτεία και τον έλεγχο ανθρώπων ερευνητών, επανεξετάζουν περιοδικά κάθε πηγή, αναζητούν νέα νομοθεσία και νομολογία και εμβαθύνουν την ανάλυση ανά χώρα. Κάθε αλλαγή καταγράφεται στο ιστορικό εκδόσεων του δημόσιου αποθετηρίου Git, ώστε κάθε δήλωση να μπορεί να ιχνηλατηθεί έως την πηγή της και την ημερομηνία επαλήθευσής της."
+  },
+  {
+   "key": "research.cycle[3]",
+   "severity": "improve",
+   "issue": "The construction «από ομοτίμους, ανθρώπους ερευνητές» is awkward and incorrectly makes «ανθρώπους» sound like an explanatory adjective.",
+   "suggested": "Αξιολόγηση από ομοτίμους, ερευνητές και δημόσιους υπαλλήλους"
+  },
+  {
+   "key": "research.next[1]",
+   "severity": "improve",
+   "issue": "«Κλείσιμο των ανοικτών ερευνητικών ερωτημάτων» is a literal calque of “close the open research questions”; the intended meaning is to resolve outstanding research questions.",
+   "suggested": "Βέλγιο, Κύπρος, Λουξεμβούργο και Σουηδία: διερεύνηση και επίλυση των εκκρεμών ερευνητικών ερωτημάτων"
+  },
+  {
+   "key": "refs.intro",
+   "severity": "error",
+   "issue": "«Αρχικές διαδικτυακές τους θέσεις» is an incorrect rendering of original online locations; references link to the original online sources or webpages.",
+   "suggested": "Οι παραπομπές συνδέονται απευθείας με τις αρχικές διαδικτυακές πηγές τους. Τα νομικά κείμενα, οι διοικητικοί κανόνες και τα δευτερογενή προφίλ χωρών επισημαίνονται χωριστά."
+  },
+  {
+   "key": "refs.verification",
+   "severity": "improve",
+   "issue": "«Δεν διατείνεται ότι» is unnecessarily awkward and less natural than the standard impersonal formulation used in institutional research disclaimers.",
+   "suggested": "Σημείωση επαλήθευσης: η κάλυψη ποικίλλει. Οι βασικές νομικές διατάξεις στηρίζονται σε νομοθεσία ή κυβερνητικές κατευθυντήριες γραμμές· ορισμένα ευρήματα πολιτικής σε επίπεδο χώρας και ορισμένα αρνητικά ευρήματα βασίζονται σε δευτερογενή θεσμική έρευνα ή παραμένουν ανοικτά. Δεν υποστηρίζεται ότι έχει επαληθευτεί κάθε εθνική εκτελεστική πράξη ή κάθε περιφερειακή νομοθετική πράξη."
+  },
+  {
+   "key": "research.cycle[4]",
+   "severity": "improve",
+   "issue": "«Στιγμιότυπου με αριθμό έκδοσης» is an unnecessarily literal rendering of “versioned snapshot”; the standard concept is a snapshot identified by its version.",
+   "suggested": "Δημοσίευση νέου στιγμιότυπου με προσδιορισμό της έκδοσης και επικαιροποίηση όλων των μεταφράσεων"
+  }
+ ],
+ "gemini": [
+  {
+   "key": "eu.articles[0][1]",
+   "severity": "error",
+   "issue": "Directive 2014/24/EU Art. 18 is titled 'Principles of procurement' ('Αρχές σύναψης συμβάσεων'), not 'Αρχές εφαρμοστέες στις δημόσιες συμβάσεις'.",
+   "suggested": "Αρχές σύναψης συμβάσεων"
+  },
+  {
+   "key": "eu.articles[3][2]",
+   "severity": "error",
+   "issue": "The English reference lists 'Mandatory' rather than 'Υποχρεωτικό'.",
+   "suggested": "Υποχρεωτικό"
+  },
+  {
+   "key": "eu.articles[4][1]",
+   "severity": "error",
+   "issue": "In the Greek text of Directive 2014/24/EU, Article 67 is titled 'Κριτήρια ανάθεσης της σύμβασης' or 'Κριτήρια ανάθεσης'—actually 'Κριτήρια ανάθεσης συμβάσεων'; keep exact directive wording.",
+   "suggested": "Κριτήρια ανάθεσης συμβάσεων"
+  },
+  {
+   "key": "eu.articles[5][1]",
+   "severity": "error",
+   "issue": "Directive 2014/24/EU Art. 68 uses 'Κοστολόγηση του κύκλου ζωής' ('Life-cycle costing').",
+   "suggested": "Κοστολόγηση του κύκλου ζωής"
+  },
+  {
+   "key": "eu.iea_h",
+   "severity": "error",
+   "issue": "Official Greek short title of Regulation (EU) 2024/903 is 'Πράξη για μια διαλειτουργική Ευρώπη' ('Κανονισμός (ΕΕ) 2024/903 — Πράξη για μια διαλειτουργική Ευρώπη' matches; verify exact title).",
+   "suggested": "Κανονισμός (ΕΕ) 2024/903 — Πράξη για μια διαλειτουργική Ευρώπη"
+  },
+  {
+   "key": "eu.policy_p",
+   "severity": "error",
+   "issue": "Omitted 'open-source strategy' ('στρατηγική για το λογισμικό ανοικτού κώδικα') in the reference to COM(2026) 503.",
+   "suggested": "Η COM(2026) 503 για την ευρωπαϊκή τεχνολογική κυριαρχία και τη στρατηγική της ΕΕ για το λογισμικό ανοικτού κώδικα κατευθύνεται προς την παροχή καθοδήγησης και στήριξης για το OSS στις δημόσιες συμβάσεις. Πρόκειται για ανακοίνωση και όχι για νέα άμεσα δεσμευτική υποχρέωση στις συμβάσεις. Οι μελέτες OSOR και οι μελέτες της Επιτροπής για τις συμβάσεις καινοτομίας παρέχουν το εθνικό πλαίσιο. [EU3] [EU4] [EU6]"
+  },
+  {
+   "key": "matrix.countries.GR.req",
+   "severity": "error",
+   "issue": "Adds extra detail ('Βίβλος Ψηφιακού Μετασχηματισμού') not present in the concise English source.",
+   "suggested": "Ν. 4727/2020: ο ΟΟΣΑ περιγράφει τη βεβαίωση συνάφειας για τα καλυπτόμενα έργα ψηφιακού μετασχηματισμού ώστε να τεκμηριώνεται η ευθυγράμμιση με την εθνική στρατηγική. Το τρέχον λεπτομερές πεδίο εφαρμογής απαιτεί εξέταση της πρωτογενούς νομοθεσίας."
+  },
+  {
+   "key": "matrix.countries.DK.evidence",
+   "severity": "improve",
+   "issue": "Translating 'Business case' to Greek avoids unnecessary English jargon in a formal public-administration register.",
+   "suggested": "Επιχειρηματική τεκμηρίωση, βάση έργου, αξιολόγηση κινδύνου"
+  },
+  {
+   "key": "matrix.countries.HR.req",
+   "severity": "improve",
+   "issue": "In Greek public-procurement usage, 'προμήθειες' or 'συμβάσεις προμηθειών' is more natural than 'προμηθειών' alone for 'supply'.",
+   "suggested": "Άρθ. 198, όπως τροποποιήθηκε με το NN 48/2026: προκαταρκτική ανάλυση αγοράς· οι καλυπτόμενες διαδικασίες συμβάσεων προμηθειών και υπηρεσιών υψηλής αξίας απαιτούν διαβούλευση επί των σχεδίων εγγράφων, κατά κανόνα τουλάχιστον επτά ημερών. Ελέγξτε τις εξαιρέσεις και τον εκτελεστικό κανονισμό."
+  },
+  {
+   "key": "hero.lead",
+   "severity": "improve",
+   "issue": "Using 'οδηγός' with 'διακρατικός' is slightly stiff; 'συγκριτικός οδηγός' or 'διασυνοριακός οδηγός' reads more naturally in Greek.",
+   "suggested": "Ένας διασυνοριακός οδηγός για την επαναχρησιμοποίηση λογισμικού, τη συγκριτική αξιολόγηση, τη διαβούλευση με την αγορά και την έγκριση ψηφιακών επενδύσεων πριν από τη δημόσια σύμβαση — γραμμένος ώστε κάθε δημόσιος υπάλληλος σε κάθε κράτος μέλος να κατανοεί τι απαιτούν οι κανόνες στη χώρα του και πώς ενεργούν άλλες χώρες."
+  }
+ ]
+}

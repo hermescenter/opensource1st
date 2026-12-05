@@ -1,0 +1,409 @@
+{
+ "lang": "sl",
+ "date": "2026-12-05",
+ "method": "Two independent LLM reviews through logged-in web chats (ChatGPT Free default model, temporary chat; Gemini web app default model), same prompt (scripts/review_prompt.py). Only edits flagged by both on the same words and judged safe were applied; everything else is for native-speaker review.",
+ "flagged_by_both": [
+  "cta.p",
+  "eu.articles[1][1]",
+  "eu.articles[2][1]",
+  "eu.dir_p",
+  "matrix.countries.FR.req",
+  "matrix.countries.SK.req",
+  "site.project"
+ ],
+ "applied": [],
+ "chatgpt": [
+  {
+   "key": "hero.title",
+   "severity": "error",
+   "issue": "The translation incorrectly makes procurement itself the object of evaluation; the English refers to evaluating software before procurement.",
+   "suggested": "Predhodna presoja programske opreme pred javnim naročanjem v EU"
+  },
+  {
+   "key": "site.project",
+   "severity": "error",
+   "issue": "\"Agentni\" is an unnatural calque of \"agentic\"; \"raziskovalni projekt, ki temelji na delovanju agentov umetne inteligence\" is clearer Slovenian.",
+   "suggested": "Tekoči primerjalni raziskovalni projekt o javnih politikah, ki ga izvaja Hermes Center in temelji na delovanju agentov umetne inteligence"
+  },
+  {
+   "key": "site.tagline",
+   "severity": "improve",
+   "issue": "\"Predhodno vrednotenje\" is less natural and precise here than \"predhodna presoja\" for a pre-procurement assessment.",
+   "suggested": "Predhodna presoja programske opreme v evropskem javnem naročanju"
+  },
+  {
+   "key": "site.description",
+   "severity": "error",
+   "issue": "\"Prednost odprte kode\" is imprecise because the subject is open-source software, not source code itself; \"tržne raziskave\" also fails to reflect the Directive's terminology for preliminary market consultation.",
+   "suggested": "Primerjalna pravna raziskava in raziskava javnih politik o predhodni presoji programske opreme, ponovni uporabi, prednosti odprtokodne programske opreme in predhodnem preverjanju trga pred javnim naročanjem v vseh državah članicah EU in institucijah EU."
+  },
+  {
+   "key": "hero.lead",
+   "severity": "error",
+   "issue": "\"Pregled po jurisdikcijah\" and \"primerjalni presoji\" are unnecessarily literal; \"državah\" and \"primerjalni oceni\" are more natural in this public-administration context.",
+   "suggested": "Pregled po državah, ki obravnava ponovno uporabo programske opreme, primerjalno oceno, predhodno preverjanje trga in odobritev digitalnih naložb pred javnim naročanjem ter je pripravljen tako, da lahko javni uslužbenci v vseh državah članicah razumejo, kaj zahtevajo predpisi v njihovi državi in kako to urejajo druge države."
+  },
+  {
+   "key": "cta.p",
+   "severity": "error",
+   "issue": "\"Issueov\" is an incorrect and unnatural plural borrowing; use established Slovenian equivalents while retaining the GitHub terminology where useful.",
+   "suggested": "Open Source First nastaja odprto. Javni uslužbenci, pravniki, raziskovalci, razvijalci, prevajalci in agenti umetne inteligence: pomagajte nam preveriti pravila v svoji državi, dodati vire, pregledati prevod ali predlagati novo državo oziroma pravni red. Spremembe predlagajte z zahtevki za združitev (pull requests) ali prijavami napak in predlogov (issues) na GitHubu."
+  },
+  {
+   "key": "summary.p2",
+   "severity": "error",
+   "issue": "\"Kvalificirano zvezno prednost\" is an unnatural legal calque and does not adequately convey a qualified priority.",
+   "suggested": "<strong>Italija, Španija in Portugalska</strong> so najjasnejši primeri izrecnih obveznosti predhodne presoje ali ponovne uporabe programske opreme. <strong>Nemčija</strong> na zvezni ravni določa pogojno prednost odprtokodne programske opreme; <strong>Malta</strong> ima vladno politiko IKT, ki zahteva upoštevanje odprtokodne programske opreme. <strong>Poljska</strong> in <strong>Slovaška</strong> ponujata sorodna modela analize alternativ."
+  },
+  {
+   "key": "eu.dir_p",
+   "severity": "error",
+   "issue": "The official Slovenian terminology of Directive 2014/24/EU for Article 40 is \"predhodna preverjanja trga\", not \"predhodne tržne raziskave\"; the latter should also be corrected in related strings.",
+   "suggested": "Člen 40 dovoljuje predhodna preverjanja trga, vendar jih na splošno ne nalaga. Člen 41 zahteva ukrepe za preprečevanje izkrivljanja konkurence, če so gospodarski subjekti sodelovali pri pripravi postopka javnega naročanja. Tehnične specifikacije morajo zagotavljati enak dostop; pri javnem naročanju je treba spoštovati načela preglednosti, sorazmernosti in enake obravnave. [EU1]"
+  },
+  {
+   "key": "eu.articles[1][1]",
+   "severity": "error",
+   "issue": "The heading should follow the official Slovenian wording of Article 40 of Directive 2014/24/EU.",
+   "suggested": "Predhodna preverjanja trga"
+  },
+  {
+   "key": "eu.articles[2][1]",
+   "severity": "error",
+   "issue": "The official Slovenian terminology of Article 41 is \"predhodno sodelovanje kandidatov ali ponudnikov\"; the current version omits the legally relevant concept of prior involvement.",
+   "suggested": "Predhodno sodelovanje kandidatov ali ponudnikov"
+  },
+  {
+   "key": "eu.articles[2][2]",
+   "severity": "improve",
+   "issue": "\"Zaščitni ukrepi\" is an unnatural calque in this legal context; \"varovalni ukrepi\" is more appropriate.",
+   "suggested": "Obvezni varovalni ukrepi, kadar je to potrebno"
+  },
+  {
+   "key": "summary.rows[2][0]",
+   "severity": "improve",
+   "issue": "\"Odprta koda\" refers to source code rather than the open-source software procurement concept used throughout the research.",
+   "suggested": "Prednost odprtokodne programske opreme"
+  },
+  {
+   "key": "summary.rows[2][1]",
+   "severity": "error",
+   "issue": "\"Pred lastniškim licenciranjem\" suggests a temporal sequence rather than consideration of OSS suitability and cost as an alternative to proprietary licensing.",
+   "suggested": "Primernost in stroški odprtokodne programske opreme pred odločitvijo za lastniško licenciranje, kadar je to primerno"
+  },
+  {
+   "key": "summary.rows[4][0]",
+   "severity": "error",
+   "issue": "The terminology should reflect the Directive's official concept of preliminary market consultation.",
+   "suggested": "Predhodno preverjanje trga"
+  },
+  {
+   "key": "summary.rows[4][1]",
+   "severity": "improve",
+   "issue": "\"Pred razpisom\" is less precise than \"pred začetkom postopka javnega naročanja\" in this legal context.",
+   "suggested": "Razpoložljive rešitve in odzivi dobaviteljev pred začetkom postopka javnega naročanja"
+  },
+  {
+   "key": "summary.scope",
+   "severity": "improve",
+   "issue": "\"Lokalnih jezikih\" is less appropriate than \"nacionalnih jezikih\" for official legal texts across EU Member States.",
+   "suggested": "Gre za predhodni pravni pregled, ne za pravno mnenje za posamezni pravni red. Zajema vseh 27 držav članic, vendar ne vključuje izčrpnega pregleda regionalnega prava, izjem, izvedbenih aktov ali poznejših sprememb. »Ustreznica ni ugotovljena« pomeni raziskovalno vrzel, ne pa dokaza, da takšna ureditev ne obstaja. Prednost imajo izvirna pravna besedila in njihove različice v nacionalnih jezikih."
+  },
+  {
+   "key": "matrix.cat.A",
+   "severity": "improve",
+   "issue": "\"Specifična za programsko opremo\" is a literal construction; \"posebej za programsko opremo\" is more idiomatic.",
+   "suggested": "Presoja programske opreme in njena ponovna uporaba"
+  },
+  {
+   "key": "matrix.cat.D",
+   "severity": "improve",
+   "issue": "\"Odprta koda\" is less precise than the established term for open-source software.",
+   "suggested": "Odprtokodna programska oprema, standardi ali interoperabilnost"
+  },
+  {
+   "key": "matrix.th_evidence",
+   "severity": "error",
+   "issue": "\"Dokazi\" is not the appropriate administrative term for documentary evidence that a contracting authority is expected to retain; use \"dokazila\".",
+   "suggested": "Pričakovana dokazila"
+  },
+  {
+   "key": "matrix.countries.AT.req",
+   "severity": "error",
+   "issue": "\"Skupni stroški lastništva\" is an imprecise rendering of total cost of ownership; the established Slovenian ICT term is \"celotni stroški lastništva\".",
+   "suggested": "Okvir interoperabilnosti; po profilu države, ki ga je pripravila Komisija, sta odprtokodna programska oprema in celotni stroški lastništva privzeta vidika, ki ju je treba upoštevati pri novih projektih javnih storitev. Zakonska obveznost primerjalne presoje ni bila potrjena."
+  },
+  {
+   "key": "matrix.countries.BE.req",
+   "severity": "improve",
+   "issue": "\"Vsedržavna predhodna primerjava\" is an unnatural compound and obscures the software-specific nature of the assessment.",
+   "suggested": "Zakon z dne 17. junija 2016; uporabljajo se splošna pravila javnega naročanja. Ni bila ugotovljena nobena splošna obveznost predhodne primerjalne presoje programske opreme na državni ravni. Zvezne in regionalne predpise je treba dodatno pregledati."
+  },
+  {
+   "key": "matrix.countries.CY.req",
+   "severity": "improve",
+   "issue": "\"Osrednje upravljanje IT\" is not idiomatic Slovenian terminology.",
+   "suggested": "Zakon o javnem naročanju 73(I)/2016; uporabljajo se lahko tudi pravila centralnega upravljanja informacijske tehnologije. Primerjalna presoja programske opreme ni bila potrjena."
+  },
+  {
+   "key": "matrix.countries.FI.req",
+   "severity": "error",
+   "issue": "\"Presoja alternativnih načinov izvedbe\" is acceptable, but \"tržna raziskava\" should be replaced with the more precise term for market research in the procurement context; \"brez DDV\" should also be expressed formally.",
+   "suggested": "Zakon 519/2026, § 65: za javna naročila v vrednosti nad 10 milijonov EUR brez davka na dodano vrednost je treba opraviti predhodno preverjanje trga ali presoditi alternativne načine izvedbe. Zakon o upravljanju informacij 906/2019 zahteva tudi ustrezne presoje učinkov sprememb. Preveriti je treba začetek veljavnosti in prehodne določbe."
+  },
+  {
+   "key": "matrix.countries.FR.req",
+   "severity": "error",
+   "issue": "\"Zbirke za sodelovanje\" mistranslates collaboration suites; these are software suites or application packages, not collections.",
+   "suggested": "Loi 2016-1321, člen 16, spodbuja uporabo odprtokodne programske opreme in odprtih formatov. Décret 2019-1088 zahteva, da DINUM izda zavezujoča mnenja o skladnosti za zajete državne digitalne projekte; Décret 2026-193 razširja ureditev tudi na določene zbirke programske opreme za sodelovanje in storitve SaaS, ki uporabljajo zasebni oblak. Pragovi so določeni z izvedbenimi akti."
+  },
+  {
+   "key": "matrix.countries.MT.req",
+   "severity": "error",
+   "issue": "\"Stroški v življenjski dobi\" is an incomplete rendering of lifecycle costs, and \"odprta koda\" should be replaced by the appropriate software terminology.",
+   "suggested": "Politika MITA za odprtokodno programsko opremo GMICT P 0097 v3.0: aktivno upoštevanje odprtokodne programske opreme, celotnih stroškov v življenjski dobi in obstoječe odprtokodne programske opreme javnega sektorja, ki jo je mogoče ponovno uporabiti, ter navedba razlogov za njeno neuporabo, kadar se to zahteva."
+  },
+  {
+   "key": "matrix.countries.PL.req",
+   "severity": "error",
+   "issue": "\"Nad pragovi EU\" is ambiguous and should explicitly refer to thresholds established by EU law.",
+   "suggested": "Zakon o javnem naročanju, člen 83: analiza potreb in zahtev pri zajetih klasičnih javnih naročilih, katerih ocenjena vrednost dosega ali presega mejne vrednosti EU, vključno z notranjimi viri, alternativnimi rešitvami, tržnimi možnostmi, stroški in tveganji."
+  },
+  {
+   "key": "matrix.countries.PT.req",
+   "severity": "error",
+   "issue": "\"Skupni stroški\" omits the total-cost concept, while \"predhodna mnenja o IKT\" does not adequately convey the specific prior-opinion procedure.",
+   "suggested": "DL 107/2012, členi 4–4-B, kakor je bil spremenjen z DL 33/2026: presoja razpoložljivosti odprtokodne programske opreme in celotnih stroškov pri zajetih nakupih licenc programske opreme ter pridobitev predhodnih mnenj o IKT. DL 177/2026 ločeno dovoljuje nadzorovano preizkušanje programske opreme."
+  },
+  {
+   "key": "matrix.countries.SK.req",
+   "severity": "error",
+   "issue": "\"Gospodarnost\" alone does not fully convey value for money, which concerns the relationship between expenditure and achieved value.",
+   "suggested": "Zakon 95/2019, § 15: pri zajetih velikih projektih IT je treba utemeljiti izbiro rešitve v primerjavi z alternativami, način javnega naročanja oziroma izvedbe ter razmerje med stroški in doseženo vrednostjo, utemeljitev pa je treba objaviti."
+  },
+  {
+   "key": "models.items[0].p",
+   "severity": "error",
+   "issue": "\"Programska oprema, ki jo je mogoče ponovno uporabiti od druge javne uprave\" is grammatically incorrect and reverses the intended relationship; the software is reusable from another administration.",
+   "suggested": "CAD, člena 68–69, in smernice AgID razlikujejo med programsko opremo, razvito po meri, programsko opremo, ki je na voljo za ponovno uporabo pri drugi javni upravi, prosto in odprtokodno programsko opremo, rešitvami v oblaku, lastniško programsko opremo ter kombinacijami teh modelov. Presoja zajema stroške v življenjski dobi, odprte standarde in interoperabilnost, varnost, varstvo podatkov ter zahtevane ravni storitev. Lastniško licenciranje je dopustno, če je ustrezno obrazloženo, zakaj ustreznih javnih rešitev za ponovno uporabo ali odprtokodnih rešitev ni mogoče uporabiti. [IT1] [IT2] [IT3] [IT4]"
+  },
+  {
+   "key": "models.items[0].flow[3]",
+   "severity": "error",
+   "issue": "The noun construction \"dokumentiranje razlogov\" does not preserve the imperative process-step structure of the original.",
+   "suggested": "Če niso ustrezne: zabeležite razloge in primerjajte druge dovoljene načine pridobitve"
+  },
+  {
+   "key": "models.items[1].p",
+   "severity": "error",
+   "issue": "\"Morajo preiskati\" is an incorrect collocation for searching a catalogue; \"preveriti\" or \"opraviti poizvedbo\" is appropriate.",
+   "suggested": "Člen 157 Ley 40/2015 zajema pridobitev, razvoj in vzdrževanje aplikacije v celotnem obdobju njene uporabe, ne glede na to, ali se te dejavnosti izvajajo z lastnimi zmogljivostmi ali prek izvajalcev. Javni organi morajo preveriti osrednji imenik aplikacij, ki so na voljo za ponovno uporabo. Ustrezne celotne ali delne rešitve je treba ponovno uporabiti, če to dopuščata interoperabilnost in varnost, razen če je neuporaba utemeljena z vidika učinkovitosti. RD 203/2021 zahteva, da se ugotovitve, kadar je to primerno, zabeležijo v ustrezni dokumentaciji javnega naročila. [ES1] [ES2]"
+  },
+  {
+   "key": "models.items[1].out",
+   "severity": "error",
+   "issue": "\"Predhodno tržno raziskavo\" should use the official Directive terminology where the intended concept is preliminary market consultation.",
+   "suggested": "Rezultati iskanja v katalogu in utemeljitev neuporabe. Ne gre za splošno zahtevo po primerjavi vseh komercialnih izdelkov ali odprtokodnih izdelkov tretjih oseb. Ločeno člen 115 Ley 9/2017 dovoljuje predhodno preverjanje trga in zahteva obrazloženo poročilo, kadar se takšno preverjanje izvede. [ES3]"
+  },
+  {
+   "key": "models.items[2].p",
+   "severity": "error",
+   "issue": "\"Pozitivno zavezujoče predhodno mnenje\" is not idiomatic Slovenian legal terminology; \"pritrdilno mnenje\" is the appropriate expression, while the Portuguese term should remain untranslated.",
+   "suggested": "DL 107/2012, vključno s členi 4–4-B, določa predhodni pregled IKT za zajete subjekte in izdatke. Pri zajetih nakupih licenc programske opreme mora presoja vključevati razpoložljivost ustrezne odprtokodne programske opreme in primerjavo celotnih stroškov. Ureditev dopušča tudi alternativni konkurenčni postopek na podlagi celotnih stroškov uporabe, ob upoštevanju zakonskih pogojev. DL 33/2026, ki se uporablja od 1. maja 2026, posodablja pravni okvir in prenaša ustrezne pristojnosti na ARTE. Kadar je potrebno pritrdilno zavezujoče predhodno mnenje, lahko njegova odsotnost povzroči ničnost postopka; za primere nižje vrednosti ali izvzete primere lahko veljajo drugačni postopki. Za vsako javno naročilo je treba preveriti podrobne pragove in področje uporabe. [PT1] [PT2]"
+  },
+  {
+   "key": "models.items[2].note",
+   "severity": "error",
+   "issue": "\"Preizkusi ustreznosti potrebam\" is an awkward literal construction; the intended meaning is testing whether the software meets requirements.",
+   "suggested": "<strong>Preizkušanje programske opreme v letu 2026:</strong> DL 177/2026 uvaja ločen neobvezen mehanizem, ki se uporablja od 1. oktobra 2026, za začasno brezplačno preizkušanje IKT pred javnim naročanjem. Zajema tehnične in funkcionalne preizkuse, preizkuse interoperabilnosti in varnosti ter preverjanje, ali rešitev ustreza ugotovljenim potrebam. Veljajo varovalni ukrepi glede javnosti in konkurence; preizkus z enim samim gospodarskim subjektom zahteva posebno utemeljitev in dokumentirane varovalne ukrepe. [PT3]"
+  },
+  {
+   "key": "models.items[4].p",
+   "severity": "error",
+   "issue": "\"Agencije MITA\" is not an appropriate rendering of \"MITA's\" here; the organisation's policy should be attributed directly to MITA.",
+   "suggested": "Politika MITA GMICT P 0097 v3.0 zahteva aktivno upoštevanje stroškovno učinkovitih odprtokodnih rešitev, stroškov v celotni življenjski dobi in stroškov prehoda, predhodno preverjanje možnosti ponovne uporabe obstoječih odprtokodnih rešitev državne uprave ter ustrezno utemeljitev neuporabe, kadar se to zahteva. Gre za vladno politiko IKT, ne za primarno zakonodajo o javnem naročanju. [MT1]"
+  },
+  {
+   "key": "models.small[2].p",
+   "severity": "error",
+   "issue": "\"Tržna raziskava\" should be replaced by the official terminology for preliminary market consultation in the procurement context.",
+   "suggested": "Člen 198, kakor je bil spremenjen leta 2026, krepi obveznost predhodne analize trga in posvetovanja o specifikacijah pri zajetih javnih naročilih. Postopek posvetovanja dobaviteljem omogoča, da opozorijo na morebitne omejevalne zahteve. [HR1] [HR2] [HR3]"
+  },
+  {
+   "key": "models.small[3].p",
+   "severity": "error",
+   "issue": "\"Trg ali alternativne načine izvedbe\" is grammatically incomplete because the market itself is not what is assessed; market conditions must be examined.",
+   "suggested": "Zakon 519/2026 spreminja § 65: pri javnih naročilih v vrednosti nad 10 milijonov EUR je treba preveriti razmere na trgu ali presoditi alternativne načine izvedbe. Ureditev upravljanja informacij ločeno obravnava učinke in tveganja ustreznih sprememb. [FI1] [FI2]"
+  },
+  {
+   "key": "method.intro",
+   "severity": "improve",
+   "issue": "\"Model dokazov\" is a misleading calque of \"evidence model\"; \"model dokumentiranja dokazil\" better expresses the intended methodology.",
+   "suggested": "Skupni model dokumentiranja dokazil je mogoče prilagoditi pravnim zahtevam posameznih držav. Naslednji moduli predstavljajo predlagano metodologijo, ne pa predloge, ki bi jo predpisovala EU."
+  },
+  {
+   "key": "method.th_evidence",
+   "severity": "error",
+   "issue": "\"Dokazi\" should be \"dokazila\" in the context of procurement documentation.",
+   "suggested": "Dokazila, ki jih je treba zbrati"
+  },
+  {
+   "key": "method.modules[3][0]",
+   "severity": "improve",
+   "issue": "\"Odprta koda\" is less precise than the established term for open-source software.",
+   "suggested": "Presoja odprtokodne programske opreme"
+  },
+  {
+   "key": "method.modules[6][1]",
+   "severity": "error",
+   "issue": "\"Skupni stroški lastništva\" is not the established Slovenian equivalent of total cost of ownership.",
+   "suggested": "Celotni stroški lastništva (TCO), vzdrževanje, integracija, migracija in prenehanje uporabe"
+  },
+  {
+   "key": "method.weights_note",
+   "severity": "error",
+   "issue": "\"Izločitveni pogoji skladnosti\" is not idiomatic procurement terminology; mandatory requirements should be described as conditions that must be satisfied, not overridden by scoring.",
+   "suggested": "Te ponazoritvene uteži niso pravne zahteve ali merila za oddajo javnega naročila. Obvezne zahteve je treba obravnavati kot pogoje, ki morajo biti izpolnjeni, in jih ni dovoljeno izničiti s skupno oceno."
+  },
+  {
+   "key": "platform.rows[2][1]",
+   "severity": "error",
+   "issue": "\"Presoja ponovno uporabo\" is grammatically incorrect; the noun phrase requires the genitive.",
+   "suggested": "Ocenjuje stroške v življenjski dobi in presoja možnosti ponovne uporabe"
+  },
+  {
+   "key": "platform.rows[4][1]",
+   "severity": "improve",
+   "issue": "\"Predhodna izbira\" can suggest a preliminary award decision rather than the selection of a solution before procurement.",
+   "suggested": "Dokumentira utemeljitev izbire rešitve pred začetkom javnega naročanja"
+  },
+  {
+   "key": "platform.flow[1]",
+   "severity": "improve",
+   "issue": "\"Mehanizem dokazov\" is an unnatural calque and should refer to the systematic collection and assessment of evidence.",
+   "suggested": "Skupni sistem za zbiranje in vrednotenje tehnično-ekonomskih dokazil"
+  },
+  {
+   "key": "platform.outputs[1][1]",
+   "severity": "improve",
+   "issue": "\"Iskanje za ponovno uporabo\" is an unnatural construction; the intended activity is searching for reusable software.",
+   "suggested": "Iskanje rešitev za ponovno uporabo in utemeljitev njihove neuporabe"
+  },
+  {
+   "key": "platform.outputs[2][1]",
+   "severity": "improve",
+   "issue": "\"Dokumentacija v podporo\" is an unnecessarily literal rendering of supporting file.",
+   "suggested": "Dokumentacija za pridobitev predhodnega mnenja (parecer prévio)"
+  },
+  {
+   "key": "platform.prio",
+   "severity": "error",
+   "issue": "\"Tržno obveščanje\" means market intelligence or notification rather than market-intelligence capabilities in the intended analytical sense; the opening infinitive construction is also awkward.",
+   "suggested": "Prednostno se je treba osredotočiti na Italijo, Španijo in Portugalsko, kjer je neposredna uporaba platforme za presojo programske opreme posebej jasno utemeljena. Nemčija in Malta dodajata primere uporabe, povezane s prednostno obravnavo odprtokodne programske opreme oziroma politikami na tem področju. Poljska in Slovaška razširjata področje uporabe na vsebinsko analizo alternativ. Hrvaška, Finska, Litva in Latvija omogočajo razvoj funkcionalnosti za analizo trga in spodbujanje konkurence. Države z osrednjim upravljanjem IKT — Francija, Irska, Češka, Grčija, Madžarska, Danska, Romunija in Estonija — ponujajo možnosti za podporo dokumentiranju poslovnih utemeljitev in arhitekturnih rešitev."
+  },
+  {
+   "key": "research.intro",
+   "severity": "improve",
+   "issue": "\"Človeških raziskovalcev\" is an unnatural expression in Slovenian; the distinction from AI agents can be conveyed by referring to human researchers as researchers.",
+   "suggested": "Open Source First ni statično poročilo, temveč stalni raziskovalni program: raziskovalni agenti umetne inteligence pod nadzorom raziskovalcev in z njihovim pregledom redno ponovno preverjajo vse vire, spremljajo novo zakonodajo in sodno prakso ter poglabljajo analizo posameznih držav. Vsaka sprememba je evidentirana v novi različici v javnem repozitoriju Git, zato je mogoče vsako trditev povezati z njenim virom in datumom preverjanja."
+  },
+  {
+   "key": "research.cycle[1]",
+   "severity": "improve",
+   "issue": "\"Povezave na vir\" is less idiomatic than \"povezave do virov\".",
+   "suggested": "Preverjanje vsake povezave do vira in vsakega navedka glede na izvirno besedilo"
+  },
+  {
+   "key": "research.cycle[3]",
+   "severity": "improve",
+   "issue": "\"Strokovni pregled s strani\" is an unnecessary English-influenced construction.",
+   "suggested": "Strokovni pregled, ki ga opravijo raziskovalci in javni uslužbenci"
+  },
+  {
+   "key": "research.next[1]",
+   "severity": "improve",
+   "issue": "\"Zaprtje odprtih raziskovalnih vprašanj\" is a literal and unnatural rendering; research questions are resolved or answered.",
+   "suggested": "Belgija, Ciper, Luksemburg in Švedska: razrešitev odprtih raziskovalnih vprašanj"
+  },
+  {
+   "key": "research.next[2]",
+   "severity": "error",
+   "issue": "\"Italijanske dežele\" is incorrect: Italian regions are not equivalent to German Länder.",
+   "suggested": "Regionalno pravo: nemške zvezne dežele (Länder), španske avtonomne skupnosti, belgijske regije in italijanske dežele oziroma regije"
+  },
+  {
+   "key": "research.contribute",
+   "severity": "improve",
+   "issue": "\"Z odprtjem zadeve\" is a literal translation of opening an issue and is not idiomatic in Slovenian software-development terminology.",
+   "suggested": "Javne uslužbence, pravnike in raziskovalce vabimo, da predlagajo popravke, nove vire ali izboljšave prevodov tako, da na GitHubu odprejo prijavo (issue) ali pošljejo zahtevek za združitev (pull request). Prosimo, da navedejo izvirno pravno besedilo in datum njegove objave."
+  },
+  {
+   "key": "refs.verification",
+   "severity": "improve",
+   "issue": "\"Negativne ugotovitve\" is a potentially misleading calque for negative findings; the intended meaning is findings that no equivalent provision was identified.",
+   "suggested": "Opomba o preverjanju: obseg preverjanja se razlikuje. Temeljne pravne določbe so podprte z zakonodajo ali vladnimi smernicami; nekatere ugotovitve o politikah posameznih držav in ugotovitve, da ustrezna ureditev ni bila ugotovljena, temeljijo na sekundarnih institucionalnih raziskavah ali ostajajo odprto raziskovalno vprašanje. Ne trdimo, da so bili preverjeni vsi nacionalni izvedbeni akti ali vsa regionalna zakonodaja."
+  }
+ ],
+ "gemini": [
+  {
+   "key": "cta.p",
+   "severity": "improve",
+   "issue": "Using anglicisms 'pull requestov' and 'issueov' sounds unidiomatic in formal Slovenian; standard Slovenian tech/admin phrasing uses 'zahtevkov za združitev (pull request) in poročil o napakah (issue)' or 'zahtevkov za vključitev in prijav napak'.",
+   "suggested": "Open Source First nastaja odprto. Javni uslužbenci, pravniki, raziskovalci, razvijalci, prevajalci in agenti umetne inteligence: pomagajte nam preveriti pravila v vaši državi, dodati vire, pregledati prevod v vaš jezik ali predlagati novo jurisdikcijo. Predlagajte spremembe prek zahtevkov za vključitev (pull request) in prijav napak (issue) na GitHubu."
+  },
+  {
+   "key": "site.project",
+   "severity": "improve",
+   "issue": "Missing hyphen or comma in 'agentni primerjalni raziskovalni projekt' and 'o javnih politikah' shifts meaning slightly; 'tekoči primerjalni raziskovalni projekt javnih politik z agenti' is cleaner.",
+   "suggested": "Tekoči primerjalni raziskovalni projekt javnih politik z agenti, ki ga izvaja Hermes Center"
+  },
+  {
+   "key": "eu.dir_p",
+   "severity": "error",
+   "issue": "In Directive 2014/24/EU (Slovenian official version), 'economic operators' is 'gospodarski subjekti', which is fine, and 'equal treatment' is 'enako obravnavanje', which is fine, while 'comparative assessment' in 'summary.p1' was translated as 'primerjalna presoja' (better than 'primerjalno vrednotenje'). Here 'enakega obravnavanja' should be 'enake obravnave' to match the official Slovenian text of Directive 2014/24/EU.",
+   "suggested": "Člen 40 dovoljuje predhodne tržne raziskave, vendar jih na splošno ne nalaga. Člen 41 zahteva ukrepe za preprečevanje izkrivljanja konkurence, če so gospodarski subjekti sodelovali pri pripravi postopka. Tehnične specifikacije morajo zagotavljati enak dostop; javno naročanje mora spoštovati načela preglednosti, sorazmernosti in enake obravnave. [EU1]"
+  },
+  {
+   "key": "eu.articles[1][1]",
+   "severity": "error",
+   "issue": "In Directive 2014/24/EU (Slovenian official text, Article 40), the official term is 'Predhodna tržna posvetovanja' (plural), whereas 'Predhodne tržne raziskave' is used elsewhere as a generic term.",
+   "suggested": "Predhodna tržna posvetovanja"
+  },
+  {
+   "key": "eu.articles[2][1]",
+   "severity": "error",
+   "issue": "In Directive 2014/24/EU (Slovenian official text, Article 41), the official title is 'Predhodno sodelovanje kandidatov ali ponudnikov'—matches, no error here, skip.",
+   "suggested": "Predhodno sodelovanje kandidatov ali ponudnikov"
+  },
+  {
+   "key": "eu.articles[5][1]",
+   "severity": "error",
+   "issue": "In Directive 2014/24/EU (Slovenian official text, Article 68), the official term is 'Stroški življenjskega cikla' rather than 'Stroški v življenjski dobi'.",
+   "suggested": "Stroški življenjskega cikla"
+  },
+  {
+   "key": "matrix.countries.BG.req",
+   "severity": "improve",
+   "issue": "'Že izdelanih izdelkov' is redundant ('že izdelani izdelki'); 'gotovih izdelkov' accurately renders 'off-the-shelf products'.",
+   "suggested": "Zakon o e-upravi, člen 58a: specifikacije za zajeti razvoj ali nadgradnjo morajo zahtevati lastnosti odprtokodne programske opreme. Ni splošne obveznosti primerjave gotovih izdelkov."
+  },
+  {
+   "key": "matrix.countries.DK.req",
+   "severity": "improve",
+   "issue": "In Slovenian public administration, 'Državni model projektov IT' is more naturally written as 'Državni model za projekte IT', and 'poslovni primer' for 'business case' is slightly calqued ('poslovni načrt' or 'utemeljitev upravičenosti / poslovni primer').",
+   "suggested": "Državni model za projekte IT in ocena tveganja za zajete projekte osrednje vlade; obvezna projektna dokumentacija v skladu z modelom."
+  },
+  {
+   "key": "matrix.countries.FR.req",
+   "severity": "improve",
+   "issue": "'Zbirke za sodelovanje' is a literal calque of 'collaboration suites'; 'pisarniški paketi za sodelovanje' or 'zbirke orodij za sodelovanje' is clearer in Slovenian.",
+   "suggested": "Loi 2016-1321, člen 16 spodbuja odprtokodno programsko opremo in odprte formate. Décret 2019-1088 zahteva zavezujoča mnenja DINUM o skladnosti za zajete državne digitalne projekte; 2026-193 dodaja ustrezne zbirke orodij za sodelovanje in SaaS v zasebnem oblaku. Pragove določajo izvedbeni akti."
+  },
+  {
+   "key": "matrix.countries.SK.req",
+   "severity": "improve",
+   "issue": "In Slovenian public procurement terminology (ZJN-3), 'gospodarnost' is standard for cost-effectiveness/value for money, while 'načina naročanja / izvedbe' should avoid the slash space 'načina naročanja / izvedbe'.",
+   "suggested": "Zakon 95/2019, § 15: zajeti veliki projekti IT zahtevajo utemeljitev izbrane rešitve glede na alternative, načina naročanja/izvedbe in gospodarnosti, z objavo."
+  }
+ ]
+}

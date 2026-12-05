@@ -1,0 +1,423 @@
+{
+ "lang": "pt",
+ "date": "2026-12-05",
+ "method": "Two independent LLM reviews through logged-in web chats (ChatGPT Free default model, temporary chat; Gemini web app default model), same prompt (scripts/review_prompt.py). Only edits flagged by both on the same words and judged safe were applied; everything else is for native-speaker review.",
+ "flagged_by_both": [
+  "cta.p"
+ ],
+ "applied": [
+  "cta.p"
+ ],
+ "chatgpt": [
+  {
+   "key": "cta.p",
+   "severity": "error",
+   "issue": "The paragraph switches inconsistently from the plural informal imperative ('ajudem-nos') to the singular formal imperative ('Proponha'); 'rever a vossa língua' is also an unnatural rendering of reviewing the translation.",
+   "suggested": "O Open Source First é desenvolvido em regime aberto. Trabalhadores da Administração Pública, juristas, investigadores, programadores, tradutores e agentes de IA: ajudem-nos a verificar as regras do vosso país, a acrescentar fontes, a rever as traduções ou a propor uma nova jurisdição. Proponham alterações através de pull requests ou issues no GitHub."
+  },
+  {
+   "key": "site.project",
+   "severity": "improve",
+   "issue": "'Assente em agentes' is an awkward rendering of 'agentic' in this research context.",
+   "suggested": "Um projeto contínuo de investigação comparativa em matéria de políticas públicas, com recurso a agentes, do Hermes Center"
+  },
+  {
+   "key": "site.tagline",
+   "severity": "improve",
+   "issue": "'Avaliação prévia de software' does not clearly convey that the evaluation takes place before procurement.",
+   "suggested": "Avaliação de software antes da contratação pública na Europa"
+  },
+  {
+   "key": "site.snapshot",
+   "severity": "improve",
+   "issue": "'Instantâneo da investigação' is an unnatural calque of 'research snapshot' in a research publication.",
+   "suggested": "Ponto de situação da investigação"
+  },
+  {
+   "key": "site.description",
+   "severity": "improve",
+   "issue": "'Investigação jurídica e de políticas públicas comparada' has awkward adjective placement and does not read naturally in European Portuguese.",
+   "suggested": "Investigação comparativa em matéria jurídica e de políticas públicas sobre a avaliação de software antes da contratação, a reutilização, a prioridade ao software de código aberto e a consulta ao mercado em todos os Estados-Membros da UE e nas instituições da UE."
+  },
+  {
+   "key": "hero.title",
+   "severity": "improve",
+   "issue": "'Avaliação prévia à contratação de software' is understandable but less natural than explicitly identifying software as the object of the evaluation.",
+   "suggested": "Avaliação de software antes da contratação pública na UE"
+  },
+  {
+   "key": "hero.lead",
+   "severity": "improve",
+   "issue": "'Guia comparativo entre ordenamentos jurídicos' is unnecessarily cumbersome, and 'trabalhador da Administração Pública' is less idiomatic than 'trabalhador em funções públicas'.",
+   "suggested": "Um guia comparativo de diferentes ordenamentos jurídicos sobre reutilização de software, avaliação comparativa, consulta ao mercado e aprovação de investimentos digitais antes da contratação pública — concebido para que qualquer trabalhador em funções públicas de qualquer Estado-Membro possa compreender o que as regras exigem no seu país e como procedem os outros países."
+  },
+  {
+   "key": "summary.rows[3][1]",
+   "severity": "error",
+   "issue": "'Arquitetural' is not the appropriate natural Portuguese technical term in this context; use 'arquitetónica'.",
+   "suggested": "Análise arquitetónica, técnica ou económica por uma autoridade designada"
+  },
+  {
+   "key": "summary.rows[4][1]",
+   "severity": "improve",
+   "issue": "'Contributos dos fornecedores' is less precise than 'contributos dos operadores económicos' in EU public-procurement terminology.",
+   "suggested": "Soluções disponíveis e contributos dos operadores económicos antes do lançamento do procedimento"
+  },
+  {
+   "key": "summary.rows[5][1]",
+   "severity": "improve",
+   "issue": "'Compatibilidade ... transfronteiriça ou nacional' is awkwardly constructed and obscures the two dimensions of interoperability.",
+   "suggested": "Compatibilidade técnica e organizacional a nível nacional ou transfronteiriço"
+  },
+  {
+   "key": "matrix.search",
+   "severity": "improve",
+   "issue": "'Evidências' is an increasingly common calque in this context; 'elementos de prova' is more natural in Portuguese administrative and legal language.",
+   "suggested": "Pesquisar países, legislação, elementos de prova…"
+  },
+  {
+   "key": "matrix.th_evidence",
+   "severity": "improve",
+   "issue": "'Evidência esperada' is an unnatural calque in a public-administration context.",
+   "suggested": "Elementos comprovativos esperados"
+  },
+  {
+   "key": "matrix.countries.AT.req",
+   "severity": "improve",
+   "issue": "'Considerações por defeito' is a literal and unnatural translation of 'default considerations'.",
+   "suggested": "Quadro de interoperabilidade; segundo o perfil nacional da Comissão, o software de código aberto e o custo total de propriedade devem ser considerados por regra nos novos projetos de serviços públicos. Não foi confirmado qualquer dever legal de comparação."
+  },
+  {
+   "key": "matrix.countries.CZ.req",
+   "severity": "improve",
+   "issue": "'Avalia os sistemas públicos de informação designados' is understandable but 'sistemas de informação da Administração Pública' is more natural Portuguese administrative terminology.",
+   "suggested": "A DIA / Arquiteto-Chefe da Administração Eletrónica (OHA) avalia os sistemas de informação da Administração Pública designados e os projetos de TIC abrangidos; o âmbito de aplicação e os limiares de notificação variam."
+  },
+  {
+   "key": "matrix.countries.CZ.evidence",
+   "severity": "error",
+   "issue": "'Arquitetural' should be replaced by the correct Portuguese technical adjective 'arquitetónica'.",
+   "suggested": "Avaliação arquitetónica / parecer da DIA"
+  },
+  {
+   "key": "matrix.countries.FI.req",
+   "severity": "improve",
+   "issue": "'Alternativas de execução' is a potentially misleading rendering of implementation alternatives, which concerns alternative ways of implementing the procurement.",
+   "suggested": "Lei 519/2026, § 65: estudo de mercado ou avaliação de alternativas de implementação para contratos de valor superior a 10 milhões de euros, excluindo o IVA. A Lei da Gestão da Informação 906/2019 exige igualmente avaliações do impacto de alterações relevantes. Verificar a entrada em vigor e as disposições transitórias."
+  },
+  {
+   "key": "matrix.countries.FR.req",
+   "severity": "improve",
+   "issue": "'Suítes colaborativas' is not idiomatic European Portuguese, and 'nuvem privada' is less precise than the established term 'computação em nuvem privada'.",
+   "suggested": "A Loi 2016-1321, art. 16.º, incentiva o software de código aberto e os formatos abertos. O Décret 2019-1088 exige pareceres de conformidade da DINUM para os projetos digitais do Estado abrangidos; o Décret 2026-193 alarga essa exigência a determinadas plataformas de colaboração e soluções SaaS que utilizam serviços de computação em nuvem privada. Os limiares são fixados por portarias de execução."
+  },
+  {
+   "key": "matrix.countries.GR.req",
+   "severity": "improve",
+   "issue": "'Atestado de pertinência' is an unnatural translation of 'relevance attestation' in an administrative approval context.",
+   "suggested": "Lei 4727/2020: a OCDE descreve uma declaração de conformidade com os objetivos estratégicos para os projetos digitais abrangidos, destinada a comprovar o seu alinhamento com a estratégia nacional. O âmbito de aplicação detalhado atualmente em vigor carece de análise da legislação primária."
+  },
+  {
+   "key": "matrix.countries.HU.req",
+   "severity": "improve",
+   "issue": "'Contratação de TI da Administração' is an awkward construction; 'aquisições de tecnologias de informação pela Administração' is more idiomatic.",
+   "suggested": "O Decreto do Governo 301/2018 estabelece a avaliação, através da DKÜ e de organismos conexos, das necessidades de aquisição centralizada de tecnologias de informação pela Administração."
+  },
+  {
+   "key": "matrix.countries.IT.req",
+   "severity": "improve",
+   "issue": "'Prioridade à reutilização' does not explicitly identify the object of reuse and is less precise than the terminology used in the surrounding text.",
+   "suggested": "Os artigos 68.º e 69.º do CAD e as orientações da AgID exigem uma comparação técnico-económica, dando prioridade à reutilização de software e à avaliação de soluções de código aberto, com fundamentação da opção pelo licenciamento proprietário."
+  },
+  {
+   "key": "matrix.countries.LT.req",
+   "severity": "improve",
+   "issue": "'Aquisição publicitada' is an awkward rendering of an advertised procurement; 'procedimento de contratação publicitado' is more precise.",
+   "suggested": "Art. 27.º: consulta obrigatória para um procedimento de contratação publicitado que não seja de baixo valor, quando o último procedimento comparável, igualmente publicitado e de valor não reduzido, realizado nos 12 meses anteriores, não tenha recebido nenhuma resposta adequada ou tenha recebido apenas uma."
+  },
+  {
+   "key": "matrix.countries.MT.req",
+   "severity": "improve",
+   "issue": "'Software de código aberto reutilizável existente no setor público' is cumbersome and makes the relationship between existing software and reuse unnecessarily difficult to follow.",
+   "suggested": "Política de software de código aberto da MITA GMICT P 0097 v3.0: exige a consideração ativa de soluções de código aberto, dos custos do ciclo de vida e da consideração de soluções de código aberto existentes no setor público suscetíveis de reutilização, bem como a fundamentação da decisão de não as reutilizar, quando solicitada."
+  },
+  {
+   "key": "matrix.countries.PL.req",
+   "severity": "improve",
+   "issue": "'Contratação clássica' is a literal translation of procurement terminology and is not idiomatic Portuguese.",
+   "suggested": "Lei da Contratação Pública, art. 83.º: análise das necessidades e dos requisitos nos procedimentos de contratação pública abrangidos, sujeitos ao regime geral e acima dos limiares da UE, incluindo os recursos internos, as soluções alternativas, o mercado, os custos e os riscos."
+  },
+  {
+   "key": "matrix.countries.RO.req",
+   "severity": "error",
+   "issue": "The amendment reference omits the type of legal act, making the identification of the amending instrument incomplete.",
+   "suggested": "Decisão do Governo 941/2013, alterada pela Decisão 824/2023: análise técnico-económica de TIC; Lei 242/2022: obrigações relativas à plataforma de interoperabilidade."
+  },
+  {
+   "key": "models.items[0].p",
+   "severity": "improve",
+   "issue": "'Software desenvolvido por medida' is less idiomatic than the established expression 'software desenvolvido à medida'.",
+   "suggested": "Os artigos 68.º e 69.º do CAD e as orientações da AgID distinguem entre software desenvolvido à medida, software de outras administrações públicas suscetível de reutilização, software livre ou de código aberto, soluções de computação em nuvem, software proprietário e combinações destes modelos. A avaliação analisa os custos do ciclo de vida, as normas abertas e a interoperabilidade, a segurança, a proteção de dados e os níveis de serviço exigidos. O licenciamento de software proprietário é admissível quando seja fundamentada a impossibilidade de utilizar soluções adequadas de reutilização de software público ou de código aberto. [IT1] [IT2] [IT3] [IT4]"
+  },
+  {
+   "key": "models.items[0].flow[1]",
+   "severity": "improve",
+   "issue": "'Pesquisar software reutilizável' is understandable but less natural than referring to searching for reusable software solutions.",
+   "suggested": "Procurar soluções de software reutilizáveis — Developers Italia"
+  },
+  {
+   "key": "models.items[0].flow[3]",
+   "severity": "improve",
+   "issue": "'Se inadequadas' has an unclear antecedent and is awkward as a standalone procedural instruction.",
+   "suggested": "Se essas soluções não forem adequadas: documentar os motivos e comparar outras modalidades de aquisição permitidas"
+  },
+  {
+   "key": "models.items[1].p",
+   "severity": "improve",
+   "issue": "'Contratantes' is not the most appropriate term for contractors in this public-administration context.",
+   "suggested": "O artigo 157.º da Ley 40/2015 abrange a aquisição, o desenvolvimento e a manutenção de aplicações ao longo de todo o seu ciclo de vida, quer sejam realizados internamente, quer através de terceiros. As administrações devem pesquisar o diretório central de aplicações reutilizáveis. A reutilização total ou parcial de soluções adequadas é obrigatória quando a interoperabilidade e a segurança o permitam, salvo se razões de eficiência justificarem a não reutilização. O RD 203/2021 exige que as conclusões sejam registadas no respetivo processo de contratação, quando aplicável. [ES1] [ES2]"
+  },
+  {
+   "key": "models.items[2].out",
+   "severity": "error",
+   "issue": "The masculine plural participle 'suportados' does not agree with the feminine singular antecedent 'confirmação' and the singular alternative 'parecer prévio'.",
+   "suggested": "parecer prévio ou confirmação interna aplicável, com o respetivo suporte documental da avaliação."
+  },
+  {
+   "key": "models.items[2].note",
+   "severity": "improve",
+   "issue": "'Testes informáticos' is broader than software trials and may suggest general computer testing rather than controlled software trials.",
+   "suggested": "<strong>Testes de software em 2026:</strong> o DL n.º 177/2026 acrescenta um mecanismo facultativo autónomo, em vigor desde 1 de outubro de 2026, para a realização de testes temporários e gratuitos de software antes da contratação. Abrange testes técnicos, funcionais, de interoperabilidade, de segurança e de adequação às necessidades. Aplicam-se salvaguardas de publicidade e concorrência; os testes com um único operador exigem fundamentação específica e salvaguardas documentadas. [PT3]"
+  },
+  {
+   "key": "models.items[3].p",
+   "severity": "improve",
+   "issue": "'Prioridade qualificada à aquisição de código aberto' is an unnatural construction; the priority concerns the acquisition of open-source software.",
+   "suggested": "O EGovG §16a estabelece uma prioridade qualificada à aquisição de software de código aberto e à utilização de normas abertas pelas autoridades federais. A formulação com <em>sollen</em> é mais forte do que uma mera recomendação, mas não constitui uma proibição absoluta do software proprietário. Não prevê um formulário de avaliação em seis categorias, como o modelo italiano. As regras dos Länder devem ser analisadas autonomamente. [DE1]"
+  },
+  {
+   "key": "models.items[4].p",
+   "severity": "improve",
+   "issue": "'Consideração prévia do software' suggests prior consideration in time rather than consideration of existing reusable government software.",
+   "suggested": "A GMICT P 0097 v3.0 da MITA exige a consideração ativa de soluções de software de código aberto com boa relação custo-eficácia, dos custos do ciclo de vida e dos custos de transição, bem como a análise prévia das soluções de software de código aberto existentes na Administração e suscetíveis de reutilização. Exige ainda a fundamentação adequada da decisão de não reutilizar essas soluções, quando solicitada. A sua fonte é uma política governamental de TIC, e não legislação primária em matéria de contratação pública. [MT1]"
+  },
+  {
+   "key": "models.small[0].p",
+   "severity": "improve",
+   "issue": "'Autoridades adjudicantes' is the established Portuguese legal term and should be used consistently instead of the less precise 'autoridades adjudicantes abrangidas' where the reference is to public buyers.",
+   "suggested": "O artigo 83.º exige que as entidades adjudicantes abrangidas analisem os recursos internos, os meios alternativos de satisfação das necessidades, as possibilidades oferecidas pelo mercado, os valores estimados e os riscos. Um estudo de viabilidade existente e adequado pode servir como elemento comprovativo, desde que satisfaça os requisitos legais de conteúdo. [PL1]"
+  },
+  {
+   "key": "models.small[3].p",
+   "severity": "improve",
+   "issue": "'Contratos acima de 10 milhões de euros' does not accurately express that the threshold applies to the value of the procurement, rather than necessarily to the contract itself.",
+   "suggested": "A Lei 519/2026 altera o § 65: é obrigatória a avaliação do mercado ou de abordagens alternativas de implementação nos procedimentos de contratação cujo valor exceda 10 milhões de euros. O regime de gestão da informação regula separadamente os impactos e os riscos das alterações relevantes. [FI1] [FI2]"
+  },
+  {
+   "key": "models.small[4].p",
+   "severity": "improve",
+   "issue": "'Suítes colaborativas' is an unnatural calque; 'plataformas de colaboração' is more idiomatic European Portuguese.",
+   "suggested": "Os projetos digitais do Estado abrangidos exigem parecer vinculativo da DINUM. A reforma de março de 2026 acrescenta determinadas soluções SaaS e plataformas de colaboração que utilizam serviços de computação em nuvem privada. A aplicabilidade depende das portarias que estabelecem as características dos projetos e os limiares de custo; deve confirmar-se o texto de execução mais recente. [FR2] [FR3]"
+  },
+  {
+   "key": "models.small[5].p",
+   "severity": "error",
+   "issue": "'Procedimentos com uma única resposta' changes the meaning of the source, which refers to procedures with a single response or tender, not necessarily a single answer in general.",
+   "suggested": "A Lituânia exige consultas ao mercado em cenários específicos de repetição de procedimentos de contratação nos quais tenham sido recebidas respostas adequadas em número insuficiente. A Letónia considera uma consulta prévia que preencha os requisitos como exceção à obrigação de extinguir determinados procedimentos em que tenha sido apresentada uma única proposta. Ambos os regimes dizem respeito à concorrência e não ao licenciamento de software. [LT1] [LT2] [LV1] [LV2]"
+  },
+  {
+   "key": "method.th_evidence",
+   "severity": "improve",
+   "issue": "'Evidências a recolher' is an unnatural calque in formal Portuguese administrative terminology.",
+   "suggested": "Elementos a recolher"
+  },
+  {
+   "key": "method.modules[8][2]",
+   "severity": "error",
+   "issue": "The English semicolon is retained instead of the Portuguese punctuation convention, and 'facultativo' does not agree with the implied feminine plural 'testes'.",
+   "suggested": "Portugal; facultativos noutros países, quando permitidos"
+  },
+  {
+   "key": "method.weights_note",
+   "severity": "improve",
+   "issue": "'Pontuações agregadas' is a literal rendering; 'pontuações globais' is more natural in Portuguese.",
+   "suggested": "Estas ponderações exemplificativas não constituem requisitos legais nem critérios de adjudicação. Os requisitos obrigatórios devem continuar a funcionar como condições de conformidade e não podem ser afastados por pontuações globais."
+  },
+  {
+   "key": "method.check_note",
+   "severity": "improve",
+   "issue": "'Navegador' is the Brazilian Portuguese term for a web browser; 'browser' or 'programa de navegação' is preferable in European Portuguese.",
+   "suggested": "Lista de verificação interativa local — as seleções são guardadas apenas no seu browser."
+  },
+  {
+   "key": "platform.rows[4][1]",
+   "severity": "improve",
+   "issue": "'Seleção prévia' could be confused with the formal selection of candidates in a procurement procedure rather than the preliminary choice of a solution.",
+   "suggested": "Documenta a fundamentação da escolha preliminar da solução"
+  },
+  {
+   "key": "platform.outputs[2][1]",
+   "severity": "improve",
+   "issue": "'Dossiê' is less natural than 'processo' in Portuguese public-administration terminology.",
+   "suggested": "Processo de suporte ao parecer prévio"
+  },
+  {
+   "key": "platform.prio",
+   "severity": "improve",
+   "issue": "'Casos de utilização de prioridade ao código aberto' and 'documentação de business cases' are unnatural calques that should be replaced with established Portuguese expressions.",
+   "suggested": "Começar por Itália, Espanha e Portugal, onde o caso de aplicação diretamente relacionado com software é especialmente claro. A Alemanha e Malta acrescentam casos relacionados com a prioridade ao software de código aberto e com políticas públicas nesta matéria. A Polónia e a Eslováquia alargam a aplicação à análise aprofundada de alternativas. A Croácia, a Finlândia, a Lituânia e a Letónia permitem desenvolver funcionalidades de informação de mercado e de concorrência. Os ordenamentos com mecanismos de governação central — França, Irlanda, Chéquia, Grécia, Hungria, Dinamarca, Roménia e Estónia — oferecem oportunidades para a documentação de estudos de viabilidade e de arquitetura."
+  },
+  {
+   "key": "research.intro",
+   "severity": "improve",
+   "issue": "'Programa de investigação vivo' and 'versionadas' are unnatural formulations in formal European Portuguese.",
+   "suggested": "O Open Source First não é um relatório estático. É um programa de investigação em permanente evolução: agentes de investigação baseados em IA, supervisionados e revistos por investigadores humanos, verificam periodicamente todas as fontes, procuram nova legislação e jurisprudência e aprofundam a análise país a país. Todas as alterações ficam registadas no histórico de versões do repositório Git público, permitindo identificar a fonte de qualquer afirmação e a data em que foi verificada."
+  },
+  {
+   "key": "research.cycle[1]",
+   "severity": "improve",
+   "issue": "'Verificar ... face ao texto original' is less idiomatic than describing verification by comparison with the primary text.",
+   "suggested": "Verificar todas as ligações às fontes e todas as citações por confronto com o texto original"
+  },
+  {
+   "key": "research.cycle[2]",
+   "severity": "improve",
+   "issue": "'Categoria E' should agree with the plural reference to categories, and 'direito regional' is more naturally introduced as a separate subject.",
+   "suggested": "Aprofundar as questões de investigação em aberto (categoria E e legislação regional)"
+  },
+  {
+   "key": "research.cycle[4]",
+   "severity": "improve",
+   "issue": "'Instantâneo versionado' is an unnatural literal translation of 'versioned snapshot'.",
+   "suggested": "Publicar uma nova versão datada e identificada da investigação e atualizar todas as traduções"
+  },
+  {
+   "key": "research.next[1]",
+   "severity": "improve",
+   "issue": "'Encerrar questões de investigação' is an unnatural rendering of resolving outstanding research questions.",
+   "suggested": "Bélgica, Chipre, Luxemburgo e Suécia: dar resposta às questões de investigação em aberto"
+  },
+  {
+   "key": "research.contribute",
+   "severity": "improve",
+   "issue": "'Abrindo uma issue ou um pull request' is an awkward gerund construction in formal Portuguese.",
+   "suggested": "Convidam-se os trabalhadores da Administração Pública, os juristas e os investigadores a propor correções, novas fontes ou melhorias das traduções, através da abertura de uma issue ou de um pull request no GitHub. Devem indicar o texto jurídico original e a respetiva data."
+  },
+  {
+   "key": "refs.verification",
+   "severity": "improve",
+   "issue": "'A cobertura é variável' and 'conclusões negativas' are somewhat mechanical formulations in this verification note.",
+   "suggested": "Nota de verificação: o grau de cobertura varia. As principais disposições jurídicas são sustentadas por legislação ou orientações governamentais; algumas políticas nacionais e conclusões relativas à inexistência de requisitos equivalentes baseiam-se em investigação institucional secundária ou permanecem por esclarecer. Não se afirma que tenham sido verificados todos os atos nacionais de execução nem toda a legislação regional."
+  }
+ ],
+ "gemini": [
+  {
+   "key": "cta.p",
+   "severity": "error",
+   "issue": "The last sentence switches from plural 'ajudem-nos' to singular 'Proponha', creating an inconsistent address.",
+   "suggested": "O Open Source First é construído em aberto. Trabalhadores da Administração Pública, juristas, investigadores, programadores, tradutores e agentes de IA: ajudem-nos a verificar as regras do vosso país, a acrescentar fontes, a rever a vossa língua ou a propor uma nova jurisdição. Proponham alterações através de pull requests ou issues no GitHub."
+  },
+  {
+   "key": "site.doc_title",
+   "severity": "error",
+   "issue": "The phrase 'in EU public procurement' is omitted from the Portuguese translation.",
+   "suggested": "Open Source First — Avaliação prévia de software na contratação pública da UE"
+  },
+  {
+   "key": "site.translation_disclaimer",
+   "severity": "error",
+   "issue": "'Primary legal texts' is translated as 'textos jurídicos originais' rather than 'textos jurídicos primários', altering the legal meaning.",
+   "suggested": "Esta tradução foi produzida com assistência automática e revista quanto à terminologia. A versão inglesa é o texto de referência; os textos jurídicos primários nas respetivas línguas oficiais prevalecem sempre."
+  },
+  {
+   "key": "eu.dir_p",
+   "severity": "error",
+   "issue": "In Directive 2014/24/EU (PT), 'preliminary market consultation' is officially rendered as 'consulta preliminar ao mercado' (singular).",
+   "suggested": "O artigo 40.º permite a consulta preliminar ao mercado, mas não a impõe em geral. O artigo 41.º exige medidas para evitar distorções da concorrência quando operadores económicos tenham participado na preparação do procedimento. As especificações técnicas devem garantir a igualdade de acesso; a contratação deve respeitar a transparência, a proporcionalidade e a igualdade de tratamento. [EU1]"
+  },
+  {
+   "key": "eu.articles[1][1]",
+   "severity": "error",
+   "issue": "In Directive 2014/24/EU (PT), Article 40 is titled 'Consulta preliminar ao mercado' (singular).",
+   "suggested": "Consulta preliminar ao mercado"
+  },
+  {
+   "key": "eu.articles[2][1]",
+   "severity": "error",
+   "issue": "In Directive 2014/24/EU (PT), Article 41 is titled 'Participação prévia de candidatos ou proponentes', using 'ou' rather than 'e'.",
+   "suggested": "Participação prévia de candidatos ou proponentes"
+  },
+  {
+   "key": "eu.articles[5][1]",
+   "severity": "error",
+   "issue": "In Directive 2014/24/EU (PT), Article 68 is titled 'Custeio do ciclo de vida', with 'do' rather than 'de'.",
+   "suggested": "Custeio do ciclo de vida"
+  },
+  {
+   "key": "matrix.cat.D",
+   "severity": "error",
+   "issue": "In EU procurement and interoperability terminology, 'standards' is translated as 'padrões', reserving 'normas' for formal standards.",
+   "suggested": "Código aberto, padrões ou interoperabilidade"
+  },
+  {
+   "key": "matrix.countries.BG.force",
+   "severity": "improve",
+   "issue": "'Regra legal sobre especificações' sounds slightly literal; 'Regra de especificação legal' is more concise and idiomatic.",
+   "suggested": "Regra de especificação legal"
+  },
+  {
+   "key": "matrix.countries.HR.force",
+   "severity": "error",
+   "issue": "'When in scope' means 'quando abrangido' (within scope), whereas 'quando aplicável' translates 'when applicable'.",
+   "suggested": "Obrigatório quando abrangido"
+  },
+  {
+   "key": "matrix.countries.CZ.force",
+   "severity": "error",
+   "issue": "'When in scope' means 'quando abrangido' rather than 'quando aplicável'.",
+   "suggested": "Obrigatório quando abrangido"
+  },
+  {
+   "key": "matrix.countries.EE.force",
+   "severity": "error",
+   "issue": "'When in scope' means 'quando abrangido' rather than 'quando aplicável'.",
+   "suggested": "Obrigatório quando abrangido"
+  },
+  {
+   "key": "matrix.countries.FI.force",
+   "severity": "error",
+   "issue": "'When in scope' means 'quando abrangido' rather than 'quando aplicável'.",
+   "suggested": "Obrigatório quando abrangido"
+  },
+  {
+   "key": "matrix.countries.HU.force",
+   "severity": "error",
+   "issue": "'When in scope' means 'quando abrangido' rather than 'quando aplicável'.",
+   "suggested": "Obrigatório quando abrangido"
+  },
+  {
+   "key": "matrix.countries.RO.force",
+   "severity": "error",
+   "issue": "'When in scope' means 'quando abrangido' rather than 'quando aplicável'.",
+   "suggested": "Obrigatório quando abrangido"
+  },
+  {
+   "key": "matrix.countries.PL.force",
+   "severity": "error",
+   "issue": "'When in scope' means 'quando abrangido' rather than 'quando aplicável'.",
+   "suggested": "Obrigatório quando abrangido"
+  },
+  {
+   "key": "matrix.countries.SK.req",
+   "severity": "error",
+   "issue": "'Value for money' in public procurement is best rendered as 'relação qualidade-preço' or 'economia e eficácia', avoiding an awkward slash construction.",
+   "suggested": "Lei 95/2019, § 15: os grandes projetos de TI abrangidos exigem a justificação da solução escolhida face às alternativas, da modalidade de contratação ou execução e da relação qualidade-preço, com publicação."
+  },
+  {
+   "key": "matrix.countries.SI.req",
+   "severity": "error",
+   "issue": "The Portuguese translation is truncated mid-word ('Adoção') and omits the rest of the sentence.",
+   "suggested": "Adoção de código aberto e orientações descritas na investigação nacional do OSOR; não foi verificada uma comparação legal ao estilo italiano."
+  }
+ ]
+}

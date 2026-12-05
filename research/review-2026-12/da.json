@@ -1,0 +1,403 @@
+{
+ "lang": "da",
+ "date": "2026-12-05",
+ "method": "Two independent LLM reviews through logged-in web chats (ChatGPT Free default model, temporary chat; Gemini web app default model), same prompt (scripts/review_prompt.py). Only edits flagged by both on the same words and judged safe were applied; everything else is for native-speaker review.",
+ "flagged_by_both": [
+  "eu.dir_p",
+  "hero.lead",
+  "matrix.countries.DK.req",
+  "matrix.countries.NL.req",
+  "matrix.countries.SK.req",
+  "site.doc_title",
+  "site.tagline"
+ ],
+ "applied": [],
+ "chatgpt": [
+  {
+   "key": "site.tagline",
+   "severity": "error",
+   "issue": "The translation is redundant: 'softwarevurdering forud for udbud i offentlige udbud' repeats the concept of procurement and does not convey the intended pre-procurement evaluation naturally.",
+   "suggested": "Forudgående vurdering af software i offentlige udbud i Europa"
+  },
+  {
+   "key": "site.project",
+   "severity": "error",
+   "issue": "'Policyforskningsprojekt' is an unnatural Anglicism, and 'komparativt' is less idiomatic than 'sammenlignende' in this context.",
+   "suggested": "Et løbende, agentbaseret forskningsprojekt om sammenlignende politik- og lovgivningsanalyse fra Hermes Center"
+  },
+  {
+   "key": "site.doc_title",
+   "severity": "error",
+   "issue": "The Danish repeats the redundant procurement construction and mistranslates 'pre-market' as an awkward phrase rather than a prior assessment.",
+   "suggested": "Open Source First — Forudgående vurdering af software i offentlige udbud i EU"
+  },
+  {
+   "key": "site.description",
+   "severity": "error",
+   "issue": "'Foreløbig' suggests a provisional or incomplete assessment rather than an assessment conducted before procurement.",
+   "suggested": "Sammenlignende juridisk og politisk forskning i forudgående vurdering af software, genbrug, prioritering af open source og markedsundersøgelser før offentlige udbud i alle EU's medlemsstater og EU-institutionerne."
+  },
+  {
+   "key": "hero.title",
+   "severity": "error",
+   "issue": "'Foreløbig vurdering' changes the meaning of preliminary evaluation; the intended meaning is an assessment undertaken before procurement.",
+   "suggested": "Forudgående vurdering af softwareindkøb i hele EU"
+  },
+  {
+   "key": "hero.lead",
+   "severity": "improve",
+   "issue": "'Komparativ vurdering' and 'markedsundersøgelser' are understandable, but 'sammenlignende vurdering' and 'markedsdialog' provide more natural Danish procurement terminology in this context.",
+   "suggested": "En tværnational vejledning om genbrug af software, sammenlignende vurdering, markedsdialog og godkendelse af digitale investeringer forud for offentlige udbud — udarbejdet, så offentligt ansatte i alle medlemsstater kan forstå, hvad reglerne kræver i deres eget land, og hvordan andre lande håndterer området."
+  },
+  {
+   "key": "summary.p1",
+   "severity": "improve",
+   "issue": "'Komparativ vurdering' is an unnecessarily literal translation; 'sammenlignende vurdering' is more idiomatic Danish.",
+   "suggested": "EU-retten pålægger ikke en generel softwarespecifik sammenlignende vurdering forud for udbud. Nationale regler om digital forvaltning og offentlige udbud fastsætter yderligere og forskellige forpligtelser."
+  },
+  {
+   "key": "summary.rows[2][1]",
+   "severity": "error",
+   "issue": "'Open source-softwares' is grammatically incorrect Danish; 'software' is normally an uncountable noun and should not take this plural genitive construction.",
+   "suggested": "Open source-softwarens egnethed og omkostninger før valg af proprietære licenser, hvor det er relevant"
+  },
+  {
+   "key": "summary.rows[4][1]",
+   "severity": "improve",
+   "issue": "'Leverandørers input' is an unnecessary English borrowing in a formal public-administration context.",
+   "suggested": "Tilgængelige løsninger og tilbagemeldinger fra leverandører forud for udbuddet"
+  },
+  {
+   "key": "summary.rows[5][1]",
+   "severity": "improve",
+   "issue": "'Kompatibilitet' is less precise than the established Danish technical and administrative term 'forenelighed' in this context.",
+   "suggested": "Grænseoverskridende eller national teknisk og organisatorisk forenelighed"
+  },
+  {
+   "key": "summary.scope",
+   "severity": "improve",
+   "issue": "'Juridisk udtalelse vedrørende en bestemt jurisdiktion' is unnecessarily cumbersome; 'retsområde' or 'land' is more natural Danish.",
+   "suggested": "Dette er en foreløbig juridisk kortlægning, ikke en juridisk vurdering af et bestemt land eller retsområde. Den dækker alle 27 medlemsstater, men gennemgår ikke udtømmende regional ret, undtagelser, gennemførelsesbestemmelser eller senere ændringer. »Ingen tilsvarende ordning identificeret« er et forskningsmæssigt videnshul, ikke et bevis for, at sådanne ordninger ikke findes. De primære retskilder og deres versioner på de officielle sprog har forrang."
+  },
+  {
+   "key": "eu.dir_p",
+   "severity": "error",
+   "issue": "Article 41 requires safeguards or measures, not 'guarantees'; 'foranstaltninger' is also closer to the official Danish terminology of Directive 2014/24/EU.",
+   "suggested": "Artikel 40 tillader forudgående markedsundersøgelser, men pålægger ikke generelt ordregivere at gennemføre dem. Artikel 41 kræver, at der træffes foranstaltninger til at forhindre konkurrencefordrejning, hvis leverandører har været inddraget i forberedelsen af udbudsproceduren. De tekniske specifikationer skal sikre lige adgang, og udbud skal overholde principperne om gennemsigtighed, proportionalitet og ligebehandling. [EU1]"
+  },
+  {
+   "key": "eu.articles[2][2]",
+   "severity": "error",
+   "issue": "'Garantier' is not the appropriate legal translation of safeguards in the context of Article 41; use 'foranstaltninger'.",
+   "suggested": "Obligatoriske foranstaltninger, når det er relevant"
+  },
+  {
+   "key": "eu.iea_p",
+   "severity": "improve",
+   "issue": "'Foretrækker løsninger' is an overly literal rendering of 'favours solutions'; a formulation referring to preference for such solutions is more natural in Danish legal language.",
+   "suggested": "Artikel 3 kræver en vurdering, inden der træffes beslutning om nye eller væsentligt ændrede bindende krav, som påvirker den grænseoverskridende interoperabilitet mellem transeuropæiske digitale offentlige tjenester. Artikel 4 fastsætter regler om deling og genbrug og prioriterer inden for forordningens anvendelsesområde løsninger uden restriktive licensvilkår, når de er funktionelt ligeværdige. Forordningen indfører ikke et generelt krav om vurdering af softwareindkøb. [EU2]"
+  },
+  {
+   "key": "matrix.countries.DK.req",
+   "severity": "error",
+   "issue": "The translation introduces Statens It-råd as the authority responsible for the risk assessment, whereas the English does not specify that attribution in this sentence.",
+   "suggested": "Den statslige it-projektmodel og risikovurdering for omfattede statslige projekter; obligatorisk projektdokumentation i henhold til modellen."
+  },
+  {
+   "key": "matrix.countries.MT.req",
+   "severity": "error",
+   "issue": "'Genbrugelig offentlig open source' is grammatically and semantically unclear; the source means existing reusable open-source software in the public sector.",
+   "suggested": "MITA's open source-politik GMICT P 0097 v3.0: aktiv vurdering af open source, livscyklusomkostninger og eksisterende open source-software i den offentlige sektor, som kan genbruges, samt begrundelse for fravalg af genbrug, når dette efterspørges."
+  },
+  {
+   "key": "matrix.countries.NL.force",
+   "severity": "improve",
+   "issue": "'Følg eller forklar' is an overly literal translation of the established comply-or-explain principle.",
+   "suggested": "Følg eller forklar-princippet"
+  },
+  {
+   "key": "matrix.countries.NL.req",
+   "severity": "improve",
+   "issue": "'Opførte standarder' is less idiomatic than 'standarder på listen' in this administrative context.",
+   "suggested": "Statslig IKT-politik: relevante åbne standarder på den officielle liste skal anvendes, eller afvigelser fra dem skal begrundes ved omfattede IKT-indkøb fra 50 000 EUR. Dette er adskilt fra en sammenlignende vurdering af open source."
+  },
+  {
+   "key": "matrix.countries.SK.req",
+   "severity": "error",
+   "issue": "The sentence is grammatically awkward and does not clearly express the requirement to justify the chosen solution against alternatives, the procurement or implementation approach, and value for money.",
+   "suggested": "Lov 95/2019, § 15: Ved omfattede større IT-projekter skal valget af løsning begrundes i forhold til alternativerne, ligesom valget af anskaffelses- eller implementeringsmodel og forholdet mellem pris og kvalitet skal begrundes og offentliggøres."
+  },
+  {
+   "key": "models.items[0].p",
+   "severity": "improve",
+   "issue": "'Fri software/open source' is an awkward mixed-language construction, and 'kan genbruges fra en anden offentlig myndighed' is less natural than describing software that can be reused by another authority.",
+   "suggested": "CAD art. 68–69 og AgID's retningslinjer skelner mellem specialudviklet software, software, der kan genbruges fra andre offentlige myndigheder, fri software og open source-software, cloudløsninger, proprietær software samt kombinationer af disse modeller. Vurderingen omfatter livscyklusomkostninger, åbne standarder og interoperabilitet, sikkerhed, databeskyttelse og krævede serviceniveauer. Proprietære licenser kan anvendes, når det begrundes, at egnede løsninger baseret på offentligt softwaregenbrug eller open source ikke kan anvendes. [IT1] [IT2] [IT3] [IT4]"
+  },
+  {
+   "key": "models.items[0].flow[3]",
+   "severity": "improve",
+   "issue": "'Hvis uegnede' lacks an explicit grammatical subject and sounds like a machine-translated fragment.",
+   "suggested": "Hvis løsningerne ikke er egnede: dokumentér begrundelsen, og sammenlign de øvrige tilladte anskaffelsesmuligheder"
+  },
+  {
+   "key": "models.items[0].out",
+   "severity": "improve",
+   "issue": "'Materiel begrundelse' is a literal translation of substantive justification and sounds unnatural in Danish administrative language.",
+   "suggested": "Dokumenteret sammenlignende vurdering; der kræves en reel og fyldestgørende begrundelse, men ikke en bestemt standardformular."
+  },
+  {
+   "key": "models.items[1].p",
+   "severity": "improve",
+   "issue": "'Udbudsmappe' is understandable but less idiomatic than 'udbudssag' or 'sagens akter' in Danish public procurement terminology.",
+   "suggested": "Artikel 157 i Ley 40/2015 omfatter anskaffelse, udvikling og vedligeholdelse gennem hele en applikations livscyklus, uanset om opgaverne udføres internt eller af eksterne leverandører. Myndighederne skal søge i det centrale katalog over genbrugelige applikationer. Egnede løsninger skal genbruges helt eller delvist, når hensynet til interoperabilitet og sikkerhed tillader det, medmindre effektivitetshensyn begrunder, at genbrug undlades. RD 203/2021 kræver, at konklusionerne, hvor det er relevant, dokumenteres i den tilhørende udbudssag. [ES1] [ES2]"
+  },
+  {
+   "key": "models.items[2].h",
+   "severity": "improve",
+   "issue": "'Sammenligning med open source' is ambiguous; the intended meaning is a comparison involving open-source solutions.",
+   "suggested": "Portugal — sammenlignende vurdering af open source og forudgående udtalelse"
+  },
+  {
+   "key": "models.items[2].p",
+   "severity": "improve",
+   "issue": "'Alternativ konkurrencebaseret fremgangsmåde' is an awkward literal rendering; 'konkurrencebaseret alternativ procedure' is more natural.",
+   "suggested": "DL 107/2012, herunder art. 4–4-B, fastsætter krav om forudgående IKT-vurdering for omfattede enheder og udgifter. Ved omfattede køb af softwarelicenser skal vurderingen omfatte tilgængeligheden af egnede open source-løsninger og en sammenligning af de samlede omkostninger. Ordningen giver mulighed for en alternativ konkurrencebaseret procedure baseret på de samlede brugsomkostninger, hvis de lovbestemte betingelser er opfyldt. DL 33/2026, der trådte i kraft den 1. maj 2026, ajourfører regelsættet og overfører de relevante funktioner til ARTE. Hvis der kræves en positiv, bindende forudgående udtalelse, kan manglende indhentelse af denne medføre ugyldighed; indkøb af lavere værdi eller indkøb, der er fritaget, kan være omfattet af andre procedurer. Kontrollér de nærmere tærskler og anvendelsesområdet for hvert indkøb. [PT1] [PT2]"
+  },
+  {
+   "key": "models.items[2].note",
+   "severity": "improve",
+   "issue": "'Vederlagsfri IT-afprøvning' is not wrong, but the phrase 'test af teknik' is unnatural and the safeguards are better described as requirements rather than guarantees.",
+   "suggested": "<strong>Softwareafprøvninger i 2026:</strong> DL 177/2026 indfører med virkning fra 1. oktober 2026 en særskilt valgfri ordning for midlertidig og vederlagsfri afprøvning af IT-løsninger forud for udbud. Ordningen omfatter afprøvning af tekniske og funktionelle forhold, interoperabilitet, sikkerhed og overensstemmelse med behovene. Der gælder krav om offentlighed og konkurrence; afprøvning med én enkelt operatør kræver en særlig begrundelse og dokumentation for de nødvendige foranstaltninger. [PT3]"
+  },
+  {
+   "key": "models.items[3].p",
+   "severity": "error",
+   "issue": "'En kvalificeret prioritering af anskaffelse af open source' is grammatically awkward and does not clearly express the statutory priority.",
+   "suggested": "EGovG § 16a fastsætter en betinget prioritering af anskaffelse af open source-software og anvendelse af åbne standarder hos føderale myndigheder. Formuleringen <em>sollen</em> udtrykker en stærkere forventning end en ren anbefaling, men indebærer ikke et absolut forbud mod proprietær software. Bestemmelsen foreskriver ikke en vurderingsformular med seks kategorier efter italiensk model. Delstaternes (Länder) regler skal undersøges særskilt. [DE1]"
+  },
+  {
+   "key": "models.items[4].p",
+   "severity": "improve",
+   "issue": "'Omkostningseffektiv open source' and 'statslig open source' are unnatural constructions; the text should refer to open-source software and its costs and reuse.",
+   "suggested": "MITA's GMICT P 0097 v3.0 foreskriver aktiv overvejelse af omkostningseffektiv open source-software, livscyklus- og overgangsomkostninger samt mulighederne for at genbruge eksisterende open source-software i den offentlige sektor. Hvis genbrug efterspørges, skal et eventuelt fravalg begrundes tilstrækkeligt. Kilden er statslig IKT-politik og ikke primær udbudslovgivning. [MT1]"
+  },
+  {
+   "key": "models.small[1].h",
+   "severity": "improve",
+   "issue": "'Offentlige IT-alternativer' can be understood as alternatives that are public rather than alternatives assessed in public-sector IT projects.",
+   "suggested": "Slovakiet · alternativer i offentlige IT-projekter"
+  },
+  {
+   "key": "models.small[1].p",
+   "severity": "improve",
+   "issue": "'Værdi for pengene' is a literal translation that is less suitable than the established Danish procurement expression 'forholdet mellem pris og kvalitet'.",
+   "suggested": "Lov 95/2019, § 15, fastsætter krav om sammenligning af de valgte løsninger med alternativerne og begrundelse af forholdet mellem pris og kvalitet i omfattede større IT-projekter. Offentliggørelse af begrundelsen er et væsentligt krav. [SK1]"
+  },
+  {
+   "key": "models.small[2].p",
+   "severity": "improve",
+   "issue": "'Markedsanalyse forud for udbud' and 'høring om specifikationer' are understandable, but the sentence reads more naturally with explicit reference to the consultation process.",
+   "suggested": "Artikel 198, som ændret i 2026, styrker kravene om obligatorisk markedsanalyse forud for udbud og høring om udbudsspecifikationerne ved omfattede indkøb. Høringsprocessen giver leverandørerne mulighed for at gøre opmærksom på konkurrencebegrænsende krav. [HR1] [HR2] [HR3]"
+  },
+  {
+   "key": "models.small[3].p",
+   "severity": "improve",
+   "issue": "'Lov 519/2026 ændrer § 65' is understandable, but 'markedet eller alternative gennemførelsesmåder' does not clearly distinguish market research from an assessment of alternative implementation approaches.",
+   "suggested": "Lov 519/2026 ændrer § 65: Ved indkøb til en værdi af over 10 mio. EUR skal der foretages en markedsundersøgelse eller en vurdering af alternative gennemførelsesmåder. Reglerne om informationsforvaltning omhandler særskilt konsekvenser og risici ved relevante ændringer. [FI1] [FI2]"
+  },
+  {
+   "key": "method.modules[3][1]",
+   "severity": "error",
+   "issue": "'Open source-softwares' is grammatically incorrect; the English phrase refers to the suitability, sustainability and cost of open-source software.",
+   "suggested": "Open source-softwarens egnethed, bæredygtighed og omkostninger"
+  },
+  {
+   "key": "method.modules[5][0]",
+   "severity": "improve",
+   "issue": "'Selv udvikle eller købe' is an awkward infinitive construction and does not work well as a module heading.",
+   "suggested": "Egenudvikling eller køb"
+  },
+  {
+   "key": "method.modules[6][1]",
+   "severity": "improve",
+   "issue": "'Exit' is an unnecessary English borrowing in a Danish administrative methodology; the intended concept is the costs and arrangements associated with leaving or replacing a solution.",
+   "suggested": "Samlede ejeromkostninger, vedligeholdelse, integration, migrering og udfasning"
+  },
+  {
+   "key": "method.weights_note",
+   "severity": "error",
+   "issue": "'Overensstemmelseskrav (adgangsbetingelser)' introduces an unexplained parenthetical concept and does not clearly convey that mandatory requirements are pass/fail compliance conditions.",
+   "suggested": "Disse eksempelvægtninger er hverken retlige krav eller tildelingskriterier i udbud. Obligatoriske krav skal fortsat fungere som ufravigelige betingelser for overensstemmelse og må ikke tilsidesættes af samlede pointtal."
+  },
+  {
+   "key": "platform.intro",
+   "severity": "improve",
+   "issue": "'Forud for udbuddet' is understandable, but the sentence is more natural with 'inden udbuddet gennemføres'.",
+   "suggested": "Muligheden består ikke blot i at oprette et softwarekatalog eller en elektronisk udbudsportal, men i at understøtte den dokumenterede beslutningsproces inden udbuddet gennemføres."
+  },
+  {
+   "key": "platform.rows[3][1]",
+   "severity": "improve",
+   "issue": "'Registrerer dokumentation' is understandable but sounds like a literal translation; 'dokumenterer' is more natural and concise.",
+   "suggested": "Dokumenterer tekniske, økonomiske og juridiske forhold"
+  },
+  {
+   "key": "platform.rows[4][1]",
+   "severity": "error",
+   "issue": "'Foreløbige valg' suggests a provisional choice rather than the preliminary selection made before procurement.",
+   "suggested": "Dokumenterer begrundelsen for det forudgående valg"
+  },
+  {
+   "key": "platform.flow[1]",
+   "severity": "improve",
+   "issue": "'Dokumentationsmotor' is more natural than the literal 'motor for dokumentation' in this platform architecture context.",
+   "suggested": "Fælles motor til teknisk-økonomisk dokumentation"
+  },
+  {
+   "key": "platform.prio",
+   "severity": "error",
+   "issue": "'Materiel analyse af alternativer' is an unnatural literal translation of substantive alternatives analysis.",
+   "suggested": "Fokusér først på Italien, Spanien og Portugal, hvor det direkte softwarespecifikke anvendelsesområde er særligt klart. Tyskland og Malta tilføjer anvendelsestilfælde vedrørende prioritering af open source eller politik på området. Polen og Slovakiet udvider anvendelsen til en indholdsmæssig analyse af alternativer. Kroatien, Finland, Litauen og Letland understøtter funktioner vedrørende markedsindsigt og konkurrence. Lande med central styring — Frankrig, Irland, Tjekkiet, Grækenland, Ungarn, Danmark, Rumænien og Estland — giver muligheder for dokumentation af businesscases og arkitektur."
+  },
+  {
+   "key": "research.intro",
+   "severity": "improve",
+   "issue": "'Versioneres' and 'Git-repository' sound like direct technical borrowings; more natural Danish wording is available without changing the technical meaning.",
+   "suggested": "Open Source First er ikke en statisk rapport. Det er et levende forskningsprogram: AI-forskningsagenter, som overvåges og kvalitetssikres af menneskelige forskere, gennemgår regelmæssigt alle kilder på ny, undersøger ny lovgivning og retspraksis og uddyber analysen land for land. Alle ændringer registreres med versionshistorik i det offentligt tilgængelige Git-lager, så hvert udsagn kan spores tilbage til sin kilde og den dato, hvor det blev verificeret."
+  },
+  {
+   "key": "research.cycle[1]",
+   "severity": "improve",
+   "issue": "'Verificér ... mod primærteksten' is a literal construction; Danish administrative language would normally refer to checking against the original legal source.",
+   "suggested": "Kontrollér alle kildelinks og citater i forhold til den oprindelige retskilde"
+  },
+  {
+   "key": "research.cycle[3]",
+   "severity": "improve",
+   "issue": "'Fagfællebedømmelse af menneskelige forskere' is awkward because peer review is performed by researchers rather than being an assessment of them.",
+   "suggested": "Fagfællebedømmelse foretaget af forskere og offentligt ansatte"
+  },
+  {
+   "key": "research.contribute",
+   "severity": "improve",
+   "issue": "'Den primære retstekst' is not idiomatic Danish; 'den relevante primære retskilde' is the appropriate legal expression.",
+   "suggested": "Offentligt ansatte, jurister og forskere opfordres til at foreslå rettelser, nye kilder eller forbedringer af oversættelser ved at oprette et issue eller en pull request på GitHub. Angiv venligst den relevante primære retskilde og datoen for den."
+  },
+  {
+   "key": "refs.intro",
+   "severity": "improve",
+   "issue": "'Henvisningerne linker' is an unnatural construction in Danish; references should be described as having direct links.",
+   "suggested": "Der er direkte links til henvisningernes oprindelige placeringer på internettet. Lovtekster, administrative regler og sekundære landeprofiler er mærket særskilt."
+  }
+ ],
+ "gemini": [
+  {
+   "key": "eu.articles[1][1]",
+   "severity": "error",
+   "issue": "In the Danish version of Directive 2014/24/EU, Article 40 is titled 'Forudgående markedsundersøgelser', not just 'Markedsundersøgelser'.",
+   "suggested": "Forudgående markedsundersøgelser"
+  },
+  {
+   "key": "eu.dir_p",
+   "severity": "error",
+   "issue": "Use the official Directive 2014/24/EU Danish terminology 'forudgående markedsundersøgelser' (Article 40) and 'konkurrencefordrejning' (Article 41).",
+   "suggested": "Artikel 40 tillader forudgående markedsundersøgelser, men pålægger dem ikke generelt. Artikel 41 kræver foranstaltninger til at forhindre konkurrencefordrejning, hvis leverandører har bistået ved forberedelsen af proceduren. Tekniske specifikationer skal give lige adgang; udbud skal overholde principperne om gennemsigtighed, proportionalitet og ligebehandling. [EU1]"
+  },
+  {
+   "key": "eu.articles[2][1]",
+   "severity": "error",
+   "issue": "The official heading of Article 41 in the Danish text of Directive 2014/24/EU is 'Inddragelse af ansøgere eller tilbudsgivere i forberedelsen'.",
+   "suggested": "Inddragelse af ansøgere eller tilbudsgivere i forberedelsen"
+  },
+  {
+   "key": "eu.articles[5][1]",
+   "severity": "error",
+   "issue": "The official heading of Article 68 in the Danish text of Directive 2014/24/EU is 'Livscyklusomkostningsberegning'.",
+   "suggested": "Livscyklusomkostningsberegning"
+  },
+  {
+   "key": "matrix.countries.LT.req",
+   "severity": "error",
+   "issue": "Omission of the second 'non-low-value' qualification ('sammenlignelige bekendtgjorte indkøb, der ikke er af lav værdi') and unnatural word order ('modtog ingen eller kun ét').",
+   "suggested": "Art. 27: obligatorisk høring ved et bekendtgjort indkøb, der ikke er af lav værdi, når det seneste sammenlignelige bekendtgjorte indkøb, der ikke er af lav værdi, inden for de foregående 12 måneder ikke modtog nogen eller kun modtog ét egnet tilbud."
+  },
+  {
+   "key": "matrix.countries.DK.req",
+   "severity": "error",
+   "issue": "Unauthorized addition of 'Statens It-råds' which is not in the English source text.",
+   "suggested": "Den statslige it-projektmodel og risikovurdering for omfattede statslige projekter; obligatorisk projektdokumentation i henhold til modellen."
+  },
+  {
+   "key": "matrix.countries.NL.req",
+   "severity": "error",
+   "issue": "Standard Danish currency formatting uses a period as thousands separator ('50.000 EUR'), not a space.",
+   "suggested": "Statslig IKT-politik: relevante opførte åbne standarder skal anvendes, eller afvigelser skal forklares, ved omfattede IKT-indkøb fra 50.000 EUR. Adskilt fra en sammenligning af open source."
+  },
+  {
+   "key": "matrix.countries.HR.req",
+   "severity": "improve",
+   "issue": "'udbudsdokumenter' adds 'udbuds-' not in 'draft documents', though 'udkast til dokumenter' or 'udkast til udbudsdokumenter' works; however, 'høring' for 'consultation' is good, while 'vare- og tjenesteydelsesudbud over tærskelværdien / af høj værdi' is slightly anglicized.",
+   "suggested": "Art. 198, ændret ved NN 48/2026: foreløbig markedsanalyse; omfattede udbud af varer og tjenesteydelser af høj værdi kræver høring om udkast til dokumenter, normalt i mindst syv dage. Kontrollér undtagelser og gennemførelsesbestemmelser."
+  },
+  {
+   "key": "site.tagline",
+   "severity": "improve",
+   "issue": "Awkward repetition of 'udbud' ('forud for udbud i offentlige udbud'); 'forud for offentlige udbud' is much cleaner and standard administrative Danish.",
+   "suggested": "Softwarevurdering forud for offentlige udbud i Europa"
+  },
+  {
+   "key": "site.doc_title",
+   "severity": "improve",
+   "issue": "Awkward repetition of 'udbud' ('forud for udbud i offentlige udbud'); streamline to 'forud for offentlige udbud i EU'.",
+   "suggested": "Open Source First — Softwarevurdering forud for offentlige udbud i EU"
+  },
+  {
+   "key": "hero.lead",
+   "severity": "improve",
+   "issue": "Elliptical ending 'hvordan andre lande gør' sounds slightly incomplete in formal Danish; 'hvordan andre lande griber det an' or 'hvordan andre lande gør det' is more idiomatic.",
+   "suggested": "En tværnational vejledning om genbrug af software, komparativ vurdering, markedsundersøgelser og godkendelse af digitale investeringer forud for offentlige udbud — skrevet, så enhver offentligt ansat i enhver medlemsstat kan forstå, hvad reglerne kræver i eget land, og hvordan andre lande gør det."
+  },
+  {
+   "key": "matrix.countries.AT.req",
+   "severity": "improve",
+   "issue": "In Danish public-sector IT terminology, 'total cost of ownership' is usually rendered 'samlede ejeromkostninger' rather than 'totale ejeromkostninger'.",
+   "suggested": "Interoperabilitetsramme; ifølge Kommissionens landeprofil er open source og samlede ejeromkostninger standardhensyn ved nye offentlige serviceprojekter. Ikke en verificeret lovbestemt pligt til sammenligning."
+  },
+  {
+   "key": "matrix.countries.CY.req",
+   "severity": "improve",
+   "issue": "Inconsistent abbreviation casing: 'IKT' is used elsewhere in the translation, whereas 'IT' is used here and in DK/HU/LU/SK; 'it' (lowercase) is the standard Danish orthography recommended by Dansk Sprognævn (or 'IKT' when translating 'ICT').",
+   "suggested": "Lov om offentlige udbud 73(I)/2016; central it-styring kan også finde anvendelse. Ingen softwarespecifik sammenligning verificeret."
+  },
+  {
+   "key": "matrix.countries.HU.req",
+   "severity": "improve",
+   "issue": "Standard Danish orthography uses lowercase 'it-' ('it-indkøbsbehov') rather than 'IT-indkøbsbehov'.",
+   "suggested": "Regeringsdekret 301/2018 indfører en centraliseret vurdering af statslige it-indkøbsbehov via DKÜ og tilknyttede organer."
+  },
+  {
+   "key": "matrix.countries.LU.req",
+   "severity": "improve",
+   "issue": "Standard Danish orthography uses lowercase 'it-' ('it-styring') rather than 'IT-styring'.",
+   "suggested": "Generelle udbudsregler og statslig central it-styring (CTIE). Ingen tilsvarende landsdækkende softwaresammenligning verificeret."
+  },
+  {
+   "key": "matrix.countries.SK.force",
+   "severity": "improve",
+   "issue": "Standard Danish orthography uses lowercase 'it-' ('it-projekter') rather than 'IT-projekter'.",
+   "suggested": "Lovbestemt vurdering af it-projekter"
+  },
+  {
+   "key": "matrix.countries.SK.req",
+   "severity": "improve",
+   "issue": "Standard Danish orthography uses lowercase 'it-' ('it-projekter') and 'value for money' is more idiomatically rendered 'valuta for pengene' in Danish public administration.",
+   "suggested": "Lov 95/2019, § 15: omfattede store it-projekter kræver begrundelse af den valgte løsning over for alternativer, af udbuds- / gennemførelsesmåden og af valuta for pengene, med offentliggørelse."
+  },
+  {
+   "key": "matrix.countries.RO.evidence",
+   "severity": "improve",
+   "issue": "'supporting technical file' is more naturally rendered 'tilhørende teknisk dokumentation' or 'underbyggende teknisk dossier' rather than the calque 'understøttende'.",
+   "suggested": "CTE-udtalelse og tilhørende teknisk dossier"
+  }
+ ]
+}

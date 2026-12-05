@@ -3,6 +3,7 @@
 Newest first. Rendered at `/en/changelog/` and as an Atom feed (`/changelog.atom`). Add a line under **Unreleased** with every pull request.
 
 ## Unreleased
+- **Translations cross-checked by two independent LLMs** (ChatGPT and Gemini) for all 23 languages; 12 double-confirmed corrections applied (bg, et, fr, hu, it, lv, mt, pl, pt, sk); ~1,200 further findings recorded in `research/review-2026-12/` and summarised in `research/TRANSLATION-REVIEW.md` for native-speaker review. The “reviewed for terminology” banner is unchanged: only a human native speaker may upgrade a language.
 - Call to action now says explicitly that changes are proposed through pull requests or issues on GitHub (24 languages).
 - Telegram community channel linked from every page (call to action) and from the Organization `sameAs` in JSON-LD.
 

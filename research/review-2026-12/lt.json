@@ -1,0 +1,346 @@
+{
+ "lang": "lt",
+ "date": "2026-12-05",
+ "method": "Two independent LLM reviews through logged-in web chats (ChatGPT Free default model, temporary chat; Gemini web app default model), same prompt (scripts/review_prompt.py). Only edits flagged by both on the same words and judged safe were applied; everything else is for native-speaker review.",
+ "flagged_by_both": [
+  "eu.dir_p",
+  "matrix.countries.FI.req",
+  "matrix.countries.LT.req",
+  "summary.p2"
+ ],
+ "applied": [],
+ "chatgpt": [
+  {
+   "key": "hero.title",
+   "severity": "error",
+   "issue": "The translation incorrectly suggests an assessment of software purchases rather than a preliminary assessment of software procurement.",
+   "suggested": "Preliminarus programinės įrangos pirkimo vertinimas visoje ES"
+  },
+  {
+   "key": "summary.p2",
+   "severity": "error",
+   "issue": "The phrase „aiškiausi aiškiai nustatytų“ is grammatically redundant and unnatural.",
+   "suggested": "<strong>Italija, Ispanija ir Portugalija</strong> yra ryškiausi šalių, kuriose aiškiai nustatytos preliminaraus programinės įrangos vertinimo arba pakartotinio naudojimo pareigos, pavyzdžiai. <strong>Vokietijoje</strong> federaliniu lygmeniu nustatytas sąlyginis atvirojo kodo prioritetas; <strong>Maltoje</strong> galioja vyriausybės IRT politika, pagal kurią reikalaujama apsvarstyti atvirojo kodo programinę įrangą. <strong>Lenkijoje</strong> ir <strong>Slovakijoje</strong> taikomi glaudžiai susiję alternatyvų analizės modeliai."
+  },
+  {
+   "key": "eu.dir_p",
+   "severity": "error",
+   "issue": "The wording „leidžia rengti“ is less precise than the official Directive terminology, and „tačiau jų bendrai neprivalo“ has an incorrect grammatical construction.",
+   "suggested": "40 straipsniu leidžiama vykdyti parengiamąsias rinkos konsultacijas, tačiau bendra pareiga jas vykdyti nenustatoma. 41 straipsnyje reikalaujama imtis priemonių konkurencijos iškraipymui išvengti, jeigu tiekėjai dalyvavo rengiant pirkimo procedūrą. Techninės specifikacijos turi užtikrinti vienodas galimybes dalyvauti pirkimo procedūroje; vykdant pirkimus turi būti laikomasi skaidrumo, proporcingumo ir vienodo požiūrio principų. [EU1]"
+  },
+  {
+   "key": "matrix.countries.LT.req",
+   "severity": "error",
+   "issue": "The final phrase incorrectly uses „pasiūlymas“ for the English „response“, potentially narrowing the statutory trigger; „tinkamas atsakymas“ is more accurate in the context of the 12-month rule.",
+   "suggested": "Viešųjų pirkimų įstatymo 27 straipsnis: privaloma konsultuotis su rinkos dalyviais prieš vykdant skelbiamą ne mažos vertės pirkimą, jeigu per pastaruosius 12 mėnesių vykdant paskutinį palyginamą skelbiamą ne mažos vertės pirkimą nebuvo gauta nė vieno tinkamo atsakymo arba buvo gautas tik vienas tinkamas atsakymas."
+  },
+  {
+   "key": "models.items[2].p",
+   "severity": "error",
+   "issue": "„Teigiama privaloma išankstinė nuomonė“ is an unnatural and misleading rendering of a positive binding prior opinion; the original Portuguese legal term should be retained where appropriate.",
+   "suggested": "DL 107/2012, įskaitant 4–4-B straipsnius, numato išankstinę taikymo sričiai priklausančių subjektų ir jų išlaidų IRT vertinimo procedūrą. Į ją įtraukiamas taikomų programinės įrangos licencijų pirkimų tinkamų atvirojo kodo sprendimų prieinamumo ir bendrųjų sąnaudų palyginamasis vertinimas. Ši tvarka, laikantis įstatyme nustatytų sąlygų, leidžia pasirinkti alternatyvų konkurencinį būdą, grindžiamą bendrosiomis naudojimo sąnaudomis. 2026 m. gegužės 1 d. įsigaliojęs DL 33/2026 atnaujina šią sistemą ir perduoda atitinkamas funkcijas ARTE. Kai būtina gauti teigiamą privalomą parecer prévio, jo negavimas gali lemti pirkimo negaliojimą; mažesnės vertės ar į išimtis patenkantiems atvejams gali būti taikomos kitokios procedūros. Patikrinkite kiekvieno pirkimo atveju taikomas išsamias vertės ribas ir taikymo sritį. [PT1] [PT2]"
+  },
+  {
+   "key": "models.items[2].out",
+   "severity": "improve",
+   "issue": "The phrase „pagrįstas vertinimu“ is ambiguous and does not clearly convey that the supporting evaluation must substantiate the opinion or confirmation.",
+   "suggested": "parecer prévio arba, kai taikoma, vidinis patvirtinimas, pagrįstas atlikto vertinimo rezultatais."
+  },
+  {
+   "key": "models.items[3].p",
+   "severity": "improve",
+   "issue": "„Žemės“ is potentially confusing in this legal context; the German constitutional designation should be explained as federal states.",
+   "suggested": "EGovG 16a § federalinėms institucijoms nustato sąlyginį prioritetą įsigyjant atvirojo kodo programinę įrangą ir naudojant atviruosius standartus. Formuluotė <em>sollen</em> reiškia daugiau nei paprastą rekomendaciją, tačiau nenustato absoliutaus draudimo naudoti nuosavybinę programinę įrangą. Šiame įstatyme nenustatyta Italijos modeliui prilygstanti šešių kategorijų vertinimo forma. Atskirai būtina išnagrinėti Vokietijos federalinių žemių (Länder) taisykles. [DE1]"
+  },
+  {
+   "key": "models.small[1].p",
+   "severity": "error",
+   "issue": "The translation changes a requirement to justify the selected solution against alternatives into a statement that selected approaches are compared, and omits the explicit justification requirement.",
+   "suggested": "Įstatymo 95/2019 15 § numato, kad vykdant į taikymo sritį patenkančius didelės apimties IT projektus pasirinktas sprendimas turi būti pagrįstas palyginant jį su alternatyvomis, taip pat turi būti pagrįstas ekonominis naudingumas. Informacija turi būti skelbiama viešai. [SK1]"
+  },
+  {
+   "key": "models.small[5].p",
+   "severity": "error",
+   "issue": "„Nepakankamai tinkamų pasiūlymų“ changes the meaning of insufficient suitable responses and may incorrectly limit the Lithuanian rule to tenders.",
+   "suggested": "Lietuvoje nustatytais pakartotinio pirkimo atvejais, kai nesulaukiama pakankamai tinkamų atsakymų, privaloma konsultuotis su rinka. Latvijoje tinkamai surengtos išankstinės konsultacijos laikomos išimtimi iš pareigos nutraukti tam tikras procedūras, kuriose gautas tik vienas atsakymas. Abiejų šalių taisyklės susijusios su konkurencija, o ne su programinės įrangos licencijavimu. [LT1] [LT2] [LV1] [LV2]"
+  },
+  {
+   "key": "platform.prio",
+   "severity": "error",
+   "issue": "„Papildo ... atvejais“ is grammatically incorrect, and „rinkos žvalgybos“ is an inappropriate calque of market intelligence in this context.",
+   "suggested": "Pirmiausia reikėtų sutelkti dėmesį į Italiją, Ispaniją ir Portugaliją, kuriose tiesioginis specialiai programinei įrangai skirtas taikymo atvejis yra ypač aiškus. Vokietija ir Malta papildo šį kontekstą atvirojo kodo prioriteto arba politikos taikymo atvejais. Lenkija ir Slovakija išplečia taikymo sritį, įtraukdamos išsamią alternatyvų analizę. Kroatija, Suomija, Lietuva ir Latvija sudaro pagrindą rinkos informacijos rinkimo ir konkurencijos užtikrinimo funkcijoms. Centralizuoto valdymo jurisdikcijose — Prancūzijoje, Airijoje, Čekijoje, Graikijoje, Vengrijoje, Danijoje, Rumunijoje ir Estijoje — atsiranda galimybių dokumentuoti verslo pagrindimą ir architektūrinius sprendimus."
+  },
+  {
+   "key": "research.intro",
+   "severity": "error",
+   "issue": "„Tyrėjų žmonių“ is an unnatural and machine-translated expression.",
+   "suggested": "Open Source First nėra statiška ataskaita. Tai nuolat vykdoma tyrimų programa: dirbtinio intelekto tyrimų agentai, prižiūrimi ir vertinami tyrėjų, periodiškai iš naujo tikrina kiekvieną šaltinį, ieško naujų teisės aktų ir teismų praktikos bei gilina kiekvienos šalies analizę. Kiekvienas pakeitimas registruojamas viešojoje Git saugykloje, todėl bet kurį teiginį galima susieti su jo šaltiniu ir patikrinimo data."
+  },
+  {
+   "key": "research.cycle[3]",
+   "severity": "error",
+   "issue": "„Tyrėjų žmonių“ is grammatically and stylistically unnatural.",
+   "suggested": "Tyrėjų ir valstybės tarnautojų atliekama tarpusavio peržiūra"
+  },
+  {
+   "key": "refs.verification",
+   "severity": "error",
+   "issue": "The phrase „lieka atviri“ has incorrect agreement with „dalis ... informacijos ir ... išvadų“ and the sentence is awkwardly constructed.",
+   "suggested": "Pastaba dėl patikrinimo: aprėptis skiriasi. Pagrindinės teisės nuostatos pagrįstos teisės aktais arba vyriausybės gairėmis; dalis informacijos apie nacionalinę politiką ir dalis neigiamų išvadų grindžiamos antriniais instituciniais tyrimais arba dar nėra galutinai patikrintos. Netvirtinama, kad patikrinti visi nacionaliniai įgyvendinamieji teisės aktai ar visa regioninė teisė."
+  },
+  {
+   "key": "site.translation_disclaimer",
+   "severity": "improve",
+   "issue": "„Patikrintas terminijos požiūriu“ is an unnatural rendering of terminology-reviewed; „terminologiškai peržiūrėtas“ is more idiomatic.",
+   "suggested": "Šis vertimas parengtas naudojant mašininio vertimo priemones ir terminologiškai peržiūrėtas. Pamatinis tekstas yra versija anglų kalba; pirminiai teisės aktai jų oficialiosiomis kalbomis visada turi viršenybę."
+  },
+  {
+   "key": "site.footer",
+   "severity": "error",
+   "issue": "The translation incorrectly renders the licence labels as „Turinio licencija“ and „Kodo licencija“ rather than clearly stating that the content and code are licensed under the respective licences.",
+   "suggested": "Open Source First · Hermes Center for Transparency and Digital Human Rights · Turinys licencijuojamas pagal CC BY 4.0 · Kodas licencijuojamas pagal EUPL-1.2"
+  },
+  {
+   "key": "hero.lead",
+   "severity": "improve",
+   "issue": "The repeated „valstybės“ and „prieš viešuosius pirkimus“ make the sentence cumbersome and less natural in public-administration Lithuanian.",
+   "suggested": "Įvairias jurisdikcijas apimantis vadovas apie programinės įrangos pakartotinį naudojimą, lyginamąjį vertinimą, rinkos konsultacijas ir skaitmeninių investicijų tvirtinimą prieš vykdant viešuosius pirkimus. Jis parengtas taip, kad kiekvienos valstybės narės valstybės tarnautojai galėtų suprasti savo šalyje taikomus reikalavimus ir susipažinti su kitų šalių praktika."
+  },
+  {
+   "key": "matrix.countries.AT.req",
+   "severity": "error",
+   "issue": "„Bendrosios nuosavybės sąnaudos“ is an incorrect translation of total cost of ownership; the established term is „bendrosios nuosavybės išlaidos“ or „visos nuosavybės sąnaudos“.",
+   "suggested": "Sąveikumo sistema; pagal Komisijos šalies profilį atvirojo kodo programinė įranga ir visos nuosavybės sąnaudos yra numatytieji aspektai, į kuriuos atsižvelgiama įgyvendinant naujus viešųjų paslaugų projektus. Tai nėra patvirtinta įstatyme nustatyta palyginimo pareiga."
+  },
+  {
+   "key": "matrix.countries.BE.req",
+   "severity": "improve",
+   "issue": "„Visos šalies mastu“ is less idiomatic than „nacionaliniu lygmeniu“ in this legal context.",
+   "suggested": "2016 m. birželio 17 d. įstatymas; taikomos bendrosios viešųjų pirkimų taisyklės. Nacionaliniu lygmeniu nenustatyta specialiai programinei įrangai skirto preliminaraus palyginimo pareiga. Federalines ir regionines taisykles dar reikia išnagrinėti."
+  },
+  {
+   "key": "matrix.countries.CY.req",
+   "severity": "improve",
+   "issue": "„Centralizuotas IT valdymas“ is an imprecise rendering of central IT governance.",
+   "suggested": "Viešųjų pirkimų įstatymas 73(I)/2016; taip pat gali būti taikoma centralizuoto IRT valdymo sistema. Specialiai programinei įrangai skirto palyginimo pareiga nepatvirtinta."
+  },
+  {
+   "key": "matrix.countries.CZ.req",
+   "severity": "improve",
+   "issue": "„Taikomus IRT projektus“ is an awkward rendering of covered ICT projects.",
+   "suggested": "DIA / e. valdžios vyriausiasis architektas (OHA) vertina nustatytas viešąsias informacines sistemas ir į jo kompetencijos sritį patenkančius IRT projektus; taikymo sritis ir pranešimo ribinės vertės skiriasi."
+  },
+  {
+   "key": "matrix.countries.FI.req",
+   "severity": "error",
+   "issue": "The symbol „§“ conventionally precedes the section number in Lithuanian legal references, rather than following it.",
+   "suggested": "Įstatymas 519/2026, 65 straipsnis: rinkos tyrimas arba įgyvendinimo alternatyvų vertinimas atliekamas vykdant pirkimus, kurių vertė viršija 10 mln. EUR be PVM. Informacijos valdymo įstatyme 906/2019 taip pat reikalaujama atlikti atitinkamų pokyčių poveikio vertinimus. Patikrinkite įsigaliojimo ir pereinamąsias nuostatas."
+  },
+  {
+   "key": "matrix.countries.DE.req",
+   "severity": "improve",
+   "issue": "„Žemės“ is an insufficiently precise translation of the German constitutional term Länder.",
+   "suggested": "Federalinio EGovG 16a straipsnis: institucijos turėtų naudoti atviruosius standartus ir, įsigydamos naują programinę įrangą, teikti pirmenybę atvirojo kodo programinei įrangai. Tai nėra absoliutus draudimas naudoti nuosavybinę programinę įrangą; Vokietijos federalinės žemės (Länder) gali turėti atskiras taisykles."
+  },
+  {
+   "key": "matrix.countries.IT.req",
+   "severity": "improve",
+   "issue": "„Pakartotinio naudojimo pirmumas“ is understandable but „pirmenybė pakartotiniam naudojimui“ is more natural legal-administrative Lithuanian.",
+   "suggested": "CAD 68–69 straipsniai ir AgID gairės reikalauja atlikti techninį ir ekonominį palyginimą, teikti pirmenybę pakartotiniam naudojimui ir įvertinti atvirojo kodo programinę įrangą, o prieš įsigyjant nuosavybines licencijas pateikti motyvuotą pagrindimą."
+  },
+  {
+   "key": "matrix.countries.NL.force",
+   "severity": "improve",
+   "issue": "„Laikykis arba paaiškink“ is an overly literal and informal rendering of the established comply-or-explain governance principle.",
+   "suggested": "Laikymosi arba paaiškinimo principas"
+  },
+  {
+   "key": "matrix.countries.NL.req",
+   "severity": "improve",
+   "issue": "„Nuo 50 000 EUR“ can be read as including amounts below the threshold and is less precise than the original threshold formulation.",
+   "suggested": "Vyriausybės IRT politika: vykdant į jos taikymo sritį patenkančius IRT pirkimus, kurių vertė yra 50 000 EUR arba didesnė, turi būti naudojami atitinkami į sąrašą įtraukti atvirieji standartai arba paaiškinama, kodėl nuo jų nukrypstama. Tai atskiras reikalavimas, nesusijęs su atvirojo kodo programinės įrangos palyginimu."
+  },
+  {
+   "key": "matrix.countries.SK.req",
+   "severity": "error",
+   "issue": "The original requires justification of the procurement or implementation approach, which is not clearly expressed in the Lithuanian translation.",
+   "suggested": "Įstatymas 95/2019, 15 §: vykdant į taikymo sritį patenkančius didelės apimties IT projektus, būtina pagrįsti pasirinkto sprendimo pasirinkimą, palyginti jį su alternatyvomis, taip pat pagrįsti pirkimo arba įgyvendinimo būdą ir ekonominį naudingumą. Ši informacija turi būti skelbiama viešai."
+  },
+  {
+   "key": "matrix.countries.ES.req",
+   "severity": "improve",
+   "issue": "„Vyriausybės pakartotinai naudojamų sprendimų katalogą“ is ambiguous and „visi ar daliniai sprendimai“ is not idiomatic Lithuanian.",
+   "suggested": "Ley 40/2015 157 straipsnis ir RD 203/2021: prieš įsigyjant, kuriant ar prižiūrint programinę įrangą privaloma patikrinti vyriausybės pakartotinai naudojamų taikomųjų programų katalogą; tinkami sprendimai turi būti pakartotinai naudojami visiškai arba iš dalies, nebent atsisakymas juos naudoti pakartotinai pagrįstas efektyvumo sumetimais."
+  },
+  {
+   "key": "models.items[0].p",
+   "severity": "improve",
+   "issue": "„Iš kitos viešojo administravimo institucijos pakartotinai naudojamą“ is cumbersome and „nuosavybinė“ should be consistently used for proprietary software.",
+   "suggested": "CAD 68–69 straipsniuose ir AgID gairėse išskiriama pagal užsakymą kuriama programinė įranga, pakartotinai naudojama iš kitų viešojo administravimo institucijų gauta programinė įranga, laisvoji ir atvirojo kodo programinė įranga, debesijos sprendimai, nuosavybinė programinė įranga ir šių modelių deriniai. Vertinant nagrinėjamos gyvavimo ciklo sąnaudos, atvirieji standartai ir sąveikumas, saugumas, duomenų apsauga bei reikalaujamas paslaugų lygis. Nuosavybinės licencijos leidžiamos, kai motyvuotai pagrindžiama, kad negalima naudoti tinkamų viešojo sektoriaus pakartotinai naudojamų ar atvirojo kodo sprendimų. [IT1] [IT2] [IT3] [IT4]"
+  },
+  {
+   "key": "models.items[1].p",
+   "severity": "improve",
+   "issue": "„Administracijos“ is an imprecise and potentially misleading rendering of administrations in this Spanish administrative-law context.",
+   "suggested": "Ley 40/2015 157 straipsnis taikomas taikomosios programos įsigijimui, kūrimui ir priežiūrai per visą jos gyvavimo ciklą, nepriklausomai nuo to, ar šiuos veiksmus atlieka pačios viešojo administravimo institucijos, ar jų pasitelkti rangovai. Viešojo administravimo institucijos privalo atlikti paiešką centriniame pakartotinai naudojamų taikomųjų programų kataloge. Tinkami sprendimai turi būti pakartotinai naudojami visiškai arba iš dalies, jeigu tai neprieštarauja sąveikumo ir saugumo reikalavimams, nebent atsisakymas juos naudoti pakartotinai pagrindžiamas efektyvumo sumetimais. RD 203/2021 reikalauja, kai taikoma, įrašyti išvadas į atitinkamą pirkimo bylą. [ES1] [ES2]"
+  },
+  {
+   "key": "method.weights_note",
+   "severity": "error",
+   "issue": "„Negali būti nusverti suminiu balu“ is unnatural and obscures the meaning that mandatory requirements cannot be overridden by aggregate scoring.",
+   "suggested": "Šie pavyzdiniai svoriai nėra teisiniai reikalavimai ar pasiūlymų vertinimo kriterijai. Privalomi reikalavimai turi būti laikomi atitikties sąlygomis ir negali būti paneigiami bendru vertinimo balu."
+  },
+  {
+   "key": "method.weights[1][0]",
+   "severity": "error",
+   "issue": "„Bendrosios nuosavybės sąnaudos“ is an incorrect and potentially misleading translation of total cost of ownership.",
+   "suggested": "Visos nuosavybės sąnaudos"
+  },
+  {
+   "key": "method.modules[4][1]",
+   "severity": "improve",
+   "issue": "„Nuosavybiniai produktai“ is less natural than „nuosavybinė programinė įranga“ in this software-procurement context.",
+   "suggested": "Nuosavybinė programinė įranga, SaaS paslaugos, tiekėjai, rinkos struktūra"
+  },
+  {
+   "key": "method.modules[6][1]",
+   "severity": "improve",
+   "issue": "The acronym TCO is unexplained and „pasitraukimas“ does not clearly express the supplier or service exit concept.",
+   "suggested": "Visos nuosavybės sąnaudos, priežiūra, integracija, migracija ir paslaugų teikimo nutraukimas"
+  },
+  {
+   "key": "method.check_note",
+   "severity": "improve",
+   "issue": "„Interaktyvus vietinis kontrolinis sąrašas“ is an unnatural rendering of a local checklist.",
+   "suggested": "Interaktyvus kontrolinis sąrašas, veikiantis jūsų naršyklėje; pasirinkimai saugomi tik joje."
+  },
+  {
+   "key": "platform.intro",
+   "severity": "improve",
+   "issue": "„Galimybė yra ne tik“ is an awkward calque and does not read naturally in formal Lithuanian.",
+   "suggested": "Galimybė slypi ne vien programinės įrangos katalogo ar elektroninių pirkimų portalo kūrime, bet ir pagalboje priimant bei dokumentuojant sprendimus prieš pirkimą."
+  },
+  {
+   "key": "platform.flow[1]",
+   "severity": "improve",
+   "issue": "„Techninių ekonominių įrodymų mechanizmas“ is an unnatural calque of evidence engine.",
+   "suggested": "Bendra techninio ir ekonominio vertinimo įrodymų sistema"
+  },
+  {
+   "key": "platform.safeguards",
+   "severity": "improve",
+   "issue": "„Tvirtinančias institucijas“ is less idiomatic than „sprendimus tvirtinančias institucijas“ in the context of formal approval.",
+   "suggested": "Tokia platforma turi užtikrinti technologinį neutralumą, atskleisti išvadų pagrindą sudarančius kriterijus ir įrodymus, deklaruoti interesų konfliktus ir neleisti dalyvaujantiems tiekėjams įgyti nepagrįstų pranašumų. Ji turėtų padėti sprendimus tvirtinančioms institucijoms, pavyzdžiui, ARTE, DINUM ar DIA, o ne jas pakeisti. Tyrimas prieš pirkimą nėra sprendimas dėl sutarties sudarymo. [EU1] [EU2] [EU3]"
+  },
+  {
+   "key": "research.cycle[0]",
+   "severity": "improve",
+   "issue": "„Stebėti ... dėl pakeitimų“ is an awkward construction; the purpose of monitoring should be expressed directly.",
+   "suggested": "Stebėti oficialiuosius leidinius, EUR-Lex ir nacionalines teisės aktų duomenų bazes, ieškant teisės aktų pakeitimų"
+  },
+  {
+   "key": "research.cycle[2]",
+   "severity": "improve",
+   "issue": "„Gilinti atvirus tyrimo klausimus“ is an unnatural collocation.",
+   "suggested": "Išsamiau nagrinėti neišspręstus tyrimo klausimus (E kategorija ir regioninė teisė)"
+  },
+  {
+   "key": "research.cycle[4]",
+   "severity": "improve",
+   "issue": "„Versijuotą būklę“ is a machine-sounding rendering of versioned snapshot.",
+   "suggested": "Paskelbti naują versiją su tyrimo būklės duomenimis ir atnaujinti visus vertimus"
+  },
+  {
+   "key": "research.contribute",
+   "severity": "improve",
+   "issue": "„Sukurti pranešimą“ is an overly literal translation of opening an issue, and the sentence is cumbersome.",
+   "suggested": "Valstybės tarnautojai, teisininkai ir tyrėjai kviečiami teikti pasiūlymus dėl pataisymų, naujų šaltinių ar vertimo patobulinimų, sukurdami „GitHub“ platformoje issue arba pull request. Prašome nurodyti pirminio teisės akto šaltinį ir datą."
+  },
+  {
+   "key": "refs.intro",
+   "severity": "improve",
+   "issue": "„Pirminėmis vietomis internete“ is unnatural and incorrectly suggests original physical or geographical locations.",
+   "suggested": "Nuorodos pateikiamos tiesiogiai į pirminius šaltinius internete. Teisės aktai, administracinės taisyklės ir antriniai šalių profiliai pažymėti atskirai."
+  }
+ ],
+ "gemini": [
+  {
+   "key": "matrix.countries.LV.req",
+   "severity": "error",
+   "issue": "Section symbols (§§) are mistranslated as 'straipsniai' (articles) instead of '§'.",
+   "suggested": "Viešųjų pirkimų įstatymo §§ 18 ir 41: tinkamai surengtos išankstinės konsultacijos leidžia išvengti privalomo taikomos procedūros nutraukimo, kai gauta tik viena paraiška ar vienas pasiūlymas; taikomos ir kitos išimtys. Tai nėra visuotinė pareiga konsultuotis."
+  },
+  {
+   "key": "matrix.countries.SI.evidence",
+   "severity": "error",
+   "issue": "The slash and second clause ('/ OSS considerations') are omitted from the Lithuanian translation.",
+   "suggested": "Bendrasis pirkimo pasirengimas / atvirojo kodo svarstymai"
+  },
+  {
+   "key": "eu.dir_p",
+   "severity": "error",
+   "issue": "'Equal access' is mistranslated as 'vienodas galimybes' (equal opportunities) instead of 'vienodą prieigą'.",
+   "suggested": "40 straipsnis leidžia rengti preliminarias rinkos konsultacijas, tačiau jų bendrai neprivalo. 41 straipsnis reikalauja imtis priemonių konkurencijos iškraipymui išvengti, jei tiekėjai padėjo parengti procedūrą. Techninės specifikacijos turi užtikrinti vienodą prieigą; pirkimai turi atitikti skaidrumo, proporcingumo ir vienodo požiūrio principus. [EU1]"
+  },
+  {
+   "key": "eu.articles[2][1]",
+   "severity": "error",
+   "issue": "Directive 2014/24/EU Art. 41 uses 'kandidatų ar dalyvių' (without 'arba').",
+   "suggested": "Išankstinis kandidatų ar dalyvių dalyvavimas"
+  },
+  {
+   "key": "eu.articles[5][1]",
+   "severity": "error",
+   "issue": "Directive 2014/24/EU Art. 68 uses 'Gyvavimo ciklo sąnaudų skaičiavimas' rather than 'apskaičiavimas'.",
+   "suggested": "Gyvavimo ciklo sąnaudų skaičiavimas"
+  },
+  {
+   "key": "matrix.countries.FI.req",
+   "severity": "error",
+   "issue": "'Excluding VAT' is omitted and 'pajėgumų / įgyvendinimo' context should accurately reflect 'implementation alternatives' without adding unstated words.",
+   "suggested": "Įstatymas 519/2026, 65 §: rinkos tyrimas arba įgyvendinimo alternatyvų vertinimas pirkimams, kurių vertė viršija 10 mln. EUR neįskaitant PVM. Informacijos valdymo įstatymas 906/2019 taip pat reikalauja atitinkamų pokyčių poveikio vertinimų. Patikrinkite įsigaliojimo ir pereinamąsias nuostatas."
+  },
+  {
+   "key": "matrix.countries.LT.req",
+   "severity": "error",
+   "issue": "'Before tender' ('prieš skelbiamą pirkimą') is added in the Lithuanian text and does not match the English source.",
+   "suggested": "Viešųjų pirkimų įstatymo 27 straipsnis: privalomos konsultacijos dėl skelbiamo pirkimo, kuris nėra mažos vertės pirkimas, kai per pastaruosius 12 mėnesių paskutiniame palyginamame skelbiamame ne mažos vertės pirkime nebuvo gauta nė vieno arba buvo gautas tik vienas tinkamas pasiūlymas."
+  },
+  {
+   "key": "summary.p2",
+   "severity": "error",
+   "issue": "'Aiškiausi aiškiai nustatytų' repeats 'aišk-' awkwardly and distorts 'clearest examples of explicit'.",
+   "suggested": "Italija, Ispanija ir Portugalija yra ryškiausi aiškiai įtvirtintų preliminaraus programinės įrangos vertinimo ar pakartotinio naudojimo pareigų pavyzdžiai. Vokietijoje nustatytas kvalifikuotas federalinis atvirojo kodo prioritetas; Malta turi vyriausybės IRT politiką, reikalaujančią svarstyti atvirojo kodo programinę įrangą. Lenkija ir Slovakija siūlo glaudžiai susijusius alternatyvų analizės modelius."
+  },
+  {
+   "key": "matrix.th_evidence",
+   "severity": "error",
+   "issue": "'Expected evidence' means 'Tikėtini įrodymai' rather than 'Tikėtini įrodymai' in a plural/uncertain sense—actually 'Tikėtini įrodymai' is acceptable, so flag 'matrix.countries.GR.req' instead where 'tinkamumo patvirtinimas' misrenders 'relevance attestation' (relevancy/pertinence attestation).",
+   "suggested": "Įstatymas 4727/2020: EBPO aprašo taikomų skaitmeninių projektų aktualumo patvirtinimą, kuriuo nustatomas jų suderinamumas su nacionaline strategija. Dabartinę išsamią taikymo sritį būtina patikrinti pirminiuose teisės aktuose."
+  },
+  {
+   "key": "cta.p",
+   "severity": "improve",
+   "issue": "English technical terms 'pull request' and 'issue' are left untranslated instead of using natural Lithuanian developer phrasing.",
+   "suggested": "Open Source First kuriamas atvirai. Valstybės tarnautojai, teisininkai, tyrėjai, kūrėjai, vertėjai ir dirbtinio intelekto agentai: padėkite mums patikrinti jūsų šalies taisykles, pridėti šaltinių, peržiūrėti vertimą į jūsų kalbą arba pasiūlyti naują jurisdikciją. Pakeitimus siūlykite per „GitHub“ užklausas pakeisti kodą („pull request“) arba pranešimus apie triktis („issue“)."
+  },
+  {
+   "key": "site.project",
+   "severity": "improve",
+   "issue": "'Vykdomas Hermes Center' lacks a case ending on 'Hermes Center' in Lithuanian.",
+   "suggested": "Nuolatinis, dirbtinio intelekto agentų remiamas lyginamasis politikos tyrimų projektas, kurį vykdo „Hermes Center“"
+  },
+  {
+   "key": "matrix.reset",
+   "severity": "improve",
+   "issue": "'Atstatyti' is used for restoring/rebuilding rather than 'Atkurti' or 'Iš naujo nustatyti' for resetting filters.",
+   "suggested": "Iš naujo nustatyti"
+  },
+  {
+   "key": "matrix.countries.FR.req",
+   "severity": "improve",
+   "issue": "'Privačiąją debesiją naudojančias' is slightly wordy; 'privačiojoje debesijoje veikiančias' is more natural in Lithuanian ICT prose.",
+   "suggested": "Loi 2016-1321 16 straipsnis skatina atvirąjį kodą ir atviruosius formatus. Décret 2019-1088 reikalauja DINUM atitikties nuomonių taikomiems valstybės skaitmeniniams projektams; 2026-193 papildomai apima tam tikrus bendradarbiavimo įrankių rinkinius ir privačiojoje debesijoje veikiančias SaaS paslaugas. Ribas nustato įgyvendinamieji įsakymai."
+  }
+ ]
+}

@@ -1,0 +1,318 @@
+{
+ "lang": "fr",
+ "date": "2026-12-05",
+ "method": "Two independent LLM reviews through logged-in web chats (ChatGPT Free default model, temporary chat; Gemini web app default model), same prompt (scripts/review_prompt.py). Only edits flagged by both on the same words and judged safe were applied; everything else is for native-speaker review.",
+ "flagged_by_both": [
+  "cta.p",
+  "matrix.countries.AT.req",
+  "matrix.countries.LT.req",
+  "site.project"
+ ],
+ "applied": [
+  "cta.p"
+ ],
+ "chatgpt": [
+  {
+   "key": "site.project",
+   "severity": "error",
+   "issue": "The preposition and article in « du Hermes Center » are grammatically incorrect; the institution's name should be introduced with « de ».",
+   "suggested": "Un projet continu de recherche comparative sur les politiques publiques, mené par des agents, de Hermes Center"
+  },
+  {
+   "key": "cta.p",
+   "severity": "improve",
+   "issue": "« Se construit en open » is an unnatural Anglicism in French public-administration language.",
+   "suggested": "Open Source First se construit dans la transparence. Agents publics, juristes, chercheurs, développeurs, traducteurs et agents d’IA : aidez-nous à vérifier les règles de votre pays, à ajouter des sources, à relire votre langue ou à proposer une nouvelle juridiction. Proposez des modifications par pull request ou issue sur GitHub."
+  },
+  {
+   "key": "site.description",
+   "severity": "improve",
+   "issue": "« Recherche juridique et politique comparée » is awkward and can suggest political research rather than comparative legal and policy research.",
+   "suggested": "Recherche comparative en droit et en politiques publiques sur l’évaluation préalable des logiciels, leur réutilisation, la priorité accordée aux logiciels libres et la consultation du marché avant la passation des marchés publics dans l’ensemble des États membres de l’UE et au sein des institutions de l’UE."
+  },
+  {
+   "key": "summary.rows[3][1]",
+   "severity": "improve",
+   "issue": "« Examen architectural » is an unnatural calque in this context; « examen de l’architecture » is the appropriate technical formulation.",
+   "suggested": "Examen de l’architecture, examen technique ou économique par une autorité désignée"
+  },
+  {
+   "key": "matrix.th_force",
+   "severity": "error",
+   "issue": "« Portée juridique / champ » omits the meaning of legal force and is therefore incomplete.",
+   "suggested": "Force juridique / champ d’application"
+  },
+  {
+   "key": "matrix.countries.AT.req",
+   "severity": "error",
+   "issue": "The source describes default considerations, not necessarily formal criteria; « critères par défaut » changes the legal and administrative meaning.",
+   "suggested": "Cadre d’interopérabilité ; selon le profil national de la Commission, le logiciel libre et le coût total de possession doivent être pris en considération par défaut dans les nouveaux projets de services publics. Aucune obligation légale de comparaison n’a été vérifiée."
+  },
+  {
+   "key": "matrix.countries.LV.req",
+   "severity": "improve",
+   "issue": "« L’arrêt obligatoire des procédures » is an imprecise and unnatural rendering of mandatory discontinuation of procurement procedures.",
+   "suggested": "Loi sur les marchés publics, §§ 18 et 41 : une consultation préalable répondant aux conditions requises peut permettre d’éviter l’obligation de mettre fin à certaines procédures concernées ne comportant qu’un seul candidat ou une seule offre ; d’autres exceptions s’appliquent. Il ne s’agit pas d’une obligation générale de consultation."
+  },
+  {
+   "key": "matrix.countries.LT.req",
+   "severity": "error",
+   "issue": "« Achat annoncé » is not appropriate French procurement terminology for an advertised procurement procedure.",
+   "suggested": "Art. 27 : consultation obligatoire pour une procédure de passation annoncée portant sur un marché qui n’est pas de faible valeur lorsque la dernière procédure comparable annoncée, portant également sur un marché qui n’était pas de faible valeur et menée au cours des 12 mois précédents, n’a reçu aucune réponse appropriée ou n’en a reçu qu’une seule."
+  },
+  {
+   "key": "matrix.countries.PT.force",
+   "severity": "improve",
+   "issue": "« Comparaison / approbation légales conditionnelles » is an awkward nominal construction that does not read naturally in a legal classification.",
+   "suggested": "Obligation conditionnelle de comparaison et d’approbation légales"
+  },
+  {
+   "key": "matrix.countries.RO.req",
+   "severity": "error",
+   "issue": "The reference to Decision 824/2023 is grammatically incomplete because the definite article is missing before the number.",
+   "suggested": "Décision gouvernementale n° 941/2013, modifiée par la décision n° 824/2023 : examen technico-économique des projets TIC ; loi n° 242/2022 : obligations relatives à la plateforme d’interopérabilité."
+  },
+  {
+   "key": "matrix.countries.SK.force",
+   "severity": "error",
+   "issue": "« Évaluation légale » suggests an assessment that is lawful rather than one established by statute.",
+   "suggested": "Évaluation des projets informatiques prévue par la loi"
+  },
+  {
+   "key": "models.items[0].p",
+   "severity": "improve",
+   "issue": "« Logiciels libres / open source » is unnecessarily redundant and mixes two equivalent designations without a clear terminological rationale.",
+   "suggested": "Les art. 68–69 du CAD et les lignes directrices de l’AgID distinguent les logiciels développés sur mesure, les logiciels réutilisables provenant d’une autre administration publique, les logiciels libres, les solutions en nuage, les logiciels propriétaires et les combinaisons de ces différents modèles. L’évaluation porte sur les coûts du cycle de vie, les normes ouvertes et l’interopérabilité, la sécurité, la protection des données et les niveaux de service requis. Le recours à une licence propriétaire est autorisé lorsque l'impossibilité d'utiliser des solutions publiques réutilisables ou des logiciels libres adaptés est dûment motivée. [IT1] [IT2] [IT3] [IT4]"
+  },
+  {
+   "key": "models.items[0].out",
+   "severity": "improve",
+   "issue": "« Formulaire autonome uniforme » is an unnatural rendering of a universal standalone form.",
+   "suggested": "Évaluation comparative documentée ; une justification de fond est requise, mais aucun formulaire autonome uniforme n’est imposé."
+  },
+  {
+   "key": "models.items[1].p",
+   "severity": "improve",
+   "issue": "« Par des prestataires » is less precise than the procurement terminology « par l’intermédiaire de prestataires » for externally performed activities.",
+   "suggested": "L’article 157 de la Ley 40/2015 couvre l’acquisition, le développement et la maintenance d’une application tout au long de son cycle de vie, qu’ils soient réalisés en interne ou par l’intermédiaire de prestataires. Les administrations doivent consulter le répertoire central des applications réutilisables. La réutilisation de solutions adaptées, intégrales ou partielles, est obligatoire lorsque l’interopérabilité et la sécurité le permettent, sauf si des motifs d’efficacité justifient de ne pas y recourir. Le RD 203/2021 exige, le cas échéant, que les conclusions soient consignées dans le dossier de marché correspondant. [ES1] [ES2]"
+  },
+  {
+   "key": "models.items[2].p",
+   "severity": "error",
+   "issue": "The translation replaces the deliberately retained Portuguese legal term « parecer prévio » with a generic French expression, losing the specific legal designation.",
+   "suggested": "Le DL 107/2012, notamment ses art. 4 à 4-B, prévoit un contrôle préalable en matière de TIC pour les entités et les dépenses relevant de son champ d’application. Pour les achats de licences logicielles concernés, l’évaluation porte sur la disponibilité de logiciels libres adaptés et sur la comparaison des coûts totaux. Le régime prévoit une voie concurrentielle alternative fondée sur le coût total d’utilisation, sous réserve du respect des conditions légales. Le DL 33/2026, en vigueur depuis le 1er mai 2026, actualise le cadre réglementaire et transfère les fonctions concernées à l’ARTE. Lorsqu’un parecer prévio favorable et contraignant est requis, son absence peut entraîner la nullité ; les achats de moindre valeur ou exemptés peuvent relever de procédures différentes. Il convient de vérifier les seuils et le champ d’application détaillés pour chaque achat. [PT1] [PT2]"
+  },
+  {
+   "key": "models.items[2].note",
+   "severity": "improve",
+   "issue": "« Essais informatiques temporaires et gratuits » is understandable but less natural and less precise than terminology referring to software trials provided free of charge.",
+   "suggested": "<strong>Essais de logiciels en 2026 :</strong> le DL 177/2026 instaure un mécanisme facultatif distinct, entré en vigueur le 1er octobre 2026, permettant de tester temporairement et gratuitement des solutions informatiques avant la passation d’un marché. Ces essais portent sur les aspects techniques et fonctionnels, l’interopérabilité, la sécurité et l’adéquation aux besoins. Des garanties de publicité et de concurrence s’appliquent ; le recours à un essai avec un opérateur unique exige une justification particulière et la mise en place de garanties documentées. [PT3]"
+  },
+  {
+   "key": "models.items[3].p",
+   "severity": "improve",
+   "issue": "« Standards ouverts » is an Anglicism; « normes ouvertes » is the established French terminology in EU interoperability and public-administration contexts.",
+   "suggested": "L’EGovG §16a instaure une priorité assortie de réserves en faveur de l’acquisition de logiciels libres et de l’utilisation de normes ouvertes par les autorités fédérales. La formulation <em>sollen</em> exprime une obligation de principe plus forte qu’une simple recommandation, sans toutefois interdire absolument le recours aux logiciels propriétaires. Le texte ne prévoit pas de formulaire d’évaluation en six catégories comparable au modèle italien. Les règles applicables dans les Länder doivent être examinées séparément. [DE1]"
+  },
+  {
+   "key": "models.items[4].p",
+   "severity": "improve",
+   "issue": "« Logiciels libres économiquement avantageux » can suggest that the software itself must be inexpensive, whereas the source refers to cost-effective OSS.",
+   "suggested": "La politique GMICT P 0097 v3.0 de la MITA prévoit la prise en considération active des logiciels libres présentant un bon rapport coût-efficacité, des coûts du cycle de vie et de transition, l’examen préalable des logiciels libres gouvernementaux existants susceptibles d’être réutilisés, ainsi qu'une justification adéquate de la non-réutilisation lorsqu’elle est demandée. Il s’agit d’une politique gouvernementale en matière de TIC et non d’un texte législatif primaire relatif aux marchés publics. [MT1]"
+  },
+  {
+   "key": "models.small[0].p",
+   "severity": "error",
+   "issue": "« Valeurs estimées » does not accurately convey the procurement concept of estimated values in this context; the reference is to estimated contract values.",
+   "suggested": "L’article 83 impose aux pouvoirs adjudicateurs concernés d’examiner les ressources internes, les autres moyens de satisfaire les besoins, les possibilités offertes par le marché, les valeurs estimées des marchés et les risques. Une étude de faisabilité existante et pertinente peut constituer un justificatif, à condition de satisfaire aux exigences de contenu prévues par la loi. [PL1]"
+  },
+  {
+   "key": "models.small[2].p",
+   "severity": "improve",
+   "issue": "« Analyse obligatoire du marché avant la passation » is less natural than the established formulation « analyse préalable du marché ».",
+   "suggested": "L’art. 198, tel que modifié en 2026, renforce l’obligation d’effectuer une analyse préalable du marché et de consulter les opérateurs économiques sur les spécifications pour les marchés relevant de son champ d’application. Cette consultation permet aux fournisseurs de signaler les exigences susceptibles de restreindre la concurrence. [HR1] [HR2] [HR3]"
+  },
+  {
+   "key": "models.small[3].p",
+   "severity": "improve",
+   "issue": "« Marchés de valeur élevée » is an unnatural calque; « marchés de montant élevé » is more idiomatic in French procurement terminology.",
+   "suggested": "La loi 519/2026 modifie le §65 : une analyse du marché ou des différentes modalités de mise en œuvre doit être réalisée pour les marchés d’un montant supérieur à 10 M€. Le régime relatif à la gestion de l’information traite séparément des incidences et des risques des modifications pertinentes. [FI1] [FI2]"
+  },
+  {
+   "key": "models.small[5].p",
+   "severity": "improve",
+   "issue": "« Marchés répétés » is not a sufficiently precise rendering of repeat-procurement scenarios, and « à réponse unique » is not the appropriate procurement terminology.",
+   "suggested": "La Lituanie impose une consultation du marché dans certains cas définis de nouvelles procédures de passation lorsque les procédures précédentes comparables n’ont reçu qu’un nombre insuffisant de réponses appropriées. La Lettonie considère une consultation préalable répondant aux conditions requises comme une exception à l’obligation de mettre fin à certaines procédures ne comportant qu’une seule réponse. Dans les deux pays, ces règles concernent la concurrence et non les licences logicielles. [LT1] [LT2] [LV1] [LV2]"
+  },
+  {
+   "key": "method.intro",
+   "severity": "improve",
+   "issue": "« Modèle commun de justificatifs » is an unnatural rendering of a shared evidence model; the intended meaning is a common framework for documenting evidence.",
+   "suggested": "Un cadre commun de collecte et de documentation des éléments probants peut être adapté aux exigences juridiques propres à chaque pays. Les modules suivants constituent une méthodologie proposée et non un modèle imposé par l’UE."
+  },
+  {
+   "key": "method.th_evidence",
+   "severity": "improve",
+   "issue": "« Justificatifs à recueillir » is too narrow for evidence that may include analyses, records and assessments.",
+   "suggested": "Éléments à documenter"
+  },
+  {
+   "key": "method.modules[7][1]",
+   "severity": "error",
+   "issue": "« Standards ouverts » should be replaced with the established French term « normes ouvertes » in the EU interoperability context.",
+   "suggested": "Normes ouvertes, interopérabilité, sécurité et protection des données"
+  },
+  {
+   "key": "method.modules[8][1]",
+   "severity": "improve",
+   "issue": "« Preuves de concept » is a literal calque; « preuves de faisabilité » or the commonly used « démonstrations de faisabilité » is more idiomatic.",
+   "suggested": "Démonstrations, démonstrations de faisabilité et essais contrôlés"
+  },
+  {
+   "key": "method.check_count",
+   "severity": "error",
+   "issue": "« Modules complétés » is an unnatural English-influenced construction in French; the correct expression is « modules terminés ».",
+   "suggested": "{n} / {total} modules terminés"
+  },
+  {
+   "key": "platform.rows[4][1]",
+   "severity": "improve",
+   "issue": "« Sélection préalable » is ambiguous and can suggest a preliminary selection procedure rather than the rationale for choosing a solution before procurement.",
+   "suggested": "Consigne les motifs du choix de la solution en amont de la passation du marché"
+  },
+  {
+   "key": "platform.flow[1]",
+   "severity": "improve",
+   "issue": "« Moteur commun de justificatifs » is an unnatural calque and does not adequately convey an engine for producing and managing assessment evidence.",
+   "suggested": "Moteur commun de production des éléments probants technico-économiques"
+  },
+  {
+   "key": "platform.safeguards",
+   "severity": "error",
+   "issue": "« Exposer les critères et justificatifs » is not idiomatic in this context; the platform should make the criteria and supporting evidence transparent.",
+   "suggested": "Une telle plateforme doit préserver la neutralité technologique, rendre transparents les critères et les éléments probants sur lesquels reposent ses conclusions, déclarer les conflits d’intérêts et éviter de conférer des avantages indus aux fournisseurs participants. Elle doit assister les organismes d’approbation désignés, tels que l’ARTE, la DINUM ou la DIA, sans se substituer à eux. La recherche préalable à la passation d’un marché ne constitue pas une décision d’attribution. [EU1] [EU2] [EU3]"
+  },
+  {
+   "key": "research.intro",
+   "severity": "improve",
+   "issue": "« Programme de recherche vivant » and « agents de recherche fondés sur l’IA » sound like literal translations; « programme évolutif » and « agents de recherche utilisant l’IA » are more natural.",
+   "suggested": "Open Source First n’est pas un rapport figé. Il s’agit d’un programme de recherche évolutif : des agents de recherche utilisant l’IA, supervisés et évalués par des chercheurs humains, vérifient périodiquement à nouveau chaque source, recherchent les nouveaux textes législatifs et la jurisprudence, et approfondissent l’analyse pays par pays. Chaque modification est enregistrée dans une nouvelle version du dépôt Git public, de sorte que chaque affirmation puisse être retracée jusqu’à sa source et à la date de sa vérification."
+  },
+  {
+   "key": "research.cycle[1]",
+   "severity": "improve",
+   "issue": "« Texte primaire » is an unnecessary calque; « texte original » or « texte juridique source » is more natural in French legal research.",
+   "suggested": "Vérifier chaque lien vers une source et chaque citation à partir du texte juridique original"
+  },
+  {
+   "key": "research.cycle[3]",
+   "severity": "improve",
+   "issue": "« Relecture par des chercheurs » does not fully convey peer review, which is an evaluation by peers rather than merely proofreading.",
+   "suggested": "Évaluation par les pairs, menée par des chercheurs et des agents publics"
+  },
+  {
+   "key": "research.contribute",
+   "severity": "improve",
+   "issue": "« Issue » and « pull request » are retained as English interface terminology without explanation, making the sentence less accessible to French-speaking public officers.",
+   "suggested": "Les agents publics, juristes et chercheurs sont invités à proposer des corrections, de nouvelles sources ou des améliorations de traduction en ouvrant un ticket ou une demande de fusion sur GitHub. Veuillez citer le texte juridique original et indiquer sa date."
+  },
+  {
+   "key": "refs.items.EU1[1]",
+   "severity": "error",
+   "issue": "The official French terminology of Directive 2014/24/EU uses « critères d’attribution » and « coût du cycle de vie »; the reference is otherwise correct, but the article references should use consistent French legal citation typography.",
+   "suggested": "Directive 2014/24/UE, texte consolidé — art. 18, 40 à 42, 67 et 68"
+  },
+  {
+   "key": "refs.items.EU2[1]",
+   "severity": "improve",
+   "issue": "The French institutional name is more naturally rendered as « acte pour une Europe interopérable », rather than repeating « règlement » as both the instrument type and its title.",
+   "suggested": "Règlement (UE) 2024/903 — Acte pour une Europe interopérable"
+  }
+ ],
+ "gemini": [
+  {
+   "key": "cta.p",
+   "severity": "improve",
+   "issue": "The anglicism 'en open' sounds unnatural in French public-administration style.",
+   "suggested": "Open Source First se construit ouvertement. Agents publics, juristes, chercheurs, développeurs, traducteurs et agents d’IA : aidez-nous à vérifier les règles de votre pays, à ajouter des sources, à relire votre langue ou à proposer une nouvelle juridiction. Proposez des modifications par pull request ou issue sur GitHub."
+  },
+  {
+   "key": "site.project",
+   "severity": "improve",
+   "issue": "'Du Hermes Center' is slightly awkward before a masculine proper noun starting with H; 'du Hermes Center' or 'menée par des agents' reads more smoothly.",
+   "suggested": "Un projet continu de recherche comparative sur les politiques publiques, mené par des agents, du Hermes Center"
+  },
+  {
+   "key": "eu.dir_p",
+   "severity": "improve",
+   "issue": "Directive 2014/24/EU uses the singular 'consultation préliminaire du marché' or 'consultations préalables du marché', and 'passation de marchés' is more idiomatic than 'passation des marchés'.",
+   "suggested": "L’article 40 permet les consultations préliminaires du marché sans les imposer de manière générale. L’article 41 exige des mesures pour éviter toute distorsion de concurrence lorsque des fournisseurs ont participé à la préparation de la procédure. Les spécifications techniques doivent permettre l’égalité d’accès ; la passation de marchés doit respecter les principes de transparence, de proportionnalité et d’égalité de traitement. [EU1]"
+  },
+  {
+   "key": "eu.articles[0][1]",
+   "severity": "improve",
+   "issue": "In French EU procurement terminology, 'Principes de passation de marchés' is more natural than 'Principes de la passation de marchés'.",
+   "suggested": "Principes de passation de marchés"
+  },
+  {
+   "key": "eu.articles[1][1]",
+   "severity": "improve",
+   "issue": "Directive 2014/24/EU Article 40 uses the singular 'Consultation préliminaire du marché'.",
+   "suggested": "Consultation préliminaire du marché"
+  },
+  {
+   "key": "eu.iea_h",
+   "severity": "error",
+   "issue": "The official French short title of Regulation (EU) 2024/903 is 'règlement sur une Europe interopérable', not 'Règlement pour une Europe interopérable'.",
+   "suggested": "Règlement (UE) 2024/903 — Règlement sur une Europe interopérable"
+  },
+  {
+   "key": "eu.policy_p",
+   "severity": "error",
+   "issue": "The French translation omits 'national context' ('contexte national') at the end of the sentence.",
+   "suggested": "La COM(2026) 503 sur la souveraineté technologique européenne et la stratégie de l’UE en matière de logiciel libre ouvre la voie à des orientations et à un soutien en faveur du logiciel libre dans les marchés publics. Il s’agit d’une communication et non d’une nouvelle obligation directement contraignante en matière de marchés. L’OSOR de la Commission et les études sur les achats publics d’innovation fournissent le contexte national. [EU3] [EU4] [EU6]"
+  },
+  {
+   "key": "matrix.countries.AT.req",
+   "severity": "error",
+   "issue": "In French public-procurement terminology, 'total cost of ownership' is rendered as 'coût total de possession' or 'coût complet', and 'default considerations' means 'options par défaut' rather than 'critères par défaut' (which implies award/selection criteria).",
+   "suggested": "Cadre d’interopérabilité ; selon le profil pays de la Commission, le logiciel libre et le coût total de possession sont des options par défaut pour les nouveaux projets de services publics. Pas d’obligation légale de comparaison vérifiée."
+  },
+  {
+   "key": "matrix.countries.HR.req",
+   "severity": "improve",
+   "issue": "'De valeur élevée' is slightly literal; 'de montant élevé' or 'de grande valeur' is more idiomatic in French procurement prose.",
+   "suggested": "Art. 198, modifié par NN 48/2026 : analyse préalable du marché ; les procédures de fournitures et de services de montant élevé concernées exigent une consultation sur les projets de documents, en principe d’au moins sept jours. Vérifier les dérogations et le règlement d’application."
+  },
+  {
+   "key": "matrix.countries.FR.req",
+   "severity": "error",
+   "issue": "'Décret 2026-193' is rendered without its legal instrument type ('décret') and omits the indefinite article before 'cloud privé'.",
+   "suggested": "Loi 2016-1321 (loi pour une République numérique), art. 16 : encouragement de l’utilisation des logiciels libres et des formats ouverts. Le décret 2019-1088 impose l’avis conforme de la DINUM pour les projets numériques de l’État concernés ; le décret 2026-193 y ajoute certaines suites collaboratives et offres SaaS recourant à un cloud privé. Seuils fixés par arrêtés d’application."
+  },
+  {
+   "key": "matrix.countries.DE.req",
+   "severity": "error",
+   "issue": "German 'sollen' in statutory drafting ('EGovG §16a') is a binding 'soll-Vorschrift' rather than a mere 'en principe', and 'open standards' is 'standards ouverts' or 'normes ouvertes'.",
+   "suggested": "EGovG §16a (niveau fédéral) : les autorités doivent recourir à des normes ouvertes et privilégier le logiciel libre pour les logiciels nouvellement acquis. Pas d’interdiction absolue ; les Länder peuvent avoir leurs propres règles."
+  },
+  {
+   "key": "matrix.countries.LT.req",
+   "severity": "improve",
+   "issue": "Repeating 'autre que de faible valeur' twice in one clause is repetitive; 'non soumi aux règles de faible valeur' or streamlining the second occurrence improves readability.",
+   "suggested": "Art. 27 : consultation obligatoire pour un achat annoncé non de faible valeur lorsque le dernier achat comparable annoncé au cours des 12 mois précédents n’a reçu aucune réponse appropriée ou une seule."
+  },
+  {
+   "key": "matrix.countries.NL.req",
+   "severity": "improve",
+   "issue": "'Politique TIC du gouvernement' is slightly stiff; 'Politique gouvernementale en matière de TIC' matches the wording used elsewhere in the matrix.",
+   "suggested": "Politique gouvernementale en matière de TIC : les normes ouvertes pertinentes figurant sur la liste doivent être utilisées, ou les écarts justifiés, pour les achats TIC concernés à partir de 50 000 €. Distinct d’une comparaison avec le logiciel libre."
+  },
+  {
+   "key": "matrix.countries.PT.req",
+   "severity": "error",
+   "issue": "'DL 107/2012, art. 4 à 4-B, modifié par le DL 33/2026' has mismatched gender agreement ('modifié' should agree with 'DL' or 'décret-loi', and 'DL 177/2026' is masculine).",
+   "suggested": "DL 107/2012, art. 4 à 4-B, tel que modifié par le DL 33/2026 : évaluation du logiciel libre et du coût total pour les licences logicielles concernées et avis préalables en matière de TIC. Le DL 177/2026 autorise séparément des essais contrôlés de logiciels."
+  }
+ ]
+}

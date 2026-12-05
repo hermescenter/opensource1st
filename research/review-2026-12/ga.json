@@ -1,0 +1,337 @@
+{
+ "lang": "ga",
+ "date": "2026-12-05",
+ "method": "Two independent LLM reviews through logged-in web chats (ChatGPT Free default model, temporary chat; Gemini web app default model), same prompt (scripts/review_prompt.py). Only edits flagged by both on the same words and judged safe were applied; everything else is for native-speaker review.",
+ "flagged_by_both": [
+  "cta.p",
+  "matrix.count",
+  "matrix.countries.IT.req",
+  "site.project",
+  "site.tagline",
+  "summary.p2",
+  "summary.rows[0][1]"
+ ],
+ "applied": [],
+ "chatgpt": [
+  {
+   "key": "cta.p",
+   "severity": "error",
+   "issue": "The final imperative switches from plural to singular, although the passage consistently addresses contributors in the plural.",
+   "suggested": "Tá Open Source First á fhorbairt go hoscailte. Oifigigh phoiblí, dlíodóirí, taighdeoirí, forbróirí, aistritheoirí agus gníomhairí AI: cabhraígí linn rialacha bhur dtíre a fhíorú, foinsí a chur leis, bhur dteanga a athbhreithniú nó dlínse nua a mholadh. Moligí athruithe trí iarratais ar tharraingt (pull requests) nó trí shaincheisteanna (issues) ar GitHub."
+  },
+  {
+   "key": "cta.agents",
+   "severity": "error",
+   "issue": "Cuir leis le do is grammatically awkward and does not naturally convey contributing with the assistance of an AI agent.",
+   "suggested": "Déan rannchuidiú le cabhair ó do ghníomhaire AI"
+  },
+  {
+   "key": "cta.github",
+   "severity": "improve",
+   "issue": "Cuir le GitHub suggests adding something to GitHub rather than contributing to the project through GitHub.",
+   "suggested": "Déan rannchuidiú ar GitHub"
+  },
+  {
+   "key": "site.project",
+   "severity": "error",
+   "issue": "Gníomhaireach is an unnatural calque of agentic and the construction describing the research project is awkward.",
+   "suggested": "Tionscadal leanúnach taighde beartais chomparáidigh de chuid Ionad Hermes, a úsáideann gníomhairí"
+  },
+  {
+   "key": "site.tagline",
+   "severity": "improve",
+   "issue": "Meastóireacht ar bhogearraí roimh sholáthar poiblí is understandable but pre-market evaluation is more accurately conveyed by measúnú réamhsholáthair.",
+   "suggested": "Measúnú réamhsholáthair ar bhogearraí i gcomhthéacs an tsoláthair phoiblí Eorpaigh"
+  },
+  {
+   "key": "site.description",
+   "severity": "improve",
+   "issue": "Réamh-mheastóireacht is an awkward construction and the repeated preposition sequence makes the sentence sound translated.",
+   "suggested": "Taighde comparáideach dlí agus beartais ar réamh-mheasúnú bogearraí, ar athúsáid, ar thosaíocht do bhogearraí foinse oscailte agus ar chomhairliúchán margaidh sula ndéantar soláthar poiblí sna 27 mBallstát den AE agus in institiúidí an AE."
+  },
+  {
+   "key": "site.translation_disclaimer",
+   "severity": "improve",
+   "issue": "The construction is cumbersome and the formulation about legal texts having precedence is less natural than a direct statement that they take precedence.",
+   "suggested": "Ullmhaíodh an t-aistriúchán seo le cúnamh meaisín agus rinneadh athbhreithniú téarmaíochta air. Is é an leagan Béarla an téacs tagartha; is ag na príomhthéacsanna dlí ina dteangacha oifigiúla féin a bheidh an tosaíocht i gcónaí."
+  },
+  {
+   "key": "summary.p2",
+   "severity": "improve",
+   "issue": "Tairgeann is an unnatural rendering of offer in this context; cuireann ... ar fáil is more idiomatic.",
+   "suggested": "Is iad <strong>an Iodáil, an Spáinn agus an Phortaingéil</strong> na samplaí is soiléire d’oibleagáidí sainráite maidir le réamh-mheasúnú nó athúsáid bogearraí. Tá tosaíocht cháilithe chónaidhme ag <strong>an nGearmáin</strong> do OSS; tá beartas TFC rialtais ag <strong>Málta</strong> lena gceanglaítear OSS a bhreithniú. Cuireann <strong>an Pholainn</strong> agus <strong>an tSlóvaic</strong> samhlacha an-chosúla d’anailís ar réitigh mhalartacha ar fáil."
+  },
+  {
+   "key": "summary.rows[0][1]",
+   "severity": "improve",
+   "issue": "Cineálacha cur chuige maidir le fáil is an unnatural nominal construction for acquisition approaches.",
+   "suggested": "Bogearraí éagsúla agus cuir chuige éagsúla maidir lena bhfáil"
+  },
+  {
+   "key": "summary.rows[3][1]",
+   "severity": "improve",
+   "issue": "Athbhreithniú ailtireachta is understandable but the English refers to a review covering three possible dimensions, not necessarily a review of architecture.",
+   "suggested": "Athbhreithniú ar ghnéithe ailtireachta, teicniúla nó eacnamaíocha ag údarás ainmnithe"
+  },
+  {
+   "key": "summary.scope",
+   "severity": "error",
+   "issue": "Réamh-mhapáil and mapáil are unnatural calques in formal Irish; the quotation also needs a more idiomatic formulation.",
+   "suggested": "Is réamh-mhiondealú dlíthiúil é seo, ní tuairim dhlíthiúil a bhaineann le dlínse ar leith. Clúdaíonn sé na 27 mBallstát go léir, ach ní scrúdaíonn sé go cuimsitheach an reachtaíocht réigiúnach, na heisceachtaí, na horduithe cur chun feidhme ná na leasuithe a rinneadh ina dhiaidh sin. Is bearna sa taighde é “Níor sainaithníodh aon choibhéis”, ní cruthúnas nach ann d’aon choibhéis. Is ag na príomhthéacsanna dlí agus ag na leaganacha ina dteangacha áitiúla atá an tosaíocht."
+  },
+  {
+   "key": "eu.dir_p",
+   "severity": "error",
+   "issue": "Comhréireacht is the correct legal concept, but the official procurement principle of equal treatment is better rendered as cóir chomhionann rather than cóir chomhionann in an abstract sense of respect; the sentence should use the established formulation of treating equally.",
+   "suggested": "Ceadaítear le hAirteagal 40 comhairliúcháin mhargaidh roimh ré, ach ní fhorchuirtear oibleagáid ghinearálta iad a dhéanamh leis. Ceanglaítear le hAirteagal 41 bearta a dhéanamh chun saobhadh iomaíochta a chosc i gcás inar chuidigh soláthraithe le hullmhú an nós imeachta. Ní mór rochtain chomhionann a áirithiú leis na sonraíochtaí teicniúla; agus ní mór prionsabail na trédhearcachta, na comhréireachta agus na córa comhionainne a urramú sa soláthar. [EU1]"
+  },
+  {
+   "key": "eu.articles[1][1]",
+   "severity": "improve",
+   "issue": "The established procurement terminology is more naturally expressed as comhairliúcháin mhargaidh roimh ré.",
+   "suggested": "Comhairliúcháin mhargaidh roimh ré"
+  },
+  {
+   "key": "eu.iea_p",
+   "severity": "improve",
+   "issue": "Tugtar tús áite do réitigh gan ceadúnú srianta is an wrong construction for solutions without restrictive licensing conditions.",
+   "suggested": "Ceanglaítear le hAirteagal 3 measúnú a dhéanamh sula ndéanfar cinneadh maidir le ceanglais cheangailteacha nua nó ceanglais cheangailteacha a athraíodh go substaintiúil, ar ceanglais iad a dhéanann difear d’idir-inoibritheacht thrasteorann seirbhísí poiblí digiteacha tras-Eorpacha. Leagtar síos in Airteagal 4 rialacha maidir le comhroinnt agus athúsáid, agus tugtar tús áite, laistigh de raon feidhme an Rialacháin, do réitigh nach bhfuil srianta ceadúnúcháin ag gabháil leo i gcás ina bhfuil siad coibhéiseach ó thaobh feidhme de. Ní measúnú cuimsitheach ar sholáthar bogearraí é seo. [EU2]"
+  },
+  {
+   "key": "eu.policy_p",
+   "severity": "improve",
+   "issue": "Díríonn ... ar suggests a literal translation of points toward; the policy direction is better conveyed as léiríonn ... treo i dtreo.",
+   "suggested": "Léiríonn COM(2026) 503 maidir le ceannasacht theicneolaíoch na hEorpa agus straitéis foinse oscailte an AE treo beartais lena gcuirtear treoir agus tacaíocht chun cinn maidir le húsáid OSS sa soláthar poiblí. Is teachtaireacht ón gCoimisiún í, ní dualgas nua soláthair atá ceangailteach go díreach. Cuireann OSOR an Choimisiúin agus na staidéir ar sholáthar nuálaíochta comhthéacs náisiúnta ar fáil. [EU3] [EU4] [EU6]"
+  },
+  {
+   "key": "matrix.count",
+   "severity": "improve",
+   "issue": "The noun following a dynamic number creates a potential grammatical agreement problem.",
+   "suggested": "{n} as {total} san iomlán"
+  },
+  {
+   "key": "matrix.countries.HR.req",
+   "severity": "improve",
+   "issue": "Dréacht-doiciméid is an unnecessarily literal compound and the sentence would read more naturally with dréachtdhoiciméid.",
+   "suggested": "Art. 198, arna leasú le NN 48/2026: réamhanailís margaidh; ceanglaítear le nósanna imeachta cumhdaithe ardluacha maidir le soláthairtí agus seirbhísí comhairliúchán a dhéanamh ar dhréachtdhoiciméid, seacht lá ar a laghad de ghnáth. Seiceáil na heisceachtaí agus an rialachán cur chun feidhme."
+  },
+  {
+   "key": "matrix.countries.GR.evidence",
+   "severity": "improve",
+   "issue": "Fianú is less natural in this administrative context than deimhniú or dearbhú.",
+   "suggested": "Deimhniú ábharthachta"
+  },
+  {
+   "key": "matrix.countries.IT.req",
+   "severity": "improve",
+   "issue": "The formulation is overly compressed and the terminology for reasoned justification is awkward.",
+   "suggested": "Ceanglaítear le hAirteagail 68–69 den CAD agus le treoir AgID comparáid theicniúil-eacnamaíoch a dhéanamh, tosaíocht a thabhairt d’athúsáid agus OSS a mheasúnú, agus cúiseanna cuí a thabhairt sula gceadaítear ceadúnú dílseánaigh."
+  },
+  {
+   "key": "models.items[0].p",
+   "severity": "error",
+   "issue": "Is incheadaithe ceadúnú is an unnatural word order and the final clause obscures the requirement to justify why adequate reuse or OSS solutions cannot be used.",
+   "suggested": "Déantar idirdhealú in Airteagail 68–69 den CAD agus i dtreoirlínte AgID idir bogearraí saincheaptha, bogearraí ar féidir iad a athúsáid ó riarachán poiblí eile, bogearraí saora agus foinse oscailte, réitigh néalríomhaireachta, bogearraí dílseánaigh agus teaglamaí de na samhlacha sin. Déantar measúnú ar chostais saolré, ar chaighdeáin oscailte agus ar idir-inoibritheacht, ar shlándáil, ar chosaint sonraí agus ar na leibhéil seirbhíse is gá. Ceadaítear ceadúnú dílseánaigh i gcás ina dtugtar údar cuí leis an gcinneadh nach féidir réitigh leordhóthanacha athúsáide poiblí nó foinse oscailte a úsáid. [IT1] [IT2] [IT3] [IT4]"
+  },
+  {
+   "key": "models.items[0].flow[3]",
+   "severity": "improve",
+   "issue": "Doiciméadaigh na cúiseanna is understandable but the imperative construction is somewhat mechanical in this procedural context.",
+   "suggested": "Mura bhfuil siad oiriúnach: déan na cúiseanna a thaifeadadh agus cuir na cineálacha cur chuige eile maidir le fáil atá ceadaithe i gcomparáid lena chéile"
+  },
+  {
+   "key": "models.items[1].p",
+   "severity": "improve",
+   "issue": "The opening clause is cumbersome and the distinction between internal performance and performance through contractors can be expressed more naturally.",
+   "suggested": "Baineann Airteagal 157 de Ley 40/2015 le fáil, forbairt agus cothabháil feidhmchláir le linn a shaolré, bíodh na gníomhaíochtaí sin á ndéanamh ag an riarachán féin nó ag conraitheoirí thar a cheann. Ní mór do na riaracháin an t-eolaire lárnach d’fheidhmchláir in-athúsáidte a chuardach. Tá sé éigeantach réitigh iomlána nó pháirteacha oiriúnacha a athúsáid i gcás ina gceadaíonn na ceanglais idir-inoibritheachta agus slándála é sin, mura dtugtar údar leordhóthanach gan iad a athúsáid ar fhorais éifeachtúlachta. Ceanglaítear le RD 203/2021 na conclúidí a thaifeadadh sa chomhad soláthair comhfhreagrach i gcás inarb infheidhme. [ES1] [ES2]"
+  },
+  {
+   "key": "models.items[2].p",
+   "severity": "error",
+   "issue": "The translation of nullity as neamhniú is potentially misleading because it suggests annulment rather than the legal consequence of the relevant act being null.",
+   "suggested": "Déantar foráil in DL 107/2012, lena n-áirítear Airteagail 4–4-B, d’athbhreithniú TFC roimh ré ar eintitis agus ar chaiteachas atá faoina raon feidhme. I gcás ceannach ceadúnas bogearraí atá cumhdaithe, áirítear sa mheasúnú infhaighteacht réiteach OSS leordhóthanach agus comparáid idir na costais iomlána. Ceadaítear leis an gcóras bealach iomaíoch malartach atá bunaithe ar chostas iomlán na húsáide, faoi réir na gcoinníollacha reachtúla. Leasaítear an creat le DL 33/2026, atá i bhfeidhm ón 1 Bealtaine 2026, agus aistrítear na feidhmeanna ábhartha chuig ARTE dá bharr. I gcás ina gceanglaítear tuairim dhearfach cheangailteach a fháil roimh ré, d’fhéadfadh an gníomh lena mbaineann a bheith ar neamhní mura bhfaightear an tuairim sin; d’fhéadfadh nósanna imeachta éagsúla a bheith i gceist maidir le cásanna ar luach níos ísle nó cásanna atá díolmhaithe. Seiceáil na tairseacha mionsonraithe agus raon feidhme na rialacha maidir le gach ceannach. [PT1] [PT2]"
+  },
+  {
+   "key": "models.items[3].p",
+   "severity": "error",
+   "issue": "Fáil foinse oscailte is an incorrect construction for acquisition of open-source software.",
+   "suggested": "Bunaítear le §16a den EGovG tosaíocht cháilithe maidir le bogearraí foinse oscailte a fháil agus caighdeáin oscailte a úsáid ag údaráis chónaidhme. Tá brí níos láidre le <em>sollen</em> ná moladh amháin, ach ní hionann é agus toirmeasc iomlán ar bhogearraí dílseánaigh. Ní fhorordaítear leis foirm mheasúnaithe sé chatagóir den chineál atá san Iodáil. Ní mór rialacha na Länder a athbhreithniú ar leithligh. [DE1]"
+  },
+  {
+   "key": "models.small[2].p",
+   "severity": "error",
+   "issue": "Soláthairtí cumhdaithe refers to covered supplies or goods rather than covered procurement procedures.",
+   "suggested": "Neartaítear le hAirteagal 198, arna leasú in 2026, an oibleagáid réamhanailís mhargaidh a dhéanamh agus comhairliúchán a dhéanamh ar shonraíochtaí i gcás nósanna imeachta soláthair atá faoina raon feidhme. Tugtar deis do sholáthraithe leis an bpróiseas comhairliúcháin aird a tharraingt ar cheanglais a d’fhéadfadh srian a chur ar an iomaíocht. [HR1] [HR2] [HR3]"
+  },
+  {
+   "key": "method.intro",
+   "severity": "improve",
+   "issue": "Modúil ... modheolaíocht mholta is a slightly awkward construction; the sentence can distinguish the proposed modules from a mandatory EU template more naturally.",
+   "suggested": "Is féidir samhail fianaise chomhroinnte a chur in oiriúint do cheanglais dhlíthiúla shonracha gach tíre. Is modúil iad na cinn seo a leanas atá molta mar mhodheolaíocht, agus ní teimpléad iad atá sainordaithe ag an AE."
+  },
+  {
+   "key": "method.modules[0][0]",
+   "severity": "improve",
+   "issue": "Anailís riachtanas is unnecessarily singular and less idiomatic as a heading for needs analysis.",
+   "suggested": "Anailís ar riachtanais"
+  },
+  {
+   "key": "method.modules[2][1]",
+   "severity": "improve",
+   "issue": "Cuardaigh dhoiciméadaithe is an unnatural nominal construction.",
+   "suggested": "Taifid dhoiciméadaithe ar chuardaigh i gcatalóga náisiúnta agus i gcatalóga an AE"
+  },
+  {
+   "key": "method.modules[5][0]",
+   "severity": "improve",
+   "issue": "Déan nó ceannaigh is a literal rendering of the English shorthand and sounds unnatural as a formal methodology heading.",
+   "suggested": "Forbairt inmheánach nó ceannach seachtrach"
+  },
+  {
+   "key": "method.modules[6][1]",
+   "severity": "improve",
+   "issue": "Scor does not accurately express exit in the context of ending reliance on a software solution or supplier.",
+   "suggested": "Costas iomlán na húinéireachta, cothabháil, comhtháthú, aistriú agus deireadh a chur leis an réiteach"
+  },
+  {
+   "key": "method.check_note",
+   "severity": "improve",
+   "issue": "Roghnúcháin is less natural than roghanna for selections made in an interactive checklist.",
+   "suggested": "Seicliosta idirghníomhach áitiúil — ní stóráiltear na roghanna ach amháin i do bhrabhsálaí."
+  },
+  {
+   "key": "platform.intro",
+   "severity": "improve",
+   "issue": "Ní hé an deis ach ... ach is an awkward construction that does not clearly convey that the opportunity goes beyond creating a catalogue or portal.",
+   "suggested": "Ní bhaineann an deis le catalóg bogearraí nó tairseach tairiscintí leictreonach a chruthú amháin, ach le tacaíocht a thabhairt don phróiseas cinnteoireachta doiciméadaithe a dhéantar sula dtosaítear ar an soláthar."
+  },
+  {
+   "key": "platform.rows[2][1]",
+   "severity": "error",
+   "issue": "The Irish is a noun phrase rather than the verb-led description used in the corresponding table row.",
+   "suggested": "Measann sé costais saolré agus déanann sé measúnú ar athúsáid"
+  },
+  {
+   "key": "platform.rows[4][1]",
+   "severity": "improve",
+   "issue": "Réamhroghnú is an awkward rendering of preliminary selection in this procurement context.",
+   "suggested": "Déanann sé an réasúnaíocht atá mar bhonn leis an réamhroghnú a thaifeadadh"
+  },
+  {
+   "key": "platform.prio",
+   "severity": "improve",
+   "issue": "The opening infinitive Díriú lacks a finite verb and the overall passage is more natural with an explicit recommendation.",
+   "suggested": "Ba cheart díriú ar dtús ar an Iodáil, ar an Spáinn agus ar an bPortaingéil, áit a bhfuil an cás úsáide díreach a bhaineann go sonrach le bogearraí thar a bheith soiléir. Cuireann an Ghearmáin agus Málta cásanna úsáide breise ar fáil a bhaineann le tosaíocht OSS nó le beartas OSS. Leathnaíonn an Pholainn agus an tSlóvaic raon feidhme an chur chuige chuig anailís shubstainteach ar réitigh mhalartacha. Tacaíonn an Chróit, an Fhionlainn, an Liotuáin agus an Laitvia le gnéithe a bhaineann le faisnéis mhargaidh agus leis an iomaíocht. Cuireann na dlínsí ina bhfuil rialachas lárnach i bhfeidhm — an Fhrainc, Éire, an tSeicia, an Ghréig, an Ungáir, an Danmhairg, an Rómáin agus an Eastóin — deiseanna ar fáil chun cásanna gnó agus doiciméadacht ailtireachta a ullmhú."
+  },
+  {
+   "key": "research.intro",
+   "severity": "error",
+   "issue": "The verbs lorgaíonn and doimhiníonn are incorrectly coordinated with the preceding construction and the sentence needs clearer grammatical agreement.",
+   "suggested": "Ní tuarascáil statach é Open Source First. Is clár taighde beo é ina ndéanann gníomhairí taighde AI, faoi mhaoirseacht agus faoi athbhreithniú taighdeoirí daonna, gach foinse a athsheiceáil go tréimhsiúil, reachtaíocht agus cásdlí nua a lorg agus anailís níos doimhne a dhéanamh ar gach tír ar leith. Déantar gach athrú a leaganú sa stór poiblí Git, ionas gur féidir gach ráiteas a rianú siar go dtí a fhoinse agus go dtí an dáta ar fíoraíodh é."
+  },
+  {
+   "key": "research.cycle[1]",
+   "severity": "error",
+   "issue": "Athfhriotal is not the appropriate Irish term for a quotation or quoted passage in this context.",
+   "suggested": "Fíoraigh gach nasc foinse agus gach luachan i gcoinne an phríomhthéacs"
+  },
+  {
+   "key": "research.cycle[2]",
+   "severity": "improve",
+   "issue": "Doimhnigh ceisteanna is an unnatural calque of deepen research questions.",
+   "suggested": "Déan tuilleadh taighde ar na ceisteanna atá fós oscailte (catagóir E agus an dlí réigiúnach)"
+  },
+  {
+   "key": "research.cycle[4]",
+   "severity": "improve",
+   "issue": "Léargas nua le leagan is an unnatural rendering of a new versioned snapshot.",
+   "suggested": "Foilsigh léargas nua a bhfuil uimhir leagain ag gabháil leis agus nuashonraigh gach aistriúchán"
+  },
+  {
+   "key": "research.contribute",
+   "severity": "improve",
+   "issue": "The untranslated English expressions issue and pull request interrupt the formal Irish register and can be explained in Irish while retaining the technical terms.",
+   "suggested": "Tugtar cuireadh d’oifigigh phoiblí, do dhlíodóirí agus do thaighdeoirí ceartúcháin, foinsí nua nó feabhsuithe ar aistriúcháin a mholadh trí shaincheist (issue) nó iarratas ar tharraingt (pull request) a oscailt ar GitHub. Luaigh an príomhthéacs dlí agus an dáta a bhaineann leis, le do thoil."
+  },
+  {
+   "key": "refs.verification",
+   "severity": "improve",
+   "issue": "The opening formulation and the description of negative findings are somewhat mechanical and can be made more natural for a formal research disclaimer.",
+   "suggested": "Nóta fíorúcháin: Ní hionann an leibhéal clúdaigh i ngach cás. Tá reachtaíocht nó treoir rialtais mar thaca leis na príomhfhorálacha dlí; tá roinnt de na torthaí maidir le beartais ar leibhéal na dtíortha agus maidir le heaspa forálacha comhfhreagracha bunaithe ar thaighde institiúideach tánaisteach nó tá siad fós gan réiteach. Ní mhaítear go ndearnadh gach ordú cur chun feidhme náisiúnta ná gach foráil den dlí réigiúnach a fhíorú."
+  }
+ ],
+ "gemini": [
+  {
+   "key": "cta.p",
+   "severity": "improve",
+   "issue": "English loanwords 'pull requests' and 'issues' are left untranslated instead of using established Irish GitHub terms or clear public-sector phrasing.",
+   "suggested": "Tá Open Source First á fhorbairt go hoscailte. Oifigigh phoiblí, dlíodóirí, taighdeoirí, forbróirí, aistritheoirí agus gníomhairí AI: cabhraígí linn rialacha bhur dtíre a fhíorú, foinsí a chur leis, bhur dteanga a athbhreithniú nó dlínse nua a mholadh. Mol athruithe trí iarratais tarraingthe nó saincheisteanna ar GitHub."
+  },
+  {
+   "key": "site.tagline",
+   "severity": "improve",
+   "issue": "'Pre-market software evaluation in European public procurement' is rendered without 'pre-market' ('réamh-mhargaidh') and attaches 'European' to 'public procurement' rather than the evaluation.",
+   "suggested": "Meastóireacht réamh-mhargaidh ar bhogearraí i soláthar poiblí Eorpach"
+  },
+  {
+   "key": "site.project",
+   "severity": "improve",
+   "issue": "The string of stacked modifiers ('taighde beartais comparáidí leanúnach gníomhaireach') reads mechanically; placing 'comparáideach' and 'leanúnach' cleanly improves natural Irish prose.",
+   "suggested": "Tionscadal taighde beartais comparáidigh leanúnach gníomhaireach de chuid Ionad Hermes"
+  },
+  {
+   "key": "summary.p2",
+   "severity": "error",
+   "issue": "In Irish, 'OSS' takes lenition or eclipsis after prepositions/articles ('d'OSS', 'ag an nGearmáin') and 'an Pholainn' should be 'an Pholainn' (lenited after 'an' feminine singular) — 'an Pholainn' is right, 'ag an nGearmáin' is right, but 'do OSS' should be 'd'OSS' or 'do bhogearraí foinse oscailte'.",
+   "suggested": "Is iad an Iodáil, an Spáinn agus an Phortaingéil na samplaí is soiléire d’oibleagáidí sainráite maidir le réamh-mheastóireacht nó athúsáid bogearraí. Tá tosaíocht cháilithe chónaidhme d’OSS ag an nGearmáin; tá beartas TFC rialtais ag Málta a éilíonn go ndéanfaí OSS a bhreithniú. Tairgeann an Pholainn agus an tSlóvaic samhlacha an-ghaolmhara d’anailís ar roghanna eile."
+  },
+  {
+   "key": "summary.rows[0][1]",
+   "severity": "improve",
+   "issue": "'Different software and acquisition approaches' is slightly stiff as 'Bogearraí agus cineálacha cur chuige éagsúla maidir le fáil'; 'cur chuige éagsúla bogearraí agus soláthair' is more natural.",
+   "suggested": "Cur chuige éagsúla bogearraí agus soláthair"
+  },
+  {
+   "key": "matrix.count",
+   "severity": "error",
+   "issue": "When {n} is 1, '{n} as {total} tír' uses the singular 'tír', whereas for other counts Irish uses the plural 'tír' (genitive plural after a numeral/count is 'tír', so '{n} as {total} tír' is grammatically acceptable for counts, though '{n} den {total} tír' is more idiomatic for a subset).",
+   "suggested": "{n} den {total} tír"
+  },
+  {
+   "key": "matrix.countries.AT.req",
+   "severity": "improve",
+   "issue": "'Not a verified statutory comparison duty' is slightly wordy; 'Ní dualgas reachtúil comparáide atá fíoraithe é' reads more naturally in Irish.",
+   "suggested": "Creat idir-inoibritheachta; is breithnithe réamhshocraithe iad OSS agus costas iomlán na húinéireachta do thionscadail nua seirbhíse poiblí, de réir phróifíl tíre an Choimisiúin. Ní dualgas reachtúil comparáide atá fíoraithe é."
+  },
+  {
+   "key": "matrix.countries.FI.req",
+   "severity": "improve",
+   "issue": "The English title 'Information Management Act 906/2019' is left untranslated in Irish; using 'Acht um Bainistíocht Faisnéise 906/2019' matches the Irish statutory style used elsewhere in the matrix.",
+   "suggested": "Acht 519/2026, §65: taighde margaidh nó measúnú ar roghanna cur chun feidhme eile do sholáthar os cionn €10m gan CBL. Éilíonn Acht um Bainistíocht Faisnéise 906/2019 freisin measúnuithe ábhartha ar thionchar athruithe. Seiceáil tosach feidhme agus rialacha idirthréimhseacha."
+  },
+  {
+   "key": "matrix.countries.FR.req",
+   "severity": "improve",
+   "issue": "'Loi 2016-1321' and 'Décret 2019-1088' are left in French while other national acts use Irish equivalents ('Acht', 'Foraithne'); 'Dlí 2016-1321' and 'Foraithne 2019-1088' or keeping them consistent is worth noting, though keeping official French titles can be intentional.",
+   "suggested": "Dlí 2016-1321, Art. 16: spreagann sé OSS agus formáidí oscailte. Éilíonn Foraithne 2019-1088 tuairimí comhréireachta DINUM do thionscadail dhigiteacha chumhdaithe an stáit; cuireann 2026-193 sraitheanna comhoibrithe agus SaaS incháilithe a úsáideann néal príobháideach leis. Socraítear tairseacha le horduithe cur chun feidhme."
+  },
+  {
+   "key": "matrix.countries.IT.req",
+   "severity": "error",
+   "issue": "'fírinniú réasúnaithe' is a calque of 'reasoned justification'; 'réasúnú cuí' or 'údar maith réasúnaithe' is standard Irish administrative phrasing.",
+   "suggested": "Éilíonn CAD Airt. 68–69 agus treoir AgID comparáid theicniúil-eacnamaíoch, athúsáid ar dtús agus meastóireacht OSS, le húdar maith réasúnaithe roimh cheadúnú dílseánaigh."
+  },
+  {
+   "key": "matrix.countries.NL.evidence",
+   "severity": "error",
+   "issue": "'Fírinniú Pas toe of leg uit' calques 'fírinniú' ('justification'); 'Cás Pas toe of leg uit' or keeping 'Pas toe of leg uit' directly avoids the unnatural calque.",
+   "suggested": "Pas toe of leg uit"
+  },
+  {
+   "key": "matrix.countries.SK.req",
+   "severity": "error",
+   "issue": "'fírinniú poiblí ar roghanna eile' uses the calque 'fírinniú'; 'cosaint phoiblí ar roghanna eile' or 'réasúnú poiblí ar roghanna eile' is more natural Irish.",
+   "suggested": "Éilíonn Acht 95/2019 §15: éilíonn tionscadail mhóra TF chumhdaithe cosaint ar an réiteach roghnaithe i gcomparáid le roghanna eile, ar an gcur chuige soláthair / cur chun feidhme agus ar luach ar airgead, le foilsiú."
+  }
+ ]
+}

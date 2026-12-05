@@ -1,0 +1,330 @@
+{
+ "lang": "cs",
+ "date": "2026-12-05",
+ "method": "Two independent LLM reviews through logged-in web chats (ChatGPT Free default model, temporary chat; Gemini web app default model), same prompt (scripts/review_prompt.py). Only edits flagged by both on the same words and judged safe were applied; everything else is for native-speaker review.",
+ "flagged_by_both": [
+  "eu.articles[2][1]",
+  "matrix.countries.CZ.req",
+  "matrix.countries.FR.req",
+  "matrix.countries.LT.req",
+  "site.project",
+  "summary.rows[3][1]"
+ ],
+ "applied": [],
+ "chatgpt": [
+  {
+   "key": "site.description",
+   "severity": "error",
+   "issue": "“Policy research” means research into public policies, not political research; “politický výzkum” changes the meaning.",
+   "suggested": "Srovnávací právní výzkum a výzkum veřejných politik v oblasti předběžného hodnocení softwaru, opětovného použití, přednosti open source a tržních konzultací před zadáním veřejných zakázek ve všech členských státech EU a v orgánech EU."
+  },
+  {
+   "key": "hero.title",
+   "severity": "error",
+   "issue": "The Czech wording suggests evaluation of software procurement contracts rather than preliminary evaluation of software before procurement.",
+   "suggested": "Předběžné posuzování softwaru pro účely zadávání veřejných zakázek v celé EU"
+  },
+  {
+   "key": "matrix.countries.CZ.req",
+   "severity": "error",
+   "issue": "The parenthetical reference to Act No. 365/2000 Coll. and the description of project notifications add information absent from the English reference.",
+   "suggested": "Digitální a informační agentura (DIA) prostřednictvím Odboru hlavního architekta eGovernmentu (OHA) posuzuje určené informační systémy veřejné správy a projekty ICT spadající do její působnosti; rozsah působnosti a oznamovací limity se liší."
+  },
+  {
+   "key": "models.items[0].p",
+   "severity": "error",
+   "issue": "“Software reusable from another public administration” is mistranslated as software reusable from an authority; the Czech wording should identify software made available by another public administration.",
+   "suggested": "Čl. 68–69 CAD a pokyny AgID rozlišují software vyvinutý na zakázku, software jiného orgánu veřejné správy určený k opětovnému použití, svobodný software / software s otevřeným zdrojovým kódem, cloudová řešení, proprietární software a kombinace těchto modelů. Posouzení zahrnuje náklady životního cyklu, otevřené standardy a interoperabilitu, bezpečnost, ochranu údajů a požadované úrovně služeb. Licencování proprietárního softwaru je přípustné, pokud je odůvodněno, proč nelze využít vhodná řešení dostupná pro opětovné použití ve veřejné správě nebo řešení OSS. [IT1] [IT2] [IT3] [IT4]"
+  },
+  {
+   "key": "eu.articles[2][1]",
+   "severity": "error",
+   "issue": "The Czech translation does not use the official terminology of Directive 2014/24/EU; Article 41 refers to prior participation, not prior involvement.",
+   "suggested": "Předchozí účast zájemců nebo uchazečů"
+  },
+  {
+   "key": "eu.articles[2][2]",
+   "severity": "error",
+   "issue": "“Safeguards” means protective measures or safeguards, not guarantees; “záruky” is misleading in this procurement context.",
+   "suggested": "Povinná opatření k zajištění ochrany hospodářské soutěže, jsou-li relevantní"
+  },
+  {
+   "key": "matrix.cat.A",
+   "severity": "error",
+   "issue": "The adjective “specifické” has an unclear grammatical relationship to the two coordinated nouns.",
+   "suggested": "Posuzování softwaru / opětovné použití softwaru"
+  },
+  {
+   "key": "matrix.countries.DK.force",
+   "severity": "error",
+   "issue": "“Administrative governance” does not mean “správní řízení”, which denotes administrative proceedings in Czech legal terminology.",
+   "suggested": "Řídicí rámec veřejné správy"
+  },
+  {
+   "key": "matrix.countries.AT.force",
+   "severity": "improve",
+   "issue": "“Policy context” is not naturally expressed as “kontext politiky” in Czech public-administration terminology.",
+   "suggested": "Kontext veřejné politiky"
+  },
+  {
+   "key": "matrix.countries.SI.force",
+   "severity": "improve",
+   "issue": "The translation of “policy context” is an unnatural calque.",
+   "suggested": "Kontext veřejné politiky"
+  },
+  {
+   "key": "matrix.countries.HR.req",
+   "severity": "improve",
+   "issue": "“Konzultaci návrhů dokumentů” is less precise than consultation on draft procurement documents.",
+   "suggested": "Čl. 198 ve znění NN 48/2026: předběžná analýza trhu; u dotčených zadávacích řízení na dodávky a služby vysoké hodnoty je povinná konzultace návrhů zadávací dokumentace, zpravidla v délce nejméně sedmi dnů. Je třeba ověřit výjimky a prováděcí předpis."
+  },
+  {
+   "key": "matrix.countries.LT.req",
+   "severity": "improve",
+   "issue": "“Na poslední srovnatelný ... nákup nepřišla nabídka” is unnatural and imprecise procurement language.",
+   "suggested": "Čl. 27: povinná konzultace u uveřejněné zakázky, která není zakázkou malého rozsahu, pokud v předchozích 12 měsících nebyla v posledním srovnatelném uveřejněném zadávacím řízení na zakázku, která není zakázkou malého rozsahu, podána žádná vhodná nabídka nebo pouze jedna vhodná nabídka."
+  },
+  {
+   "key": "matrix.countries.MT.req",
+   "severity": "improve",
+   "issue": "“Předchozí zvážení” is an unnatural rendering of prior consideration in a formal policy description.",
+   "suggested": "Politika OSS agentury MITA GMICT P 0097 v3.0: aktivní zohlednění OSS, nákladů životního cyklu a existujícího opětovně použitelného OSS ve veřejném sektoru, včetně uvedení důvodů, proč nebylo takové řešení použito, pokud je to vyžadováno."
+  },
+  {
+   "key": "models.items[3].p",
+   "severity": "error",
+   "issue": "“Kvalifikovaná přednost” is an unnatural legal calque and does not adequately convey a qualified statutory priority.",
+   "suggested": "EGovG §16a stanoví pro spolkové orgány podmíněnou přednost pořizování softwaru s otevřeným zdrojovým kódem a používání otevřených standardů. Formulace <em>sollen</em> („mají“) vyjadřuje silnější požadavek než pouhé doporučení, nepředstavuje však absolutní zákaz proprietárního softwaru. Nepředepisuje formulář posouzení o šesti kategoriích po vzoru Itálie. Pravidla spolkových zemí (Länder) je třeba přezkoumat samostatně. [DE1]"
+  },
+  {
+   "key": "summary.p2",
+   "severity": "improve",
+   "issue": "“Kvalifikovanou přednost OSS” is an awkward calque; “podmíněnou přednost” is more natural legal Czech.",
+   "suggested": "<strong>Itálie, Španělsko a Portugalsko</strong> jsou nejzřetelnějšími příklady výslovných povinností předběžného hodnocení softwaru nebo jeho opětovného použití. <strong>Německo</strong> stanoví podmíněnou přednost OSS na spolkové úrovni; <strong>Malta</strong> má vládní politiku ICT, která vyžaduje zohlednění OSS. <strong>Polsko</strong> a <strong>Slovensko</strong> nabízejí obdobné modely analýzy alternativ."
+  },
+  {
+   "key": "matrix.countries.FR.req",
+   "severity": "improve",
+   "issue": "“Souhlasné stanovisko” can suggest agreement by the authority rather than the legally binding conformity opinion described in the source.",
+   "suggested": "Loi 2016-1321, čl. 16 podporuje OSS a otevřené formáty. Décret 2019-1088 vyžaduje u dotčených státních digitálních projektů závazné stanovisko DINUM k souladu; décret 2026-193 rozšiřuje působnost také na vymezené kolaborační balíky a služby SaaS využívající privátní cloud. Limity stanoví prováděcí předpisy."
+  },
+  {
+   "key": "matrix.countries.FR.evidence",
+   "severity": "improve",
+   "issue": "The untranslated French term is useful, but its Czech explanation should convey the meaning of an avis conforme.",
+   "suggested": "Avis conforme DINUM (závazné stanovisko k souladu); technická dokumentace"
+  },
+  {
+   "key": "models.items[2].p",
+   "severity": "improve",
+   "issue": "“Celkové náklady užívání” is missing the preposition needed for natural Czech terminology.",
+   "suggested": "DL 107/2012, včetně čl. 4–4-B, upravuje předchozí přezkum ICT u subjektů a výdajů spadajících do jeho působnosti. U dotčených nákupů softwarových licencí zahrnuje posouzení dostupnost vhodných řešení OSS a srovnání celkových nákladů na užívání. Právní úprava umožňuje alternativní soutěžní postup založený na celkových nákladech na užívání, jsou-li splněny zákonné podmínky. DL 33/2026, účinný od 1. května 2026, aktualizuje právní rámec a převádí příslušné funkce na ARTE. Pokud je vyžadováno kladné závazné předchozí stanovisko, jeho nezískání může vést k neplatnosti; u zakázek nižší hodnoty nebo případů vyňatých z působnosti mohou platit jiné postupy. U každého nákupu je třeba ověřit konkrétní limity a rozsah působnosti. [PT1] [PT2]"
+  },
+  {
+   "key": "models.items[0].flow[3]",
+   "severity": "improve",
+   "issue": "“Jsou-li nevhodná” has an unclear antecedent and sounds incomplete as a procedural instruction.",
+   "suggested": "Pokud tato řešení nejsou vhodná: zdokumentovat důvody a porovnat další přípustné způsoby pořízení"
+  },
+  {
+   "key": "models.items[1].out",
+   "severity": "improve",
+   "issue": "“Spis zakázky” is imprecise; the appropriate procurement terminology is “spis zadávacího řízení”.",
+   "suggested": "výsledky vyhledávání v katalogu a odůvodnění nepoužití. Nejde o obecnou povinnost porovnávat každý komerční produkt nebo každé řešení OSS třetích stran. Článek 115 Ley 9/2017 samostatně umožňuje předběžné tržní konzultace a v případě jejich využití vyžaduje vypracování odůvodněné zprávy. [ES3]"
+  },
+  {
+   "key": "matrix.countries.ES.evidence",
+   "severity": "improve",
+   "issue": "“Spis zakázky” is not sufficiently precise for a formal procurement record.",
+   "suggested": "Výsledky vyhledávání v katalogu a odůvodnění nepoužití založené ve spisu zadávacího řízení"
+  },
+  {
+   "key": "research.intro",
+   "severity": "error",
+   "issue": "“Výzkumní agenti AI, řízení a kontrolovaní lidskými výzkumníky” incorrectly suggests that the agents themselves are researchers and produces unnatural Czech.",
+   "suggested": "Open Source First není statická zpráva. Je to průběžně rozvíjený výzkumný program: výzkumní agenti využívající umělou inteligenci, jejichž činnost řídí a kontrolují lidští výzkumníci, pravidelně znovu ověřují všechny zdroje, vyhledávají nové právní předpisy a judikaturu a prohlubují analýzu jednotlivých zemí. Každá změna je zaznamenána v historii verzí veřejného repozitáře Git, takže každé tvrzení lze dohledat až k příslušnému zdroji a datu jeho ověření."
+  },
+  {
+   "key": "research.cycle[1]",
+   "severity": "improve",
+   "issue": "“Ověření ... proti primárnímu textu” is a literal English construction rather than natural Czech.",
+   "suggested": "Ověření každého odkazu na zdroj a každé citace porovnáním s primárním textem"
+  },
+  {
+   "key": "research.cycle[3]",
+   "severity": "improve",
+   "issue": "“Vzájemná oponentura” is unnecessarily awkward for a peer-review process involving both researchers and public officers.",
+   "suggested": "Odborné vzájemné posouzení výzkumníky a pracovníky veřejné správy"
+  },
+  {
+   "key": "research.cycle[4]",
+   "severity": "improve",
+   "issue": "“Verzovaný stav výzkumu” is an unnatural rendering of a versioned snapshot.",
+   "suggested": "Zveřejnění nové verzované verze přehledu a aktualizace všech překladů"
+  },
+  {
+   "key": "research.contribute",
+   "severity": "improve",
+   "issue": "“Jsou zváni, aby navrhovali” sounds like a literal translation and is unnecessarily bureaucratic.",
+   "suggested": "Pracovníci veřejné správy, právníci a výzkumníci mohou navrhovat opravy, nové zdroje nebo úpravy překladů prostřednictvím issue nebo pull requestu na GitHubu. Uveďte prosím odkaz na primární právní text a datum jeho vydání."
+  },
+  {
+   "key": "cta.p",
+   "severity": "improve",
+   "issue": "“Přes pull requesty nebo issues” is unnatural Czech; the original GitHub terminology can be retained without the awkward preposition.",
+   "suggested": "Open Source First vzniká otevřeně. Úředníci, právníci, výzkumníci, vývojáři, překladatelé i agenti AI: pomozte nám ověřovat pravidla ve vaší zemi, doplňovat zdroje, kontrolovat překlady nebo navrhovat nové právní řády. Návrhy změn zasílejte prostřednictvím pull requestů nebo issues na GitHubu."
+  },
+  {
+   "key": "hero.lead",
+   "severity": "improve",
+   "issue": "“Průvodce napříč právními řády” and “co pravidla vyžadují v jeho zemi” are understandable but sound translated rather than written in natural Czech public-administration language.",
+   "suggested": "Průvodce právními úpravami jednotlivých zemí v oblasti opětovného použití softwaru, srovnávacího posouzení, tržních konzultací a schvalování investic do digitalizace před zadáním veřejné zakázky. Je určen pracovníkům veřejné správy ve všech členských státech a pomáhá jim porozumět požadavkům platným v jejich zemi i tomu, jak k dané problematice přistupují ostatní státy."
+  },
+  {
+   "key": "site.project",
+   "severity": "improve",
+   "issue": "“Agentní srovnávací výzkumný projekt veřejných politik” is an unnatural sequence of adjectives and does not clearly express the agent-based research approach.",
+   "suggested": "Průběžný srovnávací výzkumný projekt veřejných politik využívající autonomní výzkumné agenty, který realizuje Hermes Center"
+  },
+  {
+   "key": "site.tagline",
+   "severity": "improve",
+   "issue": "“Hodnocení softwaru před zadáním veřejných zakázek” is understandable but could more clearly express the preliminary assessment of software for procurement purposes.",
+   "suggested": "Předběžné posuzování softwaru při zadávání veřejných zakázek v Evropě"
+  },
+  {
+   "key": "method.th_evidence",
+   "severity": "improve",
+   "issue": "“Doklady, které je třeba shromáždit” is unnecessarily restrictive; evidence to capture also includes information and assessment records.",
+   "suggested": "Podklady, které je třeba zaznamenat"
+  },
+  {
+   "key": "method.modules[5][0]",
+   "severity": "improve",
+   "issue": "“Vyrobit, nebo koupit” is an overly literal translation of the established make-or-buy concept in software procurement.",
+   "suggested": "Vlastní vývoj, nebo nákup"
+  },
+  {
+   "key": "method.modules[6][1]",
+   "severity": "improve",
+   "issue": "“Ukončení” does not adequately convey the exit dimension of lifecycle cost analysis, particularly supplier or service exit.",
+   "suggested": "Celkové náklady vlastnictví (TCO), údržba, integrace, migrace a ukončení využívání řešení"
+  },
+  {
+   "key": "platform.prio",
+   "severity": "improve",
+   "issue": "“Případy užití” and “dokumentaci business case” are unnecessary English calques in formal Czech administrative prose.",
+   "suggested": "Prioritu mají nejprve Itálie, Španělsko a Portugalsko, kde je přímé využití platformy pro posuzování softwaru obzvlášť zřejmé. Německo a Malta rozšiřují její využití o případy týkající se přednosti OSS a souvisejících politik. Polsko a Slovensko rozšiřují možnosti využití na věcnou analýzu alternativ. Chorvatsko, Finsko, Litva a Lotyšsko podporují rozvoj funkcí pro průzkum trhu a analýzu hospodářské soutěže. Země s centralizovaným řízením ICT — Francie, Irsko, Česko, Řecko, Maďarsko, Dánsko, Rumunsko a Estonsko — nabízejí příležitosti pro dokumentaci zdůvodnění projektových záměrů a architektonických řešení."
+  },
+  {
+   "key": "platform.safeguards",
+   "severity": "improve",
+   "issue": "“Zpřístupnit doklady, z nichž vycházejí závěry” is less precise than making the underlying evidence transparent; “nespravedlivá výhoda” is also less idiomatic than the established procurement term.",
+   "suggested": "Taková platforma musí zachovávat technologickou neutralitu, transparentně zpřístupňovat kritéria a podklady, na nichž jsou závěry založeny, zveřejňovat střety zájmů a bránit tomu, aby zúčastnění dodavatelé získali neoprávněnou výhodu. Měla by podporovat činnost určených schvalovacích orgánů, jako jsou ARTE, DINUM nebo DIA, nikoli je nahrazovat. Průzkum před zadáním veřejné zakázky není rozhodnutím o jejím zadání. [EU1] [EU2] [EU3]"
+  },
+  {
+   "key": "summary.rows[3][1]",
+   "severity": "improve",
+   "issue": "“Přezkum určeným orgánem” is less natural and precise than identifying the authority responsible for conducting the review.",
+   "suggested": "Architektonické, technické nebo ekonomické posouzení příslušným orgánem"
+  },
+  {
+   "key": "matrix.countries.LU.req",
+   "severity": "improve",
+   "issue": "“Centrální řízení vládního IT” is an awkward rendering of central-government IT governance.",
+   "suggested": "Obecná pravidla zadávání veřejných zakázek a centrální řízení IT ve státní správě (CTIE). Celostátní ekvivalent posuzování softwaru nebyl ověřen."
+  },
+  {
+   "key": "matrix.countries.NL.evidence",
+   "severity": "improve",
+   "issue": "The original Dutch policy name is retained, but the Czech wording does not explain the comply-or-explain mechanism.",
+   "suggested": "Odůvodnění podle zásady Pas toe of leg uit (použij, nebo odůvodni odchylku)"
+  },
+  {
+   "key": "models.small[5].p",
+   "severity": "improve",
+   "issue": "“Ve vymezených situacích opakovaných zakázek s nedostatečným počtem vhodných nabídek” is not sufficiently precise because the source refers to insufficient suitable responses, not necessarily bids.",
+   "suggested": "Litva vyžaduje tržní konzultaci ve vymezených případech opakovaného zadávání zakázek, v nichž nebyl získán dostatečný počet vhodných reakcí. Lotyšsko považuje řádně provedenou předchozí konzultaci za důvod pro výjimku z povinnosti zrušit některá řízení, v nichž byla podána pouze jedna nabídka nebo byla projevena účast jediným zájemcem. Obě úpravy se týkají hospodářské soutěže, nikoli licencování softwaru. [LT1] [LT2] [LV1] [LV2]"
+  }
+ ],
+ "gemini": [
+  {
+   "key": "eu.articles[2][1]",
+   "severity": "error",
+   "issue": "In the official Czech version of Directive 2014/24/EU, Article 41 is titled 'Předběžné zapojení zájemců nebo uchazečů' (not 'Předchozí').",
+   "suggested": "Předběžné zapojení zájemců nebo uchazečů"
+  },
+  {
+   "key": "eu.articles[4][1]",
+   "severity": "error",
+   "issue": "In the official Czech version of Directive 2014/24/EU, Article 67 uses 'kritéria pro zadání zakázky' or 'kritéria pro zadání veřejné zakázky'; 'Kritéria pro zadání veřejné zakázky' is the exact official heading.",
+   "suggested": "Kritéria pro zadání veřejné zakázky"
+  },
+  {
+   "key": "eu.iea_h",
+   "severity": "error",
+   "issue": "In the official Czech version of Regulation (EU) 2024/903, the title uses 'Akt o interoperabilní Evropě' with a capital 'A' after the dash, matching EU legislative citation style.",
+   "suggested": "Nařízení (EU) 2024/903 — Akt o interoperabilní Evropě"
+  },
+  {
+   "key": "eu.policy_p",
+   "severity": "error",
+   "issue": "Ending with 'v oblasti zadávání' omits the object ('veřejných zakázek'), making the procurement reference incomplete in Czech legal usage.",
+   "suggested": "COM(2026) 503 o evropské technologické suverenitě a strategii EU pro open source směřuje k metodickým pokynům a podpoře OSS při zadávání veřejných zakázek. Jde o sdělení, nikoli o novou přímo závaznou povinnost v oblasti zadávání veřejných zakázek. Studie Komise OSOR a studie o zadávání zakázek na inovace poskytují vnitrostátní kontext. [EU3] [EU4] [EU6]"
+  },
+  {
+   "key": "matrix.countries.CZ.req",
+   "severity": "error",
+   "issue": "Unauthorized addition of '(posouzení záměrů podle zákona č. 365/2000 Sb., o informačních systémech veřejné správy)' and expansion of acronyms not present in the English source.",
+   "suggested": "DIA / Hlavní architekt eGovernmentu (OHA) posuzuje určené informační systémy veřejné správy a dotčené projekty ICT; rozsah a limity pro oznamovací povinnost se liší."
+  },
+  {
+   "key": "matrix.countries.PL.req",
+   "severity": "error",
+   "issue": "The Polish Public Procurement Law (Prawo zamówień publicznych) translates into Czech as 'Zákon o zadávání veřejných zakázek' (or 'Zákon o veřejných zakázkách'), and 'classical procurement' in EU terminology is 'veřejné zakázky v klasickém sektoru' or 'klasické veřejné zakázky', while 'above-EU-threshold' is 'nadlimitní'.",
+   "suggested": "Zákon o zadávání veřejných zakázek, čl. 83: analýza potřeb a požadavků u dotčených nadlimitních klasických veřejných zakázek, zahrnující vlastní zdroje, alternativní řešení, trh, náklady a rizika."
+  },
+  {
+   "key": "matrix.countries.RO.req",
+   "severity": "error",
+   "issue": "Romanian 'Hotărârea Guvernului' (Government Decision) translates in Czech EU terminology as 'nařízení vlády' or 'usnesení vlády', whereas 'vládní rozhodnutí' is a literal calque.",
+   "suggested": "Usnesení vlády 941/2013 ve znění usnesení 824/2023: technicko-ekonomický přezkum ICT; zákon 242/2022: povinnosti týkající se platformy interoperability."
+  },
+  {
+   "key": "matrix.countries.LT.req",
+   "severity": "improve",
+   "issue": "In Lithuanian procurement law, 'non-low-value purchase' refers to above-small-scale procurement ('podlimitní či nadlimitní zadávání' / 'zakázka, která není malého rozsahu'); 'nákup, který není nízké hodnoty' is a literal calque.",
+   "suggested": "Čl. 27: povinná konzultace u uveřejňované zakázky, která není malého rozsahu, pokud na poslední srovnatelnou uveřejněnou zakázku, která nebyla malého rozsahu, v předchozích 12 měsících nepřišla žádná nebo jen jedna vhodná nabídka."
+  },
+  {
+   "key": "matrix.countries.DK.evidence",
+   "severity": "improve",
+   "issue": "Leaving 'Business case' in English is less natural in Czech public-administration usage than 'Studie proveditelnosti / business case' or 'Podnikatelský záměr (business case)'.",
+   "suggested": "Podnikatelský záměr (business case), projektový základ, posouzení rizik"
+  },
+  {
+   "key": "matrix.countries.FR.req",
+   "severity": "improve",
+   "issue": "'Způsobilé kolaborační balíky' is a mechanical translation of 'qualifying collaboration suites'; 'dotčené kolaborační sady' or 'příslušné kolaborační balíky' sounds more natural to a Czech public officer.",
+   "suggested": "Loi 2016-1321, čl. 16 podporuje OSS a otevřené formáty. Décret 2019-1088 vyžaduje souhlasné stanovisko DINUM u dotčených státních digitálních projektů; 2026-193 doplňuje příslušné kolaborační balíky a SaaS využívající privátní cloud. Limity stanoví prováděcí předpisy."
+  },
+  {
+   "key": "matrix.countries.NL.force",
+   "severity": "improve",
+   "issue": "The Dutch 'pas toe of leg uit' principle is standardly translated in Czech governance terminology as 'dodržuj, nebo vysvětli' or 'uplatni, nebo vysvětli'; 'uplatni, nebo vysvětli' is closer to 'apply or explain' ('pas toe').",
+   "suggested": "Uplatni, nebo vysvětli"
+  },
+  {
+   "key": "site.project",
+   "severity": "improve",
+   "issue": "'Agentní srovnávací výzkumný projekt veřejných politik' is a dense noun stack; 'srovnávací výzkumný projekt v oblasti veřejných politik využívající AI agenty' reads much more naturally.",
+   "suggested": "Probíhající srovnávací výzkumný projekt v oblasti veřejných politik využívající AI agenty, který realizuje Hermes Center"
+  },
+  {
+   "key": "summary.rows[3][1]",
+   "severity": "improve",
+   "issue": "In Czech ICT governance (e.g., DIA/OHA), 'architectural review' is rendered as 'posouzení z hlediska architektury' or 'architektonické posouzení' rather than 'architektonický přezkum'.",
+   "suggested": "Posouzení z hlediska architektury, technické nebo ekonomické posouzení určeným orgánem"
+  }
+ ]
+}

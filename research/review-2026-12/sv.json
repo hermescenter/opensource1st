@@ -1,0 +1,286 @@
+{
+ "lang": "sv",
+ "date": "2026-12-05",
+ "method": "Two independent LLM reviews through logged-in web chats (ChatGPT Free default model, temporary chat; Gemini web app default model), same prompt (scripts/review_prompt.py). Only edits flagged by both on the same words and judged safe were applied; everything else is for native-speaker review.",
+ "flagged_by_both": [
+  "eu.articles[2][1]",
+  "matrix.countries.FI.req",
+  "matrix.countries.HR.req",
+  "matrix.countries.LT.req"
+ ],
+ "applied": [],
+ "chatgpt": [
+  {
+   "key": "site.tagline",
+   "severity": "error",
+   "issue": "The translation suggests a preliminary evaluation of software rather than an evaluation of software before procurement.",
+   "suggested": "Utvärdering av programvara före offentlig upphandling i Europa"
+  },
+  {
+   "key": "site.doc_title",
+   "severity": "error",
+   "issue": "The same semantic ambiguity affects the document title; the evaluation takes place before procurement, not as an evaluation of the procurement itself.",
+   "suggested": "Open Source First — Utvärdering av programvara före offentlig upphandling i EU"
+  },
+  {
+   "key": "hero.title",
+   "severity": "error",
+   "issue": "Förhandsutvärdering av programvaruupphandling incorrectly suggests evaluating the procurement process rather than the software options before procurement.",
+   "suggested": "Utvärdering av programvara inför upphandling i EU"
+  },
+  {
+   "key": "site.project",
+   "severity": "improve",
+   "issue": "Agentbaserat jämförande policyforskningsprojekt is an unnatural compound and sounds machine-translated.",
+   "suggested": "Ett pågående, agentbaserat forskningsprojekt om jämförande policyanalys, drivet av Hermes Center"
+  },
+  {
+   "key": "hero.lead",
+   "severity": "improve",
+   "issue": "Vägledning över jurisdiktionsgränserna is an unnatural calque; rättsordningar is more appropriate in Swedish legal terminology.",
+   "suggested": "En jämförande vägledning om återanvändning av programvara, jämförande bedömningar, marknadssamråd och godkännande av digitala investeringar före offentlig upphandling — utformad så att offentliga tjänstepersoner i alla medlemsstater kan förstå vad reglerna kräver i det egna landet och hur andra länder arbetar."
+  },
+  {
+   "key": "summary.rows[3][1]",
+   "severity": "error",
+   "issue": "Arkitektonisk granskning is an awkward and inaccurate rendering of architectural review in this administrative context.",
+   "suggested": "Arkitekturmässig, teknisk eller ekonomisk granskning av en utsedd myndighet"
+  },
+  {
+   "key": "eu.dir_p",
+   "severity": "error",
+   "issue": "The Swedish version of Directive 2014/24/EU uses the official terminology förberedande marknadssamråd in Article 40, not preliminära marknadsundersökningar.",
+   "suggested": "Artikel 40 tillåter förberedande marknadssamråd men gör dem inte generellt obligatoriska. Artikel 41 kräver åtgärder för att förhindra att konkurrensen snedvrids om leverantörer har medverkat i förberedelserna av upphandlingsförfarandet. Tekniska specifikationer ska säkerställa lika tillträde; upphandlingen ska följa principerna om öppenhet, proportionalitet och likabehandling. [EU1]"
+  },
+  {
+   "key": "eu.articles[1][1]",
+   "severity": "error",
+   "issue": "The official Swedish heading for Article 40 is Förberedande marknadssamråd.",
+   "suggested": "Förberedande marknadssamråd"
+  },
+  {
+   "key": "eu.articles[2][1]",
+   "severity": "error",
+   "issue": "The official Swedish heading for Article 41 is Tidigare deltagande av anbudssökande eller anbudsgivare.",
+   "suggested": "Tidigare deltagande av anbudssökande eller anbudsgivare"
+  },
+  {
+   "key": "eu.policy_h",
+   "severity": "improve",
+   "issue": "Politisk inriktning incorrectly suggests a political orientation rather than a policy direction.",
+   "suggested": "Policyinriktning"
+  },
+  {
+   "key": "matrix.cat.B",
+   "severity": "improve",
+   "issue": "Allmän upphandlingsanalys is an unnatural compound in Swedish procurement terminology.",
+   "suggested": "Allmän analys av upphandling och konkurrens"
+  },
+  {
+   "key": "matrix.countries.HR.req",
+   "severity": "error",
+   "issue": "Samråd om utkast till dokument is an imprecise calque; the procurement context calls for samråd om utkast till upphandlingsdokument.",
+   "suggested": "Art. 198, ändrad genom NN 48/2026: preliminär marknadsanalys; vid omfattade varu- och tjänsteupphandlingar över tröskelvärdet ska samråd om utkast till upphandlingsdokument genomföras, i regel under minst sju dagar. Kontrollera undantag och tillämpningsföreskrifter."
+  },
+  {
+   "key": "matrix.countries.FI.req",
+   "severity": "error",
+   "issue": "The legal reference is more naturally and correctly expressed using the Swedish statutory citation convention 65 §.",
+   "suggested": "Lag 519/2026, 65 §: marknadsundersökning eller bedömning av alternativa genomförandesätt vid upphandlingar över 10 miljoner euro exklusive mervärdesskatt. Lagen om informationshantering 906/2019 kräver dessutom relevanta konsekvensbedömningar av förändringar. Kontrollera ikraftträdande- och övergångsbestämmelser."
+  },
+  {
+   "key": "matrix.countries.FR.req",
+   "severity": "error",
+   "issue": "Bindande yttrande is not necessarily equivalent to conformity opinion; the French legal term avis conforme specifically denotes an opinion that the authority must follow.",
+   "suggested": "Loi 2016-1321, art. 16, främjar öppen källkod och öppna format. Décret 2019-1088 kräver yttranden från DINUM med bindande verkan för omfattade statliga digitala projekt; Décret 2026-193 utvidgar tillämpningsområdet till vissa samarbetssviter och SaaS-lösningar som använder privata molntjänster. Tröskelvärden fastställs i tillämpningsföreskrifter."
+  },
+  {
+   "key": "matrix.countries.LT.req",
+   "severity": "error",
+   "issue": "The translation changes a suitable response into a suitable tender, which may narrow the meaning of the original requirement.",
+   "suggested": "Art. 27: obligatoriskt samråd vid en annonserad upphandling som inte är av lågt värde, om den senaste jämförbara annonserade upphandlingen som inte var av lågt värde under de föregående 12 månaderna inte fick något eller endast ett lämpligt svar."
+  },
+  {
+   "key": "matrix.countries.PT.req",
+   "severity": "improve",
+   "issue": "Omfattad licensiering is an unnatural construction; licensiering som omfattas av bestämmelserna is clearer administrative Swedish.",
+   "suggested": "DL 107/2012, art. 4–4-B, i dess lydelse enligt DL 33/2026: bedömning av öppen källkod och totalkostnad vid programvarulicensiering som omfattas av bestämmelserna samt förhandsyttranden om IKT. DL 177/2026 tillåter separat kontrollerade programvaruprov."
+  },
+  {
+   "key": "matrix.countries.RO.req",
+   "severity": "improve",
+   "issue": "Regeringsbeslut is an imprecise rendering of Government Decision in this context, where regeringsbeslut can suggest an individual government decision rather than a normative act.",
+   "suggested": "Regeringsbeslut nr 941/2013, ändrat genom nr 824/2023: teknisk-ekonomisk granskning av IKT; lag 242/2022: skyldigheter avseende interoperabilitetsplattformen."
+  },
+  {
+   "key": "models.items[0].p",
+   "severity": "improve",
+   "issue": "Programvara som kan återanvändas från en annan offentlig förvaltning is unnecessarily cumbersome and does not clearly express software reuse originating in another administration.",
+   "suggested": "CAD art. 68–69 och AgID:s riktlinjer skiljer mellan specialutvecklad programvara, programvara som återanvänds från en annan offentlig förvaltning, fri programvara/programvara med öppen källkod, molnlösningar, proprietär programvara och kombinationer av dessa modeller. Bedömningen omfattar livscykelkostnader, öppna standarder och interoperabilitet, säkerhet, dataskydd och erforderliga servicenivåer. Proprietär licensiering är tillåten om det motiveras varför lämpliga lösningar för offentlig återanvändning eller lösningar med öppen källkod inte kan användas. [IT1] [IT2] [IT3] [IT4]"
+  },
+  {
+   "key": "models.items[0].out",
+   "severity": "improve",
+   "issue": "Materiell motivering is a calque of substantive justification; saklig motivering is the natural Swedish legal expression.",
+   "suggested": "dokumenterad jämförande bedömning; det krävs en saklig motivering, men inte något generellt fristående formulär."
+  },
+  {
+   "key": "models.items[1].p",
+   "severity": "improve",
+   "issue": "The repeated use of förvaltningarna is less precise than myndigheterna when referring to the public administrations subject to statutory duties.",
+   "suggested": "Artikel 157 i Ley 40/2015 omfattar anskaffning, utveckling och underhåll under en applikations hela livscykel, oavsett om arbetet utförs internt eller genom anlitade leverantörer. Myndigheterna ska söka i den centrala katalogen över återanvändbara applikationer. Lämpliga hela eller partiella lösningar ska återanvändas när interoperabilitet och säkerhet medger det, om inte effektivitetsskäl motiverar att återanvändning underlåts. RD 203/2021 kräver att slutsatserna i förekommande fall dokumenteras i den aktuella upphandlingsakten. [ES1] [ES2]"
+  },
+  {
+   "key": "models.items[1].out",
+   "severity": "error",
+   "issue": "The translation incorrectly changes third-party open-source products into third-party products with open-source characteristics, altering the scope of the exclusion.",
+   "suggested": "resultat av katalogsökning och motivering till att inte återanvända. Detta är inte ett allmänt krav på att jämföra varje kommersiell produkt eller varje tredjepartsprodukt med öppen källkod. Därutöver tillåter artikel 115 i Ley 9/2017 förberedande marknadssamråd och kräver en motiverad rapport när sådana genomförs. [ES3]"
+  },
+  {
+   "key": "models.items[2].p",
+   "severity": "improve",
+   "issue": "Förhandsgranskning is less appropriate than förhandsbedömning for an administrative assessment under a statutory approval framework.",
+   "suggested": "DL 107/2012, inklusive art. 4–4-B, föreskriver förhandsbedömning av IKT för berörda enheter och utgifter. Vid inköp av programvarulicenser som omfattas av bestämmelserna bedöms tillgången till lämplig programvara med öppen källkod och de totala kostnaderna jämförs. Regelverket medger ett alternativt konkurrensutsatt förfarande baserat på den totala användningskostnaden, under förutsättning att lagens villkor är uppfyllda. DL 33/2026, som trädde i kraft den 1 maj 2026, uppdaterar regelverket och överför relevanta uppgifter till ARTE. När ett positivt bindande förhandsyttrande krävs kan underlåtenhet att inhämta det leda till ogiltighet; ärenden av lägre värde eller undantagna ärenden kan omfattas av andra förfaranden. Kontrollera de närmare tröskelvärdena och tillämpningsområdet för varje inköp. [PT1] [PT2]"
+  },
+  {
+   "key": "models.items[2].note",
+   "severity": "error",
+   "issue": "Behovsöverensstämmelse is an unnatural calque of needs-fit and does not clearly communicate whether the tested solution meets the identified needs.",
+   "suggested": "<strong>Programvaruprov 2026:</strong> DL 177/2026 inför från den 1 oktober 2026 en separat frivillig mekanism för kostnadsfri, tillfällig testning av IT-lösningar före upphandling. Den omfattar tekniska och funktionella tester samt tester av interoperabilitet, säkerhet och lösningarnas överensstämmelse med behoven. Krav på öppenhet och skydd för konkurrensen gäller; tester med en enda aktör kräver särskild motivering och dokumenterade skyddsåtgärder. [PT3]"
+  },
+  {
+   "key": "models.items[3].p",
+   "severity": "improve",
+   "issue": "Länder rules is an awkward mixture of Swedish and German; the German term should be retained parenthetically after the Swedish term.",
+   "suggested": "EGovG §16a inför ett villkorat företräde för anskaffning av programvara med öppen källkod och användning av öppna standarder hos federala myndigheter. Bestämmelsens <em>sollen</em>-formulering är starkare än en ren rekommendation men innebär inget absolut förbud mot proprietär programvara. Den föreskriver inte något bedömningsformulär med sex kategorier enligt italiensk modell. Delstaternas (Länder) regler måste granskas separat. [DE1]"
+  },
+  {
+   "key": "models.items[4].p",
+   "severity": "improve",
+   "issue": "Att återanvändbar statlig öppen källkod beaktas först sounds like a chronological requirement rather than prior consideration of reusable government OSS.",
+   "suggested": "MITA:s GMICT P 0097 v3.0 föreskriver aktivt beaktande av kostnadseffektiv programvara med öppen källkod, livscykel- och övergångskostnader samt befintlig återanvändbar programvara med öppen källkod inom den offentliga förvaltningen. När så begärs ska det finnas en tillräcklig motivering till att sådan programvara inte återanvänds. Källan är statlig IKT-policy, inte primär upphandlingslagstiftning. [MT1]"
+  },
+  {
+   "key": "models.small[3].p",
+   "severity": "error",
+   "issue": "The translation omits the explicit exclusion of VAT, which is a material qualification of the €10 million threshold.",
+   "suggested": "Lag 519/2026 ändrar 65 §: marknaden eller alternativa genomförandesätt ska bedömas vid upphandlingar över 10 miljoner euro exklusive mervärdesskatt. Regelverket om informationshantering behandlar separat konsekvenser och risker av relevanta förändringar. [FI1] [FI2]"
+  },
+  {
+   "key": "models.small[5].p",
+   "severity": "error",
+   "issue": "Tillräckligt många lämpliga anbud saknats changes the precise condition of no or only one suitable response into a broader shortage of suitable tenders.",
+   "suggested": "Litauen kräver marknadssamråd i särskilt angivna situationer vid upprepade upphandlingar där den föregående jämförbara upphandlingen inte fått något eller endast ett lämpligt svar. Lettland betraktar ett kvalificerat förhandssamråd som ett undantag från skyldigheten att avbryta vissa förfaranden där endast ett svar har inkommit. Båda regleringarna gäller konkurrens snarare än programvarulicensiering. [LT1] [LT2] [LV1] [LV2]"
+  },
+  {
+   "key": "method.intro",
+   "severity": "improve",
+   "issue": "Underlagsmodell is understandable but less natural than modell för dokumentation when describing a shared evidence model.",
+   "suggested": "En gemensam modell för dokumentation kan anpassas till landsspecifika rättsliga krav. Följande moduler utgör en föreslagen metod, inte en mall som föreskrivs av EU."
+  },
+  {
+   "key": "method.modules[8][2]",
+   "severity": "error",
+   "issue": "The semicolon is inconsistent with Swedish punctuation and frivilligt på andra håll is ambiguous about what is optional.",
+   "suggested": "Portugal; frivilliga tester i andra länder där sådana är tillåtna"
+  },
+  {
+   "key": "method.weights_note",
+   "severity": "improve",
+   "issue": "Sammanvägda poäng is understandable but less idiomatic than sammanlagda poäng in this evaluation context.",
+   "suggested": "Dessa exempelvikter är varken rättsliga krav eller tilldelningskriterier. Obligatoriska krav måste förbli absoluta krav på efterlevnad och får inte åsidosättas genom sammanlagda poäng."
+  },
+  {
+   "key": "platform.rows[4][1]",
+   "severity": "improve",
+   "issue": "Förhandsvalet is not a natural Swedish procurement expression and may be confused with a preliminary selection of candidates.",
+   "suggested": "Dokumenterar motiveringen till det preliminära valet av lösning"
+  },
+  {
+   "key": "platform.prio",
+   "severity": "improve",
+   "issue": "Materiell alternativanalys is an unnatural calque and should be replaced with a conventional Swedish expression for substantive analysis of alternatives.",
+   "suggested": "Fokus ligger först på Italien, Spanien och Portugal, där det direkta programvaruspecifika användningsfallet är särskilt tydligt. Tyskland och Malta tillför användningsfall som bygger på företräde för programvara med öppen källkod eller på statlig policy. Polen och Slovakien breddar tillämpningen till en mer ingående analys av alternativa lösningar. Kroatien, Finland, Litauen och Lettland ger stöd för funktioner för marknadsinformation och konkurrensanalys. Länder med centraliserad styrning — Frankrike, Irland, Tjeckien, Grekland, Ungern, Danmark, Rumänien och Estland — erbjuder möjligheter att dokumentera beslutsunderlag och arkitektur."
+  },
+  {
+   "key": "research.intro",
+   "severity": "improve",
+   "issue": "Leds och granskas is not an accurate rendering of supervised, which refers to human oversight rather than necessarily leadership.",
+   "suggested": "Open Source First är ingen statisk rapport. Det är ett fortlöpande forskningsprogram där AI-baserade forskningsagenter, under mänsklig övervakning och granskning, regelbundet kontrollerar alla källor på nytt, söker efter ny lagstiftning och rättspraxis samt fördjupar analysen land för land. Varje ändring versionshanteras i det offentliga Git-arkivet, så att varje påstående kan spåras till sin källa och till det datum då det verifierades."
+  },
+  {
+   "key": "research.cycle[0]",
+   "severity": "improve",
+   "issue": "Bevaka ... efter ändringar is an unnatural construction; Swedish uses bevaka ... för att upptäcka ändringar.",
+   "suggested": "Bevaka officiella tidningar, EUR-Lex och nationella rättsdatabaser för att upptäcka ändringar"
+  },
+  {
+   "key": "research.next[4]",
+   "severity": "improve",
+   "issue": "Revisionsmyndigheters iakttagelser is overly generic for audit-court findings; revisionsrätters is more precise.",
+   "suggested": "Rättspraxis och revisionsrätters iakttagelser om bristande efterlevnad"
+  },
+  {
+   "key": "research.contribute",
+   "severity": "improve",
+   "issue": "Öppna en issue is unnecessarily English in an otherwise Swedish administrative text; creating an issue can be expressed naturally as skapa ett ärende.",
+   "suggested": "Offentliga tjänstepersoner, jurister och forskare inbjuds att föreslå rättelser, nya källor eller förbättringar av översättningarna genom att skapa ett ärende eller skicka in en pull request på GitHub. Ange den ursprungliga rättsakten och dess datum."
+  },
+  {
+   "key": "refs.verification",
+   "severity": "improve",
+   "issue": "Kontrollanmärkning is not an appropriate heading for a research verification disclaimer; verifieringsanmärkning is more accurate.",
+   "suggested": "Verifieringsanmärkning: täckningen varierar. De centrala rättsliga bestämmelserna stöds av lagstiftning eller statlig vägledning; vissa policyuppgifter på landnivå och negativa iakttagelser bygger på sekundär institutionell forskning eller är fortfarande föremål för vidare undersökning. Det görs inget anspråk på att samtliga nationella tillämpningsföreskrifter eller regionala rättsregler har verifierats."
+  }
+ ],
+ "gemini": [
+  {
+   "key": "eu.iea_h",
+   "severity": "improve",
+   "issue": "Official Swedish title of Regulation (EU) 2024/903 capitalizes 'Akten' and uses 'interoperabelt Europa'.",
+   "suggested": "Förordning (EU) 2024/903 — Akten om ett interoperabelt Europa"
+  },
+  {
+   "key": "eu.articles[2][1]",
+   "severity": "error",
+   "issue": "Directive 2014/24/EU Art. 41 uses 'anbudssökande och anbudsgivare' rather than 'eller'.",
+   "suggested": "Tidigare medverkan av anbudssökande och anbudsgivare"
+  },
+  {
+   "key": "matrix.countries.HR.req",
+   "severity": "error",
+   "issue": "Directive 2014/24/EU terminology uses 'varu- och tjänstekontrakt' rather than 'varu- och tjänsteupphandlingar'.",
+   "suggested": "Art. 198, ändrad genom NN 48/2026: preliminär marknadsanalys; omfattade varu- och tjänstekontrakt av högt värde kräver samråd om utkast till dokument, i regel under minst sju dagar. Kontrollera undantag och tillämpningsförordning."
+  },
+  {
+   "key": "matrix.countries.FI.req",
+   "severity": "improve",
+   "issue": "Swedish legal citation order places the section number before the act number ('65 § lag 519/2026').",
+   "suggested": "65 § lag 519/2026: marknadsundersökning eller bedömning av alternativa genomförandesätt vid upphandlingar över 10 miljoner euro exklusive mervärdesskatt. Lagen om informationshantering 906/2019 kräver dessutom relevanta konsekvensbedömningar av förändringar. Kontrollera ikraftträdande- och övergångsbestämmelser."
+  },
+  {
+   "key": "matrix.countries.DE.req",
+   "severity": "error",
+   "issue": "'Federala EGovG' is an unidiomatic direct loan from English; 'tyska EGovG' or 'EGovG på federal nivå' is clearer in Swedish.",
+   "suggested": "Tyska EGovG § 16a: myndigheter bör använda öppna standarder och prioritera öppen källkod vid anskaffning av ny programvara. Inget absolut förbud; delstaterna (Länder) kan ha egna regler."
+  },
+  {
+   "key": "matrix.countries.LT.req",
+   "severity": "error",
+   "issue": "'Marknadsundersökning' mistranslates 'consultation' (samråd) in the context of prior market consultation.",
+   "suggested": "Art. 27: obligatoriskt samråd vid en annonserad upphandling som inte är av lågt värde, när den senaste jämförbara annonserade upphandlingen som inte var av lågt värde under de föregående 12 månaderna inte fick något eller endast ett lämpligt anbud."
+  },
+  {
+   "key": "matrix.countries.NL.evidence",
+   "severity": "improve",
+   "issue": "Italicizing the untranslated Dutch policy phrase 'Pas toe of leg uit' matches the untranslated legal-term convention.",
+   "suggested": "Motivering enligt Pas toe of leg uit"
+  },
+  {
+   "key": "matrix.countries.ES.req",
+   "severity": "error",
+   "issue": "The Swedish translation is truncated mid-sentence compared to the English source ('unless efficiency justifies non-reuse').",
+   "suggested": "Ley 40/2015, art. 157 och RD 203/2021: förvaltningens katalog för återanvändning ska konsulteras före anskaffning, utveckling eller underhåll; lämpliga hela eller partiella lösningar ska återanvändas om inte effektivitetsskäl motiverar att så inte sker."
+  }
+ ]
+}

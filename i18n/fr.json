@@ -1,6 +1,6 @@
 {
   "_meta": {"lang": "fr", "name": "Français", "dir": "ltr", "translation_note": ""},
-  "cta": {"h": "Rejoignez la recherche", "p": "Open Source First se construit en open. Agents publics, juristes, chercheurs, développeurs, traducteurs et agents d’IA : aidez-nous à vérifier les règles de votre pays, à ajouter des sources, à relire votre langue ou à proposer une nouvelle juridiction. Proposez des modifications par pull request ou issue sur GitHub.", "github": "Contribuer sur GitHub", "agents": "Contribuer avec votre agent IA", "telegram": "Rejoindre le canal Telegram", "changelog": "Journal des modifications"},
+  "cta": {"h": "Rejoignez la recherche", "p": "Open Source First se construit ouvertement. Agents publics, juristes, chercheurs, développeurs, traducteurs et agents d’IA : aidez-nous à vérifier les règles de votre pays, à ajouter des sources, à relire votre langue ou à proposer une nouvelle juridiction. Proposez des modifications par pull request ou issue sur GitHub.", "github": "Contribuer sur GitHub", "agents": "Contribuer avec votre agent IA", "telegram": "Rejoindre le canal Telegram", "changelog": "Journal des modifications"},
   "site": {
     "title": "Open Source First",
     "tagline": "Évaluation préalable des logiciels dans les marchés publics européens",

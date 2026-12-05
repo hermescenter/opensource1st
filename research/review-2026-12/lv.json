@@ -1,0 +1,345 @@
+{
+ "lang": "lv",
+ "date": "2026-12-05",
+ "method": "Two independent LLM reviews through logged-in web chats (ChatGPT Free default model, temporary chat; Gemini web app default model), same prompt (scripts/review_prompt.py). Only edits flagged by both on the same words and judged safe were applied; everything else is for native-speaker review.",
+ "flagged_by_both": [
+  "matrix.countries.AT.req",
+  "matrix.countries.GR.req",
+  "matrix.countries.LV.req",
+  "matrix.countries.PL.req",
+  "matrix.countries.PT.req",
+  "site.project",
+  "site.snapshot"
+ ],
+ "applied": [
+  "matrix.countries.AT.req"
+ ],
+ "chatgpt": [
+  {
+   "key": "hero.title",
+   "severity": "error",
+   "issue": "The translation makes the evaluation appear to concern the software procurement itself rather than the software being evaluated before procurement.",
+   "suggested": "Programmatūras iepriekšēja izvērtēšana pirms iepirkuma visā ES"
+  },
+  {
+   "key": "summary.rows[2][1]",
+   "severity": "error",
+   "issue": "“Patentētu licenču iegāde” is not equivalent to proprietary licensing; patent protection and proprietary software licensing are different concepts.",
+   "suggested": "Atvērtā pirmkoda programmatūras piemērotība un izmaksas pirms slēgtā pirmkoda programmatūras licenču iegādes, ja piemērojams"
+  },
+  {
+   "key": "models.items[0].p",
+   "severity": "error",
+   "issue": "“Patentētu programmatūru” and “patentētu licenču iegāde” incorrectly suggest patent protection rather than proprietary software.",
+   "suggested": "CAD 68.–69. pants un AgID vadlīnijas nošķir pēc pasūtījuma izstrādātu programmatūru, no citas publiskās pārvaldes iestādes atkalizmantojamu programmatūru, brīvo un atvērtā pirmkoda programmatūru, mākoņrisinājumus, slēgtā pirmkoda programmatūru un šo modeļu kombinācijas. Izvērtējumā aplūko aprites cikla izmaksas, atvērtos standartus un sadarbspēju, drošību, datu aizsardzību un nepieciešamos pakalpojumu līmeņus. Slēgtā pirmkoda programmatūras licenču iegāde ir pieļaujama, ja ir argumentēti pamatota neiespējamība izmantot piemērotus publiskā sektora atkalizmantojamus vai atvērtā pirmkoda risinājumus. [IT1] [IT2] [IT3] [IT4]"
+  },
+  {
+   "key": "matrix.countries.IT.req",
+   "severity": "error",
+   "issue": "“Patentētu licenču iegāde” is a terminological mistranslation of proprietary licensing.",
+   "suggested": "CAD 68.–69. pants un AgID vadlīnijas prasa tehniski ekonomisku salīdzinājumu, atkalizmantošanas prioritāti un atvērtā pirmkoda programmatūras izvērtēšanu, pirms tiek iegādātas slēgtā pirmkoda programmatūras licences, šādas izvēles nepieciešamību pamatojot."
+  },
+  {
+   "key": "models.small[0].p",
+   "severity": "error",
+   "issue": "“Paredzamās līgumcenas” incorrectly translates estimated values, which are not necessarily contract prices.",
+   "suggested": "83. pants prasa aptvertajiem pasūtītājiem izvērtēt iekšējos resursus, alternatīvus vajadzību apmierināšanas veidus, tirgus iespējas, paredzamās iepirkuma vērtības un riskus. Kā pierādījums var kalpot atbilstošs jau veikts priekšizpētes pētījums, ja tas atbilst likumā noteiktajam saturam. [PL1]"
+  },
+  {
+   "key": "matrix.countries.IE.req",
+   "severity": "error",
+   "issue": "“Pārvaldības pārskats” means a governance report rather than a governance review.",
+   "suggested": "Apkārtraksts 14/2021 nosaka DGOU uzraudzību attiecībā uz atbilstošajām publiskā sektora digitālajām un IKT iniciatīvām, tostarp to izvērtēšanu un pārvaldības pārskatīšanu."
+  },
+  {
+   "key": "matrix.countries.PT.req",
+   "severity": "error",
+   "issue": "“Iepriekšēji IKT atzinumi” is grammatically awkward and does not clearly express the requirement for prior ICT opinions.",
+   "suggested": "DL 107/2012 4.–4.-B pants, kas grozīts ar DL 33/2026: atvērtā pirmkoda programmatūras un kopējo izmaksu izvērtēšana attiecībā uz aptvertajiem programmatūras licenču iegādes gadījumiem un iepriekšēja IKT atzinuma saņemšana. DL 177/2026 atsevišķi atļauj kontrolētu programmatūras testēšanu."
+  },
+  {
+   "key": "matrix.countries.LV.req",
+   "severity": "error",
+   "issue": "The wording is ambiguous because it suggests discontinuing the procurement procedure generally rather than the specific procedures covered by the single-response rule.",
+   "suggested": "Publisko iepirkumu likuma 18. un 41. pants: atbilstoši rīkota iepriekšēja apspriede ar piegādātājiem ļauj izvairīties no pienākuma izbeigt attiecīgo iepirkuma procedūru gadījumos, kad iesniegts tikai viens pieteikums vai piedāvājums; piemērojami arī citi izņēmumi. Tas nav vispārējs pienākums rīkot apspriedi."
+  },
+  {
+   "key": "matrix.countries.LT.req",
+   "severity": "error",
+   "issue": "The repeated construction “iepirkumā, kas nav mazas vērtības iepirkums” is grammatically cumbersome and obscures the statutory threshold condition.",
+   "suggested": "27. pants: iepirkumā, kas nav mazās vērtības iepirkums un ir izsludināts, apspriešanās ir obligāta, ja iepriekšējo 12 mēnešu laikā pēdējā salīdzināmajā izsludinātajā iepirkumā, kas arī nav mazās vērtības iepirkums, nav saņemts neviens vai ir saņemts tikai viens atbilstošs piedāvājums."
+  },
+  {
+   "key": "models.small[5].p",
+   "severity": "error",
+   "issue": "“Pietiekami daudz piemērotu piedāvājumu” changes the specific condition of receiving no or only one suitable response into a general insufficiency of offers.",
+   "suggested": "Lietuva prasa rīkot tirgus apspriešanos noteiktos atkārtota iepirkuma gadījumos, ja iepriekšējā salīdzināmajā iepirkumā nav saņemta neviena vai ir saņemta tikai viena atbilstoša atbilde. Latvija atbilstoši rīkotu iepriekšēju apspriedi ar piegādātājiem uzskata par izņēmumu no pienākuma izbeigt noteiktas procedūras, kurās saņemts tikai viens pieteikums vai piedāvājums. Abi regulējumi attiecas uz konkurenci, nevis programmatūras licencēšanu. [LT1] [LT2] [LV1] [LV2]"
+  },
+  {
+   "key": "eu.dir_p",
+   "severity": "improve",
+   "issue": "For consistency with Latvian procurement terminology, use “apspriešanās ar piegādātājiem” rather than the generic “tirgus apspriešanās”.",
+   "suggested": "40. pants atļauj iepriekšēju apspriešanos ar piegādātājiem, taču vispārīgi to neparedz kā obligātu prasību. 41. pants prasa veikt pasākumus, lai novērstu konkurences izkropļojumus, ja piegādātāji ir palīdzējuši sagatavot iepirkuma procedūru. Tehniskajām specifikācijām jānodrošina vienlīdzīga piekļuve; iepirkumā jāievēro pārredzamības, samērīguma un vienlīdzīgas attieksmes principi. [EU1]"
+  },
+  {
+   "key": "summary.p2",
+   "severity": "improve",
+   "issue": "“Kvalificēta federāla atvērtā pirmkoda prioritāte” is an unnatural calque and does not clearly convey a qualified statutory priority.",
+   "suggested": "<strong>Itālija, Spānija un Portugāle</strong> ir uzskatāmākie piemēri skaidri noteiktiem pienākumiem veikt programmatūras iepriekšēju izvērtēšanu vai nodrošināt tās atkalizmantošanu. <strong>Vācijā</strong> federālajā līmenī ir noteikta atvērtā pirmkoda programmatūras prioritāte ar zināmiem nosacījumiem; <strong>Maltā</strong> ir valdības IKT politika, kas prasa izvērtēt atvērtā pirmkoda programmatūras izmantošanas iespējas. <strong>Polija</strong> un <strong>Slovākija</strong> piedāvā cieši saistītus alternatīvu analīzes modeļus."
+  },
+  {
+   "key": "site.project",
+   "severity": "improve",
+   "issue": "The adjective phrase is awkwardly positioned and “aģentu atbalstīts” sounds like a literal machine translation.",
+   "suggested": "Hermes Center īstenots nepārtraukts, aģentu vadīts salīdzinošs politikas pētījums"
+  },
+  {
+   "key": "site.snapshot",
+   "severity": "improve",
+   "issue": "“Pētījuma stāvoklis” is not a natural label for a research snapshot.",
+   "suggested": "Pētījuma momentuzņēmums"
+  },
+  {
+   "key": "site.translation_disclaimer",
+   "severity": "improve",
+   "issue": "“Pārbaudīts attiecībā uz terminoloģiju” is an unnatural construction in formal Latvian.",
+   "suggested": "Šis tulkojums sagatavots, izmantojot mašīntulkošanu, un terminoloģija tajā ir pārbaudīta. Atsauces teksts ir angļu valodas versija; noteicošie vienmēr ir tiesību aktu oriģinālteksti to oficiālajās valodās."
+  },
+  {
+   "key": "hero.lead",
+   "severity": "improve",
+   "issue": "“Vairākas jurisdikcijas aptverošs” is cumbersome and sounds machine-translated.",
+   "suggested": "Ceļvedis par programmatūras atkalizmantošanu, salīdzinošo izvērtēšanu, apspriešanos ar tirgus dalībniekiem un digitālo ieguldījumu apstiprināšanu dažādās jurisdikcijās pirms publiskā iepirkuma. Tas sagatavots tā, lai ikviens valsts pārvaldes darbinieks jebkurā dalībvalstī varētu saprast, ko prasa attiecīgās valsts regulējums un kā šo jautājumu risina citās valstīs."
+  },
+  {
+   "key": "summary.scope",
+   "severity": "improve",
+   "issue": "“Īstenošanas aktu” is more appropriate legal terminology than “īstenošanas noteikumu” for the broader category of implementing acts.",
+   "suggested": "Šī ir sākotnēja juridiskā kartēšana, nevis konkrētai jurisdikcijai sagatavots juridisks atzinums. Tā aptver visas 27 dalībvalstis, taču tajā nav izsmeļoši izvērtēti reģionālie tiesību akti, izņēmumi, īstenošanas akti vai vēlākie grozījumi. “Līdzvērtīgs regulējums nav konstatēts” norāda uz izpētes nepilnību, nevis pierāda, ka šāda regulējuma nav. Noteicošie ir primārie tiesību avoti un to versijas attiecīgo valstu oficiālajās valodās."
+  },
+  {
+   "key": "eu.iea_p",
+   "severity": "improve",
+   "issue": "“Eiropas mēroga digitālo publisko pakalpojumu” is less precise than the legal concept of trans-European digital public services.",
+   "suggested": "3. pants prasa veikt izvērtējumu, pirms tiek pieņemts lēmums par jaunām vai būtiski grozītām saistošām prasībām, kas ietekmē Eiropas digitālo publisko pakalpojumu pārrobežu sadarbspēju. 4. pants nosaka koplietošanas un atkalizmantošanas noteikumus un savā darbības jomā dod priekšroku risinājumiem, kuriem nav ierobežojošu licencēšanas nosacījumu, ja tie ir funkcionāli līdzvērtīgi. Tas nav vispārējs pienākums izvērtēt programmatūru pirms tās iepirkuma. [EU2]"
+  },
+  {
+   "key": "matrix.countries.AT.req",
+   "severity": "improve",
+   "issue": "“Standarta apsvērumi” is an unnatural rendering of default considerations in this policy context.",
+   "suggested": "Sadarbspējas satvars; saskaņā ar Eiropas Komisijas valsts profilu jaunu publisko pakalpojumu projektu izstrādē parasti jāizvērtē atvērtā pirmkoda programmatūras izmantošana un kopējās īpašumtiesību izmaksas. Tas nav pārbaudīts likumā noteikts salīdzināšanas pienākums."
+  },
+  {
+   "key": "matrix.countries.BE.req",
+   "severity": "improve",
+   "issue": "“Valsts mēroga, tieši programmatūrai paredzēta iepriekšēja salīdzināšana” is an awkward nominal construction.",
+   "suggested": "2016. gada 17. jūnija likums; piemēro vispārējos publiskā iepirkuma noteikumus. Nav konstatēts, ka valsts mērogā būtu noteikts īpašs pienākums pirms iepirkuma salīdzināt programmatūras risinājumus. Federālie un reģionālie noteikumi vēl jāizvērtē."
+  },
+  {
+   "key": "matrix.countries.EE.req",
+   "severity": "error",
+   "issue": "The final sentence is grammatically incorrect: “Nav vispārēja programmatūras salīdzināšana” lacks the required genitive construction.",
+   "suggested": "Aptvertās publiskās informācijas sistēmas un datubāzes reģistrē RIHA, un apstiprināšanas procedūras un atbilstības pārbaudes palīdz nodrošināt arhitektūras prasību ievērošanu, atkalizmantošanu un sadarbspēju. Tas nenozīmē vispārēju pienākumu salīdzināt programmatūru."
+  },
+  {
+   "key": "matrix.countries.CY.req",
+   "severity": "improve",
+   "issue": "“Centralizētu IT pārvaldību” changes central IT governance into centralised governance and sounds unnatural in this context.",
+   "suggested": "Publisko iepirkumu likums 73(I)/2016; var būt piemērojami arī centralizētās IKT pārvaldības noteikumi. Īpašs pienākums pirms iepirkuma salīdzināt programmatūras risinājumus nav pārbaudīts."
+  },
+  {
+   "key": "matrix.countries.DK.evidence",
+   "severity": "improve",
+   "issue": "The untranslated English term “business case” is unnecessary in a Latvian public-administration evidence label.",
+   "suggested": "Projekta ekonomiskais pamatojums, projekta pamatdokuments, riska novērtējums"
+  },
+  {
+   "key": "matrix.countries.GR.req",
+   "severity": "improve",
+   "issue": "“Atbilstības apliecinājums” does not accurately convey an attestation of relevance.",
+   "suggested": "Likums 4727/2020: ESAO apraksta apliecinājumu par projekta atbilstību attiecīgajiem kritērijiem, kas paredzēts, lai noteiktu, vai aptvertie digitālie projekti ir saskaņoti ar valsts stratēģiju. Pašreizējais detalizētais regulējuma tvērums jāpārbauda primārajos tiesību aktos."
+  },
+  {
+   "key": "matrix.countries.PL.req",
+   "severity": "improve",
+   "issue": "“Klasiskajiem iepirkumiem” is an insufficiently precise rendering of classical procurement procedures in EU procurement terminology.",
+   "suggested": "Publisko iepirkumu likuma 83. pants: vajadzību un prasību analīze attiecībā uz aptvertajām klasiskā sektora iepirkuma procedūrām, kuru vērtība pārsniedz ES robežvērtības, tostarp iekšējo resursu, alternatīvu risinājumu, tirgus, izmaksu un risku izvērtēšana."
+  },
+  {
+   "key": "models.items[1].out",
+   "severity": "improve",
+   "issue": "“Atkalizmantošanas meklēšanas rezultāti” is an unnatural construction and does not identify the catalogue search clearly.",
+   "suggested": "Atkalizmantojamo risinājumu kataloga meklēšanas rezultāti un atteikšanās no atkalizmantošanas pamatojums. Tā nav vispārēja prasība salīdzināt visus komerciālos vai trešo personu atvērtā pirmkoda produktus. Turklāt Ley 9/2017 115. pants atļauj apspriešanos ar tirgus dalībniekiem un, ja tā tiek rīkota, prasa sagatavot argumentētu ziņojumu. [ES3]"
+  },
+  {
+   "key": "models.items[2].p",
+   "severity": "improve",
+   "issue": "“Iepriekšēju IKT pārbaudi” understates the formal nature of the prior ICT review and does not use consistent terminology for the Portuguese prior opinion mechanism.",
+   "suggested": "DL 107/2012, tostarp 4.–4.-B pants, paredz aptverto subjektu un izdevumu iepriekšēju izvērtēšanu IKT jomā. Attiecībā uz aptverto programmatūras licenču iegādi jāizvērtē piemērotas atvērtā pirmkoda programmatūras pieejamība un kopējās izmaksas salīdzinājumā ar citām iespējām. Regulējums pieļauj alternatīvu konkurences procedūru, pamatojoties uz kopējām lietošanas izmaksām un ievērojot likumā noteiktos nosacījumus. DL 33/2026, kas stājās spēkā 2026. gada 1. maijā, atjaunina regulējumu un nodod attiecīgās funkcijas ARTE. Ja nepieciešams pozitīvs saistošs iepriekšējs atzinums, tā nesaņemšana var izraisīt darījuma spēkā neesamību; mazākas vērtības vai no šīs prasības atbrīvotiem gadījumiem var piemērot citas procedūras. Pārbaudiet detalizētos sliekšņus un tvērumu katram iepirkumam. [PT1] [PT2]"
+  },
+  {
+   "key": "models.small[1].p",
+   "severity": "improve",
+   "issue": "“Publiska informācijas atklāšana” is a literal and unnatural translation of public disclosure.",
+   "suggested": "Likuma 95/2019 15. § paredz aptvertajos lielajos IT projektos salīdzināt izvēlēto risinājumu ar alternatīvām un pamatot tā ekonomisko izdevīgumu. Būtiska prasība ir attiecīgās informācijas publiskošana. [SK1]"
+  },
+  {
+   "key": "models.items[3].p",
+   "severity": "improve",
+   "issue": "“Kvalificētu prioritāti atvērtā pirmkoda iegādei un atvērtajiem standartiem” is an unnatural construction that obscures what the statutory priority applies to.",
+   "suggested": "EGovG 16.a § nosaka, ka federālajām iestādēm, iegādājoties programmatūru, ar noteiktiem nosacījumiem jādod priekšroka atvērtā pirmkoda programmatūrai un atvērto standartu izmantošanai. Formulējums <em>sollen</em> ir stingrāks par vienkāršu ieteikumu, taču tas nenozīmē absolūtu slēgtā pirmkoda programmatūras aizliegumu. Šis regulējums neparedz Itālijas modelim līdzīgu izvērtējuma veidlapu ar sešām kategorijām. Federālo zemju (Länder) noteikumi jāizvērtē atsevišķi. [DE1]"
+  },
+  {
+   "key": "method.weights_note",
+   "severity": "improve",
+   "issue": "“Piedāvājumu izvērtēšanas kritēriji” may be confused with the statutory contract award criteria; “līguma slēgšanas tiesību piešķiršanas kritēriji” is the established EU procurement term.",
+   "suggested": "Šie svēruma piemēri nav ne tiesību aktos noteiktas prasības, ne līguma slēgšanas tiesību piešķiršanas kritēriji. Obligātajām prasībām jāpaliek par atbilstības nosacījumiem, un tās nedrīkst aizstāt ar kopējo punktu skaitu."
+  },
+  {
+   "key": "method.weights[1][0]",
+   "severity": "improve",
+   "issue": "“Kopējās īpašumtiesību izmaksas” is a literal translation of TCO; in Latvian ICT and procurement contexts, the established expression should be used consistently and explained where necessary.",
+   "suggested": "Kopējās īpašumtiesību izmaksas (TCO)"
+  },
+  {
+   "key": "platform.rows[4][1]",
+   "severity": "improve",
+   "issue": "“Iepriekšējās izvēles pamatojums” does not make clear that the selection takes place before procurement.",
+   "suggested": "Pirmsiepirkuma lēmuma pamatojuma dokumentēšana"
+  },
+  {
+   "key": "platform.outputs[1][1]",
+   "severity": "improve",
+   "issue": "“Atkalizmantošanas meklēšana” is unnatural and does not identify the search as a catalogue search.",
+   "suggested": "Meklēšana atkalizmantojamo risinājumu katalogā un atkalizmantošanas atteikuma pamatojums"
+  },
+  {
+   "key": "platform.outputs[2][1]",
+   "severity": "improve",
+   "issue": "“Pamatojošā dokumentācija” is a literal construction; “dokumentācija, kas pamato” is more natural Latvian.",
+   "suggested": "Parecer prévio pamatojošā dokumentācija"
+  },
+  {
+   "key": "platform.prio",
+   "severity": "improve",
+   "issue": "“Tirgus informācijas funkcijas” and “pēc būtības veiktu alternatīvu analīzi” are awkward calques that do not read naturally in public-administration Latvian.",
+   "suggested": "Vispirms uzmanība jāpievērš Itālijai, Spānijai un Portugālei, kur īpaši skaidri izpaužas tiešais, programmatūrai specifiskais lietojuma gadījums. Vācija un Malta papildina šo jomu ar atvērtā pirmkoda prioritātes un politikas aspektiem. Polija un Slovākija paplašina piemērošanas jomu, ietverot padziļinātu alternatīvu analīzi. Horvātija, Somija, Lietuva un Latvija ļauj attīstīt tirgus izpētes un konkurences veicināšanas funkcijas. Valstis ar centralizētu pārvaldību — Francija, Īrija, Čehija, Grieķija, Ungārija, Dānija, Rumānija un Igaunija — piedāvā iespējas izstrādāt pamatojuma un arhitektūras dokumentēšanas funkcijas."
+  },
+  {
+   "key": "research.h",
+   "severity": "improve",
+   "issue": "“Aģentu atbalstītā izpēte” is an awkward literal rendering of agentic research.",
+   "suggested": "7. Aģentu vadīta nepārtraukta izpēte"
+  },
+  {
+   "key": "research.intro",
+   "severity": "improve",
+   "issue": "“Dzīva pētniecības programma” and “tiek versionētas” are machine-sounding expressions in this context.",
+   "suggested": "Open Source First nav statisks ziņojums. Tā ir nepārtraukti pilnveidota pētniecības programma: mākslīgā intelekta pētniecības aģenti cilvēku pētnieku uzraudzībā un kontrolē periodiski atkārtoti pārbauda katru avotu, meklē jaunus tiesību aktus un tiesu prakses atziņas, kā arī padziļina analīzi par katru valsti. Katrai izmaiņai publiskajā Git repozitorijā tiek piešķirts versijas numurs, tādējādi jebkuru apgalvojumu iespējams izsekot līdz tā avotam un pārbaudes datumam."
+  },
+  {
+   "key": "research.cycle[3]",
+   "severity": "improve",
+   "issue": "“Salīdzinošā pārskatīšana” is a literal translation of peer review and may suggest comparative analysis rather than expert review.",
+   "suggested": "Cilvēku pētnieku un valsts pārvaldes darbinieku veikta ekspertu pārbaude"
+  },
+  {
+   "key": "research.cycle[4]",
+   "severity": "improve",
+   "issue": "“Versionētu stāvokli” is unnatural technical jargon and does not clearly convey publication of a new versioned snapshot.",
+   "suggested": "Publicēt jaunu pētījuma versiju un atjaunināt visus tulkojumus"
+  },
+  {
+   "key": "research.next[1]",
+   "severity": "improve",
+   "issue": "“Jautājumu noslēgšana” is not idiomatic for resolving outstanding research questions.",
+   "suggested": "Beļģija, Kipra, Luksemburga un Zviedrija: atrisināt vēl neatbildētos izpētes jautājumus"
+  },
+  {
+   "key": "research.next[4]",
+   "severity": "improve",
+   "issue": "“Revīzijas iestāžu konstatējumi” is less precise than the established term for findings by audit authorities and courts of audit.",
+   "suggested": "Tiesu prakse un revīzijas palātu konstatējumi par neatbilstību"
+  },
+  {
+   "key": "research.contribute",
+   "severity": "improve",
+   "issue": "“Atverot problēmas pieteikumu” is a literal translation of opening an issue and sounds unnatural in Latvian software-development terminology.",
+   "suggested": "Valsts pārvaldes darbinieki, juristi un pētnieki ir aicināti ierosināt labojumus, pievienot jaunus avotus vai uzlabot tulkojumus, izveidojot issue (problēmas pieteikumu) vai pull request (izmaiņu pieprasījumu) vietnē GitHub. Lūdzu, norādiet primāro tiesību aktu un tā datumu."
+  },
+  {
+   "key": "refs.verification",
+   "severity": "improve",
+   "issue": "“Negatīvo konstatējumu balstās uz” is an unnatural construction, and the final sentence can be made more precise.",
+   "suggested": "Piezīme par pārbaudi: informācijas aptvērums dažādās valstīs atšķiras. Galvenos tiesību normu noteikumus pamato tiesību akti vai valdības vadlīnijas; daļa informācijas par valstu politiku un secinājumu par attiecīgu regulējuma normu neesamību balstās sekundāros institucionālos pētījumos vai vēl nav galīgi pārbaudīta. Netiek apgalvots, ka būtu pārbaudīti visi valstu īstenošanas akti un reģionālie tiesību akti."
+  }
+ ],
+ "gemini": [
+  {
+   "key": "cta.p",
+   "severity": "improve",
+   "issue": "English loanwords 'pull request' and 'issue' are left untranslated without Latvian equivalents or formatting.",
+   "suggested": "Open Source First tiek veidots atklāti. Valsts pārvaldes darbinieki, juristi, pētnieki, izstrādātāji, tulkotāji un mākslīgā intelekta aģenti: palīdziet mums pārbaudīt jūsu valsts noteikumus, pievienot avotus, pārskatīt tulkojumu jūsu valodā vai ierosināt jaunu jurisdikciju. Piedāvājiet izmaiņas, izveidojot pieprasījumu apvienošanai (pull request) vai problēmas ziņojumu (issue) vietnē GitHub."
+  },
+  {
+   "key": "site.project",
+   "severity": "error",
+   "issue": "'An ongoing, agentic comparative policy research project' is translated as 'pastāvīgs' (permanent) instead of 'notiekošs' (ongoing) and omits 'aģentisks' / 'aģentu darbināts' nuance.",
+   "suggested": "Hermes Center notiekošs, aģentu darbināts salīdzinošs politikas pētniecības projekts"
+  },
+  {
+   "key": "site.snapshot",
+   "severity": "error",
+   "issue": "'Research snapshot' means a point-in-time release/extract ('pētījuma momentuzņēmums' or 'pētījuma griezums'), not 'pētījuma stāvoklis' (research status).",
+   "suggested": "Pētījuma momentuzņēmums"
+  },
+  {
+   "key": "matrix.countries.AT.req",
+   "severity": "improve",
+   "issue": "'Standarta apsvērumi' sounds slightly machine-like; 'noklusējuma apsvērumi' or 'pamata apsvērumi' fits administrative Latvian better.",
+   "suggested": "Sadarbspējas satvars; saskaņā ar Komisijas valsts profilu atvērtais pirmkods un kopējās īpašumtiesību izmaksas ir noklusējuma apsvērumi jauniem publisko pakalpojumu projektiem. Nav pārbaudīts likumā noteikts salīdzināšanas pienākums."
+  },
+  {
+   "key": "matrix.countries.HR.req",
+   "severity": "error",
+   "issue": "'Jārīko apspriešanās' uses singular 'apspriešanās' with plural-like verb agreement; in Latvian procurement usage 'jārīko apspriešana' is standard.",
+   "suggested": "198. pants, grozīts ar NN 48/2026: iepriekšēja tirgus analīze; aptvertajās augstas vērtības piegādes un pakalpojumu procedūrās jārīko apspriešana par dokumentu projektiem, parasti vismaz septiņas dienas. Pārbaudiet izņēmumus un īstenošanas noteikumus."
+  },
+  {
+   "key": "matrix.countries.FR.req",
+   "severity": "error",
+   "issue": "'Īstenošanas rīkojumi' mistranslates French 'arrêtés' / 'décrets d'application' ('implementing orders') as administrative orders ('rīkojumi') rather than 'īstenošanas akti' or 'īstenošanas rīkojumi' in procurement context; also 'aptver' is slightly imprecise for 'adds'.",
+   "suggested": "Loi 2016-1321, 16. pants veicina atvērto pirmkodu un atvērtos formātus. Décret 2019-1088 prasa DINUM atbilstības atzinumus aptvertajiem valsts digitālajiem projektiem; 2026-193 papildus iekļauj noteiktus sadarbības rīku komplektus un SaaS, kas izmanto privāto mākoni. Sliekšņus nosaka īstenošanas akti."
+  },
+  {
+   "key": "matrix.countries.GR.req",
+   "severity": "error",
+   "issue": "'Relevance attestation' is translated as 'atbilstības apliecinājums' (compliance/conformity attestation) instead of 'atbilstības pamatojums / apliecinājums par atbilstību stratēģijai' ('relevance' means alignment/pertinence, not 'atbilstība' in a conformity sense).",
+   "suggested": "Likums 4727/2020: ESAO apraksta būtiskuma apliecinājumu aptvertajiem digitālajiem projektiem, lai konstatētu to saskaņotību ar valsts stratēģiju. Pašreizējais detalizētais tvērums jāpārbauda primārajos tiesību aktos."
+  },
+  {
+   "key": "matrix.countries.LV.req",
+   "severity": "error",
+   "issue": "'Atbilstoši rīkota iepriekšēja tirgus apspriešanās' has a gender/number agreement error ('rīkota' feminine singular with 'apspriešanās', or 'rīkota apspriešana') and 'pārtraukšanas' should be 'pārtraukšanas' (correct), but 'apspriešanās' in Latvian Publisko iepirkumu likums is 'apspriešana' (apspriešana ar tirgus dalībniekiem).",
+   "suggested": "Publisko iepirkumu likuma 18. un 41. pants: atbilstoši rīkota iepriekšēja apspriešana ar tirgus dalībniekiem ļauj izvairīties no obligātas aptvertās iepirkuma procedūras pārtraukšanas, ja iesniegts tikai viens pieteikums vai piedāvājums; piemērojami arī citi izņēmumi. Nav vispārējs pienākums rīkot apspriešanu."
+  },
+  {
+   "key": "matrix.countries.LV.evidence",
+   "severity": "error",
+   "issue": "In Latvian Publisko iepirkumu likums terminology, the consultation is 'apspriešana' (not 'apspriešanās').",
+   "suggested": "Apspriešanas dokumentācija, ja tā rīkota"
+  },
+  {
+   "key": "matrix.countries.PL.req",
+   "severity": "improve",
+   "issue": "Nominal noun phrases ('iekšējie resursi, alternatīvi risinājumi...') lack a clear verb or phrasing showing they are assessed components of the analysis.",
+   "suggested": "Publisko iepirkumu likuma 83. pants: vajadzību un prasību analīze aptvertajiem klasiskajiem iepirkumiem virs ES robežvērtībām, aptverot iekšējos resursus, alternatīvus risinājumus, tirgu, izmaksas un riskus."
+  },
+  {
+   "key": "matrix.countries.PT.req",
+   "severity": "error",
+   "issue": "'Iepriekšēji IKT atzinumi' has an adjective agreement error ('iepriekšēji' should be 'iepriekšējiem' in dative plural).",
+   "suggested": "DL 107/2012 4.–4.-B pants, kas grozīts ar DL 33/2026: atvērtā pirmkoda un kopējo izmaksu izvērtējums aptvertajām programmatūras licencēm un iepriekšējiem IKT atzinumiem. DL 177/2026 atsevišķi atļauj kontrolētu programmatūras testēšanu."
+  }
+ ]
+}

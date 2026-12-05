@@ -1,0 +1,315 @@
+{
+ "lang": "it",
+ "date": "2026-12-05",
+ "method": "Two independent LLM reviews through logged-in web chats (ChatGPT Free default model, temporary chat; Gemini web app default model), same prompt (scripts/review_prompt.py). Only edits flagged by both on the same words and judged safe were applied; everything else is for native-speaker review.",
+ "flagged_by_both": [
+  "site.project"
+ ],
+ "applied": [
+  "site.project"
+ ],
+ "chatgpt": [
+  {
+   "key": "cta.p",
+   "severity": "improve",
+   "issue": "Built in the open means developed transparently and openly, not simply born in an open manner; 'rivedere la tua lingua' is also unnatural in this context.",
+   "suggested": "Open Source First è sviluppato in modo aperto. Funzionari pubblici, giuristi, ricercatori, sviluppatori, traduttori e agenti di IA: aiutateci a verificare le norme del vostro Paese, ad aggiungere fonti, a revisionare la traduzione nella vostra lingua o a proporre un nuovo ordinamento. Proponete modifiche tramite pull request o issue su GitHub."
+  },
+  {
+   "key": "site.project",
+   "severity": "error",
+   "issue": "The construction 'del Hermes Center' is grammatically incorrect; 'continuo e basato su agenti' is also an unnatural rendering of 'ongoing, agentic'.",
+   "suggested": "Un progetto continuativo di ricerca comparata sulle politiche pubbliche, basato su agenti di IA, dell'Hermes Center."
+  },
+  {
+   "key": "hero.lead",
+   "severity": "improve",
+   "issue": "The expression 'guida comparata tra ordinamenti su' is awkward; 'guida comparata di' is more natural in formal legal Italian.",
+   "suggested": "Una guida comparata di ordinamenti giuridici sul riuso del software, sulla valutazione comparativa, sulla consultazione preliminare di mercato e sull'approvazione degli investimenti digitali prima degli appalti pubblici, concepita affinché ogni funzionario pubblico di qualsiasi Stato membro possa comprendere che cosa prescrivono le norme del proprio Paese e come operano gli altri ordinamenti."
+  },
+  {
+   "key": "matrix.intro",
+   "severity": "error",
+   "issue": "'Rendimento di un Paese' incorrectly suggests economic or operational performance rather than the country's performance in the relevant subject matter.",
+   "suggested": "Le categorie si sovrappongono. Descrivono la natura dei requisiti, non la loro forza né i risultati conseguiti da un Paese."
+  },
+  {
+   "key": "matrix.cat.D",
+   "severity": "error",
+   "issue": "'Standard' should agree in the plural with the intended category of open standards.",
+   "suggested": "Open source, standard aperti o interoperabilità"
+  },
+  {
+   "key": "matrix.countries.FI.req",
+   "severity": "error",
+   "issue": "The exclusion of VAT from the €10 million threshold is omitted, changing the legal and financial meaning.",
+   "suggested": "Legge 519/2026, § 65: ricerca di mercato o valutazione delle alternative di realizzazione per gli appalti di importo superiore a 10 milioni di euro, IVA esclusa. Anche la legge sulla gestione delle informazioni 906/2019 richiede pertinenti valutazioni d'impatto delle modifiche. Verificare l'entrata in vigore e le disposizioni transitorie."
+  },
+  {
+   "key": "matrix.countries.HU.req",
+   "severity": "error",
+   "issue": "'Valutazione centralizzata dei fabbisogni di acquisti' is grammatically and conceptually awkward; the evaluation concerns needs relating to government IT procurement.",
+   "suggested": "Il decreto governativo 301/2018 istituisce un sistema centralizzato di valutazione dei fabbisogni relativi agli acquisti di servizi e prodotti informatici delle amministrazioni pubbliche, tramite il DKÜ e gli organismi competenti."
+  },
+  {
+   "key": "matrix.countries.IE.req",
+   "severity": "error",
+   "issue": "'Iniziative ... del servizio pubblico' is an inaccurate and unnatural rendering of initiatives concerning public services.",
+   "suggested": "La Circolare 14/2021 istituisce la supervisione del DGOU sulle pertinenti iniziative digitali e TIC delle amministrazioni pubbliche, comprendendo la valutazione e il riesame degli aspetti di governance."
+  },
+  {
+   "key": "matrix.countries.IT.req",
+   "severity": "improve",
+   "issue": "'Principio del riuso prioritario' is less natural and less precise than the established Italian public-administration terminology 'priorità del riuso'.",
+   "suggested": "Gli artt. 68 e 69 del CAD e le Linee guida AgID richiedono una valutazione comparativa tecnico-economica, la priorità del riuso e la valutazione delle soluzioni open source, con adeguata motivazione prima di ricorrere a licenze proprietarie."
+  },
+  {
+   "key": "matrix.countries.NL.force",
+   "severity": "improve",
+   "issue": "'Applica o motiva' is an awkward literal rendering of the established comply-or-explain principle; the Italian formulation should express compliance or justification of a deviation.",
+   "suggested": "Obbligo di conformarsi o motivare le deroghe"
+  },
+  {
+   "key": "matrix.countries.NL.req",
+   "severity": "error",
+   "issue": "'Distinto da un confronto OSS' is grammatically incomplete and does not agree with the feminine subject 'politica'.",
+   "suggested": "Politica TIC governativa: per gli acquisti TIC rientranti nell'ambito e di importo pari o superiore a 50 000 euro devono essere utilizzati gli standard aperti pertinenti inclusi nell'elenco, oppure devono essere motivate le deroghe. Questa prescrizione è distinta dall'obbligo di valutazione comparativa delle soluzioni open source."
+  },
+  {
+   "key": "matrix.countries.SI.req",
+   "severity": "error",
+   "issue": "'Confronto legale di tipo italiano' is an inaccurate rendering of a statutory comparative assessment and sounds as though the comparison itself were legal in nature.",
+   "suggested": "L'adozione del software open source e i relativi orientamenti sono descritti nella ricerca dell'OSOR sul Paese; non è stato verificato alcun obbligo normativo di valutazione comparativa analogo a quello previsto in Italia."
+  },
+  {
+   "key": "matrix.countries.LU.req",
+   "severity": "improve",
+   "issue": "'Nessun confronto equivalente del software a livello nazionale verificato' is an awkward passive construction.",
+   "suggested": "Si applicano le norme generali sugli appalti e le disposizioni sulla governance informatica dell'amministrazione centrale (CTIE). Non è stato verificato alcun obbligo nazionale equivalente di valutazione comparativa del software."
+  },
+  {
+   "key": "models.items[0].p",
+   "severity": "improve",
+   "issue": "'Software riutilizzabile di altra pubblica amministrazione' is unnatural and potentially ambiguous; the intended meaning is software made available for reuse by another public administration.",
+   "suggested": "Gli artt. 68 e 69 del CAD e le Linee guida AgID distinguono tra software sviluppato su misura per la pubblica amministrazione, software di altre pubbliche amministrazioni disponibile per il riuso, software libero o a codice sorgente aperto, soluzioni cloud, software proprietario e combinazioni di tali soluzioni. La valutazione esamina i costi del ciclo di vita, gli standard aperti e l'interoperabilità, la sicurezza, la protezione dei dati e i livelli di servizio richiesti. Il ricorso a licenze proprietarie è ammesso quando sia adeguatamente motivata l'impossibilità di utilizzare soluzioni pubbliche disponibili per il riuso o soluzioni OSS idonee. [IT1] [IT2] [IT3] [IT4]"
+  },
+  {
+   "key": "models.items[0].out",
+   "severity": "improve",
+   "issue": "'Motivazione sostanziale' is a literal and unnatural rendering of substantive justification; 'motivazione adeguata' is more appropriate in administrative and legal Italian.",
+   "suggested": "valutazione comparativa documentata; è richiesta una motivazione adeguata, non necessariamente mediante un apposito modulo standard."
+  },
+  {
+   "key": "models.items[1].p",
+   "severity": "improve",
+   "issue": "'Riguarda acquisizione' omits the article required by Italian grammar, while 'lungo il ciclo di vita di un'applicazione' can be made more natural.",
+   "suggested": "L'articolo 157 della Ley 40/2015 disciplina l'acquisizione, lo sviluppo e la manutenzione di un'applicazione durante il suo intero ciclo di vita, sia che tali attività siano svolte internamente sia che siano affidate ad appaltatori. Le amministrazioni devono consultare il catalogo centrale delle applicazioni riutilizzabili. Il riuso di soluzioni idonee, totale o parziale, è obbligatorio ove lo consentano i requisiti di interoperabilità e sicurezza, salvo che ragioni di efficienza giustifichino il mancato riuso. Il RD 203/2021 richiede che le conclusioni siano riportate nel relativo fascicolo di gara, ove applicabile. [ES1] [ES2]"
+  },
+  {
+   "key": "models.items[1].out",
+   "severity": "improve",
+   "issue": "'Motivazione del mancato riuso' is correct, but 'prodotto commerciale o OSS di terzi' is better expressed by distinguishing commercial software from third-party open-source solutions.",
+   "suggested": "esiti della ricerca nel catalogo e motivazione del mancato riuso. Non si tratta di un obbligo generale di confrontare ogni prodotto commerciale o ogni soluzione open source di terzi. Separatamente, l'articolo 115 della Ley 9/2017 consente la consultazione preliminare di mercato e, ove effettuata, richiede una relazione motivata. [ES3]"
+  },
+  {
+   "key": "models.items[2].p",
+   "severity": "improve",
+   "issue": "'Esame preventivo TIC' and 'via competitiva alternativa' are unnatural formulations in Italian public-administration terminology.",
+   "suggested": "Il DL 107/2012, compresi gli artt. 4–4-B, prevede una valutazione preventiva in materia di TIC per gli enti e le spese rientranti nel suo ambito di applicazione. Per gli acquisti di licenze software soggetti alla disciplina, la valutazione comprende la disponibilità di soluzioni OSS adeguate e il confronto dei costi totali. Il regime consente una procedura alternativa basata sulla concorrenza e sul costo totale di utilizzo, alle condizioni previste dalla legge. Il DL 33/2026, in vigore dal 1° maggio 2026, aggiorna il quadro normativo e trasferisce le relative funzioni all'ARTE. Ove sia richiesto un parere preventivo favorevole e vincolante, la sua mancata acquisizione può comportare la nullità; i casi di importo inferiore o esenti possono essere soggetti a procedure diverse. Verificare le soglie e l'ambito di applicazione per ciascun acquisto. [PT1] [PT2]"
+  },
+  {
+   "key": "models.items[2].out",
+   "severity": "error",
+   "issue": "'Sostenuti da una valutazione' incorrectly suggests that the opinions or confirmations themselves are supported by an assessment; the evidence should support the administrative procedure.",
+   "suggested": "parecer prévio o, ove applicabile, conferma interna, corredati della relativa documentazione di valutazione."
+  },
+  {
+   "key": "models.items[3].p",
+   "severity": "improve",
+   "issue": "'Acquisizione di open source' omits the software being acquired and is less precise than standard Italian terminology.",
+   "suggested": "L'EGovG § 16a stabilisce una priorità qualificata per l'acquisizione di software open source e l'utilizzo di standard aperti da parte delle autorità federali. La formulazione con <em>sollen</em> ha una portata più vincolante di un semplice suggerimento, ma non costituisce un divieto assoluto di ricorrere a software proprietario. Le norme dei Länder devono essere esaminate separatamente. [DE1]"
+  },
+  {
+   "key": "models.items[4].p",
+   "severity": "error",
+   "issue": "The Italian sentence has a faulty parallel construction: 'richiede la considerazione ... dei costi ... la considerazione ... e un'adeguata motivazione'.",
+   "suggested": "La GMICT P 0097 v3.0 della MITA richiede di valutare attivamente le soluzioni OSS economicamente vantaggiose, i costi del ciclo di vita e quelli di transizione, nonché le soluzioni OSS governative già disponibili per il riuso, e di motivare adeguatamente il mancato riuso, ove richiesto. La fonte di tali prescrizioni è la politica governativa in materia di TIC, non la legislazione primaria sugli appalti. [MT1]"
+  },
+  {
+   "key": "models.small[0].p",
+   "severity": "error",
+   "issue": "'Purché soddisfi i contenuti di legge' is grammatically understandable but is not idiomatic Italian legal drafting.",
+   "suggested": "L'articolo 83 impone alle amministrazioni aggiudicatrici interessate di esaminare le risorse interne, le modalità alternative per soddisfare i fabbisogni, le possibilità offerte dal mercato, gli importi stimati e i rischi. Un adeguato studio di fattibilità già disponibile può costituire documentazione probatoria, purché ne soddisfi i requisiti di contenuto previsti dalla legge. [PL1]"
+  },
+  {
+   "key": "models.small[3].p",
+   "severity": "improve",
+   "issue": "'La Legge' with an unnecessary capital letter and 'modalità alternative di realizzazione' can be made more consistent with the surrounding procurement terminology.",
+   "suggested": "La legge 519/2026 modifica il § 65: per gli appalti di importo superiore a 10 milioni di euro devono essere valutati il mercato o le modalità alternative di attuazione. La disciplina sulla gestione delle informazioni riguarda separatamente gli impatti e i rischi delle modifiche pertinenti. [FI1] [FI2]"
+  },
+  {
+   "key": "models.small[4].p",
+   "severity": "improve",
+   "issue": "'Decreti che fissano caratteristiche dei progetti' is grammatically incomplete; the definite articles are needed.",
+   "suggested": "I progetti digitali statali rientranti nell'ambito di applicazione richiedono il parere vincolante della DINUM. La riforma del marzo 2026 estende la disciplina a determinati servizi SaaS e suite collaborative che utilizzano servizi cloud privati. L'applicabilità dipende dai provvedimenti attuativi che stabiliscono le caratteristiche dei progetti e le soglie di costo; occorre verificare il testo attuativo più recente. [FR2] [FR3]"
+  },
+  {
+   "key": "method.intro",
+   "severity": "improve",
+   "issue": "'Modello documentale' is less accurate than 'modello comune di raccolta delle evidenze' for an evidence model used in legal assessments.",
+   "suggested": "Un modello comune di raccolta delle evidenze può essere adattato ai requisiti giuridici specifici di ciascun Paese. I moduli seguenti costituiscono una metodologia proposta, non un modello prescritto dall'UE."
+  },
+  {
+   "key": "method.modules[8][1]",
+   "severity": "improve",
+   "issue": "Leaving 'proof of concept' untranslated is unnecessary in this formal Italian public-administration context.",
+   "suggested": "Dimostrazioni, prove di fattibilità e sperimentazioni controllate"
+  },
+  {
+   "key": "method.weights_note",
+   "severity": "improve",
+   "issue": "'Criteri di aggiudicazione' is the correct procurement term, but 'superati da punteggi aggregati' is an unnatural rendering of overridden by aggregate scores.",
+   "suggested": "Questi pesi esemplificativi non costituiscono requisiti giuridici né criteri di aggiudicazione dell'appalto. I requisiti obbligatori devono rimanere condizioni inderogabili di conformità e non possono essere neutralizzati dai punteggi complessivi."
+  },
+  {
+   "key": "platform.intro",
+   "severity": "improve",
+   "issue": "'Supportare la decisione documentata' is an unnatural calque; the intended meaning is to support the decision-making process and its documentation.",
+   "suggested": "L'opportunità non consiste semplicemente nel creare un catalogo di software o un portale per le gare elettroniche, bensì nel supportare il processo decisionale preliminare all'appalto e la relativa documentazione."
+  },
+  {
+   "key": "platform.prio",
+   "severity": "improve",
+   "issue": "'Documentazione di business case' is an unnatural mixture of Italian and English; the expression should be adapted to public-sector project terminology.",
+   "suggested": "In primo luogo, Italia, Spagna e Portogallo, dove il caso d'uso direttamente legato al software è particolarmente evidente. Germania e Malta aggiungono casi d'uso relativi alla priorità o alle politiche in materia di OSS. Polonia e Slovacchia estendono l'applicazione all'analisi sostanziale delle alternative. Croazia, Finlandia, Lituania e Lettonia supportano funzionalità di analisi del mercato e della concorrenza. Gli ordinamenti caratterizzati da una governance centralizzata — Francia, Irlanda, Cechia, Grecia, Ungheria, Danimarca, Romania ed Estonia — offrono opportunità per la documentazione delle analisi di fattibilità economica e degli aspetti architetturali."
+  },
+  {
+   "key": "platform.safeguards",
+   "severity": "improve",
+   "issue": "'Conferire vantaggi indebiti' is understandable but 'attribuire' is more idiomatic in formal administrative language.",
+   "suggested": "Una piattaforma di questo tipo deve preservare la neutralità tecnologica, rendere trasparenti i criteri e gli elementi probatori su cui si basano le conclusioni, dichiarare i conflitti di interesse ed evitare di attribuire vantaggi indebiti ai fornitori partecipanti. Deve assistere, senza sostituirli, gli organismi preposti all'approvazione, quali ARTE, DINUM o DIA. La ricerca preliminare all'appalto non costituisce una decisione di aggiudicazione. [EU1] [EU2] [EU3]"
+  },
+  {
+   "key": "research.intro",
+   "severity": "improve",
+   "issue": "'È versionata nel repository' is technical jargon and 'ricontrollano ogni fonte' is less natural than the terminology used for ongoing legal verification.",
+   "suggested": "Open Source First non è una relazione statica. È un programma di ricerca in continua evoluzione: agenti di ricerca basati sull'IA, supervisionati e sottoposti a revisione da parte di ricercatori umani, verificano periodicamente tutte le fonti, individuano nuove disposizioni normative e pronunce giurisprudenziali e approfondiscono l'analisi Paese per Paese. Ogni modifica è registrata con un numero di versione nel repository Git pubblico, così che ogni affermazione possa essere ricondotta alla fonte e alla data della relativa verifica."
+  },
+  {
+   "key": "research.cycle[0]",
+   "severity": "improve",
+   "issue": "'Gazzette ufficiali' should be specified as official gazettes, and 'monitorare ... per individuare' can be expressed more naturally.",
+   "suggested": "Monitorare le Gazzette ufficiali, EUR-Lex e le banche dati giuridiche nazionali per individuare eventuali modifiche normative"
+  },
+  {
+   "key": "research.next[4]",
+   "severity": "improve",
+   "issue": "'Corti dei conti' is not necessarily equivalent to audit courts in every jurisdiction; 'organi giurisdizionali di controllo' is more internationally appropriate.",
+   "suggested": "Giurisprudenza e rilievi degli organi giurisdizionali di controllo in materia di inadempimento"
+  },
+  {
+   "key": "refs.intro",
+   "severity": "improve",
+   "issue": "'Collocazioni online originali' is an unnatural literal translation of original online locations.",
+   "suggested": "I riferimenti rimandano direttamente alle fonti online originali. I testi normativi, gli atti amministrativi e le schede Paese di fonte secondaria sono contrassegnati separatamente."
+  },
+  {
+   "key": "refs.items.EU2[1]",
+   "severity": "improve",
+   "issue": "'Regolamento su un'Europa interoperabile' is an overly literal rendering of the official name of the EU legislative initiative.",
+   "suggested": "Regolamento (UE) 2024/903 — normativa per un'Europa interoperabile"
+  },
+  {
+   "key": "refs.items.IT1[1]",
+   "severity": "error",
+   "issue": "The official Italian title of the Digital Administration Code is 'Codice dell'amministrazione digitale'; the article title should retain the exact official wording and capitalization.",
+   "suggested": "Codice dell'amministrazione digitale, art. 68 — Analisi comparativa delle soluzioni"
+  },
+  {
+   "key": "refs.items.BE1[1]",
+   "severity": "improve",
+   "issue": "'Testo articolo per articolo' is understandable but unnatural as a bibliographic description.",
+   "suggested": "Legge del 17 giugno 2016 — testo con commento articolo per articolo"
+  },
+  {
+   "key": "refs.verification",
+   "severity": "improve",
+   "issue": "'Esiti negativi' can be misunderstood as adverse outcomes rather than negative research findings; 'risultati di ricerca negativi' is more precise.",
+   "suggested": "Nota sulla verifica: il livello di copertura varia. Le principali disposizioni giuridiche sono supportate da testi normativi o da orientamenti governativi; alcune politiche nazionali e alcuni risultati di ricerca negativi si basano su studi istituzionali di fonte secondaria oppure restano oggetto di approfondimento. Non si afferma che siano stati verificati tutti i provvedimenti attuativi nazionali o tutte le normative regionali."
+  }
+ ],
+ "gemini": [
+  {
+   "key": "site.project",
+   "severity": "error",
+   "issue": "Wrong gender agreement for 'Hermes Center' (masculine/neutral vs. feminine 'del').",
+   "suggested": "Un progetto di ricerca comparativa sulle politiche pubbliche, continuo e basato su agenti, di Hermes Center"
+  },
+  {
+   "key": "eu.dir_p",
+   "severity": "improve",
+   "issue": "Directive 2014/24/EU official Italian terminology uses 'consultazioni preliminari di mercato' or 'consultazione preliminare del mercato', and 'appalti' is slightly abbreviated compared to 'procedure di appalto' or 'aggiudicazione degli appalti'.",
+   "suggested": "L’articolo 40 consente consultazioni preliminari di mercato, ma non le impone in via generale. L’articolo 41 richiede misure per evitare distorsioni della concorrenza qualora i fornitori abbiano contribuito alla preparazione della procedura. Le specifiche tecniche devono consentire pari accesso; le procedure di appalto devono rispettare i principi di trasparenza, proporzionalità e parità di trattamento. [EU1]"
+  },
+  {
+   "key": "eu.iea_h",
+   "severity": "improve",
+   "issue": "Official Italian title of Regulation (EU) 2024/903 is 'regolamento sull’Europa interoperabile' rather than 'su un’Europa interoperabile'.",
+   "suggested": "Regolamento (UE) 2024/903 — Regolamento sull’Europa interoperabile"
+  },
+  {
+   "key": "matrix.countries.FR.req",
+   "severity": "improve",
+   "issue": "In Italian public-administration style, 'Loi' and 'Décret' are better rendered as 'Legge' and 'Decreto' unless kept as untranslated foreign legal terms, and '2026-193' omits 'Décret'.",
+   "suggested": "Legge 2016-1321, art. 16 incoraggia l’OSS e i formati aperti. Il Decreto 2019-1088 richiede pareri di conformità della DINUM per i progetti digitali statali rientranti nell’ambito; il Decreto 2026-193 aggiunge suite collaborative e SaaS qualificati che usano cloud privato. Soglie fissate da decreti attuativi."
+  },
+  {
+   "key": "matrix.countries.DE.force",
+   "severity": "improve",
+   "issue": "'Priorità legale qualificata' is slightly unnatural in Italian legal terminology; 'Priorità normativa qualificata' is more idiomatic.",
+   "suggested": "Priorità normativa qualificata"
+  },
+  {
+   "key": "matrix.countries.DE.req",
+   "severity": "improve",
+   "issue": "In Italian legal style, 'EGovG §16a federale' reads more naturally as '§ 16a dell’EGovG federale'.",
+   "suggested": "§ 16a dell’EGovG federale: le autorità dovrebbero usare standard aperti e privilegiare l’OSS per il software di nuova acquisizione. Non è un divieto assoluto; i Länder possono avere norme proprie."
+  },
+  {
+   "key": "matrix.countries.GR.req",
+   "severity": "improve",
+   "issue": "'Legge 4727/2020' uses 'Legge' where 'Law 4727/2020' refers to a foreign statute, and 'attestazione di pertinenza' is slightly stiff; 'attestazione di coerenza o pertinenza' or keeping it clear is acceptable, though phrasing flows better with 'attestazione di pertinenza'.",
+   "suggested": "Legge 4727/2020: l’OCSE descrive un’attestazione di pertinenza per i progetti digitali rientranti nell’ambito volta a verificarne l’allineamento con la strategia nazionale. L’ambito dettagliato vigente richiede l’esame della normativa primaria."
+  },
+  {
+   "key": "matrix.countries.PT.force",
+   "severity": "improve",
+   "issue": "'Confronto / approvazione legale condizionati' sounds slightly calqued from English 'statutory'; 'Confronto o approvazione condizionati per legge' is more natural in Italian.",
+   "suggested": "Confronto o approvazione condizionati per legge"
+  },
+  {
+   "key": "matrix.countries.PT.req",
+   "severity": "error",
+   "issue": "Grammatical gender/number disagreement: 'DL 107/2012 ... modificato dal DL 33/2026' should agree with 'DL' (masculine), and 'valutazione dell’OSS e del costo totale ... e pareri preliminari TIC' has a singular/plural mismatch with 'modificato'.",
+   "suggested": "DL 107/2012, artt. 4–4-B, come modificato dal DL 33/2026: valutazione dell’OSS e del costo totale per le licenze software rientranti nell’ambito e pareri preliminari TIC. Il DL 177/2026 consente separatamente sperimentazioni controllate di software."
+  },
+  {
+   "key": "matrix.countries.RO.req",
+   "severity": "improve",
+   "issue": "'Decisione di governo' is a literal calque of 'Government Decision'; 'Delibera di governo' or 'Decisione del governo' is more idiomatic in Italian administrative terminology.",
+   "suggested": "Decisione del governo 941/2013, modificata dalla 824/2023: esame tecnico-economico TIC; Legge 242/2022: obblighi relativi alla piattaforma di interoperabilità."
+  },
+  {
+   "key": "matrix.countries.SK.force",
+   "severity": "improve",
+   "issue": "'Valutazione legale dei progetti IT' sounds like a legal/compliance audit rather than a statutory project-assessment requirement; 'Valutazione normativa dei progetti IT' is clearer.",
+   "suggested": "Valutazione normativa dei progetti IT"
+  },
+  {
+   "key": "matrix.countries.SK.req",
+   "severity": "improve",
+   "issue": "'Legge 95/2019 §15' reads more naturally in Italian as '§ 15 della Legge 95/2019'.",
+   "suggested": "§ 15 della Legge 95/2019: i grandi progetti IT rientranti nell’ambito richiedono la motivazione della soluzione scelta rispetto alle alternative, della modalità di acquisizione o realizzazione e del rapporto qualità/prezzo, con pubblicazione."
+  }
+ ]
+}

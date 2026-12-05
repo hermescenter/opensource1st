@@ -1,0 +1,330 @@
+{
+ "lang": "fi",
+ "date": "2026-12-05",
+ "method": "Two independent LLM reviews through logged-in web chats (ChatGPT Free default model, temporary chat; Gemini web app default model), same prompt (scripts/review_prompt.py). Only edits flagged by both on the same words and judged safe were applied; everything else is for native-speaker review.",
+ "flagged_by_both": [
+  "eu.dir_p",
+  "matrix.countries.BG.req",
+  "matrix.countries.FI.req",
+  "matrix.countries.IT.req",
+  "matrix.countries.LT.req",
+  "summary.p2"
+ ],
+ "applied": [],
+ "chatgpt": [
+  {
+   "key": "matrix.countries.BG.name",
+   "severity": "error",
+   "issue": "The country name has not been translated into Finnish.",
+   "suggested": "Bulgaria"
+  },
+  {
+   "key": "matrix.countries.LV.name",
+   "severity": "error",
+   "issue": "The country name has not been translated into Finnish.",
+   "suggested": "Latvia"
+  },
+  {
+   "key": "matrix.countries.SK.name",
+   "severity": "error",
+   "issue": "The country name has not been translated into Finnish.",
+   "suggested": "Slovakia"
+  },
+  {
+   "key": "matrix.countries.SI.name",
+   "severity": "error",
+   "issue": "The country name has not been translated into Finnish.",
+   "suggested": "Slovenia"
+  },
+  {
+   "key": "matrix.countries.RO.name",
+   "severity": "error",
+   "issue": "The country name has not been translated into Finnish.",
+   "suggested": "Romania"
+  },
+  {
+   "key": "platform.outputs[4][0]",
+   "severity": "error",
+   "issue": "The country name has not been translated into Finnish.",
+   "suggested": "Slovakia"
+  },
+  {
+   "key": "eu.dir_p",
+   "severity": "error",
+   "issue": "The wording for equal access does not accurately reproduce the procurement-law concept of equal opportunities for economic operators to participate.",
+   "suggested": "Direktiivin 40 artikla sallii alustavat markkinakartoitukset mutta ei yleisesti edellytä niiden tekemistä. Direktiivin 41 artikla edellyttää toimenpiteitä kilpailun vääristymisen estämiseksi, jos toimittajat ovat osallistuneet hankintamenettelyn valmisteluun. Tekniset eritelmät on laadittava siten, että kaikilla talouden toimijoilla on yhtäläiset mahdollisuudet osallistua hankintamenettelyyn. Hankinnoissa on noudatettava avoimuuden, suhteellisuuden ja tasapuolisen kohtelun periaatteita. [EU1]"
+  },
+  {
+   "key": "summary.rows[3][1]",
+   "severity": "improve",
+   "issue": "Arkkitehtuurinen tarkastus is an unnatural calque; the Finnish administrative register favours a reference to architecture assessment.",
+   "suggested": "Nimetyn viranomaisen suorittama arkkitehtuurin, tekninen tai taloudellinen arviointi"
+  },
+  {
+   "key": "eu.articles[4][1]",
+   "severity": "error",
+   "issue": "The Finnish procurement-law term for contract award criteria is hankintasopimuksen tekoperusteet.",
+   "suggested": "Hankintasopimuksen tekoperusteet"
+  },
+  {
+   "key": "summary.p2",
+   "severity": "improve",
+   "issue": "Läheisesti samankaltaisia is redundant and unnatural Finnish.",
+   "suggested": "<strong>Italia, Espanja ja Portugali</strong> ovat selkeimpiä esimerkkejä nimenomaisista ohjelmistojen alustavaa arviointia tai uudelleenkäyttöä koskevista velvoitteista. <strong>Saksassa</strong> on liittovaltiotasolla ehdollinen avoimen lähdekoodin etusija; <strong>Maltalla</strong> on valtionhallinnon tieto- ja viestintätekniikkapolitiikka, joka edellyttää avoimen lähdekoodin huomioon ottamista. <strong>Puolassa</strong> ja <strong>Slovakiassa</strong> on läheisesti toisiaan muistuttavia vaihtoehtojen analysointimalleja."
+  },
+  {
+   "key": "matrix.countries.HR.req",
+   "severity": "error",
+   "issue": "The Croatian provision is identified as Article 198 in the English source, whereas the Finnish translation incorrectly changes its legal reference to a section (§).",
+   "suggested": "198 artikla, muutettu säädöksellä NN 48/2026: alustava markkina-analyysi; soveltamisalaan kuuluvissa arvokkaissa tavara- ja palveluhankinnoissa on järjestettävä kuuleminen asiakirjaluonnoksista, yleensä vähintään seitsemän päivän ajan. Tarkista poikkeukset ja täytäntöönpanoasetus."
+  },
+  {
+   "key": "matrix.countries.BG.req",
+   "severity": "error",
+   "issue": "The source identifies Article 58a, but the Finnish translation changes the legal reference to a section (§).",
+   "suggested": "Sähköistä hallintoa koskevan lain 58a artikla: soveltamisalaan kuuluvien ohjelmistojen kehittämis- tai päivityshankkeiden teknisissä eritelmissä on edellytettävä avoimen lähdekoodin ohjelmistojen ominaisuuksia. Yleistä velvoitetta valmisohjelmistojen vertailuun ei ole."
+  },
+  {
+   "key": "matrix.countries.HU.req",
+   "severity": "improve",
+   "issue": "Vahvistaa ... arvioinnin suggests that the decree merely confirms an assessment rather than establishing an assessment procedure.",
+   "suggested": "Hallituksen asetuksessa 301/2018 säädetään valtionhallinnon tietotekniikkahankintojen tarpeiden keskitetystä arvioinnista DKÜ:n ja siihen liittyvien toimielinten kautta."
+  },
+  {
+   "key": "matrix.countries.LT.req",
+   "severity": "improve",
+   "issue": "Muu kuin pienarvoinen hankinta is awkward and does not use the established Finnish procurement term pienhankinta.",
+   "suggested": "27 artikla: markkinakartoitus on pakollinen ilmoitetussa hankinnassa, joka ei ole pienhankinta, jos viimeisin vastaava ilmoitettu hankinta, joka ei ollut pienhankinta, ei edeltävien 12 kuukauden aikana saanut yhtään tai sai vain yhden soveltuvan vastauksen."
+  },
+  {
+   "key": "matrix.countries.AT.req",
+   "severity": "improve",
+   "issue": "Kokonaiskustannukset is too vague for total cost of ownership in this technical context.",
+   "suggested": "Yhteentoimivuuskehys; komission maaprofiilin mukaan avoin lähdekoodi ja omistamisen kokonaiskustannukset ovat oletusarvoisesti huomioon otettavia seikkoja uusissa julkisten palvelujen hankkeissa. Lakisääteistä vertailuvelvoitetta ei ole varmennettu."
+  },
+  {
+   "key": "matrix.countries.FI.req",
+   "severity": "improve",
+   "issue": "The reference to the Finnish Information Management Act is unnecessarily cumbersome and the statutory title should be presented in its established form.",
+   "suggested": "Lailla 519/2026 muutettu hankintalain 65 §: markkinoiden selvittäminen tai toteutusvaihtoehtojen arviointi hankinnoissa, joiden arvonlisäveroton arvo ylittää 10 miljoonaa euroa. Laki julkisen hallinnon tiedonhallinnasta (906/2019, tiedonhallintalaki) edellyttää lisäksi asiaankuuluvien muutosten vaikutusten arviointia. Tarkista voimaantulo- ja siirtymäsäännökset."
+  },
+  {
+   "key": "matrix.countries.IE.req",
+   "severity": "improve",
+   "issue": "Ohjauksen tarkastelu is an unnatural translation of governance review.",
+   "suggested": "Kiertokirje 14/2021 vahvistaa DGOU:n valvontatehtävän asiaankuuluvissa julkisten palvelujen digitaalisissa hankkeissa ja tieto- ja viestintätekniikka-aloitteissa, mukaan lukien arviointi ja hallinnollisen ohjauksen tarkastelu."
+  },
+  {
+   "key": "matrix.countries.IT.req",
+   "severity": "improve",
+   "issue": "Kaupallinen lisensointi does not adequately distinguish proprietary software licensing from commercial licensing generally.",
+   "suggested": "CAD:n 68–69 artikla ja AgID:n ohjeet edellyttävät teknis-taloudellista vertailua, uudelleenkäytön ensisijaisuuden huomioon ottamista ja avoimen lähdekoodin ratkaisujen arviointia sekä perusteltua selvitystä ennen suljetun lähdekoodin ohjelmistojen lisensointia."
+  },
+  {
+   "key": "models.items[0].p",
+   "severity": "improve",
+   "issue": "The distinction between proprietary software and commercial software is lost in the Finnish translation.",
+   "suggested": "CAD:n 68–69 artikla ja AgID:n ohjeet erottelevat tilaustyönä kehitetyt ohjelmistot, toiselta julkishallinnon organisaatiolta uudelleenkäytettävät ohjelmistot, vapaat ja avoimen lähdekoodin ohjelmistot, pilviratkaisut, suljetun lähdekoodin ohjelmistot sekä näiden mallien yhdistelmät. Arvioinnissa tarkastellaan elinkaarikustannuksia, avoimia standardeja ja yhteentoimivuutta, tietoturvaa, tietosuojaa ja vaadittuja palvelutasoja. Suljetun lähdekoodin ohjelmistojen lisensointi on sallittua, jos perustellaan, miksi soveltuvia julkishallinnon uudelleenkäytettäviä tai avoimen lähdekoodin ratkaisuja ei voida käyttää. [IT1] [IT2] [IT3] [IT4]"
+  },
+  {
+   "key": "models.items[0].out",
+   "severity": "improve",
+   "issue": "Yleistä erillistä lomaketta is understandable but the sentence is awkward and does not clearly express the absence of a universally prescribed standalone form.",
+   "suggested": "Dokumentoitu vertaileva arviointi; edellytetään sisällöllisesti perusteltua selvitystä, mutta ei tiettyä yleisesti käytettävää erillistä lomaketta."
+  },
+  {
+   "key": "models.items[1].p",
+   "severity": "improve",
+   "issue": "Hallintoviranomaiset and tehdä haku are less natural than the established Finnish public-administration terminology.",
+   "suggested": "Ley 40/2015:n 157 artikla kattaa sovelluksen hankinnan, kehittämisen ja ylläpidon koko sen elinkaaren ajan riippumatta siitä, toteutetaanko työ hallinnon omana työnä vai ulkopuolisten toimittajien avulla. Hallintoviranomaisten on haettava tietoja keskitetyssä uudelleenkäytettävien sovellusten hakemistossa. Soveltuvat kokonaiset tai osittaiset ratkaisut on otettava uudelleen käyttöön, jos yhteentoimivuus ja tietoturva sen sallivat, ellei uudelleenkäyttämättä jättämistä perustella tehokkuussyillä. RD 203/2021 edellyttää, että johtopäätökset kirjataan tarvittaessa asianomaiseen hankinta-asiakirja-aineistoon. [ES1] [ES2]"
+  },
+  {
+   "key": "models.items[2].p",
+   "severity": "error",
+   "issue": "The translation omits the explicit requirement that the prior opinion is binding and risks suggesting that every covered case follows the same procedure.",
+   "suggested": "DL 107/2012, mukaan lukien sen 4–4-B artikla, säätelee soveltamisalaan kuuluvien yksiköiden ja menojen tieto- ja viestintätekniikkaa koskevaa ennakkotarkastusta. Soveltamisalaan kuuluvissa ohjelmistolisenssihankinnoissa arvioidaan soveltuvien avoimen lähdekoodin ratkaisujen saatavuus ja vertaillaan kokonaiskustannuksia. Järjestelmä mahdollistaa lakisääteisin edellytyksin vaihtoehtoisen kilpailullisen menettelyn, joka perustuu käytön kokonaiskustannuksiin. DL 33/2026, joka tuli voimaan 1. toukokuuta 2026, uudistaa sääntelykehystä ja siirtää asiaankuuluvat tehtävät ARTElle. Jos myönteinen, sitova ennakkolausunto on pakollinen, sen hankkimatta jättäminen voi johtaa oikeustoimen mitättömyyteen. Pienempiarvoisiin tai vapautettuihin hankintoihin voidaan soveltaa muita menettelyjä. Tarkista kunkin hankinnan yksityiskohtaiset kynnysarvot ja soveltamisala. [PT1] [PT2]"
+  },
+  {
+   "key": "models.items[3].p",
+   "severity": "improve",
+   "issue": "The Finnish wording should distinguish the stronger normative force of sollen from an ordinary recommendation more naturally.",
+   "suggested": "EGovG:n 16 a §:ssä säädetään ehdollisesta avoimen lähdekoodin hankinnan ja avointen standardien etusijasta liittovaltion viranomaisten toiminnassa. Säännöksen <em>sollen</em>-sanamuoto ilmaisee vahvempaa velvoittavuutta kuin pelkkä suositus, mutta ei merkitse ehdotonta kaupallisten ohjelmistojen käyttökieltoa. Säännös ei edellytä Italian mallin mukaista kuuden luokan arviointilomaketta. Osavaltioiden (Länder) säännöt on tarkasteltava erikseen. [DE1]"
+  },
+  {
+   "key": "models.items[4].p",
+   "severity": "improve",
+   "issue": "Ensisijaista tarkastelua is less precise than prior consideration and introduces a stronger priority requirement than the English source.",
+   "suggested": "MITA:n GMICT P 0097 v3.0 edellyttää kustannustehokkaiden avoimen lähdekoodin ohjelmistojen aktiivista huomioon ottamista, elinkaari- ja siirtymäkustannusten arviointia, olemassa olevien uudelleenkäytettävien julkishallinnon avoimen lähdekoodin ohjelmistojen selvittämistä ennen hankintaa sekä tarvittaessa riittäviä perusteluja sille, miksi uudelleenkäyttöön ei päädytä. Kyseessä on valtionhallinnon tieto- ja viestintätekniikkapolitiikka, ei varsinainen hankintalainsäädäntö. [MT1]"
+  },
+  {
+   "key": "models.small[0].p",
+   "severity": "improve",
+   "issue": "Tarpeisiin is more natural in Finnish than tarpeisiin liittyvä wording here, and arvioidut arvot is ambiguous for estimated monetary values.",
+   "suggested": "Artiklan 83 mukaan soveltamisalaan kuuluvien julkisten hankintayksiköiden on tarkasteltava omia resurssejaan, vaihtoehtoisia tapoja tarpeiden täyttämiseksi, markkinoiden tarjoamia mahdollisuuksia, arvioituja hankinta-arvoja ja riskejä. Soveltuva olemassa oleva toteutettavuustutkimus voi toimia näyttönä, jos se täyttää lakisääteiset sisältövaatimukset. [PL1]"
+  },
+  {
+   "key": "models.small[2].p",
+   "severity": "improve",
+   "issue": "Pakollista ... markkina-analyysia is grammatically awkward after vahvistaa.",
+   "suggested": "Vuonna 2026 muutettu 198 artikla vahvistaa soveltamisalaan kuuluvissa hankinnoissa hankintaa edeltävän markkina-analyysin ja teknisiä eritelmiä koskevan kuulemisen pakollisuutta. Kuulemismenettely antaa toimittajille mahdollisuuden tuoda esiin mahdollisesti kilpailua rajoittavia vaatimuksia. [HR1] [HR2] [HR3]"
+  },
+  {
+   "key": "models.small[3].p",
+   "severity": "improve",
+   "issue": "The translation should use the more precise term markkinakartoitus in the procurement context.",
+   "suggested": "Laki 519/2026 muuttaa hankintalain 65 §:ää: yli 10 miljoonan euron hankinnoissa on arvioitava markkinoita tai vaihtoehtoisia toteutustapoja. Tiedonhallintalaissa säädetään erikseen asiaankuuluvien muutosten vaikutusten ja riskien arvioinnista. [FI1] [FI2]"
+  },
+  {
+   "key": "models.small[4].p",
+   "severity": "improve",
+   "issue": "Yksityisiä pilvipalveluja is an inaccurate rendering of private cloud services in this context.",
+   "suggested": "Soveltamisalaan kuuluvat valtion digitaaliset hankkeet edellyttävät DINUMin sitovaa lausuntoa. Maaliskuussa 2026 toteutettu uudistus laajentaa sääntelyn koskemaan tiettyjä SaaS-palveluja ja yhteistyöalustoja, jotka käyttävät yksityisiä pilvipalveluja. Soveltamisala riippuu määräyksistä, joissa vahvistetaan hankkeiden ominaisuudet ja kustannuskynnysarvot; tarkista uusin täytäntöönpanosäädös. [FR2] [FR3]"
+  },
+  {
+   "key": "method.modules[4][0]",
+   "severity": "improve",
+   "issue": "Markkinaselvitys is less appropriate than the established procurement term markkinakartoitus.",
+   "suggested": "Markkinakartoitus"
+  },
+  {
+   "key": "method.modules[4][1]",
+   "severity": "improve",
+   "issue": "Kaupalliset tuotteet does not clearly convey proprietary software products.",
+   "suggested": "Suljetun lähdekoodin ohjelmistot, SaaS-palvelut, toimittajat ja markkinarakenne"
+  },
+  {
+   "key": "method.modules[6][1]",
+   "severity": "improve",
+   "issue": "The translation omits the distinction between migration and exit and renders exit too vaguely.",
+   "suggested": "Omistamisen kokonaiskustannukset, ylläpito, integrointi, siirtyminen ja toimittajasta irtautuminen"
+  },
+  {
+   "key": "method.weights_note",
+   "severity": "improve",
+   "issue": "Ehdottomina kynnysehtoina is understandable but is not idiomatic in this procurement-compliance context.",
+   "suggested": "Nämä esimerkinomaiset painotukset eivät ole oikeudellisia vaatimuksia eivätkä tarjouskilpailun vertailuperusteita. Pakollisten vaatimusten on säilyttävä ehdottomina vähimmäisvaatimuksina, eikä niitä saa sivuuttaa kokonaispisteytyksen perusteella."
+  },
+  {
+   "key": "platform.flow[1]",
+   "severity": "improve",
+   "issue": "Näyttömoottori is a machine-sounding calque and does not communicate the function of an evidence framework.",
+   "suggested": "Yhteinen teknis-taloudellisen arvioinnin ja dokumentoinnin järjestelmä"
+  },
+  {
+   "key": "platform.flow[2]",
+   "severity": "improve",
+   "issue": "Arviointituotos is unnatural Finnish administrative terminology.",
+   "suggested": "Maakohtaisen arvioinnin tulokset ja hyväksyntämenettelyn tuki"
+  },
+  {
+   "key": "platform.prio",
+   "severity": "improve",
+   "issue": "Liiketoimintaperustelujen is an unnatural calque of business case in public-sector project governance.",
+   "suggested": "Aluksi keskitytään Italiaan, Espanjaan ja Portugaliin, joissa suora ohjelmistokohtainen käyttötapaus on erityisen selvä. Saksa ja Malta tuovat mukaan avoimen lähdekoodin etusijaan tai sitä koskevaan politiikkaan liittyviä käyttötapauksia. Puola ja Slovakia laajentavat sovellusalaa kattamaan perusteellisen vaihtoehtojen analysoinnin. Kroatia, Suomi, Liettua ja Latvia tukevat markkinatietoon ja kilpailuun liittyvien toimintojen kehittämistä. Keskitetyn ohjauksen maat — Ranska, Irlanti, Tšekki, Kreikka, Unkari, Tanska, Romania ja Viro — tarjoavat mahdollisuuksia hankkeiden perustelujen ja arkkitehtuuria koskevan dokumentoinnin kehittämiseen."
+  },
+  {
+   "key": "research.intro",
+   "severity": "improve",
+   "issue": "Git-repositoriossa is an unnecessary English-influenced compound; tietovarasto is the natural Finnish technical term.",
+   "suggested": "Open Source First ei ole staattinen raportti. Se on jatkuva tutkimusohjelma: ihmistutkijoiden valvomat ja tarkistamat tekoälypohjaiset tutkimusagentit käyvät säännöllisesti läpi jokaisen lähteen, etsivät uutta lainsäädäntöä ja oikeuskäytäntöä sekä syventävät analyysia maa kerrallaan. Jokainen muutos tallennetaan versionhallintaan julkisessa Git-tietovarastossa, joten jokainen väite voidaan jäljittää lähteeseensä ja päivämäärään, jolloin se on tarkistettu."
+  },
+  {
+   "key": "research.contribute",
+   "severity": "improve",
+   "issue": "The sentence uses untranslated interface terminology unnecessarily and the imperative Mainitse is less appropriate than a neutral administrative instruction.",
+   "suggested": "Virkamiehiä, juristeja ja tutkijoita pyydetään ehdottamaan korjauksia, uusia lähteitä tai käännösparannuksia avaamalla GitHubissa muutos- tai ongelmaraportti (pull request tai issue). Ilmoita aina alkuperäisen säädöstekstin lähde ja päivämäärä."
+  },
+  {
+   "key": "matrix.countries.ES.req",
+   "severity": "improve",
+   "issue": "The translation makes the government reuse directory sound like a directory belonging specifically to the state government.",
+   "suggested": "Ley 40/2015:n 157 artikla ja RD 203/2021: hallinnon uudelleenkäytettävien sovellusten hakemisto on tarkistettava ennen hankintaa, kehittämistä tai ylläpitoa. Soveltuvia kokonaisia tai osittaisia ratkaisuja on käytettävä uudelleen, ellei tehokkuusperuste oikeuta uudelleenkäytöstä luopumista."
+  },
+  {
+   "key": "site.project",
+   "severity": "improve",
+   "issue": "Tekoälyagentteja hyödyntävä is understandable but less natural than a formulation describing the project as agent-based research.",
+   "suggested": "Hermes Centerin jatkuva agenttipohjainen vertailevan politiikan tutkimushanke"
+  },
+  {
+   "key": "models.items[1].out",
+   "severity": "improve",
+   "issue": "Markkinakartoitus is the established procurement term and should replace the less precise markkinakartoituksen-related wording in this sentence.",
+   "suggested": "Luettelohaun tulokset ja perustelut uudelleenkäytöstä luopumiselle. Kyse ei ole yleisestä velvoitteesta vertailla kaikkia kaupallisia tai kolmansien osapuolten avoimen lähdekoodin tuotteita. Lisäksi Ley 9/2017:n 115 artikla sallii markkinakartoituksen ja edellyttää sen yhteydessä perustellun selvityksen laatimista. [ES3]"
+  }
+ ],
+ "gemini": [
+  {
+   "key": "cta.p",
+   "severity": "error",
+   "issue": "Declension error in 'issueiden' and missing genitive/partitive agreement in 'tarkastamaan oman kielesi käännös'.",
+   "suggested": "Open Source First rakentuu avoimesti. Julkisen sektorin työntekijät, juristit, tutkijat, kehittäjät, kääntäjät ja tekoälyagentit: auta meitä tarkistamaan maasi säännöt, lisäämään lähteitä, tarkastamaan oman kielesi käännöksen tai ehdottamaan uutta lainkäyttöaluetta. Ehdota muutoksia GitHubissa pull requestien tai issueiden kautta."
+  },
+  {
+   "key": "site.translation_disclaimer",
+   "severity": "improve",
+   "issue": "'Alkuperäiset säädöstekstit' is slightly inaccurate for 'primary legal texts'; 'perussäädökset' or 'alkuperäiset säädökset' is more idiomatic.",
+   "suggested": "Tämä käännös on laadittu konekäännöksen avulla ja sen terminologia on tarkistettu. Englanninkielinen versio on viiteteksti; virallisilla kielillä julkaistut alkuperäiset säädökset ovat aina ratkaisevia."
+  },
+  {
+   "key": "summary.p1",
+   "severity": "improve",
+   "issue": "Adding a comma after 'yleistä' is unnecessary and slightly unnatural in Finnish.",
+   "suggested": "EU-oikeus ei edellytä yleistä nimenomaan ohjelmistoihin kohdistuvaa vertailevaa arviointia ennen hankintaa. Kansalliset digitaalista hallintoa ja julkisia hankintoja koskevat säännöt asettavat erilaisia velvoitteita."
+  },
+  {
+   "key": "summary.p2",
+   "severity": "improve",
+   "issue": "'Läheisesti samankaltaisia' is redundant; 'läheisesti toisiaan muistuttavia' or 'samankaltaisia' is more natural.",
+   "suggested": "Italia, Espanja ja Portugali ovat selkeimpiä esimerkkejä nimenomaisista ohjelmistojen alustavaa arviointia tai uudelleenkäyttöä koskevista velvoitteista. Saksassa on liittovaltiotasolla ehdollinen avoimen lähdekoodin etusija; Maltalla on valtionhallinnon tieto- ja viestintätekniikkapolitiikka, joka edellyttää avoimen lähdekoodin huomioon ottamista. Puola ja Slovakia tarjoavat samankaltaisia vaihtoehtoanalyysin malleja."
+  },
+  {
+   "key": "eu.dir_p",
+   "severity": "improve",
+   "issue": "Missing comma before 'mutta' in Finnish punctuation.",
+   "suggested": "Direktiivin 40 artikla sallii alustavat markkinakartoitukset, mutta ei yleisesti edellytä niitä. Direktiivin 41 artikla edellyttää toimenpiteitä kilpailun vääristymisen estämiseksi, jos toimittajat ovat osallistuneet menettelyn valmisteluun. Teknisten eritelmien on taattava tasapuoliset osallistumismahdollisuudet; hankinnoissa on noudatettava avoimuuden, oikeasuhteisuuden ja tasapuolisen kohtelun periaatteita. [EU1]"
+  },
+  {
+   "key": "eu.iea_h",
+   "severity": "error",
+   "issue": "Official Finnish title uses a hyphen before 'asetus' ('Yhteentoimiva Eurooppa -asetus'), not 'säädös'.",
+   "suggested": "Asetus (EU) 2024/903 — Yhteentoimiva Eurooppa -asetus"
+  },
+  {
+   "key": "matrix.countries.BG.req",
+   "severity": "error",
+   "issue": "In Finnish statutory citations, EU/foreign statutory sections use 'artikla' rather than '§' ('58a artikla').",
+   "suggested": "Sähköistä hallintoa koskevan lain 58a artikla: soveltamisalaan kuuluvien kehittämis- tai päivityshankkeiden eritelmissä on edellytettävä avoimen lähdekoodin ohjelmiston ominaisuuksia. Ei yleistä velvoitetta vertailla valmisohjelmistoja."
+  },
+  {
+   "key": "matrix.countries.FI.req",
+   "severity": "error",
+   "issue": "Act 519/2026 amended §65, rather than being enacted as §65 itself, and the Finnish act title is 'laki julkisista hankinnoista ja käyttöoikeussopimuksista'.",
+   "suggested": "Hankintalain 65 § (sellaisena kuin se on muutettuna lailla 519/2026): markkinoiden selvittäminen tai toteutusvaihtoehtojen arviointi hankinnoissa, joiden arvonlisäveroton arvo ylittää 10 miljoonaa euroa. Julkisen hallinnon tiedonhallinnasta annettu laki (906/2019, tiedonhallintalaki) edellyttää lisäksi muutosten vaikutusten arviointia. Tarkista voimaantulo- ja siirtymäsäännökset."
+  },
+  {
+   "key": "matrix.countries.DE.req",
+   "severity": "error",
+   "issue": "German statutory sections are cited as '§' in Finnish legal usage, and 'Länder' should not be placed in parentheses as a gloss.",
+   "suggested": "Liittovaltion EGovG:n § 16a: viranomaisten tulisi käyttää avoimia standardeja ja asettaa avoin lähdekoodi etusijalle uusia ohjelmistoja hankittaessa. Ei ehdoton kielto; osavaltioilla Länder voi olla omia sääntöjä."
+  },
+  {
+   "key": "matrix.countries.IT.req",
+   "severity": "improve",
+   "issue": "'CAD' is untranslated here without prior introduction; spelling out or keeping 'CAD' consistently with the source is clearer.",
+   "suggested": "CAD:n 68–69 artikla ja AgID:n ohjeet edellyttävät teknis-taloudellista vertailua, uudelleenkäytön ensisijaisuutta ja avoimen lähdekoodin arviointia sekä perusteltua selvitystä ennen kaupallista lisensointia."
+  },
+  {
+   "key": "matrix.countries.LT.req",
+   "severity": "improve",
+   "issue": "'Muu kuin pienarvoinen hankinta' is slightly stiff; 'pienhankintarajan ylittävä hankinta' or 'ei-pienhankinta' fits Finnish procurement style better.",
+   "suggested": "27 artikla: markkinakartoitus on pakollinen ilmoitetussa pienhankintarajan ylittävässä hankinnassa, jos viimeisin vastaava ilmoitettu pienhankintarajan ylittävä hankinta edeltävien 12 kuukauden aikana ei saanut yhtään tai sai vain yhden soveltuvan tarjouksen."
+  },
+  {
+   "key": "matrix.countries.PL.req",
+   "severity": "improve",
+   "issue": "'Klassisen sektorin hankinnoissa' is slightly awkward; 'yleisen sektorin hankinnoissa' matches Directive 2014/24/EU terminology.",
+   "suggested": "Julkisista hankinnoista annetun lain 83 artikla: tarpeiden ja vaatimusten analyysi soveltamisalaan kuuluvissa EU-kynnysarvot ylittävissä yleisen sektorin hankinnoissa, mukaan lukien omat resurssit, vaihtoehtoiset ratkaisut, markkinat, kustannukset ja riskit."
+  }
+ ]
+}

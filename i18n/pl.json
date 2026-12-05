@@ -4,7 +4,7 @@
   "site": {
     "title": "Open Source First",
     "tagline": "Ocena oprogramowania przed zamówieniem w europejskich zamówieniach publicznych",
-    "project": "Bieżący, agentowy projekt porównawczych badań nad polityką publiczną prowadzony przez Hermes Center",
+    "project": "Bieżący, oparty na agentach AI projekt porównawczych badań nad polityką publiczną prowadzony przez Hermes Center",
     "doc_title": "Open Source First — Ocena oprogramowania przed zamówieniem w zamówieniach publicznych UE",
     "description": "Porównawcze badania prawne i dotyczące polityki publicznej w zakresie wstępnej oceny oprogramowania, ponownego wykorzystania, pierwszeństwa oprogramowania open source oraz konsultacji rynkowych przed udzieleniem zamówienia publicznego we wszystkich państwach członkowskich UE i w instytucjach UE.",
     "language": "Język",
@@ -100,7 +100,7 @@
     "note": "W przypadku Belgii, Cypru, Luksemburga i Szwecji powiązane zasoby UE dotyczące poszczególnych państw stanowią punkt wyjścia, a nie dowód braku dodatkowych obowiązków.",
     "countries": {
       "AT": {"name": "Austria", "force": "Kontekst polityki", "req": "Ramy interoperacyjności; według profilu krajowego Komisji OSS i całkowity koszt posiadania są domyślnie uwzględniane w nowych projektach usług publicznych. Nie jest to zweryfikowany ustawowy obowiązek porównania.", "evidence": "Dokumentacja architektury / TCO, w stosownych przypadkach"},
-      "BE": {"name": "Belgia", "force": "Otwarte pytanie badawcze", "req": "Ustawa z dnia 17 czerwca 2016 r.; zastosowanie mają zwykłe przepisy o zamówieniach. Nie zidentyfikowano ogólnokrajowego, specyficznego dla oprogramowania porównania wstępnego. Przepisy federalne i regionalne wymagają dalszej analizy.", "evidence": "Ogólne przygotowanie zamówienia"},
+      "BE": {"name": "Belgia", "force": "Otwarte pytanie badawcze", "req": "Ustawa z dnia 17 czerwca 2016 r.; zastosowanie mają zwykłe przepisy o zamówieniach publicznych. Nie zidentyfikowano ogólnokrajowego, specyficznego dla oprogramowania porównania wstępnego. Przepisy federalne i regionalne wymagają dalszej analizy.", "evidence": "Ogólne przygotowanie zamówienia"},
       "BG": {"name": "Bułgaria", "force": "Ustawowa reguła dotycząca specyfikacji", "req": "Ustawa o administracji elektronicznej, art. 58a: specyfikacje objętych prac rozwojowych lub modernizacji muszą wymagać cech oprogramowania open source. Nie jest to ogólny obowiązek porównywania gotowych produktów.", "evidence": "Zgodne specyfikacje techniczne"},
       "HR": {"name": "Chorwacja", "force": "Obowiązkowe w zakresie zastosowania", "req": "Art. 198, zmieniony przez NN 48/2026: wstępna analiza rynku; objęte postępowania o dużej wartości na dostawy i usługi wymagają konsultacji projektów dokumentów, co do zasady przez co najmniej siedem dni. Należy sprawdzić wyjątki i rozporządzenie wykonawcze.", "evidence": "Analiza rynku / sprawozdanie z konsultacji"},
       "CY": {"name": "Cypr", "force": "Otwarte pytanie badawcze", "req": "Ustawa o zamówieniach publicznych 73(I)/2016; zastosowanie mogą mieć również centralne zasady zarządzania IT. Nie zweryfikowano porównania specyficznego dla oprogramowania.", "evidence": "Ogólne przygotowanie zamówienia"},

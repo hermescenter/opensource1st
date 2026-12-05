@@ -1,0 +1,527 @@
+{
+ "lang": "mt",
+ "date": "2026-12-05",
+ "method": "Two independent LLM reviews through logged-in web chats (ChatGPT Free default model, temporary chat; Gemini web app default model), same prompt (scripts/review_prompt.py). Only edits flagged by both on the same words and judged safe were applied; everything else is for native-speaker review.",
+ "flagged_by_both": [
+  "matrix.countries.AT.req",
+  "matrix.countries.DE.req",
+  "matrix.countries.FI.req",
+  "matrix.countries.FR.req",
+  "matrix.countries.GR.req",
+  "matrix.countries.NL.req",
+  "matrix.countries.PT.req",
+  "matrix.countries.RO.req",
+  "matrix.countries.SK.req"
+ ],
+ "applied": [
+  "matrix.countries.AT.req"
+ ],
+ "chatgpt": [
+  {
+   "key": "site.project",
+   "severity": "error",
+   "issue": "“Aġentiku” is an unnatural calque of “agentic” and is not appropriate Maltese public-administration terminology.",
+   "suggested": "Proġett kontinwu ta’ riċerka komparattiva dwar il-politika, imwettaq bl-użu ta’ aġenti, miċ-Ċentru Hermes"
+  },
+  {
+   "key": "hero.lead",
+   "severity": "improve",
+   "issue": "“Gwida bejn ġurisdizzjonijiet differenti” is an awkward literal rendering of “cross-jurisdictional guide”.",
+   "suggested": "Gwida komparattiva bejn ġurisdizzjonijiet dwar l-użu mill-ġdid tas-softwer, il-valutazzjoni komparattiva, il-konsultazzjoni tas-suq u l-approvazzjoni tal-investiment diġitali qabel l-akkwist pubbliku — miktuba sabiex kull uffiċjal pubbliku fi kwalunkwe Stat Membru jkun jista’ jifhem x’jitolbu r-regoli f’pajjiżu u kif jiġu applikati f’pajjiżi oħra."
+  },
+  {
+   "key": "summary.rows[3][1]",
+   "severity": "error",
+   "issue": "“Rieżami arkitetturali” is an unnatural and inaccurate rendering of an architectural review; “rieżami arkitettoniku” is the appropriate technical expression.",
+   "suggested": "Rieżami arkitettoniku, tekniku jew ekonomiku minn awtorità nnominata"
+  },
+  {
+   "key": "eu.dir_p",
+   "severity": "error",
+   "issue": "The wording does not consistently follow the formal terminology of the Maltese procurement legislation; “trattament ugwali” should be replaced by the established expression “trattament ugwalitarju”.",
+   "suggested": "L-Artikolu 40 jippermetti konsultazzjonijiet preliminari tas-suq iżda ma jimponihomx b’mod ġenerali. L-Artikolu 41 jeħtieġ li jittieħdu miżuri sabiex tiġi evitata distorsjoni tal-kompetizzjoni meta l-kandidati jew l-offerenti jkunu pparteċipaw fit-tħejjija tal-proċedura. L-ispeċifikazzjonijiet tekniċi għandhom jiżguraw aċċess ugwali; l-akkwist għandu jirrispetta t-trasparenza, il-proporzjonalità u t-trattament ugwalitarju. [EU1]"
+  },
+  {
+   "key": "eu.iea_p",
+   "severity": "improve",
+   "issue": "“Jitlob valutazzjoni” is less precise than the formal legislative register “jeħtieġ valutazzjoni”.",
+   "suggested": "L-Artikolu 3 jeħtieġ valutazzjoni qabel ma tittieħed deċiżjoni dwar rekwiżiti vinkolanti ġodda jew modifikati sostanzjalment li jaffettwaw l-interoperabbiltà transkonfinali tas-servizzi pubbliċi diġitali trans-Ewropej. L-Artikolu 4 jistabbilixxi regoli dwar il-kondiviżjoni u l-użu mill-ġdid u jiffavorixxi soluzzjonijiet mingħajr restrizzjonijiet ta’ liċenzjar meta jkunu funzjonalment ekwivalenti, fil-kamp ta’ applikazzjoni tiegħu. Dan mhuwiex obbligu ġenerali ta’ valutazzjoni għall-akkwist tas-softwer. [EU2]"
+  },
+  {
+   "key": "matrix.cat.A",
+   "severity": "improve",
+   "issue": "The slash-separated construction is awkward in a formal category label.",
+   "suggested": "Evalwazzjoni jew użu mill-ġdid speċifiku għas-softwer"
+  },
+  {
+   "key": "matrix.countries.AT.req",
+   "severity": "error",
+   "issue": "“Kunsiderazzjonijiet awtomatiċi” incorrectly suggests automatic considerations rather than default considerations.",
+   "suggested": "Qafas ta’ interoperabbiltà; l-OSS u l-ispiża totali tas-sjieda jitqiesu bħala kunsiderazzjonijiet normali għal proġetti ġodda ta’ servizzi pubbliċi, skont il-profil tal-pajjiż tal-Kummissjoni. Dan mhuwiex obbligu statutorju vverifikat ta’ tqabbil."
+  },
+  {
+   "key": "matrix.countries.BE.req",
+   "severity": "improve",
+   "issue": "The English name of the Act should remain identifiable, but the mixed-language sentence can be made more natural and formal.",
+   "suggested": "Act of 17 June 2016; japplikaw ir-regoli ġenerali dwar l-akkwist pubbliku. Ma ġie identifikat l-ebda obbligu nazzjonali ta’ tqabbil preliminari speċifiku għas-softwer. Jeħtieġ li r-regoli federali u reġjonali jiġu eżaminati aktar."
+  },
+  {
+   "key": "matrix.countries.BG.req",
+   "severity": "improve",
+   "issue": "“Prodotti lesti” is too informal and imprecise for off-the-shelf software in a procurement context.",
+   "suggested": "Electronic Government Act, Art. 58a: l-ispeċifikazzjonijiet għall-iżvilupp jew għall-aġġornament li jaqgħu fil-kamp ta’ applikazzjoni għandhom jeħtieġu karatteristiċi ta’ softwer b’sors miftuħ. Dan mhuwiex obbligu ġenerali li jitqabblu prodotti tas-softwer disponibbli kummerċjalment."
+  },
+  {
+   "key": "matrix.countries.CZ.req",
+   "severity": "error",
+   "issue": "“Kap Perit” is not the appropriate Maltese professional title for Chief Architect in this institutional context.",
+   "suggested": "Id-DIA / il-Kap tal-Arkitettura tal-eGovernment (OHA) jevalwa sistemi ta’ informazzjoni pubbliċi speċifikati u proġetti tal-ICT li jaqgħu fil-kamp ta’ applikazzjoni; il-kamp ta’ applikazzjoni u l-limiti tan-notifika jvarjaw."
+  },
+  {
+   "key": "matrix.countries.DK.evidence",
+   "severity": "error",
+   "issue": "“Każ kummerċjali” is a mistranslation of “business case” in the context of public-sector project appraisal.",
+   "suggested": "Ġustifikazzjoni tan-negozju, bażi tal-proġett u valutazzjoni tar-riskju"
+  },
+  {
+   "key": "matrix.countries.FI.req",
+   "severity": "error",
+   "issue": "The phrase “eskluża l-VAT” does not correctly express “excluding VAT” in this construction, and the threshold should be presented more clearly.",
+   "suggested": "Att 519/2026, §65: riċerka tas-suq jew valutazzjoni tal-alternattivi għall-implimentazzjoni għal akkwisti b’valur ta’ aktar minn €10 miljun, eskluża l-VAT. L-Information Management Act 906/2019 jeħtieġ ukoll valutazzjonijiet rilevanti tal-impatt tal-bidliet. Ivverifika d-dħul fis-seħħ u d-dispożizzjonijiet tranżitorji."
+  },
+  {
+   "key": "matrix.countries.FR.req",
+   "severity": "error",
+   "issue": "“Id-2026-193” omits the legal instrument's designation and makes the reference ambiguous.",
+   "suggested": "Loi 2016-1321, Art. 16 tinkoraġġixxi l-użu tal-OSS u tal-formati miftuħa. Id-Décret 2019-1088 jeħtieġ opinjonijiet ta’ konformità mid-DINUM għal proġetti diġitali tal-Istat li jaqgħu fil-kamp ta’ applikazzjoni; id-Décret 2026-193 jestendi dan ukoll għal suites ta’ kollaborazzjoni u servizzi SaaS eliġibbli li jużaw cloud privat. Il-limiti huma stabbiliti permezz ta’ ordnijiet ta’ implimentazzjoni."
+  },
+  {
+   "key": "matrix.countries.DE.req",
+   "severity": "error",
+   "issue": "“Softwer akkwistat ġdid” is grammatically awkward and does not clearly convey newly acquired software.",
+   "suggested": "EGovG federali, §16a: l-awtoritajiet għandhom jużaw standards miftuħa u jagħtu prijorità lis-softwer b’sors miftuħ meta jakkwistaw softwer ġdid. Din mhijiex projbizzjoni assoluta fuq is-softwer proprjetarju; il-Länder jista’ jkollhom regoli separati."
+  },
+  {
+   "key": "matrix.countries.GR.req",
+   "severity": "improve",
+   "issue": "“Attestazzjoni ta’ rilevanza” is an unnatural calque in this context; “dikjarazzjoni ta’ rilevanza” is clearer.",
+   "suggested": "Liġi 4727/2020: l-OECD jiddeskrivi rekwiżit ta’ dikjarazzjoni ta’ rilevanza għal proġetti diġitali koperti, sabiex jiġi stabbilit jekk dawn humiex konformi mal-istrateġija nazzjonali. Il-kamp ta’ applikazzjoni dettaljat fis-seħħ jeħtieġ li jiġi vverifikat fid-dawl tal-leġiżlazzjoni primarja."
+  },
+  {
+   "key": "matrix.countries.HU.req",
+   "severity": "error",
+   "issue": "The translation omits the meaning of centralised government IT procurement and incorrectly presents evaluation as the entire statutory mechanism.",
+   "suggested": "Id-Digriet tal-Gvern 301/2018 jistabbilixxi sistema ċentralizzata għall-akkwist tal-IT tal-gvern, li fil-kuntest tagħha l-ħtiġijiet jiġu evalwati permezz tad-DKÜ u tal-korpi relatati."
+  },
+  {
+   "key": "matrix.countries.IE.req",
+   "severity": "improve",
+   "issue": "“Superviżjoni” is not the most natural rendering of oversight in an administrative governance context.",
+   "suggested": "Iċ-Ċirkolari 14/2021 tistabbilixxi mekkaniżmu ta’ sorveljanza mid-DGOU għal inizjattivi rilevanti diġitali u tal-ICT fis-servizz pubbliku, inklużi l-evalwazzjoni u r-rieżami tal-governanza."
+  },
+  {
+   "key": "matrix.countries.IT.req",
+   "severity": "error",
+   "issue": "“L-użu mill-ġdid l-ewwel” is an unnatural calque and does not convey the reuse-first principle in formal Maltese.",
+   "suggested": "Il-CAD, l-Artikoli 68 u 69, u l-linji gwida tal-AgID jeħtieġu tqabbil tekniku-ekonomiku, li tingħata prijorità lill-użu mill-ġdid u li ssir evalwazzjoni tal-OSS, flimkien ma’ ġustifikazzjoni motivata qabel ma jinkisbu liċenzji għal softwer proprjetarju."
+  },
+  {
+   "key": "matrix.countries.LV.req",
+   "severity": "error",
+   "issue": "“Terminazzjoni” is not the appropriate procurement-law term for discontinuation of a procedure; “twaqqif” is clearer.",
+   "suggested": "Public Procurement Law, §§18 u 41: konsultazzjoni preliminari li tissodisfa l-kundizzjonijiet tista’ tevita l-obbligu li jitwaqqfu ċerti proċeduri koperti li fihom ikun hemm kandidat wieħed jew offerta waħda; japplikaw eċċezzjonijiet oħra. Dan mhuwiex obbligu ġenerali li ssir konsultazzjoni."
+  },
+  {
+   "key": "matrix.countries.LT.req",
+   "severity": "error",
+   "issue": "“Xiri” is too broad and informal for the statutory procurement concept, and the sentence obscures the repeat-procurement condition.",
+   "suggested": "Art. 27: konsultazzjoni obbligatorja għal akkwist reklamat li ma jkunx ta’ valur baxx meta l-aħħar akkwist komparabbli, reklamat u li ma kienx ta’ valur baxx, imwettaq fit-12-il xahar preċedenti ma jkun irċieva ebda risposta xierqa jew ikun irċieva risposta xierqa waħda biss."
+  },
+  {
+   "key": "matrix.countries.MT.req",
+   "severity": "error",
+   "issue": "“B’raġunijiet għan-nuqqas ta’ użu mill-ġdid” does not clearly express the requirement to provide reasons when requested.",
+   "suggested": "Il-Politika tal-MITA dwar is-Softwer b’Sors Miftuħ GMICT P 0097 v3.0: kunsiderazzjoni attiva tal-OSS, tal-ispejjeż tul iċ-ċiklu tal-ħajja u tal-OSS eżistenti fis-settur pubbliku li jista’ jerġa’ jintuża, flimkien mal-obbligu li jingħataw raġunijiet għan-nuqqas ta’ użu mill-ġdid meta jintalbu."
+  },
+  {
+   "key": "matrix.countries.NL.req",
+   "severity": "error",
+   "issue": "“Minn €50,000” can imply a starting price rather than the intended threshold of €50,000 or more.",
+   "suggested": "Politika tal-ICT tal-gvern: l-istandards miftuħa rilevanti inklużi fil-lista għandhom jintużaw, jew inkella d-devjazzjonijiet għandhom jiġu ġġustifikati, għall-akkwisti koperti tal-ICT b’valur ta’ €50,000 jew aktar. Dan huwa distint minn obbligu ta’ tqabbil tal-OSS."
+  },
+  {
+   "key": "matrix.countries.PL.req",
+   "severity": "error",
+   "issue": "“Akkwist klassiku” is a literal calque that does not adequately identify the classical procurement regime.",
+   "suggested": "Public Procurement Law, Art. 83: analiżi tal-ħtiġijiet u tar-rekwiżiti għal proċeduri ta’ akkwist pubbliku klassiku koperti li jaqbżu l-limiti tal-UE, inklużi r-riżorsi interni, is-soluzzjonijiet alternattivi, il-kundizzjonijiet tas-suq, l-ispejjeż u r-riskji."
+  },
+  {
+   "key": "matrix.countries.PT.req",
+   "severity": "error",
+   "issue": "“Opinjonijiet preliminari tal-ICT” obscures the specific Portuguese legal concept parecer prévio, which the instructions require to remain untranslated.",
+   "suggested": "DL 107/2012, l-Artikoli 4 sa 4-B, kif emendat bid-DL 33/2026: valutazzjoni tal-OSS u tal-ispiża totali għal xiri ta’ liċenzji tas-softwer li jaqa’ fil-kamp ta’ applikazzjoni, kif ukoll ir-rekwiżit ta’ parecer prévio tal-ICT. Id-DL 177/2026 jippermetti separatament provi kkontrollati tas-softwer."
+  },
+  {
+   "key": "matrix.countries.RO.req",
+   "severity": "improve",
+   "issue": "“Obbligi relatati mal-pjattaforma” weakens the meaning of platform obligations.",
+   "suggested": "Deċiżjoni tal-Gvern 941/2013, kif emendata bid-Deċiżjoni 824/2023: rieżami tekniku-ekonomiku tal-ICT; Liġi 242/2022: obbligi dwar l-użu tal-pjattaforma tal-interoperabbiltà."
+  },
+  {
+   "key": "matrix.countries.SK.req",
+   "severity": "improve",
+   "issue": "“Valur għall-flus” is a literal calque and is not natural Maltese procurement terminology.",
+   "suggested": "Att 95/2019, §15: proġetti kbar tal-IT li jaqgħu fil-kamp ta’ applikazzjoni jeħtieġu ġustifikazzjoni tas-soluzzjoni magħżula meta mqabbla mal-alternattivi, tal-approċċ għall-akkwist jew għall-implimentazzjoni u tal-aħjar użu tar-riżorsi finanzjarji, flimkien mal-pubblikazzjoni tagħha."
+  },
+  {
+   "key": "matrix.countries.ES.req",
+   "severity": "error",
+   "issue": "“Akkwiżizzjoni” is an incorrect spelling; the standard Maltese form is “akkwiżizzjoni” only if used consistently, but the preferable public-procurement term here is “akkwist”.",
+   "suggested": "Ley 40/2015, Art. 157, u RD 203/2021: ikkonsulta d-direttorju governattiv tas-softwer li jista’ jerġa’ jintuża qabel l-akkwist, l-iżvilupp jew il-manutenzjoni; l-użu mill-ġdid ta’ soluzzjonijiet xierqa, sħaħ jew parzjali, huwa obbligatorju meta l-interoperabbiltà u s-sigurtà jippermettu dan, sakemm ma jkunx hemm ġustifikazzjoni bbażata fuq l-effiċjenza għan-nuqqas ta’ użu mill-ġdid."
+  },
+  {
+   "key": "models.items[0].p",
+   "severity": "error",
+   "issue": "“Softwer ħieles/b’sors miftuħ” conflates free software and open-source software without preserving the distinction in the source terminology.",
+   "suggested": "Il-CAD, l-Artikoli 68 u 69, u l-linji gwida tal-AgID jiddistingwu bejn softwer żviluppat apposta, softwer li jista’ jerġa’ jintuża minn amministrazzjoni pubblika oħra, softwer liberu jew b’sors miftuħ, soluzzjonijiet cloud, softwer proprjetarju u kombinazzjonijiet ta’ dawn il-mudelli. Il-valutazzjoni teżamina l-ispejjeż tul iċ-ċiklu tal-ħajja, l-istandards miftuħa u l-interoperabbiltà, is-sigurtà, il-protezzjoni tad-data u l-livelli ta’ servizz meħtieġa. Il-liċenzjar ta’ softwer proprjetarju huwa permissibbli meta tingħata ġustifikazzjoni motivata għall-impossibbiltà li jintużaw soluzzjonijiet adegwati ta’ użu mill-ġdid pubbliku jew OSS. [IT1] [IT2] [IT3] [IT4]"
+  },
+  {
+   "key": "models.items[0].flow[3]",
+   "severity": "error",
+   "issue": "“Jekk mhumiex adattati” has an ambiguous plural antecedent and is less precise than the conditional structure in the source.",
+   "suggested": "Jekk dawn ma jkunux adattati: iddokumenta r-raġunijiet u qabbel l-approċċi l-oħra permessi għall-akkwist"
+  },
+  {
+   "key": "models.items[1].p",
+   "severity": "error",
+   "issue": "“L-użu mill-ġdid adattat” is grammatically awkward and does not accurately express reuse of suitable solutions.",
+   "suggested": "L-Artikolu 157 tal-Ley 40/2015 ikopri l-akkwist, l-iżvilupp u l-manutenzjoni matul iċ-ċiklu tal-ħajja ta’ applikazzjoni, kemm jekk dawn jitwettqu internament kif ukoll jekk jitwettqu permezz ta’ kuntratturi. L-amministrazzjonijiet għandhom ifittxu fid-direttorju ċentrali tal-applikazzjonijiet li jistgħu jerġgħu jintużaw. L-użu mill-ġdid ta’ soluzzjonijiet xierqa, sħaħ jew parzjali, huwa obbligatorju meta l-interoperabbiltà u s-sigurtà jippermettu dan, sakemm ma jkunx hemm ġustifikazzjoni bbażata fuq l-effiċjenza għan-nuqqas ta’ użu mill-ġdid. L-RD 203/2021 jeħtieġ li l-konklużjonijiet jiġu rreġistrati fil-fajl tal-akkwist korrispondenti, fejn applikabbli. [ES1] [ES2]"
+  },
+  {
+   "key": "models.items[1].out",
+   "severity": "error",
+   "issue": "The final clause has an incorrect grammatical construction: the report is required when the consultation is used, not when it is used in the feminine.",
+   "suggested": "riżultati tat-tfittxija fil-katalgu u ġustifikazzjoni għan-nuqqas ta’ użu mill-ġdid. Dan mhuwiex rekwiżit ġenerali li jitqabbel kull prodott kummerċjali jew kull prodott OSS ta’ terzi. Separatament, l-Artikolu 115 tal-Ley 9/2017 jippermetti konsultazzjoni tas-suq u jeħtieġ rapport motivat meta ssir tali konsultazzjoni. [ES3]"
+  },
+  {
+   "key": "models.items[2].p",
+   "severity": "error",
+   "issue": "The translation fails to preserve parecer prévio as the deliberately untranslated Portuguese legal term and renders the alternative competitive route unnaturally.",
+   "suggested": "Id-DL 107/2012, inklużi l-Artikoli 4 sa 4-B, jipprevedi rieżami minn qabel tal-ICT għall-entitajiet u n-nefqa li jaqgħu fil-kamp ta’ applikazzjoni tiegħu. Għax-xiri ta’ liċenzji tas-softwer koperti, il-valutazzjoni tinkludi d-disponibbiltà ta’ OSS adegwat u tqabbil tal-ispejjeż totali. Ir-reġim jippermetti proċedura kompetittiva alternattiva bbażata fuq l-ispiża totali tal-użu, soġġetta għall-kundizzjonijiet statutorji. Id-DL 33/2026, li daħal fis-seħħ fl-1 ta’ Mejju 2026, jaġġorna l-qafas u jittrasferixxi l-funzjonijiet rilevanti lill-ARTE. Meta jkun meħtieġ parecer prévio pożittiv u vinkolanti, in-nuqqas li dan jinkiseb jista’ jwassal għan-nullità; każijiet ta’ valur aktar baxx jew eżentati jistgħu jkunu soġġetti għal proċeduri differenti. Ivverifika l-limiti dettaljati u l-kamp ta’ applikazzjoni għal kull akkwist. [PT1] [PT2]"
+  },
+  {
+   "key": "models.items[2].out",
+   "severity": "error",
+   "issue": "The untranslated Portuguese term must be retained, and “appoġġata minn evalwazzjoni” is an unnatural construction.",
+   "suggested": "parecer prévio jew konferma interna applikabbli, sostnuti minn valutazzjoni dokumentata."
+  },
+  {
+   "key": "models.items[2].note",
+   "severity": "improve",
+   "issue": "“Test b’operatur wieħed” is too literal and does not clearly identify a trial involving a single supplier.",
+   "suggested": "<strong>Provi tas-softwer tal-2026:</strong> id-DL 177/2026 iżid mekkaniżmu fakultattiv separat, li daħal fis-seħħ fl-1 ta’ Ottubru 2026, għall-ittestjar temporanju u mingħajr ħlas ta’ soluzzjonijiet tal-IT qabel l-akkwist. Dan ikopri testijiet tekniċi, funzjonali, tal-interoperabbiltà u tas-sigurtà, kif ukoll testijiet biex jiġi vverifikat jekk is-soluzzjonijiet jissodisfawx il-ħtiġijiet. Japplikaw salvagwardji dwar il-pubbliċità u l-kompetizzjoni; prova ma’ fornitur wieħed teħtieġ ġustifikazzjoni speċifika u salvagwardji dokumentati. [PT3]"
+  },
+  {
+   "key": "models.items[3].p",
+   "severity": "error",
+   "issue": "“L-EGovG” is inconsistent with the cited designation EGovG, and “lingwaġġ sollen” is an awkward calque that should retain the original legal term clearly.",
+   "suggested": "L-EGovG, §16a, jistabbilixxi prijorità kwalifikata għall-akkwist ta’ softwer b’sors miftuħ u għall-użu ta’ standards miftuħa mill-awtoritajiet federali. It-terminu <em>sollen</em> jindika obbligu aktar qawwi minn sempliċi rakkomandazzjoni, iżda ma jikkostitwixxix projbizzjoni assoluta fuq is-softwer proprjetarju. Id-dispożizzjoni ma tippreskrivix formola ta’ valutazzjoni b’sitt kategoriji bħall-mudell Taljan. Ir-regoli tal-Länder għandhom jiġu eżaminati separatament. [DE1]"
+  },
+  {
+   "key": "models.items[4].p",
+   "severity": "error",
+   "issue": "“OSS kosteffettiv” is an unnatural English calque and “spejjeż taċ-ċiklu tal-ħajja u tat-tranżizzjoni” needs clearer coordination.",
+   "suggested": "Il-politika tal-MITA GMICT P 0097 v3.0 titlob li tingħata kunsiderazzjoni attiva lis-softwer b’sors miftuħ li jkun kosteffettiv, lill-ispejjeż tul iċ-ċiklu tal-ħajja u lill-ispejjeż tat-tranżizzjoni, kif ukoll lis-softwer b’sors miftuħ eżistenti tal-gvern li jista’ jerġa’ jintuża, u li tingħata ġustifikazzjoni adegwata għan-nuqqas ta’ użu mill-ġdid meta tintalab. Is-sors ta’ dawn ir-rekwiżiti huwa l-politika tal-ICT tal-Gvern, mhux il-leġiżlazzjoni primarja dwar l-akkwist pubbliku. [MT1]"
+  },
+  {
+   "key": "models.small[0].p",
+   "severity": "improve",
+   "issue": "“Valuri stmati” does not adequately convey estimated procurement values in this context.",
+   "suggested": "L-Artikolu 83 jeħtieġ li x-xerrejja pubbliċi li jaqgħu fil-kamp ta’ applikazzjoni jeżaminaw ir-riżorsi interni, il-mezzi alternattivi biex jiġu ssodisfati l-ħtiġijiet, il-possibbiltajiet tas-suq, il-valuri stmati tal-akkwist u r-riskji. Studju ta’ fattibbiltà eżistenti u xieraq jista’ jservi bħala evidenza, sakemm jissodisfa r-rekwiżiti statutorji dwar il-kontenut. [PL1]"
+  },
+  {
+   "key": "models.small[1].p",
+   "severity": "improve",
+   "issue": "“Id-divulgazzjoni pubblika” is unnecessarily abstract for the publication requirement.",
+   "suggested": "L-Att 95/2019, §15, jipprevedi t-tqabbil tal-approċċi magħżula mal-alternattivi u l-ġustifikazzjoni tal-aħjar użu tar-riżorsi finanzjarji fi proġetti kbar tal-IT li jaqgħu fil-kamp ta’ applikazzjoni. Il-pubblikazzjoni ta’ din l-informazzjoni hija rekwiżit sinifikanti. [SK1]"
+  },
+  {
+   "key": "models.small[3].p",
+   "severity": "improve",
+   "issue": "“Is-suq jew l-approċċi” incorrectly suggests that the market itself is being compared as an alternative.",
+   "suggested": "L-Att 519/2026 jemenda l-§65: għal akkwisti b’valur ta’ aktar minn €10 miljun, għandha ssir valutazzjoni tas-suq jew tal-approċċi alternattivi għall-implimentazzjoni. Ir-reġim tal-ġestjoni tal-informazzjoni jindirizza separatament l-impatti u r-riskji ta’ bidliet rilevanti. [FI1] [FI2]"
+  },
+  {
+   "key": "models.small[4].p",
+   "severity": "improve",
+   "issue": "“SaaS speċifikati” is an unnatural rendering of specified SaaS services.",
+   "suggested": "Il-proġetti diġitali tal-Istat li jaqgħu fil-kamp ta’ applikazzjoni jeħtieġu opinjoni vinkolanti mid-DINUM. Ir-riforma ta’ Marzu 2026 testendi dan ir-rekwiżit għal ċerti servizzi SaaS u suites ta’ kollaborazzjoni li jużaw servizzi cloud privati. L-applikabbiltà tiddependi fuq ordnijiet li jistabbilixxu l-karatteristiċi tal-proġetti u l-limiti tal-ispejjeż; għandu jiġi vverifikat l-aħħar test ta’ implimentazzjoni. [FR2] [FR3]"
+  },
+  {
+   "key": "models.small[5].p",
+   "severity": "error",
+   "issue": "“Risponsi adattati insuffiċjenti” is grammatically incorrect and obscures the meaning of insufficient suitable responses.",
+   "suggested": "Il-Litwanja teħtieġ konsultazzjoni tas-suq f’xenarji definiti ta’ akkwist ripetut meta jkun hemm numru insuffiċjenti ta’ risposti xierqa. Il-Latvja tqis konsultazzjoni preliminari li tissodisfa l-kundizzjonijiet bħala eċċezzjoni għall-obbligu li jitwaqqfu ċerti proċeduri li fihom ikun hemm risposta waħda biss. Iż-żewġ sistemi jindirizzaw il-kompetizzjoni aktar milli l-liċenzjar tas-softwer. [LT1] [LT2] [LV1] [LV2]"
+  },
+  {
+   "key": "method.intro",
+   "severity": "improve",
+   "issue": "“Mudell komuni ta’ evidenza” is an unnatural calque of evidence model.",
+   "suggested": "Mudell komuni għall-ġbir u d-dokumentazzjoni tal-evidenza jista’ jiġi adattat għar-rekwiżiti legali speċifiċi ta’ kull pajjiż. Il-moduli li ġejjin jikkostitwixxu metodoloġija proposta u mhux mudell impost mill-UE."
+  },
+  {
+   "key": "method.th_evidence",
+   "severity": "improve",
+   "issue": "“Evidenza li għandha tinġabar” does not fully convey evidence to be captured and documented.",
+   "suggested": "Evidenza li għandha tinġabar u tiġi dokumentata"
+  },
+  {
+   "key": "method.modules[5][0]",
+   "severity": "improve",
+   "issue": "“Agħmel jew ixtri” is a literal translation of the make-or-buy decision and is unsuitable as a formal methodology heading.",
+   "suggested": "Żvilupp intern jew akkwist estern"
+  },
+  {
+   "key": "method.modules[6][1]",
+   "severity": "improve",
+   "issue": "“Ħruġ” is too vague for the procurement and software lifecycle concept of exit.",
+   "suggested": "TCO, manutenzjoni, integrazzjoni, migrazzjoni u strateġija ta’ ħruġ"
+  },
+  {
+   "key": "method.modules[9][1]",
+   "severity": "error",
+   "issue": "“Raġunament tal-għażla” is an awkward calque and does not clearly mean the rationale supporting the selection.",
+   "suggested": "Ġustifikazzjoni tal-għażla, alternattivi miċħuda u approvazzjonijiet meħtieġa"
+  },
+  {
+   "key": "method.weights_note",
+   "severity": "error",
+   "issue": "“Ma għandhomx jiġu megħluba minn punteġġi aggregati” is grammatically and semantically unnatural for the requirement that mandatory compliance gates cannot be overridden.",
+   "suggested": "Dawn il-piżijiet eżemplari mhumiex rekwiżiti legali jew kriterji għall-għoti tal-kuntratt. Ir-rekwiżiti obbligatorji għandhom jibqgħu kundizzjonijiet indispensabbli ta’ konformità u ma għandhomx jiġu annullati minn punteġġi aggregati."
+  },
+  {
+   "key": "method.check_h",
+   "severity": "improve",
+   "issue": "“Lista ta’ kontroll” is understandable but less idiomatic than “lista ta’ verifika” in formal administrative Maltese.",
+   "suggested": "Lista ta’ verifika tal-valutazzjoni li tista’ terġa’ tintuża"
+  },
+  {
+   "key": "platform.intro",
+   "severity": "improve",
+   "issue": "“Tiġi appoġġata d-deċiżjoni” is an awkward passive construction.",
+   "suggested": "L-opportunità mhijiex sempliċement li jinħoloq katalgu tas-softwer jew portal elettroniku għall-offerti, iżda li jiġi pprovdut appoġġ għad-deċiżjoni li tittieħed u tiġi dokumentata qabel l-akkwist."
+  },
+  {
+   "key": "platform.rows[1][1]",
+   "severity": "improve",
+   "issue": "“Esplorazzjoni tas-suq” is less natural than the established expression for market discovery in this context.",
+   "suggested": "Tappoġġa l-analiżi tal-ħtiġijiet u l-identifikazzjoni tas-soluzzjonijiet disponibbli fis-suq"
+  },
+  {
+   "key": "platform.rows[4][1]",
+   "severity": "error",
+   "issue": "“Raġunament” is not the appropriate formal term for a documented selection rationale.",
+   "suggested": "Tiddokumenta l-ġustifikazzjoni tal-għażla preliminari"
+  },
+  {
+   "key": "platform.flow[1]",
+   "severity": "improve",
+   "issue": "“Magna ta’ evidenza” is an unnatural literal translation of evidence engine.",
+   "suggested": "Sistema komuni għall-ġbir u l-analiżi tal-evidenza teknika u ekonomika"
+  },
+  {
+   "key": "platform.outputs[2][1]",
+   "severity": "improve",
+   "issue": "The English legal term is retained, but the Maltese surrounding phrase is an awkward calque.",
+   "suggested": "Dokumentazzjoni ta’ sostenn għall-parecer prévio"
+  },
+  {
+   "key": "platform.prio",
+   "severity": "error",
+   "issue": "“Il-każ ta’ użu” and “funzjonalitajiet ta’ intelliġenza tas-suq” are machine-like calques unsuitable for a formal strategic discussion.",
+   "suggested": "L-ewwel għandha tingħata prijorità lill-Italja, lil Spanja u lill-Portugall, fejn l-applikazzjoni diretta għas-softwer hija partikolarment ċara. Il-Ġermanja u Malta jżidu eżempji relatati mal-prijorità jew mal-politika dwar l-OSS. Il-Polonja u s-Slovakkja jwessgħu l-applikazzjoni tal-pjattaforma għall-analiżi sostantiva tal-alternattivi. Il-Kroazja, il-Finlandja, il-Litwanja u l-Latvja joffru bażi għall-iżvilupp ta’ funzjonijiet relatati mal-informazzjoni tas-suq u mal-kompetizzjoni. Il-ġurisdizzjonijiet b’sistemi ta’ governanza ċentrali — Franza, l-Irlanda, iċ-Ċekja, il-Greċja, l-Ungerija, id-Danimarka, ir-Rumanija u l-Estonja — joffru opportunitajiet għall-użu tal-pjattaforma fid-dokumentazzjoni tal-ġustifikazzjoni tan-negozju u tal-arkitettura."
+  },
+  {
+   "key": "research.h",
+   "severity": "error",
+   "issue": "“Riċerka aġentika” is not established natural Maltese and reads as an untranslated technical calque.",
+   "suggested": "7. Riċerka kontinwa mwettqa bl-użu ta’ aġenti"
+  },
+  {
+   "key": "research.intro",
+   "severity": "error",
+   "issue": "“Verżjonata” is an unnatural invented verb, while “riċerkaturi umani” is unnecessarily literal.",
+   "suggested": "Open Source First mhuwiex rapport statiku. Huwa programm ta’ riċerka kontinwu u aġġornat: aġenti tal-IA għar-riċerka, taħt is-superviżjoni u r-rieżami tar-riċerkaturi, jivverifikaw perjodikament kull sors mill-ġdid, ifittxu leġiżlazzjoni u ġurisprudenza ġodda, u jwessgħu l-analiżi għal kull pajjiż. Kull bidla tiġi rreġistrata bħala verżjoni ġdida fir-repożitorju pubbliku Git, sabiex kull dikjarazzjoni tkun tista’ tiġi rintraċċata lura għas-sors tagħha u għad-data tal-verifika."
+  },
+  {
+   "key": "research.cycle[0]",
+   "severity": "error",
+   "issue": "“Immonitorja” is an English-derived imperative that is less appropriate than the established Maltese administrative verb.",
+   "suggested": "Segwi l-ġurnali uffiċjali, l-EUR-Lex u l-bażijiet tad-data legali nazzjonali sabiex jiġu identifikati l-emendi"
+  },
+  {
+   "key": "research.cycle[2]",
+   "severity": "improve",
+   "issue": "“Approfondixxi” is an unnatural calque in this imperative construction.",
+   "suggested": "Żviluppa aktar ir-riċerka dwar il-kwistjonijiet li għadhom miftuħa (il-kategorija E u l-liġi reġjonali)"
+  },
+  {
+   "key": "research.cycle[4]",
+   "severity": "error",
+   "issue": "“Stampa verżjonata” repeats the unnatural invented terminology used elsewhere.",
+   "suggested": "Ippubblika verżjoni ġdida tal-istampa tar-riċerka u aġġorna t-traduzzjonijiet kollha"
+  },
+  {
+   "key": "research.next[1]",
+   "severity": "error",
+   "issue": "“Tagħlaq” is the incorrect singular imperative for a list of research priorities.",
+   "suggested": "Il-Belġju, Ċipru, il-Lussemburgu u l-Iżvezja: kompli r-riċerka sabiex jiġu solvuti l-kwistjonijiet li għadhom miftuħa"
+  },
+  {
+   "key": "research.next[4]",
+   "severity": "improve",
+   "issue": "“Qrati tal-awditjar” is an awkward literal rendering of audit courts.",
+   "suggested": "Il-ġurisprudenza u s-sejbiet tal-qrati tal-kontijiet dwar in-nuqqas ta’ konformità"
+  },
+  {
+   "key": "research.contribute",
+   "severity": "improve",
+   "issue": "“Jekk jogħġbok iċċita” is unnecessarily informal for instructions addressed to public officers and legal researchers.",
+   "suggested": "L-uffiċjali pubbliċi, l-avukati u r-riċerkaturi huma mistiedna jipproponu korrezzjonijiet, sorsi ġodda jew titjib fit-traduzzjoni billi jiftħu issue jew pull request fuq GitHub. Għandhom jindikaw ir-referenza għat-test legali primarju u d-data tiegħu."
+  },
+  {
+   "key": "refs.count",
+   "severity": "error",
+   "issue": "The singular “referenza” is incorrect for a dynamic count that may contain multiple references.",
+   "suggested": "{n} referenzi"
+  },
+  {
+   "key": "refs.verification",
+   "severity": "error",
+   "issue": "“Ma ssir l-ebda pretensjoni” is an unnatural and misleading translation of the disclaimer that no claim is being made.",
+   "suggested": "Nota dwar il-verifika: il-livell ta’ kopertura jvarja. Id-dispożizzjonijiet legali ewlenin huma sostnuti minn leġiżlazzjoni jew gwida governattiva; xi politiki nazzjonali u sejbiet dwar l-assenza ta’ dispożizzjonijiet jiddependu fuq riċerka istituzzjonali sekondarja jew għadhom jeħtieġu aktar riċerka. Ma jingħadx li kull ordni nazzjonali ta’ implimentazzjoni jew kull dispożizzjoni tal-liġi reġjonali ġiet ivverifikata."
+  }
+ ],
+ "gemini": [
+  {
+   "key": "site.tagline",
+   "severity": "error",
+   "issue": "Misplaces 'Ewropew' at the end so it modifies public procurement rather than pre-market software evaluation in Europe.",
+   "suggested": "Evalwazzjoni tas-softwer qabel l-akkwist fl-akkwist pubbliku Ewropew"
+  },
+  {
+   "key": "site.snapshot",
+   "severity": "improve",
+   "issue": "'Stampa tar-riċerka' is a literal calque of 'snapshot'; 'ħarsa ġenerali' or 'estensjoni' is more natural in Maltese.",
+   "suggested": "Ħarsa ġenerali tar-riċerka"
+  },
+  {
+   "key": "hero.title",
+   "severity": "improve",
+   "issue": "'Madwar l-UE' sounds slightly unnatural for an EU-wide legal guide; 'fl-UE kollha' or 'madwar l-Unjoni Ewropea' fits better.",
+   "suggested": "Evalwazzjoni preliminari tal-akkwist tas-softwer fl-UE kollha"
+  },
+  {
+   "key": "summary.rows[0][1]",
+   "severity": "error",
+   "issue": "Uses 'akkwiżizzjoni' instead of 'akkwist' (public procurement) and places 'differenti' at the end so it modifies only acquisition approaches.",
+   "suggested": "Softwer differenti u approċċi differenti ta’ akkwist"
+  },
+  {
+   "key": "summary.rows[4][1]",
+   "severity": "error",
+   "issue": "Translates 'before tender' as 'qabel is-sejħa għall-offerti' instead of 'qabel is-sejħa għall-offerti' (actually 'qabel is-sejħa għall-offerti' is fine, 'qabel il-sejħa' -> let's check: 'qabel is-sejħa għall-offerti' is okay, but 'rispons mill-fornituri' is slightly clunky; 'rispons tal-fornituri' or 'feedback mill-fornituri' is cleaner). Let's fix 'rispons mill-fornituri'.",
+   "suggested": "Soluzzjonijiet disponibbli u feedback mill-fornituri qabel is-sejħa għall-offerti"
+  },
+  {
+   "key": "eu.articles[2][1]",
+   "severity": "error",
+   "issue": "In Directive 2014/24/EU Article 41, the official Maltese phrasing is 'kandidati jew offerenti' (without 'ta’'), and 'minn qabel' should follow 'kandidati jew offerenti' or stay natural.",
+   "suggested": "Involviment minn qabel ta’ kandidati jew offerenti"
+  },
+  {
+   "key": "eu.articles[5][1]",
+   "severity": "improve",
+   "issue": "Directive 2014/24/EU Article 68 uses 'ikkalkular tal-ispejjeż taċ-ċiklu tal-ħajja' or 'spejjeż taċ-ċiklu tal-ħajja'; 'ikkalkular tal-ispejjeż taċ-ċiklu tal-ħajja' matches the directive title more accurately.",
+   "suggested": "Ikkalkular tal-ispejjeż taċ-ċiklu tal-ħajja"
+  },
+  {
+   "key": "eu.policy_p",
+   "severity": "error",
+   "issue": "Adds the article 'Il-' before 'COM(2026) 503' and uses 'tindika' instead of 'turi' or 'tħares lejn' for 'points toward'.",
+   "suggested": "COM(2026) 503 dwar is-sovranità teknoloġika Ewropea u l-istrateġija tal-UE għas-sors miftuħ turi gwida u appoġġ għall-OSS fl-akkwist pubbliku. Hija komunikazzjoni, mhux obbligu ġdid ta’ akkwist direttament vinkolanti. L-OSOR tal-Kummissjoni u l-istudji dwar l-akkwist tal-innovazzjoni jipprovdu kuntest nazzjonali. [EU3] [EU4] [EU6]"
+  },
+  {
+   "key": "matrix.intro",
+   "severity": "error",
+   "issue": "Omits 'parzjalment' (not in English 'Categories overlap') and 'saħħa' is imprecise for 'strength' of requirements.",
+   "suggested": "Il-kategoriji jikkoinċidu. Jiddeskrivu n-natura tar-rekwiżiti, mhux is-saħħa tagħhom jew il-prestazzjoni ta’ pajjiż."
+  },
+  {
+   "key": "matrix.count",
+   "severity": "error",
+   "issue": "In Maltese, after 'minn' with a number/placeholder '{total}', 'pajjiż' should be plural 'pajjiżi' (or 'pajjiż').",
+   "suggested": "{n} minn {total} pajjiżi"
+  },
+  {
+   "key": "matrix.countries.AT.req",
+   "severity": "error",
+   "issue": "Translates 'default considerations' as 'kunsiderazzjonijiet awtomatiċi' (automatic), whereas in procurement/IT policy 'default' means 'predefiniti' or 'b’mod awtomatiku'.",
+   "suggested": "Qafas ta’ interoperabbiltà; l-OSS u l-ispiża totali tas-sjieda huma kunsiderazzjonijiet predefiniti għal proġetti ġodda ta’ servizz pubbliku, skont il-profil tal-pajjiż tal-Kummissjoni. Mhuwiex obbligu statutorju vverifikat ta’ paragun."
+  },
+  {
+   "key": "matrix.countries.HR.req",
+   "severity": "error",
+   "issue": "Uses 'bin-NN 48/2026' instead of 'bl-NN 48/2026' (before a consonant cluster/abbreviation pronounced 'en-en', 'bl-' is grammatically required in Maltese).",
+   "suggested": "Art. 198, kif emendat bl-NN 48/2026: analiżi preliminari tas-suq; il-proċeduri koperti ta’ provvista u servizzi ta’ valur għoli jeħtieġu konsultazzjoni dwar l-abbozz tad-dokumenti, ġeneralment għal mill-inqas sebat ijiem. Ivverifika l-eċċezzjonijiet u r-regolament ta’ implimentazzjoni."
+  },
+  {
+   "key": "matrix.countries.FI.req",
+   "severity": "error",
+   "issue": "Uses 'eskluża l-VAT' instead of 'mingħajr VAT' or 'eskluż il-VAT' (in Maltese 'VAT' is masculine or invariable with 'mingħajr').",
+   "suggested": "Att 519/2026, §65: riċerka tas-suq jew valutazzjoni tal-alternattivi ta’ implimentazzjoni għal akkwist ’il fuq minn €10m mingħajr VAT. L-Information Management Act 906/2019 jitlob ukoll valutazzjonijiet rilevanti tal-impatt tal-bidliet. Ivverifika d-dħul fis-seħħ u r-regoli tranżitorji."
+  },
+  {
+   "key": "matrix.countries.FR.req",
+   "severity": "error",
+   "issue": "Writes 'id-2026-193' without 'Décret' (unlike 'Décret 2019-1088' right before it) and leaves 'cloud privat' untranslated when 'sħab privat' or 'cloud privat' is used.",
+   "suggested": "Loi 2016-1321, Art. 16 tinkoraġġixxi l-OSS u l-formati miftuħa. Id-Décret 2019-1088 jitlob opinjonijiet ta’ konformità tad-DINUM għal proġetti diġitali koperti tal-Istat; id-Décret 2026-193 iżid suites ta’ kollaborazzjoni u SaaS eliġibbli li jużaw sħab privat. Il-limiti huma stabbiliti b’ordnijiet ta’ implimentazzjoni."
+  },
+  {
+   "key": "matrix.countries.DE.req",
+   "severity": "error",
+   "issue": "Uses 'jista’ jkollhom' (grammatically singular 'jista’' with plural 'regoli') instead of 'jista’ jkun hemm' or 'jista’ jkollhom' -> 'jista’ jkollhom' is singular; 'jista’ jkun hemm regoli separati' is grammatically sound.",
+   "suggested": "EGovG §16a federali: l-awtoritajiet għandhom jużaw standards miftuħa u jagħtu prijorità lill-OSS għal softwer akkwistat ġdid. Mhuwiex projbizzjoni assoluta; fil-Länder jista’ jkun hemm regoli separati."
+  },
+  {
+   "key": "matrix.countries.GR.req",
+   "severity": "error",
+   "issue": "Uses masculine 'jiddeskrivi' for 'l-OECD' ('l-Organizzazzjoni' is feminine, so 'tiddeskrivi' is required).",
+   "suggested": "Liġi 4727/2020: l-OECD tiddeskrivi attestazzjoni ta’ rilevanza għal proġetti diġitali koperti biex jiġi stabbilit l-allinjament mal-istrateġija nazzjonali. Il-kamp ta’ applikazzjoni dettaljat attwali jeħtieġ rieżami tal-liġi primarja."
+  },
+  {
+   "key": "matrix.countries.NL.req",
+   "severity": "error",
+   "issue": "Uses 'minn €50,000' instead of 'ta’ €50,000 jew aktar' for 'from €50,000', and 'Distint' is a calque of 'Distinct' (better 'Differenti').",
+   "suggested": "Politika tal-ICT tal-gvern: l-istandards miftuħa elenkati rilevanti għandhom jintużaw jew id-devjazzjonijiet jiġu spjegati għal xiri kopert tal-ICT minn €50,000 ’il fuq. Differenti minn paragun tal-OSS."
+  },
+  {
+   "key": "matrix.countries.PT.req",
+   "severity": "error",
+   "issue": "Uses 'bid-DL 33/2026' instead of 'mid-DL 33/2026' (before 'DL' pronounced 'di-el', 'mid-' is required in Maltese).",
+   "suggested": "DL 107/2012 Artt. 4–4-B, kif emendat mid-DL 33/2026: valutazzjoni tal-OSS u tal-ispiża totali għal-liċenzjar kopert tas-softwer u opinjonijiet preliminari tal-ICT. Id-DL 177/2026 jippermetti separatament provi kkontrollati tas-softwer."
+  },
+  {
+   "key": "matrix.countries.RO.req",
+   "severity": "error",
+   "issue": "Uses 'bid-824/2023' instead of 'bid-Deċiżjoni 824/2023' or 'bl-824/2023' (before a vowel/number 'tmienja', 'bl-' is required).",
+   "suggested": "Deċiżjoni tal-Gvern 941/2013 emendata bl-824/2023: rieżami tekniku-ekonomiku tal-ICT; Liġi 242/2022: obbligi relatati mal-pjattaforma ta’ interoperabbiltà."
+  },
+  {
+   "key": "matrix.countries.SK.req",
+   "severity": "error",
+   "issue": "Translates 'value for money' literally as 'valur għall-flus', which is a calque; 'valur għall-flus' should be 'valur tajjeb għall-flus' or 'effiċjenza fl-infiq'.",
+   "suggested": "Att 95/2019 §15: proġetti kbar tal-IT koperti jeħtieġu ġustifikazzjoni tas-soluzzjoni magħżula meta mqabbla mal-alternattivi, l-approċċ ta’ akkwist / implimentazzjoni u l-valur tajjeb għall-flus, b’pubblikazzjoni."
+  }
+ ]
+}

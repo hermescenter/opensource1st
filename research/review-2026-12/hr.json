@@ -1,0 +1,341 @@
+{
+ "lang": "hr",
+ "date": "2026-12-05",
+ "method": "Two independent LLM reviews through logged-in web chats (ChatGPT Free default model, temporary chat; Gemini web app default model), same prompt (scripts/review_prompt.py). Only edits flagged by both on the same words and judged safe were applied; everything else is for native-speaker review.",
+ "flagged_by_both": [
+  "eu.articles[1][1]",
+  "eu.articles[4][1]",
+  "eu.articles[5][1]",
+  "matrix.countries.HR.req",
+  "site.project"
+ ],
+ "applied": [],
+ "chatgpt": [
+  {
+   "key": "site.tagline",
+   "severity": "improve",
+   "issue": "“Pre-market” means before procurement, not a preliminary assessment in the abstract; the current wording is ambiguous and unnatural.",
+   "suggested": "Procjena softvera prije pokretanja postupka javne nabave u europskoj javnoj nabavi"
+  },
+  {
+   "key": "site.doc_title",
+   "severity": "improve",
+   "issue": "The translation does not clearly convey that the evaluation takes place before procurement begins.",
+   "suggested": "Open Source First — Procjena softvera prije javne nabave u EU-u"
+  },
+  {
+   "key": "site.project",
+   "severity": "improve",
+   "issue": "“Tekući agentni komparativni istraživački projekt” is machine-sounding; agentic research is better explained as research conducted with AI agents.",
+   "suggested": "Kontinuirani komparativni istraživački projekt o javnim politikama koji provodi Hermes Center uz pomoć AI agenata"
+  },
+  {
+   "key": "site.description",
+   "severity": "improve",
+   "issue": "“Prednost otvorenog koda” is imprecise because the subject is open-source software, not open source as an abstract concept.",
+   "suggested": "Komparativno pravno istraživanje i istraživanje javnih politika o prethodnoj procjeni softvera, ponovnoj uporabi, davanju prednosti softveru otvorenog koda i savjetovanju s tržištem prije javne nabave u svim državama članicama EU-a i institucijama EU-a."
+  },
+  {
+   "key": "hero.lead",
+   "severity": "improve",
+   "issue": "“Pregled po jurisdikcijama” is an unnatural calque; “pregled pravnih uređenja” is more appropriate in Croatian legal-administrative language.",
+   "suggested": "Pregled pravnih uređenja u području ponovne uporabe softvera, usporedne procjene, savjetovanja s tržištem i odobravanja digitalnih ulaganja prije javne nabave — sastavljen tako da svaki javni službenik u bilo kojoj državi članici može razumjeti što propisi zahtijevaju u njegovoj državi i kako je to uređeno u drugim državama."
+  },
+  {
+   "key": "eu.articles[1][1]",
+   "severity": "error",
+   "issue": "The official Croatian terminology of Directive 2014/24/EU for Article 40 is “Prethodne tržišne konzultacije”, not “Prethodna analiza tržišta”.",
+   "suggested": "Prethodne tržišne konzultacije"
+  },
+  {
+   "key": "eu.dir_p",
+   "severity": "improve",
+   "issue": "The translation should use the Directive's terminology “prethodne tržišne konzultacije” and the established formulation “izobličenje tržišnog natjecanja”.",
+   "suggested": "Članak 40. dopušta prethodne tržišne konzultacije, ali ih općenito ne propisuje kao obvezu. Članak 41. zahtijeva poduzimanje mjera za sprječavanje izobličenja tržišnog natjecanja ako su gospodarski subjekti sudjelovali u pripremi postupka nabave. Tehničke specifikacije moraju omogućiti jednak pristup postupku nabave, a javna nabava mora se provoditi uz poštovanje načela transparentnosti, proporcionalnosti i jednakog postupanja. [EU1]"
+  },
+  {
+   "key": "eu.articles[4][1]",
+   "severity": "error",
+   "issue": "The official terminology of Directive 2014/24/EU is “Kriteriji za dodjelu ugovora”, rather than “Kriteriji za odabir ponude”.",
+   "suggested": "Kriteriji za dodjelu ugovora"
+  },
+  {
+   "key": "eu.articles[5][1]",
+   "severity": "error",
+   "issue": "The Croatian version of Article 68 uses the established terminology “Izračun troškova životnog vijeka”; the current wording omits the calculation aspect.",
+   "suggested": "Izračun troškova životnog vijeka"
+  },
+  {
+   "key": "summary.rows[3][1]",
+   "severity": "improve",
+   "issue": "“Provjera od strane određenog tijela” is unnecessarily passive and less natural in Croatian administrative writing.",
+   "suggested": "Arhitekturna, tehnička ili ekonomska provjera koju provodi nadležno tijelo"
+  },
+  {
+   "key": "summary.rows[4][0]",
+   "severity": "improve",
+   "issue": "“Prethodno savjetovanje s tržištem” is preferable and consistent with the terminology of the EU procurement framework.",
+   "suggested": "Prethodne tržišne konzultacije"
+  },
+  {
+   "key": "summary.rows[4][1]",
+   "severity": "improve",
+   "issue": "The translation should consistently use the terminology “prethodne tržišne konzultacije”.",
+   "suggested": "Dostupna rješenja i povratne informacije gospodarskih subjekata prije pokretanja postupka javne nabave"
+  },
+  {
+   "key": "matrix.countries.HR.req",
+   "severity": "improve",
+   "issue": "The legal citation and the description of the consultation obligation can be expressed more naturally and consistently with Croatian public-procurement terminology.",
+   "suggested": "Zakon o javnoj nabavi (NN 120/2016), članak 198., kako je izmijenjen NN 48/2026: prethodna analiza tržišta; u obuhvaćenim postupcima nabave robe i usluga velike vrijednosti obvezno je prethodno savjetovanje sa zainteresiranim gospodarskim subjektima o nacrtu dokumentacije o nabavi, u pravilu u trajanju od najmanje sedam dana. Provjerite iznimke i provedbeni pravilnik."
+  },
+  {
+   "key": "matrix.countries.HR.evidence",
+   "severity": "improve",
+   "issue": "The wording is more natural if it identifies the report as documenting both market analysis and prior consultation.",
+   "suggested": "Izvješće o prethodnoj analizi tržišta i savjetovanju"
+  },
+  {
+   "key": "matrix.countries.LT.req",
+   "severity": "error",
+   "issue": "“Response” does not necessarily mean a bid; translating it as “ponuda” narrows the legal meaning of the source.",
+   "suggested": "Članak 27.: obvezno savjetovanje za objavljenu nabavu koja nije male vrijednosti ako na posljednju usporedivu objavljenu nabavu koja nije male vrijednosti u prethodnih 12 mjeseci nije pristigao nijedan ili je pristigao samo jedan odgovarajući odgovor."
+  },
+  {
+   "key": "models.items[1].p",
+   "severity": "improve",
+   "issue": "“Uprave” is too vague for the public-administration entities referred to in the English text; “javnopravna tijela” is more precise in Croatian legal terminology.",
+   "suggested": "Članak 157. Ley 40/2015 obuhvaća nabavu, razvoj i održavanje aplikacije tijekom njezina životnog vijeka, bez obzira na to provode li se interno ili putem vanjskih izvođača. Javnopravna tijela moraju pretražiti središnji imenik aplikacija dostupnih za ponovnu uporabu. Prikladna potpuna ili djelomična ponovna uporaba obvezna je ako to dopuštaju interoperabilnost i sigurnost, osim ako je neponovna uporaba opravdana razlozima učinkovitosti. RD 203/2021 zahtijeva da se zaključci, kada je to primjenjivo, evidentiraju u odgovarajućoj dokumentaciji o nabavi. [ES1] [ES2]"
+  },
+  {
+   "key": "models.items[2].note",
+   "severity": "error",
+   "issue": "“Testiranja prikladnosti potrebama” is grammatically awkward and does not correctly express tests assessing whether a solution meets requirements.",
+   "suggested": "<strong>Testiranje softvera 2026.:</strong> DL 177/2026 uvodi zaseban neobvezni mehanizam, koji je na snazi od 1. listopada 2026., za privremeno besplatno testiranje IKT rješenja prije nabave. Obuhvaća tehnička i funkcionalna testiranja, testiranja interoperabilnosti i sigurnosti te provjeru usklađenosti s potrebama. Primjenjuju se zaštitne mjere u pogledu javnosti i tržišnog natjecanja; testiranje s jednim gospodarskim subjektom zahtijeva posebno obrazloženje i dokumentirane zaštitne mjere. [PT3]"
+  },
+  {
+   "key": "models.items[4].p",
+   "severity": "error",
+   "issue": "The grammatical subject is the policy, not the MITA agency; “agencije MITA zahtijeva” also creates an awkward construction.",
+   "suggested": "Politika MITA-e GMICT P 0097 v3.0 zahtijeva aktivno razmatranje troškovno učinkovitog softvera otvorenog koda, troškova životnog vijeka i troškova prijelaza, prethodno razmatranje postojećeg softvera otvorenog koda koji je dostupan za ponovnu uporabu u državnoj upravi te odgovarajuće obrazloženje odluke o neponovnoj uporabi, ako se to zatraži. Riječ je o vladinoj politici IKT-a, a ne o primarnom zakonodavstvu o javnoj nabavi. [MT1]"
+  },
+  {
+   "key": "method.modules[8][1]",
+   "severity": "improve",
+   "issue": "“Dokaz koncepta” is an awkward literal translation of “proof of concept”; “provjera koncepta” is more natural Croatian technical terminology.",
+   "suggested": "Demonstracije, provjera koncepta i kontrolirana testiranja"
+  },
+  {
+   "key": "platform.th_trad",
+   "severity": "improve",
+   "issue": "“E-nabava” is understandable but less precise than the established Croatian term for electronic public procurement.",
+   "suggested": "Tradicionalna elektronička javna nabava"
+  },
+  {
+   "key": "platform.rows[0][0]",
+   "severity": "improve",
+   "issue": "“Nadmetanja” is less precise than “postupci javne nabave” in this context.",
+   "suggested": "Objavljuje postupke javne nabave"
+  },
+  {
+   "key": "platform.flow[1]",
+   "severity": "improve",
+   "issue": "“Mehanizam ... dokaza” is a literal and unclear rendering of “evidence engine”; the intended meaning is a common tool for processing assessment evidence.",
+   "suggested": "Zajednički alat za prikupljanje i obradu tehničko-ekonomskih dokaza"
+  },
+  {
+   "key": "platform.outputs[2][1]",
+   "severity": "improve",
+   "issue": "“Dokumentacija u prilog parecer prévio” is an awkward construction; the original Portuguese legal term should remain untranslated but be integrated naturally.",
+   "suggested": "Popratna dokumentacija za izdavanje parecer prévio"
+  },
+  {
+   "key": "platform.safeguards",
+   "severity": "improve",
+   "issue": "“Otkriti kriterije” is an unnatural rendering of “expose the criteria”; the intended meaning is to make the criteria and supporting evidence transparent.",
+   "suggested": "Takva platforma mora očuvati tehnološku neutralnost, učiniti transparentnima kriterije i dokaze na kojima se temelje zaključci, objaviti sukobe interesa i spriječiti davanje nepoštene prednosti dobavljačima koji sudjeluju u postupku. Treba pružati potporu nadležnim tijelima za odobravanje, kao što su ARTE, DINUM ili DIA, a ne ih zamjenjivati. Istraživanje prije nabave nije odluka o dodjeli ugovora. [EU1] [EU2] [EU3]"
+  },
+  {
+   "key": "research.intro",
+   "severity": "improve",
+   "issue": "“Živi istraživački program” and “verzionirana” are machine-sounding expressions; the text should use natural administrative and research terminology.",
+   "suggested": "Open Source First nije statično izvješće. Riječ je o kontinuiranom istraživačkom programu: istraživački agenti umjetne inteligencije, pod nadzorom i uz provjeru ljudskih istraživača, periodično ponovno provjeravaju svaki izvor, prate novo zakonodavstvo i sudsku praksu te produbljuju analizu za svaku državu. Svaka se promjena evidentira u novoj verziji javnog repozitorija Git, tako da se svaka tvrdnja može povezati s izvorom i datumom njezine provjere."
+  },
+  {
+   "key": "research.cycle[1]",
+   "severity": "improve",
+   "issue": "“Provjera navoda u odnosu na izvorni tekst” is unnecessarily cumbersome; the natural formulation is to verify quotations against the original.",
+   "suggested": "Provjera svake poveznice na izvor i svakog citata usporedbom s izvornim tekstom"
+  },
+  {
+   "key": "research.cycle[3]",
+   "severity": "improve",
+   "issue": "“Od strane” is an unnecessary English-influenced passive construction.",
+   "suggested": "Stručna recenzija koju provode ljudski istraživači i javni službenici"
+  },
+  {
+   "key": "research.cycle[4]",
+   "severity": "improve",
+   "issue": "“Verzioniranog stanja” is not idiomatic Croatian; a new version of the research snapshot should be described directly.",
+   "suggested": "Objava novog izdanja s oznakom verzije i ažuriranje svih prijevoda"
+  },
+  {
+   "key": "research.next[1]",
+   "severity": "improve",
+   "issue": "The gerund-like construction “zatvaranje otvorenih istraživačkih pitanja” is less natural than an imperative research priority.",
+   "suggested": "Belgija, Cipar, Luksemburg i Švedska: dovršiti istraživanje otvorenih pitanja"
+  },
+  {
+   "key": "research.next[3]",
+   "severity": "improve",
+   "issue": "“Stvarno objavljuju” sounds conversational; “doista objavljuju” is more appropriate for formal research language.",
+   "suggested": "Praksa: koliko se često usporedne procjene doista objavljuju i kakva je njihova kvaliteta"
+  },
+  {
+   "key": "research.contribute",
+   "severity": "improve",
+   "issue": "“Otvaranjem prijave” is an unnatural translation of opening an issue in GitHub terminology; the English technical terms are appropriately retained but should be integrated more naturally.",
+   "suggested": "Javni službenici, pravnici i istraživači pozivaju se da predlože ispravke, nove izvore ili poboljšanja prijevoda tako da na GitHubu otvore issue ili podnesu pull request. Molimo navedite izvorni pravni tekst i datum njegova donošenja."
+  },
+  {
+   "key": "method.intro",
+   "severity": "improve",
+   "issue": "“Pravni zahtjevi pojedinih država” is more natural than the slightly awkward formulation currently used.",
+   "suggested": "Zajednički model dokaza može se prilagoditi pravnim zahtjevima u pojedinim državama. Sljedeći moduli predstavljaju predloženu metodologiju, a ne predložak propisan na razini EU-a."
+  },
+  {
+   "key": "matrix.cat.A",
+   "severity": "improve",
+   "issue": "The slash-separated construction is awkward in a category label; the two concepts can be connected more clearly.",
+   "suggested": "Procjena softvera specifična za softver / ponovna uporaba softvera"
+  },
+  {
+   "key": "matrix.cat.E",
+   "severity": "improve",
+   "issue": "“Ekvivalent” is unnecessarily abstract in this context; “odgovarajuće uređenje” is more natural legal terminology.",
+   "suggested": "Nije utvrđeno odgovarajuće uređenje"
+  },
+  {
+   "key": "matrix.note",
+   "severity": "improve",
+   "issue": "“Izvori EU-a o državama” is an unnatural rendering of country resources; “izvori EU-a o pojedinim državama” is clearer.",
+   "suggested": "Za Belgiju, Cipar, Luksemburg i Švedsku povezani izvori EU-a o pojedinim državama služe kao polazište za istraživanje, a ne kao dokaz da ne postoje dodatne obveze."
+  },
+  {
+   "key": "summary.scope",
+   "severity": "improve",
+   "issue": "“Regionalno pravo” is less natural than “regionalni propisi” in this context, and the final sentence can be made more idiomatic.",
+   "suggested": "Riječ je o preliminarnom pravnom pregledu, a ne o pravnom mišljenju za pojedinu državu ili pravni sustav. Obuhvaća svih 27 država članica, ali ne uključuje iscrpnu analizu regionalnih propisa, iznimaka, provedbenih akata ni naknadnih izmjena. „Nije utvrđen odgovarajući ekvivalent” označava prazninu u istraživanju, a ne dokaz da takvo uređenje ne postoji. Mjerodavni su izvorni pravni tekstovi i njihove službene jezične verzije."
+  },
+  {
+   "key": "models.items[0].p",
+   "severity": "improve",
+   "issue": "“Softver koji se može ponovno upotrijebiti od druge javne uprave” is syntactically awkward; the source refers to software reusable from another public administration.",
+   "suggested": "CAD, članci 68.–69., i smjernice AgID-a razlikuju softver razvijen po narudžbi, softver koji je dostupan za ponovnu uporabu u drugom tijelu javne uprave, slobodni softver i softver otvorenog koda, rješenja u oblaku, vlasnički softver te kombinacije tih modela. Procjena obuhvaća troškove životnog vijeka, otvorene norme i interoperabilnost, sigurnost, zaštitu podataka i zahtijevane razine usluge. Vlasničko licenciranje dopušteno je ako se obrazloži zašto nije moguće upotrijebiti odgovarajuća javno dostupna rješenja za ponovnu uporabu ili rješenja otvorenog koda. [IT1] [IT2] [IT3] [IT4]"
+  },
+  {
+   "key": "models.items[0].out",
+   "severity": "improve",
+   "issue": "“Sadržajno obrazloženje” is understandable but less natural than “obrazloženje s odgovarajućim sadržajem” in this context.",
+   "suggested": "Dokumentirana usporedna procjena; potrebno je odgovarajuće obrazloženje, a ne postoji obveza uporabe jedinstvenog zasebnog obrasca."
+  },
+  {
+   "key": "models.items[2].out",
+   "severity": "improve",
+   "issue": "The phrase “primjenjiva unutarnja potvrda” is a literal rendering of “applicable internal confirmation” and sounds unnatural.",
+   "suggested": "Parecer prévio ili odgovarajuća interna potvrda, potkrijepljena provedenom procjenom."
+  }
+ ],
+ "gemini": [
+  {
+   "key": "eu.articles[1][1]",
+   "severity": "error",
+   "issue": "Directive 2014/24/EU Article 40 translates 'Preliminary market consultation' as 'Prethodno savjetovanje s tržištem', not 'Prethodna analiza tržišta'.",
+   "suggested": "Prethodno savjetovanje s tržištem"
+  },
+  {
+   "key": "eu.articles[2][1]",
+   "severity": "error",
+   "issue": "In the Croatian wording of Directive 2014/24/EU Article 41, 'candidates / tenderers' is rendered as 'natjecatelji ili ponuditelji', not 'natjecatelja ili ponuditelja'.",
+   "suggested": "Prethodno sudjelovanje natjecatelji ili ponuditelji"
+  },
+  {
+   "key": "eu.articles[4][1]",
+   "severity": "error",
+   "issue": "Directive 2014/24/EU Article 67 translates 'Contract award criteria' as 'Kriteriji za dodjelu ugovora', not 'Kriteriji za odabir ponude'.",
+   "suggested": "Kriteriji za dodjelu ugovora"
+  },
+  {
+   "key": "eu.articles[5][1]",
+   "severity": "error",
+   "issue": "Directive 2014/24/EU Article 68 uses 'Životni trošak', not 'Troškovi životnog vijeka'.",
+   "suggested": "Životni trošak"
+  },
+  {
+   "key": "matrix.countries.HR.req",
+   "severity": "error",
+   "issue": "The Croatian Public Procurement Act (Zakon o javnoj nabavi, NN 120/2016) Article 198 refers to 'prethodno savjetovanje sa zainteresiranim gospodarskim subjektima', whereas 'prethodna analiza tržišta' is a distinct concept.",
+   "suggested": "Zakon o javnoj nabavi (NN 120/2016), članak 198., izmijenjen NN 48/2026: za obuhvaćene postupke nabave robe i usluga velike vrijednosti obvezno je prethodno savjetovanje sa zainteresiranim gospodarskim subjektima o nacrtu dokumentacije o nabavi, u pravilu najmanje sedam dana; također se provodi prethodna analiza tržišta. Provjerite iznimke i provedbeni pravilnik."
+  },
+  {
+   "key": "eu.iea_p",
+   "severity": "error",
+   "issue": "The last sentence omits 'procurement' from 'software procurement assessment', changing 'procjena u nabavi softvera' to 'procjena u nabavi softvera' without the procurement qualifier.",
+   "suggested": "Članak 3. zahtijeva procjenu prije odlučivanja o novim ili bitno izmijenjenim obvezujućim zahtjevima koji utječu na prekograničnu interoperabilnost transeuropskih digitalnih javnih usluga. Članak 4. utvrđuje pravila o dijeljenju i ponovnoj uporabi te, u okviru svojeg područja primjene, daje prednost rješenjima bez restriktivnog licenciranja kada su funkcionalno istovjetna. Nije riječ o općoj procjeni pri nabavi softvera. [EU2]"
+  },
+  {
+   "key": "matrix.countries.FR.evidence",
+   "severity": "error",
+   "issue": "The English string keeps 'Avis conforme DINUM' untranslated rather than adding a Croatian gloss in parentheses.",
+   "suggested": "Avis conforme DINUM; tehnička dokumentacija"
+  },
+  {
+   "key": "matrix.countries.IT.evidence",
+   "severity": "error",
+   "issue": "The English string keeps 'Valutazione comparativa tecnico-economica' untranslated rather than adding a Croatian gloss in parentheses.",
+   "suggested": "Valutazione comparativa tecnico-economica"
+  },
+  {
+   "key": "matrix.countries.NL.evidence",
+   "severity": "error",
+   "issue": "The English string keeps 'Pas toe of leg uit' untranslated rather than adding a Croatian translation in quotation marks.",
+   "suggested": "Obrazloženje Pas toe of leg uit"
+  },
+  {
+   "key": "matrix.countries.PL.evidence",
+   "severity": "error",
+   "issue": "The English string keeps 'Analiza potrzeb i wymagań' untranslated rather than adding a Croatian translation in parentheses.",
+   "suggested": "Analiza potrzeb i wymagań"
+  },
+  {
+   "key": "matrix.countries.PT.evidence",
+   "severity": "error",
+   "issue": "The English string keeps 'Parecer prévio' untranslated rather than adding a Croatian gloss in parentheses.",
+   "suggested": "Parecer prévio / unutarnja potvrda, prema potrebi"
+  },
+  {
+   "key": "cta.p",
+   "severity": "improve",
+   "issue": "Using 'pull requestova' and 'issuea' is overly informal and Anglicised for a public-administration and legal research context.",
+   "suggested": "Open Source First nastaje otvoreno. Službenici u javnoj upravi, pravnici, istraživači, programeri, prevoditelji i AI agenti: pomozite nam provjeriti pravila vaše zemlje, dodati izvore, pregledati prijevod na vaš jezik ili predložiti novu jurisdikciju. Predlažite izmjene putem zahtjeva za povlačenjem (pull request) ili prijava problema (issue) na GitHubu."
+  },
+  {
+   "key": "site.project",
+   "severity": "improve",
+   "issue": "The word order 'komparativni istraživački projekt o javnim politikama Hermes Centra' is slightly unnatural in Croatian.",
+   "suggested": "Tekući istraživački projekt o komparativnim javnim politikama Hermes Centra"
+  },
+  {
+   "key": "matrix.countries.FI.req",
+   "severity": "improve",
+   "issue": "Writing '10 milijuna EUR' instead of '10 milijuna eura' is less natural in formal Croatian public-administration prose.",
+   "suggested": "Zakon 519/2026, § 65.: istraživanje tržišta ili procjena alternativnih načina provedbe za nabavu iznad 10 milijuna eura bez PDV-a. Zakon o upravljanju informacijama 906/2019 također zahtijeva odgovarajuće procjene učinaka promjena. Provjerite stupanje na snagu i prijelazne odredbe."
+  },
+  {
+   "key": "matrix.countries.NL.req",
+   "severity": "improve",
+   "issue": "Writing '50.000 EUR' instead of '50.000 eura' is less natural in formal Croatian prose.",
+   "suggested": "Vladina politika IKT-a: za obuhvaćene nabave IKT-a od 50.000 eura moraju se primijeniti relevantne navedene otvorene norme ili objasniti odstupanja. Razlikuje se od usporedbe otvorenog koda."
+  }
+ ]
+}

@@ -1,0 +1,195 @@
+{
+ "lang": "hu",
+ "date": "2026-12-05",
+ "method": "Two independent LLM reviews through logged-in web chats (ChatGPT Free default model, temporary chat; Gemini web app default model), same prompt (scripts/review_prompt.py). Only edits flagged by both on the same words and judged safe were applied; everything else is for native-speaker review.",
+ "flagged_by_both": [
+  "matrix.countries.NL.force"
+ ],
+ "applied": [
+  "matrix.countries.NL.force"
+ ],
+ "chatgpt": [
+  {
+   "key": "eu.iea_h",
+   "severity": "error",
+   "issue": "The Hungarian title of the EU instrument should identify it as a regulation, not generically as legislation; use the standard legal designation.",
+   "suggested": "(EU) 2024/903 rendelet — az interoperábilis Európáról szóló rendelet"
+  },
+  {
+   "key": "refs.items.EU2[1]",
+   "severity": "error",
+   "issue": "The instrument is incorrectly described as a generic legal act rather than a regulation.",
+   "suggested": "(EU) 2024/903 rendelet — az interoperábilis Európáról szóló rendelet"
+  },
+  {
+   "key": "eu.articles[2][1]",
+   "severity": "error",
+   "issue": "The heading does not follow the terminology of Article 41 of Directive 2014/24/EU, which concerns economic operators involved in preparing the procurement procedure.",
+   "suggested": "Az eljárás előkészítésében részt vevő gazdasági szereplők"
+  },
+  {
+   "key": "matrix.countries.NL.force",
+   "severity": "error",
+   "issue": "The informal second-person imperative is inappropriate for a formal public-administration research website and does not adequately express the comply-or-explain principle.",
+   "suggested": "Alkalmazás vagy az eltérés indokolása"
+  },
+  {
+   "key": "hero.title",
+   "severity": "improve",
+   "issue": "The current wording can suggest evaluation of software procurements rather than evaluation of software before procurement.",
+   "suggested": "A szoftverek beszerzés előtti értékelése az EU-ban"
+  },
+  {
+   "key": "matrix.countries.CZ.evidence",
+   "severity": "improve",
+   "issue": "Architekturális is an unnecessarily calqued adjective; architektúra-értékelés is more natural Hungarian technical terminology.",
+   "suggested": "Architektúra-értékelés / DIA-vélemény"
+  },
+  {
+   "key": "matrix.countries.BG.req",
+   "severity": "improve",
+   "issue": "Kereskedelmi dobozos termékek is an unnatural calque of commercial off-the-shelf products.",
+   "suggested": "Az elektronikus kormányzásról szóló törvény 58a. cikke: az érintett fejlesztési vagy korszerűsítési specifikációknak nyílt forráskódú szoftverjellemzőket kell előírniuk. Nem áll fenn általános kötelezettség a kereskedelmi forgalomban kapható kész szoftvertermékek összehasonlítására."
+  },
+  {
+   "key": "matrix.countries.AT.req",
+   "severity": "improve",
+   "issue": "Alapértelmezett szempontok is an awkward rendering of default considerations in this context.",
+   "suggested": "Interoperabilitási keret; a Bizottság országprofilja szerint az OSS-t és a teljes birtoklási költséget az új közszolgáltatási projektek esetében főszabály szerint figyelembe kell venni. Nem igazolt törvényi összehasonlítási kötelezettség."
+  },
+  {
+   "key": "matrix.countries.FR.req",
+   "severity": "improve",
+   "issue": "The abbreviated reference to 2026-193 is insufficiently clear in a legal research text; identify it explicitly as a decree.",
+   "suggested": "A Loi 2016-1321 16. cikke ösztönzi az OSS és a nyílt formátumok alkalmazását. A Décret 2019-1088 DINUM-megfelelőségi véleményt ír elő az érintett állami digitális projektek esetében; a Décret 2026-193 kiterjeszti ezt a privát felhőt használó, meghatározott együttműködési csomagokra és SaaS-megoldásokra. A küszöbértékeket végrehajtási rendeletek határozzák meg."
+  },
+  {
+   "key": "matrix.countries.MT.req",
+   "severity": "improve",
+   "issue": "The compound OSS- / újrafelhasználási is cumbersome and does not read naturally in Hungarian administrative terminology.",
+   "suggested": "Az OSS alkalmazásának, az újrafelhasználásnak és a költségeknek az értékelése"
+  },
+  {
+   "key": "models.items[4].h",
+   "severity": "improve",
+   "issue": "The sequence of nouns in the heading is unnatural; a possessive construction makes the relationship clearer.",
+   "suggested": "Málta — a kormányzati IKT nyílt forráskódú szakpolitikája"
+  },
+  {
+   "key": "method.weights_note",
+   "severity": "improve",
+   "issue": "Megfelelési kizáró feltétel is an awkward construction for compliance gates; the intended meaning is mandatory pass/fail compliance conditions.",
+   "suggested": "Ezek a példaként szolgáló súlyok nem jogi követelmények és nem az ajánlatok értékelési szempontjai. A kötelező követelményeket továbbra is kötelező megfelelési feltételként kell kezelni, és azok teljesítését nem írhatják felül az összesített pontszámok."
+  },
+  {
+   "key": "platform.prio",
+   "severity": "error",
+   "issue": "Üzleti esetek is a false-friend rendering of business cases; in public-sector project governance, üzleti indokolás or üzleti terv is appropriate.",
+   "suggested": "Elsőként Olaszországra, Spanyolországra és Portugáliára kell összpontosítani, ahol a közvetlen, szoftverspecifikus felhasználási eset különösen egyértelmű. Németország és Málta az OSS-elsőbbséghez, illetve az OSS-szakpolitikához kapcsolódó felhasználási esetekkel egészíti ki ezt. Lengyelország és Szlovákia az alkalmazást az alternatívák érdemi elemzésére terjeszti ki. Horvátország, Finnország, Litvánia és Lettország a piaci információgyűjtést és a versennyel kapcsolatos funkciókat támogatja. A központi irányítási rendszerrel rendelkező országok — Franciaország, Írország, Csehország, Görögország, Magyarország, Dánia, Románia és Észtország — az üzleti indokolás és az architektúra dokumentálása terén kínálnak lehetőségeket."
+  },
+  {
+   "key": "research.cycle[0]",
+   "severity": "improve",
+   "issue": "Figyelése módosítások után kutatva is awkward and unnecessarily literal; the purpose is monitoring sources to identify amendments.",
+   "suggested": "A hivatalos lapok, az EUR-Lex és a nemzeti jogi adatbázisok rendszeres figyelemmel kísérése a jogszabály-módosítások azonosítása érdekében"
+  },
+  {
+   "key": "research.cycle[1]",
+   "severity": "improve",
+   "issue": "Ellenőrzése ... szemben is an unnatural construction; összevetésével is more idiomatic.",
+   "suggested": "Minden forráshivatkozás és idézet ellenőrzése az elsődleges jogszabályszöveggel való összevetés alapján"
+  },
+  {
+   "key": "research.intro",
+   "severity": "improve",
+   "issue": "Verziókezelten szerepel is technical jargon used awkwardly as an adverb; describe the changes as being recorded in version control.",
+   "suggested": "Az Open Source First nem statikus jelentés, hanem folyamatosan fejlődő kutatási program: emberi kutatók által felügyelt és ellenőrzött MI-kutatóügynökök rendszeresen újraellenőrzik az összes forrást, felkutatják az új jogszabályokat és ítélkezési gyakorlatot, valamint országonként elmélyítik az elemzést. Minden változást verziókezelő rendszerben rögzítenek a nyilvános Git-tárolóban, így bármely állítás visszavezethető a forrására és az ellenőrzés időpontjára."
+  },
+  {
+   "key": "research.contribute",
+   "severity": "improve",
+   "issue": "The construction with javaslatokat ... megnyitásával tegyenek is unnatural; contributions are submitted by opening an issue or pull request.",
+   "suggested": "Köztisztviselőket, jogászokat és kutatókat arra kérünk, hogy a GitHubon issue vagy pull request megnyitásával javasoljanak javításokat, új forrásokat vagy fordítási módosításokat. Kérjük, adják meg az elsődleges jogszabályszöveg pontos hivatkozását és dátumát."
+  },
+  {
+   "key": "refs.intro",
+   "severity": "improve",
+   "issue": "Igazgatási szabályok is less precise than közigazgatási szabályok in this context.",
+   "suggested": "A hivatkozások közvetlenül az eredeti online forrásokra mutatnak. A jogszabályszövegek, a közigazgatási szabályok és a másodlagos országprofilok külön jelölést kapnak."
+  },
+  {
+   "key": "site.description",
+   "severity": "improve",
+   "issue": "Az előzetes értékelés is less precise than the intended evaluation before procurement, and the sentence can be made more natural without changing its scope.",
+   "suggested": "Összehasonlító jogi és szakpolitikai kutatás a szoftverek közbeszerzést megelőző értékeléséről, újrafelhasználásáról, a nyílt forráskód elsőbbségéről és az előzetes piaci konzultációról az EU mind a 27 tagállamában és az uniós intézményekben."
+  }
+ ],
+ "gemini": [
+  {
+   "key": "eu.dir_p",
+   "severity": "error",
+   "issue": "Directive 2014/24/EU Art. 41 refers to 'economic operators' ('gazdasági szereplők') rather than 'suppliers' ('szállítók'), and 'ajánlattételi felhívás' in summary.rows[4][1] is slightly loose compared to Directive terminology, though 'gazdasági szereplők' in eu.dir_p is accurate; however 'tiszteletben kell tartania' sounds slightly literary/non-administrative compared to 'érvényesítenie kell' or 'meg kell felelnie'.",
+   "suggested": "A 40. cikk lehetővé teszi az előzetes piaci konzultációt, de általános jelleggel nem írja elő. A 41. cikk intézkedéseket követel meg a verseny torzulásának megelőzésére, ha gazdasági szereplők részt vettek az eljárás előkészítésében. A műszaki leírásoknak egyenlő hozzáférést kell biztosítaniuk; a közbeszerzésnek érvényesítenie kell az átláthatóság, az arányosság és az egyenlő bánásmód elvét. [EU1]"
+  },
+  {
+   "key": "eu.articles[0][1]",
+   "severity": "improve",
+   "issue": "In Directive 2014/24/EU Art. 18, the official Hungarian heading is 'A közbeszerzés alapelvei'.",
+   "suggested": "A közbeszerzés alapelvei"
+  },
+  {
+   "key": "eu.articles[3][1]",
+   "severity": "improve",
+   "issue": "In Directive 2014/24/EU Art. 42, the official Hungarian term is 'Műszaki leírás'.",
+   "suggested": "Műszaki leírás"
+  },
+  {
+   "key": "eu.articles[4][1]",
+   "severity": "improve",
+   "issue": "In Directive 2014/24/EU Art. 67, the official Hungarian heading is 'A szerződés odaítélésének szempontjai', which matches, though 'A szerződés odaítélésének szempontjai' is fine; 'eu.articles[5][1]' in Art. 68 is 'Életciklus-költségszámítás' in Hungarian.",
+   "suggested": "Életciklus-költségszámítás"
+  },
+  {
+   "key": "matrix.countries.NL.force",
+   "severity": "improve",
+   "issue": "Formal public-administration register prefers third-person 'Alkalmazza vagy indokolja' over informal second-person 'Alkalmazd vagy indokold'.",
+   "suggested": "Alkalmazza vagy indokolja"
+  },
+  {
+   "key": "matrix.countries.HR.req",
+   "severity": "improve",
+   "issue": "Second-person 'Ellenőrizze' addresses the user directly; formal administrative style typically uses passive or third-person phrasing such as 'Ellenőrizendő'.",
+   "suggested": "Az NN 48/2026 által módosított 198. cikk: előzetes piacelemzés; az érintett nagy értékű árubeszerzési és szolgáltatási eljárásoknál konzultáció szükséges a dokumentáció tervezetéről, általában legalább hét napig. A kivételek és a végrehajtási rendelet ellenőrizendő."
+  },
+  {
+   "key": "matrix.countries.FI.req",
+   "severity": "improve",
+   "issue": "Second-person 'Ellenőrizze' is better rendered in formal administrative register as 'Ellenőrizendő'.",
+   "suggested": "519/2026. sz. törvény, 65. §: piackutatás vagy a megvalósítási alternatívák értékelése a héa nélkül számított 10 millió eurót meghaladó beszerzéseknél. Az információkezelésről szóló 906/2019. sz. törvény a releváns változások hatásvizsgálatát is előírja. A hatálybalépés és az átmeneti szabályok ellenőrizendők."
+  },
+  {
+   "key": "matrix.countries.HU.req",
+   "severity": "error",
+   "issue": "The English source states 'establishes centralised government IT procurement needs evaluation', whereas the Hungarian adds 'és jóváhagyását' ('and approval'), which is not in the English reference text.",
+   "suggested": "A 301/2018. (XII. 27.) Korm. rendelet a kormányzati informatikai beszerzési igények központosított értékelését írja elő a Digitális Kormányzati Ügynökség (DKÜ) és a kapcsolódó szervek közreműködésével."
+  },
+  {
+   "key": "matrix.countries.LT.req",
+   "severity": "improve",
+   "issue": "Repeating 'nem kis értékű, hirdetménnyel induló' twice in one sentence is repetitive in Hungarian; 'az előző 12 hónapban lefolytatott utolsó hasonló beszerzésre' is cleaner while preserving exact meaning.",
+   "suggested": "27. cikk: kötelező konzultáció a nem kis értékű, hirdetménnyel induló beszerzésnél, ha az előző 12 hónapban lefolytatott utolsó hasonló beszerzésre nem érkezett, vagy csak egy megfelelő ajánlat érkezett."
+  },
+  {
+   "key": "site.translation_disclaimer",
+   "severity": "improve",
+   "issue": "'minden esetben irányadók' is slightly wordy; 'minden esetben az irányadók' or 'minden esetben elsőbbséget élveznek' reads more naturally in legal Hungarian.",
+   "suggested": "Ez a fordítás gépi támogatással készült, terminológiáját ellenőrizték. Az angol nyelvű változat a referenciaszöveg; a hivatalos nyelvű elsődleges jogszabályszövegek minden esetben elsőbbséget élveznek."
+  },
+  {
+   "key": "summary.scope",
+   "severity": "improve",
+   "issue": "'Ez előzetes jogi feltérképezés' omits the indefinite-style determiner 'egy', making the opening sound slightly clipped in Hungarian.",
+   "suggested": "Ez egy előzetes jogi feltérképezés, nem egy adott joghatóságra vonatkozó jogi szakvélemény. Mind a 27 tagállamra kiterjed, de nem vizsgálja kimerítően a regionális jogot, a kivételeket, a végrehajtási rendeleteket vagy a későbbi módosításokat. A „Nem azonosítottunk megfelelőt” kutatási hiányosságot jelez, nem a nemlét bizonyítékát. Az elsődleges szövegek és a helyi nyelvű változatok irányadók."
+  }
+ ]
+}

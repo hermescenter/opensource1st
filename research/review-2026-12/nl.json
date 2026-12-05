@@ -1,0 +1,356 @@
+{
+ "lang": "nl",
+ "date": "2026-12-05",
+ "method": "Two independent LLM reviews through logged-in web chats (ChatGPT Free default model, temporary chat; Gemini web app default model), same prompt (scripts/review_prompt.py). Only edits flagged by both on the same words and judged safe were applied; everything else is for native-speaker review.",
+ "flagged_by_both": [
+  "eu.dir_p",
+  "matrix.countries.SK.req"
+ ],
+ "applied": [],
+ "chatgpt": [
+  {
+   "key": "eu.dir_p",
+   "severity": "error",
+   "issue": "The official Dutch terminology of Directive 2014/24/EU is 'ondernemers' for economic operators, but the phrase 'vervalsing van de mededinging' should be aligned with the Directive's formulation concerning distortion of competition.",
+   "suggested": "Artikel 40 staat voorafgaande marktconsultaties toe, maar schrijft deze niet algemeen voor. Artikel 41 vereist maatregelen om verstoring van de mededinging te voorkomen wanneer ondernemers bij de voorbereiding van de procedure betrokken zijn geweest. Technische specificaties moeten gelijke toegang waarborgen; bij aanbestedingen moeten de beginselen van transparantie, evenredigheid en gelijke behandeling in acht worden genomen. [EU1]"
+  },
+  {
+   "key": "summary.p2",
+   "severity": "improve",
+   "issue": "The expression 'de overweging van open source vereist' is an unnatural calque and does not clearly express the obligation to consider open-source solutions.",
+   "suggested": "<strong>Italië, Spanje en Portugal</strong> zijn de duidelijkste voorbeelden van uitdrukkelijke verplichtingen tot voorafgaande beoordeling van software of tot hergebruik. <strong>Duitsland</strong> kent een gekwalificeerde federale voorrang voor open source; <strong>Malta</strong> heeft een overheidsbeleid inzake ICT dat voorschrijft dat open source in overweging wordt genomen. <strong>Polen</strong> en <strong>Slowakije</strong> bieden nauw verwante modellen voor de analyse van alternatieven."
+  },
+  {
+   "key": "matrix.countries.BE.req",
+   "severity": "error",
+   "issue": "The official Belgian legislation is the Wet inzake overheidsopdrachten van 17 juni 2016; the shortened title 'Wet van 17 juni 2016 inzake overheidsopdrachten' is acceptable but should retain the full official designation consistently.",
+   "suggested": "Wet van 17 juni 2016 inzake overheidsopdrachten; de algemene aanbestedingsregels zijn van toepassing. Er is geen landelijke softwarespecifieke verplichting tot voorafgaande vergelijking vastgesteld. De federale en gewestelijke regels moeten nader worden onderzocht."
+  },
+  {
+   "key": "matrix.countries.CY.req",
+   "severity": "error",
+   "issue": "The Cypriot Public Procurement Law should not be translated as the Dutch 'Aanbestedingswet', which can misleadingly suggest the specific Dutch national statute.",
+   "suggested": "Wet inzake overheidsopdrachten 73(I)/2016; centrale IT-governance kan eveneens van toepassing zijn. Er is geen softwarespecifieke vergelijkingsplicht geverifieerd."
+  },
+  {
+   "key": "matrix.countries.LV.req",
+   "severity": "error",
+   "issue": "The Latvian Public Procurement Law is again rendered as 'Aanbestedingswet', potentially confusing it with the Dutch national statute.",
+   "suggested": "Wet inzake overheidsopdrachten, §§ 18 en 41: een voorafgaande consultatie die aan de voorwaarden voldoet, kan voorkomen dat bepaalde procedures binnen het toepassingsgebied met één gegadigde of één inschrijving verplicht moeten worden beëindigd; er gelden ook andere uitzonderingen. Er bestaat geen algemene consultatieplicht."
+  },
+  {
+   "key": "matrix.countries.PL.req",
+   "severity": "error",
+   "issue": "The Polish Public Procurement Law is not the Dutch Aanbestedingswet; use a descriptive translation that clearly identifies the foreign legislation.",
+   "suggested": "Poolse wet inzake overheidsopdrachten, art. 83: analyse van behoeften en vereisten voor klassieke overheidsopdrachten binnen het toepassingsgebied boven de EU-drempels, waaronder interne middelen, alternatieve oplossingen, de marktmogelijkheden, kosten en risico's."
+  },
+  {
+   "key": "matrix.countries.SE.req",
+   "severity": "error",
+   "issue": "The Swedish Public Procurement Act is incorrectly presented under the potentially jurisdiction-specific Dutch title 'Aanbestedingswet'.",
+   "suggested": "Zweedse wet inzake overheidsopdrachten (2016:1145); de algemene regels voor de voorbereiding van overheidsopdrachten zijn van toepassing. Er is geen landelijk equivalent van de softwarespecifieke beoordeling in Italië geverifieerd."
+  },
+  {
+   "key": "matrix.countries.IT.req",
+   "severity": "error",
+   "issue": "The translation 'voorrang voor hergebruik' does not accurately express the reuse-first principle as a priority to assess or pursue reuse before other acquisition options.",
+   "suggested": "CAD, art. 68–69, en de richtsnoeren van AgID vereisen een technisch-economische vergelijking, waarbij hergebruik vooropstaat en open source wordt beoordeeld, met een gemotiveerde rechtvaardiging voordat propriëtaire licenties worden aangeschaft."
+  },
+  {
+   "key": "models.items[0].p",
+   "severity": "error",
+   "issue": "The wording 'software die van een andere overheidsdienst kan worden hergebruikt' changes reusable software into software that can merely be reused from another government service and is less precise than the source.",
+   "suggested": "CAD, art. 68–69, en de richtsnoeren van AgID onderscheiden maatwerksoftware, software die voor hergebruik beschikbaar is gesteld door een andere overheidsorganisatie, vrije en opensourcesoftware, cloudoplossingen, propriëtaire software en combinaties van deze modellen. De beoordeling omvat levenscycluskosten, open standaarden en interoperabiliteit, beveiliging, gegevensbescherming en de vereiste dienstverleningsniveaus. Propriëtaire licenties zijn toegestaan wanneer gemotiveerd wordt waarom geen geschikte oplossing via hergebruik van overheidssoftware of open source kan worden toegepast. [IT1] [IT2] [IT3] [IT4]"
+  },
+  {
+   "key": "models.items[0].out",
+   "severity": "error",
+   "issue": "The Dutch sentence reverses the intended contrast and is grammatically awkward: it should say that substantive justification is required, not that a universal form is required.",
+   "suggested": "gedocumenteerde vergelijkende beoordeling; een inhoudelijke motivering is vereist, maar er bestaat geen algemeen verplicht afzonderlijk formulier."
+  },
+  {
+   "key": "matrix.countries.NL.req",
+   "severity": "error",
+   "issue": "The threshold wording 'vanaf € 50.000' does not precisely reflect purchases from €50,000, and the formulation should distinguish applying a standard from explaining a deviation.",
+   "suggested": "Rijksbreed ICT-beleid ('pas toe of leg uit'-regime van Forum Standaardisatie): bij ICT-aanschaffingen vanaf € 50.000 die binnen het toepassingsgebied vallen, moeten de relevante open standaarden van de lijst worden toegepast of moet een afwijking daarvan worden gemotiveerd. Dit staat los van een vergelijking met open source."
+  },
+  {
+   "key": "matrix.countries.BG.req",
+   "severity": "improve",
+   "issue": "The wording 'ontwikkeling of upgrades' mixes Dutch and English and is unsuitable for formal public-administration language.",
+   "suggested": "Wet op de elektronische overheid, art. 58a: specificaties voor de ontwikkeling of modernisering van systemen binnen het toepassingsgebied moeten kenmerken van opensourcesoftware voorschrijven. Dit is geen algemene verplichting om standaardsoftwareproducten te vergelijken."
+  },
+  {
+   "key": "matrix.countries.CZ.req",
+   "severity": "improve",
+   "issue": "The phrase 'openbare informatiesystemen' can be understood as publicly accessible systems rather than public-sector information systems.",
+   "suggested": "DIA / de hoofdarchitect voor e-overheidsdiensten (OHA) beoordeelt aangewezen informatiesystemen van de overheid en ICT-projecten binnen het toepassingsgebied; de reikwijdte en meldingsdrempels verschillen."
+  },
+  {
+   "key": "matrix.countries.DK.req",
+   "severity": "improve",
+   "issue": "The calque 'Statelijk IT-projectmodel' is not idiomatic Dutch.",
+   "suggested": "Het IT-projectmodel van de centrale overheid en de bijbehorende risicobeoordeling gelden voor centrale-overheidsprojecten binnen het toepassingsgebied; het model schrijft verplichte projectdocumentatie voor."
+  },
+  {
+   "key": "matrix.countries.EE.req",
+   "severity": "improve",
+   "issue": "The expression 'openbare informatiesystemen' is ambiguous and should refer explicitly to government information systems.",
+   "suggested": "Informatiesystemen en databanken van de overheid die binnen het toepassingsgebied vallen, worden geregistreerd in RIHA. Goedkeurings- en conformiteitscontroles ondersteunen daarbij de architectuur, het hergebruik en de interoperabiliteit. Dit is geen universele verplichting tot softwarevergelijking."
+  },
+  {
+   "key": "matrix.countries.FI.req",
+   "severity": "error",
+   "issue": "The translation 'Wet informatiebeheer' is an imprecise generic rendering of the Information Management Act and should use a clearer descriptive statutory title.",
+   "suggested": "Wet 519/2026, § 65: marktonderzoek of een beoordeling van alternatieve uitvoeringswijzen voor overheidsopdrachten met een waarde van meer dan 10 miljoen euro, exclusief btw. De Wet op het informatiebeheer 906/2019 vereist daarnaast relevante effectbeoordelingen van wijzigingen. Controleer de inwerkingtreding en de overgangsbepalingen."
+  },
+  {
+   "key": "matrix.countries.HU.req",
+   "severity": "error",
+   "issue": "The English says that procurement needs evaluation is established through DKÜ and related bodies; 'voorziet in een gecentraliseerde beoordeling van de IT-aanschafbehoeften' obscures the actual evaluation of procurement needs.",
+   "suggested": "Regeringsbesluit 301/2018 voorziet in de beoordeling van de IT-aanbestedingsbehoeften van de overheid via DKÜ en aanverwante instanties, binnen het kader van de gecentraliseerde overheids-IT-inkoop."
+  },
+  {
+   "key": "matrix.countries.MT.req",
+   "severity": "improve",
+   "issue": "The construction 'overweging van bestaande herbruikbare open source' is unnatural and does not clearly identify reusable government OSS.",
+   "suggested": "Opensourcebeleid van MITA, GMICT P 0097 v3.0: actieve beoordeling van open source, levenscycluskosten en bestaande herbruikbare opensourcesoftware van de publieke sector, met een motivering voor het achterwege laten van hergebruik wanneer daarom wordt gevraagd."
+  },
+  {
+   "key": "matrix.countries.PL.evidence",
+   "severity": "improve",
+   "issue": "The original Polish legal term is deliberately retained in other parts of the research, so the evidence label should be consistently presented as the name of the statutory analysis.",
+   "suggested": "Analiza potrzeb i wymagań"
+  },
+  {
+   "key": "matrix.countries.PT.req",
+   "severity": "error",
+   "issue": "The expression 'voorafgaande ICT-adviezen' does not preserve the legally significant concept of prior opinion and is inconsistent with the deliberately retained Portuguese term parecer prévio.",
+   "suggested": "DL 107/2012, art. 4–4-B, gewijzigd bij DL 33/2026: beoordeling van open source en de totale kosten bij de aanschaf van softwarelicenties binnen het toepassingsgebied, alsmede voorafgaande ICT-adviezen (parecer prévio). DL 177/2026 staat daarnaast gecontroleerde softwaretests toe."
+  },
+  {
+   "key": "matrix.countries.RO.req",
+   "severity": "improve",
+   "issue": "The phrase 'verplichtingen inzake het interoperabiliteitsplatform' is unnecessarily vague and does not clearly convey obligations relating to the interoperability platform.",
+   "suggested": "Regeringsbesluit 941/2013, gewijzigd bij Besluit 824/2023: technisch-economische toetsing van ICT-projecten; Wet 242/2022: verplichtingen met betrekking tot het interoperabiliteitsplatform."
+  },
+  {
+   "key": "matrix.countries.SK.req",
+   "severity": "improve",
+   "issue": "The slash construction 'aanbestedings- / uitvoeringswijze' is typographically awkward and less natural than a coordinated formulation.",
+   "suggested": "Wet 95/2019, § 15: voor grote IT-projecten binnen het toepassingsgebied moet de gekozen oplossing worden gerechtvaardigd ten opzichte van alternatieven, en moeten de gekozen aanbestedings- of uitvoeringswijze en de prijs-kwaliteitverhouding worden onderbouwd. De motivering moet worden gepubliceerd."
+  },
+  {
+   "key": "models.items[1].p",
+   "severity": "error",
+   "issue": "The phrase 'geschikt volledig of gedeeltelijk hergebruik' is grammatically incorrect; the adjective must agree with the noun phrase.",
+   "suggested": "Artikel 157 van Ley 40/2015 betreft de aanschaf, ontwikkeling en het onderhoud gedurende de gehele levenscyclus van een applicatie, ongeacht of deze werkzaamheden intern of door opdrachtnemers worden uitgevoerd. Overheidsinstanties moeten de centrale directory van herbruikbare applicaties raadplegen. Volledig of gedeeltelijk hergebruik van geschikte oplossingen is verplicht wanneer de interoperabiliteit en beveiliging dit toelaten, tenzij niet-hergebruik op grond van doelmatigheid wordt gerechtvaardigd. RD 203/2021 vereist dat de conclusies, waar van toepassing, in het betreffende aanbestedingsdossier worden vastgelegd. [ES1] [ES2]"
+  },
+  {
+   "key": "models.items[1].out",
+   "severity": "improve",
+   "issue": "The term 'opensourceproduct van derden' is awkward in Dutch and should be replaced by a clearer description of third-party open-source software.",
+   "suggested": "zoekresultaten in de catalogus en een motivering voor het achterwege laten van hergebruik. Dit is geen algemene verplichting om elk commercieel softwareproduct of elk opensourcesoftwareproduct van derden te vergelijken. Daarnaast staat artikel 115 van Ley 9/2017 voorafgaande marktconsultaties toe en vereist het een gemotiveerd verslag wanneer daarvan gebruik wordt gemaakt. [ES3]"
+  },
+  {
+   "key": "models.items[2].p",
+   "severity": "error",
+   "issue": "The translation 'een alternatieve concurrerende route' is not idiomatic legal Dutch and obscures the alternative competitive procedure based on total cost of use.",
+   "suggested": "DL 107/2012, waaronder art. 4–4-B, voorziet in een voorafgaande ICT-toetsing van de betrokken entiteiten en uitgaven. Bij de aanschaf van softwarelicenties binnen het toepassingsgebied omvat de beoordeling de beschikbaarheid van geschikte open source en een vergelijking van de totale kosten. Onder wettelijke voorwaarden biedt het stelsel de mogelijkheid om een alternatieve aanbestedingsprocedure te volgen op basis van de totale gebruikskosten. DL 33/2026, van kracht sinds 1 mei 2026, actualiseert het kader en draagt de relevante taken over aan ARTE. Wanneer een positief en bindend voorafgaand advies vereist is, kan het ontbreken daarvan tot nietigheid leiden; voor opdrachten met een lagere waarde of voor vrijgestelde gevallen kunnen andere procedures gelden. Controleer voor elke aanschaf de toepasselijke drempels en de reikwijdte van de regeling. [PT1] [PT2]"
+  },
+  {
+   "key": "models.items[2].out",
+   "severity": "improve",
+   "issue": "The Dutch explanation after the deliberately retained Portuguese legal term is understandable but could use more natural administrative terminology.",
+   "suggested": "parecer prévio (voorafgaand advies) of, indien van toepassing, interne bevestiging, onderbouwd met een beoordeling."
+  },
+  {
+   "key": "models.items[2].note",
+   "severity": "improve",
+   "issue": "The expression 'geschiktheidstests' is a machine-like calque of needs-fit tests and should refer to whether the software meets the requirements.",
+   "suggested": "<strong>Softwaretests in 2026:</strong> DL 177/2026 introduceert een afzonderlijke facultatieve regeling, die sinds 1 oktober 2026 van kracht is, voor tijdelijke kosteloze IT-tests voorafgaand aan de aanbesteding. Het betreft tests van technische en functionele aspecten, interoperabiliteit, beveiliging en de mate waarin de software aan de behoeften voldoet. Er gelden waarborgen inzake openbaarheid en mededinging; een test met één marktdeelnemer vereist een bijzondere motivering en gedocumenteerde waarborgen. [PT3]"
+  },
+  {
+   "key": "models.items[3].p",
+   "severity": "improve",
+   "issue": "The phrase 'een gekwalificeerde voorrang in voor' is unnatural legal Dutch; 'stelt ... een gekwalificeerde voorrang in' should be recast.",
+   "suggested": "EGovG § 16a geeft federale overheidsinstanties een gekwalificeerde voorkeur voor de aanschaf van open source en het gebruik van open standaarden. De formulering <em>sollen</em> drukt een sterkere verplichting uit dan een loutere aanbeveling, maar vormt geen absoluut verbod op propriëtaire software. De wet schrijft geen beoordelingsformulier met zes categorieën naar Italiaans model voor. De regels van de Länder moeten afzonderlijk worden onderzocht. [DE1]"
+  },
+  {
+   "key": "models.items[4].p",
+   "severity": "improve",
+   "issue": "The expression 'voorafgaande overweging van herbruikbare open source' is unnatural and does not clearly express the prior consideration of reusable government software.",
+   "suggested": "GMICT P 0097 v3.0 van MITA schrijft voor dat kosteneffectieve open source actief wordt overwogen, met inbegrip van de levenscyclus- en transitiekosten, dat bestaande herbruikbare opensourcesoftware van de overheid vooraf in aanmerking wordt genomen en dat het achterwege laten van hergebruik op verzoek afdoende wordt gemotiveerd. De bron is overheidsbeleid inzake ICT en geen primaire aanbestedingswetgeving. [MT1]"
+  },
+  {
+   "key": "models.small[0].p",
+   "severity": "error",
+   "issue": "The translation 'geraamde waarden' is too vague for estimated contract values and should identify the procurement-related nature of the estimates.",
+   "suggested": "Artikel 83 verplicht aanbestedende diensten binnen het toepassingsgebied om interne middelen, alternatieve manieren om in de behoeften te voorzien, de mogelijkheden van de markt, de geraamde opdrachtwaarden en de risico's te onderzoeken. Een geschikte bestaande haalbaarheidsstudie kan als bewijs dienen, mits deze voldoet aan de wettelijke inhoudelijke vereisten. [PL1]"
+  },
+  {
+   "key": "models.small[1].p",
+   "severity": "improve",
+   "issue": "The phrase 'publieke IT-alternatieven' sounds like alternatives belonging to the public sector rather than alternatives for public-sector IT projects.",
+   "suggested": "Wet 95/2019, § 15, voorziet bij grote IT-projecten binnen het toepassingsgebied in een vergelijking van de gekozen aanpak met alternatieven en in een motivering van de prijs-kwaliteitverhouding. Openbaarmaking speelt daarbij een belangrijke rol. [SK1]"
+  },
+  {
+   "key": "models.small[2].p",
+   "severity": "improve",
+   "issue": "The phrase 'beperkende eisen' is understandable but 'onnodig beperkende eisen' better conveys restrictive procurement requirements.",
+   "suggested": "Art. 198, zoals gewijzigd in 2026, versterkt de verplichte marktanalyse voorafgaand aan de aanbesteding en de raadpleging over specificaties voor opdrachten binnen het toepassingsgebied. De raadpleging biedt leveranciers de gelegenheid om onnodig beperkende eisen aan de orde te stellen. [HR1] [HR2] [HR3]"
+  },
+  {
+   "key": "models.small[3].p",
+   "severity": "improve",
+   "issue": "The phrase 'de markt of alternatieve uitvoeringswijzen' is logically imprecise because the assessment concerns market conditions or alternative ways of implementing the procurement.",
+   "suggested": "Wet 519/2026 wijzigt § 65: bij overheidsopdrachten met een waarde van meer dan 10 miljoen euro moeten de marktomstandigheden of alternatieve uitvoeringswijzen worden beoordeeld. Het informatiebeheerregime behandelt afzonderlijk de gevolgen en risico's van relevante wijzigingen. [FI1] [FI2]"
+  },
+  {
+   "key": "models.small[4].p",
+   "severity": "improve",
+   "issue": "The phrase 'op private clouddiensten' is an awkward construction and should refer to SaaS and collaboration suites using private-cloud services.",
+   "suggested": "Voor digitale projecten van de staat binnen het toepassingsgebied is een bindend advies van DINUM vereist. De hervorming van maart 2026 breidt de regeling uit tot bepaalde SaaS-oplossingen en samenwerkingsplatforms die gebruikmaken van privateclouddiensten. De toepasselijkheid hangt af van uitvoeringsbesluiten waarin de projectkenmerken en kostendrempels worden vastgesteld; controleer de meest recente uitvoeringsbepalingen. [FR2] [FR3]"
+  },
+  {
+   "key": "models.small[5].p",
+   "severity": "improve",
+   "issue": "The expression 'procedures met één reactie' is too literal and does not accurately identify procedures receiving only one response.",
+   "suggested": "Litouwen vereist marktconsultatie in bepaalde situaties waarin een aanbesteding opnieuw wordt uitgeschreven nadat onvoldoende geschikte reacties zijn ontvangen. Letland beschouwt een voorafgaande consultatie die aan de voorwaarden voldoet als uitzondering op de verplichte beëindiging van bepaalde procedures waarin slechts één inschrijving is ontvangen. Beide regelingen betreffen mededinging en niet softwarelicenties. [LT1] [LT2] [LV1] [LV2]"
+  },
+  {
+   "key": "method.weights_note",
+   "severity": "error",
+   "issue": "The term 'knock-outcriteria' is informal procurement jargon and does not adequately convey mandatory compliance gates in a formal public-administration text.",
+   "suggested": "Deze voorbeeldwegingen zijn geen wettelijke vereisten of gunningscriteria. Aan verplichte vereisten moet onverkort worden voldaan; zij moeten als afzonderlijke conformiteitsvoorwaarden worden behandeld en mogen niet door geaggregeerde scores terzijde worden geschoven."
+  },
+  {
+   "key": "method.check_note",
+   "severity": "improve",
+   "issue": "The phrase 'Interactieve lokale checklist' is slightly unnatural because the checklist is a browser-based interface rather than a local checklist.",
+   "suggested": "Interactieve checklist — selecties worden uitsluitend in uw browser opgeslagen."
+  },
+  {
+   "key": "platform.rows[4][1]",
+   "severity": "error",
+   "issue": "The translation 'voorselectie' is incorrect in this context: preliminary selection rationale means the justification for the initial choice of solution, not the procurement-law selection of candidates.",
+   "suggested": "Documenteert de motivering voor de voorlopige keuze"
+  },
+  {
+   "key": "platform.safeguards",
+   "severity": "improve",
+   "issue": "The phrase 'het bewijs achter conclusies' is unnatural in Dutch and should refer to the underlying evidence.",
+   "suggested": "Een dergelijk platform moet technologische neutraliteit waarborgen, de criteria en de onderliggende bewijsstukken waarop conclusies berusten inzichtelijk maken, belangenconflicten openbaar maken en voorkomen dat deelnemende leveranciers een ongerechtvaardigd voordeel krijgen. Het moet aangewezen goedkeuringsinstanties zoals ARTE, DINUM of DIA ondersteunen en niet vervangen. Onderzoek voorafgaand aan de aanbesteding is geen gunningsbeslissing. [EU1] [EU2] [EU3]"
+  },
+  {
+   "key": "research.intro",
+   "severity": "improve",
+   "issue": "The terms 'levend onderzoeksprogramma' and 'geversioneerd' are unnatural calques in formal Dutch.",
+   "suggested": "Open Source First is geen statisch rapport. Het is een doorlopend onderzoeksprogramma: AI-onderzoeksagenten, onder toezicht van en gecontroleerd door menselijke onderzoekers, controleren periodiek alle bronnen opnieuw, zoeken naar nieuwe wetgeving en rechtspraak en verdiepen de analyse per land. Elke wijziging krijgt een versienummer in de openbare Git-repository, zodat elke bewering kan worden herleid tot de bron en de datum waarop deze is geverifieerd."
+  },
+  {
+   "key": "research.cycle[0]",
+   "severity": "improve",
+   "issue": "The translation 'Publicatiebladen ... volgen op wijzigingen' is grammatically awkward and does not convey monitoring for amendments.",
+   "suggested": "Officiële publicatiebladen, EUR-Lex en nationale juridische databanken monitoren op wetswijzigingen"
+  },
+  {
+   "key": "research.cycle[1]",
+   "severity": "improve",
+   "issue": "The word 'bronlink' is an unnatural compound in formal Dutch.",
+   "suggested": "Elke bronverwijzing en elk citaat toetsen aan de oorspronkelijke tekst"
+  },
+  {
+   "key": "research.cycle[4]",
+   "severity": "improve",
+   "issue": "The expression 'geversioneerde momentopname' is an unnatural calque.",
+   "suggested": "Een nieuwe versie van de momentopname publiceren en alle vertalingen bijwerken"
+  },
+  {
+   "key": "research.contribute",
+   "severity": "improve",
+   "issue": "The wording 'een issue of pull request te openen' is understandable but insufficiently natural for a Dutch public-administration audience.",
+   "suggested": "Overheidsmedewerkers, juristen en onderzoekers worden uitgenodigd om via een issue of pull request op GitHub correcties, nieuwe bronnen of verbeteringen van vertalingen voor te stellen. Vermeld daarbij de oorspronkelijke juridische tekst en de datum ervan."
+  },
+  {
+   "key": "refs.intro",
+   "severity": "error",
+   "issue": "The verb 'linken' is an Anglicism and is inappropriate in a formal source-register introduction.",
+   "suggested": "De verwijzingen bevatten rechtstreekse links naar de oorspronkelijke onlinevindplaatsen. Juridische teksten, bestuursrechtelijke voorschriften en secundaire landenprofielen worden afzonderlijk aangeduid."
+  },
+  {
+   "key": "refs.items.BE1[1]",
+   "severity": "improve",
+   "issue": "The phrase 'tekst per artikel' is understandable but does not accurately convey an article-by-article legal text presentation.",
+   "suggested": "Wet van 17 juni 2016 — artikelsgewijze tekst"
+  },
+  {
+   "key": "refs.items.LV1[1]",
+   "severity": "error",
+   "issue": "The Latvian statute should not be given the potentially misleading Dutch national-law title 'Aanbestedingswet'.",
+   "suggested": "Letse wet inzake overheidsopdrachten — §§ 18 en 41, Engelse vertaling"
+  },
+  {
+   "key": "refs.items.PL1[1]",
+   "severity": "error",
+   "issue": "The Polish statute should be identified as foreign legislation rather than simply as 'Aanbestedingswet'.",
+   "suggested": "Poolse wet inzake overheidsopdrachten — geconsolideerde tekst 2023, art. 83"
+  },
+  {
+   "key": "refs.items.SE1[1]",
+   "severity": "error",
+   "issue": "The Swedish statute's Dutch description risks confusing it with the Dutch Aanbestedingswet.",
+   "suggested": "Zweedse wet inzake overheidsopdrachten (2016:1145)"
+  }
+ ],
+ "gemini": [
+  {
+   "key": "eu.dir_p",
+   "severity": "improve",
+   "issue": "Use 'overheidsopdrachten' rather than the bare noun 'aanbesteding' for 'procurement' in accordance with Directive 2014/24/EU terminology.",
+   "suggested": "Artikel 40 staat voorafgaande marktconsultaties toe, maar schrijft ze niet algemeen voor. Artikel 41 vereist maatregelen om vervalsing van de mededinging te voorkomen wanneer ondernemers bij de voorbereiding van de procedure betrokken waren. Technische specificaties moeten gelijke toegang bieden; overheidsopdrachten moeten de beginselen van transparantie, evenredigheid en gelijke behandeling eerbiedigen. [EU1]"
+  },
+  {
+   "key": "eu.articles[0][1]",
+   "severity": "improve",
+   "issue": "Use 'Aanbestedingsbeginselen' or 'Beginselen voor het plaatsen van opdrachten' to match Directive 2014/24/EU Article 18 terminology.",
+   "suggested": "Aanbestedingsbeginselen"
+  },
+  {
+   "key": "eu.articles[1][1]",
+   "severity": "improve",
+   "issue": "Use singular 'Voorafgaande marktconsultatie' to match the English and Directive 2014/24/EU Article 40 heading.",
+   "suggested": "Voorafgaande marktconsultatie"
+  },
+  {
+   "key": "eu.articles[2][1]",
+   "severity": "improve",
+   "issue": "Use 'Eerdere betrokkenheid van gegadigden of inschrijvers' to match Directive 2014/24/EU Article 41 terminology.",
+   "suggested": "Eerdere betrokkenheid van gegadigden of inschrijvers"
+  },
+  {
+   "key": "eu.iea_h",
+   "severity": "improve",
+   "issue": "In Dutch EU legislation, 'Interoperable Europe Act' is rendered as 'Verordening inzake een interoperabel Europa'.",
+   "suggested": "Verordening (EU) 2024/903 — Verordening inzake een interoperabel Europa"
+  },
+  {
+   "key": "matrix.countries.HR.req",
+   "severity": "improve",
+   "issue": "Use 'voorafgaande marktconsultatie' for procurement market consultation, or keep 'voorafgaande marktanalyse' if distinct, and use 'ten minste zeven dagen' naturally.",
+   "suggested": "Art. 198, gewijzigd bij NN 48/2026: voorafgaande marktanalyse; voor leverings- en dienstenprocedures van hoge waarde binnen het toepassingsgebied is consultatie over ontwerpdocumenten vereist, doorgaans gedurende ten minste zeven dagen. Controleer uitzonderingen en uitvoeringsregeling."
+  },
+  {
+   "key": "matrix.countries.FR.req",
+   "severity": "improve",
+   "issue": "Place the comma after 'art. 16' consistently and use 'in een privécloud' rather than 'op een private cloud'.",
+   "suggested": "Loi 2016-1321, art. 16 moedigt open source en open formaten aan. Décret 2019-1088 vereist conformiteitsadviezen van DINUM voor digitale projecten van de staat binnen het toepassingsgebied; 2026-193 voegt daar bepaalde samenwerkingssuites en SaaS in een privécloud aan toe. Drempels worden bij uitvoeringsbesluit vastgesteld."
+  },
+  {
+   "key": "matrix.countries.SK.req",
+   "severity": "improve",
+   "issue": "Avoid the awkward slash with spaces in 'aanbestedings- / uitvoeringswijze'.",
+   "suggested": "Wet 95/2019, § 15: voor grote IT-projecten binnen het toepassingsgebied moet de gekozen oplossing worden gerechtvaardigd ten opzichte van alternatieven, de aanbestedings- of uitvoeringswijze en de prijs-kwaliteitverhouding, met publicatie."
+  }
+ ]
+}

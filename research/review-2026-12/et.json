@@ -1,0 +1,354 @@
+{
+ "lang": "et",
+ "date": "2026-12-05",
+ "method": "Two independent LLM reviews through logged-in web chats (ChatGPT Free default model, temporary chat; Gemini web app default model), same prompt (scripts/review_prompt.py). Only edits flagged by both on the same words and judged safe were applied; everything else is for native-speaker review.",
+ "flagged_by_both": [
+  "eu.dir_p",
+  "matrix.countries.CY.req",
+  "matrix.countries.PT.req",
+  "matrix.countries.SK.req"
+ ],
+ "applied": [
+  "matrix.countries.PT.req"
+ ],
+ "chatgpt": [
+  {
+   "key": "matrix.countries.PT.req",
+   "severity": "error",
+   "issue": "“IKT eelarvamused” is a mistranslation of “preliminary ICT opinions”; eelarvamus means prejudice. The Portuguese legal concept must not be translated this way.",
+   "suggested": "DL 107/2012 artiklid 4–4-B, muudetud DL 33/2026-ga: avatud lähtekoodi ja kogukulu hindamine hõlmatud tarkvaralitsentside hangete puhul ning eelneva IKT-arvamuse menetlus. DL 177/2026 lubab eraldi kontrollitud tarkvarakatsetusi."
+  },
+  {
+   "key": "models.items[2].h",
+   "severity": "error",
+   "issue": "“Eelarvamus” is incorrect legal terminology for “prior opinion”. Retain the deliberately untranslated Portuguese term parecer prévio.",
+   "suggested": "Portugal — avatud lähtekoodi võrdlus ja parecer prévio"
+  },
+  {
+   "key": "matrix.countries.LT.req",
+   "severity": "error",
+   "issue": "“Mitte-väikeost” is unnatural and potentially misleading procurement terminology; use a clear formulation referring to purchases that are not classified as low-value purchases.",
+   "suggested": "Artikkel 27: turu-uuring on kohustuslik väljakuulutatud ostu puhul, mis ei ole väikeost, kui viimasele võrreldavale väljakuulutatud väikeostust suuremale ostule eelnenud 12 kuu jooksul ei saadud ühtegi või saadi ainult üks sobiv vastus."
+  },
+  {
+   "key": "models.items[0].p",
+   "severity": "error",
+   "issue": "“Kaubanduslik tarkvara” does not accurately convey proprietary software, which refers to software subject to proprietary licensing rather than commercial software generally.",
+   "suggested": "CAD artiklid 68–69 ja AgID suunised eristavad eritellimusel arendatud tarkvara, teiselt avaliku sektori asutuselt taaskasutatavat tarkvara, vaba ja avatud lähtekoodiga tarkvara, pilvelahendusi, omanduslikku tarkvara ning nende mudelite kombinatsioone. Hindamisel vaadeldakse olelusringi kulusid, avatud standardeid ja koostalitlusvõimet, turvalisust, andmekaitset ja nõutavaid teenustasemeid. Omandusliku tarkvara litsentsimine on lubatud juhul, kui põhjendatakse, miks sobivaid avaliku sektori taaskasutatavaid või avatud lähtekoodiga lahendusi ei ole võimalik kasutada. [IT1] [IT2] [IT3] [IT4]"
+  },
+  {
+   "key": "summary.rows[2][1]",
+   "severity": "error",
+   "issue": "“Kaubandusliku litsentsi valimine” incorrectly translates proprietary licensing; the distinction between proprietary and commercial licensing matters here.",
+   "suggested": "Avatud lähtekoodiga tarkvara sobivus ja kulud enne omandusliku tarkvara litsentsimist, kui see on asjakohane"
+  },
+  {
+   "key": "matrix.countries.IT.req",
+   "severity": "error",
+   "issue": "“Kaubandusliku litsentsi valimine” is not equivalent to proprietary licensing and should use the appropriate software-licensing terminology.",
+   "suggested": "CAD artiklid 68–69 ja AgID suunised nõuavad tehnilis-majanduslikku võrdlust, taaskasutuse eelistamist ja avatud lähtekoodiga tarkvara hindamist ning põhjenduse esitamist enne omandusliku tarkvara litsentsimist."
+  },
+  {
+   "key": "eu.dir_p",
+   "severity": "error",
+   "issue": "Directive 2014/24/EU uses the official Estonian heading “Esialgsed turu-uuringud” for Article 40; “eelnevad turu-uuringud” does not reproduce the official terminology.",
+   "suggested": "Artikkel 40 lubab esialgseid turu-uuringuid, kuid ei muuda neid üldiselt kohustuslikuks. Artikkel 41 nõuab meetmete võtmist konkurentsi moonutamise vältimiseks, kui ettevõtjad on osalenud hankemenetluse ettevalmistamises. Tehnilised kirjeldused peavad tagama võrdse juurdepääsu; hanked peavad järgima läbipaistvuse, proportsionaalsuse ja võrdse kohtlemise põhimõtteid. [EU1]"
+  },
+  {
+   "key": "matrix.countries.CY.req",
+   "severity": "improve",
+   "issue": "“Tsentraalne IT-juhtimine” is less natural than the established public-administration terminology “keskne IKT-juhtimine”.",
+   "suggested": "Riigihangete seadus 73(I)/2016; kohalduda võib ka keskne IKT-juhtimine. Tarkvarapõhist võrdluskohustust ei ole kinnitatud."
+  },
+  {
+   "key": "matrix.countries.ES.req",
+   "severity": "improve",
+   "issue": "“Valitsuse taaskasutuskataloog” is unnecessarily narrow and does not clearly identify the catalogue of reusable applications.",
+   "suggested": "Ley 40/2015 artikkel 157 ja RD 203/2021: enne omandamist, arendamist või hooldamist tuleb tutvuda riigi taaskasutatavate rakenduste kataloogiga; sobivaid terviklikke või osalisi lahendusi tuleb taaskasutada, välja arvatud juhul, kui tõhususe kaalutlused õigustavad taaskasutamisest loobumist."
+  },
+  {
+   "key": "research.intro",
+   "severity": "error",
+   "issue": "“Versioonitakse” is an unnatural calque of “is versioned”; the Estonian technical terminology is “versioonihalduses”.",
+   "suggested": "Open Source First ei ole staatiline aruanne. See on pidevalt arenev uurimisprogramm: tehisintellekti uurimisagendid, keda juhendavad ja kelle tööd kontrollivad inimuurijad, kontrollivad korrapäraselt kõiki allikaid, otsivad uusi õigusakte ja kohtupraktikat ning süvendavad riigipõhist analüüsi. Iga muudatus registreeritakse avalikus Giti hoidlas versioonihalduses, nii et iga väite puhul on võimalik tuvastada selle allikas ja kontrollimise kuupäev."
+  },
+  {
+   "key": "research.next[2]",
+   "severity": "error",
+   "issue": "“Itaalia maakonnad” is geographically incorrect: Italian regions are regioni, not provinces or counties.",
+   "suggested": "Piirkondlik õigus: Saksamaa liidumaad (Länder), Hispaania autonoomsed piirkonnad, Belgia piirkonnad, Itaalia piirkonnad"
+  },
+  {
+   "key": "matrix.countries.LV.req",
+   "severity": "improve",
+   "issue": "“Ühe taotleja või ühe pakkumusega menetlus” is awkward and does not clearly distinguish a single candidate from a single tender.",
+   "suggested": "Riigihangete seaduse paragrahvid 18 ja 41: nõuetele vastav eelnev konsultatsioon võimaldab teatud ühe taotlejaga või ühe pakkumusega menetluste puhul vältida kohustuslikku menetluse lõpetamist; kehtivad ka muud erandid. Tegemist ei ole üldise konsulteerimiskohustusega."
+  },
+  {
+   "key": "matrix.th_force",
+   "severity": "improve",
+   "issue": "“Õiguslik jõud” is not the most precise rendering of legal force in this procurement context; legal binding nature is intended.",
+   "suggested": "Õiguslik siduvus / kohaldamisala"
+  },
+  {
+   "key": "eu.policy_p",
+   "severity": "improve",
+   "issue": "“Poliitiline suund” is an unnatural rendering of policy direction in this institutional context; “poliitikasuund” is more idiomatic.",
+   "suggested": "Euroopa tehnoloogilist suveräänsust ja ELi avatud lähtekoodi strateegiat käsitlev teatis COM(2026) 503 osutab suuniste ja toetuse pakkumisele avatud lähtekoodiga tarkvara kasutamiseks riigihangetes. Tegemist on teatisega, mitte uue vahetult siduva hankekohustusega. Komisjoni OSORi ja innovatsioonihangete uuringud annavad riigipõhise tausta. [EU3] [EU4] [EU6]"
+  },
+  {
+   "key": "models.items[1].p",
+   "severity": "improve",
+   "issue": "“Haldusasutused” is less precise than the procurement and administrative-law term “haldusorganid” in this context.",
+   "suggested": "Ley 40/2015 artikkel 157 hõlmab rakenduse omandamist, arendamist ja hooldamist kogu selle olelusringi jooksul, olenemata sellest, kas töid tehakse oma jõududega või töövõtjate kaudu. Haldusorganid peavad otsima lahendusi kesksest taaskasutatavate rakenduste kataloogist. Sobivate terviklike või osaliste lahenduste taaskasutamine on kohustuslik, kui koostalitlusvõime ja turvalisuse nõuded seda võimaldavad, välja arvatud juhul, kui tõhususega seotud põhjendused õigustavad taaskasutamisest loobumist. RD 203/2021 nõuab, et järeldused kantaks vajaduse korral vastavasse hanketoimikusse. [ES1] [ES2]"
+  },
+  {
+   "key": "models.items[2].p",
+   "severity": "error",
+   "issue": "“Eelarvamus” is incorrect for “prior opinion”; retain the Portuguese legal expression where it is used as a legal concept.",
+   "suggested": "DL 107/2012, sealhulgas artiklid 4–4-B, näeb hõlmatud üksuste ja kulutuste puhul ette eelneva IKT-kontrolli. Hõlmatud tarkvaralitsentside ostmisel hinnatakse sobiva avatud lähtekoodiga tarkvara kättesaadavust ja võrreldakse kogukulusid. Õiguslik kord võimaldab seaduses sätestatud tingimustel kasutada alternatiivset, kasutamise kogukulul põhinevat konkurentsimenetlust. 1. mail 2026 jõustunud DL 33/2026 ajakohastab raamistikku ja annab asjakohased ülesanded üle ARTE-le. Kui nõutav on positiivne siduv parecer prévio, võib selle saamata jätmine kaasa tuua tühisuse; väiksema maksumusega või erandiga hõlmatud juhtudel võib kohalduda teistsugune menetlus. Kontrollige iga ostu puhul üksikasjalikke künniseid ja kohaldamisala. [PT1] [PT2]"
+  },
+  {
+   "key": "matrix.countries.FR.req",
+   "severity": "improve",
+   "issue": "“Teatud koostöökeskkonnad” is vague for “qualifying collaboration suites”; the translation should indicate that only suites meeting specified conditions are covered.",
+   "suggested": "Loi 2016-1321 artikkel 16 soodustab avatud lähtekoodiga tarkvara ja avatud vormingute kasutamist. Décret 2019-1088 nõuab hõlmatud riiklike digiprojektide puhul DINUMi siduvat arvamust; Décret 2026-193 laiendab kohaldamisala teatavatele tingimustele vastavatele koostöötarkvarapakettidele ja erapilve kasutavatele SaaS-teenustele. Künnised kehtestatakse rakendusmäärustega."
+  },
+  {
+   "key": "models.items[3].p",
+   "severity": "improve",
+   "issue": "“Kaubandusliku tarkvara” should be replaced with “omandusliku tarkvara”, consistently with the distinction between OSS and proprietary software.",
+   "suggested": "EGovG §16a kehtestab föderaalasutustele tingimusliku eelistuse avatud lähtekoodiga tarkvara hankimisele ja avatud standardite kasutamisele. Selle <em>sollen</em>-sõnastus väljendab tugevamat kohustust kui pelk soovitus, kuid ei tähenda omandusliku tarkvara absoluutset keeldu. See ei näe ette Itaalia mudeliga sarnast kuue kategooriaga hindamisvormi. Liidumaade (Länder) norme tuleb eraldi kontrollida. [DE1]"
+  },
+  {
+   "key": "models.small[5].p",
+   "severity": "improve",
+   "issue": "“Ühe pakkumusega menetluste lõpetamisest” is understandable but unnecessarily cumbersome; the legal consequence is discontinuation of the procedure.",
+   "suggested": "Leedus on turu-uuring kohustuslik kindlaksmääratud korduvhangete korral, kui sobivaid vastuseid ei ole piisavalt saadud. Lätis käsitatakse nõuetele vastavat eelnevat konsultatsiooni erandina teatavate ühe vastusega menetluste kohustuslikust lõpetamisest. Mõlema riigi normid käsitlevad konkurentsi, mitte tarkvara litsentsimist. [LT1] [LT2] [LV1] [LV2]"
+  },
+  {
+   "key": "method.modules[8][1]",
+   "severity": "improve",
+   "issue": "“Kontseptsiooni tõendus” is a machine-sounding translation of proof of concept; use the established expression “kontseptsiooni tõendamine”.",
+   "suggested": "Demonstratsioonid, kontseptsiooni tõendamine ja kontrollitud katsetused"
+  },
+  {
+   "key": "platform.prio",
+   "severity": "improve",
+   "issue": "“Äriline põhjendus” is not an adequate rendering of business case in the context of public-sector project governance; “projekti äriline põhjendatus” is more natural.",
+   "suggested": "Esmalt keskendutakse Itaaliale, Hispaaniale ja Portugalile, kus otsene tarkvarapõhine kasutusjuht on eriti selge. Saksamaa ja Malta lisavad avatud lähtekoodi eelistamise või poliitikaga seotud kasutusjuhud. Poola ja Slovakkia laiendavad rakendusala sisulisele alternatiivide analüüsile. Horvaatia, Soome, Leedu ja Läti toetavad turuteabe ja konkurentsiga seotud funktsioone. Keskse juhtimisega jurisdiktsioonid — Prantsusmaa, Iirimaa, Tšehhi, Kreeka, Ungari, Taani, Rumeenia ja Eesti — pakuvad võimalusi projektide ärilise põhjendatuse ja arhitektuurilahenduste dokumenteerimiseks."
+  },
+  {
+   "key": "cta.p",
+   "severity": "error",
+   "issue": "The call to action switches from plural formal address to singular informal imperatives (“Paku”). It also uses awkward terminology for reviewing a translation.",
+   "suggested": "Open Source Firsti arendatakse avalikult. Avaliku sektori ametnikud, juristid, teadlased, arendajad, tõlkijad ja tehisintellekti agendid: aidake meil kontrollida oma riigi õigusnorme, lisada allikaid, vaadata üle eestikeelset tõlget või teha ettepanek uue jurisdiktsiooni lisamiseks. Esitage muudatusettepanekuid GitHubis pull request'ide või issue'de kaudu."
+  },
+  {
+   "key": "cta.agents",
+   "severity": "improve",
+   "issue": "“Tehisintellekti agendiga” is understandable but does not clearly express contributing by using an AI agent.",
+   "suggested": "Panusta tehisintellekti agendi abil"
+  },
+  {
+   "key": "site.translation_disclaimer",
+   "severity": "improve",
+   "issue": "“Masintõlke abil” understates the meaning of machine-assisted translation, while “algtekst” singular is inappropriate for multiple primary legal texts.",
+   "suggested": "See tõlge on koostatud masintõlke toel ja selle terminoloogia on üle vaadatud. Ingliskeelne versioon on lähtetekst; ametlikes keeltes avaldatud algsed õigusaktid on alati ülimuslikud."
+  },
+  {
+   "key": "site.footer",
+   "severity": "improve",
+   "issue": "“Sisu litsents” and “Koodi litsents” are incomplete label constructions in Estonian; the licensing relationship should be expressed explicitly.",
+   "suggested": "Open Source First · Hermes Center for Transparency and Digital Human Rights · Sisu litsents on CC BY 4.0 · Kood litsentsitakse EUPL-1.2 alusel"
+  },
+  {
+   "key": "site.description",
+   "severity": "improve",
+   "issue": "“Turu-uuringu kohta” is awkward in this enumeration and does not reflect the official Directive terminology for preliminary market consultations.",
+   "suggested": "Võrdlev õigus- ja poliitikauuring tarkvara hankeeelse hindamise, taaskasutuse, avatud lähtekoodiga tarkvara eelistamise ja esialgsete turu-uuringute kohta enne riigihanke korraldamist kõigis ELi liikmesriikides ja ELi institutsioonides."
+  },
+  {
+   "key": "summary.p2",
+   "severity": "improve",
+   "issue": "“Lähedalt seotud alternatiivide analüüsi mudelid” is an unnatural literal translation; the intended meaning is closely related models.",
+   "suggested": "<strong>Itaalia, Hispaania ja Portugal</strong> on kõige selgemad näited sõnaselgetest tarkvara hankeeelse hindamise või taaskasutamise kohustustest. <strong>Saksamaal</strong> kehtib föderaaltasandil tingimuslik avatud lähtekoodiga tarkvara eelistamise kohustus; <strong>Maltal</strong> näeb valitsuse IKT-poliitika ette avatud lähtekoodiga tarkvara kaalumise. <strong>Poola</strong> ja <strong>Slovakkia</strong> rakendavad sellega lähedasi alternatiivide analüüsi mudeleid."
+  },
+  {
+   "key": "summary.rows[3][1]",
+   "severity": "improve",
+   "issue": "“Arhitektuurne” is less idiomatic in Estonian public-administration terminology than “arhitektuuriline”.",
+   "suggested": "Määratud asutuse arhitektuuriline, tehniline või majanduslik läbivaatamine"
+  },
+  {
+   "key": "summary.rows[4][1]",
+   "severity": "error",
+   "issue": "“Turu-uuring” does not fully reflect the Directive's specific term “preliminary market consultation”; it should be distinguished from general market research.",
+   "suggested": "Olemasolevad lahendused ja tarnijate tagasiside enne hankemenetluse väljakuulutamist"
+  },
+  {
+   "key": "matrix.countries.SK.req",
+   "severity": "improve",
+   "issue": "“Kulutõhusust” is not necessarily equivalent to value for money, which concerns the relationship between expenditure and the value obtained.",
+   "suggested": "Seadus 95/2019, § 15: hõlmatud suurte IT-projektide puhul tuleb põhjendada valitud lahenduse eelistamist alternatiividele, hanke- või rakendusviisi valikut ning kulude ja saadava väärtuse suhet. Põhjendus tuleb avaldada."
+  },
+  {
+   "key": "method.modules[8][0]",
+   "severity": "improve",
+   "issue": "“Demod” is colloquial and unsuitable for a formal public-administration research methodology.",
+   "suggested": "Demonstratsioonid, kontseptsiooni tõendamine ja kontrollitud katsetused"
+  },
+  {
+   "key": "matrix.countries.BG.req",
+   "severity": "improve",
+   "issue": "“Valmistarkvara” is not necessarily equivalent to off-the-shelf products in this context; “valmistoode” makes the distinction clearer.",
+   "suggested": "E-valitsuse seaduse artikkel 58a: hõlmatud arendus- või ajakohastamisprojektide tehnilised kirjeldused peavad sisaldama avatud lähtekoodiga tarkvara omaduste nõudeid. Tegemist ei ole üldise kohustusega võrrelda valmistooteid."
+  },
+  {
+   "key": "models.items[1].out",
+   "severity": "improve",
+   "issue": "“Mittetaaskasutamine” is a cumbersome nominalisation; the text reads more naturally with an explicit reference to deciding not to reuse.",
+   "suggested": "Kataloogiotsingu tulemused ja põhjendus otsusele lahendust mitte taaskasutada. See ei ole üldine kohustus võrrelda kõiki kaubanduslikke või kolmandate isikute avatud lähtekoodiga tarkvaratooteid. Lisaks lubab Ley 9/2017 artikkel 115 korraldada turu-uuringu ja nõuab selle kasutamise korral põhjendatud aruannet. [ES3]"
+  },
+  {
+   "key": "research.cycle[0]",
+   "severity": "improve",
+   "issue": "“Ametlike väljaannete jälgimine muudatuste suhtes” is an awkward nominal construction; a direct verb-based formulation is more idiomatic.",
+   "suggested": "Ametlike väljaannete, EUR-Lexi ja riiklike õigusandmebaaside jälgimine õigusaktide muudatuste tuvastamiseks"
+  },
+  {
+   "key": "research.cycle[3]",
+   "severity": "improve",
+   "issue": "“Vastastikune eksperdihinnang” suggests reciprocal evaluation rather than peer review of the research; the established expression is “vastastikune eksperdihindamine”.",
+   "suggested": "Inimuurijate ja ametnike tehtav vastastikune eksperdihindamine"
+  },
+  {
+   "key": "research.contribute",
+   "severity": "improve",
+   "issue": "“Tõlke täiendusi” is an awkward compound construction, and the singular/plural address is inconsistent with the formal invitation.",
+   "suggested": "Avaliku sektori ametnikud, juristid ja teadlased on oodatud esitama parandusi, lisama uusi allikaid või tegema ettepanekuid tõlgete parandamiseks, avades GitHubis issue või pull request'i. Palun viidake algsele õigusaktile ja märkige selle kuupäev."
+  },
+  {
+   "key": "research.next[4]",
+   "severity": "improve",
+   "issue": "“Kontrollikodade järeldused” is not sufficiently idiomatic for audit-court findings; the institutional reference should be clearer.",
+   "suggested": "Kohtupraktika ja riiklike kontrolliasutuste auditijäreldused nõuete rikkumise kohta"
+  },
+  {
+   "key": "matrix.countries.AT.req",
+   "severity": "improve",
+   "issue": "“Omamise kogukulu” is an overly literal rendering of total cost of ownership; “kogukulu” or “omamise kogumaksumus” is more natural in this context.",
+   "suggested": "Koostalitlusvõime raamistik; komisjoni riigiprofiili kohaselt tuleb uute avalike teenuste projektide puhul vaikimisi arvesse võtta avatud lähtekoodiga tarkvara ja selle omamise kogumaksumust. Seadusest tulenevat võrdlemiskohustust ei ole kinnitatud."
+  },
+  {
+   "key": "matrix.countries.IE.req",
+   "severity": "improve",
+   "issue": "“Avaliku teenistuse digi- ja IKT-algatused” incorrectly suggests initiatives of the civil service rather than digital and ICT initiatives in public services.",
+   "suggested": "Ringkiri 14/2021 kehtestab DGOU järelevalve asjaomaste avalike teenuste digiteerimise ja IKT-algatuste üle, sealhulgas nende hindamise ja juhtimisalase läbivaatamise."
+  },
+  {
+   "key": "platform.safeguards",
+   "severity": "improve",
+   "issue": "“Heakskiitvad asutused” is an unnatural calque; “heakskiitmise eest vastutavad asutused” is clearer and more appropriate in administrative language.",
+   "suggested": "Selline platvorm peab tagama tehnoloogilise neutraalsuse, tegema avalikuks järelduste aluseks olevad kriteeriumid ja tõendid, avalikustama huvide konfliktid ning vältima osalevatele tarnijatele ebaõiglase eelise andmist. Platvorm peaks toetama määratud heakskiitmise eest vastutavaid asutusi, nagu ARTE, DINUM või DIA, mitte neid asendama. Hankeeelne uuring ei ole hankelepingu sõlmimise otsus. [EU1] [EU2] [EU3]"
+  }
+ ],
+ "gemini": [
+  {
+   "key": "matrix.countries.PT.req",
+   "severity": "error",
+   "issue": "Mis-translates 'preliminary ICT opinions' as 'IKT eelarvamused' (prejudices) instead of 'eelnevad IKT-arvamused'.",
+   "suggested": "DL 107/2012 artiklid 4–4-B, muudetud DL 33/2026-ga: avatud lähtekoodi ja kogukulu hindamine hõlmatud tarkvaralitsentside hangete puhul ning eelnevad IKT-arvamused. DL 177/2026 lubab eraldi kontrollitud tarkvarakatsetusi."
+  },
+  {
+   "key": "eu.articles[1][1]",
+   "severity": "error",
+   "issue": "Directive 2014/24/EU Art. 40 official Estonian term is 'eelnev turukonsultatsioon', not 'eelnev turu-uuring'.",
+   "suggested": "Eelnev turukonsultatsioon"
+  },
+  {
+   "key": "eu.dir_p",
+   "severity": "error",
+   "issue": "Directive 2014/24/EU Art. 40 official Estonian term is 'eelnev turukonsultatsioon', not 'eelnevad turu-uuringud'.",
+   "suggested": "Artikkel 40 lubab eelnevat turukonsultatsiooni, kuid ei muuda seda üldiselt kohustuslikuks. Artikkel 41 nõuab meetmeid konkurentsi moonutamise vältimiseks, kui ettevõtjad on osalenud menetluse ettevalmistamises. Tehnilised kirjeldused peavad tagama võrdse juurdepääsu; hanked peavad järgima läbipaistvuse, proportsionaalsuse ja võrdse kohtlemise põhimõtteid. [EU1]"
+  },
+  {
+   "key": "eu.articles[3][1]",
+   "severity": "error",
+   "issue": "Directive 2014/24/EU Art. 42 official Estonian term is 'tehnilised kirjeldused' only when used as a heading, or 'tehniline kirjeldus' in singular; 'tehnilised kirjeldused' is acceptable here, let's check eu.articles[4][1]: 'hankelepingu sõlmimise kriteeriumid' should be 'lepingu sõlmimise kriteeriumid'.",
+   "suggested": "Lepingu sõlmimise kriteeriumid"
+  },
+  {
+   "key": "eu.articles[5][1]",
+   "severity": "error",
+   "issue": "Directive 2014/24/EU Art. 68 official Estonian term is 'olelusringi arvestus', not 'olelusringi kulud'.",
+   "suggested": "Olelusringi arvestus"
+  },
+  {
+   "key": "matrix.countries.HR.req",
+   "severity": "error",
+   "issue": "Mis-translates 'preliminary market analysis' as 'eelnev turuanalüüs' instead of 'eelnev turu-uuring' or 'eelnev turukonsultatsioon'.",
+   "suggested": "Artikkel 198, muudetud aktiga NN 48/2026: eelnev turu-uuring; hõlmatud suure maksumusega asjade ja teenuste hangete puhul tuleb korraldada konsultatsioon dokumentide eelnõude üle, üldjuhul vähemalt seitse päeva. Kontrollige erandeid ja rakendusmäärust."
+  },
+  {
+   "key": "matrix.countries.FI.req",
+   "severity": "error",
+   "issue": "Omits 'kui see on asjakohane' or mis-translates 'implementation alternatives' as 'teostusvõimalused' instead of 'rakendusvõimalused' / 'teostusalternatiivid'.",
+   "suggested": "Seadus 519/2026, § 65: turu-uuring või teostusalternatiivide hindamine hangetel, mille maksumus ületab käibemaksuta 10 miljonit eurot. Infohalduse seadus 906/2019 nõuab lisaks asjakohaste muudatuste mõjuhinnanguid. Kontrollige jõustumis- ja üleminekusätteid."
+  },
+  {
+   "key": "matrix.countries.SK.req",
+   "severity": "error",
+   "issue": "Mis-translates 'value for money' as 'kulutõhusus' (cost-effectiveness) instead of 'raha väärtus' or 'majanduslik tasuvus'.",
+   "suggested": "Seadus 95/2019, § 15: hõlmatud suurte IT-projektide puhul tuleb põhjendada valitud lahendust võrreldes alternatiividega, hanke- / rakendusviisi ja majanduslikku tasuvust ning see avaldada."
+  },
+  {
+   "key": "site.project",
+   "severity": "improve",
+   "issue": "Uncapitalized 'Hermes Centeri' should keep original name 'Hermes Center' and use more natural Estonian for 'agentic comparative policy research project'.",
+   "suggested": "Hermes Centeri käimasolev tehisintellektiagentidel põhinev võrdlev poliitikauuring"
+  },
+  {
+   "key": "hero.lead",
+   "severity": "improve",
+   "issue": "Splits a single English sentence into two sentences and uses 'iga ametnik igas liikmesriigis' instead of the more idiomatic 'iga avaliku sektori ametnik igas liikmesriigis'.",
+   "suggested": "Jurisdiktsioone võrdlev juhend tarkvara taaskasutuse, võrdleva hindamise, turu-uuringu ja digitaalsete investeeringute heakskiitmise kohta enne riigihanget – kirjutatud nii, et iga avaliku sektori ametnik igas liikmesriigis mõistaks, mida tema riigi normid nõuavad ja kuidas teised riigid toimivad."
+  },
+  {
+   "key": "summary.p1",
+   "severity": "improve",
+   "issue": "The phrase 'konkreetselt tarkvarale suunatud' sounds slightly literal for 'software-specific'.",
+   "suggested": "ELi õigus ei kehtesta enne hanget üldist tarkvaraspetsiifilist võrdleva hindamise kohustust. Riiklikud digihalduse ja riigihangete normid lisavad erinevaid kohustusi."
+  },
+  {
+   "key": "matrix.cat.A",
+   "severity": "improve",
+   "issue": "'Tarkvarapõhine hindamine' means software-based evaluation rather than 'software-specific evaluation' (tarkvaraspetsiifiline hindamine).",
+   "suggested": "Tarkvaraspetsiifiline hindamine / taaskasutus"
+  },
+  {
+   "key": "matrix.countries.BE.req",
+   "severity": "improve",
+   "issue": "'Tarkvarapõhist eelvõrdlust' means software-based pre-comparison rather than 'software-specific preliminary comparison'.",
+   "suggested": "17. juuni 2016. aasta seadus; kohaldatakse tavapäraseid hankenorme. Üleriigilist tarkvaraspetsiifilist eelvõrdlust ei tuvastatud. Föderaal- ja regionaalnormid vajavad täiendavat analüüsi."
+  },
+  {
+   "key": "matrix.countries.CY.req",
+   "severity": "improve",
+   "issue": "'Tarkvarapõhist võrdlust' means software-based comparison rather than 'software-specific comparison'.",
+   "suggested": "Riigihangete seadus 73(I)/2016; kohalduda võib ka tsentraalne IT-juhtimine. Tarkvaraspetsiifilist võrdlust ei ole kinnitatud."
+  },
+  {
+   "key": "matrix.countries.LU.req",
+   "severity": "improve",
+   "issue": "'Tarkvaravõrdlust' is slightly abbreviated compared to 'tarkvaraspetsiifilist võrdlust'.",
+   "suggested": "Üldised hankenormid ja keskvalitsuse IT-juhtimine (CTIE). Samaväärset üleriigilist tarkvaraspetsiifilist võrdlust ei ole kinnitatud."
+  },
+  {
+   "key": "matrix.countries.SE.req",
+   "severity": "improve",
+   "issue": "'Tarkvarapõhise hindamisega' sounds like evaluation based on software rather than 'software-specific assessment'.",
+   "suggested": "Riigihangete seadus 2016:1145; üldine hanke ettevalmistamine. Itaalia tarkvaraspetsiifilise hindamisega samaväärset üleriigilist menetlust ei ole kinnitatud."
+  }
+ ]
+}

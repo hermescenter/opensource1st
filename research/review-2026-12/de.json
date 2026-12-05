@@ -1,0 +1,311 @@
+{
+ "lang": "de",
+ "date": "2026-12-05",
+ "method": "Two independent LLM reviews through logged-in web chats (ChatGPT Free default model, temporary chat; Gemini web app default model), same prompt (scripts/review_prompt.py). Only edits flagged by both on the same words and judged safe were applied; everything else is for native-speaker review.",
+ "flagged_by_both": [
+  "eu.iea_p",
+  "hero.lead",
+  "matrix.countries.AT.req",
+  "matrix.countries.HR.req",
+  "matrix.countries.MT.req"
+ ],
+ "applied": [],
+ "chatgpt": [
+  {
+   "key": "cta.p",
+   "severity": "improve",
+   "issue": "The expression 'entsteht offen' is an unnatural calque of 'built in the open'; 'offen entwickelt' is more idiomatic in German technology and public-sector contexts.",
+   "suggested": "Open Source First wird offen entwickelt. Beschäftigte der öffentlichen Verwaltung, Juristinnen und Juristen, Forschende, Entwickelnde, Übersetzende und KI-Agenten: Helfen Sie uns, die Regeln Ihres Landes zu prüfen, Quellen zu ergänzen, Ihre Sprachfassung zu überprüfen oder eine neue Rechtsordnung vorzuschlagen. Schlagen Sie Änderungen per Pull Request oder Issue auf GitHub vor."
+  },
+  {
+   "key": "site.tagline",
+   "severity": "improve",
+   "issue": "'Software-Vorabbewertung' is an unnatural compound and does not clearly convey evaluation before procurement.",
+   "suggested": "Vorbereitende Bewertung von Software in der europäischen öffentlichen Auftragsvergabe"
+  },
+  {
+   "key": "site.doc_title",
+   "severity": "improve",
+   "issue": "'Software-Vorabbewertung' is an awkward compound; the temporal relationship to procurement should be expressed explicitly.",
+   "suggested": "Open Source First — Vorbereitende Bewertung von Software in der öffentlichen Auftragsvergabe der EU"
+  },
+  {
+   "key": "site.project",
+   "severity": "improve",
+   "issue": "'Vergleichendes Politikforschungsprojekt' sounds like a literal translation of 'comparative policy research project'; 'politikbezogene Forschung' is more idiomatic.",
+   "suggested": "Ein fortlaufendes, agentengestütztes rechtsvergleichendes Forschungsprojekt zur Politikgestaltung des Hermes Center"
+  },
+  {
+   "key": "hero.title",
+   "severity": "improve",
+   "issue": "'Vorbereitende Bewertung bei der Softwarebeschaffung' is ambiguous and less natural than explicitly referring to the assessment of software before procurement.",
+   "suggested": "Vorbereitende Bewertung von Software vor der öffentlichen Auftragsvergabe in der EU"
+  },
+  {
+   "key": "hero.lead",
+   "severity": "improve",
+   "issue": "'Amtsperson' is not idiomatic German public-administration terminology; 'Beschäftigte der öffentlichen Verwaltung' is more appropriate.",
+   "suggested": "Ein rechtsordnungsübergreifender Leitfaden zu Software-Nachnutzung, vergleichender Bewertung, Markterkundung und Genehmigung digitaler Investitionen vor der öffentlichen Auftragsvergabe — so verfasst, dass Beschäftigte der öffentlichen Verwaltung in jedem Mitgliedstaat nachvollziehen können, was die Vorschriften im eigenen Land verlangen und wie andere Staaten vorgehen."
+  },
+  {
+   "key": "summary.p1",
+   "severity": "improve",
+   "issue": "'Fügen unterschiedliche Pflichten hinzu' is a literal rendering of 'add different duties'; 'begründen' or 'sehen vor' is more idiomatic in legal German.",
+   "suggested": "Das EU-Recht schreibt keine allgemeine softwarespezifische vergleichende Bewertung vor der Auftragsvergabe vor. Nationale Vorschriften zur digitalen Verwaltung und zum Vergaberecht sehen unterschiedliche zusätzliche Pflichten vor."
+  },
+  {
+   "key": "summary.rows[3][1]",
+   "severity": "improve",
+   "issue": "'Benannte Stelle' can suggest a formally designated conformity-assessment body; 'zuständige Stelle' is more neutral for an authority conducting a review.",
+   "suggested": "Architektonische, technische oder wirtschaftliche Prüfung durch eine zuständige Stelle"
+  },
+  {
+   "key": "eu.dir_p",
+   "severity": "error",
+   "issue": "The wording 'müssen gleichen Zugang gewähren' incorrectly suggests that technical specifications themselves grant access; the legal requirement is to ensure equal access and avoid unjustified obstacles to competition.",
+   "suggested": "Artikel 40 erlaubt vorherige Marktkonsultationen, schreibt sie aber nicht allgemein vor. Artikel 41 verlangt Maßnahmen zur Vermeidung von Wettbewerbsverzerrungen, wenn Anbieter an der Vorbereitung des Verfahrens beteiligt waren. Technische Spezifikationen müssen den gleichberechtigten Zugang gewährleisten; die Vergabe muss die Grundsätze der Transparenz, der Verhältnismäßigkeit und der Gleichbehandlung wahren. [EU1]"
+  },
+  {
+   "key": "eu.articles[1][1]",
+   "severity": "improve",
+   "issue": "'Vorherige Marktkonsultation' is understandable, but 'Marktkonsultationen' better reflects the terminology of the German procurement-law framework.",
+   "suggested": "Marktkonsultationen"
+  },
+  {
+   "key": "eu.iea_h",
+   "severity": "error",
+   "issue": "The German legal title is incomplete: Regulation (EU) 2024/903 is officially titled with reference to measures for a high level of interoperability of the public sector across the Union, known as the Interoperable Europe Act.",
+   "suggested": "Verordnung (EU) 2024/903 — Gesetz für ein interoperables Europa"
+  },
+  {
+   "key": "eu.iea_p",
+   "severity": "improve",
+   "issue": "'Restriktive Lizenzierung' is an unnatural rendering of restrictive licensing; 'einschränkende Lizenzbedingungen' is clearer in legal German.",
+   "suggested": "Artikel 3 verlangt eine Bewertung, bevor über neue oder wesentlich geänderte verbindliche Anforderungen entschieden wird, die die grenzüberschreitende Interoperabilität transeuropäischer digitaler öffentlicher Dienste betreffen. Artikel 4 regelt die gemeinsame Nutzung und Weiterverwendung und bevorzugt in seinem Anwendungsbereich Lösungen ohne einschränkende Lizenzbedingungen, sofern sie funktional gleichwertig sind. Es handelt sich nicht um eine umfassende Bewertung der Softwarebeschaffung. [EU2]"
+  },
+  {
+   "key": "matrix.countries.AT.req",
+   "severity": "improve",
+   "issue": "'Standardkriterien' incorrectly turns considerations into formal criteria; the English describes matters normally taken into account, not necessarily prescribed evaluation criteria.",
+   "suggested": "Interoperabilitätsrahmen; laut Länderprofil der Kommission sind OSS und Gesamtbetriebskosten bei neuen Projekten öffentlicher Dienste standardmäßig zu berücksichtigende Aspekte. Keine verifizierte gesetzliche Vergleichspflicht."
+  },
+  {
+   "key": "matrix.countries.HR.req",
+   "severity": "error",
+   "issue": "'Von mindestens sieben Tagen' incorrectly attaches the duration to the consultation documents rather than to the consultation itself.",
+   "suggested": "Art. 198, geändert durch NN 48/2026: vorherige Marktanalyse; bei erfassten Liefer- und Dienstleistungsverfahren mit hohem Auftragswert ist eine Konsultation zu den Entwürfen der Vergabeunterlagen erforderlich, die in der Regel mindestens sieben Tage dauert. Ausnahmen und Durchführungsverordnung prüfen."
+  },
+  {
+   "key": "matrix.countries.ES.req",
+   "severity": "error",
+   "issue": "'Angebot' narrows the meaning of 'response', which can include other suitable supplier responses in the procurement context.",
+   "suggested": "Ley 40/2015 Art. 157 und RD 203/2021: Vor einer Beschaffung, Entwicklung oder Wartung ist das staatliche Verzeichnis nachnutzbarer Anwendungen zu konsultieren; geeignete Lösungen sind ganz oder teilweise nachzunutzen, sofern nicht Effizienzgründe die Nicht-Nachnutzung rechtfertigen."
+  },
+  {
+   "key": "matrix.countries.LT.req",
+   "severity": "error",
+   "issue": "'Angebot' is too narrow for 'suitable response' and could incorrectly exclude other forms of supplier response.",
+   "suggested": "Art. 27: verpflichtende Konsultation bei einer bekanntgemachten Beschaffung, die keine Beschaffung geringen Werts ist, wenn auf die letzte vergleichbare bekanntgemachte Beschaffung, die ebenfalls keine Beschaffung geringen Werts war, innerhalb der vorangegangenen zwölf Monate keine oder nur eine geeignete Rückmeldung einging."
+  },
+  {
+   "key": "matrix.countries.MT.force",
+   "severity": "improve",
+   "issue": "'Government ICT policy' is more accurately rendered as government ICT policy rather than necessarily as a guideline; the distinction matters when describing the source's normative status.",
+   "suggested": "Staatliche IKT-Politik"
+  },
+  {
+   "key": "matrix.countries.MT.req",
+   "severity": "improve",
+   "issue": "'Öffentliche OSS' is ambiguous in German and does not clearly express software reusable by the public sector.",
+   "suggested": "MITA OSS Policy GMICT P 0097 v3.0: aktive Berücksichtigung von OSS, der Lebenszykluskosten und vorhandener, wiederverwendbarer OSS des öffentlichen Sektors; auf Anfrage ist die Nicht-Nachnutzung zu begründen."
+  },
+  {
+   "key": "models.items[0].p",
+   "severity": "improve",
+   "issue": "'Erforderliche Dienstgüte' is an unnatural technical calque; 'erforderliche Servicequalität' or 'Dienstleistungsqualität' is more idiomatic.",
+   "suggested": "Art. 68–69 CAD und die AgID-Leitlinien unterscheiden individuell entwickelte Software, von einer anderen öffentlichen Verwaltung nachnutzbare Software, freie und Open-Source-Software, Cloud-Lösungen, proprietäre Software und Kombinationen dieser Modelle. Die Bewertung umfasst Lebenszykluskosten, offene Standards und Interoperabilität, Sicherheit, Datenschutz und die erforderliche Servicequalität. Proprietäre Lizenzierung ist zulässig, wenn begründet wird, dass geeignete öffentliche Nachnutzungs- oder OSS-Lösungen nicht verwendet werden können. [IT1] [IT2] [IT3] [IT4]"
+  },
+  {
+   "key": "models.items[1].h",
+   "severity": "improve",
+   "issue": "'Konsultation des Nachnutzungskatalogs' suggests a formal consultation rather than searching the catalogue, which is the actual action required.",
+   "suggested": "Spanien — Suche im Nachnutzungskatalog"
+  },
+  {
+   "key": "models.items[1].p",
+   "severity": "improve",
+   "issue": "'Durchsuchen' is less appropriate than 'recherchieren' or 'abfragen' for the mandatory search of an official government directory.",
+   "suggested": "Artikel 157 der Ley 40/2015 erfasst Beschaffung, Entwicklung und Wartung über den gesamten Lebenszyklus einer Anwendung, unabhängig davon, ob diese intern oder durch Auftragnehmer durchgeführt werden. Verwaltungen müssen das zentrale Verzeichnis nachnutzbarer Anwendungen abfragen. Eine geeignete vollständige oder teilweise Nachnutzung ist verpflichtend, soweit Interoperabilität und Sicherheit dies zulassen, es sei denn, Effizienzgründe rechtfertigen die Nicht-Nachnutzung. RD 203/2021 verlangt, dass die Ergebnisse gegebenenfalls in der jeweiligen Vergabeakte festgehalten werden. [ES1] [ES2]"
+  },
+  {
+   "key": "models.items[2].p",
+   "severity": "improve",
+   "issue": "'Gesamtnutzungskosten' is not the most idiomatic equivalent of 'total costs of use'; 'Gesamtkosten der Nutzung' is clearer and more precise.",
+   "suggested": "DL 107/2012, einschließlich Art. 4–4-B, sieht eine vorherige IKT-Prüfung für erfasste Stellen und Ausgaben vor. Bei erfassten Beschaffungen von Softwarelizenzen umfasst die Bewertung die Verfügbarkeit geeigneter OSS und einen Vergleich der Gesamtkosten der Nutzung. Das Regime lässt unter gesetzlichen Voraussetzungen einen alternativen wettbewerblichen Beschaffungsweg auf Grundlage der Gesamtkosten der Nutzung zu. DL 33/2026, in Kraft seit dem 1. Mai 2026, aktualisiert den Rahmen und überträgt die einschlägigen Aufgaben auf die ARTE. Ist eine positive verbindliche vorherige Stellungnahme erforderlich, kann deren Fehlen zur Nichtigkeit führen; für Fälle geringeren Werts oder befreite Fälle können andere Verfahren gelten. Detaillierte Schwellenwerte und Anwendungsbereich für jede Beschaffung prüfen. [PT1] [PT2]"
+  },
+  {
+   "key": "models.items[3].p",
+   "severity": "error",
+   "issue": "The parenthetical 'Abweichungen sind nur in begründeten atypischen Fällen zulässig' adds a substantive legal qualification not present in the English reference string.",
+   "suggested": "§16a EGovG begründet für Bundesbehörden einen eingeschränkten Vorrang für die Beschaffung von Open-Source-Software und die Nutzung offener Standards. Die <em>sollen</em>-Formulierung (Soll-Vorschrift) ist mehr als eine bloße Empfehlung, aber kein absolutes Verbot proprietärer Software. Ein Bewertungsformular mit sechs Kategorien nach italienischem Vorbild wird nicht vorgeschrieben. Die Vorschriften der Länder sind gesondert zu prüfen. [DE1]"
+  },
+  {
+   "key": "models.items[4].p",
+   "severity": "improve",
+   "issue": "'Vorrangige Berücksichtigung' is stronger than the source's 'prior consideration', which does not necessarily establish a substantive priority rule.",
+   "suggested": "Die GMICT P 0097 v3.0 der MITA verlangt die aktive Berücksichtigung kosteneffizienter OSS, der Lebenszyklus- und Umstellungskosten sowie die vorherige Prüfung nachnutzbarer staatlicher OSS. Auf Anfrage ist eine angemessene Begründung der Nicht-Nachnutzung vorzulegen. Die Grundlage hierfür ist die staatliche IKT-Politik, nicht das primäre Vergaberecht. [MT1]"
+  },
+  {
+   "key": "models.small[5].p",
+   "severity": "error",
+   "issue": "'Angebot' again narrows 'suitable responses' and changes the Lithuanian condition.",
+   "suggested": "Litauen verlangt eine Marktkonsultation in festgelegten Fällen wiederholter Beschaffung, wenn zuvor keine oder nur unzureichende geeignete Rückmeldungen eingegangen sind. Lettland behandelt eine qualifizierte vorherige Konsultation als Ausnahme von der Einstellung bestimmter Verfahren mit nur einer Rückmeldung. Beide Regelungen betreffen den Wettbewerb, nicht die Softwarelizenzierung. [LT1] [LT2] [LV1] [LV2]"
+  },
+  {
+   "key": "method.weights_note",
+   "severity": "error",
+   "issue": "'Ausschlusskriterien' is not equivalent to 'compliance gates': mandatory requirements must operate as threshold compliance conditions but are not necessarily exclusion criteria in every case.",
+   "suggested": "Diese Beispielgewichte sind weder rechtliche Anforderungen noch Zuschlagskriterien. Zwingende Anforderungen müssen als verbindliche Erfüllungsbedingungen ausgestaltet sein und dürfen nicht durch Gesamtpunktzahlen ausgeglichen werden."
+  },
+  {
+   "key": "platform.intro",
+   "severity": "improve",
+   "issue": "'Die Chance besteht' is an unnatural calque of 'the opportunity is'; 'Das Potenzial liegt' is more idiomatic in strategic and administrative writing.",
+   "suggested": "Das Potenzial liegt nicht einfach darin, einen Softwarekatalog oder ein E-Vergabeportal zu schaffen, sondern darin, die dokumentierte Entscheidungsfindung vor der Vergabe zu unterstützen."
+  },
+  {
+   "key": "platform.rows[4][1]",
+   "severity": "improve",
+   "issue": "'Vorauswahl' can suggest a formal selection stage in procurement; 'vorläufige Auswahlentscheidung' better conveys the preliminary nature of the decision.",
+   "suggested": "Dokumentiert die Begründung der vorläufigen Auswahlentscheidung"
+  },
+  {
+   "key": "platform.safeguards",
+   "severity": "error",
+   "issue": "'Offenlegen' is repeated, and the wording does not adequately distinguish transparency about evidence from disclosure of conflicts of interest.",
+   "suggested": "Eine solche Plattform muss die technologische Neutralität wahren, die Kriterien und Nachweise, auf denen ihre Schlussfolgerungen beruhen, transparent machen, Interessenkonflikte offenlegen und verhindern, dass teilnehmende Anbieter unfaire Vorteile erhalten. Sie soll benannte Genehmigungsstellen wie ARTE, DINUM oder DIA unterstützen, nicht ersetzen. Die Recherche vor der Vergabe ist keine Zuschlagsentscheidung. [EU1] [EU2] [EU3]"
+  },
+  {
+   "key": "research.intro",
+   "severity": "improve",
+   "issue": "'Lebendiges Forschungsprogramm' is a literal translation of 'living research programme' and sounds unnatural in this institutional context.",
+   "suggested": "Open Source First ist kein statischer Bericht, sondern ein fortlaufendes Forschungsprogramm: KI-Forschungsagenten, die von menschlichen Forschenden beaufsichtigt und überprüft werden, prüfen regelmäßig sämtliche Quellen erneut, recherchieren neue Rechtsvorschriften und Gerichtsentscheidungen und vertiefen die Analyse für jedes Land. Jede Änderung wird im öffentlichen Git-Repository versioniert, sodass jede Aussage auf ihre Quelle und das Datum ihrer Überprüfung zurückgeführt werden kann."
+  },
+  {
+   "key": "research.cycle[0]",
+   "severity": "improve",
+   "issue": "'Amtsblätter ... überwachen' is understandable but sounds like a literal translation; the databases and journals should be described as sources monitored for amendments.",
+   "suggested": "Amtsblätter, EUR-Lex und nationale Rechtsdatenbanken laufend auf Rechtsänderungen überprüfen"
+  },
+  {
+   "key": "research.cycle[1]",
+   "severity": "improve",
+   "issue": "'Am Primärtext überprüfen' is an unnatural construction; 'anhand des Primärtextes überprüfen' is the standard formulation.",
+   "suggested": "Jeden Quellenlink und jedes Zitat anhand des Primärtextes überprüfen"
+  },
+  {
+   "key": "research.cycle[3]",
+   "severity": "improve",
+   "issue": "'Amtspersonen' is not idiomatic German terminology for public-sector personnel.",
+   "suggested": "Peer-Review durch Forschende und Beschäftigte der öffentlichen Verwaltung"
+  },
+  {
+   "key": "research.contribute",
+   "severity": "improve",
+   "issue": "'Amtspersonen' is unnatural in this context; 'Beschäftigte der öffentlichen Verwaltung' is the appropriate neutral administrative expression.",
+   "suggested": "Beschäftigte der öffentlichen Verwaltung, Juristinnen und Juristen sowie Forschende sind eingeladen, Korrekturen, neue Quellen oder Verbesserungen der Übersetzungen über ein Issue oder einen Pull Request auf GitHub vorzuschlagen. Bitte geben Sie dabei den Primärrechtstext und dessen Datum an."
+  },
+  {
+   "key": "refs.verification",
+   "severity": "improve",
+   "issue": "'Die Abdeckung ist unterschiedlich' is a literal rendering of 'coverage varies'; 'Der Umfang der Überprüfung variiert' is more natural and precise.",
+   "suggested": "Hinweis zur Überprüfung: Der Umfang der Überprüfung variiert. Die zentralen Rechtsvorschriften sind durch Rechtsakte oder staatliche Leitlinien belegt; einige länderbezogene politische Rahmenbedingungen und Negativbefunde stützen sich auf sekundäre institutionelle Forschung oder sind noch Gegenstand offener Untersuchungen. Es wird nicht behauptet, dass jede nationale Durchführungsvorschrift oder jedes Regionalgesetz überprüft wurde."
+  }
+ ],
+ "gemini": [
+  {
+   "key": "site.translation_disclaimer",
+   "severity": "error",
+   "issue": "The English reference refers to 'primary legal texts', whereas the German says 'Primärrechtstexte' (which specifically means EU treaties in EU law).",
+   "suggested": "Diese Übersetzung wurde maschinell unterstützt erstellt und terminologisch geprüft. Maßgeblich ist die englische Fassung; die Primärtexte in ihren Amtssprachen haben stets Vorrang."
+  },
+  {
+   "key": "hero.lead",
+   "severity": "improve",
+   "issue": "'Amtsperson' is unnatural in modern German public administration; 'Beschäftigte' or 'Verwaltungsangehörige' fits much better.",
+   "suggested": "Ein rechtsordnungsübergreifender Leitfaden zu Software-Nachnutzung, vergleichender Bewertung, Markterkundung und Genehmigung digitaler Investitionen vor der öffentlichen Auftragsvergabe — so verfasst, dass jede Verwaltungsangehörige und jeder Verwaltungsangehörige in jedem Mitgliedstaat nachvollziehen kann, was die Vorschriften im eigenen Land verlangen und wie andere Staaten vorgehen."
+  },
+  {
+   "key": "eu.articles[2][2]",
+   "severity": "improve",
+   "issue": "'Verpflichtende Schutzmaßnahmen, sofern anwendbar' is slightly stiff; 'Zwingende Schutzmaßnahmen (soweit anwendbar)' is cleaner and matches Directive 2014/24/EU terminology.",
+   "suggested": "Zwingende Schutzmaßnahmen (soweit anwendbar)"
+  },
+  {
+   "key": "eu.articles[5][2]",
+   "severity": "improve",
+   "issue": "'Bedingt' is overly terse compared to 'Conditional' in a legal table; 'Bedingt anwendbar' is clearer.",
+   "suggested": "Bedingt anwendbar"
+  },
+  {
+   "key": "eu.iea_p",
+   "severity": "improve",
+   "issue": "'umfassende Bewertung der Softwarebeschaffung' slightly shifts 'blanket software procurement assessment'; 'pauschale Bewertung der Softwarebeschaffung' is more accurate.",
+   "suggested": "Artikel 3 verlangt eine Bewertung, bevor über neue oder wesentlich geänderte verbindliche Anforderungen entschieden wird, die die grenzüberschreitende Interoperabilität transeuropäischer digitaler öffentlicher Dienste betreffen. Artikel 4 regelt die gemeinsame Nutzung und Weiterverwendung und bevorzugt in seinem Anwendungsbereich Lösungen ohne restriktive Lizenzierung bei gleichwertiger Funktionalität. Es handelt sich nicht um eine pauschale Bewertung der Softwarebeschaffung. [EU2]"
+  },
+  {
+   "key": "matrix.cat.E",
+   "severity": "improve",
+   "issue": "'Keine Entsprechung festgestellt' is grammatically fine but 'Bisher keine Entsprechung festgestellt' better reflects a mapping snapshot.",
+   "suggested": "Bisher keine Entsprechung festgestellt"
+  },
+  {
+   "key": "matrix.countries.AT.req",
+   "severity": "improve",
+   "issue": "'Standardkriterien' translates 'default considerations' slightly loosely; 'Standardvorgaben' or 'Regelprüfpunkte' is more precise.",
+   "suggested": "Interoperabilitätsrahmen; laut Länderprofil der Kommission sind OSS und Gesamtbetriebskosten Regelprüfpunkte für neue Projekte öffentlicher Dienste. Keine verifizierte gesetzliche Vergleichspflicht."
+  },
+  {
+   "key": "matrix.countries.BG.req",
+   "severity": "error",
+   "issue": "In German legal style, 'Gesetz über die elektronische Verwaltung' is acceptable, but 'Elektronisches-Verwaltungs-Gesetz' or keeping 'Electronic Government Act' with 'Art. 58a' is clearer; also 'erfasste Entwicklungen' is slightly vague for 'covered development'.",
+   "suggested": "Electronic Government Act, Art. 58a: Spezifikationen für erfasste Softwareentwicklungen oder -aktualisierungen müssen Open-Source-Eigenschaften verlangen. Keine allgemeine Pflicht zum Vergleich handelsüblicher Produkte."
+  },
+  {
+   "key": "matrix.countries.HR.req",
+   "severity": "improve",
+   "issue": "'erfasste Liefer- und Dienstleistungsverfahren mit hohem Auftragswert' is slightly wordy; 'erfasste Liefer- und Dienstleistungsaufträge oberhalb bestimmter Wertgrenzen' is more natural procurement phrasing.",
+   "suggested": "Art. 198, geändert durch NN 48/2026: vorherige Marktanalyse; erfasste Liefer- und Dienstleistungsaufträge oberhalb bestimmter Wertgrenzen erfordern eine Konsultation zu den Entwürfen der Unterlagen, in der Regel von mindestens sieben Tagen. Ausnahmen und Durchführungsverordnung prüfen."
+  },
+  {
+   "key": "matrix.countries.FI.req",
+   "severity": "improve",
+   "issue": "'Gesetz 519/2026, §65' should follow standard German legal citation order ('§ 65 des Gesetzes 519/2026') and use 'ohne Umsatzsteuer' or 'zzgl. MwSt.'.",
+   "suggested": "§ 65 des Gesetzes 519/2026: Markterkundung oder Bewertung von Umsetzungsalternativen bei Aufträgen über 10 Mio. € ohne Umsatzsteuer. Das Informationsmanagementgesetz 906/2019 verlangt zudem einschlägige Folgenabschätzungen bei Änderungen. Inkrafttreten und Übergangsvorschriften prüfen."
+  },
+  {
+   "key": "matrix.countries.FR.req",
+   "severity": "improve",
+   "issue": "'Kollaborationssuiten' is a literal anglicism; 'Kollaborationspakete' or keeping 'Collaboration Suites' is more natural in German IT administration.",
+   "suggested": "Loi 2016-1321, Art. 16 fördert OSS und offene Formate. Décret 2019-1088 verlangt Konformitätsstellungnahmen der DINUM für erfasste staatliche Digitalprojekte; 2026-193 ergänzt bestimmte Kollaborationspakete und SaaS mit Private Cloud. Schwellenwerte durch Durchführungserlasse festgelegt."
+  },
+  {
+   "key": "matrix.countries.MT.req",
+   "severity": "improve",
+   "issue": "'Nicht-Nachnutzung' with a capital 'N' and hyphen is slightly clunky; 'Nichtnachnutzung' is cleaner in German.",
+   "suggested": "MITA OSS Policy GMICT P 0097 v3.0: aktive Berücksichtigung von OSS, Lebenszykluskosten und Berücksichtigung vorhandener nachnutzbarer öffentlicher OSS, mit Begründung der Nichtnachnutzung auf Anfrage."
+  },
+  {
+   "key": "matrix.countries.NL.req",
+   "severity": "improve",
+   "issue": "'gelisteten offenen Standards' sounds slightly machine-translated; 'aufgeführten offenen Standards' is more natural.",
+   "suggested": "IKT-Politik der Regierung: Bei erfassten IKT-Beschaffungen ab 50 000 € müssen die einschlägigen aufgeführten offenen Standards verwendet oder Abweichungen begründet werden. Zu unterscheiden von einem OSS-Vergleich."
+  },
+  {
+   "key": "matrix.countries.SK.req",
+   "severity": "improve",
+   "issue": "'Beschaffungs- / Umsetzungsweg' contains a spaced slash; 'Beschaffungs- oder Umsetzungsweg' is cleaner German typography.",
+   "suggested": "Gesetz 95/2019 §15: Für erfasste große IT-Projekte sind die gewählte Lösung gegenüber Alternativen, der Beschaffungs- oder Umsetzungsweg und die Wirtschaftlichkeit zu begründen und zu veröffentlichen."
+  }
+ ]
+}
