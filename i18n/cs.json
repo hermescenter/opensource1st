@@ -1,6 +1,6 @@
 {
   "_meta": {"lang": "cs", "name": "Čeština", "dir": "ltr", "translation_note": ""},
-  "cta": {"h": "Zapojte se do výzkumu", "p": "Open Source First vzniká otevřeně. Úředníci, právníci, výzkumníci, vývojáři, překladatelé i AI agenti: pomozte nám ověřit pravidla ve vaší zemi, doplnit zdroje, zkontrolovat překlad do vašeho jazyka nebo navrhnout další jurisdikci. Změny navrhujte přes pull requesty nebo issues na GitHubu.", "github": "Přispět na GitHubu", "agents": "Přispět se svým AI agentem", "telegram": "Připojit se ke kanálu na Telegramu", "changelog": "Seznam změn"},
+  "cta": {"h": "Zapojte se do výzkumu", "p": "Open Source First vzniká otevřeně. Úředníci, právníci, výzkumníci, vývojáři, překladatelé i AI agenti: pomozte nám ověřit pravidla ve vaší zemi, doplnit zdroje, zkontrolovat překlad do vašeho jazyka nebo navrhnout další jurisdikci. Změny navrhujte přes pull requesty nebo issues na GitHubu.", "github": "Přispět na GitHubu", "agents": "Přispět se svým AI agentem", "telegram": "Připojit se ke kanálu na Telegramu", "changelog": "Seznam změn", "needs_h": "Kde potřebujeme pomoc", "needs": ["Právní rešerše pravidel ve vaší zemi", "Judikatura a zjištění auditů", "Jazyková revize a právní překlad", "Skutečná praxe zadávání: zakázky, posouzení, vzory", "Šíření: přednášky, sítě, newslettery, média", "Cokoli dalšího, co pomáhá šířit open source ve veřejných zakázkách"]},
   "site": {
     "title": "Open Source First",
     "tagline": "Hodnocení softwaru před zadáním veřejných zakázek v Evropě",

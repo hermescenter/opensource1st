@@ -56,3 +56,5 @@ Every language edition was reviewed against the English by **two independent LLM
 Applied (12): bg `cta.p` + AT row, et PT row (*eelarvamused* = “prejudices”, corrected to “opinions”), fr `cta.p`, hu NL force, it `site.project`, lv AT row, mt AT row, pl BE row + `site.project`, pt `cta.p`, sk `site.project`.
 
 Highest-value open points for native reviewers (flagged by both, not applied): official titles of Directive 2014/24/EU Arts. 40–41 and Regulation (EU) 2024/903 in cs, el, hr, sl, sv, it; *comparative assessment* / *market consultation* terminology (da, et, sv, fi); Irish and Maltese rendering of “pull request”/“issue” (ga, mt); the German gloss *(sollen)* kept in the bg DE row; meaning shifts proposed for the LT row in fi/pl/cs (low-value vs. below the small-procurement threshold).
+
+- **2026-12-05:** new strings `cta.needs_h` and `cta.needs` (support wanted: legal research, case law, language review, practice, dissemination) added in all languages, machine-translated and not yet reviewed (ga and mt least certain).

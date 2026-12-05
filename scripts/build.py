@@ -85,7 +85,7 @@ def page(lang: str, t: dict, data: dict, langs: dict, avail: list[str], modified
         f'<a href="{e(url)}" rel="noopener" target="_blank">{e(rf["items"][rid][1])} ↗</a></li>'
         for rid, url in data["refs"]
     )
-    disclaimer = "" if lang == "en" else f'<div class="banner">{e(s["translation_disclaimer"])} <a href="../en/">English</a></div>'
+    disclaimer = ""  # machine-translation banner removed 2026-12-05 (maintainers' decision after the two-LLM cross-check)
     navl = "".join(f'<a href="#{k}">{e(v)}</a>' for k, v in n.items())
     strings = json.dumps({"count": m["count"], "check": me["check_count"], "cat": cat, "th": [
         m["th_state"], m["th_type"], m["th_force"], m["th_req"], m["th_evidence"], m["th_sources"]]}, ensure_ascii=False)

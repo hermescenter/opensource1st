@@ -3,6 +3,8 @@
 Newest first. Rendered at `/en/changelog/` and as an Atom feed (`/changelog.atom`). Add a line under **Unreleased** with every pull request.
 
 ## Unreleased
+- **Machine-translation banner removed** from the 23 language editions (maintainers' decision after the two-LLM cross-check). Native-speaker review is still open (`research/TRANSLATION-REVIEW.md`); the scope note and the English-reference caveat remain in the text.
+- **Call to action lists what help is needed:** legal research, case law and audit findings, language review and legal translation, real procurement practice, dissemination, and anything else that helps open source spread in public procurement (24 languages, machine-translated, to be reviewed).
 - **Translations cross-checked by two independent LLMs** (ChatGPT and Gemini) for all 23 languages; 12 double-confirmed corrections applied (bg, et, fr, hu, it, lv, mt, pl, pt, sk); ~1,200 further findings recorded in `research/review-2026-12/` and summarised in `research/TRANSLATION-REVIEW.md` for native-speaker review. The “reviewed for terminology” banner is unchanged: only a human native speaker may upgrade a language.
 - Call to action now says explicitly that changes are proposed through pull requests or issues on GitHub (24 languages).
 - Telegram community channel linked from every page (call to action) and from the Organization `sameAs` in JSON-LD.
