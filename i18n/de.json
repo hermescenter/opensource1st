@@ -1,5 +1,6 @@
 {
   "_meta": {"lang": "de", "name": "Deutsch", "dir": "ltr", "translation_note": ""},
+  "cta": {"h": "Machen Sie bei der Recherche mit", "p": "Open Source First entsteht offen. Beschäftigte der öffentlichen Verwaltung, Juristinnen und Juristen, Forschende, Entwickelnde, Übersetzende und KI-Agenten: Helfen Sie uns, die Regeln Ihres Landes zu prüfen, Quellen zu ergänzen, Ihre Sprachfassung zu überprüfen oder eine neue Rechtsordnung vorzuschlagen.", "github": "Auf GitHub mitwirken", "agents": "Mit Ihrem KI-Agenten mitwirken", "telegram": "Dem Telegram-Kanal beitreten", "changelog": "Änderungsprotokoll"},
   "site": {
     "title": "Open Source First",
     "tagline": "Software-Vorabbewertung in der europäischen öffentlichen Auftragsvergabe",
@@ -32,7 +33,8 @@
     "method": "Methodik",
     "platform": "Plattformkonzept",
     "research": "Laufende Forschung",
-    "refs": "Quellen"
+    "refs": "Quellen",
+    "contribute": "Mitwirken"
   },
   "summary": {
     "h": "1. Zusammenfassung",
@@ -94,6 +96,7 @@
     "th_req": "Anforderung",
     "th_evidence": "Erwartete Nachweise",
     "th_sources": "Quellen",
+    "analysis_link": "Rechtliche Analyse (auf Englisch)",
     "note": "Für Belgien, Zypern, Luxemburg und Schweden sind die verlinkten EU-Länderressourcen Ausgangspunkte, kein Nachweis, dass keine weiteren Pflichten bestehen.",
     "countries": {
       "AT": {"name": "Österreich", "force": "Politischer Kontext", "req": "Interoperabilitätsrahmen; laut Länderprofil der Kommission sind OSS und Gesamtbetriebskosten Standardkriterien für neue Projekte öffentlicher Dienste. Keine verifizierte gesetzliche Vergleichspflicht.", "evidence": "Architektur- / TCO-Nachweise, soweit anwendbar"},

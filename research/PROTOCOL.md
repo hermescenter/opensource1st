@@ -11,6 +11,10 @@ Open Source First is maintained as a **living research programme**: AI research 
 5. **Translate.** After the English is merged, update all 23 translations (`i18n/<lang>.json`) for the changed keys only; run `scripts/check_i18n.py`. Native-speaker public officers are invited to review their language.
 6. **Publish.** Bump `version` and `snapshot` in `data.json`, add an entry to `research/CHANGELOG.md`. Merging to `main` deploys the site.
 
+## Country analyses
+
+Each jurisdiction has a file `countries/XX.json` (schema: `research/COUNTRY-SCHEMA.md`, validator: `scripts/check_countries.py`). Agents draft and update them with `research/prompts/country-agent.md`; they stay `agent-draft` until a human reviewer has checked every claim against the cited primary text and sets `human-reviewed`. **Automated agents can be wrong** (a first pass wrongly denied a provision in Portugal's DL 177/2026): reviewers must open the official text. Disagreements with the matrix go to `research/REVIEW-QUEUE.md` (`python3 scripts/review_queue.py`); the matrix text only changes after human review.
+
 ## Editorial rules
 
 - Categories A–E describe the *character* of a requirement, never a ranking of countries.

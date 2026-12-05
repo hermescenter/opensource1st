@@ -1,5 +1,6 @@
 {
   "_meta": {"lang": "lt", "name": "Lietuvių", "dir": "ltr", "translation_note": ""},
+  "cta": {"h": "Prisijunkite prie tyrimo", "p": "Open Source First kuriamas atvirai. Valstybės tarnautojai, teisininkai, tyrėjai, kūrėjai, vertėjai ir dirbtinio intelekto agentai: padėkite mums patikrinti jūsų šalies taisykles, pridėti šaltinių, peržiūrėti vertimą į jūsų kalbą arba pasiūlyti naują jurisdikciją.", "github": "Prisidėkite GitHub", "agents": "Prisidėkite su savo DI agentu", "telegram": "Prisijunkite prie „Telegram“ kanalo", "changelog": "Pakeitimų žurnalas"},
   "site": {
     "title": "Open Source First",
     "tagline": "Programinės įrangos vertinimas prieš viešuosius pirkimus Europoje",
@@ -32,7 +33,8 @@
     "method": "Metodika",
     "platform": "Platformos koncepcija",
     "research": "Vykdomi tyrimai",
-    "refs": "Šaltiniai"
+    "refs": "Šaltiniai",
+    "contribute": "Prisidėkite"
   },
   "summary": {
     "h": "1. Santrauka",
@@ -94,6 +96,7 @@
     "th_req": "Reikalavimas",
     "th_evidence": "Tikėtini įrodymai",
     "th_sources": "Šaltiniai",
+    "analysis_link": "Teisinė analizė (anglų kalba)",
     "note": "Belgijos, Kipro, Liuksemburgo ir Švedijos atveju nurodyti ES šalių ištekliai yra atspirties taškas, o ne įrodymas, kad papildomų pareigų nėra.",
     "countries": {
       "AT": {"name": "Austrija", "force": "Politikos kontekstas", "req": "Sąveikumo sistema; pagal Komisijos šalies profilį atvirasis kodas ir bendrosios nuosavybės sąnaudos yra numatytieji naujų viešųjų paslaugų projektų vertinimo aspektai. Tai nėra patikrinta įstatyme nustatyta palyginimo pareiga.", "evidence": "Architektūros / TCO įrodymai, kai taikoma"},

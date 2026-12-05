@@ -1,0 +1,53 @@
+{
+  "code": "BE",
+  "name": "Belgium",
+  "status": "agent-draft",
+  "last_verified": "2026-12-05",
+  "categories": [
+    "E"
+  ],
+  "summary": "No binding Belgian rule requiring a comparative assessment, reuse check, open-source priority or prior ICT approval before software procurement was identified; ordinary procurement law (Act of 17 June 2016) applies. This is a research gap, not a negative finding: federal (BOSA), Flemish (Digitaal Vlaanderen), Walloon and Brussels instruments were not read in primary text. A 2026 OSOR report is reported by search snippets to say there is no dedicated federal OSS framework.",
+  "existing_entry_check": {
+    "verdict": "uncertain",
+    "notes": "The Act of 17 June 2016 on public procurement exists (consolidated text in force from 17 February 2026 per Procurelex, a private site; Dutch, French and German texts are authentic). The claim that no nationwide software-specific rule exists could not be tested against primary texts; only secondary search snippets (OSOR 2026) support it. Regional rules remain unread.",
+    "proposed_text": null
+  },
+  "instruments": [
+    {
+      "id": "BE-PPA-2016",
+      "title": "Act of 17 June 2016 on public procurement (Wet van 17 juni 2016 inzake overheidsopdrachten / loi du 17 juin 2016 relative aux marchés publics)",
+      "citation": "Act of 17 June 2016, ELI 2016021053",
+      "type": "statute",
+      "binding": "binding",
+      "status": "in-force",
+      "in_force_from": null,
+      "url": "https://procurelex.be/en/act",
+      "official_language": "en",
+      "consulted": "2026-12-05",
+      "provision": "General transposition of Directive 2014/24/EU: 5 titles, 209 articles. Read only via Procurelex unofficial English consolidation (private site); the official Moniteur belge/Justel text was not opened. No software-specific provision was examined. Original entry-into-force date not verified."
+    }
+  ],
+  "analysis": {
+    "scope_and_addressees": "The 2016 Act applies to federal, regional and local contracting authorities; public procurement is a federal competence applied by regions with some flexibility (secondary source).",
+    "core_obligation": "Not identified: no software-specific pre-procurement duty found. General rules on technical specifications and market consultation apply but were not read.",
+    "binding_force": "Only general procurement law identified. BOSA and regional strategies on open source are policy at most (unverified).",
+    "justification_and_exceptions": "Not identified; no comply-or-explain or exemption mechanism specific to software was found (research gap).",
+    "oversight_and_enforcement": "Not identified for software. BOSA offers framework agreements and procurement advice (secondary).",
+    "interplay_with_procurement_law": "The Act and its Royal Decrees transpose Directive 2014/24/EU; Arts. 40-42 and 67-68 equivalents were not located in this pass.",
+    "regional_and_local_level": "Secondary sources say Flanders and Wallonia have their own open-source approaches with weak coordination, and that a Walloon pooling body supplies OSS to local administrations. Brussels not researched. None verified.",
+    "practice_and_evidence": "BOSA is reported as publisher of open-source code (e.g. OpenFed, eID middleware) and at federal level no dedicated OSS framework exists (OSOR 2026, via search snippet; PDF could not be parsed)."
+  },
+  "open_questions": [
+    "Read the official Act (ejustice.just.fgov.be ELI 2016021053) and Royal Decrees of 18 April 2017 for technical specifications and market consultation.",
+    "Obtain the OSOR Belgium 2026 report text and verify claims on federal/regional OSS policy.",
+    "Research BOSA / Digital Vlaanderen / Digital Wallonia / Paradigm (Brussels) ICT governance, interoperability and open source decisions, including any prior-approval rules for regional ICT projects.",
+    "Check federal Council of Ministers decisions on open source (Fedict era) and any Open Data/OSS provisions."
+  ],
+  "confidence": "low",
+  "sources": [
+    "BE1",
+    "EU4",
+    "EU5"
+  ],
+  "new_sources": []
+}

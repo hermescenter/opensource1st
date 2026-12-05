@@ -1,0 +1,136 @@
+{
+  "code": "SI",
+  "name": "Slovenia",
+  "status": "agent-draft",
+  "last_verified": "2026-12-05",
+  "categories": [
+    "C",
+    "D"
+  ],
+  "summary": "No Slovenian statute requiring a comparative software assessment, reuse check or open-source priority was identified. Two things were found beyond the OSOR report: (1) an administrative prior-opinion mechanism, the Svet IT working group of the ministry responsible for digital transformation (now merged into the Ministry of the Interior and Public Administration), which reviews state-administration IT projects and procurements at or above the ZJN-3 Art. 21 threshold before they start; (2) soft-law policy: the 2017 MJU Smernice za javno naročanje informacijskih rešitev (open standards, vendor lock-in, source code ownership) and the Strategija digitalnih javnih storitev 2030 (open standards and open-source solutions 'wherever possible'). ZJN-3 Art. 64 provides the general preliminary market check. The primary law was read from an unofficial consolidated text because the Uradni list server was not reachable.",
+  "existing_entry_check": {
+    "verdict": "corrected",
+    "notes": "The existing row is not wrong ('no Italian-style statutory comparison verified' still holds) but it relies only on the OSOR report and omits the Svet IT prior-opinion mechanism, which is the closest equivalent to a central ICT approval step, and the open-source and open-standard language in MJU guidance and the 2030 strategy. The binding force of the Svet IT opinion (whether an unfavourable opinion blocks a project) was not found. The OSOR 2025 report itself was not re-read in this pass (SI1 is retained as a secondary source).",
+    "proposed_text": "No statutory comparison duty identified. State administration bodies must submit IT projects and procurements at or above the ZJN-3 Art. 21 threshold to the Svet IT for a prior opinion. MJU guidance (2017) addresses open standards and vendor lock-in; Strategija digitalnih javnih storitev 2030 promotes open source where possible."
+  },
+  "instruments": [
+    {
+      "id": "SI-ZJN3-64",
+      "title": "Zakon o javnem naročanju (ZJN-3), Arts. 21, 64, 65, 68",
+      "citation": "ZJN-3, Uradni list RS, No. 91/2015, as amended by ZJN-3A (14/18), ZJN-3B (121/21), ZJN-3C (10/22), ZJN-3D (88/23) and others (unofficial consolidated text NPB8)",
+      "type": "statute",
+      "binding": "binding",
+      "status": "in-force",
+      "in_force_from": null,
+      "url": "https://pisrs.si/api/datoteke/integracije/388091116",
+      "official_language": "sl",
+      "consulted": "2026-12-05",
+      "provision": "Art. 64(1): before starting a procurement the 'naročnik' may carry out 'preverjanje trga' (market check) to prepare the procurement and inform economic operators of its plans and requirements; Art. 64(2): for this purpose it may hold an 'strokovni dialog' and request or accept advice, provided it does not prevent or restrict competition or breach equal treatment and transparency. Art. 65: if a candidate or bidder advised or was otherwise involved in preparation, the naročnik takes measures to avoid distortion, documented in the report under Art. 105. Art. 68: technical specifications set the required characteristics; they must give equal access and not unjustifiably obstruct competition (para 4), may be formulated as performance/functional requirements or by reference to standards with 'ali enakovredni' (para 5), and must not refer to a specific make, origin or brand unless the subject justifies it (para 6). Art. 68(2): the naročnik may require transfer of intellectual property rights. Art. 21(1)(a): ZJN-3 applies from EUR 40,000 (goods and services) and EUR 80,000 (works), excluding VAT, in the general field. The consolidated text read is unofficial (PISRS 'neuradno prečiščeno besedilo', PDF created 30 October 2025); later amendments after ZJN-3D were not checked."
+    },
+    {
+      "id": "SI-SVETIT-2026",
+      "title": "Svet IT (Delovna skupina za področje razvoja informatike v državni upravi): founding decision and procedure",
+      "citation": "Sklep o ustanovitvi Delovne skupine za področje razvoja informatike v državni upravi (Svet IT), No. 382-39/2026-3150-1, 2 February 2026 (Ministrstvo za digitalno preobrazbo); successor to the Svet za razvoj informatike (Odlok, Uradni list RS 26/22)",
+      "type": "decree",
+      "binding": "binding-central-only",
+      "status": "in-force",
+      "in_force_from": "2026-02-07",
+      "url": "https://www.gov.si/assets/ministrstva/MDP/DRDRPE/DI/Svet-IT/MDP-Nova-delovna-skupina/Sklep_DS_svetIT.pdf",
+      "official_language": "sl",
+      "consulted": "2026-12-05",
+      "provision": "The minister's decision (adopted under Art. 16 of the Zakon o državni upravi) sets up the working group. Its tasks (point II): review proposals and prior notifications of state administration bodies on 'projekti, nabave in investicijska vzdrževanja ter nadgradnje' involving hardware or software information solutions; formulate preliminary opinions ('prehodna mnenja') signed by the head of the ministry or an authorised person; review regulations for information aspects. It replaces the 2022 MJU decision. The 'in force from' date is the day after signature (6 February 2026 per the e-signature), i.e. 7 February 2026, calculated. The decision names the Ministry for Digital Transformation as issuer; the Svet IT web page states that the ministry has been merged into the Ministry of the Interior and Public Administration in the 2026 government reorganisation. A later 'Sklep o spremembi sklepa Svet IT' is listed on the web page but was not read."
+    },
+    {
+      "id": "SI-SVETIT-PAGE",
+      "title": "Svet za razvoj informatike (Svet IT): role and submission obligation (government web page)",
+      "citation": "gov.si, 'Svet za razvoj informatike', consulted 2026-12-05 (page undated)",
+      "type": "guideline",
+      "binding": "binding-central-only",
+      "status": "in-force",
+      "in_force_from": null,
+      "url": "https://www.gov.si/zbirke/delovna-telesa/svet-za-razvoj-informatike/",
+      "official_language": "sl",
+      "consulted": "2026-12-05",
+      "provision": "States that the Svet IT reviews proposals for projects, procurements, investment maintenance and upgrades involving hardware or software solutions, aiming at coordinated development, greater interoperability and efficient use of public funds. Before starting such projects or procurements, proposals must be sent to the Svet IT; the obligation applies to all proposals whose estimated value excluding VAT equals or exceeds the amount in the first indent of Art. 21(1)(a) ZJN-3, for which a prior opinion ('predhodno mnenje') must be obtained. Proposals are submitted with the 'Identifikacijski karton' form; the opinion is issued as a rule within 14 days of a complete submission. A register of issued opinions is published (spreadsheet dated 20 April 2026, not opened). The page does not state the criteria for the opinion or whether a negative opinion is binding."
+    },
+    {
+      "id": "SI-SMERNICE-2017",
+      "title": "Smernice za javno naročanje informacijskih rešitev (MJU, with GZS, Združenje nabavnikov Slovenije and FURS), Sections 2.4.4, 2.5, 3.1",
+      "citation": "Ministrstvo za javno upravo, January 2017",
+      "type": "guideline",
+      "binding": "soft-law",
+      "status": "in-force",
+      "in_force_from": "2017-01-01",
+      "url": "https://www.gov.si/assets/ministrstva/MDP/DI/Smernice_JN_IT-v2.pdf.pdf",
+      "official_language": "sl",
+      "consulted": "2026-12-05",
+      "provision": "Recommendations to public-sector buyers of information solutions, not binding. The guide describes the acquisition models (own development, purchase of a standard solution, licence rental, open-source solutions, web services) and refers for open-source suitability to a separate 'Smernice za razvoj informacijskih rešitev' (Section 2.1.2; not read). Section 2.5 on vendor lock-in recommends open standards and specifications, reuse of standardised building blocks, and, for own development, that the buyer owns the source code. Section 3.1 notes that market analysis, including communication with potential suppliers, is part of preparation and relies on Art. 64 ZJN-3; Section 2.7 lists market analysis methods for the estimated value. The guide notes that ZJN-3 has no special rules on licences or standard solutions. Date: January 2017; whether it has been superseded was not checked. The file is hosted by the Ministry for Digital Transformation (MDP) on gov.si."
+    },
+    {
+      "id": "SI-SDJS-2030",
+      "title": "Strategija digitalnih javnih storitev 2030",
+      "citation": "Ministrstvo za javno upravo, 2023, ISBN 978-961-6651-22-6",
+      "type": "policy",
+      "binding": "policy",
+      "status": "in-force",
+      "in_force_from": null,
+      "url": "https://www.gov.si/assets/ministrstva/MDP/Dokumenti/Strategija_digitalnih_javnih_storitev_2030-1.pdf",
+      "official_language": "sl",
+      "consulted": "2026-12-05",
+      "provision": "Strategy document (policy, not law). It states that special emphasis must be placed on digital public services being reusable and cost-efficient and on implementation guidelines preventing lock-in to particular suppliers of information solutions, and that measures will be planned to encourage open standards and open-source solutions 'kjerkoli bo to mogoče' (wherever possible), in line with the European open-source software strategy. Formal adoption date and measures with deadlines were not checked."
+    }
+  ],
+  "analysis": {
+    "scope_and_addressees": "ZJN-3 binds all 'naročniki' for procurements at or above the Art. 21 thresholds (EUR 40,000 goods/services), with a lighter regime below. The Svet IT mechanism is addressed to 'organi državne uprave' (state administration bodies), not to municipalities, public agencies or public institutes. The 2017 guide and the 2030 strategy address the public sector generally.",
+    "core_obligation": "For state administration bodies: submit an ID form and documentation to the Svet IT before starting an IT project, procurement, maintenance or upgrade at or above the ZJN-3 threshold and obtain a prior opinion (as a rule within 14 days). For all contracting authorities: optionally carry out a market check under Art. 64 ZJN-3 and prepare non-discriminatory technical specifications under Art. 68. No obligation to compare proprietary and open-source options, to check reuse of existing government solutions, or to justify choosing proprietary software was identified.",
+    "binding_force": "ZJN-3 is a statute. The Svet IT mechanism rests on a ministerial decision (Art. 16 Zakon o državni upravi) and is internal to the state administration; whether a negative opinion has legal effect or only serves coordination is not stated in the sources read. The 2017 guide is soft law. The 2030 strategy is policy.",
+    "justification_and_exceptions": "No comply-or-explain rule was found. The Svet IT page sets a value threshold; criteria for opinions and exceptions (e.g. security) were not found. Art. 68(6) ZJN-3 requires 'ali enakovredni' where a brand reference is exceptionally justified.",
+    "oversight_and_enforcement": "The Svet IT is chaired by a state secretary and includes directorate-general heads (membership in the February 2026 decision); it keeps a register of opinions published as a spreadsheet. Oversight of ZJN-3 compliance (review bodies, ministry responsible for procurement) was not researched. No audit-court report on IT procurement or open source was consulted.",
+    "interplay_with_procurement_law": "Art. 64 ZJN-3 corresponds to Art. 40 of Directive 2014/24/EU (preliminary market consultations) and Art. 65 to Art. 41 (prior involvement of candidates). Art. 68 follows Art. 42 on technical specifications. The 2017 guide interprets these provisions for IT and recommends open standards and avoidance of lock-in; it does not add legal duties.",
+    "regional_and_local_level": "No municipal or regional rule on software evaluation was researched. The Svet IT obligation reaches state administration bodies only, as far as the sources show.",
+    "practice_and_evidence": "OSOR 2025 (SI1, secondary) reports no systematic open-source policy; an OECD digital-government review (secondary, not opened by this agent) is reported by search snippets to score Slovenia low on open source. The published Svet IT register of opinions (20 April 2026) could show actual practice but was not opened. COKS (Open Source Centre Slovenia) exists as a hub but was not researched."
+  },
+  "open_questions": [
+    "Obtain the official Uradni list RS text of ZJN-3 and confirm Arts. 21, 64, 68 in the current consolidated version; check for amendments after ZJN-3D (a news item suggests a procurement-law amendment took effect in mid-2026 but could not be confirmed).",
+    "Open the Svet IT register of opinions (20260420) and 'Sklep o spremembi sklepa Svet IT' to see criteria, binding effect and whether open source or reuse is ever considered.",
+    "Find the legal basis and binding force of the Svet IT prior opinion (Odlok 26/22 and the Zakon o državni upravi; or the budget-execution rules).",
+    "Read 'Smernice za razvoj informacijskih rešitev' Section 2.1.2 (open-source suitability) and check whether it is still current or published as official guidance.",
+    "Check the Slovenian Zakon o informacijski varnosti / digital-transformation law proposals and the Digitalna Slovenija 2030 strategy for open-source or reuse measures with legal force.",
+    "Verify formal adoption of the Strategija digitalnih javnih storitev 2030 (government decision) and the status of open-source measures."
+  ],
+  "confidence": "low",
+  "sources": [
+    "SI1",
+    "EU4"
+  ],
+  "new_sources": [
+    {
+      "id": "SI2",
+      "type": "Legislation",
+      "title": "Zakon o javnem naročanju (ZJN-3), unofficial consolidated text NPB8 (PISRS)",
+      "url": "https://pisrs.si/api/datoteke/integracije/388091116",
+      "consulted": "2026-12-05"
+    },
+    {
+      "id": "SI3",
+      "type": "Government guidance",
+      "title": "Svet IT: founding decision and web page (prior opinion on state IT projects and procurements)",
+      "url": "https://www.gov.si/zbirke/delovna-telesa/svet-za-razvoj-informatike/",
+      "consulted": "2026-12-05"
+    },
+    {
+      "id": "SI4",
+      "type": "Government guidance",
+      "title": "Smernice za javno naročanje informacijskih rešitev (MJU, 2017)",
+      "url": "https://www.gov.si/assets/ministrstva/MDP/DI/Smernice_JN_IT-v2.pdf.pdf",
+      "consulted": "2026-12-05"
+    },
+    {
+      "id": "SI5",
+      "type": "Policy",
+      "title": "Strategija digitalnih javnih storitev 2030 (MJU, 2023)",
+      "url": "https://www.gov.si/assets/ministrstva/MDP/Dokumenti/Strategija_digitalnih_javnih_storitev_2030-1.pdf",
+      "consulted": "2026-12-05"
+    }
+  ]
+}

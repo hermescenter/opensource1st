@@ -1,0 +1,15 @@
+name: Translation review
+description: A term or sentence in a language edition is wrong, unnatural or legally imprecise
+labels: [translation]
+body:
+  - type: input
+    id: lang
+    attributes: { label: Language code, placeholder: "de" }
+    validations: { required: true }
+  - type: textarea
+    id: issue
+    attributes: { label: Current text and your suggestion, description: "Quote the current string (and its key in i18n/<lang>.json if known)." }
+    validations: { required: true }
+  - type: input
+    id: ref
+    attributes: { label: Official wording (optional), description: "Link to the EUR-Lex / national official text that uses the correct term." }

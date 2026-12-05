@@ -1,0 +1,122 @@
+{
+  "code": "DK",
+  "name": "Denmark",
+  "status": "agent-draft",
+  "last_verified": "2026-12-05",
+  "categories": ["A", "C"],
+  "summary": "Denmark has no statute requiring a comparative software assessment or open-source priority; the Danish Agency for Digital Government (Digitaliseringsstyrelsen) itself states in its 2025 report that there are no central rules on when or how authorities must use or contribute to open source. The binding layer is central-government ICT governance: Statens It-råd (State IT Council) was not abolished; a new Circular (CIR1H no. 10064 of 30 October 2025, in force) gives it risk assessment of state IT projects of DKK 50 million or more and IT acquisitions of DKK 70 million or more, before implementation spending, and the State IT Project Model (mandatory from DKK 50 million) contains a reuse-first principle. Procurement law (udbudsloven) supplies only generic market-survey and technical-specification rules.",
+  "existing_entry_check": {
+    "verdict": "corrected",
+    "notes": "The existing row is correct in kind but incomplete: it omits the thresholds and the reuse principle. Verified: Statens It-råd still exists. Circular on Statens It-råd (CIR1H 10064 of 30.10.2025, 'Gældende') replaced the 2021 circular (CIR1H 9254, now marked 'Historisk'); thresholds were raised from DKK 15m to DKK 50m for projects (acquisitions stay at DKK 70m; DKK 300m triggers an extended assessment); responsibility on the circular moved from Digitaliseringsstyrelsen (2021 reference) to Økonomistyrelsen (2025 reference, secretariat 'Kontor for It-styring'). The State IT Project Model guidance v2.1 (October 2025) states the principle that already purchased or developed solutions must be reused as far as possible. The Ministry of Finance page DK1 says the business-case foundation document is no longer a mandatory governing document while the Statens business case model remains in the document list, so 'business case' in the evidence column should be re-checked.",
+    "proposed_text": "State IT Project Model (mandatory from DKK 50m) with a reuse-first principle; Statens It-råd risk assessment (Circular 10064/2025) for projects from DKK 50m and IT acquisitions from DKK 70m before implementation spending; Finance Committee aktstykke from DKK 70m. Mandatory project basis, business case model and risk documents."
+  },
+  "instruments": [
+    {
+      "id": "DK-CIR-IT-RAAD-2025",
+      "title": "Circular on Statens It-råd (State IT Council)",
+      "citation": "Cirkulære om Statens It-råd, CIR1H nr. 10064 af 30/10/2025 (Finansministeriet, Økonomistyrelsen j.nr. 2025-741)",
+      "type": "decree",
+      "binding": "binding-central-only",
+      "status": "in-force",
+      "in_force_from": "2025-10-30",
+      "url": "https://www.retsinformation.dk/eli/retsinfo/2025/10064/pdf",
+      "official_language": "da",
+      "consulted": "2026-12-05",
+      "provision": "Para. 1: concerns state authorities' expenditure on IT projects, IT acquisitions and operation/maintenance of IT systems; elaborates the Budget Guidelines (Budgetvejledningen) point 2.2.18. Para. 2: Statens It-råd advises through risk assessment and review. Para. 3: members (experienced IT and top managers from public and private sector) appointed by the Minister of Finance. Para. 4(1): for IT projects with total budgeted expenditure of DKK 50m or more, mandatory documents must be submitted for risk assessment during the analysis phase; 4(2): no expenditure on implementation-phase activities until the project has been risk-assessed and a baseline established; 4(4): DKK 300m or more gets an extended risk assessment and follow-up. Para. 5-6: the Council may give recommendations and recommend external review. Para. 7: half-yearly status reports above DKK 50m, benefits reporting for one year after closure. Para. 9: the Council's assessment is attached to the aktstykke (Finance Committee memorandum) for significant changes. Para. 10: IT acquisitions of DKK 70m or more must be risk-assessed on the same rules. Para. 11: portfolio review where annual IT costs are DKK 70m or more, or the authority has societally critical systems or Finance Committee-approved projects. In force 30 October 2025 (the 2021 version, DKK 15m threshold, is marked historical)."
+    },
+    {
+      "id": "DK-IT-PROJEKTMODEL-2-1",
+      "title": "Guidance to the State IT Project Model, version 2.1 (October 2025)",
+      "citation": "Økonomistyrelsen, Vejledning til Statens it-projektmodel, version 2.1, October 2025",
+      "type": "guideline",
+      "binding": "binding-central-only",
+      "status": "in-force",
+      "in_force_from": null,
+      "url": "https://oes.dk/media/wphbrlnb/vejledning-til-statens-it-projektmodel-version-21.pdf",
+      "official_language": "da",
+      "consulted": "2026-12-05",
+      "provision": "Section 1.3: state IT projects with total budgeted expenditure of DKK 50m or more 'er forpligtet til at anvende' the model; below that it is not required unless agreed with Statens It-råd, but projects above DKK 5m must set up a simplified governing basis equivalent to the *projektgrundlag*. Section 2.1: five principles that projects must actively address, including 'Allerede indkøbte eller udviklede løsninger skal genbruges i videst mulige omfang. Hvis eksisterende løsninger ikke kan bruges direkte, skal det overvejes, om det bedre kan betale sig at videreudvikle en allerede eksisterende funktionalitet fra en anden styrelse end at foretage nyudvikling af en tilsvarende løsning fra bunden' (reuse of already purchased or developed solutions; consider extending another agency's functionality rather than new build) and 'Kun projekter med en klart beskrevet business case bør gennemføres'. Section 3.4: during the analysis phase the *projektgrundlag*, risk checklist, risk log, business case model, steering group agreement and project overview are drawn up; expenditure on requirement specification, tendering and development is allowed only after the overall decision and governing basis are approved at the end of the analysis phase and, above DKK 50m, after risk assessment by Statens It-råd and baseline. The word 'open source' does not occur as a requirement in the sections read."
+    },
+    {
+      "id": "DK-RISIKOVEJLEDNING-2-1",
+      "title": "Guidance on risk assessment and advice by Statens It-råd, version 2.1 (October 2025)",
+      "citation": "Økonomistyrelsen, It-projekter: Vejledning til risikovurdering og rådgivning ved Statens It-råd, version 2.1, October 2025",
+      "type": "guideline",
+      "binding": "binding-central-only",
+      "status": "in-force",
+      "in_force_from": null,
+      "url": "https://oes.dk/media/fxrfc0mv/vejledning-til-risikovurdering-og-raadgivning-ved-statens-it-raad-version-21.pdf",
+      "official_language": "da",
+      "consulted": "2026-12-05",
+      "provision": "Submitted for risk assessment: project overview, *projektgrundlag*, risk log, risk checklist, business case model and steering group agreement; very large projects (track C, over DKK 300m) are expected to have final approved governing documents. Baseline must be established before the implementation phase; for projects under DKK 70m that go to tender early in implementation, baseline may be revised after the tender. Projects of DKK 70m or more must be presented to the Finance Committee of the Folketing (aktstykke) before a tender is published. The guidance text read does not mention open source or alternatives analysis."
+    },
+    {
+      "id": "DK-UDBUDSLOVEN",
+      "title": "Public Procurement Act (udbudsloven), sections 39-44",
+      "citation": "Bekendtgørelse af udbudsloven, LBK nr. 10 af 6. januar 2023 (Lov nr. 1564 af 15. december 2015 as amended)",
+      "type": "statute",
+      "binding": "binding",
+      "status": "in-force",
+      "in_force_from": null,
+      "url": "https://www.retsinformation.dk/eli/lta/2023/10/pdf",
+      "official_language": "da",
+      "consulted": "2026-12-05",
+      "provision": "Transposes Directive 2014/24/EU. Section 39(1) (*Indledende markedsundersøgelser*): before starting a procedure the contracting authority 'kan' (may) carry out market surveys to design the tender and inform economic operators of plans and requirements, and may have dialogue with and receive advice from them provided the principles in section 2 are not breached; 39(2): if an operator advised or was involved in preparation, the authority must take appropriate measures so competition is not distorted. Section 40: technical specifications must be stated in the tender documents and set the required properties; 40(4): they must give equal access and not create unjustified obstacles to competition. Section 41: technical specifications by functional/performance requirements, by reference to standards in prioritised order (national standards implementing European standards, European technical assessments, common technical specifications, international standards, other European reference systems, then national) each followed by 'eller tilsvarende', or a combination. Section 42: no reference to specific make, origin, process, trade mark, patent or type that favours or eliminates operators, except where a sufficiently precise description is impossible, then with 'eller tilsvarende'. Section 43-44: tenders may not be rejected where equivalent compliance is shown. Subsequent amendments after 6 January 2023 were not checked. Section 39 is part of the rules for procurement above the thresholds (Afsnit II)."
+    },
+    {
+      "id": "DK-DIGST-OSS-2025",
+      "title": "Digitaliseringsstyrelsen report: Open source i den offentlige sektor (2025)",
+      "citation": "Digitaliseringsstyrelsen, Open source i den offentlige sektor, report of 2025 (news item 18 December 2025)",
+      "type": "guideline",
+      "binding": "policy",
+      "status": "in-force",
+      "in_force_from": "2025-12-18",
+      "url": "https://digst.dk/media/2zlfki2v/open-source-i-den-offentlige-sektor.pdf",
+      "official_language": "da",
+      "consulted": "2026-12-05",
+      "provision": "Section 4: 'I Danmark er der ikke fastsat centrale regler for, hvornår eller hvordan myndighederne skal anvende eller bidrage til open source-software' (in Denmark no central rules have been set for when or how authorities must use or contribute to open source). The 2003 Danish software strategy set the principle 'Bedst og billigst uanset softwaretype' (best and cheapest regardless of software type); a pilot with open-source office suites did not change it, so each organisation decides. The Common Public Digital Architecture (*Den Fællesoffentlige Digitale Arkitektur*, FDA) principles recommend open and international standards, avoiding vendor and proprietary dependency and reuse via a building-block catalogue; a 2024 guide on use of open source in the public sector was published as part of FDA. The report distinguishes inbound and outbound use, describes OS2 and 4S as open-source programme offices, and gives three cases (National Service Platform, OS2, the Courts Administration's criminal and probate programme). It cites the Aarhus City Council 2011 requirement to consider open source in every new IT acquisition (municipal level, secondary mention). The report is analytical and sets no obligation."
+    },
+    {
+      "id": "DK-DIGST-SOVEREIGNTY",
+      "title": "Digital sovereignty analysis and action plan funding (Joint Government Digital Strategy 2026-2029)",
+      "citation": "Digitaliseringsstyrelsen, 'Digital suverænitet i den offentlige sektor' (PA Consulting analysis for the Ministry of Digital Affairs, Digst, KL and Danske Regioner; file dated 28.01.2026) and digst.dk page on digital sovereignty",
+      "type": "policy",
+      "binding": "policy",
+      "status": "in-force",
+      "in_force_from": null,
+      "url": "https://en.digst.dk/digital-transformation/digital-sovereignty/",
+      "official_language": "en",
+      "consulted": "2026-12-05",
+      "provision": "The Joint Government Digital Strategy 2026-2029 (government, KL, Danske Regioner) includes digital sovereignty; the 2026 Finance Act provides DKK 80m for 2026-2029 for an action plan; the PA Consulting analysis with 15 cases was published in Danish. The page sets no binding requirements or measurable targets for authorities and does not mention open source; a search-result summary says the analysis found open source to be a recurring lever, which was not verified in the report itself (not opened). Public-sector partners were to discuss next steps in spring 2026; the outcome was not checked."
+    }
+  ],
+  "analysis": {
+    "scope_and_addressees": "The Circular on Statens It-råd and the State IT Project Model bind state authorities (*statslige myndigheder*): ministries and agencies, not municipalities or regions. The Project Model applies to IT projects of DKK 50m or more (and is advised for smaller ones; a simplified governing basis from DKK 5m); Statens It-råd risk assessment applies from DKK 50m for projects and DKK 70m for IT acquisitions. Udbudsloven binds all contracting authorities, central and local. The open-source and sovereignty documents are addressed to the whole public sector but impose no duty.",
+    "core_obligation": "For a covered state project: (1) idea phase, then analysis phase with a *projektgrundlag*, risk checklist and log, business case model, steering group agreement and project overview, addressing the five principles including reuse of existing solutions and a clear business case; (2) risk assessment by Statens It-råd during the analysis phase; (3) baseline established; (4) from DKK 70m, aktstykke to the Finance Committee of the Folketing before the tender is published; (5) only then expenditure on implementation, requirement specification, tendering and development. Before 'implementation-phase' spending, the project must be risk-assessed (Circular 4(2)). The reuse principle requires the project to consider reuse or extension of another agency's solution before new build, but no formal comparative assessment template or open-source step was identified.",
+    "binding_force": "The Circular is a binding administrative rule for state authorities (a *cirkulære* of the Ministry of Finance published in Retsinformation); the Project Model guidance is made mandatory by its own scope rule (section 1.3) and by the Circular. A *cirkulære* does not create rights for suppliers. Digst's open-source report and the FDA architecture principles are policy/soft law. Consequence of non-compliance: expenditure on implementation may not be incurred before risk assessment and baseline; sanction beyond budget-law consequences (e.g. Finance Committee approval, Rigsrevisionen audit) was not analysed.",
+    "justification_and_exceptions": "Statens It-råd may deviate from the process on a concrete assessment (Circular 4(1), last sentence). Confidentiality and security considerations may limit publication of its conclusions (Circular 15; guidance on exceptions from publication). The reuse principle is phrased 'skal genbruges i videst mulige omfang' with a cost-benefit test for extension; no formal exemption procedure for departures was identified.",
+    "oversight_and_enforcement": "Statens It-råd (secretariat: Kontor for It-styring, Økonomistyrelsen) risk-assesses, recommends, follows up half-yearly status reports and publishes an annual status report (the 1st half-year 2025 report covers 56 projects according to a search-result summary; not opened). The Finance Committee of the Folketing approves projects of DKK 70m or more via aktstykker. The State IT Council was not abolished; the 2021 Circular, which referred to Digitaliseringsstyrelsen, was replaced by the 2025 Circular issued under Økonomistyrelsen. Rigsrevisionen (the National Audit Office) role was not examined.",
+    "interplay_with_procurement_law": "The Project Model places requirement specification and tendering in the implementation phase, after risk assessment. Udbudsloven section 39 allows preliminary market surveys and dialogue (Directive 2014/24/EU Art. 40), with measures against distortion (Art. 41); sections 40-44 transpose technical-specification rules (Arts. 42-43), requiring reference to standards 'eller tilsvarende' and banning brand references. Nothing in the sections read requires open source or open standards. The consolidation read (LBK 10/2023, January 2023) may since have been amended; this is unchecked.",
+    "regional_and_local_level": "Municipalities and regions are not covered by the State IT Council Circular; they work through KL and Danske Regioner under the Joint Government Digital Strategy and the FDA. The Digst report cites Aarhus City Council's 2011 decision to consider open source in every new IT acquisition and its 2014 open-source action plan (secondary mention in the report). OS2 is a municipal-led open-source collaboration.",
+    "practice_and_evidence": "The Digst 2025 report gives three cases and says that small IT organisations find open source harder; it recommends working through OS2 and 4S. The Statens It-råd annual and half-year reports exist (oes.dk) but were not opened in this pass, so the rate of compliance and the content of risk assessments are unknown. The 2026 sovereignty analysis lists 15 cases. No published comparative assessment including open-source options was identified."
+  },
+  "open_questions": [
+    "Open the Statens It-råd annual status report 2024/2025 and the 1st half-year 2025 status report to check how often reuse and alternatives are assessed and whether open source appears.",
+    "Read the Projektgrundlag template (v2.5) 'Hjælpetekster' to see whether it asks for an assessment of alternatives, reuse or standard solutions (the template is a DOCX on oes.dk not opened).",
+    "Confirm whether udbudsloven has been amended after LBK nr. 10 of 6 January 2023 (check the current consolidation on Retsinformation) and read the Konkurrence- og Forbrugerstyrelsen guidance on market dialogue.",
+    "Find the 2024 FDA guide on open source use (arkitektur.digst.dk) and the FDA architecture rules and test whether any are binding (the Pixi guide and the 'Fællesoffentlig Digital Arkitektur' pages appeared in search but were not opened).",
+    "Verify the history of mandatory open standards (the 2006-2007 B 103 resolution and the standards declared mandatory by the Ministry) and whether a bekendtgørelse is in force today (search results were secondary and old).",
+    "Open the Joint Government Digital Strategy 2026-2029 and the digital sovereignty action plan and check the initiatives on open source and exit strategies; confirm the plan's status after spring 2026.",
+    "Check the Finance Committee aktstykke guidelines (Retningslinjer for udformningen af it-aktstykker) for required alternatives analysis, and Rigsrevisionen reports on state IT projects."
+  ],
+  "confidence": "medium",
+  "sources": ["DK1", "DK2"],
+  "new_sources": [
+    {"id": "DK3", "type": "Regulation", "title": "Cirkulære om Statens It-råd, CIR1H nr. 10064 af 30/10/2025 (Retsinformation)", "url": "https://www.retsinformation.dk/eli/retsinfo/2025/10064/pdf", "consulted": "2026-12-05"},
+    {"id": "DK4", "type": "Guidance", "title": "Vejledning til Statens it-projektmodel, version 2.1 (Økonomistyrelsen, October 2025)", "url": "https://oes.dk/media/wphbrlnb/vejledning-til-statens-it-projektmodel-version-21.pdf", "consulted": "2026-12-05"},
+    {"id": "DK5", "type": "Guidance", "title": "It-projekter: Vejledning til risikovurdering og rådgivning ved Statens It-råd, version 2.1 (Økonomistyrelsen, October 2025)", "url": "https://oes.dk/media/fxrfc0mv/vejledning-til-risikovurdering-og-raadgivning-ved-statens-it-raad-version-21.pdf", "consulted": "2026-12-05"},
+    {"id": "DK6", "type": "Legislation", "title": "Bekendtgørelse af udbudsloven, LBK nr. 10 af 6 January 2023 (Lovtidende A)", "url": "https://www.retsinformation.dk/eli/lta/2023/10/pdf", "consulted": "2026-12-05"},
+    {"id": "DK7", "type": "Report", "title": "Digitaliseringsstyrelsen: Open source i den offentlige sektor (2025)", "url": "https://digst.dk/media/2zlfki2v/open-source-i-den-offentlige-sektor.pdf", "consulted": "2026-12-05"},
+    {"id": "DK8", "type": "Policy", "title": "Digitaliseringsstyrelsen: Digital sovereignty (Joint Government Digital Strategy 2026-2029, action plan funding)", "url": "https://en.digst.dk/digital-transformation/digital-sovereignty/", "consulted": "2026-12-05"}
+  ]
+}

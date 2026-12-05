@@ -1,0 +1,113 @@
+{
+  "code": "LT",
+  "name": "Lithuania",
+  "status": "agent-draft",
+  "last_verified": "2026-12-05",
+  "categories": [
+    "B",
+    "C",
+    "D"
+  ],
+  "summary": "Lithuania's Public Procurement Law (Viešųjų pirkimų įstatymas, VPĮ) Art. 27(1)(1) allows consultations with experts, authorities and market participants, and, as amended with effect from 1 January 2022, makes market consultation mandatory for an advertised, non-low-value purchase when the last comparable advertised, non-low-value purchase in the previous 12 months received no or only one suitable application or tender. This confirms the existing matrix row, but only through secondary consolidated texts: the official e-TAR/e-seimas and VPT pages blocked automated access. Software-specific rules sit outside procurement law (state information resources law, SDSA lifecycle methodology that reportedly prioritises open source) and were identified only through secondary sources.",
+  "existing_entry_check": {
+    "verdict": "confirmed",
+    "notes": "Consolidated Art. 27(1)(1) on infolex.lt (annotated 'amended by Law No. XIV-545 of 30.09.2021, from 2022-01-01') contains the mandatory-consultation sentence matching the matrix row; pirkimai.lt (secondary) says it applies from 1 January 2022, counts 12 months from the end of the earlier tender deadline to publication of the new procurement and leaves 'similar' purchase undefined (VPT view). A mirror (lrvalstybe.lt) shows an older text without the sentence, and a search snippet suggests a parliamentary committee once opposed the rule at draft stage; both are consistent with the 2021 amendment postdating them but must be settled against e-TAR. Not verified at the official source, so confirmation is provisional.",
+    "proposed_text": null
+  },
+  "instruments": [
+    {
+      "id": "LT-VPI-27",
+      "title": "Viešųjų pirkimų įstatymas (Law on Public Procurement), Art. 27 'Pasirengimas pirkimui' (Preparation for procurement)",
+      "citation": "Lietuvos Respublikos viešųjų pirkimų įstatymas, consolidated; Art. 27 amended by Laws No. XIII-2158 (30.05.2019) and No. XIV-545 (30.09.2021, from 2022-01-01); part 5 repealed by Law No. XIV-954 (17.03.2022)",
+      "type": "statute",
+      "binding": "binding",
+      "status": "in-force",
+      "in_force_from": "2022-01-01",
+      "url": "https://www.infolex.lt/ta/40606:str27",
+      "official_language": "lt",
+      "consulted": "2026-12-05",
+      "provision": "Read through the commercial legal database infolex.lt, not the official register (e-TAR/e-seimas returned HTTP 403). Art. 27(1): to prepare a procurement and inform suppliers, the contracting authority may (1) request and receive consultations from independent experts, authorities or market participants (and, in the infolex text, consult the public); the consultations may be relied on if competition is not distorted and non-discrimination and transparency are respected; the invitation and related information must be published in the Central Public Procurement Information System (CVP IS). Market-participant consultations are mandatory for an advertised, non-low-value purchase if, in the last such purchase of the same or similar goods, services or works in the previous 12 months, no or only one suitable application or tender was received. (2) draft technical specifications may be published in advance in CVP IS. Art. 27(2): CVP IS publication may be duplicated on the buyer profile with identical content. Art. 27(3)-(4): where a candidate helped prepare the procurement the authority must take appropriate measures (sharing information, adequate time limits) and, if insufficient, ask the candidate to demonstrate in writing that its involvement did not distort competition."
+    },
+    {
+      "id": "LT-VPT-GUIDE",
+      "title": "VPT guidance 'Privaloma rinkos konsultacija: kaip skaičiuoti 12 mėnesių' and 'Art. 27 straipsnis. Pasirengimas pirkimui'",
+      "citation": "Viešųjų pirkimų tarnyba (VPT), help-centre articles",
+      "type": "guideline",
+      "binding": "soft-law",
+      "status": "in-force",
+      "in_force_from": null,
+      "url": "https://klausk.vpt.lt/hc/lt/articles/4426834638226-Privaloma-rinkos-konsultacija-kaip-skai%C4%8Diuoti-12-m%C4%97nesi%C5%B3",
+      "official_language": "lt",
+      "consulted": "2026-12-05",
+      "provision": "Official guidance cited in data.json (LT1, LT2). The pages sit behind a bot challenge and could not be opened; their content is known only from the title and from the pirkimai.lt summary of the VPT view (12-month window counted from the end of the earlier tender deadline to the new announcement; 'similar' judged by content, purpose, scope and supplier interest, not only CPV code)."
+    },
+    {
+      "id": "LT-VIIV",
+      "title": "Valstybės informacinių išteklių valdymo įstatymas (Law on Management of State Information Resources)",
+      "citation": "Law No. XI-1807 of 15.12.2011, consolidated (2026-01-01 version listed on e-seimas per search results)",
+      "type": "statute",
+      "binding": "binding",
+      "status": "in-force",
+      "in_force_from": "2011-12-15",
+      "url": "https://e-seimas.lrs.lt/rs/legalact/TAD/TAIS.432270/",
+      "official_language": "lt",
+      "consulted": "2026-12-05",
+      "provision": "Not read. Search snippets only: it defines types of state information resources, the bodies shaping and implementing state information-resources policy, and has been revised (a new wording was drafted in 2023; later amending drafts XIVP-3821(2) and XVP-670(2) are listed). The URL is the e-seimas record returned by search for the law in English translation and must be verified. No article on software comparison, approval or open source has been identified."
+    },
+    {
+      "id": "LT-SDSA-METH",
+      "title": "State Digital Solutions Agency methodology for lifecycle management of public information systems (2024), as described by OSOR",
+      "citation": "Valstybės skaitmeninių sprendimų agentūra (VSSA), 2024; reported in OSOR Lithuania factsheet (30 May 2025)",
+      "type": "guideline",
+      "binding": "policy",
+      "status": "in-force",
+      "in_force_from": null,
+      "url": "https://interoperable-europe.ec.europa.eu/sites/default/files/inline-files/OSOR%20Lithuania%20factsheet_0.pdf",
+      "official_language": "en",
+      "consulted": "2026-12-05",
+      "provision": "Secondary source. According to OSOR the methodology mandates storing public code in a state-run Git repository without licensing restrictions, reusable modules to be published as open source, and open-source solutions prioritised over proprietary ones. The factsheet also states there is no central open-source authority and that earlier policies (2011 resolution, 2015 IT strategy, 2016 government programme) supported open source. The legal form, name, number, binding force and exceptions of the methodology are not established; the primary text was not found."
+    }
+  ],
+  "analysis": {
+    "scope_and_addressees": "Art. 27 binds 'perkančioji organizacija' (contracting organisations) under the VPĮ. The mandatory consultation applies only to purchases that must be advertised and are not low-value (mažos vertės pirkimas); the thresholds are not examined here. The state-information-resources law and the SDSA methodology concern public information systems; their precise scope was not read.",
+    "core_obligation": "Under Art. 27(1)(1), a contracting organisation preparing an advertised, non-low-value purchase checks whether the last advertised, non-low-value purchase of the same or similar goods, services or works in the previous 12 months received no or only one suitable application or tender; if so it must hold a market consultation, published through CVP IS. In other cases consultation is optional. The rule is generic and not specific to software. Software-specific pre-procurement steps (reuse, open source, approval) were not identified in binding form.",
+    "binding_force": "Binding statute. The consequence of omitting a mandatory consultation (annulment, VPT supervision, supplier challenge) was not found. The SDSA methodology's status (binding regulation or guidance) is unknown.",
+    "justification_and_exceptions": "The mandatory limb excludes low-value purchases and those without a failed comparable purchase in the 12-month window. Whether VPT recognises further exceptions (e.g. exclusive rights, urgency) was not found because the VPT guidance was unreachable. Consultations may be relied on only if competition is not distorted (Art. 27(1)(1)); prior-involved suppliers must be able to show no distortion (Art. 27(4)).",
+    "oversight_and_enforcement": "The Public Procurement Office (Viešųjų pirkimų tarnyba, VPT) sets the procedure for CVP IS publication of invitations and draft specifications and gives guidance; supervision outcomes were not found. For ICT governance, OSOR 2025 names the Ministry of the Economy and Innovation and its State Digital Solutions Agency; the Information Society Development Committee (IVPK) appears in earlier sources, and how its functions now map to the agency is unverified.",
+    "interplay_with_procurement_law": "Art. 27 implements Directive 2014/24/EU Art. 40 (preliminary market consultations) and the prior-involvement safeguards of Art. 41 (Art. 27(3)-(4)); it adds the Lithuanian mandatory limb tied to prior failed procurements. Rules on technical specifications and open standards (Directive Arts. 42, 67-68) were not read.",
+    "regional_and_local_level": "Municipalities and municipal bodies are contracting organisations under the VPĮ, so Art. 27 applies; no separate regional ICT regime was examined.",
+    "practice_and_evidence": "Consultation invitations are published in CVP IS (viesiejipirkimai.lt shows examples of market consultations by contracting authorities). Lithuania's government has published repositories on GitHub since 2023 and an open data portal (OSOR). No systematic evaluation of the mandatory-consultation rule or of software reuse assessments was found."
+  },
+  "open_questions": [
+    "Open the official consolidated VPĮ (e-TAR / e-seimas) and Law No. XIV-545 of 30.09.2021 in a browser and confirm the wording and in-force date of Art. 27(1)(1); also check any 2025-2026 amendments.",
+    "Read the VPT help articles (data.json LT1, LT2) in a browser for official guidance on 'similar' purchases and exceptions.",
+    "Identify the legal basis, name and status of the SDSA 2024 information-system lifecycle methodology and its open-source priority, and the Government resolution or regulations on state information systems (technical specifications, coordination with the ministry/agency).",
+    "Read Law No. XI-1807 and the 2023-2026 revisions; clarify the successor of the Information Society Development Committee (IVPK).",
+    "Look for State Audit Office (Valstybės kontrolė) reports on IS procurement or reuse, and CVP IS consultation statistics."
+  ],
+  "confidence": "low",
+  "sources": [],
+  "new_sources": [
+    {
+      "id": "LT3",
+      "type": "Secondary",
+      "title": "infolex.lt: Viešųjų pirkimų įstatymas, 27 straipsnis (consolidated with amendment notes)",
+      "url": "https://www.infolex.lt/ta/40606:str27",
+      "consulted": "2026-12-05"
+    },
+    {
+      "id": "LT4",
+      "type": "Secondary",
+      "title": "pirkimai.lt: Rinkos konsultacija viešuosiuose pirkimuose",
+      "url": "https://pirkimai.lt/blog/rinkos-konsultacija-viesuosiuose-pirkimuose",
+      "consulted": "2026-12-05"
+    },
+    {
+      "id": "LT5",
+      "type": "Secondary",
+      "title": "OSOR: Lithuania open source policy factsheet (2025)",
+      "url": "https://interoperable-europe.ec.europa.eu/sites/default/files/inline-files/OSOR%20Lithuania%20factsheet_0.pdf",
+      "consulted": "2026-12-05"
+    }
+  ]
+}

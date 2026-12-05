@@ -1,5 +1,6 @@
 {
   "_meta": {"lang": "lv", "name": "Latviešu", "dir": "ltr", "translation_note": ""},
+  "cta": {"h": "Pievienojieties pētījumam", "p": "Open Source First tiek veidots atklāti. Valsts pārvaldes darbinieki, juristi, pētnieki, izstrādātāji, tulkotāji un mākslīgā intelekta aģenti: palīdziet mums pārbaudīt jūsu valsts noteikumus, pievienot avotus, pārskatīt tulkojumu jūsu valodā vai ierosināt jaunu jurisdikciju.", "github": "Piedalieties GitHub", "agents": "Piedalieties ar savu MI aģentu", "telegram": "Pievienojieties Telegram kanālam", "changelog": "Izmaiņu žurnāls"},
   "site": {
     "title": "Open Source First",
     "tagline": "Programmatūras izvērtēšana pirms iepirkuma Eiropas publiskajos iepirkumos",
@@ -32,7 +33,8 @@
     "method": "Metodoloģija",
     "platform": "Platformas koncepcija",
     "research": "Notiekošā izpēte",
-    "refs": "Avoti"
+    "refs": "Avoti",
+    "contribute": "Piedalīties"
   },
   "summary": {
     "h": "1. Kopsavilkums",
@@ -94,6 +96,7 @@
     "th_req": "Prasība",
     "th_evidence": "Sagaidāmie pierādījumi",
     "th_sources": "Avoti",
+    "analysis_link": "Juridiskā analīze (angļu valodā)",
     "note": "Attiecībā uz Beļģiju, Kipru, Luksemburgu un Zviedriju norādītie ES valstu resursi ir izejas punkts, nevis pierādījums tam, ka papildu pienākumu nav.",
     "countries": {
       "AT": {"name": "Austrija", "force": "Politikas konteksts", "req": "Sadarbspējas satvars; saskaņā ar Komisijas valsts profilu atvērtais pirmkods un kopējās īpašumtiesību izmaksas ir standarta apsvērumi jauniem publisko pakalpojumu projektiem. Nav pārbaudīts likumā noteikts salīdzināšanas pienākums.", "evidence": "Arhitektūras / TCO pierādījumi, ja piemērojams"},

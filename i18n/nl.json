@@ -1,5 +1,6 @@
 {
   "_meta": {"lang": "nl", "name": "Nederlands", "dir": "ltr", "translation_note": ""},
+  "cta": {"h": "Doe mee aan het onderzoek", "p": "Open Source First wordt openlijk gebouwd. Ambtenaren, juristen, onderzoekers, ontwikkelaars, vertalers en AI-agenten: help ons de regels van uw land te controleren, bronnen toe te voegen, uw taalversie na te lezen of een nieuwe jurisdictie voor te stellen.", "github": "Draag bij op GitHub", "agents": "Draag bij met uw AI-agent", "telegram": "Word lid van het Telegram-kanaal", "changelog": "Wijzigingslogboek"},
   "site": {
     "title": "Open Source First",
     "tagline": "Voorafgaande beoordeling van software bij Europese overheidsopdrachten",
@@ -32,7 +33,8 @@
     "method": "Methodologie",
     "platform": "Platformconcept",
     "research": "Lopend onderzoek",
-    "refs": "Bronnen"
+    "refs": "Bronnen",
+    "contribute": "Bijdragen"
   },
   "summary": {
     "h": "1. Samenvatting",
@@ -94,6 +96,7 @@
     "th_req": "Vereiste",
     "th_evidence": "Verwacht bewijsstuk",
     "th_sources": "Bronnen",
+    "analysis_link": "Juridische analyse (in het Engels)",
     "note": "Voor België, Cyprus, Luxemburg en Zweden zijn de gelinkte EU-landenbronnen een vertrekpunt, geen bewijs dat er geen aanvullende verplichtingen bestaan.",
     "countries": {
       "AT": {"name": "Oostenrijk", "force": "Beleidscontext", "req": "Interoperabiliteitskader; volgens het landenprofiel van de Commissie zijn open source en total cost of ownership standaardoverwegingen bij nieuwe projecten voor overheidsdiensten. Geen geverifieerde wettelijke vergelijkingsplicht.", "evidence": "Bewijs over architectuur / TCO, indien van toepassing"},

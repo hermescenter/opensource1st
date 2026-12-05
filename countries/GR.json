@@ -1,0 +1,73 @@
+{
+  "code": "GR",
+  "name": "Greece",
+  "status": "agent-draft",
+  "last_verified": "2026-12-05",
+  "categories": [
+    "C"
+  ],
+  "summary": "Law 4727/2020 (ΦΕΚ Α' 184/23.09.2020) requires every ICT project, whatever its funding, to be aligned with the Digital Transformation Bible (Βίβλος Ψηφιακού Μετασχηματισμού) and to obtain a relevance certificate (βεβαίωση συνάφειας) and pre-approval of the technical sheet (τεχνικό δελτίο) from the Ministry of Digital Governance (Art. 6). Art. 88(2) separately requires software development contracts to deliver source code and adaptation/publication rights. No comparative-assessment or open-source-first duty was identified.",
+  "existing_entry_check": {
+    "verdict": "corrected",
+    "notes": "Art. 6 read in the ΦΕΚ copy: it is a statutory duty, not only an OECD-described practice, and it also covers pre-approval of technical sheets with deemed approval after 20/30 working days. Art. 88(2) (source code and reuse/publication rights in software contracts) is missing from the row. Codification (Law 5321/2026 per taxheaven) means article numbers may have changed; the ΦΕΚ A' 184 text is the original.",
+    "proposed_text": "Law 4727/2020 Art. 6: all ICT projects must align with the Digital Transformation Bible and obtain a relevance certificate and technical-sheet pre-approval from the Ministry of Digital Governance; Art. 88(2): software contracts must deliver source code and reuse rights."
+  },
+  "instruments": [
+    {
+      "id": "GR-L4727-6",
+      "title": "Law 4727/2020 on Digital Governance, Art. 6 (alignment of ICT projects with the Bible; Βεβαίωση συνάφειας)",
+      "citation": "Ν. 4727/2020, ΦΕΚ Α' 184/23.09.2020",
+      "type": "statute",
+      "binding": "binding",
+      "status": "in-force",
+      "in_force_from": null,
+      "url": "https://aped.gov.gr/wp-content/uploads/N.4727.pdf",
+      "official_language": "el",
+      "provision": "Art. 6(1): all ICT projects, irrespective of funding source, must be aligned with the Bible's principles and directions. The General Secretariat for Digital Governance and Simplification of Procedures (a) issues a relevance certificate within 20 working days of submission of the project proposal and (b) pre-approves project technical sheets within 30 working days; for similar projects under multi-beneficiary funding calls the certificate is given on the draft call. After the deadlines lapse, the proposal is deemed accepted. Art. 6(2): not applicable to Art. 44(1) of Law 4635/2019 actions or to projects of bodies managing the government clouds (Art. 87). Arts. 7-8 create the Coordination Committee and the Executive Network of Digital Action Officers.",
+      "consulted": "2026-12-05"
+    },
+    {
+      "id": "GR-L4727-88",
+      "title": "Law 4727/2020, Art. 88 (registry of software and software development contracts)",
+      "citation": "Ν. 4727/2020, Art. 88(1)-(2)",
+      "type": "statute",
+      "binding": "binding",
+      "status": "in-force",
+      "in_force_from": null,
+      "url": "https://aped.gov.gr/wp-content/uploads/N.4727.pdf",
+      "official_language": "el",
+      "provision": "Art. 88(1): a registry of public-sector ICT infrastructure, systems and software, including licences and IP rights, is kept at the General Secretariat of Information Systems of Public Administration. Art. 88(2): contracts for developing software for public bodies must provide that the delivered software includes source code and documentation, to be entered in the registry, and is delivered on terms allowing the body to study, adapt, improve and publish or distribute improvements, unless this impedes its mission, conflicts with state secrets or intellectual property protection.",
+      "consulted": "2026-12-05"
+    }
+  ],
+  "analysis": {
+    "scope_and_addressees": "Art. 6: all ICT projects of the public sector regardless of funding source (excluding the listed carve-outs). Art. 88: public-sector bodies contracting software development.",
+    "core_obligation": "Before proceeding, obtain the Ministry's relevance certificate and technical-sheet pre-approval; in software development contracts, require source code, documentation and adaptation/publication rights. No explicit step for comparative assessment of existing or open-source products was found.",
+    "binding_force": "Binding statute. Deemed approval after 20/30 working days limits the gate's blocking effect. Sanctions for non-compliance were not identified.",
+    "justification_and_exceptions": "Art. 88(2) allows derogation where publication hinders the body's mission, state secrets or IP protection. Art. 6(2) carves out government-cloud operators and Law 4635/2019 Art. 44(1) actions.",
+    "oversight_and_enforcement": "Ministry of Digital Governance (General Secretariat for Digital Governance and Simplification of Procedures; Secretariat of Information Systems for the registry). Published decisions or audits not identified.",
+    "interplay_with_procurement_law": "Law 4412/2016 (public procurement, transposing Directive 2014/24/EU) was not opened; its technical specification and market consultation provisions are unverified. Art. 6 operates at project proposal/funding stage, before procurement.",
+    "regional_and_local_level": "Applies to the public sector generally, including local government bodies (scope of Art. 107 exclusions not checked). No separate regional regime identified.",
+    "practice_and_evidence": "The OECD report (GR1, not opened: HTTP 403) is described as discussing the relevance certificate. No evidence reviewed on use of Art. 88(2) or the registry. Law 4782/2021, the Bible itself and later amendments (Law 5321/2026 codification) were not read."
+  },
+  "open_questions": [
+    "Read the current codified text (Law 5321/2026 per taxheaven) to confirm Arts. 6 and 88 are unchanged.",
+    "Read Law 4412/2016 on technical specifications, market consultation and Law 4782/2021 changes.",
+    "Check whether the registry of Art. 88(1) is operating and whether source code deliveries are published.",
+    "Read the Bible (Βίβλος Ψηφιακού Μετασχηματισμού) and ministry decisions on open-source and ICT approvals; the opengov.gr page returned 403.",
+    "Open the OECD report (GR1) which returned 403."
+  ],
+  "confidence": "medium",
+  "sources": [
+    "GR1"
+  ],
+  "new_sources": [
+    {
+      "id": "GR2",
+      "type": "Legislation",
+      "title": "Ν. 4727/2020, ΦΕΚ Α' 184/23.09.2020 (copy hosted by aped.gov.gr)",
+      "url": "https://aped.gov.gr/wp-content/uploads/N.4727.pdf",
+      "consulted": "2026-12-05"
+    }
+  ]
+}

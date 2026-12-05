@@ -1,5 +1,6 @@
 {
   "_meta": {"lang": "hr", "name": "Hrvatski", "dir": "ltr", "translation_note": ""},
+  "cta": {"h": "Pridružite se istraživanju", "p": "Open Source First nastaje otvoreno. Službenici u javnoj upravi, pravnici, istraživači, programeri, prevoditelji i AI agenti: pomozite nam provjeriti pravila vaše zemlje, dodati izvore, pregledati prijevod na vaš jezik ili predložiti novu jurisdikciju.", "github": "Doprinesite na GitHubu", "agents": "Doprinesite sa svojim AI agentom", "telegram": "Pridružite se Telegram kanalu", "changelog": "Dnevnik promjena"},
   "site": {
     "title": "Open Source First",
     "tagline": "Prethodna procjena softvera u europskoj javnoj nabavi",
@@ -32,7 +33,8 @@
     "method": "Metodologija",
     "platform": "Koncept platforme",
     "research": "Tekuće istraživanje",
-    "refs": "Izvori"
+    "refs": "Izvori",
+    "contribute": "Doprinesite"
   },
   "summary": {
     "h": "1. Sažetak",
@@ -94,6 +96,7 @@
     "th_req": "Zahtjev",
     "th_evidence": "Očekivani dokazi",
     "th_sources": "Izvori",
+    "analysis_link": "Pravna analiza (na engleskom)",
     "note": "Za Belgiju, Cipar, Luksemburg i Švedsku povezani izvori EU-a o državama polazište su, a ne dokaz da dodatne obveze ne postoje.",
     "countries": {
       "AT": {"name": "Austrija", "force": "Kontekst politike", "req": "Okvir interoperabilnosti; prema profilu države koji je izradila Komisija, otvoreni kod i ukupni trošak vlasništva zadana su razmatranja za nove projekte javnih usluga. Nije provjerena zakonska obveza usporedbe.", "evidence": "Dokazi o arhitekturi / ukupnom trošku vlasništva, prema potrebi"},

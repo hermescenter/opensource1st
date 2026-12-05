@@ -1,6 +1,6 @@
 {
-  "snapshot": "2026-11-27",
-  "version": "0.1.0",
+  "snapshot": "2026-12-05",
+  "version": "0.2.0",
   "countries": [
     {"code":"AT","cats":["D"],"src":["AT1","EU4"]},
     {"code":"BE","cats":["E"],"src":["BE1","EU5","EU4"]},

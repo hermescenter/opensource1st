@@ -1,5 +1,6 @@
 {
   "_meta": {"lang": "ga", "name": "Gaeilge", "dir": "ltr", "translation_note": ""},
+  "cta": {"h": "Bígí páirteach sa taighde", "p": "Tá Open Source First á fhorbairt go hoscailte. Oifigigh phoiblí, dlíodóirí, taighdeoirí, forbróirí, aistritheoirí agus gníomhairí AI: cabhraígí linn rialacha bhur dtíre a fhíorú, foinsí a chur leis, bhur dteanga a athbhreithniú nó dlínse nua a mholadh.", "github": "Cuir le GitHub", "agents": "Cuir leis le do ghníomhaire AI", "telegram": "Bí páirteach sa chainéal Telegram", "changelog": "Loga athruithe"},
   "site": {
     "title": "Open Source First",
     "tagline": "Meastóireacht ar bhogearraí roimh sholáthar poiblí Eorpach",
@@ -32,7 +33,8 @@
     "method": "Modheolaíocht",
     "platform": "Coincheap an ardáin",
     "research": "Taighde leanúnach",
-    "refs": "Tagairtí"
+    "refs": "Tagairtí",
+    "contribute": "Cuir leis"
   },
   "summary": {
     "h": "1. Achoimre feidhmiúcháin",
@@ -94,6 +96,7 @@
     "th_req": "Ceanglas",
     "th_evidence": "Fianaise a mheastar",
     "th_sources": "Foinsí",
+    "analysis_link": "Anailís dhlíthiúil (i mBéarla)",
     "note": "I gcás na Beilge, na Cipire, Lucsamburg agus na Sualainne, is pointí tosaigh iad acmhainní tíre nasctha an AE, ní cruthúnas nach bhfuil aon dualgais bhreise ann.",
     "countries": {
       "AT": {"name": "An Ostair", "force": "Comhthéacs beartais", "req": "Creat idir-inoibritheachta; is breithnithe réamhshocraithe iad OSS agus costas iomlán na húinéireachta do thionscadail nua seirbhíse poiblí, de réir phróifíl tíre an Choimisiúin. Ní dualgas reachtúil comparáide fíoraithe é.", "evidence": "Fianaise ailtireachta / TCO de réir mar is infheidhme"},

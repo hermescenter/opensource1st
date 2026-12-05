@@ -1,0 +1,21 @@
+<!doctype html>
+<!-- Source for assets/logo-512.png, assets/apple-touch-icon.png and brand/telegram-logo-512.png. Render with scripts/og/render.sh.
+     Content stays inside the central circle so Telegram's round crop does not cut anything. -->
+<html><head><meta charset="utf-8"><style>
+*{margin:0;box-sizing:border-box}html,body{width:512px;height:512px;overflow:hidden}
+body{background:#1f3a8a;background:radial-gradient(circle at 70% 20%,#2c4fb8 0%,#1f3a8a 45%,#0f1f4d 100%);
+ font-family:"Liberation Sans","DejaVu Sans",Arial,sans-serif;position:relative}
+svg{position:absolute;inset:0}
+.t{position:absolute;left:0;right:0;top:0;bottom:0;display:flex;align-items:center;justify-content:center;flex-direction:column}
+.os{color:#fff;font-weight:800;font-size:150px;line-height:1;letter-spacing:-4px;margin-top:-6px}
+.os sup{color:#ffd34d;font-size:62px;letter-spacing:0;vertical-align:top;position:relative;top:8px;margin-left:4px}
+.sub{color:#dbe4ff;font-weight:700;font-size:20px;letter-spacing:.14em;text-transform:uppercase;margin-top:6px}
+</style></head><body>
+<svg viewBox="-256 -256 512 512"><g fill="#ffd34d" id="s"></g></svg>
+<div class="t"><div class="os">OS<sup>1st</sup></div><div class="sub">Open Source First</div></div>
+<script>
+var p='';for(var i=0;i<12;i++){var a=i*Math.PI/6,x=205*Math.sin(a),y=-205*Math.cos(a),s='';
+ for(var k=0;k<10;k++){var r=k%2?6:15,b=k*Math.PI/5;s+=(x+r*Math.sin(b)).toFixed(1)+','+(y-r*Math.cos(b)).toFixed(1)+' '}
+ p+='<polygon points="'+s+'"/>'}
+document.getElementById('s').innerHTML=p;
+</script></body></html>

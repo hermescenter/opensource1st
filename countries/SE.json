@@ -1,0 +1,109 @@
+{
+  "code": "SE",
+  "name": "Sweden",
+  "status": "agent-draft",
+  "last_verified": "2026-12-05",
+  "categories": ["E"],
+  "summary": "No Swedish statute or ordinance requiring a comparative assessment, reuse check, open-source priority or prior approval before acquiring software was identified; this is a research gap, not a finding that none exists. The Public Procurement Act (2016:1145) contains only the generic Directive 2014/24/EU rules read: a rule on suppliers involved in preparation (4 kap. 8 §) and technical-specification rules (9 kap. 1-7 §§); a provision on preliminary market consultation was not located and needs re-checking. Open-source preference exists only as agency-level policy: Digg's own guideline for open software (decided 7 April 2026) binds Digg alone, and Upphandlingsmyndigheten answers on open source are non-binding guidance. The Swedish National Audit Office (Riksrevisionen) report RiR 2025:8 on strategic state digitalisation projects recommends reuse of existing building blocks but is not an open-source audit.",
+  "existing_entry_check": {
+    "verdict": "confirmed",
+    "notes": "The existing row (Public Procurement Act 2016:1145; general procurement preparation; no nationwide software-specific equivalent verified) is consistent with what was found. Added context: Digg's internal open-software policy and guideline (2026), Upphandlingsmyndigheten's Q&A on open source and the tendering duty, and the 2025-2026 reorganisation of Digg. The search was not exhaustive for ordinances on state agencies (see open questions), so the 'Open research question' label should stay.",
+    "proposed_text": null
+  },
+  "instruments": [
+    {
+      "id": "SE-LOU-2016-1145",
+      "title": "Public Procurement Act (LOU), 4 kap. 1-2, 8 §§; 9 kap. 1-7 §§",
+      "citation": "Lag (2016:1145) om offentlig upphandling (Riksdag consolidated text; header states amended up to SFS 2026:1979)",
+      "type": "statute",
+      "binding": "binding",
+      "status": "in-force",
+      "in_force_from": "2017-01-01",
+      "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/lag-20161145-om-offentlig-upphandling_sfs-2016-1145/",
+      "official_language": "sv",
+      "consulted": "2026-12-05",
+      "provision": "4 kap. 1 §: contracting authorities must treat suppliers equally and non-discriminatorily and act transparently, with proportionality and mutual recognition. 4 kap. 2 §: a procurement must not be designed to limit competition so as to favour or disfavour certain suppliers unduly. 4 kap. 8 §: if a candidate or tenderer took part in the preparation, the others must be informed of relevant information given and the participant may be excluded only if no other way ensures equal treatment (implements Directive 2014/24/EU Art. 41). 9 kap. 1 §: required characteristics must be set out as *tekniska specifikationer*. 9 kap. 3-5 §§: performance or functional requirements, or references to standards in descending order (Swedish standard transposing a European standard, European technical assessment, common technical specification, international standard, ...) each followed by 'eller likvärdig'. 9 kap. 6 §: no reference to make, origin, trade mark, patent or type that favours or disfavours suppliers unless justified by the subject or otherwise impossible to describe, then 'eller likvärdigt'. The text read contains no provision on open source, reuse or comparative assessment. A section equivalent to Art. 40 (preliminary market consultation) was not located in the text searched (search for 'marknadsundersökning' returned no hit); this should be re-checked, so no claim is made about it."
+    },
+    {
+      "id": "SE-DIGG-OSS-2026",
+      "title": "Digg: Riktlinje för öppen programvara (internal guideline of the Agency for Digital Government)",
+      "citation": "Myndigheten för digital förvaltning (Digg), Riktlinje för öppen programvara, decided 2026-04-07 by the Director-General (diary no. 2026-02797), valid until 2029-03-06; implements Digg's Policy för öppen programvara",
+      "type": "guideline",
+      "binding": "soft-law",
+      "status": "in-force",
+      "in_force_from": "2026-04-07",
+      "url": "https://www.digg.se/download/18.7069295d19e7ac21c04747/1780485362831/Riktlinje%20f%C3%B6r%20%C3%B6ppen%20programvara.pdf",
+      "official_language": "sv",
+      "consulted": "2026-12-05",
+      "provision": "The guideline is expressly 'ett internt styrdokument' for Digg's own staff and consultants, not for other authorities. When Digg acquires software, 'öppen programvara ska övervägas som ett prioriterat alternativ' (open software is to be considered as a priority option); requirements and solution choice must systematically include openness, reuse, standards and interoperability; reuse of other open software 'ska prioriteras före nyutveckling'; where open software is not suitable or possible 'ska det finnas en dokumenterad motivering' (documented justification); preference for open formats and standards. It states that open software 'behöver i sig inte upphandlas' but related support, adaptation or services may be procured or called off from a framework agreement. It supports compliance with the Interoperability Regulation (EU) 2024/903 (as referenced in the guideline; the Regulation itself was not opened)."
+    },
+    {
+      "id": "SE-UHM-OSS-QA",
+      "title": "Upphandlingsmyndigheten (National Agency for Public Procurement) Q&A on open source: duty to procure and proportionality of an anti-open-source requirement",
+      "citation": "Upphandlingsmyndigheten, Frågeportalen, 'Omfattas öppen källkod av upphandlingsplikt?' (published 20.5.2022, updated 18.8.2025) and 'Får en upphandlande organisation hindra användningen av öppen källkod i upphandling?' (answer 15.6.2022, updated 18.8.2025)",
+      "type": "guideline",
+      "binding": "soft-law",
+      "status": "in-force",
+      "in_force_from": null,
+      "url": "https://www.upphandlingsmyndigheten.se/frageportalen/2616941/omfattas-oppen-kallkod-av-upphandlingsplikt/",
+      "official_language": "sv",
+      "consulted": "2026-12-05",
+      "provision": "First answer (cites LOU 1 kap. 2 and 15 §§ and prop. 2015/16:195 pp. 932-33): procurement law applies only where something is acquired for consideration; acquiring free open source with no counter-performance of economic value generally falls outside LOU, but the authority should check whether any counter-performance is required, and buying consultancy, development, support or operation related to open source is subject to procurement. Second answer: an authority may set the requirements it needs, but they must be proportionate (suitability, necessity, reasonableness); a requirement that the system 'inte i grunden bygga på open source' could be challenged if the supplier shows harm; the agency does not rule on individual cases. Second page URL: https://www.upphandlingsmyndigheten.se/frageportalen/2626744/hindrande-av-oppen-kallkod-i-upphandling-av-biblio/"
+    },
+    {
+      "id": "SE-RIR-2025-8",
+      "title": "Riksrevisionen audit: state strategic digitalisation projects",
+      "citation": "Riksrevisionen, RiR 2025:8 'Statliga strategiska digitaliseringsprojekt - stora gemensamma utmaningar' (PDF created 27.4.2025); government response in skrivelse 2025/26:33 (not opened)",
+      "type": "audit",
+      "binding": "soft-law",
+      "status": "in-force",
+      "in_force_from": null,
+      "url": "https://www.riksrevisionen.se/download/18.572f3faf1966b8b95936aea/1746452855623/RiR-2025-8-rapport.pdf",
+      "official_language": "sv",
+      "consulted": "2026-12-05",
+      "provision": "Audit of 1,094 strategic digitalisation projects reported by agencies. Among recommendations (text read from the PDF): agencies should use cooperation opportunities, 'återanvända befintliga byggblock' (reuse existing building blocks) and connect to existing digital infrastructures such as Ena, and work systematically with steering documents. The report states that Digg manages ready-made digital solutions and common standards within Ena that other agencies can reuse, that Digg has no mandate to tailor support to individual agencies, and that the Government had recently asked PTS and Digg to propose how Digg's tasks could be transferred to PTS. The text does not address open source (searches for 'öppen källkod' and 'öppen programvara' in the PDF returned no hit)."
+    },
+    {
+      "id": "SE-DIGG-TRANSFER",
+      "title": "Government assignment to Digg to prepare transfer of certain tasks to Upphandlingsmyndigheten",
+      "citation": "Regeringen, Uppdrag till Myndigheten för digital förvaltning att förbereda en överföring av vissa uppgifter till Upphandlingsmyndigheten, Fi2025/01826, published 16.12.2025",
+      "type": "decree",
+      "binding": "policy",
+      "status": "pending",
+      "in_force_from": null,
+      "url": "https://regeringen.se/regeringsuppdrag/2025/12/uppdrag-till-myndigheten-for-digital-forvaltning-att-forbereda-en-overforing-av-vissa-uppgifter-till-upphandlingsmyndigheten/",
+      "official_language": "sv",
+      "consulted": "2026-12-05",
+      "provision": "Digg is to prepare the transfer of certain tasks (under 4 § 3 and 5 and 21 § of its instruction ordinance) so that they can be incorporated into Upphandlingsmyndigheten on 1 July 2026, reporting to the Ministry of Finance by 2 February 2026; parts subject to Riksdag approval. The page does not list the tasks or say whether open software support is included. Whether the transfer happened on 1 July 2026 was not verified."
+    }
+  ],
+  "analysis": {
+    "scope_and_addressees": "LOU binds all contracting authorities (*upphandlande myndigheter*): state agencies, municipalities, regions and bodies governed by public law. No nationwide rule specific to software acquisition by these bodies was identified. Digg's guideline binds only Digg's own staff. The Upphandlingsmyndigheten answers and RiR 2025:8 address agencies generally but are non-binding.",
+    "core_obligation": "Not identified as a software-specific duty. General sequence under LOU: define needs and technical specifications as functional/performance requirements or by standards 'eller likvärdig' without brand references (9 kap.), avoid designing a procurement to restrict competition (4 kap. 2 §), and neutralise advantages of suppliers involved in preparation (4 kap. 8 §). Whether to compare reuse, open-source and proprietary options before buying is left to each authority; Digg's own guideline shows one agency applying open software as a 'prioriterat alternativ' with documented justification for departures.",
+    "binding_force": "LOU is binding law. Digg's guideline and policy are internal administrative steering documents (valid to 2029-03-06). Upphandlingsmyndigheten Q&A are advisory and the agency states it does not assess individual cases. RiR 2025:8 contains recommendations to government and agencies, which are not binding on their own.",
+    "justification_and_exceptions": "For LOU technical specifications, brand references are allowed only if justified by the subject matter or otherwise impossible to describe, with 'eller likvärdigt' (9 kap. 6 §). Requirements excluding open source must be proportionate and linked to the subject (Upphandlingsmyndigheten Q&A). Digg's guideline requires a documented justification when open software is unsuitable. No national comply-or-explain regime for other authorities was identified.",
+    "oversight_and_enforcement": "Procurement review is by the administrative courts (överprövning) and, for supervision and fines, by the Swedish Competition Authority (Konkurrensverket) under 21 kap. LOU (chapter heading read; provisions not analysed). Riksrevisionen audits agencies; RiR 2025:8 is an example, and a search result suggested a further 2026 audit of state agencies' IT management (not opened). No audit specifically on open source or software alternative analyses was found; the only open-source link to Riksrevisionen found was a 2016/17 finance-committee handling of open-source motions (search result, not opened).",
+    "interplay_with_procurement_law": "Preliminary market dialogue under Directive 2014/24/EU Art. 40 was not located as a separate LOU section in the text searched; 4 kap. 8 § (Art. 41) and 9 kap. (Arts. 42-43) are present. Open source as such is not mentioned in LOU. Upphandlingsmyndigheten considers that obtaining free open source without counter-performance is outside LOU, whereas support or development services around it are procured. Central purchasing: Kammarkollegiet's Statens inköpscentral has had framework agreements with special open-source terms (2014 agreement per search results) and published a draft 'Öppen källkod med tjänster' framework (consultation October 2025, ref. 23.3-14464-2025); documents not opened, final status unknown.",
+    "regional_and_local_level": "Municipalities and regions are subject to LOU like state authorities; no regional or municipal rule on open source or comparative assessment was reviewed. SKR (Sveriges Kommuner och Regioner) published a guidance on procurement of social-services case systems (search result, not opened); no open-source policy was verified.",
+    "practice_and_evidence": "Limited evidence. Digg has published an open-software policy and guideline (2026) and a code-collaboration platform is referred to in it. RiR 2025:8 reports weaknesses in planning, competence and requirements specification and low reuse of existing infrastructure. No catalogue of published comparative assessments by Swedish authorities was found. Absence of evidence is a research gap."
+  },
+  "open_questions": [
+    "Re-read LOU for any provision equivalent to Directive 2014/24/EU Art. 40 (preliminary market consultation) and review the Upphandlingsmyndigheten guidance on 'dialog' and 'marknadsundersökning'; the keyword search returned nothing but the Riksdag HTML may not have been complete.",
+    "Check ordinances on state agencies (e.g. the general agency ordinance, verksförordningen, and rules on agencies' electronic information exchange and IT), and any rule on use of Ena/reuse of common solutions, for a software-related prior-assessment duty.",
+    "Check Digg's policy and mandate (instruktion) and whether Digg's tasks moved to Upphandlingsmyndigheten (1 July 2026) or to PTS; confirm who now owns open-software guidance for authorities.",
+    "Open skrivelse 2025/26:33 (government response to RiR 2025:8) and the Riksrevisionen 2026 audit of state IT management for relevant recommendations.",
+    "Verify Kammarkollegiet/Statens inköpscentral framework agreements with open-source terms ('Öppen källkod med tjänster') on avropa.se and their award status.",
+    "Open the EU resources linked in the matrix (EU4, EU5, EU6: OSOR country intelligence, Commission procurement country information); they were not opened in this pass.",
+    "Verify the amendment status of LOU after 2026-12-05; the Riksdag header reports amendments up to SFS 2026:1979, which should be confirmed in the Swedish Code of Statutes (SFS)."
+  ],
+  "confidence": "medium",
+  "sources": [],
+  "new_sources": [
+    {"id": "SE1", "type": "Legislation", "title": "Lag (2016:1145) om offentlig upphandling (Sveriges riksdag)", "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/lag-20161145-om-offentlig-upphandling_sfs-2016-1145/", "consulted": "2026-12-05"},
+    {"id": "SE2", "type": "Agency policy", "title": "Digg: Riktlinje för öppen programvara (decided 2026-04-07)", "url": "https://www.digg.se/download/18.7069295d19e7ac21c04747/1780485362831/Riktlinje%20f%C3%B6r%20%C3%B6ppen%20programvara.pdf", "consulted": "2026-12-05"},
+    {"id": "SE3", "type": "Guidance", "title": "Upphandlingsmyndigheten: Omfattas öppen källkod av upphandlingsplikt?", "url": "https://www.upphandlingsmyndigheten.se/frageportalen/2616941/omfattas-oppen-kallkod-av-upphandlingsplikt/", "consulted": "2026-12-05"},
+    {"id": "SE4", "type": "Guidance", "title": "Upphandlingsmyndigheten: Får en upphandlande organisation hindra användningen av öppen källkod i upphandling?", "url": "https://www.upphandlingsmyndigheten.se/frageportalen/2626744/hindrande-av-oppen-kallkod-i-upphandling-av-biblio/", "consulted": "2026-12-05"},
+    {"id": "SE5", "type": "Audit", "title": "Riksrevisionen RiR 2025:8, Statliga strategiska digitaliseringsprojekt", "url": "https://www.riksrevisionen.se/download/18.572f3faf1966b8b95936aea/1746452855623/RiR-2025-8-rapport.pdf", "consulted": "2026-12-05"},
+    {"id": "SE6", "type": "Government decision", "title": "Regeringen: uppdrag till Digg att förbereda överföring av vissa uppgifter till Upphandlingsmyndigheten (Fi2025/01826)", "url": "https://regeringen.se/regeringsuppdrag/2025/12/uppdrag-till-myndigheten-for-digital-forvaltning-att-forbereda-en-overforing-av-vissa-uppgifter-till-upphandlingsmyndigheten/", "consulted": "2026-12-05"}
+  ]
+}

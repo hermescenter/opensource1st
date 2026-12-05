@@ -1,114 +1,37 @@
 #!/usr/bin/env python3
 """Build the Open Source First static site.
 
-Reads ``data.json`` (language-neutral facts) and ``i18n/<lang>.json`` (all
-translatable text), and writes ``_site/<lang>/index.html`` for every
-language plus a root language picker, assets, optional CNAME, a multilingual
-sitemap, robots.txt and llms.txt / llms-full.txt for LLM crawlers.
-Missing keys in a translation fall back to English, so a partial
-translation never breaks the build.
+Reads ``data.json`` (language-neutral facts), ``i18n/<lang>.json`` (all translatable text) and
+``countries/*.json`` (per-jurisdiction legal analyses) and writes into ``_site/``:
+
+* ``<lang>/index.html`` (+ ``index.md``) for every language, and a root landing page / language picker;
+* ``en/country/<cc>/`` analysis pages, ``en/changelog/``, ``changelog.atom``;
+* ``api/countries.json`` and ``api/countries/<cc>.json``, ``data.json``;
+* ``sitemap.xml`` (hreflang + images + lastmod), ``robots.txt``, ``llms.txt``, ``llms-full.txt``, IndexNow key file.
+
+Missing keys in a translation fall back to English, so a partial translation never breaks the build.
 """
 from __future__ import annotations
 
-import html
 import json
-import re
-import os
 import shutil
-import subprocess
 import sys
-from html.parser import HTMLParser
-from pathlib import Path
 
-ROOT = Path(__file__).resolve().parent.parent
-OUT = ROOT / "_site"
-# Custom domain (e.g. opensource1st.hermescenter.org): set OS1ST_DOMAIN once DNS is in place.
-DOMAIN = os.environ.get("OS1ST_DOMAIN", "").strip()
-BASE = f"https://{DOMAIN}" if DOMAIN else "https://hermescenter.github.io/opensource1st"
-REPO = "https://github.com/hermescenter/opensource1st"
-OG_IMAGE = "assets/og-image.jpg"  # 1200x630, rendered by scripts/og/render.sh
-PUBLISHER = {"@type": "Organization", "name": "Hermes Center for Transparency and Digital Human Rights",
-             "url": "https://www.hermescenter.org/"}
-LICENSE = "https://creativecommons.org/licenses/by/4.0/"
-LOCALES = {"bg": "bg_BG", "cs": "cs_CZ", "da": "da_DK", "de": "de_DE", "el": "el_GR", "en": "en_GB", "es": "es_ES",
-           "et": "et_EE", "fi": "fi_FI", "fr": "fr_FR", "ga": "ga_IE", "hr": "hr_HR", "hu": "hu_HU", "it": "it_IT",
-           "lt": "lt_LT", "lv": "lv_LV", "mt": "mt_MT", "nl": "nl_NL", "pl": "pl_PL", "pt": "pt_PT", "ro": "ro_RO",
-           "sk": "sk_SK", "sl": "sl_SI", "sv": "sv_SE"}
+sys.path.insert(0, str(__import__("pathlib").Path(__file__).resolve().parent))
+from common import BASE, CONFIG, DOMAIN, OUT, REPO, ROOT, e, html_to_text, last_modified, merge, rich, table  # noqa: E402
+from pages import changelog_page, country_page, cta, parse_changelog  # noqa: E402
+from seo import atom, dataset_node, graph, head_meta, llms_txt, robots, sitemap  # noqa: E402
 
 
-def last_modified(fallback: str) -> str:
-    """Date of the last git commit (YYYY-MM-DD), else ``fallback``."""
-    try:
-        out = subprocess.run(["git", "log", "-1", "--format=%cs"], cwd=ROOT, capture_output=True, text=True, check=True)
-        return out.stdout.strip() or fallback
-    except (OSError, subprocess.CalledProcessError):
-        return fallback
+def name_cell(code: str, name: str, m: dict, have: set[str]) -> str:
+    """Country name cell; links to the English legal analysis when one exists."""
+    if code not in have:
+        return f"<span class=cn>{e(name)}</span>"
+    return (f'<a class=cn href="../en/country/{code.lower()}/" hreflang="en" lang="en" '
+            f'title="{e(m["analysis_link"])}">{e(name)}</a> <span class=an aria-hidden=true>⚖</span>')
 
 
-def social(lang: str, title: str, desc: str, url: str, avail: list[str], modified: str, kind: str = "WebPage") -> str:
-    """Open Graph / Twitter card / JSON-LD tags for link previews and search engines."""
-    img = f"{BASE}/{OG_IMAGE}"
-    alt_loc = "".join(f'<meta property="og:locale:alternate" content="{LOCALES[c]}">' for c in avail if c != lang and c in LOCALES)
-    ld = {"@context": "https://schema.org", "@type": kind, "name": title, "headline": title, "description": desc,
-          "url": url, "inLanguage": lang, "image": img, "dateModified": modified, "license": LICENSE,
-          "publisher": PUBLISHER, "author": PUBLISHER, "isAccessibleForFree": True,
-          "about": ["Public procurement", "Open-source software", "Software reuse", "European Union law"],
-          "isPartOf": {"@type": "WebSite", "name": "Open Source First", "url": f"{BASE}/"}}
-    if kind == "WebPage":
-        ld["mainEntity"] = {"@type": "Dataset", "name": "Open Source First — EU software pre-procurement legal matrix",
-                            "description": desc, "url": url, "license": LICENSE, "creator": PUBLISHER,
-                            "spatialCoverage": "European Union",
-                            "distribution": {"@type": "DataDownload", "encodingFormat": "application/json",
-                                             "contentUrl": f"{BASE}/data.json"}}
-    return (f'<meta name="theme-color" content="#1f3a8a">'
-            f'<meta property="og:type" content="website"><meta property="og:site_name" content="Open Source First">'
-            f'<meta property="og:title" content="{e(title)}"><meta property="og:description" content="{e(desc)}">'
-            f'<meta property="og:url" content="{url}"><meta property="og:locale" content="{LOCALES.get(lang, lang)}">{alt_loc}'
-            f'<meta property="og:image" content="{img}"><meta property="og:image:secure_url" content="{img}">'
-            f'<meta property="og:image:type" content="image/jpeg"><meta property="og:image:width" content="1200">'
-            f'<meta property="og:image:height" content="630"><meta property="og:image:alt" content="{e(title)}">'
-            f'<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="{e(title)}">'
-            f'<meta name="twitter:description" content="{e(desc)}"><meta name="twitter:image" content="{img}">'
-            f'<meta name="twitter:image:alt" content="{e(title)}">'
-            f'<link rel="alternate" type="application/json" href="{BASE}/data.json" title="Data (JSON)">'
-            f'<link rel="alternate" type="text/plain" href="{BASE}/llms-full.txt" title="Full English text for LLMs">'
-            f'<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False).replace("</", "<\\/")}</script>')
-
-
-def merge(base: dict, over: dict) -> dict:
-    """Deep-merge ``over`` onto ``base`` (English fallback for missing keys)."""
-    out = dict(base)
-    for k, v in over.items():
-        if isinstance(v, dict) and isinstance(base.get(k), dict):
-            out[k] = merge(base[k], v)
-        else:
-            out[k] = v
-    return out
-
-
-def e(s: object) -> str:
-    """Escape plain text."""
-    return html.escape(str(s), quote=True)
-
-
-def rich(s: str, refs: dict) -> str:
-    """Render trusted inline markup (<strong>/<em>) and turn [XX1] into links."""
-    s = re.sub(r"<(?!/?(strong|em)>)", "&lt;", s)
-    return re.sub(
-        r"\[([A-Z]{2}\d)\]",
-        lambda m: f'<a class="ref" href="#ref-{m[1]}">{m[1]}</a>' if m[1] in refs else m[0],
-        s,
-    )
-
-
-def table(head: list[str], rows: list[list], cls: str = "") -> str:
-    """Render a simple accessible table."""
-    th = "".join(f"<th scope=col>{e(h)}</th>" for h in head)
-    body = "".join("<tr>" + "".join(f"<td>{c}</td>" for c in r) + "</tr>" for r in rows)
-    return f'<div class="tw"><table class="{cls}"><thead><tr>{th}</tr></thead><tbody>{body}</tbody></table></div>'
-
-
-def page(lang: str, t: dict, data: dict, langs: dict, avail: list[str], modified: str) -> str:
+def page(lang: str, t: dict, data: dict, langs: dict, avail: list[str], modified: str, have: set[str]) -> str:
     """Render one language edition."""
     refs = dict(data["refs"])
     R = lambda s: rich(s, refs)  # noqa: E731
@@ -128,7 +51,7 @@ def page(lang: str, t: dict, data: dict, langs: dict, avail: list[str], modified
         tags = "".join(f'<span class="tag t{x}" title="{e(cat[x])}">{x}</span>' for x in c["cats"])
         srcs = " ".join(f'<a class="ref" href="#ref-{r}">{r}</a>' for r in c["src"])
         rows.append(
-            f'<tr data-cats="{" ".join(c["cats"])}"><th scope=row><span class=cn>{e(ct["name"])}</span> '
+            f'<tr data-cats="{" ".join(c["cats"])}"><th scope=row>{name_cell(c["code"], ct["name"], m, have)} '
             f'<span class=cc>{c["code"]}</span></th><td>{tags}</td><td>{e(ct["force"])}</td>'
             f'<td>{e(ct["req"])}</td><td>{e(ct["evidence"])}</td><td>{srcs}</td></tr>'
         )
@@ -167,6 +90,13 @@ def page(lang: str, t: dict, data: dict, langs: dict, avail: list[str], modified
     strings = json.dumps({"count": m["count"], "check": me["check_count"], "cat": cat, "th": [
         m["th_state"], m["th_type"], m["th_force"], m["th_req"], m["th_evidence"], m["th_sources"]]}, ensure_ascii=False)
 
+    url = f"{BASE}/{lang}/"
+    ld = graph(lang, s["doc_title"], s["description"], url, modified, "WebPage",
+               [("Open Source First", f"{BASE}/"), (f"{s['title']} ({lang})", url)], avail,
+               extra=[dataset_node(s["description"], modified, len(have), data["version"])],
+               page_extra={"mainEntity": {"@id": f"{BASE}/#dataset"}})
+    head = head_meta(lang, s["doc_title"], s["description"], url, avail, ld, md_href="index.md")
+
     return f"""<!doctype html>
 <html lang="{lang}" dir="{t['_meta'].get('dir', 'ltr')}">
 <head>
@@ -175,7 +105,7 @@ def page(lang: str, t: dict, data: dict, langs: dict, avail: list[str], modified
 <meta name="description" content="{e(s['description'])}">
 <link rel="canonical" href="{BASE}/{lang}/">{alt}
 <link rel="alternate" hreflang="x-default" href="{BASE}/">
-{social(lang, s['doc_title'], s['description'], f"{BASE}/{lang}/", avail, modified)}
+{head}
 <link rel="icon" href="../assets/favicon.svg"><link rel="stylesheet" href="../assets/style.css">
 </head>
 <body>
@@ -230,164 +160,42 @@ def page(lang: str, t: dict, data: dict, langs: dict, avail: list[str], modified
 
 <section id="refs"><h2>{e(rf['h'])}</h2><p>{e(rf['intro'])} <b>{e(rf['count'].format(n=len(data['refs'])))}</b></p>
 <ol class="refs">{reflist}</ol><p class="note">{e(rf['verification'])}</p></section>
+{cta(t, "../")}
 </main>
-<footer class="foot"><div class="wrap">{e(s['footer'])} · <a href="{REPO}">GitHub</a></div></footer>
+<footer class="foot"><div class="wrap">{e(s['footer'])} · <a href="{REPO}">GitHub</a> · <a href="../en/changelog/" hreflang="en">{e(t['cta']['changelog'])}</a></div></footer>
 <script>window.I18N={strings};</script><script src="../assets/app.js"></script>
 </body></html>"""
 
 
-def root_index(langs: dict, avail: list[str], en: dict, modified: str) -> str:
-    """Language picker that auto-redirects to the browser's preferred language."""
+
+def root_index(langs: dict, avail: list[str], en: dict, data: dict, modified: str, countries: list[dict]) -> str:
+    """Landing page and language picker (x-default). Redirects only browsers whose preferred language is a non-English edition."""
     links = "".join(f'<li><a href="{c}/" hreflang="{c}" lang="{c}">{e(langs[c])}</a></li>' for c in avail)
-    alts = "".join(f'<link rel="alternate" hreflang="{c}" href="{BASE}/{c}/">' for c in avail)
-    return f"""<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>{e(en['site']['doc_title'])}</title><meta name="description" content="{e(en['site']['description'])}">
-<link rel="canonical" href="{BASE}/">{alts}<link rel="alternate" hreflang="x-default" href="{BASE}/">
-{social("en", en['site']['doc_title'], en['site']['description'], f"{BASE}/", avail, modified, "WebSite")}
-<link rel="icon" href="assets/favicon.svg"><link rel="stylesheet" href="assets/style.css">
-<script>(function(){{var a={json.dumps(avail)};if(location.hash==='#pick')return;var l=(navigator.languages||[navigator.language||'en']);
-for(var i=0;i<l.length;i++){{var c=(l[i]||'').slice(0,2).toLowerCase();if(a.indexOf(c)>=0){{location.replace(c+'/');return}}}}location.replace('en/');}})();</script>
-</head><body><main class="wrap picker"><h1><span class="logo">OS<sup>1st</sup></span> Open Source First</h1>
-<p>Pre-market software evaluation in European public procurement — choose your language:</p><ul class="langs">{links}</ul></main></body></html>"""
-
-
-def sitemap(avail: list[str], modified: str) -> str:
-    """XML sitemap with hreflang alternates (Google multilingual format)."""
-    alts = "".join(f'<xhtml:link rel="alternate" hreflang="{c}" href="{BASE}/{c}/"/>' for c in avail)
-    alts += f'<xhtml:link rel="alternate" hreflang="x-default" href="{BASE}/"/>'
-    urls = [f"{BASE}/"] + [f"{BASE}/{c}/" for c in avail]
-    body = "\n".join(f"<url><loc>{u}</loc><lastmod>{modified}</lastmod><changefreq>monthly</changefreq>"
-                      f"<priority>{'1.0' if u.endswith('/en/') else '0.8'}</priority>{alts}</url>" for u in urls)
-    return ('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" '
-            f'xmlns:xhtml="http://www.w3.org/1999/xhtml">\n{body}\n</urlset>\n')
-
-
-def llms_txt(en: dict, data: dict, langs: dict, avail: list[str], modified: str) -> str:
-    """llms.txt (https://llmstxt.org): concise, link-rich Markdown entry point for language models."""
+    cl = " · ".join(f'<a href="en/country/{c["code"].lower()}/" hreflang="en">{e(c["name"])}</a>' for c in countries)
     s, h = en["site"], en["hero"]
-    tr = "\n".join(f"- [{langs[c]}]({BASE}/{c}/)" for c in avail if c != "en")
-    return f"""# Open Source First
-
-> {s['description']}
-
-{h['lead']}
-
-Publisher: Hermes Center for Transparency and Digital Human Rights. Research snapshot {data['snapshot']}, version {data['version']}, last updated {modified}. Content CC BY 4.0, code EUPL-1.2. Preliminary legal mapping, not legal advice; primary legal texts in their official languages prevail; "no equivalent identified" is a research gap, not proof of absence.
-
-## Main content
-
-- [Full English text (plain text, best for LLMs)]({BASE}/llms-full.txt): executive summary, EU framework, 27-country legal matrix, national models, methodology, platform proposal, research protocol and all {len(data['refs'])} primary sources
-- [English reference edition (HTML)]({BASE}/en/)
-- [Structured data (JSON)]({BASE}/data.json): countries, legal category codes A–E, source IDs and official URLs
-
-## Translations
-
-All official EU languages; the English edition is the reference text.
-
-{tr}
-
-## Optional
-
-- [Source repository]({REPO}): research protocol, backlog, changelog; corrections welcome via issues or pull requests
-- [Sitemap]({BASE}/sitemap.xml)
-"""
-
-
-class _Text(HTMLParser):
-    """Minimal HTML → Markdown-ish text for llms-full.txt (headings, paragraphs, lists, tables, links)."""
-
-    SKIP = {"script", "style", "select", "button", "header", "footer", "nav", "label"}  # void <input> handled separately
-    BLOCK = {"p", "div", "section", "li", "h1", "h2", "h3", "h4", "ol", "ul", "table", "br"}
-
-    def __init__(self) -> None:
-        super().__init__()
-        self.out: list[str] = []
-        self.skip = 0
-        self.href: str | None = None
-        self.cells: list[str] | None = None
-        self.header_row = False
-
-    def handle_starttag(self, tag, attrs):  # noqa: D401
-        a = dict(attrs)
-        if tag in self.SKIP:
-            self.skip += 1
-            return
-        if self.skip:
-            return
-        if tag in self.BLOCK:
-            self.out.append("\n")
-        if tag in ("h1", "h2", "h3", "h4"):
-            self.out.append("\n" + "#" * int(tag[1]) + " ")
-        elif tag == "li":
-            self.out.append("- ")
-        elif tag == "tr":
-            self.cells = []
-        elif tag in ("td", "th"):
-            if self.cells is not None:
-                self.cells.append("")
-            self.header_row = tag == "th"
-        elif tag == "span" and a.get("class") in ("rid", "rt"):
-            self._emit("[" if a["class"] == "rid" else " (")
-        elif tag == "a" and a.get("href", "").startswith("http"):
-            self.href = a["href"]
-            self._emit(" " if self.out and not self.out[-1].endswith((" ", "\n")) else "")
-        elif tag in ("strong", "b"):
-            self._emit("**")
-
-    def handle_endtag(self, tag):
-        if tag in self.SKIP:
-            self.skip -= 1
-            return
-        if self.skip:
-            return
-        if tag == "tr" and self.cells is not None:
-            row = "| " + " | ".join(c.strip().replace("\n", " ") for c in self.cells) + " |"
-            self.out.append(row + "\n")
-            if self.header_row:
-                self.out.append("|" + "---|" * len(self.cells) + "\n")
-            self.cells = None
-        elif tag == "span" and self.out and self.out[-1] and not self.cells:
-            last = "".join(self.out[-3:])
-            if "[" in last and "]" not in last.rsplit("[", 1)[-1]:
-                self._emit("]")
-            elif last.rstrip().count("(") > last.rstrip().count(")"):
-                self._emit(")")
-        elif tag == "a" and self.href:
-            self._emit(f" <{self.href}>")
-            self.href = None
-        elif tag in ("strong", "b"):
-            self._emit("** ")
-        elif tag in self.BLOCK:
-            self.out.append("\n")
-
-    def handle_data(self, data):
-        if not self.skip:
-            self._emit(re.sub(r"\s+", " ", data))
-
-    def _emit(self, txt: str) -> None:
-        if self.cells:
-            self.cells[-1] += txt
-        else:
-            self.out.append(txt)
-
-
-def html_to_text(page_html: str) -> str:
-    """Extract the readable main content of a built page as Markdown-ish text."""
-    m = re.search(r"<main[^>]*>(.*)</main>", page_html, re.S)
-    parser = _Text()
-    parser.feed(m[1] if m else page_html)
-    txt = "".join(parser.out)
-    txt = re.sub(r"[ \t]+\n", "\n", txt)
-    txt = re.sub(r"\n[ \t]+", "\n", txt)
-    txt = txt.replace("**** ", "").replace("** **", "").replace(" ↗ <", " <")
-    txt = re.sub(r"\*\* ([,.;:)])", r"**\1", txt)
-    txt = re.sub(r"(?<=\S)  +", " ", txt)
-    txt = re.sub(r"\n\n(?=\|)", "\n", txt)
-    return re.sub(r"\n{3,}", "\n\n", txt).strip()
+    ld = graph("en", s["doc_title"], s["description"], f"{BASE}/", modified, "WebPage", [("Open Source First", f"{BASE}/")], avail,
+               extra=[dataset_node(s["description"], modified, len(countries), data["version"])],
+               page_extra={"mainEntity": {"@id": f"{BASE}/#dataset"}})
+    alts = "".join(f'<link rel="alternate" hreflang="{c}" href="{BASE}/{c}/">' for c in avail)
+    head = head_meta("en", s["doc_title"], s["description"], f"{BASE}/", avail, ld, md_href="index.md")
+    return f"""<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{e(s['doc_title'])}</title><meta name="description" content="{e(s['description'])}">
+<link rel="canonical" href="{BASE}/">{alts}<link rel="alternate" hreflang="x-default" href="{BASE}/">
+{head}
+<link rel="icon" href="assets/favicon.svg"><link rel="stylesheet" href="assets/style.css">
+<script>(function(){{var a={json.dumps([c for c in avail if c != "en"])};if(location.hash==='#pick')return;var l=(navigator.languages||[navigator.language||'en']);
+var c=(l[0]||'en').slice(0,2).toLowerCase();if(a.indexOf(c)>=0)location.replace(c+'/');}})();</script>
+</head><body><main id="main" class="wrap picker"><h1><span class="logo">OS<sup>1st</sup></span> Open Source First</h1>
+<p class="lead">{e(s['tagline'])}</p><p>{e(h['lead'])}</p>
+<p><a class="btn pri" href="en/">Read in English</a> <a class="btn" href="en/changelog/">Changelog</a> <a class="btn" href="{REPO}" rel="noopener">GitHub</a></p>
+<h2>Choose your language</h2><ul class="langs">{links}</ul>
+<h2>Country analyses (English)</h2><p class="small">{cl}</p>
+{cta(en, "")}
+</main></body></html>"""
 
 
 def main() -> int:
-    """Build every available language into ``_site``."""
+    """Build every available language, the country pages and all machine-readable files into ``_site``."""
     data = json.loads((ROOT / "data.json").read_text("utf-8"))
     en = json.loads((ROOT / "i18n/en.json").read_text("utf-8"))
     langs = data["languages"]
@@ -399,25 +207,73 @@ def main() -> int:
     for code in langs:
         if code not in avail:
             print(f"skip {code}: no translation yet", file=sys.stderr)
+
+    cdata = {f.stem.upper(): json.loads(f.read_text("utf-8")) for f in sorted((ROOT / "countries").glob("*.json"))}
+    have = {c for c in cdata if c != "EU"}
+    order = sorted(cdata.values(), key=lambda c: (c["code"] == "EU", c["name"]))
+    pages: list[dict] = [{"loc": f"{BASE}/", "lastmod": modified, "priority": "1.0", "alternates": {
+        **{c: f"{BASE}/{c}/" for c in avail}, "x-default": f"{BASE}/"}}]
+    md_pages: dict[str, str] = {}
+
     for code in avail:
         t = merge(en, json.loads((ROOT / f"i18n/{code}.json").read_text("utf-8")))
+        html = page(code, t, data, {c: langs[c] for c in avail}, avail, modified, have)
         (OUT / code).mkdir(parents=True)
-        (OUT / code / "index.html").write_text(page(code, t, data, {c: langs[c] for c in avail}, avail, modified), "utf-8")
-    (OUT / "index.html").write_text(root_index(langs, avail, en, modified), "utf-8")
+        (OUT / code / "index.html").write_text(html, "utf-8")
+        md = f"# {t['site']['doc_title']}\n\nURL: {BASE}/{code}/ · Language: {code} · Updated: {modified}\n\n{html_to_text(html)}\n"
+        (OUT / code / "index.md").write_text(md, "utf-8")
+        if code == "en":
+            md_pages["en"] = md
+        pages.append({"loc": f"{BASE}/{code}/", "lastmod": modified, "priority": "1.0" if code == "en" else "0.9", "alternates": {
+            **{c: f"{BASE}/{c}/" for c in avail}, "x-default": f"{BASE}/"}})
+
+    api = []
+    for c in order:
+        lc = c["code"].lower()
+        html, title, desc, rec = country_page(c, data, en, avail, modified, order)
+        d = OUT / "en" / "country" / lc
+        d.mkdir(parents=True)
+        (d / "index.html").write_text(html, "utf-8")
+        md = f"# {title}\n\nURL: {BASE}/en/country/{lc}/ · Language: en · Last verified: {c['last_verified']} · Status: {c['status']}\n\n{html_to_text(html)}\n"
+        (d / "index.md").write_text(md, "utf-8")
+        md_pages[c["code"]] = md
+        (OUT / "api" / "countries").mkdir(parents=True, exist_ok=True)
+        (OUT / "api" / "countries" / f"{lc}.json").write_text(json.dumps(rec, ensure_ascii=False, indent=1), "utf-8")
+        api.append({"code": c["code"], "name": c["name"], "url": f"{BASE}/en/country/{lc}/", "json": f"{BASE}/api/countries/{lc}.json",
+                    "categories": c["categories"], "status": c["status"], "confidence": c["confidence"],
+                    "last_verified": c["last_verified"], "summary": c["summary"]})
+        pages.append({"loc": f"{BASE}/en/country/{lc}/", "lastmod": c["last_verified"], "priority": "0.8"})
+    (OUT / "api").mkdir(exist_ok=True)
+    (OUT / "api" / "countries.json").write_text(json.dumps(
+        {"version": data["version"], "snapshot": data["snapshot"], "license": "CC BY 4.0", "countries": api}, ensure_ascii=False, indent=1), "utf-8")
+
+    entries = parse_changelog((ROOT / "research/CHANGELOG.md").read_text("utf-8"), modified)
+    (OUT / "en" / "changelog").mkdir(parents=True)
+    chtml, _, _ = changelog_page(entries, en, data, avail, modified)
+    (OUT / "en" / "changelog" / "index.html").write_text(chtml, "utf-8")
+    (OUT / "en" / "changelog" / "index.md").write_text(
+        "# Changelog — Open Source First\n\n" + "\n\n".join(f"## {x['title']}\n\n" + html_to_text(x["html"]) for x in entries) + "\n", "utf-8")
+    (OUT / "changelog.atom").write_text(atom(entries, modified), "utf-8")
+    pages.append({"loc": f"{BASE}/en/changelog/", "lastmod": entries[0]["date"] if entries else modified, "priority": "0.5", "freq": "weekly"})
+
+    (OUT / "index.html").write_text(root_index(langs, avail, en, data, modified, order), "utf-8")
+    (OUT / "index.md").write_text(md_pages["en"], "utf-8")
+    if CONFIG.get("indexnow_key"):
+        (OUT / f"{CONFIG['indexnow_key']}.txt").write_text(CONFIG["indexnow_key"] + "\n")
     if DOMAIN:
         (OUT / "CNAME").write_text(DOMAIN + "\n")
     (OUT / ".nojekyll").write_text("")
     (OUT / "data.json").write_text(json.dumps(data, ensure_ascii=False, indent=1), "utf-8")
-    (OUT / "sitemap.xml").write_text(sitemap(avail, modified), "utf-8")
-    (OUT / "robots.txt").write_text(f"# Search engines and AI crawlers are welcome.\nUser-agent: *\nAllow: /\n\nSitemap: {BASE}/sitemap.xml\n")
-    full = html_to_text((OUT / "en" / "index.html").read_text("utf-8"))
-    (OUT / "llms.txt").write_text(llms_txt(en, data, langs, avail, modified), "utf-8")
-    (OUT / "llms-full.txt").write_text(
-        f"# {en['site']['doc_title']}\n\nSource: {BASE}/en/ · Snapshot {data['snapshot']} · v{data['version']} · "
-        f"License CC BY 4.0 · Publisher: Hermes Center\n\n{full}\n", "utf-8")
-    print(f"built {len(avail)} languages: {' '.join(avail)}")
+    (OUT / "sitemap.xml").write_text(sitemap(pages), "utf-8")
+    (OUT / "robots.txt").write_text(robots(), "utf-8")
+    (OUT / "llms.txt").write_text(llms_txt(en, data, langs, avail, modified, order, bool(CONFIG.get("telegram_url"))), "utf-8")
+    full = [f"# {en['site']['doc_title']}\n\nSource: {BASE}/en/ · Snapshot {data['snapshot']} · v{data['version']} · License CC BY 4.0 · Publisher: Hermes Center\n\n"
+            + html_to_text((OUT / "en" / "index.html").read_text("utf-8"))]
+    full += [f"\n\n---\n\n{md_pages[c['code']]}" for c in order]
+    (OUT / "llms-full.txt").write_text("".join(full) + "\n", "utf-8")
+    print(f"built {len(avail)} languages + {len(order)} country analyses: {' '.join(avail)}")
     return 0
 
 
 if __name__ == "__main__":
-    sys.exit(main())
+    raise SystemExit(main())

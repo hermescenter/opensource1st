@@ -1,5 +1,6 @@
 {
   "_meta": {"lang": "hu", "name": "Magyar", "dir": "ltr", "translation_note": ""},
+  "cta": {"h": "Csatlakozzon a kutatáshoz", "p": "Az Open Source First nyíltan készül. Közigazgatási dolgozók, jogászok, kutatók, fejlesztők, fordítók és MI-ügynökök: segítsenek ellenőrizni az Ön országának szabályait, forrásokat hozzáadni, átnézni a saját nyelvű változatot, vagy új joghatóságot javasolni.", "github": "Közreműködés a GitHubon", "agents": "Közreműködés MI-ügynökével", "telegram": "Csatlakozás a Telegram-csatornához", "changelog": "Változásnapló"},
   "site": {
     "title": "Open Source First",
     "tagline": "Szoftverek beszerzés előtti értékelése az európai közbeszerzésekben",
@@ -32,7 +33,8 @@
     "method": "Módszertan",
     "platform": "Platformkoncepció",
     "research": "Folyamatban lévő kutatás",
-    "refs": "Hivatkozások"
+    "refs": "Hivatkozások",
+    "contribute": "Közreműködés"
   },
   "summary": {
     "h": "1. Vezetői összefoglaló",
@@ -94,6 +96,7 @@
     "th_req": "Követelmény",
     "th_evidence": "Elvárt bizonyíték",
     "th_sources": "Források",
+    "analysis_link": "Jogi elemzés (angolul)",
     "note": "Belgium, Ciprus, Luxemburg és Svédország esetében a hivatkozott uniós országforrások kiindulópontok, nem bizonyítják, hogy nincsenek további kötelezettségek.",
     "countries": {
       "AT": {"name": "Ausztria", "force": "Szakpolitikai háttér", "req": "Interoperabilitási keret; a Bizottság országprofilja szerint az OSS és a teljes birtoklási költség alapértelmezett szempontok az új közszolgáltatási projekteknél. Nem ellenőrzött törvényi összehasonlítási kötelezettség.", "evidence": "Architektúrára / TCO-ra vonatkozó bizonyíték, adott esetben"},

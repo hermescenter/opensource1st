@@ -1,0 +1,116 @@
+{
+  "code": "LV",
+  "name": "Latvia",
+  "status": "agent-draft",
+  "last_verified": "2026-12-05",
+  "categories": [
+    "A",
+    "B",
+    "C",
+    "D"
+  ],
+  "summary": "Latvia has two layers. The Public Procurement Law (Publisko iepirkumu likums, PIL) makes pre-procurement consultation voluntary (§ 18(2)), but a qualifying consultation under § 18(2.1) avoids mandatory suspension of a procedure that receives a single tender (§ 41(12)). More importantly for software, Cabinet Regulation No. 581 of 22 September 2026 (published 1 October 2026) requires that ICT development activities above EUR 140,000 are registered in VIRSIS, justified with alternatives (including COTS / open source and reuse of existing public-sector software and shared services) and approved by VARAM before the procurement procedure may start (pt 49). The existing matrix row covers only the PIL layer.",
+  "existing_entry_check": {
+    "verdict": "corrected",
+    "notes": "PIL §§ 18 and 41 are confirmed against the English consolidated text (amended to 14 May 2026). The row is incomplete: it omits the ICT-governance layer in Cabinet Regulation No. 581 (2026), which repealed Regulations No. 367 and No. 368 of 4 July 2023 (pt 63). The force label 'Conditional competition rule' describes only the PIL part. Entry into force of No. 581: no separate clause was seen, so under the Latvijas Vēstnesis rule it enters into force the day after publication (2 October 2026), with a transition of up to three months for activities already decided or in procurement preparation (pt 60); this date is inferred, not stated.",
+    "proposed_text": "Cabinet Regulation No. 581 (2026): ICT activities above EUR 140,000 need a VARAM opinion before procurement starts, after assessing alternatives (COTS/open source, shared services, reuse). Public Procurement Law §§ 18 and 41: qualifying prior consultation avoids mandatory suspension of single-tender procedures. No universal duty to consult."
+  },
+  "instruments": [
+    {
+      "id": "LV-MK-581",
+      "title": "Cabinet Regulation No. 581 'Valsts digitālās pārvaldes informācijas un komunikācijas tehnoloģiju resursu attīstības kārtība' (Procedure for development of ICT resources of state digital governance)",
+      "citation": "Ministru kabineta 2026. gada 22. septembra noteikumi Nr. 581, Latvijas Vēstnesis 1.10.2026, Nr. 189 (2026/189.20)",
+      "type": "regulation",
+      "binding": "binding",
+      "status": "in-force",
+      "in_force_from": "2026-10-02",
+      "url": "https://www.vestnesis.lv/op/2026/189.20",
+      "official_language": "lv",
+      "consulted": "2026-12-05",
+      "provision": "Issued under Valsts informācijas sistēmu likums Art. 4(2). Applies to direct public administration, state bodies, derived public persons, courts, prosecution and private persons with delegated tasks, regardless of funding source; excludes classified-information systems (pts 2-4). Activities are tiered: level 1 < EUR 140,000 (approved by head of the responsible institution), level 2 EUR 140,000-3,000,000, level 3 above EUR 3,000,000 or strategic (pt 5.10, 34). Every enhancement or new-development activity is registered in VIRSIS before implementation (pt 24, 28). Levels 2 and 3 need a 'lietderības un investīciju pamatojums' (utility and investment case, Annex 2) with a fact-based solution analysis and alternatives over at least 7 years (pts 35-37). Before creating or substantially enhancing an ICT resource the institution must assess shared state/EU ICT resources, another institution's resource, previously developed reusable public-sector software and shared services (pt 38); refusing a comparable shared resource must be justified by materially higher utility or lower lifecycle cost (pt 39). VARAM verifies level 2-3 activities against architecture, interoperability, shared-solution and reuse principles (8.4), coordinates a joint opinion (25 working days level 2, 40 level 3; pts 40, 43) and level 3 also goes to the Valsts digitālo investīciju komisija (pt 45, in force from 1 Dec 2026 per pt 61). Outcomes: approvable / approvable with conditions / procurement may start before final approval / not approvable (pt 46). A procurement procedure for level 2-3 must not start before approval (pt 49). Annex 1 pt 2: custom-developed software must be published in a state or institutional code repository; Annex 2 section 4 asks about code repository, licence (MIT, EUPL, GPL or other) or justification for no publication. Pt 20: principles include technological neutrality and reducing supplier dependence. Pt 56, 58: repository and version identifier recorded in VIRSIS. Repeals Regulations No. 367 and No. 368 of 2023 (pt 63)."
+    },
+    {
+      "id": "LV-PIL",
+      "title": "Publisko iepirkumu likums (Public Procurement Law), Sections 18 and 41",
+      "citation": "Publisko iepirkumu likums, likumi.lv English consolidated text (amendments to 14 May 2026, in force 9 June 2026)",
+      "type": "statute",
+      "binding": "binding",
+      "status": "in-force",
+      "in_force_from": null,
+      "url": "https://likumi.lv/ta/en/en/id/287760",
+      "official_language": "en",
+      "consulted": "2026-12-05",
+      "provision": "§ 18(2): before launching a procedure the contracting authority may consult economic operators and must announce the consultation on its website. § 18(2.1): it may apply the exception in § 41(12)(1) if the consultation notice was published in the publication management system not earlier than 12 months before announcing the procurement, qualification requirements and technical specifications were openly accessible on the buyer profile for comments for at least 10 working days, and a report names participants, comments, conclusions and a competition assessment. § 18(2.2): those documents stay on the buyer profile for three years. § 18(3)-(4): advice from experts or operators is allowed if it does not restrict competition; a prior-involved candidate triggers measures to prevent distortion. § 41(12): the authority must suspend the procedure if only one candidate or tenderer submits, except (1) after a qualifying consultation and (2) where suspension endangers public safety or health, justified in the notice. § 20: technical specifications must ensure equal opportunities; open-source is not mentioned in the portion read (about the first 200,000 of 345,000 characters). Only Sections 18, 20 and 41 were read."
+    },
+    {
+      "id": "LV-VSIL",
+      "title": "Valsts informācijas sistēmu likums (State Information Systems Law), Arts. 4-5",
+      "citation": "Valsts informācijas sistēmu likums, 02.05.2002, likumi.lv",
+      "type": "statute",
+      "binding": "binding",
+      "status": "in-force",
+      "in_force_from": "2002-05-22",
+      "url": "https://likumi.lv/ta/id/62324",
+      "official_language": "lv",
+      "consulted": "2026-12-05",
+      "provision": "Art. 4(1) assigns coordination of state information systems to the ministry (named in the retrieved text as the Vides aizsardzības un reģionālās attīstības ministrija; Regulation 581 names VARAM, Viedās administrācijas un reģionālās attīstības ministrija, so the retrieved page may be out of date). Art. 4(2) empowers the Cabinet to set the procedure for supervising development activities and technical and security requirements. Art. 5(2.1) requires registration of newly created systems in the state information resources, systems and interoperability information system; Art. 5(3) requires the controller's project for creating, reorganising or liquidating a state system to be coordinated with the ministry. The in-force-from date shown is the publication date of the original law (22.05.2002 in Latvijas Vēstnesis, per secondary search results)."
+    },
+    {
+      "id": "LV-MK-367",
+      "title": "Cabinet Regulation No. 367 'Informācijas sistēmu vispārējās tehniskās prasības' (General technical requirements for information systems) and No. 368",
+      "citation": "Ministru kabineta 2023. gada 4. jūlija noteikumi Nr. 367 and Nr. 368",
+      "type": "regulation",
+      "binding": "binding",
+      "status": "repealed",
+      "in_force_from": null,
+      "url": "https://interoperable-europe.ec.europa.eu/collection/open-source-observatory-osor/news/impact-latvias-first-open-source-regulation",
+      "official_language": "lv",
+      "consulted": "2026-12-05",
+      "provision": "Repealed by Regulation No. 581 (pt 63). Text of No. 367 not opened; the URL is the OSOR secondary article describing it. According to the OSOR news item 'The impact of Latvia's first open source regulation', No. 367 made open source the first choice and required public bodies to justify not using it unless only proprietary alternatives existed; this is secondary and whether No. 581 preserves that rule is unverified (the only open-source references found in No. 581 are the 'COTS / open source' alternative in Annex 2 and the code-publication items)."
+    }
+  ],
+  "analysis": {
+    "scope_and_addressees": "Regulation 581 binds direct public administration, other state bodies, derived public persons, courts, the prosecution and private persons performing delegated public tasks, whatever the funding, but excludes systems processing classified information (pts 3-4). Related investments in one ICT resource are cumulated across procurements and contracts (pts 2, 30-31). PIL §§ 18 and 41 bind contracting authorities generally.",
+    "core_obligation": "Sequence under No. 581: classify the change (maintenance, enhancement, new development, strategic, decommissioning; pt 22); register in VIRSIS before implementation (pts 24-28); for levels 2-3 prepare the utility and investment case with alternatives (including do nothing, COTS / open source, extending an existing solution, new development) and a fact-based analysis of at least 7 years (pt 37, Annex 2); first assess shared state or EU resources, another institution's resource, reusable public-sector software and shared services (pt 38); obtain the joint VARAM opinion; only then launch procurement (pt 49). Under PIL, consultation is optional but can protect against suspension of a one-tender procedure.",
+    "binding_force": "Both are binding legal acts (statute and Cabinet regulation). Consequences: level 2-3 procurement cannot start without VARAM approval (pt 49), and VARAM may order checks and corrective actions (pts 52-54). For PIL, failure to hold a qualifying consultation means the authority must suspend a single-tender procedure unless the public-safety exception applies. Penalties beyond these were not identified.",
+    "justification_and_exceptions": "Refusing a comparable shared state/EU ICT resource requires a justification of materially higher utility or lower lifecycle cost (pt 39). A procurement may start before final approval if the opinion allows it, to meet a deadline without material risk (pts 46.3, 49). Deadline-driven or funded activities not in the area architecture may proceed in parallel with architecture updates (pt 16). Systems with classified information are excluded (pt 4). Annex 2 allows 'no publication' of code with a stated justification.",
+    "oversight_and_enforcement": "VARAM coordinates the assessment, maintains the ICT investment portfolio, verifies architecture, interoperability and reuse and may commission audits (pts 8, 40, 52). Other bodies assess within their remit (area chief architects, the Ministry of Defence for cyber-security, the Central Statistical Bureau, the Ministry of Culture, the Data State Inspectorate, the Latvian Association of Local Governments; pt 40). The Valsts digitālo investīciju komisija opines on level 3 (pt 45). Published opinions are held in VIRSIS; whether they are publicly accessible was not checked.",
+    "interplay_with_procurement_law": "PIL § 18 implements the consultation possibilities of Directive 2014/24/EU Art. 40 and prior-involvement safeguards (§ 18(3)-(4)); § 41(12) links consultation to single-offer outcomes. No. 581 sits before PIL: its opinion is a precondition to starting procedures for level 2-3 activities (pt 49) and the VIRSIS activity identifier must appear in procurement and contract information (pt 24). The treatment of open standards and open source in the technical-specification rules of PIL § 20 was not found in the portion read.",
+    "regional_and_local_level": "No. 581 applies to derived public persons, which include municipalities, and the Latvian Association of Local Governments is consulted where municipal processes are affected (pt 40.7). No separate regional regime identified.",
+    "practice_and_evidence": "OSOR reports (secondary) that Regulation 367 (2023) led to open-source initiatives such as publication of the state services portal authentication method and the Hugo.lv code on GitHub; the effect of No. 581 is too recent to evidence. VARAM was to publish guidelines in VIRSIS by 1 December 2026 (pt 62); not yet checked."
+  },
+  "open_questions": [
+    "Confirm the entry-into-force date of Regulation No. 581 (likumi.lv version history) and check whether the closing provisions contain a separate date.",
+    "Read Regulation No. 367 (2023) in its last consolidated version to see the open-source-first rule and justification test, and determine whether No. 581 preserves it (the 581 text read contains no equivalent wording).",
+    "Read the rest of the PIL (§ 20 technical specifications, framework for ICT) and check open-standards language; only parts of the 345,000-character text were read.",
+    "Check VARAM's VIRSIS guidelines (due 1 Dec 2026) and any published opinions or statistics, and whether Valsts kontrole has audited the earlier 2023 regime.",
+    "Verify VSIL consolidated version and ministry naming (Vides aizsardzības un reģionālās attīstības ministrija versus VARAM)."
+  ],
+  "confidence": "medium",
+  "sources": [
+    "LV1"
+  ],
+  "new_sources": [
+    {
+      "id": "LV3",
+      "type": "Legislation",
+      "title": "Ministru kabineta noteikumi Nr. 581 (22.09.2026), Latvijas Vēstnesis 2026/189.20",
+      "url": "https://www.vestnesis.lv/op/2026/189.20",
+      "consulted": "2026-12-05"
+    },
+    {
+      "id": "LV4",
+      "type": "Legislation",
+      "title": "Valsts informācijas sistēmu likums (likumi.lv)",
+      "url": "https://likumi.lv/ta/id/62324",
+      "consulted": "2026-12-05"
+    },
+    {
+      "id": "LV5",
+      "type": "Secondary",
+      "title": "OSOR: The impact of Latvia's first open source regulation",
+      "url": "https://interoperable-europe.ec.europa.eu/collection/open-source-observatory-osor/news/impact-latvias-first-open-source-regulation",
+      "consulted": "2026-12-05"
+    }
+  ]
+}

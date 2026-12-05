@@ -1,0 +1,80 @@
+{
+  "code": "ES",
+  "name": "Spain",
+  "status": "agent-draft",
+  "last_verified": "2026-12-05",
+  "categories": [
+    "A"
+  ],
+  "summary": "Spain imposes a statutory reuse-first duty: before acquiring, developing or maintaining an application, every public administration must consult the State general directory of reusable applications (the Centro de Transferencia de Tecnología, CTT) and must use an available full or partial solution unless non-reuse is justified in efficiency terms. RD 203/2021 requires the result of the consultation to be recorded in the contracting file. No general open-source-first or comparative-assessment duty was identified; open-source status is a declaration option for applications the administration owns.",
+  "existing_entry_check": {
+    "verdict": "confirmed",
+    "notes": "Art. 157(3) Ley 40/2015 and Art. 64(5) RD 203/2021 (read in the BOE XML) match the matrix row, including the efficiency-based justification and the contracting-file record. The BOE XML read for Ley 40/2015 is the as-published text; later amendments to Art. 157 were not found in the amendment metadata inspected but the consolidated text was not read line by line.",
+    "proposed_text": null
+  },
+  "instruments": [
+    {
+      "id": "ES-L40-157",
+      "title": "Ley 40/2015, Art. 157 (Reutilización de sistemas y aplicaciones de propiedad de la Administración) and Art. 158",
+      "citation": "Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público",
+      "type": "statute",
+      "binding": "binding",
+      "status": "in-force",
+      "in_force_from": "2016-10-02",
+      "url": "https://www.boe.es/eli/es/l/2015/10/01/40",
+      "official_language": "es",
+      "consulted": "2026-12-05",
+      "provision": "Art. 157(1): administrations make available to any other administration that asks the applications they developed or contracted and whose IP rights they hold, unless associated information is specially protected; transferor and transferee may agree to pass on acquisition or production costs. Art. 157(2): such applications may be declared open source (*fuentes abiertas*) where this gives greater transparency or promotes citizen participation. Art. 157(3): before acquiring, developing or maintaining an application over its life cycle, by own means or by contract, administrations must consult the general application directory of the AGE for reusable solutions that fully or partly meet the needs, provided interoperability and security requirements allow; if one exists they are obliged to use it unless non-reuse is justified in efficiency terms under Art. 7 LO 2/2012. Art. 158: administrations keep directories of reusable applications interoperable with the AGE general directory, which the AGE maintains."
+    },
+    {
+      "id": "ES-RD203-64",
+      "title": "Real Decreto 203/2021, Arts. 64 and 17 (reutilización; directorios), and amendments to ENI (RD 4/2010) Arts. 16-17",
+      "citation": "Real Decreto 203/2021, de 30 de marzo, Reglamento de actuación y funcionamiento del sector público por medios electrónicos",
+      "type": "regulation",
+      "binding": "binding",
+      "status": "in-force",
+      "in_force_from": "2021-04-02",
+      "url": "https://www.boe.es/eli/es/rd/2021/03/30/203",
+      "official_language": "es",
+      "consulted": "2026-12-05",
+      "provision": "Art. 64(5): before acquisition, development or maintenance of an application, administrations must consult the AGE general directory; the conclusions of the consultation are incorporated into the contracting file (*expediente de contratación*) and record, where relevant, that no reusable solution exists; if one exists, non-reuse must be justified in efficiency terms (Art. 7 LO 2/2012). Art. 64(2)-(4): directories, product/service mode, interoperability. Art. 17 as rewritten for the ENI: AGE keeps the general directory through the Centro de Transferencia de Tecnología; published entries include source code (for finished open-source applications), licence conditions and reuse costs. Art. 16 ENI as rewritten: licensing by default without consideration; open-source licences ensuring the four freedoms; EUPL to be sought; tender specifications for new applications should secure full IP rights for the administration and reusability."
+    },
+    {
+      "id": "ES-L9-115",
+      "title": "Ley 9/2017, de Contratos del Sector Público, Arts. 115 and 126",
+      "citation": "Ley 9/2017, de 8 de noviembre",
+      "type": "statute",
+      "binding": "binding",
+      "status": "in-force",
+      "in_force_from": "2018-03-09",
+      "url": "https://www.boe.es/eli/es/l/2017/11/08/9",
+      "official_language": "es",
+      "consulted": "2026-12-05",
+      "provision": "Art. 115: contracting bodies may run market studies and *consultas preliminares del mercado* to prepare the tender; advice is published on the contractor profile beforehand; consultations must not distort competition and may not yield a specification fitting a single consulted firm; a reasoned report listing studies, entities consulted, questions and answers forms part of the file and is published; the tender documents must take results into account or record why not. Art. 126: technical specifications must give equal access and may not refer to a specific make, origin or procedure unless justified (with 'or equivalent' wording); they are formulated by performance or by reference to standards in a stated order of priority. These transpose Directive 2014/24/EU Arts. 40 and 42; no software-specific rule is in these articles."
+    }
+  ],
+  "analysis": {
+    "scope_and_addressees": "Ley 40/2015 Art. 157 binds 'las Administraciones' - the State, autonomous communities and local entities, plus their public bodies as defined by that Law. RD 203/2021 specifies the AGE directory duty and obliges other administrations to consult the AGE general directory (which integrates the other administrations' directories). Thresholds: none identified. Exemption: applications whose associated information is specially protected by a rule.",
+    "core_obligation": "Before acquiring, developing or maintaining any application, including by contract, consult the AGE general directory (CTT). If a full or partial reusable solution exists, use it unless non-reuse is justified by efficiency. Record the consultation outcome in the contracting file. Separately, administrations owning applications must offer them to others on request and may declare them open source; new-development tenders should secure IP rights and reuse conditions (Art. 16 ENI as rewritten).",
+    "binding_force": "Binding statute plus binding regulation; the reuse-or-justify rule is framed as an obligation ('estarán obligadas a su uso'). Open-source declaration is permissive ('podrán'), and licensing rules (EUPL preferred where possible) are binding on licence conditions but not an OSS-first duty. Specific sanctions for non-compliance were not identified; consequences would arise through general administrative law.",
+    "justification_and_exceptions": "Justification of non-reuse is expressed in efficiency terms by reference to Art. 7 of Ley Orgánica 2/2012 (budgetary stability). Further limits: interoperability and security requirements must permit reuse; specially protected information. Format and depth of the efficiency justification were not found in guidance.",
+    "oversight_and_enforcement": "The AGE digital-administration secretariat manages the CTT directory. No central prior-approval body for general software purchases was identified in this pass, although State ICT spending approvals exist in other instruments not examined. Court decisions or audits (Tribunal de Cuentas, Defensor del Pueblo) applying Art. 157 were not searched.",
+    "interplay_with_procurement_law": "Ley 9/2017 Art. 115 gives the legal basis for preliminary market consultation (report published; no competitive advantage to participants) and Art. 126 sets non-discriminatory technical specifications transposing Directive 2014/24/EU. The reuse consultation under Art. 157/Art. 64 RD 203/2021 precedes and feeds the contracting file; how it interacts with the Art. 116 file content was not read.",
+    "regional_and_local_level": "Autonomous communities and local entities are 'Administraciones' under Art. 157-158 and keep their own directories that must interconnect with the AGE directory. Regional open-source or ICT-governance laws and regional contracting rules were not examined.",
+    "practice_and_evidence": "The CTT directory exists as an instrument (RD 203/2021 Art. 17). Usage statistics, examples of recorded consultations or non-reuse justifications were not found in this pass; absence of evidence here reflects research limits."
+  },
+  "open_questions": [
+    "Open the CTT portal and confirm its current content, access rules and number of listed applications.",
+    "Read consolidated Ley 40/2015 Arts. 157-158 and Ley 9/2017 Art. 116 for later amendments and file-content rules.",
+    "Search for guidance (MINTDF/SGAD) on the format of the efficiency justification and any Tribunal de Cuentas or Defensor del Pueblo reports.",
+    "Survey autonomous-community instruments on open source and reuse, and the Esquema Nacional de Interoperabilidad technical standard on reuse of assets (RD 203/2021 lists such a standard).",
+    "Check for 2025-2026 changes (e.g. new ICT-spending approval rules or amendments to RD 203/2021)."
+  ],
+  "confidence": "medium",
+  "sources": [
+    "ES1",
+    "ES2",
+    "ES3"
+  ],
+  "new_sources": []
+}

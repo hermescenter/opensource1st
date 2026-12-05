@@ -1,0 +1,140 @@
+{
+  "code": "EE",
+  "name": "Estonia",
+  "status": "agent-draft",
+  "last_verified": "2026-12-05",
+  "categories": [
+    "C",
+    "D"
+  ],
+  "summary": "Estonia's pre-procurement control is an ICT-governance mechanism, not a procurement-law test: databases (andmekogud) and information systems of the state and other public bodies must be coordinated with and registered by the Information System Authority (RIA) in RIHA before they are established or put into use. Since 1 June 2021 the State Property Act also lets the responsible authority publish state-owned software, with a national-security/public-order exception. The Riigihangete seadus (Public Procurement Act) could not be read in this pass (Riigi Teataja serves only a JavaScript shell to automated clients), so nothing is asserted about market consultation or technical-specification rules under it.",
+  "existing_entry_check": {
+    "verdict": "confirmed",
+    "notes": "The RIHA description is consistent with RIA's own coordination procedure: RIA coordinates database documentation (AvTS § 43^3(3),(5); RIHA Regulation §§ 7, 8, 12) before establishment, before commissioning, before data-set changes and before closure, and registers databases and information systems (AvTS § 43^7; RIHA Regulation §§ 9-13). Nuance: coordination proper covers databases with statutory status or X-Road connection; connected information systems and standard solutions are registered with an RIA opinion but without a coordination procedure. The entry does not mention the 2021 State Property Act rule on publishing state-owned software (secondary source only). No change to the text proposed, but the 'architecture, reuse' wording is not verified against the RIHA Regulation § 5 principles text, which was not opened.",
+    "proposed_text": null
+  },
+  "instruments": [
+    {
+      "id": "EE-RIA-RIHA",
+      "title": "RIA procedure for coordination and registration in RIHA (RIHAs kooskõlastamise ja registreerimise kord)",
+      "citation": "Riigi Infosüsteemi Amet, procedure document (undated; file published 2022-11)",
+      "type": "guideline",
+      "binding": "binding-central-only",
+      "status": "in-force",
+      "in_force_from": null,
+      "url": "https://www.ria.ee/sites/default/files/documents/2022-11/RIHAs-kooskolastamise-ja-registreerimise-kord.pdf",
+      "official_language": "et",
+      "consulted": "2026-12-05",
+      "provision": "Specifies RIA's tasks under the Avaliku teabe seadus (AvTS) and Government Regulation No. 58 of 28.02.2008 'Riigi infosüsteemi haldussüsteem' (RIHA määrus). RIA coordinates database documentation before establishment, before commissioning, before changing the data set and before closure (pt 2.2); decision within 20 working days (2.4); it checks technical conformity, data set and sources against legal requirements and compliance with the principles in RIHA Regulation § 5 (3.2); coordination may be conditional with a deadline to remedy deficiencies (3.4). Coordination applies to databases connected or to be connected to X-Road (3.1); associated information systems and standard solutions, internal-only databases and non-X-Road inter-agency document-handling databases are registered without coordination (4.1). RIA may delete a registration that no longer matches the documentation (2.6) and may open supervision proceedings for non-compliance with the information-system security measures (ISKE) or X-Road joining requirements (2.7)."
+    },
+    {
+      "id": "EE-AVTS-43",
+      "title": "Avaliku teabe seadus (Public Information Act), §§ 43^3 and 43^7 (database coordination and registration)",
+      "citation": "Avaliku teabe seadus, Riigi Teataja consolidated text",
+      "type": "statute",
+      "binding": "binding",
+      "status": "in-force",
+      "in_force_from": null,
+      "url": "https://www.riigiteataja.ee/akt/AvTS",
+      "official_language": "et",
+      "consulted": "2026-12-05",
+      "provision": "Not read directly: Riigi Teataja returned only a JavaScript shell. The provisions are known solely as cited in the RIA procedure (EE-RIA-RIHA): § 43^3(3),(5) ground RIA's coordination of database documentation; § 43^7 grounds registration of databases and information systems. Article wording must be verified."
+    },
+    {
+      "id": "EE-RIHA-58",
+      "title": "Government Regulation No. 58 'Riigi infosüsteemi haldussüsteem' (RIHA Regulation)",
+      "citation": "Vabariigi Valitsuse 28.02.2008 määrus nr 58",
+      "type": "regulation",
+      "binding": "binding",
+      "status": "in-force",
+      "in_force_from": null,
+      "url": "https://www.ria.ee/en/state-information-system/data-based-governance-and-reuse-data/administration-system-riha-and-rihake",
+      "official_language": "et",
+      "consulted": "2026-12-05",
+      "provision": "The URL is RIA's RIHA page, which names the regulation and the Public Information Act as legal basis and says RIHA registers systems of the state, local governments, other public-law persons and private persons performing public functions. Article numbers (§§ 5, 7-13) are taken from the RIA procedure; the regulation text itself was not opened and its current consolidated form must be checked. Date of adoption (28.02.2008) is as cited by RIA."
+    },
+    {
+      "id": "EE-RVS-2021",
+      "title": "Riigivaraseadus (State Property Act) amendment on publication of state-owned software",
+      "citation": "Amending act of 12.05.2021, Riigi Teataja akt 122052021002; in force 1 June 2021 (per OSOR)",
+      "type": "statute",
+      "binding": "binding",
+      "status": "in-force",
+      "in_force_from": "2021-06-01",
+      "url": "https://www.riigiteataja.ee/akt/122052021002",
+      "official_language": "et",
+      "consulted": "2026-12-05",
+      "provision": "Not read directly. According to the OSOR news item, software in which the state holds property rights wholly or partly: the authority in charge decides whether to publish it and must provide a description and conditions of use; it may decide against publication where publication would harm the state (public order, national security, cybersecurity). Section numbers not stated in the secondary source; verify whether the rule is 'may' or 'must publish' and the exact exceptions."
+    },
+    {
+      "id": "EE-RHS",
+      "title": "Riigihangete seadus (Public Procurement Act)",
+      "citation": "Riigihangete seadus, Riigi Teataja",
+      "type": "statute",
+      "binding": "binding",
+      "status": "in-force",
+      "in_force_from": null,
+      "url": "https://www.riigiteataja.ee/akt/RHS",
+      "official_language": "et",
+      "consulted": "2026-12-05",
+      "provision": "Text NOT read (JavaScript-only site). No article is relied on. Needed: transposition of Directive 2014/24/EU Arts. 40-42 (preliminary market consultation, prior involvement), 42 and 67-68 (technical specifications, lifecycle cost) and any national rule on open standards."
+    },
+    {
+      "id": "EE-RK-2019",
+      "title": "Riigikontroll, 'Avaliku sektori tarkvaraarenduse projektide juhtimine' (Management of public-sector software development projects), audit report to the Riigikogu",
+      "citation": "Riigikontroll, 5 September 2019",
+      "type": "audit",
+      "binding": "soft-law",
+      "status": "in-force",
+      "in_force_from": "2019-09-05",
+      "url": "https://www.riigikontroll.ee/sites/default/files/documents/2026-04/KA_80001_Avaliku%20sektori%20tarkvaraarendusprojektide%20juhtimine_2018.pdf",
+      "official_language": "et",
+      "consulted": "2026-12-05",
+      "provision": "Audited nine information-system developments in eight ministries (including RIHA itself). Five were judged effective (EHR, KOTKAS I, MATS, RHR, RIHA) and four failed (ETIS2, e-Täitur, SKAIS2, UUSIS), mainly through changing legislation, unclear roles, funding and quality control; closed source code is listed among technology risks. Only the summary and a few passages were read; the report is about project management, not a pre-procurement open-source test."
+    }
+  ],
+  "analysis": {
+    "scope_and_addressees": "RIHA covers information systems and databases of the state, local governments, other public-law legal persons and private persons performing public functions (RIA RIHA page). Coordination proper concerns databases (andmekogud) whose status is given by statute or a statute-based act; those connected to X-Road need coordination, while other databases and associated systems are only registered (RIA procedure 2.1, 3.1, 4.1). The 2021 State Property Act amendment concerns software in which the state holds property rights.",
+    "core_obligation": "Sequence for a covered database: documentation is submitted in RIHA and coordinated by RIA before the database is established and again before commissioning, before data-set changes and before closure; RIA then registers it. RIA checks technical conformity and compliance with the RIHA Regulation § 5 principles; the content of those principles (reuse, interoperability, architecture) was not read. Nothing identified requires a comparison of market, reuse and open-source options before commissioning custom software.",
+    "binding_force": "Binding law (AvTS and Government Regulation) as applied by RIA, but the sources read only show the consequences described in RIA's procedure: conditional approval, deletion of the register entry and supervision proceedings for ISKE/X-Road requirements. A 'may' versus 'must' reading of the State Property Act publication rule is open. The open-source policy documents mentioned in secondary sources (EUPL, Koodivaramu forge) were not opened and their status is unknown.",
+    "justification_and_exceptions": "Coordination can end in approval, conditional approval with a remedy deadline, or non-review (RIA procedure 3.3-3.4). For publication of state-owned software, the authority may decline where publication would harm the state (public order, national security, cybersecurity), per OSOR; the formal justification content is not identified.",
+    "oversight_and_enforcement": "RIA coordinates and registers; the RIA RIHA page also names the Data Protection Inspectorate, Land and Spatial Development Board, National Archives and Statistics Estonia as bodies checking compliance in their fields. The 2019 National Audit Office report (Riigikontroll) reviewed software development projects; its summary does not address open source specifically.",
+    "interplay_with_procurement_law": "Not established: the Riigihangete seadus could not be read. A secondary note from a university thesis (found via search, not opened) suggests market research duties in Estonia are derived from general procurement principles rather than an express provision; treat this as an unverified lead only.",
+    "regional_and_local_level": "Local governments' information systems are within RIHA's scope according to RIA, but the specific rules for local databases (e.g., statute-based status) were not examined.",
+    "practice_and_evidence": "Koodivaramu (koodivaramu.eesti.ee) hosts public-sector source code, and RIA offers the RIHAKE deployment package there (RIA RIHA page). RIA's coordination procedure mentions per-agency coordination processes. No published statistics on coordination outcomes or on reuse/open-source assessments were found."
+  },
+  "open_questions": [
+    "Read the Riigihangete seadus in the Riigi Teataja consolidated text (needs a browser or the RT XML/API) for market consultation, prior involvement and technical-specification provisions.",
+    "Read AvTS §§ 43^3 and 43^7, Government Regulation No. 58/2008 (esp. § 5 principles, §§ 7-13) and confirm they are still in force or have been replaced.",
+    "Read the Riigivaraseadus provision introduced on 1 June 2021: section number, whether publication is mandatory, licence conditions, exceptions.",
+    "Identify the current Estonian IT architecture / interoperability framework documents (e.g. 'Riigi IT koosvõime raamistik') and any rule on open source or reuse in them; check ELSA and 'Riigi IT-arhitektuur' references from the brief, which were not located.",
+    "Search for any 2025-2026 amendments to AvTS database provisions or the RIHA Regulation."
+  ],
+  "confidence": "low",
+  "sources": [
+    "EE1"
+  ],
+  "new_sources": [
+    {
+      "id": "EE3",
+      "type": "Guidance",
+      "title": "RIA: RIHAs kooskõlastamise ja registreerimise kord (RIHA coordination and registration procedure)",
+      "url": "https://www.ria.ee/sites/default/files/documents/2022-11/RIHAs-kooskolastamise-ja-registreerimise-kord.pdf",
+      "consulted": "2026-12-05"
+    },
+    {
+      "id": "EE4",
+      "type": "Secondary",
+      "title": "OSOR: Estonia makes public software public (State Property Act amendment 2021)",
+      "url": "https://interoperable-europe.ec.europa.eu/collection/open-source-observatory-osor/news/estonia-makes-public-software-public",
+      "consulted": "2026-12-05"
+    },
+    {
+      "id": "EE5",
+      "type": "Audit",
+      "title": "Riigikontroll: Avaliku sektori tarkvaraarenduse projektide juhtimine (2019)",
+      "url": "https://www.riigikontroll.ee/sites/default/files/documents/2026-04/KA_80001_Avaliku%20sektori%20tarkvaraarendusprojektide%20juhtimine_2018.pdf",
+      "consulted": "2026-12-05"
+    }
+  ]
+}

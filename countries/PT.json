@@ -1,0 +1,117 @@
+{
+  "code": "PT",
+  "name": "Portugal",
+  "status": "agent-draft",
+  "last_verified": "2026-12-05",
+  "categories": [
+    "A",
+    "C"
+  ],
+  "summary": "Portugal operates a binding prior-opinion regime for state ICT procurement: DL 107/2012 (as amended, latest by DL 33/2026, in force 1 May 2026) requires contracting bodies to notify the digital agency (now ARTE, I.P., formerly AMA) before starting an ICT procurement; ARTE decides whether to issue a binding parecer prévio, which may carry conditions, and contracts concluded without the notification or a positive opinion are null. Software licences carry a free/open-source and total-cost assessment. DL 177/2026 (in force 1 October 2026) revises the Public Contracts Code and adds, among other things, an optional pre-procurement test period for IT systems (Art. 35-C CCP).",
+  "existing_entry_check": {
+    "verdict": "confirmed",
+    "notes": "DL 107/2012 and DL 33/2026 are confirmed (DL 33/2026 amends Arts. 1, 2, 3, 4, 4-A, 4-B, 6 and 9 and takes effect on the first day of the third month after publication, i.e. 1 May 2026). The statement that DL 177/2026 adds an optional pre-procurement software test mechanism is also confirmed: Art. 35-C CCP (inserted by DL 177/2026, in force 1 October 2026) allows the contracting body to promote or accept free, temporary availability of IT systems for technical, functional, interoperability, security and needs-fit evaluation. Minor point: the OSS/total-cost rules sit in Art. 4(2)(e), 4-A and 4-B DL 107/2012; the pre-2026 wording of Art. 4-A was not directly read.",
+    "proposed_text": null
+  },
+  "instruments": [
+    {
+      "id": "PT-DL33-2026",
+      "title": "Decreto-Lei n.º 33/2026 (fourth amendment to DL 107/2012)",
+      "citation": "Decreto-Lei n.º 33/2026, de 11 de fevereiro (DR 1.ª série, n.º 29)",
+      "type": "decree",
+      "binding": "binding-central-only",
+      "status": "in-force",
+      "in_force_from": "2026-05-01",
+      "url": "https://files.diariodarepublica.pt/1s/2026/02/02900/0000200006.pdf",
+      "official_language": "pt",
+      "consulted": "2026-12-05",
+      "provision": "Amends Arts. 1, 2, 3, 4, 4-A, 4-B, 6 and 9 of DL 107/2012. Scope extended to digital services of the omnichannel system (DL 49/2024) and to critical operational systems formerly excluded; limited to contracts at or above the CCP threshold for *ajuste directo* for goods/services (Art. 2(2)); defence/secret contracts and contracts awarded to State entities excluded, though software licence acquisitions remain covered (Art. 1(3)-(4)). Art. 4(2)(b)-(c): ARTE assesses misalignment with ICT architecture and standards and with digital-service rules. Art. 4-A(4): for acquisitions at or below the direct-award ceiling and for Art. 1(4) cases, the confirmation under Art. 4(2)(e) is made by the head of the service. Art. 4-B(1): the OSS evaluation may be dispensed with if the software acquisition is put to competition on total cost of use. Art. 6: the opinion is mandatory and binding, may be conditioned, and is issued within 15 days (general CPA regime); conditions must be demonstrated to ARTE when launching the procedure; breaches are reported to supervisory bodies. Art. 9: opinions and evaluation methodologies are published on ARTE's platform. Entry into force: first day of the third month after publication (1 May 2026)."
+    },
+    {
+      "id": "PT-DL107-2012",
+      "title": "Decreto-Lei n.º 107/2012, original text",
+      "citation": "Decreto-Lei n.º 107/2012, de 18 de maio (DR 1.ª série, n.º 97)",
+      "type": "decree",
+      "binding": "binding-central-only",
+      "status": "in-force",
+      "in_force_from": "2012-09-15",
+      "url": "https://files.diariodarepublica.pt/gratuitos/1s/2012/05/09700.pdf",
+      "official_language": "pt",
+      "consulted": "2026-12-05",
+      "provision": "Original text read: Art. 3 duty to inform the agency before an ICT procurement; Art. 4 agency decides within 8 days whether the procurement is subject to an opinion, based on strategic misalignment, ICT-architecture misalignment and cost inadequacy; Art. 6 binding opinion, possibly conditioned, 30 days with tacit positive opinion (changed by DL 33/2026); Art. 8 contracts without the information or a positive opinion are null, with liability of the deciding officials; Art. 9 publication; applies to State direct and indirect administration and state business sector, contracts of EUR 10,000 or more (original). Arts. 4-A and 4-B (software licences; free/open-source and total-cost evaluation) were added later (Lei 83-C/2013 per secondary sources) and the consolidated text could not be opened in this pass; their current wording is read only from the DL 33/2026 amending text."
+    },
+    {
+      "id": "PT-DL107-CONSOL",
+      "title": "Decreto-Lei n.º 107/2012, consolidated text (DRE)",
+      "citation": "Decreto-Lei n.º 107/2012, de 18 de maio, current consolidated version",
+      "type": "decree",
+      "binding": "binding-central-only",
+      "status": "in-force",
+      "in_force_from": null,
+      "url": "https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2012-58765283",
+      "official_language": "pt",
+      "consulted": "2026-12-05",
+      "provision": "Existing source PT1. The page could not be rendered by the tools used (JavaScript application); not read. Secondary sources indicate that, before DL 33/2026, Art. 4-A made the opinion on software licences depend on showing the absence of free/open-source alternatives or that such a solution's total cost is lower than the proprietary one. Treat as unverified until the consolidated text is read."
+    },
+    {
+      "id": "PT-DL177-2026",
+      "title": "Decreto-Lei n.º 177/2026 (revision of the Código dos Contratos Públicos)",
+      "citation": "Decreto-Lei n.º 177/2026, de 4 de setembro (DR 1.ª série, n.º 172)",
+      "type": "decree",
+      "binding": "binding",
+      "status": "in-force",
+      "in_force_from": "2026-10-01",
+      "url": "https://files.diariodarepublica.pt/gratuitos/1s/2026/09/17200.pdf",
+      "official_language": "pt",
+      "consulted": "2026-12-05",
+      "provision": "Amends the CCP (DL 18/2008). Relevant provisions read: Art. 20(1) thresholds for goods and services (*ajuste direto* below EUR 75,000; *consulta prévia* below EUR 130,000), which feed the DL 107/2012 scope via the threshold reference in Art. 2(2); Art. 35-A *consulta preliminar ao mercado* (informal market consultations before a procedure, no distortion of competition, mitigation if a consulted firm later bids); Art. 127-A/127-B special *consulta prévia* (five invited entities) for contracts below EUR 2 million and below EU thresholds, including hardware, software licence purchase/renewal/maintenance, cloud services and digital-transformation consultancy; Art. 1-C use of digital systems including AI in procurement, with transparency, security, data protection and human oversight principles. Entry into force 1 October 2026. Art. 35-C *Período de teste de sistemas e tecnologias de informação*: for procedures to acquire or subscribe to IT systems, the contracting body may promote or accept free, temporary availability of the systems for technical, functional, interoperability, security and needs-fit evaluation; the test is published on the public contracts portal (object, providers, duration up to 30 days extendable once to 90, environment, data protection, reversibility, no obligation to contract); no direct or indirect consideration to providers (including use of data for training); a single-operator test requires a reasoned justification and reinforced competition safeguards; the test alone cannot justify a less competitive procedure."
+    }
+  ],
+  "analysis": {
+    "scope_and_addressees": "DL 107/2012 applies to the direct and indirect administration of the State and the state business sector (excluding market-competition enterprises), and not to independent administrative bodies, Banco de Portugal and higher education institutions (original Art. 2(4); whether this was altered later was not checked). After DL 33/2026 it applies only at or above the CCP direct-award threshold for goods/services (Art. 2(2)) and extends to the digital services of the omnichannel system and to formerly excluded critical operational systems. It is a central-State regime.",
+    "core_obligation": "Before starting an ICT procurement (CVC codes in the annex, plus digital services) the contracting body informs ARTE through its electronic platform (Art. 3). ARTE decides whether the procurement is subject to an opinion, assessing strategic alignment, ICT architecture and standards, digital-service rules, cost adequacy and, for software licences, the free/open-source and total-cost evaluation (Art. 4(2)(e), 4-A, 4-B). If the opinion is conditioned, the body must demonstrate compliance when launching the procedure. For software, the OSS evaluation can be dispensed with if the purchase is competed on total cost of use (Art. 4-B(1)).",
+    "binding_force": "Binding law with strong consequences: the *parecer prévio*, when due, is mandatory and binding (Art. 6(1) as amended) and contracts concluded without the information or a positive opinion are null (original Art. 8; preserved according to the DL 33/2026 preamble). Breaches of conditions are reported to supervisory bodies (Art. 6(7)). This is the strongest enforcement mechanism in the sample, although the OSS element is one of several assessment criteria rather than an absolute priority.",
+    "justification_and_exceptions": "Excluded from the opinion: secret contracts or those requiring special security measures, defence and essential State security interests (Art. 1(3)); contracts awarded to State administration entities or state business sector bodies, except for software licence acquisitions (Art. 1(4)); below-threshold acquisitions. Below the direct-award ceiling and in the Art. 1(4) cases the OSS/total-cost confirmation is done by the head of service (Art. 4-A(4)). Urgency cases: information after the start was allowed under the original Art. 3(4); whether retained was not checked (Art. 3(5) was repealed).",
+    "oversight_and_enforcement": "ARTE, I.P. (successor to AMA, Art. 3 DL 33/2026) issues the opinions, publishes information, opinions and methodologies (Art. 9) and reports violations to supervisory bodies. Opinion deadline is 15 days under the general CPA regime. Published opinions on the ARTE platform were not inspected; audit-court decisions were not searched.",
+    "interplay_with_procurement_law": "The DL 107/2012 scope depends on the CCP direct-award threshold; DL 177/2026 Art. 20(1)(d) sets *ajuste direto* below EUR 75,000 for goods/services from 1 October 2026, which, if the threshold reference is dynamic as the text suggests, raises the scope floor of the opinion regime (inference; the previous figure and the transitional treatment were not verified). CCP Art. 35-A allows informal preliminary market consultation. The new special *consulta prévia* (Art. 127-B) covers software licence and cloud purchases below EUR 2 million, which still require ARTE notification where above the DL 107/2012 threshold.",
+    "regional_and_local_level": "DL 107/2012 targets the State's direct and indirect administration and state business sector. Application to regional (Azores, Madeira) and local authorities was not identified; regional rules were not examined.",
+    "practice_and_evidence": "The government estimated that the new threshold cuts about 23% of opinions submitted to ARTE (DL 33/2026 preamble). ARTE publishes opinions on its platform; no statistics on how often free/open-source alternatives changed outcomes were found. Not examined: published opinions, Tribunal de Contas reports."
+  },
+  "open_questions": [
+    "Open the consolidated DL 107/2012 (DRE or ARTE) and read Arts. 4, 4-A, 4-B as currently in force; confirm the pre-2026 conditions and whether the EUR 10,000 figure and Art. 4-A(4) threshold wording changed.",
+    "Confirm the CCP direct-award threshold before 1 October 2026 and how DL 107/2012 Art. 2(2) applies after it (transitional rules in DL 177/2026).",
+    "Inspect published ARTE opinions and the ARTE guidance on parecer prévio, and search Tribunal de Contas reports.",
+    "Confirm whether regional and local authorities fall under the regime and how DL 49/2024 omnichannel services are scoped.",
+    "Read DL 96/2025 (21 August 2025), which restructured AMA into ARTE; it is cited here only through DL 33/2026.",
+    "Read how Art. 35-C CCP (software test period) interacts with the DL 107/2012 prior-opinion regime and ARTE guidance once published."
+  ],
+  "confidence": "medium",
+  "sources": [
+    "PT1",
+    "PT2",
+    "PT3"
+  ],
+  "new_sources": [
+    {
+      "id": "PT4",
+      "type": "Legislation",
+      "title": "Decreto-Lei n.º 107/2012, original text, DR 1.ª série n.º 97, 18 May 2012",
+      "url": "https://files.diariodarepublica.pt/gratuitos/1s/2012/05/09700.pdf",
+      "consulted": "2026-12-05"
+    },
+    {
+      "id": "PT5",
+      "type": "Legislation",
+      "title": "Decreto-Lei n.º 33/2026, DR 1.ª série n.º 29, 11 February 2026 (PDF)",
+      "url": "https://files.diariodarepublica.pt/1s/2026/02/02900/0000200006.pdf",
+      "consulted": "2026-12-05"
+    },
+    {
+      "id": "PT6",
+      "type": "Legislation",
+      "title": "Decreto-Lei n.º 177/2026, DR 1.ª série n.º 172, 4 September 2026 (PDF)",
+      "url": "https://files.diariodarepublica.pt/gratuitos/1s/2026/09/17200.pdf",
+      "consulted": "2026-12-05"
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "code": "NL",
+  "name": "Netherlands",
+  "status": "agent-draft",
+  "last_verified": "2026-12-05",
+  "categories": [
+    "D"
+  ],
+  "summary": "The Dutch rule that is binding on central government is the 'pas toe of leg uit' (comply or explain) policy on open standards: relevant standards on the Forum Standaardisatie list must be used for ICT purchases from EUR 50,000 unless a valid reason is given in the annual report. For central government it follows from the Instructie Rijksdienst; for municipalities, provinces and water boards from administrative agreements; for others it is strong advice. The government-wide 'open (source), tenzij' principle (Kamerbrief 17 April 2020) concerns releasing source code and was not read in primary text. No mandatory open-source comparison before procurement was identified.",
+  "existing_entry_check": {
+    "verdict": "confirmed",
+    "notes": "Confirmed on the Forum Standaardisatie pages: pas-toe-of-leg-uit, EUR 50,000 threshold, reasons recorded in the annual report. Precision: legal basis differs by addressee (Instructie Rijksdienst vs bestuursafspraken vs advice) and the Handreiking says there is no supervision or enforcement. Not an OSS comparison.",
+    "proposed_text": null
+  },
+  "instruments": [
+    {
+      "id": "NL-FS-LIJST",
+      "title": "Lijst open standaarden (pas toe of leg uit), Forum Standaardisatie",
+      "citation": "Forum Standaardisatie list, published 24 June 2022",
+      "type": "policy",
+      "binding": "policy",
+      "status": "in-force",
+      "in_force_from": "2022-06-24",
+      "url": "https://www.forumstandaardisatie.nl/publicaties/lijst-verplichte-open-standaarden",
+      "official_language": "nl",
+      "consulted": "2026-12-05",
+      "provision": "Public sector organisations must use relevant standards on the list when purchasing ICT from EUR 50,000; deviation only for a valid reason documented in the annual report. The page names no statute."
+    },
+    {
+      "id": "NL-FS-HANDREIKING",
+      "title": "Handreiking open standaarden bij aanschaf ICT (Handreiking inkoop 2021)",
+      "citation": "Forum Standaardisatie, last updated 17 July 2023",
+      "type": "guideline",
+      "binding": "soft-law",
+      "status": "in-force",
+      "in_force_from": null,
+      "url": "https://www.forumstandaardisatie.nl/publicaties/handreiking-inkoop-2021",
+      "official_language": "nl",
+      "consulted": "2026-12-05",
+      "provision": "States that for central government the duty follows from the Instructie Rijksdienst; for municipalities, provinces and water boards from administrative agreements; for other public bodies it is urgent advice; no supervision or enforcement; annual Monitor Open Standaarden. Distinguishes open source from open standards. Text partly read (first ~100,000 of 116,000 characters). The Aanbestedingswet 2012 proportionality principle is referenced."
+    }
+  ],
+  "analysis": {
+    "scope_and_addressees": "Central government bodies (via Instructie Rijksdienst), municipalities, provinces, water boards (via agreements), other public organisations advised. Threshold EUR 50,000 per ICT purchase.",
+    "core_obligation": "Select relevant open standards from the list in the purchase, or explain deviation. No obligation to compare open-source and proprietary options or to check reuse was identified in the texts read.",
+    "binding_force": "Mixed: internal instruction for central government, political agreements for sub-national governments, advice for others; no statutory basis cited on the pages and no enforcement according to the Handreiking.",
+    "justification_and_exceptions": "Deviation requires a 'geldige reden' recorded in the jaarverslag; content requirements for the explanation not identified.",
+    "oversight_and_enforcement": "Forum Standaardisatie monitors use annually (Monitor Open Standaarden) and measures internet and security standards twice yearly; no sanctions.",
+    "interplay_with_procurement_law": "Handreiking provides model tender texts under the Aanbestedingswet 2012 and its proportionality principle; the Aanbestedingswet text and the Gids Proportionaliteit were not read, so the transposition of Arts. 40-42 and 67-68 is unverified.",
+    "regional_and_local_level": "Applies to decentralised governments through administrative agreements (bestuursafspraken), not law.",
+    "practice_and_evidence": "Monitor Open Standaarden exists; results not read. A 2022 Rijksoverheid Handreiking on tendering open source and a Playbook Publieke Software Aanbesteden (Jan 2021) were seen only as search results."
+  },
+  "open_questions": [
+    "Read the Kamerbrief of 17 April 2020 and its annex on 'open, tenzij' / open source approach, and later updates (2024 DigiD source code letter).",
+    "Read the Instructie Rijksdienst wording and the Gids Proportionaliteit (2021 edition) for any ICT or OSS content; the user-requested Gids link to open source is unconfirmed.",
+    "Check the Wet digitale overheid and Wet markt en overheid exemption for open source.",
+    "Check whether the Wet hergebruik overheidsinformatie is relevant only to software as data (assumed not).",
+    "Read the 2022 Handreiking aanbesteden open source software and Monitor Open Standaarden results; verify whether the 50,000 threshold has changed."
+  ],
+  "confidence": "medium",
+  "sources": [
+    "NL1",
+    "NL2"
+  ],
+  "new_sources": []
+}

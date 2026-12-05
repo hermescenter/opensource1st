@@ -1,0 +1,104 @@
+{
+  "code": "HR",
+  "name": "Croatia",
+  "status": "agent-draft",
+  "last_verified": "2026-12-05",
+  "categories": ["B"],
+  "summary": "Croatia has no software-specific comparative-assessment, reuse-first or open-source-priority duty identified. What binds all contracting authorities is a general pre-procurement duty: since 16 May 2026 (NN 48/2026) the market analysis under Art. 198(1) ZJN 2016 is 'obvezno' (previously 'u pravilu'), and covered open/restricted works procedures and high-value supply/service procedures require publication of the draft tender documents for 'prethodno savjetovanje' for at least seven days (previously five). The 2026 Pravilnik (NN 86/2026) makes the process run through EOJN RH and requires a report. Central IT governance (Zakon o državnoj informacijskoj infrastrukturi, NN 72/2025) adds prior consent on the technical design of registers and project registration in ProDII, but no procurement-stage software comparison was found.",
+  "existing_entry_check": {
+    "verdict": "corrected",
+    "notes": "NN 48/2026 is the Zakon o izmjenama i dopunama Zakona o javnoj nabavi (89 articles, passed 30 April 2026, published 8 May 2026, in force from the eighth day after publication, i.e. 16 May 2026, with a few provisions from 1 September 2026). Art. 20 of the amending act changes Art. 198: para 1 'u pravilu' becomes 'obvezno' (market analysis now mandatory); para 3 extends the draft-document consultation from five to at least seven days and lists the documents to be published. The matrix wording 'generally at least seven days' is imprecise: seven days is a minimum and the consultation is mandatory in the covered procedures; the only carve-out in para 3 is the urgent-situation shortened deadlines of Art. 234. The implementing regulation is now identified (Pravilnik NN 86/2026, in force from August 2026). Not read: whether the consultation duty applies to below-threshold ('jednostavna') procurement (outside the cited text).",
+    "proposed_text": "Art. 198 ZJN 2016, as amended by NN 48/2026 (in force 16 May 2026): market analysis is mandatory; covered open/restricted works and high-value supply or service procedures need prior consultation on draft tender documents for at least seven days, except urgent cases (Art. 234). Pravilnik NN 86/2026 requires EOJN RH reporting."
+  },
+  "instruments": [
+    {
+      "id": "HR-ZJN-198",
+      "title": "Zakon o javnoj nabavi, Arts. 198-200, 207-209 (market analysis, prior consultation, technical specifications)",
+      "citation": "Zakon o javnoj nabavi, NN 120/2016, 114/2022, 48/2026",
+      "type": "statute",
+      "binding": "binding",
+      "status": "in-force",
+      "in_force_from": "2017-01-01",
+      "url": "https://narodne-novine.nn.hr/clanci/sluzbeni/2016_12_120_2607.html",
+      "official_language": "hr",
+      "consulted": "2026-12-05",
+      "provision": "Original text of Art. 198: (1) before starting a procurement the contracting authority 'u pravilu' carries out a market analysis (analiza tržišta) to prepare the procurement and inform economic operators; (2) it may seek advice from independent experts, authorities or market participants provided competition, non-discrimination and transparency are not breached; (3) before open or restricted works procedures or high-value supply/service procedures the description of the subject, technical specifications, selection and award criteria and special performance conditions must be put to prior consultation with interested economic operators for at least five days; (4) all comments must be considered and a report on accepted and rejected comments published; (5) the minister responsible for procurement issues the implementing rulebook. Art. 199 deals with prior involvement of candidates (measures to prevent distortion). Arts. 207-209 transpose the technical-specification rules (functional/performance requirements or references to standards with 'ili jednakovrijedno'); no open-source or open-standard-specific provision was found in the portions read. This is the base text as published in 2016 (as fetched from the official gazette); the 2026 changes are in the next instrument; the 2022 amendment (NN 114/22) was not read."
+    },
+    {
+      "id": "HR-ZJN-NN48-2026",
+      "title": "Zakon o izmjenama i dopunama Zakona o javnoj nabavi, Arts. 20-22, 86-89",
+      "citation": "NN 48/2026 (8.5.2026), item 584",
+      "type": "statute",
+      "binding": "binding",
+      "status": "in-force",
+      "in_force_from": "2026-05-16",
+      "url": "https://narodne-novine.nn.hr/clanci/sluzbeni/2026_05_48_584.html",
+      "official_language": "hr",
+      "consulted": "2026-12-05",
+      "provision": "Art. 20 amends Art. 198: in para 1 'u pravilu' is replaced by 'obvezno'; para 3 is replaced: before open or restricted works procedures or high-value supply/service procedures, 'osim u slučaju iz članka 234.' (urgent shortened deadlines), the contracting authority must put to prior consultation, for at least seven days, the description of the subject, estimated value, technical specifications, bill of quantities (troškovnik), selection and award criteria, special performance conditions and conditions under special regulations or professional rules. Art. 21 amends Art. 199(5) (documenting measures in the procurement documents and report). Art. 22 adds Art. 200.a (conditions of access to information on the authority's network and information systems, in line with cybersecurity rules). Art. 86 gives the minister and contracting authorities three months to align rulebooks and general acts (including those on consultation and market analysis). Art. 87: procedures and appeals started before entry into force are completed under the old law. Art. 89: entry into force on the eighth day after publication; Arts. 4, 5, 6 (new Art. 28(4)), 55(1)-(3) and 83 (Art. 443(2) point 13) from 1 September 2026. The 16 May 2026 date is calculated from publication on 8 May 2026 and is not stated in the text."
+    },
+    {
+      "id": "HR-PRAV-86-2026",
+      "title": "Pravilnik o planu nabave, registru ugovora i pripremi postupka javne nabave, Arts. 8-15",
+      "citation": "NN 86/2026 (7.8.2026), item 1074",
+      "type": "regulation",
+      "binding": "binding",
+      "status": "in-force",
+      "in_force_from": "2026-08-15",
+      "url": "https://narodne-novine.nn.hr/clanci/sluzbeni/full/2026_08_86_1074.html",
+      "official_language": "hr",
+      "consulted": "2026-12-05",
+      "provision": "Replaces the Pravilnik NN 101/17, 144/20, 30/23. Art. 8(1): before starting the procedure the contracting authority 'obvezan je provesti analizu tržišta' and may also carry out market consultation (savjetovanje s tržištem); results must be documented and used (Art. 8(5)); information gathered must not distort competition. Art. 9: market analysis covers EOJN RH and TED data, past procedures, supplier websites. Art. 10: consultation tools include informative offers, structured questions, notices, meetings, open days, one-to-one talks. Arts. 11-13: EOJN RH market-research module; a report must be generated no later than the start of the procedure (also for activities done outside the module). Art. 14: mandatory prior consultation published in EOJN RH for at least seven days, anonymous comments, report on accepted/partially accepted/rejected comments with reasons (Art. 15), non-significant changes allowed afterwards, no repeat consultation after annulment if changes are not significant. Art. 18: in force on the eighth day after publication (calculated 15 August 2026), except Art. 3(1) and 7(1) from 16 August 2026 and Art. 3(5) for sector entities from 1 September 2026."
+    },
+    {
+      "id": "HR-ZDII-2025",
+      "title": "Zakon o državnoj informacijskoj infrastrukturi, Arts. 7, 12, 14, 22, 33",
+      "citation": "NN 72/2025 (23.4.2025), item 934",
+      "type": "statute",
+      "binding": "binding-central-only",
+      "status": "in-force",
+      "in_force_from": "2025-05-01",
+      "url": "https://narodne-novine.nn.hr/clanci/sluzbeni/2025_04_72_934.html",
+      "official_language": "hr",
+      "consulted": "2026-12-05",
+      "provision": "Replaces the 2014 law (NN 92/14). Art. 7: state administration bodies, other state bodies and public institutions founded solely by the State must use the state information infrastructure; exemption on request, decided by the Government. Art. 8: local/regional self-government units and other bodies may use it on request. Art. 12: all projects of the state information infrastructure (including planned and ongoing) must be entered in ProDII within 30 days (para 6); the overview is public. Art. 14: new or upgraded e-services must use the infrastructure's shared components and follow Government guidelines. Art. 22(1): obligated bodies and users that set up registers must obtain prior consent ('prethodna suglasnost') from the head of the state administration body responsible for digital transformation on the technical design of the register; Art. 22(2): the national interoperability framework must be used for new or upgraded registers. Art. 33: fines of EUR 500-3,000 for the responsible person for failing to register projects or obtain the consent; Arts. 33-34 apply from 1 January 2027 (Art. 38). The text read contains no provision on open-source software, reuse of code or comparison of software alternatives. The Zakon refers generically to the 'tijelo državne uprave nadležno za digitalnu transformaciju'."
+    },
+    {
+      "id": "HR-NN57-2024",
+      "title": "Zakon o izmjenama i dopunama Zakona o ustrojstvu i djelokrugu tijela državne uprave, Arts. 14-15",
+      "citation": "NN 57/2024 (16.5.2024), item 982",
+      "type": "statute",
+      "binding": "binding",
+      "status": "in-force",
+      "in_force_from": "2024-05-17",
+      "url": "https://narodne-novine.nn.hr/clanci/sluzbeni/2024_05_57_982.html",
+      "official_language": "hr",
+      "consulted": "2026-12-05",
+      "provision": "On entry into force the Središnji državni ured za razvoj digitalnog društva (CDU) ceased operating (Art. 14) and the Ministarstvo pravosuđa, uprave i digitalne transformacije took over its tasks, assets and rights and obligations (Art. 15). Therefore references to CDU as the digital-transformation authority are outdated. Whether the ministry was renamed or reorganised after 2024 was not checked."
+    }
+  ],
+  "analysis": {
+    "scope_and_addressees": "ZJN 2016 binds 'javni naručitelji' and sector entities in general; the Art. 198(3) consultation applies to open and restricted works procedures and to high-value supply and service procedures, not specifically to software. The Zakon o državnoj informacijskoj infrastrukturi (NN 72/2025) binds state administration bodies, other state bodies and public institutions founded solely by the State (Art. 7); local and regional units and other bodies are users only on request (Art. 8).",
+    "core_obligation": "Sequence for covered procedures: (1) mandatory market analysis, documented in EOJN RH (Art. 198(1) ZJN as amended; Pravilnik Arts. 8-13); (2) optional market consultation (savjetovanje s tržištem); (3) mandatory publication of the draft description, specifications, bill of quantities, criteria and performance conditions for at least seven days (Art. 198(3); Pravilnik Art. 14); (4) report on accepted and rejected comments (Art. 198(4); Pravilnik Art. 15). For state information-infrastructure projects, separately: ProDII registration, use of shared components, and prior consent on the technical design of registers. No duty to compare software alternatives, to prefer reuse or to evaluate open source before procuring was identified.",
+    "binding_force": "All the instruments above are binding law (statute, ministerial rulebook). The consultation duty is a procedural requirement of the tender preparation; the legal consequence of omission (e.g. before the Državna komisija za kontrolu postupaka javne nabave) was not researched. Under ZDII, failure to enter projects in ProDII or to obtain prior consent is a minor offence with a fine of EUR 500-3,000 for the responsible person, applicable from 1 January 2027.",
+    "justification_and_exceptions": "Art. 198(3) exempts urgent situations covered by Art. 234 (shortened deadlines). Art. 7(2)-(3) ZDII allows exemption from the state information infrastructure on organisational, technological or security grounds by Government decision; ZDII does not apply to systems processing classified data. The market analysis duty has no stated exception in the text read; 'obvezno' replaced 'u pravilu', which removed the earlier comply-or-explain flavour.",
+    "oversight_and_enforcement": "Tender-level compliance is reviewable through the appeal system (Državna komisija) and the Ministry of Economy as the procurement policy body; this was not verified in detail. ZDII oversight sits with the body responsible for digital transformation (since 17 May 2024 the Ministarstvo pravosuđa, uprave i digitalne transformacije, successor of the CDU, NN 57/2024). No published consent decisions or audit reports on software procurement were found.",
+    "interplay_with_procurement_law": "Art. 198 ZJN 2016 implements Art. 40 of Directive 2014/24/EU (preliminary market consultations) and Art. 41 (prior involvement, Art. 199). Arts. 207-209 follow Art. 42 and Annex VII on technical specifications, including 'ili jednakovrijedno'. The 2026 amendment turns the directive's option into a mandatory consultation for the covered procedures. Art. 200.a (NN 48/2026) addresses disclosure of network and information-system data to bidders under cybersecurity rules.",
+    "regional_and_local_level": "ZJN 2016 and the Pravilnik apply to local and regional contracting authorities alike. ZDII Art. 8 only permits local and regional units to use the state infrastructure on request. No county or city rules on software comparison were identified.",
+    "practice_and_evidence": "Not researched: EOJN RH consultation reports, State Audit Office (Državni ured za reviziju) findings on ICT procurement, or Državna komisija decisions. Several secondary commentaries on the 2026 amendment exist but were not relied on. Absence of evidence is a research gap."
+  },
+  "open_questions": [
+    "Does the Art. 198(3) consultation duty or Art. 198(1) market analysis apply to below-threshold 'jednostavna nabava' (the 2026 amendment raised simple-procurement thresholds; read Arts. 4-6 and the new general act requirement)?",
+    "Are there decisions of the Državna komisija za kontrolu postupaka javne nabave on omitted or defective prior consultation, and what is the consequence?",
+    "ZDII Arts. 12, 14 and 22 rely on the Government decree under Art. 10; the old decrees (NN 134/14, 40/16, 60/17) remain in force until then (Art. 36). Has a new decree been adopted by December 2026?",
+    "Is there Croatian guidance or a Government decision on open-source software or reuse of code in public administration (e.g. in the digital-transformation strategy)? None was found; search was not exhaustive.",
+    "Confirm the consolidated current text of Art. 198 ZJN 2016 on the official consolidated version; this analysis read the 2016 base text and the 2026 amending act separately and did not read NN 114/2022 (possible earlier change to Arts. 198-199).",
+    "Check the name and competence of the digital-transformation authority after 2024."
+  ],
+  "confidence": "medium",
+  "sources": ["HR1", "HR2", "HR3"],
+  "new_sources": [
+    {"id": "HR4", "type": "Legislation", "title": "Zakon o državnoj informacijskoj infrastrukturi, NN 72/2025", "url": "https://narodne-novine.nn.hr/clanci/sluzbeni/2025_04_72_934.html", "consulted": "2026-12-05"},
+    {"id": "HR5", "type": "Legislation", "title": "Zakon o izmjenama i dopunama Zakona o ustrojstvu i djelokrugu tijela državne uprave, NN 57/2024 (abolition of CDU)", "url": "https://narodne-novine.nn.hr/clanci/sluzbeni/2024_05_57_982.html", "consulted": "2026-12-05"}
+  ]
+}

@@ -1,0 +1,19 @@
+name: Correction or new source
+description: Something in a country analysis or the matrix is wrong, outdated or missing
+labels: [correction]
+body:
+  - type: input
+    id: jurisdiction
+    attributes: { label: Jurisdiction (ISO code, e.g. IT, or EU), placeholder: IT }
+    validations: { required: true }
+  - type: textarea
+    id: claim
+    attributes: { label: What is wrong or missing?, description: Quote the sentence on the site or in countries/XX.json. }
+    validations: { required: true }
+  - type: textarea
+    id: source
+    attributes: { label: Primary source, description: "Official URL (official journal, government legal portal, EUR-Lex), article number, and the date you consulted it." }
+    validations: { required: true }
+  - type: input
+    id: who
+    attributes: { label: Your role (optional), placeholder: "public officer, lawyer, researcher…" }

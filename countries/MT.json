@@ -1,0 +1,100 @@
+{
+  "code": "MT",
+  "name": "Malta",
+  "status": "agent-draft",
+  "last_verified": "2026-12-05",
+  "categories": [
+    "A",
+    "D"
+  ],
+  "summary": "Malta has a dedicated government ICT policy on open source: MITA's GMICT P 0097 Open Source Software Policy (version 3.0, effective 18 July 2019) expects Public Administration bodies to actively consider and pursue OSS that is cost-effective and non-disruptive and to promote reuse. It is a policy issued under the GMICT framework, not a statute, and the PDF could not be opened in this run, so the reuse and justification clauses of the existing entry are unverified. The Public Procurement Regulations (S.L. 601.03) transpose Directive 2014/24/EU without a specific OSS rule found.",
+  "existing_entry_check": {
+    "verdict": "uncertain",
+    "notes": "Existence, title, number, version (3.0), effective date (18 July 2019) and the core 'actively consider and pursue cost-effective, non-disruptive OSS' clause are corroborated by a search-result extract of the policy and the 2020 EU OSOR report. The row's elements on lifecycle costs, consideration of existing reusable public-sector OSS and 'reasons for non-reuse when requested' could not be verified because mita.gov.mt returned HTTP 403 for the PDF (including via archive). Note the OSOR report only mentions publication under EUPL for reuse.",
+    "proposed_text": null
+  },
+  "instruments": [
+    {
+      "id": "MT-GMICT-P0097",
+      "title": "GMICT P 0097 Open Source Software Policy, v3.0",
+      "citation": "MITA, Government of Malta ICT Policies framework (GMICT), effective 18 July 2019",
+      "type": "policy",
+      "binding": "policy",
+      "status": "in-force",
+      "in_force_from": "2019-07-18",
+      "url": "https://mita.gov.mt/wp-content/uploads/2025/10/GMICT_P_0097_Open_Source_Software.pdf",
+      "official_language": "en",
+      "consulted": "2026-12-05",
+      "provision": "Scope: acquisition of OSS and adoption of related open-source business models throughout the Public Administration. Per a search extract and the OSOR report: Public Administration organisations are to actively consider and pursue OSS that is cost-effective and non-disruptive; government OSS is to be published under the EUPL to encourage reuse. The PDF itself (403) was NOT read; clause numbers, deviation procedure and lifecycle-cost language are unverified."
+    },
+    {
+      "id": "MT-SL601.03",
+      "title": "Public Procurement Regulations (transposing Directive 2014/24/EU)",
+      "citation": "S.L. 601.03 (L.N. 352 of 2016, as amended, e.g. L.N. 196 of 2020)",
+      "type": "regulation",
+      "binding": "binding",
+      "status": "in-force",
+      "in_force_from": "2016-09-01",
+      "url": "https://legislation.mt/eli/sl/601.3/eng",
+      "official_language": "en",
+      "consulted": "2026-12-05",
+      "provision": "The legislation.mt page loads but the text is rendered client-side and could not be read. From secondary extracts (not primary text): preliminary market consultation is provided for in Reg. 47 (permissive), technical specifications in Regs. 52-55 including Reg. 53(6) equal access; L.N. 196 of 2020 (official gazette copy opened) amends thresholds and review-board timing but does not address software. The in_force_from date is unverified."
+    },
+    {
+      "id": "MT-DM2014",
+      "title": "Digital Malta National Digital Strategy 2014-2020",
+      "citation": "Office of the Prime Minister, 2014",
+      "type": "policy",
+      "binding": "policy",
+      "status": "repealed",
+      "in_force_from": "2014-01-01",
+      "url": "https://interoperable-europe.ec.europa.eu/sites/default/files/inline-files/OSS%20Country%20Intelligence%20Report_MT.pdf",
+      "official_language": "en",
+      "consulted": "2026-12-05",
+      "provision": "Known only via the OSOR 2020 report (secondary; URL is that report): the strategy set the principle of giving equal consideration to OSS and proprietary solutions when procuring new software. Status (superseded by later strategy) and exact text unverified."
+    }
+  ],
+  "analysis": {
+    "scope_and_addressees": "GMICT P 0097 applies to the Public Administration, with MITA (Malta Information Technology Agency) as the central ICT body issuing GMICT policies. Exact coverage of public entities and companies outside core government is unverified.",
+    "core_obligation": "Bodies are expected to actively consider OSS, on cost-effectiveness and non-disruption, when acquiring software, and to publish their own solutions under the EUPL to support reuse. Whether a documented comparative assessment or reuse search is mandatory is not verified.",
+    "binding_force": "Policy within the GMICT framework (not statute). Compliance mechanisms and consequences were not identified.",
+    "justification_and_exceptions": "The existing matrix text refers to reasons for non-reuse being given on request; this could not be confirmed from the policy text. Not identified otherwise.",
+    "oversight_and_enforcement": "MITA is the policy owner and central driver of government ICT. No published compliance reviews or National Audit Office reports on OSS were identified.",
+    "interplay_with_procurement_law": "The Public Procurement Regulations (S.L. 601.03) transpose Directive 2014/24/EU; per secondary sources, market consultation is permissive and the technical-specification rules follow the Directive. How GMICT P 0097 is reflected in tender documents (via the Department of Contracts or MITA) was not researched.",
+    "regional_and_local_level": "Local councils and regional bodies were not researched; whether the GMICT policies bind them is unknown.",
+    "practice_and_evidence": "The 2020 OSOR report says the 2014-2020 strategy and 2019 policy raised awareness and uptake; no systematic data on assessments was found. Digital Malta successor strategy and MITA 2025-26 activity were not researched."
+  },
+  "open_questions": [
+    "Obtain GMICT P 0097 v3.0 PDF (browser/ MITA contact) and verify clauses, deviation procedure, reuse and lifecycle cost wording; check whether a newer version supersedes it.",
+    "Read S.L. 601.03 on legislation.mt (consolidated, Regs. 47, 52-55) and confirm in-force date and amendments through 2026.",
+    "Identify the current national digital strategy and any MITA or Department of Contracts guidance on OSS in tenders.",
+    "Check whether other GMICT policies (e.g. enterprise architecture, open standards) add pre-procurement duties."
+  ],
+  "confidence": "low",
+  "sources": [
+    "MT1"
+  ],
+  "new_sources": [
+    {
+      "id": "MT2",
+      "type": "Legislation",
+      "title": "Public Procurement Regulations, S.L. 601.03 (legislation.mt)",
+      "url": "https://legislation.mt/eli/sl/601.3/eng",
+      "consulted": "2026-12-05"
+    },
+    {
+      "id": "MT3",
+      "type": "Secondary",
+      "title": "EU OSOR - Open Source Software Country Intelligence Report: Malta (2020)",
+      "url": "https://interoperable-europe.ec.europa.eu/sites/default/files/inline-files/OSS%20Country%20Intelligence%20Report_MT.pdf",
+      "consulted": "2026-12-05"
+    },
+    {
+      "id": "MT4",
+      "type": "Legislation",
+      "title": "L.N. 196 of 2020 - Various Provisions relating to Public Procurement (Amendment) Regulations (FAOLEX copy)",
+      "url": "https://faolex.fao.org/docs/pdf/mlt201841.pdf",
+      "consulted": "2026-12-05"
+    }
+  ]
+}

@@ -1,0 +1,135 @@
+{
+  "code": "FI",
+  "name": "Finland",
+  "status": "agent-draft",
+  "last_verified": "2026-12-05",
+  "categories": ["B", "C"],
+  "summary": "Finland has no statutory software-specific comparative assessment, reuse or open-source priority rule that was identified. Two binding general rules matter before an ICT purchase: (1) since 18 June 2026, section 65(3) of the Public Procurement Act (1397/2016, inserted by amending Act 519/2026) requires a market survey (*markkinakartoitus*) or an assessment of implementation alternatives as part of planning for any procurement above EUR 10 million excluding VAT; (2) the Information Management Act (906/2019) requires an impact assessment of information-management changes and, for state agencies above cost thresholds, a prior Ministry of Finance statement. Open-source preference exists only as soft-law/policy (JHS 169 recommendation, JIT open-source contract terms, 2019 government programme), and the OSOR 2025 report says the current government programme does not mention it.",
+  "existing_entry_check": {
+    "verdict": "corrected",
+    "notes": "Act 519/2026 is not a free-standing act: it is the amending act of 1397/2016 (title 'Laki julkisista hankinnoista ja käyttöoikeussopimuksista annetun lain muuttamisesta'). It inserts a third paragraph into section 65 (the Public Procurement Act's section on *markkinakartoitus*, market survey; the technical-specification rule is section 71, not 65). Commencement is 18 June 2026 (sections 75(1) and 125(1) only from 1 October 2026); procedures already pending at commencement remain under the old law. The duty is 'market survey OR assessment of implementation alternatives' above EUR 10m excl. VAT and applies to all procurement, not only software. The existing text 'relevant change-impact assessments' under 906/2019 is correct in substance (sections 5(3), 8, 9) but the Ministry of Finance statement duty (section 9) binds state agencies only and only above cost thresholds set by Government Decree 1301/2019 (thresholds read from a Ministry of Finance page, not from the decree).",
+    "proposed_text": "Public Procurement Act 1397/2016 §65(3), inserted by Act 519/2026 (in force 18.6.2026): above €10m excl. VAT, a market survey or assessment of implementation alternatives is required in planning; not software-specific. Information Management Act 906/2019 §§5, 8–9: impact assessment of ICT changes; state agencies seek a Ministry of Finance statement above cost thresholds."
+  },
+  "instruments": [
+    {
+      "id": "FI-519-2026",
+      "title": "Act amending the Public Procurement and Concession Contracts Act (new section 65(3) on market survey / alternatives assessment; section 124(1)(12) procurement report)",
+      "citation": "Laki julkisista hankinnoista ja käyttöoikeussopimuksista annetun lain muuttamisesta 519/2026 (signed 16.6.2026; HE 2/2026, TaVM 16/2026, EV 87/2026)",
+      "type": "statute",
+      "binding": "binding",
+      "status": "in-force",
+      "in_force_from": "2026-06-18",
+      "url": "https://www.finlex.fi/fi/lainsaadanto/saadoskokoelma/2026/519",
+      "official_language": "fi",
+      "consulted": "2026-12-05",
+      "provision": "Text read from the Finlex open-data XML of the act. Section 65 (*Markkinakartoitus*), new paragraph 3: 'Jos hankinnan ennakoitu arvonlisäveroton kokonaisarvo ylittää kymmenen miljoonaa euroa, tulee hankintayksikön tehdä markkinakartoitus tai arvioida hankinnan eri toteutusvaihtoehtoja osana hankinnan suunnittelua' (if the estimated value excl. VAT exceeds EUR 10m, the contracting authority must carry out a market survey or assess different implementation options as part of procurement planning). Paragraph 2 of section 65 is also amended (advice from third parties must not favour a given supplier or distort competition). New section 124(1)(12): the procurement report (*hankintamenettelyä koskeva kertomus*) must describe how the preparation of the procurement was carried out. Section 125(1) (from 1.10.2026): a procedure must be cancelled if only one tender is received in an open procedure above the EU threshold, but no duty to cancel where a section 65 market survey was done or the procurement was divided into lots. Commencement: the act enters into force on 18 June 2026; sections 75(1) and 125(1) on 1 October 2026; procedures pending at commencement continue under the old rules. The act amends the 2016 Act; it is not a stand-alone act."
+    },
+    {
+      "id": "FI-1397-2016",
+      "title": "Public Procurement and Concession Contracts Act, sections 65, 66, 71 and 72",
+      "citation": "Laki julkisista hankinnoista ja käyttöoikeussopimuksista 1397/2016",
+      "type": "statute",
+      "binding": "binding",
+      "status": "in-force",
+      "in_force_from": "2017-01-01",
+      "url": "https://www.finlex.fi/fi/lainsaadanto/2016/1397",
+      "official_language": "fi",
+      "consulted": "2026-12-05",
+      "provision": "Transposes Directive 2014/24/EU. Section 65 (original text read from the Finlex open-data consolidated version, which at the time of reading still showed the pre-2026 wording): before the procedure the authority 'voi' (may) carry out a market survey and inform suppliers of its plans; independent experts, other authorities or suppliers may advise but this must not distort competition or breach the principles of non-discrimination and transparency (section 3). Section 66: where a candidate or tenderer took part in preparation, the authority must ensure competition is not distorted. Section 71 (*Hankinnan kohteen kuvaus*, description of the subject matter / technical specifications): definitions must give equal access, must not unjustifiably restrict competition, and be drawn up as performance/functional requirements and/or by reference to standards (European, international, national), each reference followed by 'tai vastaava' (or equivalent); naming a make, origin, trade mark, patent or product type that favours or discriminates against tenderers is prohibited unless the subject cannot otherwise be described sufficiently precisely. Section 72 covers labels. There is no express mention of open source or open standards. Commencement 1.1.2017."
+    },
+    {
+      "id": "FI-906-2019",
+      "title": "Act on Information Management in Public Administration, sections 5, 8, 9, 10, 13 and 22-24",
+      "citation": "Laki julkisen hallinnon tiedonhallinnasta (tiedonhallintalaki) 906/2019",
+      "type": "statute",
+      "binding": "binding",
+      "status": "in-force",
+      "in_force_from": "2020-01-01",
+      "url": "https://www.finlex.fi/fi/lainsaadanto/2019/906",
+      "official_language": "fi",
+      "consulted": "2026-12-05",
+      "provision": "Read from the Finlex open-data consolidated text. Section 5(3): when planning substantial administrative reforms and the introduction of information systems that affect the *tiedonhallintamalli* (information management model), the authority must assess the changes and their effects on information-management responsibilities, security, and the other duties of the Act. Section 8: state agencies must assess the economic effects of such changes; ministries must make the assessment when drafting rules that affect data resources and systems. Section 9: state agencies must submit the assessment to the Ministry of Finance for a statement on utilisation of data resources, interoperability and information security when the change has significant economic or functional effects or changes interfaces of shared data resources; details by Government Decree. Section 10: the *tiedonhallintalautakunta* (Information Management Board) at the Ministry of Finance assesses compliance by state agencies and municipalities. Section 13: authorities must ensure in their procurements that the acquired information system has appropriate information-security measures. Sections 22-24: technical-interface requirements for data disclosure between systems, applying to systems acquired after commencement. No provision on open source or on a comparative assessment of software options was found. Commencement 1.1.2020; repealed the 2011 Act on steering of public-administration ICT (634/2011)."
+    },
+    {
+      "id": "FI-VM-LAUSUNTO",
+      "title": "Ministry of Finance: statement procedure under section 9 of the Information Management Act (thresholds and templates)",
+      "citation": "Valtiovarainministeriö, Tiedonhallintalain lausuntomenettely (refers to Government Decree 1301/2019, section 2)",
+      "type": "guideline",
+      "binding": "soft-law",
+      "status": "in-force",
+      "in_force_from": null,
+      "url": "https://vm.fi/tiedonhallintalain-lausuntomenettely",
+      "official_language": "fi",
+      "consulted": "2026-12-05",
+      "provision": "The ministry page states that a statement is required when the agency's own assessment shows significant functional and economic effects as defined in Government Decree 1301/2019, section 2. Cost thresholds quoted on the page: EUR 1m total cost for an ICT service or data repository shared across public administration or the state; EUR 5m for a sector-shared one; EUR 5m for an agency-only one where the change affects other authorities' access to data; EUR 1m for changes in data structures of shared-repository interfaces. Templates: statement request, cost-benefit Excel, information management map. The page does not mention open source. The Decree itself was not opened."
+    },
+    {
+      "id": "FI-VM-2027",
+      "title": "Government bill proposal to reorganise information-management steering from 2027 (abolition of the Information Management Board)",
+      "citation": "Valtiovarainministeriö, news item 'Tiedonhallinnan ohjaus järjestetään uudelleen', 6.3.2026",
+      "type": "policy",
+      "binding": "policy",
+      "status": "pending",
+      "in_force_from": null,
+      "url": "https://vm.fi/-/tiedonhallinnan-ohjaus-jarjestetaan-uudelleen",
+      "official_language": "fi",
+      "consulted": "2026-12-05",
+      "provision": "The Ministry of Finance asked for comments (until 10.4.2026) on a bill amending the Information Management Act and the Act on the National Archives; from the start of 2027 the Ministry and the National Archives would prepare the most impactful measures and the *tiedonhallintalautakunta* would cease to operate. Whether the bill was adopted was not verified."
+    },
+    {
+      "id": "FI-JHS-169",
+      "title": "JHS 169 recommendation on the use of open source software in public administration (2009) and JUHTA open-source procurement guide (2008)",
+      "citation": "JUHTA/COSS, JHS 169 'Avoimen lähdekoodin ohjelmien käyttö julkisessa hallinnossa' (Feb. 2009); described in OSOR, Open Source Software Country Intelligence Report - Finland 2025",
+      "type": "guideline",
+      "binding": "soft-law",
+      "status": "in-force",
+      "in_force_from": "2009-02-01",
+      "url": "https://interoperable-europe.ec.europa.eu/sites/default/files/inline-files/OSS%20Country%20Intelligence%20Report%20Finland%202025_0.pdf",
+      "official_language": "en",
+      "consulted": "2026-12-05",
+      "provision": "SECONDARY SOURCE (EU OSOR report, March/April 2025); the JHS 169 text itself was not opened. According to the report, the recommendation was adopted as an official public-administration recommendation in February 2009 to lower the threshold for IT buyers to use open source in procurement; JUHTA (*Julkisen hallinnon tietohallinnon neuvottelukunta*) published an open-source procurement guide in 2008 as an annex to its IT procurement terms; the 2003 Ministry of Finance recommendation on openness of code and interfaces of state information systems asked agencies to consider open-source alternatives. The report states that JUHTA acted as a supporting body to the Ministry of Finance and that its mandate has not been renewed since 2022 (the 2011 steering Act that referred to it was repealed by 906/2019). The current status of JHS 169 on the DVV/JHS website was not verified."
+    },
+    {
+      "id": "FI-JIT-OSS",
+      "title": "JIT 2015 special terms for client application procurement under open-source terms",
+      "citation": "JHS 166 / JIT 2015 (Julkisen hallinnon IT-hankintojen yleiset sopimusehdot), special terms for open source v2.1 (15.5.2018); JIT 2025 v1.0 (7.2.2025) reported as successor",
+      "type": "guideline",
+      "binding": "soft-law",
+      "status": "in-force",
+      "in_force_from": "2018-05-15",
+      "url": "https://interoperable-europe.ec.europa.eu/sites/default/files/inline-files/OSS%20Country%20Intelligence%20Report%20Finland%202025_0.pdf",
+      "official_language": "en",
+      "consulted": "2026-12-05",
+      "provision": "SECONDARY SOURCE. A web search result (not an official page) describes the terms as an annex to a procurement contract under which source code is published in a public version-control system within 30 days of delivery; the OSOR report lists the JIT general terms as part of Finland's OSS framework. The official julkict.fi/JHS publication could not be reached and the status of JIT 2015 versus JIT 2025 was not verified. Voluntary model terms, not a duty to choose open source."
+    }
+  ],
+  "analysis": {
+    "scope_and_addressees": "Section 65(3) of the Public Procurement Act binds all contracting authorities (*hankintayksiköt*) covered by the Act, including municipalities, for any procurement with estimated value above EUR 10 million excluding VAT; it is not limited to software or central government. The Information Management Act 906/2019 binds authorities (*viranomaiset*) in state administration and municipalities for the general duties (section 5), but the Ministry of Finance statement (section 9) binds state agencies and institutions only. On procurement of information systems the Act speaks only to information-security measures (section 13).",
+    "core_obligation": "Sequence for a large ICT purchase: (1) in planning, document the information-management effects of the new system (906/2019 section 5(3)); (2) state agencies with significant effects obtain the Ministry of Finance statement before the decision (section 9 and the thresholds in Decree 1301/2019); (3) above EUR 10m excl. VAT, carry out a market survey or assess alternative implementation models (65(3)); (4) draft technical specifications as functional/performance requirements or by standards 'or equivalent' without naming brands (section 71); (5) record in the procurement report how preparation was carried out (section 124(1)(12)). The 65(3) duty is alternative ('market survey or alternatives assessment'), so it does not require comparing open source, reuse and proprietary options; no express reuse-first or open-source-first duty was identified.",
+    "binding_force": "Sections 65(3), 71, 124 of the Procurement Act and sections 5, 8, 9 of 906/2019 are binding law. The open-source instruments (JHS 169, JIT terms, government programme statements) are soft law or policy. The Government press release on the 2026 reform (FI7) says 'Markkinakartoituksen tekeminen on jatkossakin vapaaehtoista' (market surveys remain voluntary) and, as fetched, does not mention the EUR 10m rule; the enacted section 65(3) makes a market survey or alternatives assessment mandatory above EUR 10m, and the statute text prevails. Consequences of breaching 65(3) are not specified in the provision; general remedies (Market Court, *markkinaoikeus*) under the Procurement Act apply, but no sanction specific to 65(3) was identified. HE 2/2026 links 65(3) to the new one-bid rule: above EUR 10m a mandatory market survey means the duty to cancel and re-run a single-bid tender does not apply (125(1)).",
+    "justification_and_exceptions": "Section 65(3) has no explicit exemption clause and no template for the justification; the report under 124(1)(12) is described in the bill as informative and brief ('riittävää kertoa keskeisimmät toimet'), and for procurements above EUR 10m the bill says the report should describe how the procurement model was chosen. The brand-reference exception in section 71 applies only if the subject cannot otherwise be described precisely. Defence and security procurement is regulated by separate law (not analysed).",
+    "oversight_and_enforcement": "For 906/2019: the Ministry of Finance gives statements for state agencies; the Information Management Board (*tiedonhallintalautakunta*) assesses compliance and reportedly carried out nearly 1,400 assessments in its first term 2020-2023 (from a search-result summary of a Ministry of Finance page; not verified at source). A bill to abolish the Board from 2027 was circulated in March 2026. For the Procurement Act: the Market Court and the Finnish Competition and Consumer Authority supervise; no published decision interpreting 65(3) was found (the provision is only six months old).",
+    "interplay_with_procurement_law": "Section 65 implements the preliminary market consultation option of Directive 2014/24/EU Art. 40 (previously 'voi', now mandatory in the EUR 10m case); section 66 implements Art. 41 (prior involvement of candidates); sections 71-72 transpose Arts. 42-43 on technical specifications and labels (reference to standards with 'tai vastaava', ban on brand references). Directive Art. 67-68 award/life-cycle rules were not analysed. 65(3) goes beyond the Directive by making a market survey/alternatives assessment mandatory above a national value.",
+    "regional_and_local_level": "No separate regional layer (Finland has no federal states). Municipalities are bound by the Procurement Act and the general duties of 906/2019. Municipal and association initiatives exist (Kuntaliitto/COSS 'Avoinkoodi.fi' and an open-source brochure from the Association of Finnish Local and Regional Authorities were seen in search results but not opened); these are voluntary.",
+    "practice_and_evidence": "Evidence is thin: the OSOR 2025 report (secondary) says Finland has a strong open-source tradition (e.g. Digitransit, COSS, Avoinkoodi.fi) but that coordinated public efforts slowed after 2020 and the current government programme does not mention OSS, whereas the 2019 programmes aimed to prioritise OSS and require open interfaces in public information-system procurement. HE 2/2026 estimates the cost of market surveys at EUR 0.5-3m a year and says only a little under 100 procurements a year exceed EUR 10m among single-bid cases. No published 65(3) assessments, audit reports or DVV guidance on open source were found."
+  },
+  "open_questions": [
+    "Open the Government programme 2019 (Marin) text and the current (2023) government programme to confirm the open-source and open-interfaces wording reported by OSOR.",
+    "Locate JHS 169 on the DVV/JHS recommendation site and confirm whether it is still valid; confirm status of JUHTA after 2022 and the successor body, and whether any DVV (Digi- ja väestötietovirasto) guidance on open source exists. None was found in web searches.",
+    "Open Government Decree 1301/2019 (Valtioneuvoston asetus tiedonhallinnan muutosten arvioinnista) to confirm the thresholds quoted from the Ministry of Finance page.",
+    "Open TaVM 16/2026 and EV 87/2026 (the parliamentary committee report and reply; the eduskunta.fi pages for these were unreachable): search results indicate Parliament asked the government to monitor the 65(3) obligation and possibly extend it, to be verified.",
+    "Check whether the 2027 reorganisation bill (amending 906/2019) was adopted and what replaces the Information Management Board.",
+    "Verify the JIT 2015 open-source special terms and JIT 2025 on the official julkict/JHS page; check whether JIT 2025 retains open-source terms.",
+    "Search Market Court (MAO) and Finlex case law for decisions on market surveys and on brand/'tai vastaava' references in software procurements; look for Valtiokonttori/Hansel (central purchasing) published ICT alternatives analyses."
+  ],
+  "confidence": "medium",
+  "sources": ["FI1", "FI2"],
+  "new_sources": [
+    {"id": "FI3", "type": "Legislation", "title": "Public Procurement and Concession Contracts Act 1397/2016 (Finlex)", "url": "https://www.finlex.fi/fi/lainsaadanto/2016/1397", "consulted": "2026-12-05"},
+    {"id": "FI4", "type": "Parliamentary document", "title": "Government bill HE 2/2026 vp on amending the Public Procurement Act (Eduskunta)", "url": "https://www.eduskunta.fi/pdf/HE+2/2026", "consulted": "2026-12-05"},
+    {"id": "FI5", "type": "Guidance", "title": "Ministry of Finance: Tiedonhallintalain lausuntomenettely (statement procedure, section 9 of 906/2019)", "url": "https://vm.fi/tiedonhallintalain-lausuntomenettely", "consulted": "2026-12-05"},
+    {"id": "FI6", "type": "News", "title": "Ministry of Finance: Tiedonhallinnan ohjaus järjestetään uudelleen (6 March 2026)", "url": "https://vm.fi/-/tiedonhallinnan-ohjaus-jarjestetaan-uudelleen", "consulted": "2026-12-05"},
+    {"id": "FI7", "type": "News", "title": "Government press release: Uusi hankintalaki voimaan (entry into force 18.6.2026)", "url": "https://valtioneuvosto.fi/-/1410877/uusi-hankintalaki-voimaan-lisaa-kilpailua-julkisiin-hankintoihin", "consulted": "2026-12-05"},
+    {"id": "FI8", "type": "Secondary study", "title": "OSOR/OpenForum Europe: Open Source Software Country Intelligence Report - Finland 2025", "url": "https://interoperable-europe.ec.europa.eu/sites/default/files/inline-files/OSS%20Country%20Intelligence%20Report%20Finland%202025_0.pdf", "consulted": "2026-12-05"}
+  ]
+}

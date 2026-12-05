@@ -1,0 +1,109 @@
+{
+  "code": "IT",
+  "name": "Italy",
+  "status": "agent-draft",
+  "last_verified": "2026-12-05",
+  "categories": [
+    "A"
+  ],
+  "summary": "Italy has the most explicit statutory pre-procurement software duty in the sample: Art. 68 CAD requires every public administration to acquire software only after a technical-economic comparison of six solution types (including reuse and free/open-source software), and permits proprietary licences only if that comparison reasonedly shows no adequate public-sector or open-source solution exists. Art. 69 CAD adds a publication/reuse duty for publicly commissioned code. AgID guidelines turn this into a phased procedure, with Developers Italia as the search catalogue. Enforcement relies on general digital-transition oversight rather than a dedicated approval body, and published case law or audits were not found.",
+  "existing_entry_check": {
+    "verdict": "confirmed",
+    "notes": "Art. 68(1), (1-bis) and (1-ter) CAD read in the current Normattiva text and the docs.italia copy; they match the matrix row (technical-economic comparison, reuse-first, OSS evaluation, reasoned justification before proprietary licensing). The AgID guideline phases were read on docs.italia. Minor point: the text of Art. 68(1-bis) still cites D.Lgs. 50/2016 (repealed and replaced by D.Lgs. 36/2023), so the cross-reference is stale; this does not change the duty.",
+    "proposed_text": null
+  },
+  "instruments": [
+    {
+      "id": "IT-CAD-68",
+      "title": "Codice dell'Amministrazione Digitale, Art. 68 (Analisi comparativa delle soluzioni)",
+      "citation": "D.Lgs. 7 March 2005, n. 82, Art. 68 (as amended by D.Lgs. 179/2016 and D.Lgs. 217/2017)",
+      "type": "statute",
+      "binding": "binding",
+      "status": "in-force",
+      "in_force_from": null,
+      "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-03-07;82!vig=~art68",
+      "official_language": "it",
+      "consulted": "2026-12-05",
+      "provision": "Para. 1: public administrations acquire software respecting economy and efficiency, investment protection, reuse and technological neutrality, after a technical and economic *valutazione comparativa* among: (a) software developed for the administration, (b) reuse of public-sector software, (c) free/open-source software, (d) cloud software, (e) proprietary software under licence, (f) combinations. Para. 1-bis: before purchase, compare on total cost (purchase, implementation, maintenance, support), use of open data formats/interfaces and interoperability standards, and supplier guarantees on security, data protection and service levels. Para. 1-ter: proprietary licensed software is allowed only if the comparison shows, with reasons (*motivatamente*), the impossibility of using solutions already available in public administration or free/open-source software adequate to the needs; the method and criteria are set by AgID. Paras. 2, 2-bis, 3 and 4 are repealed."
+    },
+    {
+      "id": "IT-CAD-69",
+      "title": "Codice dell'Amministrazione Digitale, Art. 69 (Riuso delle soluzioni e standard aperti)",
+      "citation": "D.Lgs. 7 March 2005, n. 82, Art. 69",
+      "type": "statute",
+      "binding": "binding",
+      "status": "in-force",
+      "in_force_from": null,
+      "url": "https://docs.italia.it/italia/piano-triennale-ict/codice-amministrazione-digitale-docs/it/stabile/_rst/capo_VI-articolo_69.html",
+      "official_language": "it",
+      "consulted": "2026-12-05",
+      "provision": "Para. 1: administrations owning software built to a public client's specifications must make the source code, with documentation, available in a public repository under an open licence, free of charge to other administrations or legal persons, except for reasoned public-order and security, national-defence or electoral reasons. Para. 2: specifications/tender documents must provide, unless excessively burdensome for proven technical-economic reasons, that the commissioning administration holds all rights in software developed for it. Para. 2-bis: source code, documentation and functional description are published on platforms identified by AgID guidelines. (Docs.italia consolidated copy; not an official journal.)"
+    },
+    {
+      "id": "IT-AGID-LG",
+      "title": "Linee guida su acquisizione e riuso di software per le pubbliche amministrazioni (AgID)",
+      "citation": "AgID guidelines implementing Arts. 68 and 69 CAD (adoption act and date to be confirmed)",
+      "type": "guideline",
+      "binding": "soft-law",
+      "status": "in-force",
+      "in_force_from": null,
+      "url": "https://docs.italia.it/italia/developers-italia/lg-acquisizione-e-riuso-software-per-pa-docs/it/stabile/acquisizione-software/valutazione-comparativa.html",
+      "official_language": "it",
+      "consulted": "2026-12-05",
+      "provision": "Describe the six solution types of Art. 68(1) (OSS = OSI-certified licences; cloud treated as a delivery mode), define the Art. 68(1-bis) criteria (TCO over an adequate time window including migration cost; open formats and interfaces/APIs; interoperability standards; security; data protection; SLAs) and set a three-macro-phase process: (1) needs and constraints; (2) search and evaluation of public-sector reuse solutions first, then open-source solutions, ending with an *accertamento impossibilità* step; (3) only then proprietary solutions and new development, compared on TCO. Developers Italia is the search and publication platform replacing the repealed national catalogue (Art. 70). Addressees are the administrations of Art. 1(2) D.Lgs. 165/2001. Whether the guidelines carry binding force under Art. 71 CAD was not verified."
+    },
+    {
+      "id": "IT-AGID-ALL-E",
+      "title": "Allegato E - Tabella sinottica degli elementi necessari al percorso decisionale",
+      "citation": "Annex E to the AgID guidelines",
+      "type": "guideline",
+      "binding": "soft-law",
+      "status": "in-force",
+      "in_force_from": null,
+      "url": "https://docs.italia.it/italia/developers-italia/lg-acquisizione-e-riuso-software-per-pa-docs/it/stabile/attachments/allegato-e-tabella-sinottica-degli-elementi-necessari-al-percorso-decisionale.html",
+      "official_language": "it",
+      "consulted": "2026-12-05",
+      "provision": "Listed in data.json as IT4; summary table of the elements needed for the decision path. Not read in detail in this pass."
+    }
+  ],
+  "analysis": {
+    "scope_and_addressees": "Art. 68 binds *pubbliche amministrazioni* as defined by the CAD (Art. 2) and the AgID guidelines address the administrations of Art. 1(2) D.Lgs. 165/2001 (State, regions, local authorities, health service bodies, universities, independent authorities, etc.), respecting the constitutional allocation of competences. Art. 69 reuse duties do not apply for reasoned public-order, security, national-defence or electoral reasons. No value threshold appears in Arts. 68-69; whether state-owned companies are covered via the CAD's Art. 2 scope was not verified.",
+    "core_obligation": "Before buying software or parts of it, the administration performs a technical-economic comparison among six solution types on the three Art. 68(1-bis) criteria. Under the AgID process it searches public-sector reuse solutions on Developers Italia first, then open-source solutions, and only if none is adequate, with documented reasons, may it acquire proprietary licensed software (Art. 68(1-ter)). Custom development is also one of the options compared. For software it commissions, the administration should secure the full rights and publish the source under an open licence (Art. 69).",
+    "binding_force": "Arts. 68-69 are binding statute (a hard preference for reuse/OSS before proprietary licences, enforced through the justification requirement), not a mere recommendation. The AgID guidelines specify method and criteria (Art. 68(1-ter) delegates this to AgID); their legal weight was not verified in this pass. The CAD contains a provision on violations of digital-transition obligations (Art. 18-bis); its sanctions and whether it reaches Art. 68 were not read.",
+    "justification_and_exceptions": "The central justification is the reasoned finding under Art. 68(1-ter) that no adequate public-sector or free/open-source solution is available. The AgID process documents it (reuse search, open-source search, impossibility assessment). Exceptions found: public order and security, national defence, elections (Art. 69(1)); excessively burdensome rights acquisition (Art. 69(2)). Exemptions for defence/security procurement under general procurement law were not examined.",
+    "oversight_and_enforcement": "AgID (Agenzia per l'Italia Digitale) issues method and guidelines and runs Developers Italia; each administration's *Responsabile per la transizione digitale* (Art. 17 CAD) is the internal digital-transition owner. No ex-ante approval by a central body for software purchases was identified (unlike Portugal or, in part, Spain). No court decisions, Corte dei conti audits or ANAC/AgID published findings on Art. 68 compliance were found in this pass; this is a research gap.",
+    "interplay_with_procurement_law": "Art. 68(1-bis) refers to the procurement code (still citing D.Lgs. 50/2016 in the consolidated text, now replaced by D.Lgs. 36/2023). Preliminary market consultation (Directive 2014/24/EU Art. 40) and technical-specification rules (Arts. 42, 67-68) in D.Lgs. 36/2023 were not read, so articles are not cited here. The Art. 68 comparison is a pre-tender internal assessment that conditions the choice of what to tender (e.g. permitting proprietary licence only after the assessment).",
+    "regional_and_local_level": "The CAD applies to regions and local authorities within the constitutional allocation of competences (Art. 117 Cost.), as noted in the AgID guidelines. Regional laws on open source (several regions have adopted them) were not examined in this pass.",
+    "practice_and_evidence": "Developers Italia is the operating catalogue of reusable software and the guidelines supply a decision-path table (Annex E). No systematic data on how many administrations document the Art. 68 comparison, and no published sample assessments, were located; absence of evidence here reflects the limits of this pass, not a finding of non-compliance."
+  },
+  "open_questions": [
+    "Confirm the AgID adoption act (determination number, date, Gazzetta Ufficiale notice) and the legal effect of the guidelines under Art. 71 CAD.",
+    "Read D.Lgs. 36/2023 provisions on preliminary market consultation, technical specifications and the transitional reference in Art. 68(1-bis); check whether the CAD cross-reference was updated.",
+    "Read Art. 18-bis CAD (violations of digital-transition obligations) and AgID's enforcement practice; search for Corte dei conti, ANAC or administrative-court decisions applying Art. 68.",
+    "Survey regional open-source/reuse laws and published Art. 68 comparative assessments by administrations.",
+    "Verify Art. 69 on the official Normattiva text (read here via docs.italia.it copy)."
+  ],
+  "confidence": "medium",
+  "sources": [
+    "IT1",
+    "IT2",
+    "IT3",
+    "IT4"
+  ],
+  "new_sources": [
+    {
+      "id": "IT5",
+      "type": "Legislation",
+      "title": "CAD (D.Lgs. 82/2005), Art. 68 - Normattiva, current text",
+      "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-03-07;82!vig=~art68",
+      "consulted": "2026-12-05"
+    },
+    {
+      "id": "IT6",
+      "type": "Legislation",
+      "title": "CAD (D.Lgs. 82/2005), Art. 69 - Docs Italia consolidated copy",
+      "url": "https://docs.italia.it/italia/piano-triennale-ict/codice-amministrazione-digitale-docs/it/stabile/_rst/capo_VI-articolo_69.html",
+      "consulted": "2026-12-05"
+    }
+  ]
+}

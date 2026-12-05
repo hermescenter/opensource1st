@@ -1,0 +1,127 @@
+{
+  "code": "IE",
+  "name": "Ireland",
+  "status": "agent-draft",
+  "last_verified": "2026-12-05",
+  "categories": [
+    "C"
+  ],
+  "summary": "Ireland has no statute or circular identified that requires a comparative assessment, reuse check or open-source priority before buying software. What exists is a prior-approval gate: under Circular 14/2021 digital and ICT initiatives of Civil and Public Service bodies are reviewed by the Digital Government Oversight Unit (DGOU) in the Office of the Government CIO before procurement, and the predecessor Circular 02/16 also required prior approval for ICT spend of EUR 25,000 or more and use of build-to-share and centrally established frameworks unless exempted. The text of Circular 14/2021 itself could not be opened, so its exact tests remain unverified.",
+  "existing_entry_check": {
+    "verdict": "confirmed",
+    "notes": "Circular 14/2021 exists (gov.ie page: published and effective 18 August 2021, Department of Public Expenditure, NDP Delivery and Reform) and the OGCIO page confirms DGOU review of new digital and ICT initiatives with online (eDGOU) submission by each body's liaison officer. The row's claim of 'evaluation and governance review' is consistent with the OGCIO description (fit with government policy and strategies, governance for delivery) but the circular text was not read, so 'evaluation' of alternatives, reuse or OSS is not verified; nothing found says it requires them. Minor discrepancy: the OGCIO page says the circular applies from 1 July 2021, the gov.ie circular page says effective 18 August 2021.",
+    "proposed_text": null
+  },
+  "instruments": [
+    {
+      "id": "IE-C14-2021",
+      "title": "Circular 14/2021 - Arrangements for Oversight of Digital and ICT-related Initiatives in the Civil and Public Service",
+      "citation": "DPENDR Circular 14/2021, 18 August 2021",
+      "type": "policy",
+      "binding": "binding-central-only",
+      "status": "in-force",
+      "in_force_from": "2021-08-18",
+      "url": "https://www.gov.ie/en/department-of-public-expenditure-infrastructure-public-service-reform-and-digitalisation/circulars/142021-arrangements-for-oversight-of-digital-and-ict-related-initiatives-in-the-civil-and-public-service/",
+      "official_language": "en",
+      "consulted": "2026-12-05",
+      "provision": "Revised arrangements for oversight of digital, IT and telecommunications projects, initiatives, systems and infrastructures in the Civil and Public Service. Only the landing page (title, date, one-line description, via a web-archive copy) was read; the circular PDF could not be opened. Its thresholds, tests and any reuse/OSS content are therefore not verified."
+    },
+    {
+      "id": "IE-OGCIO-DGOU",
+      "title": "OGCIO - Digital Oversight (DGOU) page",
+      "citation": "Office of the Government Chief Information Officer, gov.ie/ogcio.gov.ie",
+      "type": "guideline",
+      "binding": "soft-law",
+      "status": "in-force",
+      "in_force_from": null,
+      "url": "https://www.ogcio.gov.ie/en/corporate-pages/policy/digital-oversight/",
+      "official_language": "en",
+      "consulted": "2026-12-05",
+      "provision": "DGOU reviews new digital and ICT initiatives proposed by Civil and Public Service bodies under Circular 14/21 (page states it applies from 1 July 2021), checking fit with government policy and strategies and that governance supports delivery. Each body has a liaison officer; requests go through the online eDGOU system. Peer Review applies to initiatives of significant scale, risk or strategic importance, aligned with the Public Spending Code. The page gives no numeric thresholds and does not mention open source or reuse."
+    },
+    {
+      "id": "IE-C02-2016",
+      "title": "Circular 02/16 - Arrangements for Digital and ICT-related Expenditure in the Civil and Public Service",
+      "citation": "DPER Circular 02/16, 21 April 2016",
+      "type": "policy",
+      "binding": "binding-central-only",
+      "status": "in-force",
+      "in_force_from": "2016-01-01",
+      "url": "https://circulars.gov.ie/pdf/circular/per/2016/02.pdf",
+      "official_language": "en",
+      "consulted": "2026-12-05",
+      "provision": "Applied from 1 January 2016 to ICT spend from Voted Funds; superseded DoF Circulars 2/09 and 2/11. Para 5: prior specific approval each year for new ICT expenditure or initiatives that may exceed EUR 25,000, and for any spend, irrespective of amount, that does not follow a current strategy or policy, including not using designated initiatives, centralised shared or managed services, data-sharing enablers or procurement toolkits/frameworks; requests must precede the procurement and retrospective approval is not granted. Sourcing arrangements require using centrally established frameworks or build-to-share applications unless formally exempted, and OGP leading or advising on commercial aspects. Whether Circular 14/2021 formally replaced it was not confirmed (status is therefore shown as in-force provisionally)."
+    },
+    {
+      "id": "IE-SI284-2016",
+      "title": "European Union (Award of Public Authority Contracts) Regulations 2016, Regs. 40-42, 67-68",
+      "citation": "S.I. No. 284 of 2016",
+      "type": "regulation",
+      "binding": "binding",
+      "status": "in-force",
+      "in_force_from": "2016-04-18",
+      "url": "https://www.irishstatutebook.ie/eli/2016/si/284/made/en/print",
+      "official_language": "en",
+      "consulted": "2026-12-05",
+      "provision": "Made to give effect to Directive 2014/24/EU; deemed in operation from 18 April 2016 (Reg. 1(2)). Reg. 40: contracting authority 'may' conduct preliminary market consultations (permissive, with safeguards in Reg. 41 on prior involvement). Reg. 42: technical specifications lay down required characteristics; may specify whether transfer of IPR is required (42(3)); equal access, no unjustified obstacles to competition (42(6)); formulated by performance/functional terms or by reference to standards (42(7)). Reg. 67(2): most economically advantageous tender on price or cost using a cost-effectiveness approach incl. life-cycle costing; Reg. 68 life-cycle costing. 'Made' version read; later amendments were not checked."
+    },
+    {
+      "id": "IE-CG2030",
+      "title": "Connecting Government 2030 - A Digital and ICT Strategy for Ireland's Public Service (2022)",
+      "citation": "Government of Ireland, 2022",
+      "type": "policy",
+      "binding": "policy",
+      "status": "in-force",
+      "in_force_from": null,
+      "url": "https://interoperable-europe.ec.europa.eu/sites/default/files/inline-files/OSS%20Country%20Intelligence%20Report%20Ireland%202024_0.pdf",
+      "official_language": "en",
+      "consulted": "2026-12-05",
+      "provision": "Known only through the EU Open Source Observatory country report (secondary source): the strategy replaces the Public Service ICT Strategy (2015) and eGovernment Strategy 2017-2030, and is the only element of Irish digital-government strategy that refers directly to open source, in the context of GovStack and digital building blocks 'embracing an open-source approach'. The strategy text itself was not opened; the URL given is the secondary report."
+    }
+  ],
+  "analysis": {
+    "scope_and_addressees": "Circular 14/2021 is addressed to the Civil and Public Service (departments, offices and, via their parents, state bodies). The 2016 predecessor covered all ICT spend from Voted Funds by vote-holders and by non-commercial state agencies with administrative budget of EUR 5m or more and ICT spend of EUR 100,000 or more, with parent departments overseeing smaller bodies. The scope and thresholds of the 2021 circular were not verified.",
+    "core_obligation": "Before commencing a procurement or committing spend, a body must obtain approval for the digital/ICT initiative through its liaison officer and the DGOU (eDGOU). Under the 2016 circular, approval was also needed for any initiative that did not use designated shared services, build-to-share applications or central frameworks. No step requiring a comparison of proprietary and open-source options, or a reuse search of other public bodies' software, was identified in the texts read.",
+    "binding_force": "Circulars are Department of Public Expenditure instruments binding within central government administration (not statute); non-compliance is a matter of Accounting Officer accountability and withheld approval, not a legal sanction under procurement law. Connecting Government 2030 is policy. S.I. 284/2016 is binding law but contains no OSS or reuse rule.",
+    "justification_and_exceptions": "The 2016 circular states that retrospective approval will not be granted and that formal exemption is needed to depart from central frameworks or build-to-share. Exception and justification content of the 2021 circular is not verified.",
+    "oversight_and_enforcement": "DGOU in the OGCIO (DPENDR) reviews and approves; Peer Review for large or risky initiatives; Office of the Comptroller and Auditor General and internal audit may review submissions (2016 circular). OGP leads or advises on commercial aspects of ICT procurement under the 2016 circular. No published DGOU decisions were found.",
+    "interplay_with_procurement_law": "S.I. 284/2016 transposes Directive 2014/24/EU: market consultation is optional (Reg. 40), technical specifications must be non-discriminatory and may address IPR transfer (Reg. 42), and life-cycle costing is available in award (Regs. 67-68). The circular gate operates upstream of and alongside these rules; no link between them on OSS was found. Amendments to the 2016 regulations since 'made' were not checked (a new procurement act reform may also be relevant).",
+    "regional_and_local_level": "Local authorities and the wider public sector are covered by the circular only to the extent the circular reaches them; sector-specific arrangements (e.g. local government shared services) were not researched.",
+    "practice_and_evidence": "The EU OSOR 2024 report notes growth in OSS use since 2019 and that Ireland has no formal national OSS policy (per a secondary summary); published DGOU assessments were not found. Evidence of application is thus absent, not negative."
+  },
+  "open_questions": [
+    "Obtain and read the PDF of Circular 14/2021 (circulars.gov.ie or gov.ie download) to verify scope, thresholds, any comparative/reuse/shared-service test, exceptions and whether it supersedes Circular 02/16.",
+    "Resolve date discrepancy: 1 July 2021 (OGCIO) vs 18 August 2021 (gov.ie).",
+    "Check amendments to S.I. 284/2016 and any new public procurement legislation in 2025-2026.",
+    "Read Connecting Government 2030 and any Build to Share / reuse guidance on OGCIO pages; check OGP ICT frameworks and the Public Spending Code for options-appraisal rules.",
+    "Confirm current department name (DPENDR) and whether DGOU published guidance or decisions."
+  ],
+  "confidence": "low",
+  "sources": [
+    "IE1",
+    "IE2"
+  ],
+  "new_sources": [
+    {
+      "id": "IE3",
+      "type": "Legislation",
+      "title": "S.I. No. 284/2016 - European Union (Award of Public Authority Contracts) Regulations 2016",
+      "url": "https://www.irishstatutebook.ie/eli/2016/si/284/made/en/print",
+      "consulted": "2026-12-05"
+    },
+    {
+      "id": "IE4",
+      "type": "Circular",
+      "title": "DPER Circular 02/16 - Arrangements for Digital and ICT-related Expenditure",
+      "url": "https://circulars.gov.ie/pdf/circular/per/2016/02.pdf",
+      "consulted": "2026-12-05"
+    },
+    {
+      "id": "IE5",
+      "type": "Secondary",
+      "title": "EU OSOR - Open Source Software Country Intelligence Report: Ireland 2024",
+      "url": "https://interoperable-europe.ec.europa.eu/sites/default/files/inline-files/OSS%20Country%20Intelligence%20Report%20Ireland%202024_0.pdf",
+      "consulted": "2026-12-05"
+    }
+  ]
+}

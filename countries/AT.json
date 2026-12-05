@@ -1,0 +1,99 @@
+{
+  "code": "AT",
+  "name": "Austria",
+  "status": "agent-draft",
+  "last_verified": "2026-12-05",
+  "categories": [
+    "B",
+    "D"
+  ],
+  "summary": "No statutory duty to prefer or compare open-source software before procuring software was identified in Austria. The BVergG 2018 requires product-neutral technical specifications (§ 106). OSS is treated as federal policy: guidelines on OSS use by the federal administration (CDO working group), the E-Government Strategy 2023, a 2023 parliamentary resolution and, since November 2025, a cabinet memo on digital sovereignty that proposes (not yet enacted, as far as verified) procurement-law changes favouring European and open-source solutions.",
+  "existing_entry_check": {
+    "verdict": "corrected",
+    "notes": "Existing row (interoperability framework, OSS and TCO as default considerations per the Commission profile; not a verified statutory comparison duty) is consistent with what was found, but is outdated: it omits the federal OSS guidelines (2025), the 2023 parliamentary resolution, and the Ministerrat memo of 12 Nov 2025 on digital sovereignty. 'Default consideration' was not verifiable from primary texts.",
+    "proposed_text": "No statutory OSS priority or comparison duty identified. Federal policy: CDO-group OSS guidelines (2025), E-Government Strategy 2023, 2023 parliamentary resolution, Nov 2025 cabinet memo on digital sovereignty proposing BVergG changes. BVergG 2018 § 106 requires product-neutral specifications. Not a verified statutory duty."
+  },
+  "instruments": [
+    {
+      "id": "AT-BVERGG-106",
+      "title": "Bundesvergabegesetz 2018, § 106 Technische Spezifikationen",
+      "citation": "BVergG 2018, BGBl. I Nr. 65/2018 (RIS consolidated version read on 5 Dec 2026; reported last amendment BGBl. I Nr. 8/2026)",
+      "type": "statute",
+      "binding": "binding",
+      "status": "in-force",
+      "in_force_from": null,
+      "url": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010295&Paragraf=106",
+      "official_language": "de",
+      "consulted": "2026-12-05",
+      "provision": "Para. 1: technical specifications must give all bidders equal access and not unjustifiably hinder competition. Para. 2: specifications by standards (ranked list, each reference with 'oder gleichwertig'), by performance/function requirements, or a combination. Paras. 3-4: offers proving equivalence or conformity to standards cannot be rejected. Para. 5: unless justified by the subject matter, no reference to a particular make, origin, process, trade marks, patents, types or origin favouring or excluding firms or products; exceptionally allowed if the subject cannot otherwise be described, always with 'oder gleichwertig'."
+    },
+    {
+      "id": "AT-MRV-2025",
+      "title": "Vortrag an den Ministerrat 30/13: Maßnahmen zur Stärkung der digitalen Souveränität der österreichischen Verwaltung",
+      "citation": "Bundeskanzleramt, GZ BKA-2025-0.924.111 (Ministerrat of 12 Nov 2025 as reported by secondary sources; the document itself carries no date in the text read)",
+      "type": "policy",
+      "binding": "policy",
+      "status": "in-force",
+      "in_force_from": null,
+      "url": "https://www.bundeskanzleramt.gv.at/dam/jcr:25e542d4-887a-44f9-8076-63a6e524e83b/30_13_mrv.pdf",
+      "official_language": "de",
+      "consulted": "2026-12-05",
+      "provision": "Cabinet submission with 12 measures. Measure 9 'Souveräne Beschaffung': the ongoing Vergabegesetz amendment offers the chance to anchor digital sovereignty and resilience as a mandatory criterion in § 20 para. 5 BVergG, subject to international agreements; it must also be examined whether the BVergG should be changed so that non-European solutions are used only where no European (open-source) solution of equal quality is available. Measure 5 mentions sovereign cloud at BRZ using open standards and open-source technologies. These are proposals to examine, not enacted law. Whether the amendment was passed was not verified."
+    },
+    {
+      "id": "AT-OSOR-2025",
+      "title": "OSOR, OSS Country Intelligence Report - Austria 2025",
+      "citation": "European Commission, Interoperable Europe / Open Source Observatory, 2025",
+      "type": "other",
+      "binding": "soft-law",
+      "status": "in-force",
+      "in_force_from": null,
+      "url": "https://interoperable-europe.ec.europa.eu/sites/default/files/inline-files/OSS%20Country%20Intelligence%20Report%20Austria%202025.pdf",
+      "official_language": "en",
+      "consulted": "2026-12-05",
+      "provision": "Secondary source (Commission). Lists: guidelines on OSS use in the federal administration published by the CDO open source group (2025: selection criteria, contract terms, EUPL/JLA); reference architecture proposal of OSS components (2024, internal); E-Government Strategy 2023 highlighting OSS for digital sovereignty; unanimous Nationalrat resolution of July 2023 on strengthening digital sovereignty through more flexible and increased use of open source; Digital Austria Act 2023 with measures such as a central OSS repository and OSS contact points. The primary documents were not opened."
+    }
+  ],
+  "analysis": {
+    "scope_and_addressees": "BVergG § 106 applies to public contracting authorities under the BVergG (federal, Länder, municipalities, bodies governed by public law) in above-threshold and below-threshold procedures as the Act provides (scope details not analysed). The OSS guidelines and cabinet memo concern the federal administration (Bundesverwaltung) and ministries.",
+    "core_obligation": "No software-specific comparison, reuse-first or OSS-priority duty was identified in statute. The legal obligation relevant to the pre-procurement stage is the product-neutral specification rule: the need must be described by performance, function or standards, with brand or origin references only exceptionally. Federal policy documents recommend considering OSS (selection criteria, contractual terms), but their exact wording was not read from primary sources.",
+    "binding_force": "BVergG § 106: binding statute. OSS guidelines (2025), E-Government Strategy 2023, Digital Austria Act and the 2023 Nationalrat resolution: policy or soft law as described by the Commission report (secondary). The Ministerrat memo states political intentions and proposals; it does not itself change the law.",
+    "justification_and_exceptions": "Under § 106 para. 5, a product or origin reference needs justification by the subject matter or impossibility of a precise description and the addition 'oder gleichwertig'. Whether an OSS requirement counts as such a reference was not researched in Austrian case law or commentary. No exception regime for OSS guidelines was identified.",
+    "oversight_and_enforcement": "Procurement: review by the Bundesverwaltungsgericht and Landesverwaltungsgerichte and, for Länder, their bodies, as provided by the BVergG (not analysed in detail). Policy: CDO Task Force and cross-ministry working groups coordinate; the Ministerrat memo foresees monitoring through the CDO Task Force and a planned body. A parliamentary reply reported by a search summary stated in 2026 that a full move to open source was not feasible and that no ministry has an OSS strategy; these primary documents were not read and the claim is not relied on.",
+    "interplay_with_procurement_law": "Directive 2014/24/EU technical-specification rules are transposed in § 106 (Art. 42). The memo's proposal to anchor sovereignty in § 20 para. 5 BVergG and to give preference to European (open-source) solutions where equal quality exists would, if enacted, be the first procurement-law hook for an OSS preference; its compatibility with EU law and GPA was flagged in the memo itself. Preliminary market consultation (Directive Art. 40) and BVergG provisions on it were not read.",
+    "regional_and_local_level": "Länder and municipalities (e.g. the City of Vienna Digital Agenda 2030, cited by the Commission report) have their own digital strategies; Länder have their own procurement laws for some matters. No Land-level OSS priority rule was verified.",
+    "practice_and_evidence": "Evidence of practice comes from the Commission report (secondary): federal guidelines, a central OSS repository and contact points planned under the Digital Austria Act, an OSS reference architecture. No published comparative software assessments or audit reports applying a pre-procurement OSS check were identified."
+  },
+  "open_questions": [
+    "Read the federal OSS guidelines (CDO-AG-OSS, 2024/2025) on Digital Austria and determine what procurement steps they recommend and their binding status.",
+    "Establish whether the BVergG amendment announced in the Nov 2025 memo was enacted (check RIS: reported BGBl. I Nr. 8/2026) and whether § 20 para. 5 or another provision now contains a sovereignty or open-source criterion.",
+    "Read the E-Government-Gesetz and IKT-Konsolidierung/Bundesverwaltung rules for any ICT approval or reuse duty (E-GovG was not opened).",
+    "Find Bundesvergabeamt/BVwG decisions on OSS-only or brand-neutral software specifications.",
+    "Read the 2023 Nationalrat resolution and the E-Government Strategy 2023 in the original; check Rechnungshof reports on federal ICT."
+  ],
+  "confidence": "medium",
+  "sources": [],
+  "new_sources": [
+    {
+      "id": "AT2",
+      "type": "Legislation",
+      "title": "BVergG 2018, § 106 Technische Spezifikationen (RIS)",
+      "url": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010295&Paragraf=106",
+      "consulted": "2026-12-05"
+    },
+    {
+      "id": "AT3",
+      "type": "Policy",
+      "title": "Bundeskanzleramt: Vortrag an den Ministerrat 30/13, Stärkung der digitalen Souveränität",
+      "url": "https://www.bundeskanzleramt.gv.at/dam/jcr:25e542d4-887a-44f9-8076-63a6e524e83b/30_13_mrv.pdf",
+      "consulted": "2026-12-05"
+    },
+    {
+      "id": "AT4",
+      "type": "Secondary",
+      "title": "OSOR: OSS Country Intelligence Report - Austria 2025",
+      "url": "https://interoperable-europe.ec.europa.eu/sites/default/files/inline-files/OSS%20Country%20Intelligence%20Report%20Austria%202025.pdf",
+      "consulted": "2026-12-05"
+    }
+  ]
+}

@@ -1,5 +1,6 @@
 {
   "_meta": {"lang": "pt", "name": "Português", "dir": "ltr", "translation_note": ""},
+  "cta": {"h": "Junte-se à investigação", "p": "O Open Source First é construído em aberto. Trabalhadores da Administração Pública, juristas, investigadores, programadores, tradutores e agentes de IA: ajudem-nos a verificar as regras do vosso país, a acrescentar fontes, a rever a vossa língua ou a propor uma nova jurisdição.", "github": "Contribuir no GitHub", "agents": "Contribuir com o seu agente de IA", "telegram": "Aderir ao canal do Telegram", "changelog": "Registo de alterações"},
   "site": {
     "title": "Open Source First",
     "tagline": "Avaliação prévia de software na contratação pública europeia",
@@ -32,7 +33,8 @@
     "method": "Metodologia",
     "platform": "Conceito de plataforma",
     "research": "Investigação em curso",
-    "refs": "Referências"
+    "refs": "Referências",
+    "contribute": "Contribuir"
   },
   "summary": {
     "h": "1. Síntese",
@@ -94,6 +96,7 @@
     "th_req": "Requisito",
     "th_evidence": "Evidência esperada",
     "th_sources": "Fontes",
+    "analysis_link": "Análise jurídica (em inglês)",
     "note": "Relativamente à Bélgica, a Chipre, ao Luxemburgo e à Suécia, os recursos nacionais da UE indicados são pontos de partida, não prova de que não existem deveres adicionais.",
     "countries": {
       "AT": {"name": "Áustria", "force": "Contexto de política pública", "req": "Quadro de interoperabilidade; segundo o perfil nacional da Comissão, o código aberto e o custo total de propriedade são considerações por defeito em novos projetos de serviço público. Não foi verificado um dever legal de comparação.", "evidence": "Evidência de arquitetura / custo total de propriedade, conforme aplicável"},

@@ -1,0 +1,102 @@
+{
+  "code": "FR",
+  "name": "France",
+  "status": "agent-draft",
+  "last_verified": "2026-12-05",
+  "categories": [
+    "C",
+    "D"
+  ],
+  "summary": "France combines a soft OSS duty (Loi 2016-1321 Art. 16: administrations must 'encourage' free software and open formats and preserve control, durability and independence of their information systems) with a binding ICT-governance gate: State digital projects above cost criteria need an avis conforme (binding opinion) of the DINUM director under Décret 2019-1088 Art. 3, extended in March 2026 (Décret 2026-193) to contracts for collaborative suites or on-demand software hosted on a private cloud (Art. 3 bis). The DINUM review covers reuse and pooling of existing services. The monetary thresholds sit in a Prime Ministerial order that could not be located.",
+  "existing_entry_check": {
+    "verdict": "confirmed",
+    "notes": "Art. 16 of Loi 2016-1321, Décret 2019-1088 (avis conforme) and Décret 2026-193 (new Art. 3 bis on collaborative suites / on-demand software with private cloud hosting) were read on Légifrance and match the row. Minor precision: Art. 3 bis covers 'suites collaboratives' and 'logiciels à la demande' (SaaS) where hosting is by a private-sector cloud provider; the scope is State services and bodies under their supervision, not local authorities. Thresholds remain in an arrêté of the Prime Minister not identified.",
+    "proposed_text": null
+  },
+  "instruments": [
+    {
+      "id": "FR-DEC-2026-193",
+      "title": "Décret n° 2026-193 du 18 mars 2026 modifiant le décret n° 2019-1088",
+      "citation": "Décret n° 2026-193, JORF n° 0067 of 19 March 2026, text n° 35",
+      "type": "decree",
+      "binding": "binding-central-only",
+      "status": "in-force",
+      "in_force_from": "2026-03-20",
+      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000053700822",
+      "official_language": "fr",
+      "consulted": "2026-12-05",
+      "provision": "Amends Art. 3 and inserts Art. 3 bis of Décret 2019-1088 (via its Art. 4). Takes effect the day after publication (20 March 2026). Thresholds are left to a Prime Ministerial order."
+    },
+    {
+      "id": "FR-DEC-2019-1088",
+      "title": "Décret n° 2019-1088 du 25 octobre 2019 relatif au système d'information et de communication de l'État et à la DINUM",
+      "citation": "Décret n° 2019-1088, JORF n° 0251 of 27 October 2019 (NOR PRMG1929496D), version in force 2026",
+      "type": "decree",
+      "binding": "binding-central-only",
+      "status": "in-force",
+      "in_force_from": "2019-10-28",
+      "url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000039281619/",
+      "official_language": "fr",
+      "consulted": "2026-12-05",
+      "provision": "Art. 3: State digital projects meeting cost criteria set by arrêté du Premier ministre require an *avis conforme* of the DINUM director; functional changes to existing services get a non-binding opinion with recommendations. ANSSI and budget director have 25 days; DINUM silence for 30 days lets the project proceed; requests for information suspend the clock (file lapses after 6 months). Art. 3 bis: contracts or orders for *suites collaboratives* or *logiciels à la demande* with private cloud hosting need an avis conforme; shorter deadlines (10/15 days) via a central purchasing body; opinion valid 3 years for orders, contract duration for public contracts. Review covers reuse of existing services and pooling (per summary of Art. 3; exact wording to be re-read)."
+    },
+    {
+      "id": "FR-LRN-16",
+      "title": "Loi n° 2016-1321 du 7 octobre 2016 pour une République numérique, Art. 16",
+      "citation": "Loi n° 2016-1321, Art. 16",
+      "type": "statute",
+      "binding": "binding",
+      "status": "in-force",
+      "in_force_from": "2016-10-09",
+      "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000033205068",
+      "official_language": "fr",
+      "consulted": "2026-12-05",
+      "provision": "Administrations within Art. L. 300-2 para. 1 CRPA must *veiller à préserver la maîtrise, la pérennité et l'indépendance de leurs systèmes d'information* and *encourager* the use of free software (*logiciels libres*) and open formats when developing, buying or using them (also IPv6 migration). Verb is 'encourage': no comparison or priority mechanism."
+    },
+    {
+      "id": "FR-CIRC-2023",
+      "title": "Circulaire du 31 mai 2023 actualisant la doctrine 'cloud au centre' (n° 6404/SG; original circulaire n° 6282-SG of 5 July 2021)",
+      "citation": "Circulaire NOR PRMG2314778C",
+      "type": "guideline",
+      "binding": "policy",
+      "status": "in-force",
+      "in_force_from": "2023-06-01",
+      "url": "https://www.legifrance.gouv.fr/circulaire/id/45446",
+      "official_language": "fr",
+      "consulted": "2026-12-05",
+      "provision": "Prime Ministerial circular clarifying the State cloud doctrine first set by circular 6282-SG (5 July 2021). Only the landing page was read; the detailed obligations (SecNumCloud for sensitive data, cloud by default) are from secondary sources and need verification in the PDF."
+    }
+  ],
+  "analysis": {
+    "scope_and_addressees": "Art. 16 LRN binds administrations covered by Art. L. 300-2 CRPA (State, local authorities, public bodies, bodies in charge of a public service). The DINUM avis conforme under Décret 2019-1088 applies to State services and bodies under their supervision, not to local authorities, and only above cost criteria fixed by Prime Ministerial order.",
+    "core_obligation": "Sequence for covered State projects: submit a project file to DINUM; ANSSI and the budget director comment within 25 days; DINUM issues a binding opinion, taking into account reuse of existing services and pooling. For contracts for collaborative suites or SaaS on private cloud (Art. 3 bis) the same gate applies at procurement stage, with the State purchasing directorate also consulted. No article read requires a documented open-source comparison as such.",
+    "binding_force": "Art. 3 and 3 bis are binding decree provisions (avis conforme = the administration cannot proceed against a negative opinion). Art. 16 LRN is statutory but hortatory ('encourage'). The cloud circulars are Prime Ministerial policy instructions. Sanction for ignoring the avis is not identified.",
+    "justification_and_exceptions": "Exemptions and the content of the project file are not detailed in the decree text consulted; silence of DINUM for 30 days (15 days via central purchasing body for Art. 3 bis) lets the project proceed. Defence/security exceptions not checked.",
+    "oversight_and_enforcement": "DINUM (director) issues opinions with ANSSI and the budget directorate; the direction des achats de l'État is consulted for Art. 3 bis. Published opinions, Cour des comptes audits and case law were not researched.",
+    "interplay_with_procurement_law": "Transposition of Directive 2014/24/EU in the Code de la commande publique (needs definition, technical specifications, preliminary market consultation / sourcing) was NOT read in this pass. Art. 3 bis sits upstream of award and conditions it on a DINUM opinion.",
+    "regional_and_local_level": "No binding equivalent for local authorities identified in the texts read; Art. 16 LRN applies to them as encouragement. Regional rules not researched.",
+    "practice_and_evidence": "SILL (Socle interministériel de logiciels libres) and the Cloud au centre doctrine are known from secondary sources only; neither was opened. No data on number or outcome of avis conformes collected."
+  },
+  "open_questions": [
+    "Find the arrêté du Premier ministre fixing the thresholds under Arts. 3 and 3 bis of Décret 2019-1088 (search of Légifrance found none; check JORF after March 2026).",
+    "Read the Code de la commande publique articles on definition of needs, technical specifications, sourcing (Arts. 40-42, 67-68 transposition) and any OSS-related guidance of the DAJ.",
+    "Open the circulaire 6282-SG (2021) and the 2023 PDF; verify SecNumCloud and any open-source/reuse wording.",
+    "Check SILL (code.gouv.fr / DINUM) status and whether use is mandated or only recommended; check the code des relations entre le public et l'administration Art. L. 300-2 scope.",
+    "Check loi SREN (2024) cloud provisions and Cour des comptes or DINUM reports on avis conformes."
+  ],
+  "confidence": "medium",
+  "sources": [
+    "FR1",
+    "FR2",
+    "FR3"
+  ],
+  "new_sources": [
+    {
+      "id": "FR4",
+      "type": "Policy",
+      "title": "Circulaire du 31 mai 2023 - doctrine cloud au centre (Légifrance)",
+      "url": "https://www.legifrance.gouv.fr/circulaire/id/45446",
+      "consulted": "2026-12-05"
+    }
+  ]
+}

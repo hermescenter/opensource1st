@@ -1,0 +1,207 @@
+{
+  "code": "DE",
+  "name": "Germany",
+  "status": "agent-draft",
+  "last_verified": "2026-12-05",
+  "categories": [
+    "A",
+    "D"
+  ],
+  "summary": "Since 24 July 2024 section 16a EGovG says that federal authorities 'should' use open standards and, when acquiring new software, give priority to open-source software over software with closed source code or restrictive licences. It is a federal, software-specific priority rule, not a duty to run a documented comparative assessment, and it sits beside general procurement law that demands product-neutral specifications. Revised EVB-IT contract templates (IT-Planungsrat, 2025) and the Deutschland-Stack work operationalise it; Länder rules and policies vary (e.g. Schleswig-Holstein strategy).",
+  "existing_entry_check": {
+    "verdict": "corrected",
+    "notes": "The existing row says 'authorities' without qualification; the text of section 16a EGovG is addressed to 'die Behörden des Bundes' (federal authorities) only. The provision was added by the OZG-Änderungsgesetz in force from 24 July 2024 (secondary source: Vergabeblog; the official page gives no entry-into-force note for the section). The row also omits the 2025 EVB-IT revision. The statement that Länder may have separate rules is plausible but only partly verified (Schleswig-Holstein strategy read; Thuringia not verified).",
+    "proposed_text": "Federal EGovG §16a (in force 24 July 2024): federal authorities should use open standards and, for newly acquired software, give priority to open-source software over closed-source or restrictively licensed software. Not an absolute prohibition. EVB-IT templates revised in 2025 for OSS. Länder rules and policies differ."
+  },
+  "instruments": [
+    {
+      "id": "DE-EGOVG-16A",
+      "title": "E-Government-Gesetz (EGovG), § 16a Open Source",
+      "citation": "Gesetz zur Förderung der elektronischen Verwaltung of 25 July 2013 (BGBl. I S. 2749), § 16a as inserted by the OZG-Änderungsgesetz; EGovG last amended by Art. 11 of the Act of 2 Dec 2025 (BGBl. 2025 I Nr. 301)",
+      "type": "statute",
+      "binding": "binding-central-only",
+      "status": "in-force",
+      "in_force_from": "2024-07-24",
+      "url": "https://www.gesetze-im-internet.de/egovg/__16a.html",
+      "official_language": "de",
+      "consulted": "2026-12-05",
+      "provision": "Single sentence, no sub-paragraphs: 'Die Behörden des Bundes sollen offene Standards nutzen und bei neu anzuschaffender Software Open-Source-Software vorrangig vor solcher Software beschaffen, deren Quellcode nicht öffentlich zugänglich ist oder deren Lizenz die Verwendung, Weitergabe und Veränderung einschränkt.' The date 24 July 2024 comes from a secondary source (Vergabeblog, 30 July 2024) on the OZG-Änderungsgesetz; the official page shows no per-section entry-into-force date."
+    },
+    {
+      "id": "DE-EGOVG-1",
+      "title": "E-Government-Gesetz (EGovG), § 1 Geltungsbereich",
+      "citation": "EGovG of 25 July 2013 (BGBl. I S. 2749)",
+      "type": "statute",
+      "binding": "binding",
+      "status": "in-force",
+      "in_force_from": "2013-08-01",
+      "url": "https://www.gesetze-im-internet.de/egovg/BJNR274910013.html",
+      "official_language": "de",
+      "consulted": "2026-12-05",
+      "provision": "Para. 1: applies to public-law administrative activity of federal authorities, including federal direct corporations, institutions and foundations. Para. 2: applies also to Länder and municipal authorities where they execute federal law, except §§ 2a and 9a-9c. Section 16a itself is worded for 'Behörden des Bundes'; whether para. 2 reaches it for Länder authorities is not addressed by the text and was not researched further."
+    },
+    {
+      "id": "DE-GWB-97",
+      "title": "Gesetz gegen Wettbewerbsbeschränkungen (GWB), § 97 Grundsätze der Vergabe",
+      "citation": "GWB, Part 4 (§§ 97-184)",
+      "type": "statute",
+      "binding": "binding",
+      "status": "in-force",
+      "in_force_from": null,
+      "url": "https://www.gesetze-im-internet.de/gwb/__97.html",
+      "official_language": "de",
+      "consulted": "2026-12-05",
+      "provision": "Para. 1: contracts are awarded in competition and by transparent procedures, authorities act economically and proportionately. Para. 2: bidders are treated equally unless EU or federal law requires or allows otherwise. These principles frame any open-source priority."
+    },
+    {
+      "id": "DE-GWB-121",
+      "title": "GWB, § 121 Leistungsbeschreibung",
+      "citation": "GWB",
+      "type": "statute",
+      "binding": "binding",
+      "status": "in-force",
+      "in_force_from": null,
+      "url": "https://www.gesetze-im-internet.de/gwb/__121.html",
+      "official_language": "de",
+      "consulted": "2026-12-05",
+      "provision": "Para. 1: the specification describes the subject matter as precisely as possible, so that every company reads it alike and bids are comparable, using functional or performance requirements or a task description. Para. 2 accessibility; para. 3 part of the tender documents."
+    },
+    {
+      "id": "DE-VGV-28",
+      "title": "Vergabeverordnung (VgV), § 28 Vorbereitung des Vergabeverfahrens",
+      "citation": "VgV",
+      "type": "regulation",
+      "binding": "binding",
+      "status": "in-force",
+      "in_force_from": null,
+      "url": "https://www.gesetze-im-internet.de/vgv_2016/__28.html",
+      "official_language": "de",
+      "consulted": "2026-12-05",
+      "provision": "Para. 1: before a procedure the authority may carry out a *Markterkundung* (market consultation) to prepare the award and inform companies; para. 2: a procedure may not be run only for market research or price determination. This is a 'may' rule (Directive 2014/24/EU Art. 40 style), not a duty."
+    },
+    {
+      "id": "DE-VGV-31",
+      "title": "VgV, § 31 Leistungsbeschreibung",
+      "citation": "VgV",
+      "type": "regulation",
+      "binding": "binding",
+      "status": "in-force",
+      "in_force_from": null,
+      "url": "https://www.gesetze-im-internet.de/vgv_2016/__31.html",
+      "official_language": "de",
+      "consulted": "2026-12-05",
+      "provision": "Para. 1: neutral wording giving equal access. Para. 2: specification by performance/function and/or technical standards, each standard reference followed by 'oder gleichwertig'. Para. 4: the description may state whether IP rights must be transferred or usage rights granted. Para. 6: no reference to a specific make, origin or process, trademarks, patents etc. that favours or excludes particular firms or products, unless justified by the subject matter or the subject cannot otherwise be described precisely; then 'oder gleichwertig' is required."
+    },
+    {
+      "id": "DE-EVB-IT-OSS",
+      "title": "Einkauf von Open-Source-Software mit EVB-IT - Übersicht der angepassten EVB-IT Vertragsmuster",
+      "citation": "Bund (BMDS), AG EVB-IT, version 1 of 9 Sep 2025, submitted to the IT-Planungsrat (48th meeting)",
+      "type": "guideline",
+      "binding": "soft-law",
+      "status": "in-force",
+      "in_force_from": "2025-09-09",
+      "url": "https://www.it-planungsrat.de/fileadmin/beschluesse/2025/Beschluss_2025_48_EVB-IT_%C3%9Cbersicht_Anpassungen.pdf",
+      "official_language": "de",
+      "consulted": "2026-12-05",
+      "provision": "Eight EVB-IT contract types (Erstellung, Überlassung Typ A, Pflege S, Dienstleistung, System, Systemlieferung, Service, Rahmenvereinbarung) were adapted for procuring and using OSS. For new software projects (EVB-IT Erstellung) development and provision as OSS is the standard; for standard software OSS can be selected by a tick-box, and proprietary software remains possible; publication on OpenCoDE and a Software Bill of Materials (SBOM) are provided as agreed options. EVB-IT Cloud and Überlassung Typ B were not revised. The document proposes that IT-Planungsrat members be recommended to use the templates; the final decision text was not opened. Contract templates are not themselves law."
+    },
+    {
+      "id": "DE-DSTACK-STD",
+      "title": "Deutschland-Stack - Anlage Standards zum Beschlussvorschlag 49. IT-Planungsrat",
+      "citation": "IT-Planungsrat, annex file named Beschluss_2026_03_Deutschland-Stack_Standards.pdf (headed 'Beschlussvorschlag')",
+      "type": "policy",
+      "binding": "policy",
+      "status": "pending",
+      "in_force_from": null,
+      "url": "https://www.it-planungsrat.de/fileadmin/beschluesse/2026/Beschluss_2026_03_Deutschland-Stack_Standards.pdf",
+      "official_language": "de",
+      "consulted": "2026-12-05",
+      "provision": "Annex listing technology areas with standards and 'Festlegungsbedarfe' (open specification needs). It names open standards and open-source building blocks (e.g. OpenStack, Sovereign Cloud Stack, ODF, Kubernetes, EVB-IT) but contains no software-comparison duty. It is headed as a draft decision proposal; the adopted decision text (reported as B-2026/03-IT, March 2026, by secondary sources only) was not opened, so its binding force is not established here."
+    },
+    {
+      "id": "DE-BT-WD7-010-26",
+      "title": "Wissenschaftliche Dienste des Bundestages, WD 7 - 3000 - 010/26: Zur Zulässigkeit der Beschränkung eines öffentlichen Auftragsgegenstandes auf 'Open Source Software'",
+      "citation": "Deutscher Bundestag, 5 March 2026",
+      "type": "other",
+      "binding": "soft-law",
+      "status": "in-force",
+      "in_force_from": "2026-03-05",
+      "url": "https://www.bundestag.de/resource/blob/1165534/WD-7-010-26.pdf",
+      "official_language": "de",
+      "consulted": "2026-12-05",
+      "provision": "Parliamentary research service opinion (not binding). Conclusion: restricting a contract to OSS is neither generally prohibited nor unrestricted; under the Kartellvergaberecht a blanket OSS requirement is regularly a product-related restriction under § 31 para. 6 VgV and is admissible only if justified by objective, contract-related grounds (IT security, interoperability, long-term maintainability, avoiding vendor lock-in) and documented, normally with 'oder gleichwertig'; the burden lies with the authority. Below thresholds (UVgO § 23 para. 5) similar neutrality applies, with budget-law economy principles possibly favouring OSS. It mentions Thuringia's Vergabegesetz as a Land example."
+    },
+    {
+      "id": "DE-SH-OSS",
+      "title": "Schleswig-Holstein, Open Innovation und Open Source Strategie (press release of the Staatskanzlei)",
+      "citation": "Landesregierung Schleswig-Holstein, published 25 Nov 2024",
+      "type": "policy",
+      "binding": "policy",
+      "status": "in-force",
+      "in_force_from": "2024-11-25",
+      "url": "https://www.schleswig-holstein.de/DE/landesregierung/ministerien-behoerden/I/_startseite/Artikel2024/IV/241125_open-source-strategie",
+      "official_language": "de",
+      "consulted": "2026-12-05",
+      "provision": "Press release page (updated 25.11.2024) presenting the strategy and a cabinet decision to continue the standard IT workplace on open source with LibreOffice as standard office solution for about 25,000 workplaces. The strategy document itself was not opened. Policy, not statute."
+    }
+  ],
+  "analysis": {
+    "scope_and_addressees": "Section 16a EGovG binds 'Behörden des Bundes' (federal authorities) acquiring new software. The EGovG scope clause (§ 1) extends only parts of the Act to Land and municipal authorities executing federal law; Länder otherwise legislate for their own administrations. Contracting authorities of Länder and Kommunen, and state-owned entities, are not clearly covered by § 16a on its wording (not researched further).",
+    "core_obligation": "For newly acquired software, federal authorities 'should' give OSS priority over software with non-public source or restrictive licence, and use open standards. The text prescribes no formal sequence, assessment template or report. In practice the priority is applied through the requirements definition (needs analysis, then specification under §§ 121 GWB / 31 VgV) and through contract templates: the 2025 EVB-IT revision makes OSS the default for new development contracts.",
+    "binding_force": "Statute, but worded as a 'sollen' provision. In German administrative law 'soll' is generally read as binding in the normal case with room for justified atypical exceptions; this reading is general doctrine and was not verified for § 16a in case law or commentary. No sanction is stated in the text. EVB-IT templates and IT-Planungsrat decisions are contractual or cooperative instruments, not statutes. The Deutschland-Stack annex read is a draft proposal.",
+    "justification_and_exceptions": "No statutory exception list was identified for § 16a; the 'soll' form implies departure needs a reasoned justification. The Bundestag research service (WD 7 - 010/26) stresses that, within procurement law, a restriction to OSS must rest on documented objective grounds and normally carry 'oder gleichwertig'. EVB-IT keeps proprietary procurement possible. Whether federal guidance prescribes a template for the justification was not identified.",
+    "oversight_and_enforcement": "No dedicated approval body or reporting duty was identified in the text of § 16a. General review mechanisms (Vergabekammern for above-threshold awards, Rechnungshöfe, ministry CIO structures such as CIO Bund) exist but no decision or audit applying § 16a was found. This is a research gap.",
+    "interplay_with_procurement_law": "§ 16a is a substantive preference; its implementation must respect §§ 97 GWB (competition, equal treatment) and 121 GWB / 31 VgV (precise, product-neutral specification, 'oder gleichwertig'). Market consultation under § 28 VgV is optional. Open-source can be required through functional criteria (open licence, source access, interoperability) rather than naming products. How § 16a is reconciled with § 31 para. 6 VgV in Vergabekammer or court decisions was not found.",
+    "regional_and_local_level": "Länder are free to legislate or adopt policies. Schleswig-Holstein published its 'Open Innovation und Open Source Strategie' on 25 Nov 2024 (state press release) and a cabinet decision to keep the standard IT workplace based on OSS, with LibreOffice as standard office suite for about 25,000 workplaces; this is policy, and no statute with an OSS priority was found there. Thuringia has, according to secondary sources and the Bundestag paper, provisions on OSS priority in its Vergabegesetz and E-Government-Gesetz, but current wording and the result of the 2023 reform proposal were not verified.",
+    "practice_and_evidence": "Evidence of application: the EVB-IT revision (2025), a BMI/BMDS-Bitkom agreement on OSS procurement standards (reported secondary), Schleswig-Holstein's workplace migration. Federal-level evidence that § 16a assessments are documented in individual procurements, or published, was not identified; advocacy bodies (Open Source Business Alliance) argue in 2026 that the Deutschland-Stack should make OSS binding, which indicates the rule is not seen as sufficient. ZenDiS/openDesk, OZG and the Deutschland-Stack governance were not analysed from primary texts."
+  },
+  "open_questions": [
+    "Read the adopted IT-Planungsrat decisions on the EVB-IT revision (48th meeting) and on the Deutschland-Stack standards (B-2026/03-IT, B-2026/18-IT) and establish their binding force.",
+    "Find the legislative materials (Bundestag Drucksache) for the OZG-Änderungsgesetz explaining § 16a, its 'soll' character and expected exceptions; confirm the entry-into-force date of § 16a in BGBl.",
+    "Check for Vergabekammer, OLG or Bundesrechnungshof decisions or reports applying or discussing § 16a EGovG or OSS restrictions.",
+    "Verify current texts of Thuringian ThürEGovG § 4 and ThürVgG § 4 (and whether the 2023 proposal to delete the OSS priority passed); survey other Länder (e.g. Schleswig-Holstein legal basis, Baden-Württemberg, Bavaria).",
+    "Research ZenDiS/openDesk, OpenCoDE and any federal guidance (BMI/BMDS, Beschaffungsamt) on documenting the § 16a priority; check the Bundeshaushaltsordnung/UVgO (§ 23 UVgO) for below-threshold rules.",
+    "Schleswig-Holstein: the strategy page was read, but the strategy PDF and any legal basis were not."
+  ],
+  "confidence": "medium",
+  "sources": [
+    "DE1"
+  ],
+  "new_sources": [
+    {
+      "id": "DE2",
+      "type": "Legislation",
+      "title": "EGovG, scope and amendment notes (gesetze-im-internet.de)",
+      "url": "https://www.gesetze-im-internet.de/egovg/BJNR274910013.html",
+      "consulted": "2026-12-05"
+    },
+    {
+      "id": "DE3",
+      "type": "Guidance",
+      "title": "IT-Planungsrat/BMDS: Einkauf von Open-Source-Software mit EVB-IT (9 Sep 2025)",
+      "url": "https://www.it-planungsrat.de/fileadmin/beschluesse/2025/Beschluss_2025_48_EVB-IT_%C3%9Cbersicht_Anpassungen.pdf",
+      "consulted": "2026-12-05"
+    },
+    {
+      "id": "DE4",
+      "type": "Analysis",
+      "title": "Bundestag Wissenschaftliche Dienste WD 7 - 3000 - 010/26 (5 Mar 2026)",
+      "url": "https://www.bundestag.de/resource/blob/1165534/WD-7-010-26.pdf",
+      "consulted": "2026-12-05"
+    },
+    {
+      "id": "DE5",
+      "type": "Policy",
+      "title": "Schleswig-Holstein: Open-Source-Strategie (press release 25 Nov 2024)",
+      "url": "https://www.schleswig-holstein.de/DE/landesregierung/ministerien-behoerden/I/_startseite/Artikel2024/IV/241125_open-source-strategie",
+      "consulted": "2026-12-05"
+    },
+    {
+      "id": "DE6",
+      "type": "Secondary",
+      "title": "Vergabeblog: Bund - bevorzugte Nutzung von Open-Source-Software (30 Jul 2024)",
+      "url": "https://vergabeblog.de/2024-07-30/bund-bevorzugte-nutzung-von-open-source-software/",
+      "consulted": "2026-12-05"
+    }
+  ]
+}

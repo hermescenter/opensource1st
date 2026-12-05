@@ -1,0 +1,75 @@
+{
+  "code": "SK",
+  "name": "Slovakia",
+  "status": "agent-draft",
+  "last_verified": "2026-12-05",
+  "categories": [
+    "A",
+    "B",
+    "C"
+  ],
+  "summary": "Under Act 95/2019 Z. z. §15, every public IT owner (správca) must justify the chosen solution of a large project against the possible alternatives, justify the procurement and implementation approach in terms of value for money and publish this, and must submit a large project to the orgán vedenia (the Ministry of Investments, Regional Development and Informatisation, MIRRI) for assessment and approval before implementation starts; breach carries fines of up to EUR 250,000. §15 also fixes mandatory contract terms on licences and source code and requires a check of reusing existing IT. A large project is one above EUR 1m under the 2023 implementing decree.",
+  "existing_entry_check": {
+    "verdict": "corrected",
+    "notes": "The justification-against-alternatives and publication duty is confirmed in §15(2)(f) of the consolidated text valid 30 April 2026 to 31 December 2026. The entry omits that the same section requires prior approval of large projects by the orgán vedenia (§15(2)(i)), fines (§29), mandatory licence/source-code terms (§15(2)(g)) and a reuse check (§15(6)(b)). The justification duty itself is the buyer's own, not an evaluation by DIA; the Slovak authority is MIRRI.",
+    "proposed_text": "Act 95/2019 §15: for large IT projects (over EUR 1m) the owner must justify the solution against alternatives and the procurement approach on value for money, publish it, and obtain MIRRI approval before starting; contracts must secure licence and source-code rights; fines up to EUR 250,000."
+  },
+  "instruments": [
+    {
+      "id": "SK-95-2019-15",
+      "title": "Zákon o informačných technológiách vo verejnej správe, §§5, 11, 15, 17, 29",
+      "citation": "Zákon č. 95/2019 Z. z., consolidated version effective 30 April 2026 to 31 December 2026",
+      "type": "statute",
+      "binding": "binding",
+      "status": "in-force",
+      "in_force_from": null,
+      "url": "https://static.slov-lex.sk/static/SK/ZZ/2019/95/20260430.print.html",
+      "official_language": "sk",
+      "consulted": "2026-12-05",
+      "provision": "§5: the orgán vedenia is the Ministry of Investments (ministerstvo investícií); orgán riadenia includes ministries, state bodies, municipalities and regions. §15(2)(f): for veľké projekty the správca justifies the chosen solution having regard to possible alternatives, justifies, in particular in terms of value for money (hodnota za peniaze), the chosen procurement and implementation approach, and makes this public. §15(2)(g): contract terms are accepted only if the use of the system, documentation and source code is not limited, does not prevent competitive choice of a supplier of support and development from an open circle of persons, allows licensing to any other public body, copyright in joint works is exercised by the správca, third-party software may be part of the system only with express consent and under stated conditions, data is exclusively the správca's, and suppliers cooperate on change of supplier. §15(2)(h): large projects are delivered in partial performances (čiastkové plnenia) with their own benefit. §15(2)(i): a large project is submitted to the orgán vedenia for assessment and approval and starts only after approval; (j): a mobile-application intent may proceed unless the orgán vedenia objects within 20 working days. §15(3)(a): requirements are identified through user research; §15(6)(b): the správca evaluates the possibilities of using existing IT or IT intended for shared use and of sharing own assets. §29(2): fines from EUR 10,000 to 250,000 for breach of §15(2)(i)-(j), EUR 1,000 to 150,000 for §15(2)(d)-(g)."
+    },
+    {
+      "id": "SK-401-2023",
+      "title": "Vyhláška o riadení projektov a zmenových požiadaviek v prevádzke informačných technológií verejnej správy",
+      "citation": "Vyhláška MIRRI č. 401/2023 Z. z. (effective 15 November 2023; amended by 46/2025 Z. z.)",
+      "type": "regulation",
+      "binding": "binding",
+      "status": "in-force",
+      "in_force_from": "2023-11-15",
+      "url": "https://static.slov-lex.sk/static/SK/ZZ/2023/401/20231115.html",
+      "official_language": "sk",
+      "consulted": "2026-12-05",
+      "provision": "Replaces decree 85/2020 Z. z. The financial threshold for a veľký projekt is a total price above EUR 1,000,000. A large project may be started only after assessment and written approval by the orgán vedenia, with project outputs submitted before procurement begins (annex 2); the project intent (projektový zámer) describes, among other things, alternatives; a cost-benefit analysis is prepared for large projects only. The text read is the 2023 version; the 2025 amendment was not read. The decree cites §15 ods. 4 of the Act, while the 2026 consolidated Act places the approval duty in §15(2)(i), so numbering must be checked."
+    }
+  ],
+  "analysis": {
+    "scope_and_addressees": "The správca of any information technology of public administration: ministries and central bodies, other state bodies, municipalities, higher territorial units and other orgány riadenia listed in §5(2). §11(4) allows the scope of duties to be scaled by size and spending through a MIRRI regulation. The strictest duties apply to veľké projekty, above EUR 1m (decree 401/2023).",
+    "core_obligation": "For a large project: identify requirements (including user research and capacities, §15(3)); evaluate reuse or shared use of existing IT (§15(6)(b)); justify the solution against alternatives and the procurement approach on value for money and publish the justification (§15(2)(f)); submit the project to the orgán vedenia and wait for approval (§15(2)(i)); split delivery into increments (§15(2)(h)); and accept only contract terms securing licence and source-code rights (§15(2)(g)).",
+    "binding_force": "Binding statute. Fines are imposed by the orgán vedenia under §29: EUR 10,000-250,000 for starting a large project without approval; EUR 1,000-150,000 for breaching the justification and contract-term duties (§15(2)(d)-(g)); lower ranges for the increment duty.",
+    "justification_and_exceptions": "§15(2)(f) is itself the justification duty. The text read does not set a general exemption for security; §2/§1 scope provisions and special regimes were not examined. §15(2)(g)(5) allows a different copyright arrangement only where it is more economical or efficient.",
+    "oversight_and_enforcement": "The orgán vedenia (MIRRI) approves large projects, receives monitoring data (§17) and imposes fines (§29). Publication of the justification is a duty of the správca. No published approval decisions or audit reports were reviewed.",
+    "interplay_with_procurement_law": "§15(2)(g) conditions what the buyer may accept in the contract (licence, source-code access, supplier lock-in); it operates alongside Act 343/2015 Z. z. on public procurement, which was not read and so the link to Directive 2014/24/EU Arts. 40-42 and 67-68 (including preliminary market consultation) is not verified here.",
+    "regional_and_local_level": "Municipalities and higher territorial units are orgány riadenia (§5(2)(c)) and are bound by §15, subject to scaling under §11(4). No separate regional rule found.",
+    "practice_and_evidence": "Not reviewed: published justifications, approval lists, or NKÚ audit reports. Open research gap."
+  },
+  "open_questions": [
+    "Read Act 343/2015 Z. z. (public procurement) for preliminary market consultation, technical specifications and any IT-specific provision.",
+    "Read decree 46/2025 Z. z. and the current consolidated 401/2023, and reconcile §15 numbering (the decree cites §15(4)); establish whether the Act's version valid until 31 December 2026 is replaced by a later amendment.",
+    "Check whether the justification under §15(2)(f) is published in a central register and find examples.",
+    "Read the MIRRI methodology on alternatives and cost-benefit analysis, and NKÚ audits of IT projects.",
+    "Verify the existing source SK1 version date (the file read is effective 30 April 2026 to 31 December 2026)."
+  ],
+  "confidence": "medium",
+  "sources": [
+    "SK1"
+  ],
+  "new_sources": [
+    {
+      "id": "SK2",
+      "type": "Legislation",
+      "title": "Vyhláška MIRRI č. 401/2023 Z. z. o riadení projektov a zmenových požiadaviek v prevádzke IT verejnej správy",
+      "url": "https://static.slov-lex.sk/static/SK/ZZ/2023/401/20231115.html",
+      "consulted": "2026-12-05"
+    }
+  ]
+}

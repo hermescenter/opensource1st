@@ -1,0 +1,87 @@
+{
+  "code": "BG",
+  "name": "Bulgaria",
+  "status": "agent-draft",
+  "last_verified": "2026-12-05",
+  "categories": [
+    "D"
+  ],
+  "summary": "Art. 58a of the Electronic Governance Act (Закон за електронното управление) obliges administrative bodies and public/sector contracting authorities that are public enterprises to include open-source, full-IP-transfer and repository requirements in specifications for developing or upgrading software. Conformity of specifications above a value threshold is certified by the minister (Art. 58b), with ex-ante cost approval under Art. 7g. It is a specification rule, not a duty to compare existing products.",
+  "existing_entry_check": {
+    "verdict": "confirmed",
+    "notes": "Art. 58a text read in full (lex.bg consolidation showing amendments up to ДВ бр. 55/2026). The rule is conditional: the open-source and IP requirements (point 1) apply where the subject includes developing or upgrading computer programs. The existing row omits the certification step (Art. 58b) and that the competent authority is now the Minister of Innovation and Digital Transformation, not the State e-Government Agency; this may be refined.",
+    "proposed_text": null
+  },
+  "instruments": [
+    {
+      "id": "BG-ZEU-58a",
+      "title": "Electronic Governance Act, Art. 58a (technical specifications)",
+      "citation": "Закон за електронното управление, Art. 58a (new ДВ бр. 50/2016; amended ДВ бр. 94/2019 and 80/2023)",
+      "type": "statute",
+      "binding": "binding",
+      "status": "in-force",
+      "in_force_from": "2016-07-01",
+      "url": "https://www.lex.bg/laws/ldoc/2135555445",
+      "official_language": "bg",
+      "provision": "When drafting technical specifications for procurement of development, upgrade or deployment of information systems or e-services, administrative bodies and public and sector contracting authorities that are public enterprises must include: (1) where the subject includes developing or upgrading computer programs: (a) the programs must meet the criteria for open-source software; (b) all copyright and related rights, source code, interface design and database design arise for the contracting authority in full, without limits on use, modification and distribution; (c) development must use the repository and version-control system; (2) open machine-readable interfaces/open data; (3) deployability on shared e-government resources; (4)-(9) service interfaces, multi-administration use, e-trust services, backup, e-identification; (10) other requirements set by the ordinance under Art. 12(4).",
+      "consulted": "2026-12-05"
+    },
+    {
+      "id": "BG-ZEU-58b",
+      "title": "Electronic Governance Act, Art. 58b (certification of conformity)",
+      "citation": "Закон за електронното управление, Art. 58b (amended ДВ бр. 55/2026)",
+      "type": "statute",
+      "binding": "binding",
+      "status": "in-force",
+      "in_force_from": "2016-07-01",
+      "url": "https://www.lex.bg/laws/ldoc/2135555445",
+      "official_language": "bg",
+      "provision": "Art. 58b(1): conformity of technical specifications with Art. 58a is certified by the Minister of Innovation and Digital Transformation under the ordinance of Art. 7g(6). Art. 58b(2): only specifications for contracts at or above the ZOP Art. 20(4) point 2 threshold, and ICT specifications for projects run under ZOP exceptions (Arts. 13-15), system integration under Art. 7s, or in-house capacity, are certified.",
+      "consulted": "2026-12-05"
+    },
+    {
+      "id": "BG-ZEU-7g",
+      "title": "Electronic Governance Act, Art. 7g (ex-ante control and budget coordination) and Art. 63 (penalties)",
+      "citation": "Закон за електронното управление, Arts. 7г, 63",
+      "type": "statute",
+      "binding": "binding",
+      "status": "in-force",
+      "in_force_from": null,
+      "url": "https://www.lex.bg/laws/ldoc/2135555445",
+      "official_language": "bg",
+      "provision": "Art. 7g(1): the minister maintains a system for ex-ante, ongoing and ex-post control of expediency (целесъобразност) in e-government and ICT use. Art. 7g(2): all administrative bodies must coordinate their e-government/ICT spending (3-year forecasts, draft budgets, changes, reports) with the minister. Art. 63: breaches of Art. 58a are fined (officials 500-1,500 BGN; legal entities performing public functions 1,500-15,000 BGN). Art. 7e(2) requires registering projects developed under Art. 58a(1) in the register of information resources within one month of deployment.",
+      "consulted": "2026-12-05"
+    }
+  ],
+  "analysis": {
+    "scope_and_addressees": "Administrative bodies and public and sector contracting authorities under the ZOP that are public enterprises, when specifying procurement of development, upgrade or deployment of information systems or e-services (Art. 58a). Certification applies above the stated ZOP threshold and to projects awarded under exceptions or in-house (Art. 58b(2)).",
+    "core_obligation": "Embed the Art. 58a requirements in the specification: open-source-compliant code, full transfer of rights and source code to the authority, development in the state repository, interoperability and shared-infrastructure requirements. For above-threshold cases, obtain the minister's certificate of conformity before award. The act requires no market comparison of existing off-the-shelf products.",
+    "binding_force": "Binding statute; breaches of Art. 58a are subject to administrative fines under Art. 63(1), (4), (5).",
+    "justification_and_exceptions": "No comply-or-explain mechanism was found in Art. 58a. Point 1 applies only where the subject includes developing or upgrading programs; purchase of existing products is outside it. Conditions for exceptions in the implementing ordinance were not read.",
+    "oversight_and_enforcement": "The minister (replacing earlier references to the e-government minister/agency, per ДВ бр. 55/2026 amendments) certifies specifications, runs the ex-ante control system and maintains the resource register. The role of the State e-Government Agency after the 2026 changes was not verified. The act also assigns the minister control over compliance with Art. 58a.",
+    "interplay_with_procurement_law": "Art. 58a operates through technical specifications under the ZOP (Закон за обществените поръчки). The ZOP itself, the ordinance on general requirements for information systems (Art. 7g(6)/Art. 12(4) ordinances) and ZOP rules on preliminary market consultation were not read in this pass.",
+    "regional_and_local_level": "Municipalities count as administrative bodies; no separate local regime identified.",
+    "practice_and_evidence": "Art. 7e(2) creates a register of projects developed under Art. 58a, implying a public evidence base; its content and any audit by the Сметна палата were not reviewed. Absence of evidence is a research gap."
+  },
+  "open_questions": [
+    "Open the official State Gazette / justice.government.bg text (certificate error prevented opening the BG1 URL) and confirm lex.bg consolidation.",
+    "Read the ordinance on general requirements for information systems (Наредба за общите изисквания към информационните системи, регистрите и електронните административни услуги) and the ordinance on certification under Art. 7g(6).",
+    "Check ZOP rules on market consultation and technical specifications.",
+    "Verify allocation of powers between the minister (ДВ 55/2026) and the State e-Government Agency.",
+    "Look for audit or ministry reports on the Art. 58a register and repository."
+  ],
+  "confidence": "medium",
+  "sources": [
+    "BG1",
+    "BG2"
+  ],
+  "new_sources": [
+    {
+      "id": "BG3",
+      "type": "Legislation",
+      "title": "Закон за електронното управление (consolidated text, lex.bg)",
+      "url": "https://www.lex.bg/laws/ldoc/2135555445",
+      "consulted": "2026-12-05"
+    }
+  ]
+}

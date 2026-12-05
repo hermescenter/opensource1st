@@ -16,3 +16,9 @@ Machine-assisted translations; points flagged by the translating agents for nati
 - **mt**: Maltese title of 2024/903 unconfirmed.
 - **pl**: PL entry paraphrases Art. 83 Pzp wording.
 - **ro**: CTE expanded to "Comitetul Tehnico-Economic din cadrul ADR".
+
+## Added in v0.2.0 (2026-12-05)
+
+- **All languages:** new short UI strings machine-translated by the maintainer agent without a second reviewer: `cta.*` (call to action), `nav.contribute`, `matrix.analysis_link`. Check naturalness and register (formal address: DE, FR, HU, NL, RO, PT, EL, HR; informal: ES, IT).
+- **ga, mt:** the new strings are the least certain (small-language review is a priority).
+- **Planned:** a cross-check of every language edition by at least two independent LLMs, then native-speaker review; country analyses (`countries/*.json`) are English-only for now and have no translations.

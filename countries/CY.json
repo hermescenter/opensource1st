@@ -1,0 +1,77 @@
+{
+  "code": "CY",
+  "name": "Cyprus",
+  "status": "agent-draft",
+  "last_verified": "2026-12-05",
+  "categories": [
+    "E"
+  ],
+  "summary": "No software-specific pre-procurement rule (comparative assessment, reuse, OSS priority or prior ICT approval) has been identified for Cyprus. The framework found is general: Law 73(I)/2016 on public procurement and the Deputy Ministry of Research, Innovation and Digital Policy as digital-policy coordinator, with the EU OSOR 2024 report stating that national digital and eGovernment strategies make no explicit reference to open source. This is a research gap, not a negative finding: the primary legal texts could not be opened.",
+  "existing_entry_check": {
+    "verdict": "uncertain",
+    "notes": "The row's content (Law 73(I)/2016; central IT governance may apply; no software-specific comparison verified) is consistent with the secondary evidence found (no OSS policy identified by the 2024 OSOR report), but cylaw.org and other official portals returned HTTP 403, so no primary text was read and nothing could be verified or refuted.",
+    "proposed_text": null
+  },
+  "instruments": [
+    {
+      "id": "CY-73-2016",
+      "title": "Ο περί της Ρύθμισης των Διαδικασιών Σύναψης Δημοσίων Συμβάσεων και για Συναφή Θέματα Νόμος του 2016 (Public Procurement Procedures Regulation Law)",
+      "citation": "Law 73(I)/2016, as amended",
+      "type": "statute",
+      "binding": "binding",
+      "status": "in-force",
+      "in_force_from": null,
+      "url": "https://www.cylaw.org/nomoi/enop/non-ind/2016_1_73/full.html",
+      "official_language": "el",
+      "consulted": "2026-12-05",
+      "provision": "Transposes Directive 2014/24/EU. Title confirmed from search results only; the CyLaw page returned 403 and the text was not read. A secondary listing mentions amendments 205(I)/2020, 74(I)/2022 and 113(I)/2025 (unverified). Articles on preliminary market consultation and technical specifications were not identified."
+    },
+    {
+      "id": "CY-14-2020",
+      "title": "Law establishing the Deputy Ministry of Research, Innovation and Digital Policy",
+      "citation": "Law 14(I)/2020",
+      "type": "statute",
+      "binding": "binding",
+      "status": "in-force",
+      "in_force_from": "2020-02-01",
+      "url": "https://interoperable-europe.ec.europa.eu/sites/default/files/inline-files/OSS%20Country%20Intelligence%20Report%20Cyprus%202024.pdf",
+      "official_language": "el",
+      "consulted": "2026-12-05",
+      "provision": "Known only via the OSOR 2024 report (URL is that secondary report): created the Deputy Ministry (DMRID) in February 2020 with responsibility for designing and implementing the National Digital Policy and Strategy. The law itself was not opened and the in_force_from date is approximate (month of creation per the report)."
+    }
+  ],
+  "analysis": {
+    "scope_and_addressees": "Law 73(I)/2016 binds contracting authorities generally. DMRID coordinates digital transformation of the public sector; the role of the Department of Information Technology Services (DITS) in approving or reviewing ICT projects was not verified.",
+    "core_obligation": "Not identified. No rule requiring a comparative assessment, reuse check, OSS priority or prior ICT approval for software was found in the sources available.",
+    "binding_force": "Unknown for any ICT-governance instrument. Law 73(I)/2016 is binding law; DMRID strategies are policy.",
+    "justification_and_exceptions": "Not identified; no exemption or comply-or-explain mechanism for software was found in the sources available.",
+    "oversight_and_enforcement": "DMRID as policy maker; procurement oversight bodies (e.g. the Authority for the Supervision and Review of Public Procurement, review mechanisms) were not researched.",
+    "interplay_with_procurement_law": "Directive 2014/24/EU transposition by Law 73(I)/2016 is assumed to cover market consultation and technical specifications, but article numbers were not read and are not asserted.",
+    "regional_and_local_level": "Not researched; no local or regional rule on software evaluation was identified.",
+    "practice_and_evidence": "The 2024 OSOR report finds modest maturation of OSS use since 2020, no explicit reference to OSS in the digital strategy, eGovernment strategy or Public Administration Reform, a 2022 National Policy for Open Science Practices (encouraging release of OSS by researchers), and an open data portal built on OSS. These are secondary, and not pre-procurement rules."
+  },
+  "open_questions": [
+    "Open Law 73(I)/2016 on CyLaw/Government Gazette (e.g. from a browser) and identify market consultation, technical specification and award provisions, plus Council of Ministers regulations (KDP 138/2016).",
+    "Identify DITS and DMRID instruments governing ICT project approval, interoperability framework and any government-wide IT standards or circulars.",
+    "Check Treasury (mof.gov.cy) circulars and Auditor General reports on ICT procurement.",
+    "Search for 2025-2026 digital strategy updates and any OSS/open-standards commitment."
+  ],
+  "confidence": "low",
+  "sources": [],
+  "new_sources": [
+    {
+      "id": "CY1",
+      "type": "Legislation",
+      "title": "Law 73(I)/2016 - Public Procurement Procedures Regulation Law (CyLaw)",
+      "url": "https://www.cylaw.org/nomoi/enop/non-ind/2016_1_73/full.html",
+      "consulted": "2026-12-05"
+    },
+    {
+      "id": "CY2",
+      "type": "Secondary",
+      "title": "EU OSOR - Open Source Software Country Intelligence Report: Cyprus 2024",
+      "url": "https://interoperable-europe.ec.europa.eu/sites/default/files/inline-files/OSS%20Country%20Intelligence%20Report%20Cyprus%202024.pdf",
+      "consulted": "2026-12-05"
+    }
+  ]
+}

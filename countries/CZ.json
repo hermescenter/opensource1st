@@ -1,0 +1,82 @@
+{
+  "code": "CZ",
+  "name": "Czechia",
+  "status": "agent-draft",
+  "last_verified": "2026-12-05",
+  "categories": [
+    "B",
+    "C"
+  ],
+  "summary": "Under Act 365/2000 Sb., public authorities must submit programmes, investment intents and projects for designated information systems (určené informační systémy) to the Digital and Information Agency (Digitální a informační agentura, DIA) and may carry them out only after its favourable statement or a favourable Government decision; breach counts as a breach of budgetary discipline. Before acquiring or changing any public-administration system they must also assess economic advantageousness of operation. No rule on software ownership, source code or open-source priority was found in the Act or in the procurement law read.",
+  "existing_entry_check": {
+    "verdict": "corrected",
+    "notes": "Confirmed in substance: the Agentura gives statements on programme documentation, investment intents and projects of určené informační systémy (§4, §5(2)). The current text of the Act (version 41, from 1 November 2026) names only the Agentura (DIA) and not the Chief Architect (OHA); OHA is a unit of DIA per DIA guidance seen in search results only. The entry omits §5c(3) (breach of budgetary discipline) and the Government's decision role (§3).",
+    "proposed_text": "Act 365/2000 §5(2): bodies must submit programmes, investment intents and projects for designated IT systems to the Digital and Information Agency (DIA, Chief Architect unit) and proceed only after a favourable statement or Government decision; breach is a breach of budgetary discipline."
+  },
+  "instruments": [
+    {
+      "id": "CZ-365-2000",
+      "title": "Zákon o informačních systémech veřejné správy, §§2, 3, 4, 5, 5a, 5c",
+      "citation": "Zákon č. 365/2000 Sb., current version 41 effective 1 November 2026 (read on zakonyprolidi.cz, not the official e-Sbírka)",
+      "type": "statute",
+      "binding": "binding",
+      "status": "in-force",
+      "in_force_from": "2000-10-23",
+      "url": "https://www.zakonyprolidi.cz/cs/2000-365",
+      "official_language": "cs",
+      "consulted": "2026-12-05",
+      "provision": "§2(v): určený informační systém = public-administration system that uses or provides reference-interface services, is linked to such a system, or is meant to serve natural or legal persons with at least 5,000 identified users a year. §3: the Government decides on programmes, investment intents and projects of designated systems where the Agentura gives an unfavourable statement (for projects, those run by state bodies or state legal persons). §4(1)(b), (2)(b), (2)(g): the Agentura gives statements on programme documentation, investment intents and projects, weighing the submitter's interests, architecture, technical, economic and project aspects, data handling, user experience and the needs of public administration; §4(2)(h) assesses compliance of systems with ICT law and the information concepts. §5(1): bodies choose technical and software means for their systems (except where Government resolutions bind them to a product with set properties). §5(2)(b), (f), (g): submission duties, and carrying out programmes, investment intents and projects only after a favourable statement or favourable Government decision. §5(2)(j)-(k): hodnocení ekonomické výhodnosti of operation of managed systems and before acquiring, changing architecture or developing a system. §5a: Information Concept of the Czech Republic and each body's own concept, with attestation of long-term management. §5c(3): realising such programmes, intents or projects without the required favourable statement or Government decision is a breach of budgetary discipline (porušení rozpočtové kázně)."
+    },
+    {
+      "id": "CZ-134-2016",
+      "title": "Zákon o zadávání veřejných zakázek, §§33, 36, 89-90",
+      "citation": "Zákon č. 134/2016 Sb., version 17 valid 3 April 2025 to 31 December 2026",
+      "type": "statute",
+      "binding": "binding",
+      "status": "in-force",
+      "in_force_from": "2016-10-01",
+      "url": "https://www.zakonyprolidi.cz/cs/2016-134",
+      "official_language": "cs",
+      "consulted": "2026-12-05",
+      "provision": "§33: the contracting authority may hold preliminary market consultations (předběžné tržní konzultace) to prepare the tender conditions, provided competition is not distorted. §36(1): tender conditions must not give unjustified advantage to particular suppliers. §89: technical conditions defined by performance/function, standards or labels; references to specific suppliers, products, patents or trademarks are barred unless justified, and where permitted require an 'or equivalent' option. §90: order of preference for standards, including ICT technical specifications under Regulation 1025/2012."
+    }
+  ],
+  "analysis": {
+    "scope_and_addressees": "Orgány veřejné správy (state bodies, regions, municipalities and other public authorities in §1) for public-administration information systems. The strongest gate applies to designated systems (§2(v)), meaning those tied to the reference interface or serving at least 5,000 authenticated users a year. Self-government-only systems of territorial units are submitted for information only (§5(2)(f)), and some duties apply only to state bodies or delegated competence.",
+    "core_obligation": "Before a programme, investment intent or project for a designated system is carried out, the body submits it to DIA for a statement (vyjádření) and proceeds only if the statement is favourable or the Government decides so. Separately, any acquisition or architectural change requires an economic-advantageousness assessment of operation (§5(2)(k)); bodies also keep an information concept and operating documentation, attested by an accredited centre (§5a).",
+    "binding_force": "Binding statute. Implementation without a required favourable statement or decision is a breach of budgetary discipline (§5c(3)); the Agentura can impose remedial measures with deadlines up to 6 months (§5c(1)-(2)) and fines for misdemeanours (§4(2)(e)).",
+    "justification_and_exceptions": "The Agentura's statement is not a comply-or-explain mechanism: an unfavourable statement sends the matter to the Government, and the Government Council for the Information Society brings a body's disagreement to it (§3a(2)(c)). Exemptions are in §1(4) (operating systems) and §5(2)(i) (self-government-only competence); their full scope was not examined.",
+    "oversight_and_enforcement": "DIA (Digitální a informační agentura) gives statements, inspects compliance (§4(2)(a)), publishes methodological guidance in its bulletin and manages accreditation and attestation. The Government decides where DIA disagrees. DIA guidance seen in search results (not opened) distinguishes when an architecture-change project needs the OHA statement.",
+    "interplay_with_procurement_law": "Act 134/2016 §33 allows preliminary market consultations, §36 prohibits unjustified competitive advantage, §89 limits brand references and requires equivalence, which transposes the Directive 2014/24/EU provisions on preliminary market consultation and technical specifications (Arts. 40-42). The Act 365/2000 gate and the procurement rules are separate; nothing read links a DIA statement to a comparative assessment of alternatives or to open source.",
+    "regional_and_local_level": "Regions and municipalities are public authorities under the Act; for systems serving only their own competence (výlučně samostatná působnost) projects are sent to DIA for information only, and some duties do not apply to municipalities exercising only basic delegated competence (§5a(4)).",
+    "practice_and_evidence": "DIA application forms and guidance exist on portal.gov.cz and dia.gov.cz (CZ1 and CZ2 not reopened in this run). Published DIA statements, NKÚ audit reports and the Digital Czechia programme documents were not reviewed. No Czech rule on software ownership or licence terms in public contracts was identified; this is a research gap."
+  },
+  "open_questions": [
+    "Open the official e-Sbírka text of Act 365/2000 and confirm §§3, 4, 5, 5c and the 1 November 2026 version.",
+    "Reopen existing sources CZ1 and CZ2 and read DIA guidance on when an OHA statement is required; check whether the planned 1 July 2025 amendment mentioned in DIA guidance was adopted.",
+    "Read Government Resolution 629/2018 (Digitální Česko), Information Concept of the Czech Republic, and Resolution 810/2025 on the concept Digitální ekonomika a společnost for rules on reuse, cloud and open source.",
+    "Search for Czech rules on source code and licence terms in public ICT contracts (e.g. DIA model contract terms, Act 134/2016 Arts. on intellectual property, NKÚ audits of ICT contracts, the 2025 ICT expense review resolution).",
+    "Read §§6k-6q of Act 365/2000 on cloud computing for any cloud-first or comparison duty."
+  ],
+  "confidence": "low",
+  "sources": [
+    "CZ1",
+    "CZ2"
+  ],
+  "new_sources": [
+    {
+      "id": "CZ3",
+      "type": "Legislation",
+      "title": "Zákon č. 365/2000 Sb. o informačních systémech veřejné správy (current text, zakonyprolidi.cz)",
+      "url": "https://www.zakonyprolidi.cz/cs/2000-365",
+      "consulted": "2026-12-05"
+    },
+    {
+      "id": "CZ4",
+      "type": "Legislation",
+      "title": "Zákon č. 134/2016 Sb. o zadávání veřejných zakázek (current text, zakonyprolidi.cz)",
+      "url": "https://www.zakonyprolidi.cz/cs/2016-134",
+      "consulted": "2026-12-05"
+    }
+  ]
+}

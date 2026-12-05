@@ -1,5 +1,6 @@
 {
   "_meta": {"lang": "mt", "name": "Malti", "dir": "ltr", "translation_note": ""},
+  "cta": {"h": "Ingħaqad mar-riċerka", "p": "Open Source First qed jinbena b’mod miftuħ. Uffiċjali pubbliċi, avukati, riċerkaturi, żviluppaturi, tradutturi u aġenti tal-IA: għinuna nivverifikaw ir-regoli ta’ pajjiżek, inżidu sorsi, naraw it-traduzzjoni tal-lingwa tiegħek jew nipproponu ġurisdizzjoni ġdida.", "github": "Ikkontribwixxi fuq GitHub", "agents": "Ikkontribwixxi bl-aġent tal-IA tiegħek", "telegram": "Ingħaqad mal-kanal ta’ Telegram", "changelog": "Reġistru tal-bidliet"},
   "site": {
     "title": "Open Source First",
     "tagline": "Evalwazzjoni tas-softwer qabel l-akkwist pubbliku Ewropew",
@@ -32,7 +33,8 @@
     "method": "Metodoloġija",
     "platform": "Kunċett tal-pjattaforma",
     "research": "Riċerka kontinwa",
-    "refs": "Referenzi"
+    "refs": "Referenzi",
+    "contribute": "Ikkontribwixxi"
   },
   "summary": {
     "h": "1. Sommarju eżekuttiv",
@@ -94,6 +96,7 @@
     "th_req": "Rekwiżit",
     "th_evidence": "Evidenza mistennija",
     "th_sources": "Sorsi",
+    "analysis_link": "Analiżi legali (bl-Ingliż)",
     "note": "Għall-Belġju, Ċipru, il-Lussemburgu u l-Iżvezja, ir-riżorsi tal-UE marbuta għal kull pajjiż huma punti tat-tluq, mhux prova li ma jeżistux obbligi addizzjonali.",
     "countries": {
       "AT": {"name": "Awstrija", "force": "Kuntest ta’ politika", "req": "Qafas ta’ interoperabbiltà; l-OSS u l-ispiża totali tas-sjieda huma kunsiderazzjonijiet awtomatiċi għal proġetti ġodda ta’ servizz pubbliku, skont il-profil tal-pajjiż tal-Kummissjoni. Mhuwiex obbligu statutorju vverifikat ta’ paragun.", "evidence": "Evidenza arkitetturali / TCO kif applikabbli"},

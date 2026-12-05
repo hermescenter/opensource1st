@@ -1,5 +1,6 @@
 {
   "_meta": {"lang": "et", "name": "Eesti", "dir": "ltr", "translation_note": ""},
+  "cta": {"h": "Liitu uuringuga", "p": "Open Source First luuakse avalikult. Avaliku sektori ametnikud, juristid, teadlased, arendajad, tõlkijad ja tehisintellekti agendid: aidake meil kontrollida oma riigi reegleid, lisada allikaid, üle vaadata oma keele tõlget või pakkuda uut jurisdiktsiooni.", "github": "Panusta GitHubis", "agents": "Panusta oma tehisintellekti agendiga", "telegram": "Liitu Telegrami kanaliga", "changelog": "Muudatuste logi"},
   "site": {
     "title": "Open Source First",
     "tagline": "Tarkvara eelhindamine Euroopa riigihangetes",
@@ -32,7 +33,8 @@
     "method": "Metoodika",
     "platform": "Platvormi kontseptsioon",
     "research": "Jätkuv uuring",
-    "refs": "Viited"
+    "refs": "Viited",
+    "contribute": "Panusta"
   },
   "summary": {
     "h": "1. Kokkuvõte",
@@ -94,6 +96,7 @@
     "th_req": "Nõue",
     "th_evidence": "Eeldatavad tõendid",
     "th_sources": "Allikad",
+    "analysis_link": "Õiguslik analüüs (inglise keeles)",
     "note": "Belgia, Küprose, Luksemburgi ja Rootsi puhul on lingitud ELi riigipõhised materjalid lähtepunktid, mitte tõend selle kohta, et täiendavaid kohustusi ei ole.",
     "countries": {
       "AT": {"name": "Austria", "force": "Poliitiline kontekst", "req": "Koostalitlusraamistik; komisjoni riigiprofiili kohaselt on avatud lähtekood ja omamise kogukulu uute avalike teenuste projektide puhul vaikimisi arvessevõetavad tegurid. Seadusest tulenevat võrdlemiskohustust ei ole kinnitatud.", "evidence": "Arhitektuuri / omamise kogukulu tõendid, kui see on asjakohane"},

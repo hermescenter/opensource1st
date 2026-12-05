@@ -1,0 +1,115 @@
+{
+  "code": "HU",
+  "name": "Hungary",
+  "status": "agent-draft",
+  "last_verified": "2026-12-05",
+  "categories": [
+    "C",
+    "A"
+  ],
+  "summary": "Hungary has the most developed central ICT approval regime in this batch. Government Decree 301/2018 (XII. 27.) makes 'kormányzati informatikai fejlesztés és beszerzés' by state bodies conditional on prior ministerial approval (5. § (6)); contracts concluded in breach are void (5. § (7)). Entities file annual IT procurement and development plans and individual procurement needs through the DKÜ application; DKÜ screens them, NHIT and DMÜ give opinions, and the minister approves. Separately, Government Decree 314/2018 requires the ordering body to check the Állami Alkalmazás-katalógus (state application catalogue) for an existing state-owned application, open or closed source, before an application development is supported. General procurement law (Kbt.) allows market consultation and Government Decree 63/2022 makes it mandatory in defined cases.",
+  "existing_entry_check": {
+    "verdict": "corrected",
+    "notes": "The matrix row is broadly correct but incomplete. The decree's full title covers the Nemzeti Hírközlési és Informatikai Tanács (NHIT), the Digitális Kormányzati Ügynökség Zrt. (DKÜ) and the centralised procurement system for government IT. DKÜ runs the procedure and acts as central purchasing body; the approval decision is the minister's (3.-4. §); NHIT and Digitális Magyarország Ügynökség Zrt. (DMÜ) give opinions on plans and needs. The decree is binding law and non-compliant contracts are void. The 314/2018 decree adds a software reuse check that the row does not mention. Open-source or open-standard priority: none found in 301/2018 (no occurrence of 'nyílt forráskód' or 'nyílt szabvány' in the text read).",
+    "proposed_text": "Government Decree 301/2018: state bodies' IT developments and procurements need prior ministerial approval; plans and needs are filed via the DKÜ application and reviewed by DKÜ, DMÜ and NHIT; contracts concluded in breach are void. Decree 314/2018 requires a state application catalogue check before app development."
+  },
+  "instruments": [
+    {
+      "id": "HU-301-2018",
+      "title": "301/2018. (XII. 27.) Korm. rendelet a Nemzeti Hírközlési és Informatikai Tanácsról, valamint a Digitális Kormányzati Ügynökség Zártkörűen Működő Részvénytársaság és a kormányzati informatikai beszerzések központosított közbeszerzési rendszeréről (DKÜ-rendelet), 1., 3.-5., 7.-11. §",
+      "citation": "Government Decree 301/2018 (XII. 27.), version in force from 31 October 2026 as shown on the portal",
+      "type": "decree",
+      "binding": "binding",
+      "status": "in-force",
+      "in_force_from": null,
+      "url": "https://njt.jog.gov.hu/jogszabaly/2018-301-20-22",
+      "official_language": "hu",
+      "consulted": "2026-12-05",
+      "provision": "1. § (2): bound are budgetary bodies under Government direction or supervision and their institutions, foundations established by the Government, state-majority companies (with exceptions such as the central bank), plus bodies joining voluntarily with DKÜ permission (1. § (2c)); asset-management foundations are excluded (1. § (2a)). 1. § (2b): the Government may grant individual exemption, in particular for defence and security IT procurement. 3. § (1): the minister controls and approves e-government, IT and infocommunication infrastructure developments and procurements. 4. § (1): the minister approves individual developments and procurement needs and checks compliance through DKÜ. 5. § (1): DKÜ is designated central purchasing body. 5. § (3): contact runs through the DKÜ application. 5. § (6): government IT development and procurement may be carried out only after the ministerial approval under this decree, subject to exceptions; 5. § (7): a contract concluded by circumventing or breaching the decree is void (semmis); 5. § (8): other approvals do not replace it. 7. § (1): entities submit annual IT procurement and development plans (by 31 October of the previous year) and each planned, extraordinary or plan-changing procurement need within 5 working days of arising. 8. §: DMÜ and DKÜ review annual plans within 15 working days; NHIT gives an opinion (recommended / partly recommended / not recommended for execution) within 15 working days. 9.-11. §: DKÜ examines individual procurement needs; needs with an estimated value of HUF 15 million to below HUF 250 million are examined within 12 working days (10. §); from HUF 250 million within 15 working days with NHIT opinion (11. §); a 'megfelelő' or 'nem megfelelő' qualification is given, with reasons for the latter, and the minister approves or rejects. 5. § (10): annual reporting on the IT environment by 30 January. The decree also covers software licence management (NITEK). The approval criteria applied by the minister and the treatment of needs below HUF 15 million were not traced in full. Original entry-into-force date not verified (left null)."
+    },
+    {
+      "id": "HU-314-2018",
+      "title": "314/2018. (XII. 27.) Korm. rendelet az egységes Állami Alkalmazás-fejlesztési Környezetről és az Állami Alkalmazás-katalógusról, 14. §, 16. §, 11. §",
+      "citation": "Government Decree 314/2018 (XII. 27.), version shown as 2025.12.01",
+      "type": "decree",
+      "binding": "binding",
+      "status": "in-force",
+      "in_force_from": null,
+      "url": "https://njt.jog.gov.hu/jogszabaly/2018-314-20-22",
+      "official_language": "hu",
+      "consulted": "2026-12-05",
+      "provision": "14. §: the ordering body must first check in the Állami Alkalmazás-katalógus (ÁAK) whether a state-interest application already exists that is directly suitable or can be made suitable using available state development capacity. 16. §: a request to start an application development must contain the ordering body's declaration and reasoned prior assessment that either no suitable state-owned application exists in the ÁAK that could be adapted economically (da), or a similar state-owned 'zárt vagy nyílt forráskódú' (closed- or open-source) product exists that it plans to extend or convert (db). The 'szolgáltatástervezési központ' issues an expert opinion on whether the checks were done, whether the functionality can be replaced by other state-owned applications and whether an existing application can be adapted; the Felügyelet then issues a supportive administrative decision (hatósági határozat) within 10 working days. 11. § (3): applications not in the ÁAK may not be installed in state infrastructure. 301/2018 5. § (12) links the two: the 314/2018 supportive decision is a precondition for the DKÜ submission of the corresponding need. The definition of 'alkalmazás' excludes off-the-shelf software (dobozos szoftver). Scope provision (which bodies) was not traced. Original entry-into-force date not verified (left null)."
+    },
+    {
+      "id": "HU-KBT",
+      "title": "2015. évi CXLIII. törvény a közbeszerzésekről (Kbt.), 3. § (22), 28. §",
+      "citation": "Act CXLIII of 2015 on public procurement, version shown as 2026.09.01",
+      "type": "statute",
+      "binding": "binding",
+      "status": "in-force",
+      "in_force_from": null,
+      "url": "https://njt.jog.gov.hu/jogszabaly/2015-143-00-00",
+      "official_language": "hu",
+      "consulted": "2026-12-05",
+      "provision": "28. § (1): the contracting authority must prepare the procedure with appropriate thoroughness. 28. § (2): it must carry out and document a separate investigation to determine the estimated value (methods: indicative offers, market research, expert, chamber tariffs, analysis of previous contracts). 28. § (4): before the procedure the authority may hold 'előzetes piaci konzultáció' with independent experts, authorities or market participants to prepare the procedure and inform economic operators, taking all measures to protect competition and equal treatment (information in the documents, adequate deadlines). 28. § (5): consultation may take the form of publishing the draft technical specification and draft contract in EKR for comments. 28. § (6): cases where consultation is mandatory are set by Government decree. 3. § (22) defines the preparation of procurement to include situation and market assessment and market consultation. The Kbt. text read has no mention of 'nyílt forráskódú'. Original entry-into-force date not verified (left null)."
+    },
+    {
+      "id": "HU-63-2022",
+      "title": "63/2022. (II. 28.) Korm. rendelet az egyajánlatos közbeszerzések számának csökkentését szolgáló intézkedésekről, 1. §",
+      "citation": "Government Decree 63/2022 (II. 28.), version shown as 2024.03.15",
+      "type": "decree",
+      "binding": "binding",
+      "status": "in-force",
+      "in_force_from": null,
+      "url": "https://njt.jog.gov.hu/jogszabaly/2022-63-20-22",
+      "official_language": "hu",
+      "consulted": "2026-12-05",
+      "provision": "1. § (1): before open, restricted and negotiated procedures, competitive dialogue and Kbt. 117. § procedures, the authority must hold the Kbt. 28. § (4) preliminary market consultation unless the notice provides the ineffectiveness ground under Kbt. 75. § (2) e). It must be announced via EKR; the announcement must be at least 14 days before sending the notice, with at least eight days for participation; draft specification, qualification requirements, evaluation criteria and draft contract must be published; a summary of comments and the authority's response (with reasons if a comment is disregarded) must be published in EKR. Whether the 2025-2026 amendments (e.g. 371/2025 (XI. 28.)) changed the decree was not checked: the portal page read shows the version from 15 March 2024. Original entry-into-force date not verified (left null)."
+    }
+  ],
+  "analysis": {
+    "scope_and_addressees": "301/2018 applies to budgetary bodies under Government direction or supervision, their institutions, Government-founded foundations and majority state-owned companies, with exclusions (asset-management foundations, certain companies, individually exempted security procurement). Voluntary joiners need DKÜ permission. Municipalities are not named in the scope paragraphs read. 314/2018 applies to application development ordered by state bodies for public-interest or citizen-facing applications; off-the-shelf software is excluded from the definition.",
+    "core_obligation": "Entities register in the DKÜ application, file annual IT procurement and development plans, and submit each procurement need before starting; DKÜ screens, DMÜ and NHIT give opinions, the minister approves (5. § (6)). Procedure only follows approval. For application development, the ordering body must first search the Állami Alkalmazás-katalógus and file a reasoned declaration that no suitable state application exists or that an existing open- or closed-source state product will be extended (314/2018 16. §). Then the Kbt. preparation duties apply, including the mandatory preliminary market consultation in the cases of 63/2022.",
+    "binding_force": "All instruments are binding government decrees or statute. Contracts concluded by circumventing or breaching 301/2018 are void (5. § (7)); other approvals do not substitute for the ministerial one (5. § (8)), but may be replaced by it by agreement (5. § (9)). The decree states that NHIT, DKÜ, DMÜ and minister decisions are not administrative authority decisions under the general administrative procedure act (2. § (4)); 314/2018 uses 'hatósági határozat' for the Felügyelet's supportive decision.",
+    "justification_and_exceptions": "Exceptions: individual Government exemption (1. § (2b)), especially defence, national security and classified data; classified parts of needs go directly to the minister (7/A., 9/A., 10/A. §); sub-threshold values (below HUF 15 million) are treated separately and were not traced; urgent operational needs ('üzemszerű működés biztosításához szükséges') follow a faster path with short DMÜ opinion deadlines. No requirement to justify choosing proprietary over open-source software was found.",
+    "oversight_and_enforcement": "The minister (defined in the decrees by function, as the minister responsible for public-administration informatics and e-government development) checks compliance through DKÜ (5. § (5)). NHIT is a strategic advisory body. Közbeszerzési Hatóság checks mandatory preliminary market consultations under 63/2022 according to a secondary source (search summary, not verified). No published audit or case law on 301/2018 was reviewed.",
+    "interplay_with_procurement_law": "301/2018 is partly issued under Kbt. 198. § (1) point 5 and creates a centralised procurement system with DKÜ as central purchasing body, deviating from Kbt. procedures where necessary (3. § (3) d). Kbt. 28. § (4)-(6) transposes Art. 40 of Directive 2014/24/EU on preliminary market consultations; 63/2022 makes it mandatory. Technical-specification rules (Arts. 42 and 67-68 of the Directive) were not read in the Kbt.",
+    "regional_and_local_level": "Local government (önkormányzat) coverage by 301/2018 was not established; the scope paragraphs cover 'helyi költségvetési szerv' under state-supervised bodies. Municipal IT procurement rules were not researched.",
+    "practice_and_evidence": "Not researched: published approval statistics, NHIT opinions, DKÜ annual reports, Állami Számvevőszék audits of government IT. The ÁAK is described in the decree as a closed register ('zárt'), which limits outside verification of reuse in practice."
+  },
+  "open_questions": [
+    "Trace 9. § (below HUF 15 million), the criteria for 'megfelelő' qualification and the minister's approval standard; check whether open-source or reuse criteria appear in the implementing ministerial decree under 28. § (2) or in the DKÜ application rules.",
+    "Identify the minister currently responsible (statute 'Statútum rendelet' 177/C. §) and the 2026 organisational status of DKÜ and DMÜ.",
+    "Read the scope of 314/2018 and the 1. melléklet requirements for open standards, source code ownership or openness.",
+    "Check the software licence management decree referenced in 301/2018 (3. § (1a)) and 341/2024 (XI. 14.) on centralised IT services.",
+    "Verify the current text of 63/2022 and the effect of 371/2025 (XI. 28.) and the 1285/2026 government resolution on procurement; Kbt. technical-specification provisions.",
+    "Government resolutions on IT procurement (the requested 'kormányhatározat' category) were not located; search the Magyar Közlöny."
+  ],
+  "confidence": "medium",
+  "sources": [
+    "HU1"
+  ],
+  "new_sources": [
+    {
+      "id": "HU2",
+      "type": "Legislation",
+      "title": "314/2018. (XII. 27.) Korm. rendelet az egységes Állami Alkalmazás-fejlesztési Környezetről és az Állami Alkalmazás-katalógusról",
+      "url": "https://njt.jog.gov.hu/jogszabaly/2018-314-20-22",
+      "consulted": "2026-12-05"
+    },
+    {
+      "id": "HU3",
+      "type": "Legislation",
+      "title": "2015. évi CXLIII. törvény a közbeszerzésekről (Kbt.), 28. §",
+      "url": "https://njt.jog.gov.hu/jogszabaly/2015-143-00-00",
+      "consulted": "2026-12-05"
+    },
+    {
+      "id": "HU4",
+      "type": "Legislation",
+      "title": "63/2022. (II. 28.) Korm. rendelet (mandatory preliminary market consultation)",
+      "url": "https://njt.jog.gov.hu/jogszabaly/2022-63-20-22",
+      "consulted": "2026-12-05"
+    }
+  ]
+}

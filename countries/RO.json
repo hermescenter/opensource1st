@@ -1,0 +1,80 @@
+{
+  "code": "RO",
+  "name": "Romania",
+  "status": "agent-draft",
+  "last_verified": "2026-12-05",
+  "categories": [
+    "C",
+    "D"
+  ],
+  "summary": "Romania has no general rule requiring a comparative assessment or open-source priority before buying software. Its main pre-procurement control is the mandatory opinion (aviz) of the Comitetul Tehnico-Economic pentru Societatea Informațională (CTE) at ADR for projects with an IT component above 5 million lei excl. VAT, plus interoperability duties under Law 242/2022. Only Law 242/2022 and the ADR CTE page were read directly; HG 941/2013, HG 824/2023, Law 98/2016 and any 2025 governance act were not opened.",
+  "existing_entry_check": {
+    "verdict": "uncertain",
+    "notes": "Law 242/2022 and the CTE role/5 million lei threshold are confirmed by primary (Law 242/2022) and official ADR text. The ADR page does not itself name HG 824/2023; the 2,000,000 to 5,000,000 lei change is attributed to HG 824/2023 only by press commentary. The current consolidated HG 941/2013 could not be opened, and the existing row's wording 'Law 242/2022: interoperability platform obligations' is accurate (Arts. 11, 17) but omits that Art. 5 sets a reuse principle. No open-source rule found.",
+    "proposed_text": null
+  },
+  "instruments": [
+    {
+      "id": "RO-L242-2022",
+      "title": "Law on data exchange between IT systems and the National Interoperability Platform (Legea 242/2022)",
+      "citation": "Legea nr. 242 din 20 iulie 2022, M.Of. nr. 752 of 27 July 2022",
+      "type": "statute",
+      "binding": "binding",
+      "status": "in-force",
+      "in_force_from": null,
+      "url": "https://legislatie.just.ro/Public/DetaliiDocumentAfis/257856",
+      "official_language": "ro",
+      "provision": "Art. 5(1)(a): reuse principle (cooperation on common IT solutions, sharing and reuse of solution components); Art. 5(1)(j): no imposition of a specific technology; Art. 5(1)(g): open data. Art. 11 and 17: institutions must use the platform and integrate base registers, and may not ask for data obtainable through it. Art. 17(1)(i): the CTE assists ADR and approves digitisation strategies/projects for interoperability; operating approvals only for systems fully aligned with national identification/authorisation infrastructures. Art. 22(14): CTE may not issue approvals to institutions that do not integrate their base registers; Art. 22(8)-(9): fines of 10,000-25,000 lei. Art. 15(3): the national interoperability framework binds central and local institutions. No explicit open-source rule.",
+      "consulted": "2026-12-05"
+    },
+    {
+      "id": "RO-HG941-2013",
+      "title": "Government Decision on organisation and functioning of the CTE, as amended (HG 941/2013, amended by HG 824/2023)",
+      "citation": "Hotărârea Guvernului nr. 941/2013; HG 824/2023 (amendment cited by press, not opened)",
+      "type": "decree",
+      "binding": "binding",
+      "status": "in-force",
+      "in_force_from": null,
+      "url": "https://www.adr.gov.ro/cte",
+      "official_language": "ro",
+      "provision": "Not read directly; as described on the ADR CTE page: projects with an IT component whose nominal or cumulative value exceeds 5,000,000 lei excl. VAT, funded nationally or from EU funds, must obtain a CTE opinion (aviz). Timing: before launching the procurement procedure (national funds); feasibility study/technical project before the funding application and tender specifications before procurement (EU funds). Technological, technical, functional or economic changes need a new opinion; implementation reports at least every 6 months. The ADR page does not state the article numbers.",
+      "consulted": "2026-12-05"
+    },
+    {
+      "id": "RO-ADR-CTE",
+      "title": "ADR page on the CTE: submission requirements and annexes",
+      "citation": "Autoritatea pentru Digitalizarea României, adr.gov.ro/cte",
+      "type": "guideline",
+      "binding": "soft-law",
+      "status": "in-force",
+      "in_force_from": null,
+      "url": "https://www.adr.gov.ro/cte",
+      "official_language": "ro",
+      "provision": "Applicants file by e-mail with a qualified electronic signature: cover letter (name, value, funding, new/extension, security and interoperability, justification), Annexes 3-6 (project sheet, security, interoperability, 'neutrality matrix') and the project documents. The 'neutrality matrix' suggests a technology-neutrality check, but its content was not read.",
+      "consulted": "2026-12-05"
+    }
+  ],
+  "analysis": {
+    "scope_and_addressees": "Public institutions (central and local) carrying out projects with an IT component above 5 million lei excl. VAT, national or EU funded (ADR page). Law 242/2022 binds institutions holding base registers or exchanging data and, via the national interoperability framework, central and local institutions (Art. 15(3)).",
+    "core_obligation": "Obtain the CTE opinion before the procurement procedure (or before the funding application for EU funds) on the project documentation, including interoperability and security descriptions. There is no step requiring a comparative assessment of existing or open-source solutions in the texts read; the reuse principle in Law 242/2022 Art. 5 is a principle rather than a procedure.",
+    "binding_force": "Law 242/2022 is a statute with fines (Art. 22). The CTE opinion is binding according to the older 2013 explanatory note (secondary, press-hosted) and ADR practice; the consequence of proceeding without it was not verified.",
+    "justification_and_exceptions": "Not identified in texts read. The ADR submission requires a justification of the project and security/interoperability descriptions; exemptions (e.g. classified systems) were not checked.",
+    "oversight_and_enforcement": "CTE, chaired by the ADR president with ministries and security bodies, reviews documents, checks duplicate funding and overlapping functions, and receives six-monthly implementation reports. Published opinions or audit reports were not identified.",
+    "interplay_with_procurement_law": "Legea 98/2016 (transposing Directive 2014/24/EU) was not opened in this pass, so its treatment of preliminary market consultation and technical specifications is unverified. The CTE gate is placed before launching procurement. OUG 89/2025: not verified; no 2025-2026 governance act was confirmed.",
+    "regional_and_local_level": "Local authorities are within the interoperability framework (Law 242/2022 Art. 15(3)) and the CTE threshold applies by value, not by level. No separate local rules identified.",
+    "practice_and_evidence": "ADR publishes CTE documents (opinions and files); content not reviewed. No evidence on how often alternatives or open-source options are considered. Absence of evidence is a research gap."
+  },
+  "open_questions": [
+    "Read the consolidated HG 941/2013 and HG 824/2023 on legislatie.just.ro (articles, threshold, effect of a negative opinion).",
+    "Read Legea 98/2016 on preliminary market consultation and technical specifications, and check for Romanian rules on open-source or reuse.",
+    "Verify whether OUG 89/2025 or another 2025-2026 act changed the ADR/CTE framework (ADR reorganisation, thresholds).",
+    "Examine the 'neutrality matrix' annex and published CTE opinions for any comparison or reuse check.",
+    "Confirm the effect of the RO2 ADR press page (not opened)."
+  ],
+  "confidence": "low",
+  "sources": [
+    "RO1",
+    "RO3"
+  ],
+  "new_sources": []
+}

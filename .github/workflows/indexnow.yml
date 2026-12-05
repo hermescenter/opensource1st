@@ -1,0 +1,13 @@
+name: Notify search engines (IndexNow)
+on:
+  workflow_run: { workflows: ["Build and deploy GitHub Pages"], types: [completed], branches: [main] }
+  workflow_dispatch:
+permissions: { contents: read }
+jobs:
+  ping:
+    if: ${{ github.event_name == 'workflow_dispatch' || github.event.workflow_run.conclusion == 'success' }}
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: sleep 45   # let Pages propagate
+      - run: python3 scripts/indexnow.py

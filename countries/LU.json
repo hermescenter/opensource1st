@@ -1,0 +1,99 @@
+{
+  "code": "LU",
+  "name": "Luxembourg",
+  "status": "agent-draft",
+  "last_verified": "2026-12-05",
+  "categories": [
+    "B",
+    "E"
+  ],
+  "summary": "No Luxembourg rule requiring a software comparison, reuse check or open-source priority before procurement was identified; this is a research gap, not a negative finding. The public procurement law of 8 April 2018 transposes the general rules (optional prior market consultation, Art. 26; technical specifications by regulation, Art. 36). Open source appears in policy: the 2019 interoperability framework and, per the 2026-2030 digital government strategy, the state GovCloud relies largely on open-source components.",
+  "existing_entry_check": {
+    "verdict": "confirmed",
+    "notes": "The existing row (general procurement and CTIE central IT governance; no nationwide software comparison verified) is consistent with findings. Nothing contradicting it was found, but coverage is thin: the procurement regulation (règlement grand-ducal) and any CTIE approval rules were not read.",
+    "proposed_text": null
+  },
+  "instruments": [
+    {
+      "id": "LU-LOI-2018-MP",
+      "title": "Loi du 8 avril 2018 sur les marchés publics, Arts. 26 and 36",
+      "citation": "Mémorial A - N° 243 du 8 avril 2018 (text read in a university-hosted copy of the official PDF; legilux page itself did not render for retrieval)",
+      "type": "statute",
+      "binding": "binding",
+      "status": "in-force",
+      "in_force_from": null,
+      "url": "https://legilux.public.lu/eli/etat/leg/loi/2018/04/08/a243/jo",
+      "official_language": "fr",
+      "consulted": "2026-12-05",
+      "provision": "Art. 26: before starting a procedure, contracting authorities may carry out market consultations to prepare the award and inform economic operators; they may ask for or accept advice from independent experts or market actors provided competition is not distorted and non-discrimination and transparency are respected. Art. 27: measures against distortion when a candidate took part in preparation. Art. 36 para. 1: rules on determining and formulating technical specifications are set by règlement grand-ducal; where reference is made to standards, offers proving equivalent solutions may not be rejected; performance or functional requirements are possible by regulation. Art. 135 repeats market consultation for Book II (sectoral). The text of the implementing règlement grand-ducal (including any brand-neutrality rule) was not read."
+    },
+    {
+      "id": "LU-STRAT-2026",
+      "title": "Stratégie Gouvernement numérique 2026-2030",
+      "citation": "Ministère de la Digitalisation / CTIE (document of the Conseil de gouvernement; adoption date not verified from the document)",
+      "type": "policy",
+      "binding": "policy",
+      "status": "in-force",
+      "in_force_from": null,
+      "url": "https://mindigital.gouvernement.lu/dam-assets/publications/document-de-reference/strategie-gouvernement-numerique-2026-2030/strategie-gouvernement-numrique-2026-2030-.pdf",
+      "official_language": "fr",
+      "consulted": "2026-12-05",
+      "provision": "Section 4.3 (souveraineté numérique et sécurité numérique): the CTIE-run on-premises infrastructure forms the sovereign state cloud 'GovCloud', which 'repose en grande partie sur des composants open source', cited as giving transparency, technological independence and reduced exposure to extraterritorial laws; the strategy also accepts a hybrid 'cloud mix' with external providers under conditions. Strategy for the period 2026-2030, succeeding 'Gouvernance électronique 2021-2025'. Searches of the text for an OSS-first or software comparison rule found none beyond this (text search of key terms, not a full read)."
+    },
+    {
+      "id": "LU-OSOR-2025",
+      "title": "OSOR factsheet Luxembourg 2025",
+      "citation": "European Commission, Open Source Observatory, 2025",
+      "type": "other",
+      "binding": "soft-law",
+      "status": "in-force",
+      "in_force_from": null,
+      "url": "https://interoperable-europe.ec.europa.eu/sites/default/files/inline-files/osor-factsheet-lu-2025_0.pdf",
+      "official_language": "en",
+      "consulted": "2026-12-05",
+      "provision": "Secondary source. States that the 2019 National Interoperability Framework's Openness principle promotes the use of open-source solutions; mentions the Law of 6 June 2025 raising R&D&I aid intensity for results shared as open source; a planned national Open Source Promotion Office (OSPO) within the CLAUSEN project, without date; LUXCHAT (Matrix-based, announced Nov 2022). It does not cover procurement rules."
+    }
+  ],
+  "analysis": {
+    "scope_and_addressees": "The 2018 law applies to 'pouvoirs adjudicateurs' (State, communes, public bodies) as defined in the law; scope and thresholds were not analysed. The digital strategy concerns the State administration and the CTIE as central IT provider.",
+    "core_obligation": "No software-specific pre-procurement duty (comparative assessment, reuse-first, OSS priority, prior ICT approval) was identified. General rules apply: optional prior market consultation (Art. 26) and technical specifications as set by règlement grand-ducal (Art. 36). Whether CTIE has to be consulted or approve State IT purchases was not established.",
+    "binding_force": "Law of 8 April 2018: binding. Digital government strategy, interoperability framework: policy; the OSOR factsheet describes the 2019 interoperability framework as promoting OSS, which suggests soft law (not verified in the primary text).",
+    "justification_and_exceptions": "Not identified for software. Under Art. 26, market consultation must not distort competition or breach non-discrimination and transparency; Art. 27 requires measures to neutralise advantages of participating candidates.",
+    "oversight_and_enforcement": "Not researched: procurement review bodies, the Commission des soumissions and the Cour des comptes were not checked. The role of CTIE as central IT service provider is stated in the strategy; formal approval powers were not identified.",
+    "interplay_with_procurement_law": "Art. 26 reflects Directive 2014/24/EU Art. 40; Art. 36 refers to the regulation for technical specifications (Directive Art. 42). Without the implementing règlement grand-ducal the interaction with brand-neutral specification and any OSS criterion cannot be assessed.",
+    "regional_and_local_level": "Not researched. Luxembourg's communes are contracting authorities under the same law; no commune-level OSS rule was identified.",
+    "practice_and_evidence": "The strategy describes GovCloud as largely open-source based, and OSOR lists open-source projects (LUXCHAT, MISP, CIRCL tools). No published software comparisons or audit findings on pre-procurement assessments were identified."
+  },
+  "open_questions": [
+    "Read the current consolidated Loi du 8 avril 2018 and the implementing règlement grand-ducal on technical specifications (legilux.public.lu) including any neutrality/'ou équivalent' rule and the rules on consultation.",
+    "Check the 2019 Cadre national d'interopérabilité and 'Gouvernance électronique 2021-2025' for binding OSS or reuse principles, and the coalition agreement 2023-2028.",
+    "Establish CTIE's legal role (loi of 20 April 2009 and later) and any mandatory consultation or approval on State IT projects, and the Cour des comptes or Médiateur reports.",
+    "Verify the adoption date of the 2026-2030 strategy and read its sections on procurement and open source in full.",
+    "Follow the planned national OSPO and any 2025-2026 legislative proposals (e.g. bill 7394 amending the procurement law)."
+  ],
+  "confidence": "low",
+  "sources": [],
+  "new_sources": [
+    {
+      "id": "LU1",
+      "type": "Legislation",
+      "title": "Loi du 8 avril 2018 sur les marchés publics (Legilux, Mémorial A 243)",
+      "url": "https://legilux.public.lu/eli/etat/leg/loi/2018/04/08/a243/jo",
+      "consulted": "2026-12-05"
+    },
+    {
+      "id": "LU2",
+      "type": "Policy",
+      "title": "Stratégie Gouvernement numérique 2026-2030 (Ministère de la Digitalisation)",
+      "url": "https://mindigital.gouvernement.lu/dam-assets/publications/document-de-reference/strategie-gouvernement-numerique-2026-2030/strategie-gouvernement-numrique-2026-2030-.pdf",
+      "consulted": "2026-12-05"
+    },
+    {
+      "id": "LU3",
+      "type": "Secondary",
+      "title": "OSOR factsheet Luxembourg 2025",
+      "url": "https://interoperable-europe.ec.europa.eu/sites/default/files/inline-files/osor-factsheet-lu-2025_0.pdf",
+      "consulted": "2026-12-05"
+    }
+  ]
+}

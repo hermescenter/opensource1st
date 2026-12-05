@@ -1,0 +1,114 @@
+{
+  "code": "PL",
+  "name": "Poland",
+  "status": "agent-draft",
+  "last_verified": "2026-12-05",
+  "categories": [
+    "B",
+    "C"
+  ],
+  "summary": "Poland has two separate gates. For classical above-EU-threshold procurement, Pzp Art. 83 obliges the contracting authority to carry out an analiza potrzeb i wymagań before starting the procedure, covering own resources, alternative means and variants, cost, lots, risks and (since the 2026 text) ways to raise competition. Separately, the informatyzacja act makes a positive opinion of the Komitet do spraw Cyfryzacji on the założenia of larger IT undertakings (over PLN 5m, or any value if EU-funded; PLN 15m for infrastructure) a necessary condition for carrying them out and for public financing. Neither provision contains a software-specific reuse or open-source priority rule; KRI imposes technological neutrality and interoperability.",
+  "existing_entry_check": {
+    "verdict": "corrected",
+    "notes": "Art. 83 content is confirmed against the consolidated text Dz.U. 2026 poz. 793 (the repository cites the superseded 2023 text, Dz.U. 2023 poz. 1605): the analysis covers own resources, alternative means, variants and market, with a derogation for negotiated/single-source procedures (Art. 83(4)). It applies only to the EU-threshold classical regime (Dział II), not to below-threshold contracts. The entry omits the ICT-specific gate: the prior positive opinion of the Komitet do spraw Cyfryzacji (informatyzacja act, Arts. 17a-17c). Art. 83 is general, not software-specific.",
+    "proposed_text": "Pzp Art. 83: analysis of needs and requirements (own resources, alternative means, variants, market, costs, risks) before EU-threshold classical procurement. IT undertakings above PLN 5m (any value if EU-funded) also need a positive opinion of the Digital Affairs Committee (Komitet do spraw Cyfryzacji) before launch and public financing."
+  },
+  "instruments": [
+    {
+      "id": "PL-PZP-83",
+      "title": "Prawo zamówień publicznych, Art. 83 (analysis of needs and requirements), Art. 84 (preliminary market consultation), Arts. 99-101 (description of the subject matter)",
+      "citation": "Ustawa z dnia 11 września 2019 r.; consolidated text Dz.U. 2026 poz. 793 (Obwieszczenie Marszałka Sejmu of 27 May 2026)",
+      "type": "statute",
+      "binding": "binding",
+      "status": "in-force",
+      "in_force_from": null,
+      "url": "https://eli.gov.pl/api/acts/DU/2026/793/text/T/D20260793L.pdf",
+      "official_language": "pl",
+      "consulted": "2026-12-05",
+      "provision": "Art. 83(1): in Dział II (classical procurement at or above EU thresholds) the zamawiający publiczny carries out an analiza potrzeb i wymagań before starting the procedure, taking account of type and value. Art. 83(2): it covers in particular (1) the possibility of meeting needs with own resources and (2) market reconnaissance (rozeznanie rynku) as to alternative means of meeting the needs, possible variants of performance (or a statement that only one exists) and, in the 2026 text, raising competitiveness. Art. 83(3): it states estimated value per variant, division into lots, the planned procedure, (2026 text) competition-enhancing conditions where certain procedures are used, social/environmental/innovation aspects and risks. Art. 83(4): may be skipped where negotiation without publication (Art. 209(1)(4)) or single-source award (Art. 214(1)(5)) is justified. Art. 84: wstępne konsultacje rynkowe are optional (may), published on the buyer's website and in the notice. Art. 99(4): the description must not be worded so as to hinder fair competition, in particular by naming trademarks, patents or origin if that could favour or eliminate contractors; Art. 99(5) allows such references only where a precise description is impossible (text read in the 2026 consolidation was cut mid-sentence). Art. 101(1): the subject matter is described by performance or functionality requirements or by reference to standards."
+    },
+    {
+      "id": "PL-PZP-2023",
+      "title": "Prawo zamówień publicznych, consolidated text 2023 (source PL1)",
+      "citation": "Dz.U. 2023 poz. 1605",
+      "type": "statute",
+      "binding": "binding",
+      "status": "repealed",
+      "in_force_from": null,
+      "url": "https://eli.gov.pl/api/acts/DU/2023/1605/text.html",
+      "official_language": "pl",
+      "consulted": "2026-12-05",
+      "provision": "Same Arts. 83-84 and 99 in the earlier consolidated version; Art. 83(2)(2) was then phrased as rozeznanie rynku in the aspect of alternative means and of possible variants, without the competitiveness limb added by Dz.U. 2025 poz. 1173 (the consolidated 2026 text records the amendment). Superseded by Dz.U. 2026 poz. 793."
+    },
+    {
+      "id": "PL-INF-17A",
+      "title": "Ustawa o informatyzacji działalności podmiotów realizujących zadania publiczne, Arts. 3(6), 13, 17a-17c",
+      "citation": "Ustawa z dnia 17 lutego 2005 r.; consolidated text Dz.U. 2026 poz. 1241 (Obwieszczenie Marszałka Sejmu of 1 September 2026)",
+      "type": "statute",
+      "binding": "binding",
+      "status": "in-force",
+      "in_force_from": null,
+      "url": "https://api.sejm.gov.pl/eli/acts/DU/2026/1241/text/T/D20261241L.pdf",
+      "official_language": "pl",
+      "consulted": "2026-12-05",
+      "provision": "Art. 3(6): przedsięwzięcie informatyczne o publicznym zastosowaniu = set of actions to deliver public tasks electronically (building an IT system, registry, e-service, infrastructure, extending or changing them, maintenance). Art. 17a(1)(3): the Komitet do spraw Cyfryzacji monitors or opines (monitorowanie lub opiniowanie) on such undertakings of public bodies: regardless of value where EU or other foreign funds are planned (system, registry, service actions), above PLN 5m where other funds are used, above PLN 15m for infrastructure (excluding local self-government entities). Art. 17a(2)-(6): the Committee chair may exempt an undertaking for special public interest within 14 days of request. Art. 17b(1): a positive opinion on the założenia (Art. 3(6a): scope, schedule, costs and funding, environment, risks, maintenance) is a necessary condition for carrying out the undertaking and financing it from public funds; excluded bodies include the Supreme Court, NSA, Constitutional Tribunal, NIK, RPO, KRRiT and PKW office; Art. 17b(2): no new opinion if scope, functionality, technology unchanged and costs differ by no more than 15%. Art. 17c: criteria are conformity with the digitalisation strategy, cybersecurity strategy, Architektura Informacyjna Państwa, KRI, minimum requirements, delivery rules and open data rules. Art. 13(1): public bodies use systems meeting minimum requirements and ensuring interoperability under KRI. Art. 12n (added by Dz.U. 2025 poz. 1158, noted as entering into force 23 February 2027): national interoperability assessment before changes to systems or registries."
+    },
+    {
+      "id": "PL-KRI-2024",
+      "title": "Rozporządzenie Rady Ministrów w sprawie Krajowych Ram Interoperacyjności, minimalnych wymagań dla rejestrów publicznych i wymiany informacji w postaci elektronicznej oraz minimalnych wymagań dla systemów teleinformatycznych",
+      "citation": "Dz.U. 2024 poz. 773 (of 21 May 2024)",
+      "type": "regulation",
+      "binding": "binding",
+      "status": "in-force",
+      "in_force_from": null,
+      "url": "https://eli.gov.pl/api/acts/DU/2024/773/text.html",
+      "official_language": "pl",
+      "consulted": "2026-12-05",
+      "provision": "§ 3: KRI set out how public-task entities choose standards and methods transparently, ensuring technological neutrality (neutralność technologiczna). § 4: interoperability is achieved through unification, interchangeability or compatibility, depending on risk, characteristics of the planned system and available market solutions; the chosen method must not violate technological neutrality. § 9: the minister keeps public consultation on interoperability recommendations. Annexes list data formats. No source-code release, reuse or open-source preference was found in the text read."
+    }
+  ],
+  "analysis": {
+    "scope_and_addressees": "Art. 83 Pzp binds the zamawiający publiczny in procedures under Dział II (classical contracts at or above EU thresholds); below-threshold and sectoral procedures are outside this provision. The informatyzacja act binds podmioty publiczne (public-finance units, public-law bodies and others in Art. 2), with Art. 2(1a) extending several provisions, including Art. 13, to private entities performing public tasks. The Committee gate in Art. 17a-17b covers undertakings above the value thresholds, or any value if EU-funded.",
+    "core_obligation": "Sequence for a covered IT purchase: (1) define the undertaking and its założenia; (2) obtain the Committee's positive opinion where Art. 17a thresholds are met; (3) perform the Art. 83 analysis (own resources, alternatives, variants, costs, lots, risks) before starting a covered procedure; (4) optionally hold wstępne konsultacje rynkowe (Art. 84); (5) describe the subject matter functionally and without brands (Arts. 99-101); (6) comply with KRI and the minimum requirements. The order of (2) and (3) is not fixed by the texts read.",
+    "binding_force": "All of the above are binding statute or regulation. Lack of a positive Committee opinion bars carrying out the undertaking and financing it from public funds (Art. 17b(1)). Sanctions for skipping the Art. 83 analysis were not identified in the texts read; the analysis is a duty of the buyer but its absence is not stated as a ground for annulment in the provisions read.",
+    "justification_and_exceptions": "Art. 83(4) allows the analysis to be skipped for negotiated procedure without publication or single-source awards. Art. 17a(2)-(6) lets the Committee chair exempt an undertaking for special public interest. Art. 17b(2) exempts changes that keep scope, functionality and technology and move costs by at most 15%. Art. 83(2)(2)(b) allows a statement that only one way of performing the contract exists.",
+    "oversight_and_enforcement": "Komitet do spraw Cyfryzacji (a Council of Ministers committee, Art. 17a) issues the opinions and may adopt resolutions with recommendations and guidelines (Art. 17d). Compliance with Pzp is checked ex post by the Prezes UZP and challenged before the Krajowa Izba Odwoławcza; no decision on Art. 83 was reviewed. Published Committee opinions were not located.",
+    "interplay_with_procurement_law": "Art. 83 and Art. 84 are the national counterpart of Directive 2014/24/EU Art. 40 (preliminary market consultation; here optional) and the preparatory analysis. Arts. 99-101 correspond to the Directive's technical-specification and brand rules (Art. 42); Art. 17c of the informatyzacja act feeds interoperability and neutrality into the substance of the specification. Arts. 67-68 (award criteria, life-cycle cost) were not examined.",
+    "regional_and_local_level": "The Committee thresholds apply to local self-government at the PLN 5m / EU-funded levels; the PLN 15m infrastructure threshold excludes local entities (Art. 17a(1)(3)(c)). No separate regional rule was identified.",
+    "practice_and_evidence": "No published Art. 83 analyses, Committee opinions, NIK audit reports or KIO case law were reviewed. Absence of evidence here is a research gap."
+  },
+  "open_questions": [
+    "Check Pzp Art. 99(5) and Art. 101 in the 2026 text in full (the Art. 99(5) quotation read was cut mid-sentence) and Arts. 100-103 on equivalence and standards.",
+    "Locate Committee (Komitet do spraw Cyfryzacji) rules of procedure, published opinions, and the date Art. 17a-17b entered into force.",
+    "Confirm in force dates for Pzp 2025 amendment (Dz.U. 2025 poz. 1173) affecting Art. 83, and whether Art. 12n informatyzacja (national interoperability assessment) enters into force on 23 February 2027.",
+    "Search for NIK audit reports on IT projects, KIO case law on Art. 83, and any Polish guidance on open source or reuse (e.g. Ministry of Digital Affairs guidelines, Polish Open Source rules, the Architektura Informacyjna Państwa repository).",
+    "Check Pzp Arts. 67-68 and any below-threshold rule (Art. 44 and following) not covered."
+  ],
+  "confidence": "medium",
+  "sources": [
+    "PL1"
+  ],
+  "new_sources": [
+    {
+      "id": "PL2",
+      "type": "Legislation",
+      "title": "Prawo zamówień publicznych, consolidated text Dz.U. 2026 poz. 793",
+      "url": "https://eli.gov.pl/api/acts/DU/2026/793/text/T/D20260793L.pdf",
+      "consulted": "2026-12-05"
+    },
+    {
+      "id": "PL3",
+      "type": "Legislation",
+      "title": "Ustawa o informatyzacji działalności podmiotów realizujących zadania publiczne, consolidated text Dz.U. 2026 poz. 1241",
+      "url": "https://api.sejm.gov.pl/eli/acts/DU/2026/1241/text/T/D20261241L.pdf",
+      "consulted": "2026-12-05"
+    },
+    {
+      "id": "PL4",
+      "type": "Legislation",
+      "title": "Rozporządzenie Rady Ministrów w sprawie Krajowych Ram Interoperacyjności (Dz.U. 2024 poz. 773)",
+      "url": "https://eli.gov.pl/api/acts/DU/2024/773/text.html",
+      "consulted": "2026-12-05"
+    }
+  ]
+}

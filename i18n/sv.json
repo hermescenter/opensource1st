@@ -1,5 +1,6 @@
 {
   "_meta": {"lang": "sv", "name": "Svenska", "dir": "ltr", "translation_note": ""},
+  "cta": {"h": "Delta i forskningen", "p": "Open Source First byggs öppet. Offentliga tjänstepersoner, jurister, forskare, utvecklare, översättare och AI-agenter: hjälp oss att verifiera reglerna i ditt land, lägga till källor, granska ditt språk eller föreslå en ny jurisdiktion.", "github": "Bidra på GitHub", "agents": "Bidra med din AI-agent", "telegram": "Gå med i Telegram-kanalen", "changelog": "Ändringslogg"},
   "site": {
     "title": "Open Source First",
     "tagline": "Förhandsutvärdering av programvara i europeisk offentlig upphandling",
@@ -32,7 +33,8 @@
     "method": "Metod",
     "platform": "Plattformskoncept",
     "research": "Pågående forskning",
-    "refs": "Källor"
+    "refs": "Källor",
+    "contribute": "Bidra"
   },
   "summary": {
     "h": "1. Sammanfattning",
@@ -94,6 +96,7 @@
     "th_req": "Krav",
     "th_evidence": "Förväntat underlag",
     "th_sources": "Källor",
+    "analysis_link": "Juridisk analys (på engelska)",
     "note": "För Belgien, Cypern, Luxemburg och Sverige är de länkade EU-landresurserna utgångspunkter, inte bevis för att inga ytterligare skyldigheter finns.",
     "countries": {
       "AT": {"name": "Österrike", "force": "Policybakgrund", "req": "Interoperabilitetsram; enligt kommissionens landprofil är öppen källkod och total ägandekostnad standardhänsyn i nya projekt för offentliga tjänster. Ingen lagstadgad jämförelseskyldighet har verifierats.", "evidence": "Underlag om arkitektur / total ägandekostnad i förekommande fall"},
