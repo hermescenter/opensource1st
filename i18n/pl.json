@@ -1,6 +1,6 @@
 {
   "_meta": {"lang": "pl", "name": "Polski", "dir": "ltr", "translation_note": ""},
-  "cta": {"h": "Dołącz do badania", "p": "Open Source First powstaje otwarcie. Urzędnicy, prawnicy, badacze, programiści, tłumacze i agenci AI: pomóż nam zweryfikować przepisy w Twoim kraju, dodać źródła, sprawdzić wersję w Twoim języku lub zaproponować nową jurysdykcję.", "github": "Współtwórz na GitHubie", "agents": "Współtwórz ze swoim agentem AI", "telegram": "Dołącz do kanału na Telegramie", "changelog": "Dziennik zmian"},
+  "cta": {"h": "Dołącz do badania", "p": "Open Source First powstaje otwarcie. Urzędnicy, prawnicy, badacze, programiści, tłumacze i agenci AI: pomóż nam zweryfikować przepisy w Twoim kraju, dodać źródła, sprawdzić wersję w Twoim języku lub zaproponować nową jurysdykcję. Proponuj zmiany przez pull requesty lub issues na GitHubie.", "github": "Współtwórz na GitHubie", "agents": "Współtwórz ze swoim agentem AI", "telegram": "Dołącz do kanału na Telegramie", "changelog": "Dziennik zmian"},
   "site": {
     "title": "Open Source First",
     "tagline": "Ocena oprogramowania przed zamówieniem w europejskich zamówieniach publicznych",

@@ -1,6 +1,6 @@
 {
   "_meta": {"lang": "nl", "name": "Nederlands", "dir": "ltr", "translation_note": ""},
-  "cta": {"h": "Doe mee aan het onderzoek", "p": "Open Source First wordt openlijk gebouwd. Ambtenaren, juristen, onderzoekers, ontwikkelaars, vertalers en AI-agenten: help ons de regels van uw land te controleren, bronnen toe te voegen, uw taalversie na te lezen of een nieuwe jurisdictie voor te stellen.", "github": "Draag bij op GitHub", "agents": "Draag bij met uw AI-agent", "telegram": "Word lid van het Telegram-kanaal", "changelog": "Wijzigingslogboek"},
+  "cta": {"h": "Doe mee aan het onderzoek", "p": "Open Source First wordt openlijk gebouwd. Ambtenaren, juristen, onderzoekers, ontwikkelaars, vertalers en AI-agenten: help ons de regels van uw land te controleren, bronnen toe te voegen, uw taalversie na te lezen of een nieuwe jurisdictie voor te stellen. Stel wijzigingen voor via pull requests of issues op GitHub.", "github": "Draag bij op GitHub", "agents": "Draag bij met uw AI-agent", "telegram": "Word lid van het Telegram-kanaal", "changelog": "Wijzigingslogboek"},
   "site": {
     "title": "Open Source First",
     "tagline": "Voorafgaande beoordeling van software bij Europese overheidsopdrachten",

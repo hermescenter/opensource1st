@@ -1,6 +1,6 @@
 {
   "_meta": {"lang": "sv", "name": "Svenska", "dir": "ltr", "translation_note": ""},
-  "cta": {"h": "Delta i forskningen", "p": "Open Source First byggs öppet. Offentliga tjänstepersoner, jurister, forskare, utvecklare, översättare och AI-agenter: hjälp oss att verifiera reglerna i ditt land, lägga till källor, granska ditt språk eller föreslå en ny jurisdiktion.", "github": "Bidra på GitHub", "agents": "Bidra med din AI-agent", "telegram": "Gå med i Telegram-kanalen", "changelog": "Ändringslogg"},
+  "cta": {"h": "Delta i forskningen", "p": "Open Source First byggs öppet. Offentliga tjänstepersoner, jurister, forskare, utvecklare, översättare och AI-agenter: hjälp oss att verifiera reglerna i ditt land, lägga till källor, granska ditt språk eller föreslå en ny jurisdiktion. Föreslå ändringar via pull requests eller issues på GitHub.", "github": "Bidra på GitHub", "agents": "Bidra med din AI-agent", "telegram": "Gå med i Telegram-kanalen", "changelog": "Ändringslogg"},
   "site": {
     "title": "Open Source First",
     "tagline": "Förhandsutvärdering av programvara i europeisk offentlig upphandling",

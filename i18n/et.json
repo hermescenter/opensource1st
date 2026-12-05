@@ -1,6 +1,6 @@
 {
   "_meta": {"lang": "et", "name": "Eesti", "dir": "ltr", "translation_note": ""},
-  "cta": {"h": "Liitu uuringuga", "p": "Open Source First luuakse avalikult. Avaliku sektori ametnikud, juristid, teadlased, arendajad, tõlkijad ja tehisintellekti agendid: aidake meil kontrollida oma riigi reegleid, lisada allikaid, üle vaadata oma keele tõlget või pakkuda uut jurisdiktsiooni.", "github": "Panusta GitHubis", "agents": "Panusta oma tehisintellekti agendiga", "telegram": "Liitu Telegrami kanaliga", "changelog": "Muudatuste logi"},
+  "cta": {"h": "Liitu uuringuga", "p": "Open Source First luuakse avalikult. Avaliku sektori ametnikud, juristid, teadlased, arendajad, tõlkijad ja tehisintellekti agendid: aidake meil kontrollida oma riigi reegleid, lisada allikaid, üle vaadata oma keele tõlget või pakkuda uut jurisdiktsiooni. Paku muudatusi GitHubis pull requestide või issue’de kaudu.", "github": "Panusta GitHubis", "agents": "Panusta oma tehisintellekti agendiga", "telegram": "Liitu Telegrami kanaliga", "changelog": "Muudatuste logi"},
   "site": {
     "title": "Open Source First",
     "tagline": "Tarkvara eelhindamine Euroopa riigihangetes",

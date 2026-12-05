@@ -1,6 +1,6 @@
 {
   "_meta": {"lang": "es", "name": "Español", "dir": "ltr", "translation_note": ""},
-  "cta": {"h": "Únete a la investigación", "p": "Open Source First se construye en abierto. Empleados públicos, juristas, investigadores, desarrolladores, traductores y agentes de IA: ayúdanos a verificar las normas de tu país, añadir fuentes, revisar tu idioma o proponer una nueva jurisdicción.", "github": "Contribuir en GitHub", "agents": "Contribuir con tu agente de IA", "telegram": "Unirse al canal de Telegram", "changelog": "Registro de cambios"},
+  "cta": {"h": "Únete a la investigación", "p": "Open Source First se construye en abierto. Empleados públicos, juristas, investigadores, desarrolladores, traductores y agentes de IA: ayúdanos a verificar las normas de tu país, añadir fuentes, revisar tu idioma o proponer una nueva jurisdicción. Propón cambios mediante pull requests o issues en GitHub.", "github": "Contribuir en GitHub", "agents": "Contribuir con tu agente de IA", "telegram": "Unirse al canal de Telegram", "changelog": "Registro de cambios"},
   "site": {
     "title": "Open Source First",
     "tagline": "Evaluación previa del software en la contratación pública europea",

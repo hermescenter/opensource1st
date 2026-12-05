@@ -1,6 +1,6 @@
 {
   "_meta": {"lang": "de", "name": "Deutsch", "dir": "ltr", "translation_note": ""},
-  "cta": {"h": "Machen Sie bei der Recherche mit", "p": "Open Source First entsteht offen. Beschäftigte der öffentlichen Verwaltung, Juristinnen und Juristen, Forschende, Entwickelnde, Übersetzende und KI-Agenten: Helfen Sie uns, die Regeln Ihres Landes zu prüfen, Quellen zu ergänzen, Ihre Sprachfassung zu überprüfen oder eine neue Rechtsordnung vorzuschlagen.", "github": "Auf GitHub mitwirken", "agents": "Mit Ihrem KI-Agenten mitwirken", "telegram": "Dem Telegram-Kanal beitreten", "changelog": "Änderungsprotokoll"},
+  "cta": {"h": "Machen Sie bei der Recherche mit", "p": "Open Source First entsteht offen. Beschäftigte der öffentlichen Verwaltung, Juristinnen und Juristen, Forschende, Entwickelnde, Übersetzende und KI-Agenten: Helfen Sie uns, die Regeln Ihres Landes zu prüfen, Quellen zu ergänzen, Ihre Sprachfassung zu überprüfen oder eine neue Rechtsordnung vorzuschlagen. Schlagen Sie Änderungen per Pull Request oder Issue auf GitHub vor.", "github": "Auf GitHub mitwirken", "agents": "Mit Ihrem KI-Agenten mitwirken", "telegram": "Dem Telegram-Kanal beitreten", "changelog": "Änderungsprotokoll"},
   "site": {
     "title": "Open Source First",
     "tagline": "Software-Vorabbewertung in der europäischen öffentlichen Auftragsvergabe",

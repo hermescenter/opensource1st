@@ -1,6 +1,6 @@
 {
   "_meta": {"lang": "en", "name": "English", "dir": "ltr", "translation_note": ""},
-  "cta": {"h": "Join the research", "p": "Open Source First is built in the open. Public officers, lawyers, researchers, developers, translators and AI agents: help us verify your country’s rules, add sources, review your language or propose a new jurisdiction.", "github": "Contribute on GitHub", "agents": "Contribute with your AI agent", "telegram": "Join the Telegram channel", "changelog": "Changelog"},
+  "cta": {"h": "Join the research", "p": "Open Source First is built in the open. Public officers, lawyers, researchers, developers, translators and AI agents: help us verify your country’s rules, add sources, review your language or propose a new jurisdiction. Propose changes through pull requests or issues on GitHub.", "github": "Contribute on GitHub", "agents": "Contribute with your AI agent", "telegram": "Join the Telegram channel", "changelog": "Changelog"},
   "site": {
     "title": "Open Source First",
     "tagline": "Pre-market software evaluation in European public procurement",

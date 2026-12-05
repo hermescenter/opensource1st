@@ -1,6 +1,6 @@
 {
   "_meta": {"lang": "lt", "name": "Lietuvių", "dir": "ltr", "translation_note": ""},
-  "cta": {"h": "Prisijunkite prie tyrimo", "p": "Open Source First kuriamas atvirai. Valstybės tarnautojai, teisininkai, tyrėjai, kūrėjai, vertėjai ir dirbtinio intelekto agentai: padėkite mums patikrinti jūsų šalies taisykles, pridėti šaltinių, peržiūrėti vertimą į jūsų kalbą arba pasiūlyti naują jurisdikciją.", "github": "Prisidėkite GitHub", "agents": "Prisidėkite su savo DI agentu", "telegram": "Prisijunkite prie „Telegram“ kanalo", "changelog": "Pakeitimų žurnalas"},
+  "cta": {"h": "Prisijunkite prie tyrimo", "p": "Open Source First kuriamas atvirai. Valstybės tarnautojai, teisininkai, tyrėjai, kūrėjai, vertėjai ir dirbtinio intelekto agentai: padėkite mums patikrinti jūsų šalies taisykles, pridėti šaltinių, peržiūrėti vertimą į jūsų kalbą arba pasiūlyti naują jurisdikciją. Siūlykite pakeitimus per pull request arba issue „GitHub“ platformoje.", "github": "Prisidėkite GitHub", "agents": "Prisidėkite su savo DI agentu", "telegram": "Prisijunkite prie „Telegram“ kanalo", "changelog": "Pakeitimų žurnalas"},
   "site": {
     "title": "Open Source First",
     "tagline": "Programinės įrangos vertinimas prieš viešuosius pirkimus Europoje",

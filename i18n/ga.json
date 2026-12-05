@@ -1,6 +1,6 @@
 {
   "_meta": {"lang": "ga", "name": "Gaeilge", "dir": "ltr", "translation_note": ""},
-  "cta": {"h": "Bígí páirteach sa taighde", "p": "Tá Open Source First á fhorbairt go hoscailte. Oifigigh phoiblí, dlíodóirí, taighdeoirí, forbróirí, aistritheoirí agus gníomhairí AI: cabhraígí linn rialacha bhur dtíre a fhíorú, foinsí a chur leis, bhur dteanga a athbhreithniú nó dlínse nua a mholadh.", "github": "Cuir le GitHub", "agents": "Cuir leis le do ghníomhaire AI", "telegram": "Bí páirteach sa chainéal Telegram", "changelog": "Loga athruithe"},
+  "cta": {"h": "Bígí páirteach sa taighde", "p": "Tá Open Source First á fhorbairt go hoscailte. Oifigigh phoiblí, dlíodóirí, taighdeoirí, forbróirí, aistritheoirí agus gníomhairí AI: cabhraígí linn rialacha bhur dtíre a fhíorú, foinsí a chur leis, bhur dteanga a athbhreithniú nó dlínse nua a mholadh. Mol athruithe trí pull requests nó issues ar GitHub.", "github": "Cuir le GitHub", "agents": "Cuir leis le do ghníomhaire AI", "telegram": "Bí páirteach sa chainéal Telegram", "changelog": "Loga athruithe"},
   "site": {
     "title": "Open Source First",
     "tagline": "Meastóireacht ar bhogearraí roimh sholáthar poiblí Eorpach",

@@ -1,6 +1,6 @@
 {
   "_meta": {"lang": "ro", "name": "Română", "dir": "ltr", "translation_note": ""},
-  "cta": {"h": "Alăturați-vă cercetării", "p": "Open Source First se construiește în mod deschis. Funcționari publici, juriști, cercetători, dezvoltatori, traducători și agenți de IA: ajutați-ne să verificăm regulile țării dumneavoastră, să adăugăm surse, să revizuim versiunea în limba dumneavoastră sau să propunem o nouă jurisdicție.", "github": "Contribuiți pe GitHub", "agents": "Contribuiți cu agentul dumneavoastră de IA", "telegram": "Alăturați-vă canalului de Telegram", "changelog": "Jurnal de modificări"},
+  "cta": {"h": "Alăturați-vă cercetării", "p": "Open Source First se construiește în mod deschis. Funcționari publici, juriști, cercetători, dezvoltatori, traducători și agenți de IA: ajutați-ne să verificăm regulile țării dumneavoastră, să adăugăm surse, să revizuim versiunea în limba dumneavoastră sau să propunem o nouă jurisdicție. Propuneți modificări prin pull request-uri sau issues pe GitHub.", "github": "Contribuiți pe GitHub", "agents": "Contribuiți cu agentul dumneavoastră de IA", "telegram": "Alăturați-vă canalului de Telegram", "changelog": "Jurnal de modificări"},
   "site": {
     "title": "Open Source First",
     "tagline": "Evaluarea software-ului înainte de achiziție în achizițiile publice europene",

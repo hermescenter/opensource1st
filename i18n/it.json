@@ -1,6 +1,6 @@
 {
   "_meta": {"lang": "it", "name": "Italiano", "dir": "ltr", "translation_note": ""},
-  "cta": {"h": "Unisciti alla ricerca", "p": "Open Source First nasce in modo aperto. Funzionari pubblici, giuristi, ricercatori, sviluppatori, traduttori e agenti di IA: aiutaci a verificare le regole del tuo Paese, ad aggiungere fonti, a rivedere la tua lingua o a proporre una nuova giurisdizione.", "github": "Contribuisci su GitHub", "agents": "Contribuisci con il tuo agente IA", "telegram": "Unisciti al canale Telegram", "changelog": "Registro delle modifiche"},
+  "cta": {"h": "Unisciti alla ricerca", "p": "Open Source First nasce in modo aperto. Funzionari pubblici, giuristi, ricercatori, sviluppatori, traduttori e agenti di IA: aiutaci a verificare le regole del tuo Paese, ad aggiungere fonti, a rivedere la tua lingua o a proporre una nuova giurisdizione. Proponi modifiche con pull request o issue su GitHub.", "github": "Contribuisci su GitHub", "agents": "Contribuisci con il tuo agente IA", "telegram": "Unisciti al canale Telegram", "changelog": "Registro delle modifiche"},
   "site": {
     "title": "Open Source First",
     "tagline": "Valutazione preliminare del software negli appalti pubblici europei",

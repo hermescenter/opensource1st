@@ -1,6 +1,6 @@
 {
   "_meta": {"lang": "da", "name": "Dansk", "dir": "ltr", "translation_note": ""},
-  "cta": {"h": "Deltag i forskningen", "p": "Open Source First udvikles åbent. Offentligt ansatte, jurister, forskere, udviklere, oversættere og AI-agenter: hjælp os med at verificere reglerne i dit land, tilføje kilder, gennemgå dit sprog eller foreslå en ny jurisdiktion.", "github": "Bidrag på GitHub", "agents": "Bidrag med din AI-agent", "telegram": "Tilmeld dig Telegram-kanalen", "changelog": "Ændringslog"},
+  "cta": {"h": "Deltag i forskningen", "p": "Open Source First udvikles åbent. Offentligt ansatte, jurister, forskere, udviklere, oversættere og AI-agenter: hjælp os med at verificere reglerne i dit land, tilføje kilder, gennemgå dit sprog eller foreslå en ny jurisdiktion. Foreslå ændringer via pull requests eller issues på GitHub.", "github": "Bidrag på GitHub", "agents": "Bidrag med din AI-agent", "telegram": "Tilmeld dig Telegram-kanalen", "changelog": "Ændringslog"},
   "site": {
     "title": "Open Source First",
     "tagline": "Softwarevurdering forud for udbud i offentlige udbud i Europa",

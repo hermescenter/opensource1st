@@ -1,6 +1,6 @@
 {
   "_meta": {"lang": "sk", "name": "Slovenčina", "dir": "ltr", "translation_note": ""},
-  "cta": {"h": "Zapojte sa do výskumu", "p": "Open Source First vzniká otvorene. Úradníci, právnici, výskumníci, vývojári, prekladatelia a AI agenti: pomôžte nám overiť pravidlá vo vašej krajine, doplniť zdroje, skontrolovať preklad do vášho jazyka alebo navrhnúť ďalšiu jurisdikciu.", "github": "Prispieť na GitHube", "agents": "Prispieť so svojím AI agentom", "telegram": "Pripojiť sa ku kanálu na Telegrame", "changelog": "Zoznam zmien"},
+  "cta": {"h": "Zapojte sa do výskumu", "p": "Open Source First vzniká otvorene. Úradníci, právnici, výskumníci, vývojári, prekladatelia a AI agenti: pomôžte nám overiť pravidlá vo vašej krajine, doplniť zdroje, skontrolovať preklad do vášho jazyka alebo navrhnúť ďalšiu jurisdikciu. Zmeny navrhujte cez pull requesty alebo issues na GitHube.", "github": "Prispieť na GitHube", "agents": "Prispieť so svojím AI agentom", "telegram": "Pripojiť sa ku kanálu na Telegrame", "changelog": "Zoznam zmien"},
   "site": {
     "title": "Open Source First",
     "tagline": "Hodnotenie softvéru pred zadaním zákazky v európskom verejnom obstarávaní",

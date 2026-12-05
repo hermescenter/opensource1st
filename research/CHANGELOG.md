@@ -3,6 +3,7 @@
 Newest first. Rendered at `/en/changelog/` and as an Atom feed (`/changelog.atom`). Add a line under **Unreleased** with every pull request.
 
 ## Unreleased
+- Call to action now says explicitly that changes are proposed through pull requests or issues on GitHub (24 languages).
 - Telegram community channel linked from every page (call to action) and from the Organization `sameAs` in JSON-LD.
 
 ## v0.2.0 — snapshot 2026-12-05

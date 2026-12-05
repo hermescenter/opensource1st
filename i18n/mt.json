@@ -1,6 +1,6 @@
 {
   "_meta": {"lang": "mt", "name": "Malti", "dir": "ltr", "translation_note": ""},
-  "cta": {"h": "Ingħaqad mar-riċerka", "p": "Open Source First qed jinbena b’mod miftuħ. Uffiċjali pubbliċi, avukati, riċerkaturi, żviluppaturi, tradutturi u aġenti tal-IA: għinuna nivverifikaw ir-regoli ta’ pajjiżek, inżidu sorsi, naraw it-traduzzjoni tal-lingwa tiegħek jew nipproponu ġurisdizzjoni ġdida.", "github": "Ikkontribwixxi fuq GitHub", "agents": "Ikkontribwixxi bl-aġent tal-IA tiegħek", "telegram": "Ingħaqad mal-kanal ta’ Telegram", "changelog": "Reġistru tal-bidliet"},
+  "cta": {"h": "Ingħaqad mar-riċerka", "p": "Open Source First qed jinbena b’mod miftuħ. Uffiċjali pubbliċi, avukati, riċerkaturi, żviluppaturi, tradutturi u aġenti tal-IA: għinuna nivverifikaw ir-regoli ta’ pajjiżek, inżidu sorsi, naraw it-traduzzjoni tal-lingwa tiegħek jew nipproponu ġurisdizzjoni ġdida. Ipproponi bidliet permezz ta’ pull requests jew issues fuq GitHub.", "github": "Ikkontribwixxi fuq GitHub", "agents": "Ikkontribwixxi bl-aġent tal-IA tiegħek", "telegram": "Ingħaqad mal-kanal ta’ Telegram", "changelog": "Reġistru tal-bidliet"},
   "site": {
     "title": "Open Source First",
     "tagline": "Evalwazzjoni tas-softwer qabel l-akkwist pubbliku Ewropew",
