@@ -3,6 +3,7 @@
 Newest first. Rendered at `/en/changelog/` and as an Atom feed (`/changelog.atom`). Add a line under **Unreleased** with every pull request.
 
 ## Unreleased
+- Telegram community channel linked from every page (call to action) and from the Organization `sameAs` in JSON-LD.
 
 ## v0.2.0 — snapshot 2026-12-05
 - **Country legal analyses (new):** 28 files in `countries/` (27 member states + EU institutions), each with legal instruments (official URLs, binding force, in-force dates), an eight-part analysis, open questions and a confidence level. Rendered at `/en/country/xx/`, exposed as `/api/countries/xx.json`. Status of all files: *agent-draft*, awaiting human review.
