@@ -1,0 +1,26 @@
+[
+ {
+  "slug": "cad-476",
+  "lang": "it",
+  "country": "IT",
+  "path": "it/analisi/cad-476/",
+  "title": "La riforma del CAD e il software libero — Analisi dell'Atto del Governo n. 476",
+  "description": "Analisi normativa dell'A.G. 476 (riforma del Codice dell'Amministrazione Digitale): riuso, open source, procurement e sovranità digitale. 21 misure, effetti attesi e scenari di attuazione.",
+  "date": "2026-12-02",
+  "status": "in esame alla Camera (non ancora legge)",
+  "about": [
+   {
+    "name": "Atto del Governo n. 476, XIX legislatura",
+    "id": "A.G. 476",
+    "url": "https://www.camera.it/leg19/682?atto=476&tipoAtto=atto&idLegislatura=19&tab=",
+    "force": "NotInForce"
+   },
+   {
+    "name": "Codice dell'Amministrazione Digitale, artt. 68-69",
+    "id": "D.Lgs. 82/2005",
+    "url": "https://docs.italia.it/italia/piano-triennale-ict/codice-amministrazione-digitale-docs/it/stabile/_rst/capo_VI.html",
+    "force": "InForce"
+   }
+  ]
+ }
+]

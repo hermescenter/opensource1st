@@ -19,7 +19,7 @@ import sys
 
 sys.path.insert(0, str(__import__("pathlib").Path(__file__).resolve().parent))
 from common import BASE, CONFIG, DOMAIN, OUT, REPO, ROOT, e, html_to_text, last_modified, merge, rich, table  # noqa: E402
-from pages import changelog_page, country_page, cta, parse_changelog  # noqa: E402
+from pages import analyses_for, analysis_page, changelog_page, country_page, cta, parse_changelog  # noqa: E402
 from seo import atom, dataset_node, graph, head_meta, llms_txt, robots, sitemap  # noqa: E402
 
 
@@ -173,6 +173,10 @@ def root_index(langs: dict, avail: list[str], en: dict, data: dict, modified: st
     links = "".join(f'<li><a href="{c}/" hreflang="{c}" lang="{c}">{e(langs[c])}</a></li>' for c in avail)
     cl = " · ".join(f'<a href="en/country/{c["code"].lower()}/" hreflang="en">{e(c["name"])}</a>' for c in countries)
     s, h = en["site"], en["hero"]
+    af = ROOT / "analyses" / "analyses.json"
+    an_list = json.loads(af.read_text("utf-8")) if af.exists() else []
+    an_html = ("" if not an_list else "<h2>Analyses</h2><ul>" + "".join(
+        f'<li><a href="{x["path"]}" hreflang="{x["lang"]}" lang="{x["lang"]}">{e(x["title"])}</a> <span class="small">({x["lang"]}, {x["date"]})</span></li>' for x in an_list) + "</ul>")
     ld = graph("en", s["doc_title"], s["description"], f"{BASE}/", modified, "WebPage", [("Open Source First", f"{BASE}/")], avail,
                extra=[dataset_node(s["description"], modified, len(countries), data["version"])],
                page_extra={"mainEntity": {"@id": f"{BASE}/#dataset"}})
@@ -189,7 +193,7 @@ var c=(l[0]||'en').slice(0,2).toLowerCase();if(a.indexOf(c)>=0)location.replace(
 <p class="lead">{e(s['tagline'])}</p><p>{e(h['lead'])}</p>
 <p><a class="btn pri" href="en/">Read in English</a> <a class="btn" href="en/changelog/">Changelog</a> <a class="btn" href="{REPO}" rel="noopener">GitHub</a></p>
 <h2>Choose your language</h2><ul class="langs">{links}</ul>
-<h2>Country analyses (English)</h2><p class="small">{cl}</p>
+<h2>Country analyses (English)</h2><p class="small">{cl}</p>{an_html}
 {cta(en, "")}
 </main></body></html>"""
 
@@ -247,6 +251,16 @@ def main() -> int:
     (OUT / "api" / "countries.json").write_text(json.dumps(
         {"version": data["version"], "snapshot": data["snapshot"], "license": "CC BY 4.0", "countries": api}, ensure_ascii=False, indent=1), "utf-8")
 
+    extra_analyses = json.loads((ROOT / "analyses" / "analyses.json").read_text("utf-8")) if (ROOT / "analyses" / "analyses.json").exists() else []
+    for an in extra_analyses:
+        html, aurl = analysis_page(an, avail, modified)
+        d = OUT / an["path"]
+        d.mkdir(parents=True, exist_ok=True)
+        (d / "index.html").write_text(html, "utf-8")
+        shutil.copy(ROOT / "analyses" / an["slug"] / "cover.jpg", d / "cover.jpg")
+        (d / "index.md").write_text(f"# {an['title']}\n\nURL: {aurl} · Language: {an['lang']} · Date: {an['date']} · Status: {an['status']}\n\n{html_to_text(html)}\n", "utf-8")
+        pages.append({"loc": aurl, "lastmod": an["date"], "priority": "0.7"})
+
     entries = parse_changelog((ROOT / "research/CHANGELOG.md").read_text("utf-8"), modified)
     (OUT / "en" / "changelog").mkdir(parents=True)
     chtml, _, _ = changelog_page(entries, en, data, avail, modified)
@@ -266,7 +280,7 @@ def main() -> int:
     (OUT / "data.json").write_text(json.dumps(data, ensure_ascii=False, indent=1), "utf-8")
     (OUT / "sitemap.xml").write_text(sitemap(pages), "utf-8")
     (OUT / "robots.txt").write_text(robots(), "utf-8")
-    (OUT / "llms.txt").write_text(llms_txt(en, data, langs, avail, modified, order, bool(CONFIG.get("telegram_url"))), "utf-8")
+    (OUT / "llms.txt").write_text(llms_txt(en, data, langs, avail, modified, order, bool(CONFIG.get("telegram_url")), extra_analyses), "utf-8")
     full = [f"# {en['site']['doc_title']}\n\nSource: {BASE}/en/ · Snapshot {data['snapshot']} · v{data['version']} · License CC BY 4.0 · Publisher: Hermes Center\n\n"
             + html_to_text((OUT / "en" / "index.html").read_text("utf-8"))]
     full += [f"\n\n---\n\n{md_pages[c['code']]}" for c in order]
