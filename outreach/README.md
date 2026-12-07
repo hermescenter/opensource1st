@@ -18,3 +18,7 @@ The same script builds a **private** register of researchers who published on th
 ## Not yet covered (next sources)
 
 EU Transparency Register (open data), public buyers (TED / national portals), open-source programme offices (OSPOs) and foundations, national bar associations (Wikidata coverage is thin), digital agencies, standardisation bodies per country.
+
+## Additional source
+
+`transparency_register.py` adds organisations from the EU Transparency Register open-data export (public bodies, NGOs, think tanks, associations, law firms; companies only if their stated goals mention software/digital/procurement). Organisations only, no personal data.
