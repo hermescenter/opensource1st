@@ -19,7 +19,7 @@ import sys
 
 sys.path.insert(0, str(__import__("pathlib").Path(__file__).resolve().parent))
 from common import BASE, CONFIG, DOMAIN, OUT, REPO, ROOT, e, html_to_text, last_modified, merge, rich, table  # noqa: E402
-from pages import analyses_for, analysis_page, changelog_page, country_page, cta, parse_changelog  # noqa: E402
+from pages import analyses_for, analysis_page, catalogues_page, changelog_page, country_page, cta, parse_changelog  # noqa: E402
 from seo import atom, dataset_node, graph, head_meta, llms_txt, robots, sitemap  # noqa: E402
 
 
@@ -268,6 +268,14 @@ def main() -> int:
     (OUT / "en" / "changelog" / "index.md").write_text(
         "# Changelog — Open Source First\n\n" + "\n\n".join(f"## {x['title']}\n\n" + html_to_text(x["html"]) for x in entries) + "\n", "utf-8")
     (OUT / "changelog.atom").write_text(atom(entries, modified), "utf-8")
+    cat = json.loads((ROOT / "catalogues" / "catalogues.json").read_text("utf-8"))
+    (OUT / "en" / "catalogues").mkdir(parents=True)
+    khtml, ktitle, kdesc, kurl = catalogues_page(cat, en, avail, modified)
+    (OUT / "en" / "catalogues" / "index.html").write_text(khtml, "utf-8")
+    (OUT / "en" / "catalogues" / "index.md").write_text(f"# {ktitle}\n\nURL: {kurl} · Language: en · Consulted: {cat['consulted']}\n\n{html_to_text(khtml)}\n", "utf-8")
+    shutil.copy(ROOT / "catalogues" / "catalogues.json", OUT / "api" / "catalogues.json")
+    shutil.copy(ROOT / "catalogues" / "catalogues.csv", OUT / "api" / "catalogues.csv")
+    pages.append({"loc": kurl, "lastmod": cat["consulted"], "priority": "0.7"})
     pages.append({"loc": f"{BASE}/en/changelog/", "lastmod": entries[0]["date"] if entries else modified, "priority": "0.5", "freq": "weekly"})
 
     (OUT / "index.html").write_text(root_index(langs, avail, en, data, modified, order), "utf-8")
