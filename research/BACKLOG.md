@@ -15,3 +15,6 @@ Priority order. Each item becomes one or more research PRs. Country analyses are
 
 ## Long-term goal: reuse finder for public officers
 Once pre-market evaluation rules (`countries/`) and all public-sector software catalogues (`catalogues/`, `mapping/`) are mapped and kept up to date, build a search tool where a public officer states a need (in any EU language) and sees which software already available on EU public and market catalogues could be reused, with the applicable pre-market evaluation rule. Prerequisite step (after mapping is complete): cross-link all sources and make them searchable in the 24 EU languages.
+
+## Open task (owner action needed): all-LLM review of the mapping
+See `mapping/LLM-REVIEW-TODO.md`. Gemini and Mistral were unreachable from the shared Chrome; fix access, then re-run all groups through every LLM.
