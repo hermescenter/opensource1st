@@ -12,3 +12,6 @@ Priority order. Each item becomes one or more research PRs. Country analyses are
 7. **Case law and audit findings** — national courts, audit courts, ombudsmen on failures to assess or reuse.
 8. **Verification of 2026 items** — DL 33/2026 and DL 177/2026 (PT), Act 519/2026 (FI), NN 48/2026 (HR), Décret 2026-193 (FR), COM(2026) 503 (EU), Cabinet Regulation 581/2026 (LV): confirm commencement dates and final texts. *(PT DL 177/2026 Art. 35-C and LV 581/2026 read in the official journal on 2026-12-05.)*
 9. **EEA / candidate countries** (later) — Norway, Iceland, Liechtenstein, Ukraine, Western Balkans.
+
+## Long-term goal: reuse finder for public officers
+Once pre-market evaluation rules (`countries/`) and all public-sector software catalogues (`catalogues/`, `mapping/`) are mapped and kept up to date, build a search tool where a public officer states a need (in any EU language) and sees which software already available on EU public and market catalogues could be reused, with the applicable pre-market evaluation rule. Prerequisite step (after mapping is complete): cross-link all sources and make them searchable in the 24 EU languages.
