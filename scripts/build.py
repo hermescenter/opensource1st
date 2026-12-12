@@ -19,7 +19,7 @@ import sys
 
 sys.path.insert(0, str(__import__("pathlib").Path(__file__).resolve().parent))
 from common import BASE, CONFIG, DOMAIN, OUT, REPO, ROOT, e, html_to_text, last_modified, merge, rich, table  # noqa: E402
-from pages import analyses_for, analysis_page, catalogues_page, changelog_page, country_page, cta, parse_changelog  # noqa: E402
+from pages import analyses_for, analysis_page, catalogues_page, changelog_page, mapping_page, country_page, cta, parse_changelog  # noqa: E402
 from seo import atom, dataset_node, graph, head_meta, llms_txt, robots, sitemap  # noqa: E402
 
 
@@ -276,6 +276,14 @@ def main() -> int:
     shutil.copy(ROOT / "catalogues" / "catalogues.json", OUT / "api" / "catalogues.json")
     shutil.copy(ROOT / "catalogues" / "catalogues.csv", OUT / "api" / "catalogues.csv")
     pages.append({"loc": kurl, "lastmod": cat["consulted"], "priority": "0.7"})
+    ents = [json.loads(l) for f in sorted((ROOT / "mapping" / "data").glob("entities-*.jsonl")) for l in f.read_text("utf-8").splitlines() if l.strip()]
+    if ents:
+        (OUT / "en" / "mapping").mkdir(parents=True)
+        mhtml, mtitle, mdesc, murl = mapping_page(ents, en, avail, modified)
+        (OUT / "en" / "mapping" / "index.html").write_text(mhtml, "utf-8")
+        (OUT / "en" / "mapping" / "index.md").write_text(f"# {mtitle}\n\nURL: {murl} · Language: en\n\n{html_to_text(mhtml)}\n", "utf-8")
+        (OUT / "api" / "mapping.json").write_text(json.dumps({"license": "CC BY 4.0", "entities": ents}, ensure_ascii=False), "utf-8")
+        pages.append({"loc": murl, "lastmod": modified, "priority": "0.7"})
     pages.append({"loc": f"{BASE}/en/changelog/", "lastmod": entries[0]["date"] if entries else modified, "priority": "0.5", "freq": "weekly"})
 
     (OUT / "index.html").write_text(root_index(langs, avail, en, data, modified, order), "utf-8")
