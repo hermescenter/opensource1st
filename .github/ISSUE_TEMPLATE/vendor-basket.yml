@@ -1,0 +1,19 @@
+name: Private vendor serving public administrations (review basket)
+description: Evidence that a private company meets the neutral selection rule (it is NOT published; maintainers review it)
+labels: [vendor-basket]
+body:
+  - type: markdown
+    attributes: {value: "See research/tracks/vendors.md. Provide only selection evidence; company level; no personal data."}
+  - type: input
+    id: company
+    attributes: {label: Company and country}
+    validations: {required: true}
+  - type: checkboxes
+    id: criteria
+    attributes:
+      label: Criteria met
+      options: [{label: Listed in an official public catalogue/marketplace}, {label: Member of a public-sector vendor or open-source business association}, {label: Measurable share of public contracts (TED notices)}]
+  - type: textarea
+    id: evidence
+    attributes: {label: Evidence URLs / TED notice IDs}
+    validations: {required: true}

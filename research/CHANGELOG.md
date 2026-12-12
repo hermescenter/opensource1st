@@ -3,6 +3,8 @@
 Newest first. Rendered at `/en/changelog/` and as an Atom feed (`/changelog.atom`). Add a line under **Unreleased** with every pull request.
 
 ## Unreleased
+
+- Research tracks (`research/tracks/`), a generated work queue (`research/queue/`, 725 tasks) and issue templates so people and agents can claim and contribute research tasks.
 - Added the mapping page (regions, cities, in-house IT companies publishing open source) built from `mapping/data/entities-*.jsonl`; `/api/mapping.json`.
 - **New: catalogues of reusable open-source software in EU public administrations** (`/en/catalogues/`, `catalogues/`, `/api/catalogues.json|csv`): 40 catalogues, forges and registries at EU, national, regional and local level (e.g. Developers Italia 613 entries, code.gouv.fr 17,851 repositories, SILL 672, openCode 4,185 public projects, code.europa.eu 2,342, Comptoir du Libre 816), with owner, access points, metadata schema, legal basis and status; counts verified by API on 2026-12-10, otherwise `n/v`. 14 member states have no catalogue verified yet (listed as gaps). Agent-compiled, pending human review.
 - **New analysis (it):** *La riforma del CAD e il software libero* — analysis of Atto del Governo n. 476 (reform of the Italian Digital Administration Code, Arts. 68–69), dated 2 December 2026: 21 measures on procurement transparency, collaborative reuse, interoperability and sovereignty. Published at `/it/analisi/cad-476/`, linked from the Italy country page, `llms.txt` and the sitemap. The text is reproduced as supplied; only the cover image was moved to a separate file and the page head (canonical, social tags, JSON-LD) completed.

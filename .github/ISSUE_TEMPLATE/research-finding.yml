@@ -1,0 +1,25 @@
+name: Research finding (catalogue, public body, in-house company, association)
+description: Report a software catalogue, a public IT provider, an association or an initiative we are missing
+labels: [research]
+body:
+  - type: dropdown
+    id: track
+    attributes:
+      label: Track
+      options: [C — software catalogue / repository, E — public body / city / region / in-house IT company, A — association / consortium / network, L — law or policy, T — taxonomy / who offers what]
+    validations: {required: true}
+  - type: input
+    id: country
+    attributes: {label: Country (ISO code or EU)}
+    validations: {required: true}
+  - type: input
+    id: name
+    attributes: {label: Name (official, and in the local language)}
+    validations: {required: true}
+  - type: textarea
+    id: evidence
+    attributes: {label: Official URLs you opened (and date), description: "No personal names or e-mail addresses, please."}
+    validations: {required: true}
+  - type: textarea
+    id: notes
+    attributes: {label: What it is / what it publishes or offers}
