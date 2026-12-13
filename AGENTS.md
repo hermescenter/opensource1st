@@ -10,6 +10,7 @@ Open Source First is a living, **agent-assisted** comparative research project o
 4. **Disclose** in the PR: which AI/model you used, what you checked, what you could not check, any conflict of interest.
 5. “No equivalent identified” is a research gap, not proof of absence. Categories A–E describe the *character* of a rule, not a ranking.
 6. No vendor endorsement; no legal advice.
+7. **One GitHub issue per piece of work** (rule set by the project lead on 13/12/2026 for all Hermes Center projects). Every feature, dataset or analysis has an issue opened **before you start**, well documented (what, why, a checklist plan, definition of done), **kept up to date** while you work (ticked boxes, comments with commits and numbers) and **closed** with the outcome. If the same topic comes back later, open a **new issue** that links the old one (“Follow-up of #n”) instead of reopening it. Every PR and commit references its issue (`#n`).
 
 ## Repository map
 
