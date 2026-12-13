@@ -4,6 +4,8 @@ Newest first. Rendered at `/en/changelog/` and as an Atom feed (`/changelog.atom
 
 ## Unreleased
 
+- Reproducible pipeline: `pipeline/stages.json` (every stage with inputs, outputs, network needs), runner `pipeline/run.py`, technical methodology `pipeline/PIPELINE.md`, one-prompt agent onboarding `AGENT-QUICKSTART.md`; AGENTS.md rule 12: agents improve the method and document it.
+
 - **New data views:** `/en/software/` (Explore: searchable database of public-sector open-source software with every catalogue listing side by side, typed relations and differences, repository health; statistics by country, taxonomy domain/category, catalogue, licence family, proprietary product substituted and catalogue overlap), `/en/stakeholders/` (public bodies, in-house IT companies, aggregations and associations with open-source status, forges, offers and evidence; organisations only, e-mails and phone numbers masked) and `/en/health/` (operations log from git, access-check rounds, LLM runs, research queue and filterable issues to fix). Built by `scripts/views.py` + `assets/views.js` from `mapping/` on every push; JSON under `/api/software.json`, `/api/software/d*.json`, `/api/stakeholders.json`, `/api/health.json`. Software records are grouped provisionally (same repository or declared cross-catalogue id) until track S publishes `mapping/software/software.jsonl`.
 - Research tracks (`research/tracks/`), a generated work queue (`research/queue/`, 725 tasks) and issue templates so people and agents can claim and contribute research tasks.
 - Added the mapping page (regions, cities, in-house IT companies publishing open source) built from `mapping/data/entities-*.jsonl`; `/api/mapping.json`.
