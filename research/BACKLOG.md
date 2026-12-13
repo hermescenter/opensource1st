@@ -18,3 +18,6 @@ Once pre-market evaluation rules (`countries/`) and all public-sector software c
 
 ## Open task (owner action needed): all-LLM review of the mapping
 See `mapping/LLM-REVIEW-TODO.md`. Gemini and Mistral were unreachable from the shared Chrome; fix access, then re-run all groups through every LLM.
+
+## EU OSS Catalogue study (GitHub epic #2, issues #3–#8)
+Understand the EU OSS Catalogue's federation/sync, measure its coverage gaps against our 51 catalogues, design one EU-wide multilingual index (complementing it, not replicating it) and the pre-market evaluation capability fields (valutazione comparativa, CAD art. 68).
