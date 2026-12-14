@@ -13,11 +13,5 @@ Priority order. Each item becomes one or more research PRs. Country analyses are
 8. **Verification of 2026 items** — DL 33/2026 and DL 177/2026 (PT), Act 519/2026 (FI), NN 48/2026 (HR), Décret 2026-193 (FR), COM(2026) 503 (EU), Cabinet Regulation 581/2026 (LV): confirm commencement dates and final texts. *(PT DL 177/2026 Art. 35-C and LV 581/2026 read in the official journal on 2026-12-05.)*
 9. **EEA / candidate countries** (later) — Norway, Iceland, Liechtenstein, Ukraine, Western Balkans.
 
-## Long-term goal: reuse finder for public officers
-Once pre-market evaluation rules (`countries/`) and all public-sector software catalogues (`catalogues/`, `mapping/`) are mapped and kept up to date, build a search tool where a public officer states a need (in any EU language) and sees which software already available on EU public and market catalogues could be reused, with the applicable pre-market evaluation rule. Prerequisite step (after mapping is complete): cross-link all sources and make them searchable in the 24 EU languages.
-
-## Open task (owner action needed): all-LLM review of the mapping
-See `mapping/LLM-REVIEW-TODO.md`. Gemini and Mistral were unreachable from the shared Chrome; fix access, then re-run all groups through every LLM.
-
-## EU OSS Catalogue study (GitHub epic #2, issues #3–#8)
-Understand the EU OSS Catalogue's federation/sync, measure its coverage gaps against our 51 catalogues, design one EU-wide multilingual index (complementing it, not replicating it) and the pre-market evaluation capability fields (valutazione comparativa, CAD art. 68).
+## Moved: catalogue work
+The reuse finder, the all-LLM review of the mapping (`mapping/LLM-REVIEW-TODO.md`) and the EU OSS Catalogue study (epic #2, issues #3–#12) moved on 2026-12-14 with the catalogue to the [EU Reuse Software Catalogue](https://github.com/hermescenter/eu-reuse-software-catalogue) (backlog and issues there). What stays here is the legal input it uses: the pre-market evaluation rules per jurisdiction (`countries/`, `/api/countries.json`).

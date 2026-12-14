@@ -2,10 +2,9 @@
     python3 pipeline/run.py --list                 # show stages
     python3 pipeline/run.py                        # offline stages (validate, indexes, queue, site)
     python3 pipeline/run.py --all                  # everything except manual stages (network, slow)
-    python3 pipeline/run.py --only access-index queue site
-    python3 pipeline/run.py --from software-match
-Each run appends a line to pipeline/runs.jsonl (stage, start, seconds, exit code, git commit) so the operations
-log on /en/health/ can show it."""
+    python3 pipeline/run.py --only queue site
+    python3 pipeline/run.py --from queue
+Each run appends a line to pipeline/runs.jsonl (stage, start, seconds, exit code, git commit)."""
 import argparse, datetime, json, subprocess, sys, time
 from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
