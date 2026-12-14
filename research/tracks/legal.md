@@ -7,4 +7,5 @@ Scope: rules on pre-market evaluation of software in public procurement (compara
 - Never change the comparison matrix (`i18n/en.json` rows) directly: put proposals in `research/REVIEW-QUEUE.md`. A human lawyer reviews.
 - Sub-national rules go into the country file under `instruments` with `level: region|city`.
 - Record: legal force (binding law / regulation / guideline / policy), in-force date, repealed or amended status, open questions.
-- If an official site blocks you, record the URL in the task output under `unreadable` (it enters `mapping/ACCESS-FAILURES.md`); do not cite a secondary copy as if it were the official text.
+- If an official site blocks you, record it in `open_questions` (with the URL and the error) and lower `confidence`; do not cite a secondary copy as if it were the official text. Broken links of existing sources: `research/prompts/link-repair.md`.
+- Work queue: `research/queue/QUEUE.md` (kinds: national, subnational, review, links).

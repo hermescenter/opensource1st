@@ -1,10 +1,12 @@
 #!/usr/bin/env python3
 """Check every source URL (data.json refs, country instruments and new sources) and print a Markdown report.
 
-Used by the weekly workflow. Some official portals block automated clients (403) or need JavaScript:
+Used by the weekly workflow and by the ``links-check`` pipeline stage. ``--out FILE`` also writes the report to FILE
+(the pipeline uses ``research/queue/linkreport.md``; ``research/queue/build_queue.py`` turns its errors into link-repair tasks). Some official portals block automated clients (403) or need JavaScript:
 treat those as "manual check", not as dead links.
 """
 import json
+import sys
 import urllib.request
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
@@ -30,7 +32,10 @@ def probe(item: tuple[str, str]) -> tuple[str, str, str]:
     return rid, status, url
 
 
-print("| Ref | Status | URL |\n|---|---|---|")
+lines = ["| Ref | Status | URL |", "|---|---|---|"]
 with ThreadPoolExecutor(8) as ex:
     for rid, status, url in ex.map(probe, urls.items()):
-        print(f"| {rid} | {status} | {url} |")
+        lines.append(f"| {rid} | {status} | {url} |")
+        print(lines[-1] if len(lines) > 3 else "\n".join(lines), flush=True)
+if "--out" in sys.argv:
+    Path(sys.argv[sys.argv.index("--out") + 1]).write_text("\n".join(lines) + "\n", "utf-8")
