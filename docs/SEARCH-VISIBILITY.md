@@ -26,10 +26,10 @@ Site: **https://opensource1st.eu/** (since 2026-12-14, HTTPS enforced). The old 
 
 | # | What | How | Status |
 |---|---|---|---|
-| 1 | **Google Search Console** | Add a *Domain* property `opensource1st.eu`; send the `google-site-verification=…` TXT value to the agent, who adds it to DNS (TopDNS via `~/domains.py`); then *Sitemaps* → `https://opensource1st.eu/sitemap.xml` | to do |
-| 2 | **Bing Webmaster Tools** | *Import from Google Search Console* (after step 1). Bing also feeds DuckDuckGo, Yahoo, Ecosia, Qwant (partly), ChatGPT search and Copilot. IndexNow is already active | to do |
-| 3 | **Yandex Webmaster** | Add site, verify by meta tag (`site.json` → `verification.yandex`) or DNS TXT; submit sitemap | optional |
-| 4 | **Naver Search Advisor**, **Seznam Webmaster** | Same pattern (`verification.naver`); Seznam reads IndexNow | optional |
+| 1 | **Google Search Console** | *Domain* property `sc-domain:opensource1st.eu`, verified by DNS TXT `google-site-verification=…` (keep the record); sitemap submitted | done 2026-12-14 (agent, via the shared Chrome) |
+| 2 | **Bing Webmaster Tools** | Site `https://opensource1st.eu/`, verified by DNS CNAME `<code>.opensource1st.eu → verify.bing.com` (keep the record); sitemap submitted. Bing also feeds DuckDuckGo, Yahoo, Ecosia, Qwant (partly), ChatGPT search and Copilot; its *AI Performance* report shows citations in Copilot/Bing AI answers | done 2026-12-14 (agent) |
+| 3 | **Yandex Webmaster** | Log in to Yandex in the shared Chrome; the agent adds the site, puts the `yandex-verification` TXT in DNS and submits the sitemap | to do (needs a Yandex ID) |
+| 4 | **Naver Search Advisor**, **Seznam** | Naver verifies by meta tag (`site.json` → `verification.naver`), no DNS method; log in to Naver in the shared Chrome and the agent does the rest. Seznam already receives IndexNow pings, no console needed | optional |
 | 5 | **Zenodo DOI** | Log in to Zenodo with the Hermes GitHub account, enable `hermescenter/opensource1st` under *GitHub*; the agent then makes a release (v0.2.0) and Zenodo mints a DOI, which goes into `CITATION.cff`, the JSON-LD and llms.txt | to do |
 | 6 | **Wikidata item** for the project (publisher Hermes Center, website, license, DOI) | Needs a Wikidata account; the agent can prepare the statements | optional, after 5 |
 
@@ -39,7 +39,7 @@ Not needed: Baidu (Chinese phone number, little relevance); a *Change of address
 
 1. Country analyses translated into the 23 other languages (indexable surface ×24; `research/BACKLOG.md` item 4).
 2. A short, answer-first summary at the top of each country page ("Does <country> require evaluating open-source before buying software? …") that assistants can quote verbatim, with the official source next to it.
-3. Monthly GEO check: ask ChatGPT, Perplexity, Gemini, Claude and Mistral the same key questions (shared Chrome, logged in), log whether and how the site is cited in `research/geo-checks/`.
+3. Monthly GEO check (also Bing *AI Performance*): ask ChatGPT, Perplexity, Gemini, Claude and Mistral the same key questions (shared Chrome, logged in), log whether and how the site is cited in `research/geo-checks/`.
 4. Backlinks from relevant public sources (OSOR/Joinup, FSFE, OpenForum Europe, national OSS offices) — only through the outreach plan, with Fabio's OK.
 5. Cookieless visitor stats (optional, self-hosted GoatCounter as on eu-china-commons).
 
