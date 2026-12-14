@@ -199,6 +199,21 @@ var c=(l[0]||'en').slice(0,2).toLowerCase();if(a.indexOf(c)>=0)location.replace(
 </main></body></html>"""
 
 
+def not_found_page(avail: list[str], langs: dict, countries: list[dict]) -> str:
+    """404 page (GitHub Pages serves /404.html for any missing path): noindex, absolute links, language and country index."""
+    links = " · ".join(f'<a href="{BASE}/{c}/" hreflang="{c}" lang="{c}">{e(langs[c])}</a>' for c in avail)
+    cl = " · ".join(f'<a href="{BASE}/en/country/{c["code"].lower()}/">{e(c["name"])}</a>' for c in countries)
+    return f"""<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Page not found · Open Source First</title><meta name="robots" content="noindex,follow">
+<link rel="icon" href="{BASE}/assets/favicon.svg"><link rel="stylesheet" href="{BASE}/assets/style.css">
+</head><body><main id="main" class="wrap picker"><h1><span class="logo">OS<sup>1st</sup></span> Page not found</h1>
+<p class="lead">This address does not exist (any more). The software catalogue pages moved to the
+<a href="{CATALOGUE}">EU Reuse Software Catalogue</a>.</p>
+<p><a class="btn pri" href="{BASE}/en/">Open Source First in English</a> <a class="btn" href="{BASE}/">Home</a></p>
+<h2>Languages</h2><p class="small">{links}</p><h2>Country analyses (English)</h2><p class="small">{cl}</p>
+</main></body></html>"""
+
+
 def main() -> int:
     """Build every available language, the country pages and all machine-readable files into ``_site``."""
     data = json.loads((ROOT / "data.json").read_text("utf-8"))
@@ -274,6 +289,7 @@ def main() -> int:
 
     (OUT / "index.html").write_text(root_index(langs, avail, en, data, modified, order), "utf-8")
     (OUT / "index.md").write_text(md_pages["en"], "utf-8")
+    (OUT / "404.html").write_text(not_found_page(avail, langs, order), "utf-8")
     if CONFIG.get("indexnow_key"):
         (OUT / f"{CONFIG['indexnow_key']}.txt").write_text(CONFIG["indexnow_key"] + "\n")
     if DOMAIN:

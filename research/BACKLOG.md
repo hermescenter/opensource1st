@@ -12,6 +12,7 @@ Priority order. Each item becomes one or more research PRs. Country analyses are
 7. **Case law and audit findings** — national courts, audit courts, ombudsmen on failures to assess or reuse.
 8. **Verification of 2026 items** — DL 33/2026 and DL 177/2026 (PT), Act 519/2026 (FI), NN 48/2026 (HR), Décret 2026-193 (FR), COM(2026) 503 (EU), Cabinet Regulation 581/2026 (LV): confirm commencement dates and final texts. *(PT DL 177/2026 Art. 35-C and LV 581/2026 read in the official journal on 2026-12-05.)*
 9. **EEA / candidate countries** (later) — Norway, Iceland, Liechtenstein, Ukraine, Western Balkans.
+10. **SEO and GEO** ([#13](https://github.com/hermescenter/opensource1st/issues/13), plan in `docs/SEARCH-VISIBILITY.md`) — search-engine registration (Google, Bing; maintainer), Zenodo DOI, answer-first summaries on country pages, monthly check of how AI assistants cite the site. Translating the country analyses (item 4) is the biggest SEO gain.
 
 ## Moved: catalogue work
 The reuse finder, the all-LLM review of the mapping (`mapping/LLM-REVIEW-TODO.md`) and the EU OSS Catalogue study (epic #2, issues #3–#12) moved on 2026-12-14 with the catalogue to the [EU Reuse Software Catalogue](https://github.com/hermescenter/eu-reuse-software-catalogue) (backlog and issues there). What stays here is the legal input it uses: the pre-market evaluation rules per jurisdiction (`countries/`, `/api/countries.json`).

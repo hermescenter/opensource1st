@@ -8,7 +8,7 @@ Open Source First is the legal research only (track L). The catalogue pipeline (
 countries/*.json ─► legal-validate ─┐
 i18n/*.json ──────► i18n-validate ──┤
 data.json + countries ─► links-check (network) ─► research/queue/linkreport.md ─┐
-legal-weekly (headless agent, one jurisdiction per week) ─► countries/<CC>.json ─┼─► queue (track L) ─► site ─► snapshot (weekly)
+legal-weekly (headless agent, one jurisdiction per week) ─► countries/<CC>.json ─┼─► queue (track L) ─► site ─► seo-check ─► snapshot (weekly)
                                                                                   └─ research/REVIEW-QUEUE.md (scripts/review_queue.py)
 ```
 
@@ -16,7 +16,7 @@ legal-weekly (headless agent, one jurisdiction per week) ─► countries/<CC>.j
 
 ```bash
 python3 pipeline/run.py --list        # stages, tracks, network needs
-python3 pipeline/run.py               # offline: legal-validate, i18n-validate, queue, site
+python3 pipeline/run.py               # offline: legal-validate, i18n-validate, queue, site, seo-check
 python3 pipeline/run.py --all         # + links-check (network)
 python3 pipeline/run.py --only queue site
 python3 -m http.server -d _site 8000  # look at the result
@@ -43,6 +43,7 @@ Every run appends to `pipeline/runs.jsonl` (stage, time, duration, exit code, co
 | legal-weekly | llm | manual / cron | `tools/legal_weekly.sh`: one budget-capped headless agent run per week on the least recently verified jurisdiction; usage in `pipeline/legal-runs.jsonl`; cron Wednesday 03:20 (suspended during the server migration) |
 | queue | transform | yes, offline | `research/queue/build_queue.py`: track L tasks (national, sub-national, review, links) |
 | site | publish | yes, offline | `scripts/build.py` → `_site/` (language editions, country pages, changelog, `/api/countries*.json`, SEO files, redirect pages for the moved catalogue URLs) |
+| seo-check | check | yes, offline | `scripts/check_seo.py` on `_site/`: JSON-LD parses, canonical on the domain, description, og:image, sitemap coverage, noindex on redirect pages and 404, no links to the old github.io address (also runs in the Pages workflow) |
 | snapshot | release | weekly (cron) | `tools/release/weekly_snapshot.sh` / `snapshot.py` with `pipeline/snapshot.json`; see `SNAPSHOTS.md`; test: `tests/test_snapshot.py` |
 
 `scripts/review_queue.py` regenerates `research/REVIEW-QUEUE.md` (what a human legal reviewer must decide per jurisdiction); run it after changing a country file.

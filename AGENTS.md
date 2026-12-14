@@ -29,7 +29,7 @@ Open Source First is a living, **agent-assisted** comparative research project o
 | `outreach/` | Shared outreach directory (`directory.csv`, `build_directory.py`); plan in `docs/OUTREACH-PLAN.md` |
 | `pipeline/` | Stage list (`stages.json`), runner (`run.py`), methodology (`PIPELINE.md`), snapshot config |
 | `tools/` | `legal_weekly.sh` (weekly budget-capped legal agent), `release/` (weekly public snapshot), `telegram/` (community bot) |
-| `scripts/` | `build.py` (+ `common.py`, `seo.py`, `pages.py`, `redirects.py`), `check_i18n.py`, `check_countries.py`, `check_links.py`, `review_queue.py`, `indexnow.py`, `og/render.sh` |
+| `scripts/` | `build.py` (+ `common.py`, `seo.py`, `pages.py`, `redirects.py`), `check_i18n.py`, `check_countries.py`, `check_links.py`, `check_seo.py`, `review_queue.py`, `indexnow.py`, `og/render.sh` |
 
 **Scope.** Open Source First is only the comparative legal analysis of pre-market software evaluation in EU software acquisition. The software catalogue part (catalogues, public bodies and in-house IT companies, associations, taxonomy, software identity, repository and catalogue health, access failures, LLM cross-review) moved on 2026-12-14, with its history, to the **EU Reuse Software Catalogue**: [repository](https://github.com/hermescenter/eu-reuse-software-catalogue) · [site](https://hermescenter.github.io/eu-reuse-software-catalogue/). Work on those tracks there. The old URLs here redirect (`scripts/redirects.py`). `/api/countries.json` and `/api/countries/<cc>.json` are consumed by that site: keep their shape stable.
 

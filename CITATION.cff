@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use this research or its data, please cite it as below, and cite the official legal instruments linked in each country analysis."
+type: dataset
+title: "Open Source First: comparative analysis of pre-market software evaluation in EU public procurement"
+abstract: >-
+  Living comparative legal research on the rules that require EU public bodies to evaluate open-source,
+  reusable or existing solutions before buying software: 27 Member States and the EU institutions, with
+  per-jurisdiction analyses, official sources and a machine-readable matrix, in the 24 official EU languages.
+authors:
+  - name: "Hermes Center for Transparency and Digital Human Rights"
+    website: "https://www.hermescenter.org/"
+version: "0.2.0"
+date-released: "2026-12-05"
+license: CC-BY-4.0
+url: "https://opensource1st.eu/"
+repository-code: "https://github.com/hermescenter/opensource1st"
+keywords:
+  - public procurement
+  - open-source software
+  - software reuse
+  - comparative assessment
+  - market consultation
+  - European Union law
+  - digital sovereignty

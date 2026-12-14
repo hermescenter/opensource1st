@@ -13,6 +13,10 @@ BOTS = ["Googlebot", "Bingbot", "YandexBot", "DuckDuckBot", "Applebot", "Applebo
         "Amazonbot", "DuckAssistBot", "PetalBot"]
 
 
+CITE = ("Hermes Center for Transparency and Digital Human Rights, Open Source First: comparative analysis of pre-market "
+        f"software evaluation in EU public procurement, {BASE}/ (CC BY 4.0)")
+
+
 def org_node() -> dict:
     """Publisher organisation (shared @id so every page points to one entity)."""
     same = [REPO, "https://www.hermescenter.org/"]
@@ -46,6 +50,10 @@ def dataset_node(desc: str, modified: str, n_countries: int, version: str) -> di
     return {"@type": "Dataset", "@id": f"{BASE}/#dataset", "name": "Open Source First — EU public software pre-procurement legal matrix",
             "description": desc, "url": f"{BASE}/", "version": version, "dateModified": modified, "license": LICENSE,
             "isAccessibleForFree": True, "creator": {"@id": f"{BASE}/#org"}, "publisher": {"@id": f"{BASE}/#org"},
+            "creditText": CITE, "citation": f"{REPO}/blob/main/CITATION.cff", "sameAs": REPO,
+            "measurementTechnique": "Desk legal research of official journals and government portals; agent-drafted, every claim linked to "
+                                    "the official text with the date consulted; human legal review before matrix changes",
+            "temporalCoverage": "2014/..", "inLanguage": "en", "isBasedOn": "https://eur-lex.europa.eu/eli/dir/2014/24/oj",
             "keywords": ["public procurement", "open source", "software reuse", "comparative assessment", "market consultation",
                          "interoperability", "EU member states", "Directive 2014/24/EU", "digital sovereignty"],
             "spatialCoverage": {"@type": "Place", "name": "European Union"}, "variableMeasured": [
@@ -53,7 +61,9 @@ def dataset_node(desc: str, modified: str, n_countries: int, version: str) -> di
             "distribution": [
                 {"@type": "DataDownload", "encodingFormat": "application/json", "contentUrl": f"{BASE}/data.json"},
                 {"@type": "DataDownload", "encodingFormat": "application/json", "contentUrl": f"{BASE}/api/countries.json",
-                 "description": f"{n_countries} jurisdiction analyses"}]}
+                 "description": f"{n_countries} jurisdiction analyses (index; full records at /api/countries/<code>.json)"},
+                {"@type": "DataDownload", "encodingFormat": "text/markdown", "contentUrl": f"{BASE}/llms-full.txt",
+                 "description": "Full text of the matrix and every country analysis in Markdown"}]}
 
 
 def head_meta(lang: str, title: str, desc: str, url: str, avail: list[str], ld: dict, md_href: str | None = None,
@@ -157,6 +167,10 @@ Publisher: Hermes Center for Transparency and Digital Human Rights. Research sna
 ## Translations (24 EU languages; English is the reference text)
 
 {tr}
+
+## How to cite
+
+{CITE}, version {data['version']}, snapshot {data['snapshot']}. Machine-readable: [CITATION.cff]({REPO}/blob/main/CITATION.cff). When quoting a country rule, cite the official instrument linked in the country analysis as well.
 
 ## Contribute (humans and AI agents)
 

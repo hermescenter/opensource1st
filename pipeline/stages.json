@@ -114,6 +114,21 @@
       "note": "also writes redirect pages for the catalogue URLs that moved to the EU Reuse Software Catalogue (scripts/redirects.py) and api/moved.json; /api/countries.json and /api/countries/<cc>.json are a stable contract (consumed by eu-reuse legal-sync)"
     },
     {
+      "id": "seo-check",
+      "track": "L",
+      "cmd": [
+        "python3",
+        "scripts/check_seo.py"
+      ],
+      "reads": [
+        "_site/**"
+      ],
+      "writes": [],
+      "network": false,
+      "kind": "check",
+      "note": "SEO/GEO signals of the built site: JSON-LD parses, canonical, description, og:image, sitemap coverage, noindex on redirects and 404, no old github.io links (issue #13)"
+    },
+    {
       "id": "snapshot",
       "track": "L",
       "cmd": [
@@ -142,6 +157,7 @@
     "legal-validate",
     "i18n-validate",
     "queue",
-    "site"
+    "site",
+    "seo-check"
   ]
 }

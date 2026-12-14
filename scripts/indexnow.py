@@ -7,6 +7,7 @@ they read ``sitemap.xml`` from their webmaster consoles (see docs/SEARCH-VISIBIL
 import json
 import re
 import sys
+import time
 import urllib.request
 from pathlib import Path
 from urllib.parse import urlparse
@@ -16,12 +17,23 @@ CONFIG = json.loads((ROOT / "site.json").read_text("utf-8"))
 BASE = CONFIG["base_url"].rstrip("/")
 KEY = CONFIG["indexnow_key"]
 
-sitemap = urllib.request.urlopen(f"{BASE}/sitemap.xml", timeout=30).read().decode()
+def fetch(url: str, tries: int = 10, wait: int = 30) -> str:
+    """GET with retries: right after a deploy (or a domain/HTTPS switch) the site may not answer yet."""
+    for i in range(tries):
+        try:
+            return urllib.request.urlopen(url, timeout=30).read().decode()
+        except Exception as exc:  # noqa: BLE001 - DNS, TLS, 404 while Pages propagates
+            print(f"{url}: {exc} (try {i + 1}/{tries})")
+            time.sleep(wait)
+    sys.exit(f"{url} not reachable; deploy first")
+
+
+sitemap = fetch(f"{BASE}/sitemap.xml")
 urls = sorted(set(re.findall(r"<loc>([^<]+)</loc>", sitemap)))
 print(len(urls), "URLs in sitemap")
 if "--dry-run" in sys.argv:
     sys.exit(0)
-live = urllib.request.urlopen(f"{BASE}/{KEY}.txt", timeout=30).read().decode().strip()
+live = fetch(f"{BASE}/{KEY}.txt").strip()
 if live != KEY:
     sys.exit("IndexNow key file not live yet; deploy first")
 body = json.dumps({"host": urlparse(BASE).netloc, "key": KEY, "keyLocation": f"{BASE}/{KEY}.txt", "urlList": urls[:10000]}).encode()
