@@ -18,10 +18,10 @@ import shutil
 import sys
 
 sys.path.insert(0, str(__import__("pathlib").Path(__file__).resolve().parent))
-from common import BASE, CONFIG, DOMAIN, OUT, REPO, ROOT, e, html_to_text, last_modified, merge, rich, table  # noqa: E402
-from pages import analyses_for, analysis_page, catalogues_page, changelog_page, mapping_page, country_page, cta, parse_changelog  # noqa: E402
+from common import BASE, CATALOGUE, CONFIG, DOMAIN, OUT, REPO, ROOT, e, html_to_text, last_modified, merge, rich, table  # noqa: E402
+from pages import analysis_page, changelog_page, country_page, cta, parse_changelog  # noqa: E402
 from seo import atom, dataset_node, graph, head_meta, llms_txt, robots, sitemap  # noqa: E402
-from views import build_views  # noqa: E402
+from redirects import write_redirects  # noqa: E402
 
 
 def name_cell(code: str, name: str, m: dict, have: set[str]) -> str:
@@ -192,7 +192,7 @@ def root_index(langs: dict, avail: list[str], en: dict, data: dict, modified: st
 var c=(l[0]||'en').slice(0,2).toLowerCase();if(a.indexOf(c)>=0)location.replace(c+'/');}})();</script>
 </head><body><main id="main" class="wrap picker"><h1><span class="logo">OS<sup>1st</sup></span> Open Source First</h1>
 <p class="lead">{e(s['tagline'])}</p><p>{e(h['lead'])}</p>
-<p><a class="btn pri" href="en/">Read in English</a> <a class="btn" href="en/software/">Explore software</a> <a class="btn" href="en/stakeholders/">Stakeholders</a> <a class="btn" href="en/changelog/">Changelog</a> <a class="btn" href="{REPO}" rel="noopener">GitHub</a></p>
+<p><a class="btn pri" href="en/">Read in English</a> <a class="btn" href="en/changelog/">Changelog</a> <a class="btn" href="{REPO}" rel="noopener">GitHub</a> <a class="btn" href="{CATALOGUE}" rel="noopener">Software catalogue ↗</a></p>
 <h2>Choose your language</h2><ul class="langs">{links}</ul>
 <h2>Country analyses (English)</h2><p class="small">{cl}</p>{an_html}
 {cta(en, "")}
@@ -269,25 +269,8 @@ def main() -> int:
     (OUT / "en" / "changelog" / "index.md").write_text(
         "# Changelog — Open Source First\n\n" + "\n\n".join(f"## {x['title']}\n\n" + html_to_text(x["html"]) for x in entries) + "\n", "utf-8")
     (OUT / "changelog.atom").write_text(atom(entries, modified), "utf-8")
-    cat = json.loads((ROOT / "catalogues" / "catalogues.json").read_text("utf-8"))
-    (OUT / "en" / "catalogues").mkdir(parents=True)
-    khtml, ktitle, kdesc, kurl = catalogues_page(cat, en, avail, modified)
-    (OUT / "en" / "catalogues" / "index.html").write_text(khtml, "utf-8")
-    (OUT / "en" / "catalogues" / "index.md").write_text(f"# {ktitle}\n\nURL: {kurl} · Language: en · Consulted: {cat['consulted']}\n\n{html_to_text(khtml)}\n", "utf-8")
-    shutil.copy(ROOT / "catalogues" / "catalogues.json", OUT / "api" / "catalogues.json")
-    shutil.copy(ROOT / "catalogues" / "catalogues.csv", OUT / "api" / "catalogues.csv")
-    pages.append({"loc": kurl, "lastmod": cat["consulted"], "priority": "0.7"})
-    ents = [json.loads(l) for f in sorted((ROOT / "mapping" / "data").glob("entities-*.jsonl")) for l in f.read_text("utf-8").splitlines() if l.strip()]
-    if ents:
-        (OUT / "en" / "mapping").mkdir(parents=True)
-        mhtml, mtitle, mdesc, murl = mapping_page(ents, en, avail, modified)
-        (OUT / "en" / "mapping" / "index.html").write_text(mhtml, "utf-8")
-        (OUT / "en" / "mapping" / "index.md").write_text(f"# {mtitle}\n\nURL: {murl} · Language: en\n\n{html_to_text(mhtml)}\n", "utf-8")
-        (OUT / "api" / "mapping.json").write_text(json.dumps({"license": "CC BY 4.0", "entities": ents}, ensure_ascii=False), "utf-8")
-        pages.append({"loc": murl, "lastmod": modified, "priority": "0.7"})
     pages.append({"loc": f"{BASE}/en/changelog/", "lastmod": entries[0]["date"] if entries else modified, "priority": "0.5", "freq": "weekly"})
-    views = build_views(en, avail, modified)
-    pages += [v["page"] for v in views]
+    write_redirects(OUT)  # catalogue pages moved to the EU Reuse Software Catalogue (2026-12-14)
 
     (OUT / "index.html").write_text(root_index(langs, avail, en, data, modified, order), "utf-8")
     (OUT / "index.md").write_text(md_pages["en"], "utf-8")
@@ -299,7 +282,7 @@ def main() -> int:
     (OUT / "data.json").write_text(json.dumps(data, ensure_ascii=False, indent=1), "utf-8")
     (OUT / "sitemap.xml").write_text(sitemap(pages), "utf-8")
     (OUT / "robots.txt").write_text(robots(), "utf-8")
-    (OUT / "llms.txt").write_text(llms_txt(en, data, langs, avail, modified, order, bool(CONFIG.get("telegram_url")), extra_analyses, [v["llms"] for v in views]), "utf-8")
+    (OUT / "llms.txt").write_text(llms_txt(en, data, langs, avail, modified, order, bool(CONFIG.get("telegram_url")), extra_analyses), "utf-8")
     full = [f"# {en['site']['doc_title']}\n\nSource: {BASE}/en/ · Snapshot {data['snapshot']} · v{data['version']} · License CC BY 4.0 · Publisher: Hermes Center\n\n"
             + html_to_text((OUT / "en" / "index.html").read_text("utf-8"))]
     full += [f"\n\n---\n\n{md_pages[c['code']]}" for c in order]

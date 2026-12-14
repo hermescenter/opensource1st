@@ -16,6 +16,7 @@ CONFIG = json.loads((ROOT / "site.json").read_text("utf-8"))
 DOMAIN = os.environ.get("OS1ST_DOMAIN", "").strip()
 BASE = f"https://{DOMAIN}" if DOMAIN else CONFIG["base_url"].rstrip("/")
 REPO = CONFIG["repo"]
+CATALOGUE = "https://hermescenter.github.io/eu-reuse-software-catalogue/"  # companion site (catalogue part moved there 2026-12-14)
 OG_IMAGE = "assets/og-image.jpg"  # 1200x630, rendered by scripts/og/render.sh
 LOGO = "assets/logo-512.png"
 PUBLISHER = {"@type": "Organization", "name": "Hermes Center for Transparency and Digital Human Rights",

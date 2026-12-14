@@ -121,8 +121,7 @@ def atom(entries: list[dict], modified: str) -> str:
             f'<link href="{BASE}/en/changelog/"/><author><name>Hermes Center</name></author>{items}</feed>')
 
 
-def llms_txt(en: dict, data: dict, langs: dict, avail: list[str], modified: str, countries: list[dict], has_tg: bool, analyses: list[dict] | None = None,
-             views: list[str] | None = None) -> str:
+def llms_txt(en: dict, data: dict, langs: dict, avail: list[str], modified: str, countries: list[dict], has_tg: bool, analyses: list[dict] | None = None) -> str:
     """llms.txt (https://llmstxt.org): concise, link-rich Markdown entry point for language models."""
     s, h = en["site"], en["hero"]
     tr = "\n".join(f"- [{langs[c]}]({BASE}/{c}/) · [Markdown]({BASE}/{c}/index.md)" for c in avail if c != "en")
@@ -143,9 +142,7 @@ Publisher: Hermes Center for Transparency and Digital Human Rights. Research sna
 - [Full text for LLMs (Markdown)]({BASE}/llms-full.txt): matrix, EU framework, methodology, every country analysis and all sources in one file
 - [English reference edition]({BASE}/en/) · [Markdown]({BASE}/en/index.md)
 - [Changelog]({BASE}/en/changelog/) · [Atom feed]({BASE}/changelog.atom)
-- [Catalogues of reusable open-source software in EU public administrations]({BASE}/en/catalogues/) · [Markdown]({BASE}/en/catalogues/index.md) · [JSON]({BASE}/api/catalogues.json) · [CSV]({BASE}/api/catalogues.csv)
-- [Who publishes open source? Regions, cities and in-house IT companies]({BASE}/en/mapping/) · [Markdown]({BASE}/en/mapping/index.md) · [JSON]({BASE}/api/mapping.json)
-{chr(10).join(views or [])}
+- [EU Reuse Software Catalogue](https://hermescenter.github.io/eu-reuse-software-catalogue/): companion site with the catalogues, software, stakeholders and catalogue-health data formerly published here (moved 2026-12-14)
 
 ## Structured data (JSON)
 

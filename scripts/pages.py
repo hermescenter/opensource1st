@@ -4,7 +4,7 @@ from __future__ import annotations
 import json
 import re
 
-from common import BASE, CONFIG, LICENSE, REPO, ROOT, e, md_inline, paras, table
+from common import BASE, CATALOGUE, CONFIG, REPO, ROOT, e, md_inline, paras
 from seo import dataset_node, graph, head_meta
 
 SECTION_LABELS = [
@@ -46,7 +46,7 @@ def shell(title: str, desc: str, url: str, depth: int, body: str, t: dict, avail
 <a class="skip" href="#main">{e(t['site']['skip'])}</a>
 <header class="top"><div class="wrap row">
 <a class="brand" href="{up}en/"><span class="logo">OS<sup>1st</sup></span><span>{e(t['site']['title'])}</span></a>
-<nav class="topnav"><a href="{up}en/#matrix">Matrix</a><a href="{up}en/catalogues/">Catalogues</a><a href="{up}en/mapping/">Mapping</a><a href="{up}en/software/">Explore</a><a href="{up}en/stakeholders/">Stakeholders</a><a href="{up}en/health/">Health</a><a href="{up}en/catalogue-health/">Catalogue health</a><a href="{up}en/eu-oss/">EU OSS</a><a href="{up}en/changelog/">Changelog</a><a href="{up}en/#contribute">Contribute</a></nav>
+<nav class="topnav"><a href="{up}en/#matrix">Matrix</a><a href="{up}en/changelog/">Changelog</a><a href="{up}en/#contribute">Contribute</a><a href="{CATALOGUE}" rel="noopener">Software catalogue ↗</a></nav>
 </div></header>
 <main id="main" class="wrap">
 {body}
@@ -193,79 +193,3 @@ def analysis_page(a: dict, avail: list[str], modified: str) -> tuple[str, str]:
     out = out.replace("<body>", "<body>" + bar, 1)
     return out, url
 
-
-def catalogues_page(cat: dict, en: dict, avail: list[str], modified: str) -> tuple[str, str, str, str]:
-    """Render the catalogue map page; returns (html, markdown-friendly title, desc, url)."""
-    url = f"{BASE}/en/catalogues/"
-    rows = cat["catalogues"]
-    title = "Catalogues of reusable open-source software in EU public administrations | Open Source First"
-    desc = (f"{len(rows)} catalogues, forges and registries of public-sector software reuse across EU, national, regional and local level: "
-            "owners, access points (web, API, git, open data), entry counts and legal basis. Verified " + cat["consulted"] + ".")
-    def has_api(r):
-        return "yes" if any("API" in a for a in r["access"]) else "no"
-    tbl = table(["Catalogue", "Country", "Level", "Entries", "API", "Status"],
-                [[f'<a href="#{e(r["id"])}">{e(r["name"])}</a>', e(r["country"]), e(r["level"]), e(r["count"]), has_api(r), e(r["status"])] for r in rows])
-    cards = "".join(
-        f'<section id="{e(r["id"])}"><h3>{e(r["name"])}</h3><dl class="facts">'
-        f'<div><dt>Owner</dt><dd>{e(r["owner"])}</dd></div><div><dt>Level / country</dt><dd>{e(r["level"])} · {e(r["country"])}</dd></div>'
-        f'<div><dt>URL</dt><dd><a href="{e(r["url"])}" rel="noopener">{e(r["url"])}</a></dd></div>'
-        f'<div><dt>Access points</dt><dd>{e("; ".join(r["access"]))}</dd></div><div><dt>Lists</dt><dd>{e(r["lists"])}</dd></div>'
-        f'<div><dt>Entries</dt><dd>{e(r["count"])} <span class="small">({e(r["count_basis"])})</span></dd></div>'
-        f'<div><dt>Metadata</dt><dd>{e(r["metadata"])}</dd></div><div><dt>Legal basis / policy</dt><dd>{e(r["policy"])}</dd></div>'
-        f'<div><dt>Status</dt><dd>{e(r["status"])} <span class="small">(consulted {e(r["consulted"])})</span></dd></div></dl>'
-        + (f'<p class="small">{e(r["notes"])}</p>' if r["notes"] else "") + "</section>" for r in rows)
-    body = ('<nav class="crumbs" aria-label="Breadcrumb"><a href="../../">Open Source First</a> › Catalogues</nav>'
-            f'<h1>Catalogues of reusable open-source software</h1><p class="lead">Where EU, national, regional and local administrations publish software for reuse, and how to reach it. '
-            f'Data: <a href="{BASE}/api/catalogues.json">JSON</a> · <a href="{REPO}/tree/main/catalogues" rel="noopener">report and CSV on GitHub</a>. '
-            f'Counts are those returned by the cited API or page on {e(cat["consulted"])}; <em>n/v</em> means not verified. Compiled by an agent, pending human review. '
-            f'How easy each harvested catalogue is to crawl and keep up to date: <a href="../catalogue-health/">catalogue health audit</a>.</p>'
-            f'<h2>Summary</h2>{tbl}<h2>Gaps</h2><p>No catalogue was verified for AT, CY, CZ, GR, HR, HU, IE, LT, LV, LU, MT, RO, SK, SI; this is a research gap, not proof of absence. '
-            f'Regional catalogues (Spanish autonomous communities, German Länder, Italian regions beyond Developers Italia) are largely unmapped. Help: <a href="{REPO}/issues" rel="noopener">open an issue or pull request</a>.</p>'
-            f'<h2>Catalogues</h2>{cards}')
-    ld = graph("en", title, desc, url, modified, "CollectionPage", [("Open Source First", f"{BASE}/en/"), ("Catalogues", url)], avail,
-               extra=[{"@type": "Dataset", "@id": f"{url}#dataset", "name": "Catalogues of reusable open-source software in EU public administrations",
-                       "description": desc, "url": url, "dateModified": cat["consulted"], "license": LICENSE, "isAccessibleForFree": True,
-                       "creator": {"@id": f"{BASE}/#org"}, "publisher": {"@id": f"{BASE}/#org"},
-                       "keywords": ["open source", "software reuse", "public sector", "code repository", "publiccode.yml", "EU"],
-                       "spatialCoverage": {"@type": "Place", "name": "European Union"},
-                       "distribution": [{"@type": "DataDownload", "encodingFormat": "application/json", "contentUrl": f"{BASE}/api/catalogues.json"},
-                                        {"@type": "DataDownload", "encodingFormat": "text/csv", "contentUrl": f"{BASE}/api/catalogues.csv"}]}])
-    return shell(title, desc, url, 2, body, en, avail, ld), title, desc, url
-
-
-def mapping_page(ents: list[dict], en: dict, avail: list[str], modified: str) -> tuple[str, str, str, str]:
-    """Render the regional/city/in-house open-source publication map from mapping/data/entities-*.jsonl."""
-    url = f"{BASE}/en/mapping/"
-    title = "Who publishes open source? Regions, cities and in-house IT companies in the EU | Open Source First"
-    by: dict[str, dict] = {}
-    for x in ents:
-        c = by.setdefault(x["country"], {"n": 0, "pub": 0, "cand": 0, "inh": 0, "inh_pub": 0})
-        c["n"] += 1
-        c["pub"] += x["oss_status"] == "publishes" and x["level"] != "inhouse"
-        c["cand"] += x["oss_status"] == "candidate"
-        if x["level"] == "inhouse":
-            c["inh"] += 1
-            c["inh_pub"] += x["oss_status"] == "publishes"
-    tot = {k: sum(v[k] for v in by.values()) for k in ("n", "pub", "cand", "inh", "inh_pub")}
-    desc = (f"{tot['n']} public bodies and in-house IT companies mapped across {len(by)} countries; {tot['pub']} administrations and {tot['inh_pub']} in-house companies "
-            "with verified open-source publication. Method reproducible with any LLM; unverified claims are not published as fact.")
-    tbl = table(["Country", "Entities", "Publish OSS (verified)", "Candidates", "In-house companies", "…publishing OSS"],
-                [[e(k), v["n"], v["pub"], v["cand"], v["inh"], v["inh_pub"]] for k, v in sorted(by.items())] +
-                [["<strong>Total</strong>", tot["n"], tot["pub"], tot["cand"], tot["inh"], tot["inh_pub"]]])
-    pubs = sorted((x for x in ents if x["oss_status"] == "publishes"), key=lambda x: (x["country"], x["level"], x["name"]))
-    def links(x):
-        return " ".join(f'<a href="{e(u)}" rel="noopener">{e(u.split("//")[-1])}</a>' for u in x.get("forge_urls", [])[:3])
-    rows = table(["Country", "Level", "Body", "Forge / catalogue"], [[e(x["country"]), e(x["level"]), e(x["name"]), links(x)] for x in pubs])
-    body = ('<nav class="crumbs" aria-label="Breadcrumb"><a href="../../">Open Source First</a> › Mapping</nav>'
-            '<h1>Who publishes open source for reuse?</h1><p class="lead">National governments, regions, the largest cities and publicly owned in-house IT companies in the EU, '
-            f'with evidence of open-source publication. Data: <a href="{BASE}/api/mapping.json">JSON</a> · <a href="{REPO}/blob/main/mapping/METHODOLOGY.md" rel="noopener">methodology</a> (repeatable with other LLMs). '
-            'Agent-compiled, pending human review. <em>No result</em> is a research gap, not proof of absence; LLM-proposed links count only after being opened and checked.</p>'
-            f'<h2>Summary by country</h2>{tbl}<h2>Verified publishers</h2>{rows}'
-            f'<h2>Limits</h2><p>Only ChatGPT (and DeepSeek in part) could be used so far; other LLMs are queued (<a href="{REPO}/blob/main/mapping/LLM-REVIEW-TODO.md" rel="noopener">task list</a>). '
-            'City lists for some countries are estimates and need checking against official statistics.</p>')
-    ld = graph("en", title, desc, url, modified, "CollectionPage", [("Open Source First", f"{BASE}/en/"), ("Mapping", url)], avail,
-               extra=[{"@type": "Dataset", "@id": f"{url}#dataset", "name": "Open-source publication by EU public administrations and in-house IT companies",
-                       "description": desc, "url": url, "license": LICENSE, "isAccessibleForFree": True, "creator": {"@id": f"{BASE}/#org"},
-                       "publisher": {"@id": f"{BASE}/#org"}, "spatialCoverage": {"@type": "Place", "name": "European Union"},
-                       "distribution": [{"@type": "DataDownload", "encodingFormat": "application/json", "contentUrl": f"{BASE}/api/mapping.json"}]}])
-    return shell(title, desc, url, 2, body, en, avail, ld), title, desc, url
