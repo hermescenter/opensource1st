@@ -13,7 +13,7 @@ CFG = Path.home() / ".config" / "opensource1st-bot"
 TOKEN = (CFG / "token").read_text().strip()
 ENV = dict(l.split("=", 1) for l in (CFG / "env").read_text().splitlines() if "=" in l) if (CFG / "env").exists() else {}
 STATE = CFG / "state.json"
-SITE = "https://hermescenter.github.io/opensource1st/"
+SITE = "https://opensource1st.eu/"
 REPO = "https://github.com/hermescenter/opensource1st"
 CAT = "https://hermescenter.github.io/eu-reuse-software-catalogue/"
 NOISE = re.compile(r"^(SNAPSHOTS:|access index regenerated|Merge |indexes regenerated)", re.I)

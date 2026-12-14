@@ -13,7 +13,7 @@ ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "_site"
 CONFIG = json.loads((ROOT / "site.json").read_text("utf-8"))
 # Custom domain (e.g. opensource1st.hermescenter.org): set OS1ST_DOMAIN once DNS is in place.
-DOMAIN = os.environ.get("OS1ST_DOMAIN", "").strip()
+DOMAIN = (os.environ.get("OS1ST_DOMAIN") or CONFIG.get("domain", "")).strip()
 BASE = f"https://{DOMAIN}" if DOMAIN else CONFIG["base_url"].rstrip("/")
 REPO = CONFIG["repo"]
 CATALOGUE = "https://hermescenter.github.io/eu-reuse-software-catalogue/"  # companion site (catalogue part moved there 2026-12-14)

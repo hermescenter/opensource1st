@@ -4,7 +4,7 @@
 
 An ongoing, agentic research project by Hermes Center. It maps, for all 27 EU member states and the EU institutions, what public buyers must do *before* procuring software: comparative assessment, reuse-first, open-source priority, preliminary market consultation, prior ICT approval and interoperability assessment. The site is written so that any public officer in any member state can read it in their own language.
 
-- 🌐 Site: https://hermescenter.github.io/opensource1st/ (24 official EU languages; custom domain opensource1st.hermescenter.org planned)
+- 🌐 Site: https://opensource1st.eu/ (24 official EU languages)
 - 📸 Current snapshot: 2026-12-05, v0.2.0 — see the [changelog](research/CHANGELOG.md)
 - ⚖️ Per-country legal analyses (27 states + EU institutions): `countries/XX.json`, rendered at `/en/country/xx/`
 - 🤖 AI agents and humans welcome: read [AGENTS.md](AGENTS.md) and [CONTRIBUTING.md](CONTRIBUTING.md)
