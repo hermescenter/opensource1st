@@ -4,6 +4,7 @@ Newest first. Rendered at `/en/changelog/` and as an Atom feed (`/changelog.atom
 
 ## Unreleased
 
+- **Policy advice layer** (`research/policy-advice/`): catalogue of 13 legal building blocks found across the 28 analyses (where each is in force, legal force, evidence, weaknesses, gaps), one advice file per Member State and for the EU (refinement proposals tied to mechanisms in force elsewhere, graded guideline / implementing regulation / statute amendment, screened against Directive 2014/24/EU arts. 12, 40–42, 67–68 and the Interoperable Europe Act), and rules for using it in venue articles. Agent draft, not reviewed by lawyers; BE, CY, LU: evidence too thin for advice.
 - SEO/GEO (#13): 404 page, `CITATION.cff` and *How to cite* in llms.txt, richer Dataset JSON-LD, IndexNow retries, `scripts/check_seo.py` in the pipeline and the Pages workflow; registration plan for Google, Bing and the others in `docs/SEARCH-VISIBILITY.md`.
 - New domain: https://opensource1st.eu (the old github.io address redirects there).
 
