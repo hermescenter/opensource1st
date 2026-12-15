@@ -31,7 +31,7 @@ Every article carries at least one original visual that adds information, not de
 - flow diagram of what a contracting authority must do and document before buying software;
 - table comparing the national rule with two or three neighbours or with EU law.
 
-Requirements: built from the project data (script or SVG in the repo, reproducible), caption with source and date, CC BY 4.0, alt text, colour-blind-safe palette, legible in print and at phone width, in the venue's language, in the format the venue asks for (PNG/SVG/PDF, resolution).
+Requirements: follow the house style in `figures/STYLE.md`: figures must not look like ChatGPT/Claude output or chart-tool defaults. They are built from the project data (script or SVG in the repo, reproducible), caption with source and date, CC BY 4.0, alt text, colour-blind-safe palette, legible in print and at phone width, in the venue's language, in the format the venue asks for (PNG/SVG/PDF, resolution).
 
 ## 4. Byline, AI disclosure, language and review (decided by Fabio, 2026-12-15)
 
@@ -42,7 +42,13 @@ Requirements: built from the project data (script or SVG in the repo, reproducib
   1. anti-slop pass against section 2;
   2. fact-check against `countries/XX.json`, `data.json` and the primary texts;
   3. for every text **not in English**: cross-review by at least two *other* AI systems (e.g. ChatGPT, DeepSeek, Gemini, Mistral in the shared browser) asked for naturalness, national legal terminology, errors of law and machine-sounding passages; fixes applied, and the reviews kept with the draft;
-  4. a native-speaking lawyer of that jurisdiction when available.
+  4. **style pass on a separate model** (e.g. an open-weight Qwen model run on our own infrastructure, or Qwen/DeepSeek in the browser):
+     - a semantic check that meaning, citations and legal terms are unchanged;
+     - a rewrite of passages that read as machine-written (rhythm, stock phrases, symmetry, over-hedging);
+     - a before/after reading with an AI-writing detector, used as a style indicator only.
+
+     This pass improves the writing. It never replaces the AI disclosure, and it is never used to place a text with a venue that refuses AI-assisted writing (*human text only*).
+  5. a native-speaking lawyer of that jurisdiction when available.
 
 ## 5. What every article must contain
 
