@@ -17,7 +17,17 @@ DOMAIN = (os.environ.get("OS1ST_DOMAIN") or CONFIG.get("domain", "")).strip()
 BASE = f"https://{DOMAIN}" if DOMAIN else CONFIG["base_url"].rstrip("/")
 REPO = CONFIG["repo"]
 CATALOGUE = "https://hermescenter.github.io/eu-reuse-software-catalogue/"  # companion site (catalogue part moved there 2026-12-14)
-OG_IMAGE = "assets/og-image.jpg"  # 1200x630, rendered by scripts/og/render.sh
+OG_IMAGE = "assets/og-image.jpg"  # 1200x630 fallback, rendered by scripts/og/render.sh
+
+
+def og_image(lang: str, url: str = "") -> str:
+    """Social preview for a page (issue #18): the country card on /en/country/<cc>/, else the page language's card
+    (assets/og/<lang>.jpg, rendered by scripts/og/og_langs.py), else the English one, else the old fallback."""
+    m = re.search(r"/country/([a-z]{2})/", url)
+    for rel in ([f"assets/og/country-{m.group(1)}.jpg"] if m else []) + [f"assets/og/{lang}.jpg", "assets/og/en.jpg"]:
+        if (ROOT / rel).exists():
+            return rel
+    return OG_IMAGE
 LOGO = "assets/logo-512.png"
 PUBLISHER = {"@type": "Organization", "name": "Hermes Center for Transparency and Digital Human Rights",
              "url": "https://www.hermescenter.org/"}

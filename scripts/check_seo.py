@@ -56,6 +56,13 @@ def main() -> int:
         for tag in ('<meta name="description"', 'property="og:image"', "<title>"):
             if tag not in s:
                 errs.append(f"{rel}: missing {tag}")
+        og = re.search(r'property="og:image" content="([^"]+)"', s)
+        lang = (re.search(r'<html lang="([^"]+)"', s) or [None, "en"])[1]
+        if og:  # #18: the preview exists and speaks the page's language (country cards are English, like their pages)
+            if not og.group(1).startswith(BASE + "/") or not (OUT / og.group(1)[len(BASE) + 1:]).exists():
+                errs.append(f"{rel}: og:image {og.group(1)} not in the build")
+            elif "/assets/og/" in og.group(1) and not re.search(rf"/assets/og/({lang}|country-[a-z]{{2}})\.jpg$", og.group(1)):
+                errs.append(f"{rel}: og:image {og.group(1)} is not in the page language ({lang})")
         blocks = re.findall(r'<script type="application/ld\+json">(.*?)</script>', s, re.S)
         if not blocks:
             errs.append(f"{rel}: no JSON-LD")

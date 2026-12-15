@@ -4,7 +4,8 @@ from __future__ import annotations
 import json
 from xml.sax.saxutils import escape as xesc
 
-from common import (BASE, CONFIG, LICENSE, LOCALES, LOGO, OG_IMAGE, PUBLISHER, REPO, e)
+import re
+from common import (BASE, CONFIG, LICENSE, LOCALES, LOGO, PUBLISHER, REPO, e, og_image)
 
 BOTS = ["Googlebot", "Bingbot", "YandexBot", "DuckDuckBot", "Applebot", "Applebot-Extended", "Qwantify",
         "SeznamBot", "NaverBot", "Yeti", "Baiduspider", "GPTBot", "OAI-SearchBot", "ChatGPT-User", "ClaudeBot",
@@ -30,7 +31,7 @@ def graph(lang: str, title: str, desc: str, url: str, modified: str, kind: str, 
           avail: list[str], extra: list[dict] | None = None, in_language: str | None = None,
           page_extra: dict | None = None) -> dict:
     """JSON-LD @graph: Organization + WebSite + page + BreadcrumbList (+ extra nodes such as Dataset/Legislation)."""
-    img = {"@type": "ImageObject", "url": f"{BASE}/{OG_IMAGE}", "width": 1200, "height": 630}
+    img = {"@type": "ImageObject", "url": f"{BASE}/{og_image(lang, url)}", "width": 1200, "height": 630}
     site = {"@type": "WebSite", "@id": f"{BASE}/#website", "url": f"{BASE}/", "name": "Open Source First", "alternateName": "Open Source First: comparative analysis of pre-market software evaluation in EU public procurement",
             "publisher": {"@id": f"{BASE}/#org"}, "inLanguage": avail, "license": LICENSE}
     page = {"@type": kind, "@id": f"{url}#page", "url": url, "name": title, "headline": title[:110], "description": desc,
@@ -69,7 +70,7 @@ def dataset_node(desc: str, modified: str, n_countries: int, version: str) -> di
 def head_meta(lang: str, title: str, desc: str, url: str, avail: list[str], ld: dict, md_href: str | None = None,
               og_lang_alts: bool = True) -> str:
     """Open Graph, Twitter card, robots, verification, alternates and JSON-LD for one page."""
-    img = f"{BASE}/{OG_IMAGE}"
+    img = f"{BASE}/{og_image(lang, url)}"
     alt_loc = "".join(f'<meta property="og:locale:alternate" content="{LOCALES[c]}">' for c in avail if c != lang and c in LOCALES) \
         if og_lang_alts else ""
     ver = CONFIG.get("verification", {})
@@ -103,7 +104,8 @@ def sitemap(pages: list[dict]) -> str:
     out = []
     for p in pages:
         alts = "".join(f'<xhtml:link rel="alternate" hreflang="{h}" href="{u}"/>' for h, u in p.get("alternates", {}).items())
-        img = f"<image:image><image:loc>{BASE}/{OG_IMAGE}</image:loc></image:image>"
+        lang = (re.match(rf"{re.escape(BASE)}/([a-z]{{2}})/", p["loc"]) or [None, "en"])[1]
+        img = f"<image:image><image:loc>{BASE}/{og_image(lang, p['loc'])}</image:loc></image:image>"
         out.append(f"<url><loc>{p['loc']}</loc><lastmod>{p['lastmod']}</lastmod><changefreq>{p.get('freq', 'monthly')}</changefreq>"
                    f"<priority>{p['priority']}</priority>{alts}{img}</url>")
     return ('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" '
