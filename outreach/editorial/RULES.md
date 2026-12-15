@@ -33,17 +33,30 @@ Every article carries at least one original visual that adds information, not de
 
 Requirements: built from the project data (script or SVG in the repo, reproducible), caption with source and date, CC BY 4.0, alt text, colour-blind-safe palette, legible in print and at phone width, in the venue's language, in the format the venue asks for (PNG/SVG/PDF, resolution).
 
-## 4. Language and review
+## 4. Byline, AI disclosure, language and review (decided by Fabio, 2026-12-15)
 
-- Written in the venue's language from the start (not translated from English), or in English for international venues.
-- **Human review is mandatory before any pitch or submission:** a native speaker for the language and, for the legal content, a lawyer of that jurisdiction when available (otherwise the text says the analysis is preliminary and invites review).
-- Byline: human authors decided by Hermes Center. AI assistance is disclosed as each venue's AI policy requires (the venue record has `ai_policy`); where a venue forbids AI-assisted writing, we either do not submit there or the text is written by the human author.
+- **Byline:** always *Fabio Pietrosanti*, affiliation *Hermes Center for Transparency and Digital Human Rights* (bio in `bio.md`, adapted to the venue's word limit).
+- **AI disclosure at the end of every article**, adapted to the venue's policy (`ai_policy`) and language. Reference text: "AI systems were used in the research for comparative evaluation and analysis (collection and cross-checking of sources across the Member States); the legal analysis, the argument and the text are the author's responsibility." Venues marked *human text only* in `VENUES.md` (AI-written text refused): submit there only a text written by the author himself, or skip them.
+- **Language:** written in the venue's language from the start (not translated from English), or in English for international venues.
+- **Review before anything goes out:**
+  1. anti-slop pass against section 2;
+  2. fact-check against `countries/XX.json`, `data.json` and the primary texts;
+  3. for every text **not in English**: cross-review by at least two *other* AI systems (e.g. ChatGPT, DeepSeek, Gemini, Mistral in the shared browser) asked for naturalness, national legal terminology, errors of law and machine-sounding passages; fixes applied, and the reviews kept with the draft;
+  4. a native-speaking lawyer of that jurisdiction when available.
 
-## 5. Process and ethics
+## 5. What every article must contain
 
-- **Nothing is sent to a venue without Fabio's explicit OK** (per pitch and per submission).
-- Drafts stay private (`~/outreach-private/editorial/`) until published: a public draft can count as prior publication.
-- One pitch at a time per venue; respect exclusivity periods; do not pitch the same article to two venues simultaneously unless both accept non-exclusive submissions.
-- Contact through the route the venue publishes (submission form, editorial address, call for papers); no personal addresses scraped; addresses live only in the private registry.
-- Every article ends with the call for contributions: concrete (check your country's analysis at its URL, propose sources, review a translation), with the GitHub and Telegram links.
-- After publication: link it from the site (coverage list), record it in `outreach/editorial/PUBLISHED.md`, and update the country analysis if readers' feedback brings new sources.
+1. **The collaborative frame:** a research project open to review and contribution, not a finished verdict. Invite readers (lawyers, officials, academics) to check and complete their country's analysis.
+2. **Both projects:** *Open Source First* (the comparative legal analysis, https://opensource1st.eu) and the *EU Reuse Software Catalogue* (more than 35,000 public-sector software records across 50+ catalogues, the practical tool for the evaluation the law asks for). **No article goes out before the catalogue has its definitive domain.**
+3. **Digital sovereignty, concretely:** how a pre-purchase evaluation system should work to be effective (evidence, publication, review, reuse catalogues with legal effect, exit/lock-in), not slogans.
+4. **Policy advice:** the refinement lines for the venue's country, taken from `research/policy-advice/<CC>.md`, and each one tied to a mechanism already in force in another Member State. Example: what France could take from Italy's binding comparative assessment, or what Italy could take from Portugal's binding prior opinion. Add the EU line from `research/policy-advice/EU.md` and the pending EU procurement reform.
+5. **The call for contributions:** the country page URL, the GitHub repository, the Telegram group.
+
+## 6. Cadence, sending and ethics
+
+- **Cadence:** at least two articles proposed or published every week, staggered across countries and venue types. Do not send a burst to every mapped venue in one week; quality and one-venue-one-angle come first.
+- **Sending:** done by the agent in Fabio's name. Fabio gave the instruction on 2026-12-15 ("devi fare tutto tu"). E-mail goes from the hermescenter.org mailbox through the API access Fabio provides; web forms and journal platforms (OJS etc.) are filled by the agent, with author accounts in Fabio's name. The first weekly batch is shown to Fabio before sending; afterwards the weekly plan is reported in the project chat.
+- **Drafts stay private** (`~/outreach-private/editorial/`) until published: a public draft can count as prior publication.
+- **One pitch at a time per venue.** Respect exclusivity periods; do not pitch the same article to two venues at once unless both accept non-exclusive submissions.
+- **Contact only through the route the venue publishes** (submission form, editorial address, call for papers). Do not scrape personal addresses. Addresses live only in the private registry.
+- **After publication:** link the article from the site's coverage list, record it in `outreach/editorial/PUBLISHED.md`, and update the country analysis if readers' feedback brings new sources.
