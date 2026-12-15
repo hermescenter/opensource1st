@@ -11,7 +11,7 @@ An ongoing, agentic research project by Hermes Center. It maps, for all 27 EU me
 
 ## About the name
 
-*Open Source First* is the project's name, not its conclusion. The research describes, neutrally and with official sources, what each jurisdiction requires before buying software: comparative assessment, reuse, open-source priority where it exists, market consultation, prior ICT approval. Categories describe the character of a rule, not a ranking. The name states the policy question the project cares about: whether public bodies look at reusable and open-source options *first*, before procuring. The software catalogue that used to live here is now a separate project: [EU Reuse Software Catalogue](https://hermescenter.github.io/eu-reuse-software-catalogue/).
+*Open Source First* is the project's name, not its conclusion. The research describes, neutrally and with official sources, what each jurisdiction requires before buying software: comparative assessment, reuse, open-source priority where it exists, market consultation, prior ICT approval. Categories describe the character of a rule, not a ranking. The name states the policy question the project cares about: whether public bodies look at reusable and open-source options *first*, before procuring. The software catalogue that used to live here is now a separate project: [EU Reuse Software Catalogue](https://eureuse.eu/).
 
 ## Structure
 

@@ -15,7 +15,7 @@ ENV = dict(l.split("=", 1) for l in (CFG / "env").read_text().splitlines() if "=
 STATE = CFG / "state.json"
 SITE = "https://opensource1st.eu/"
 REPO = "https://github.com/hermescenter/opensource1st"
-CAT = "https://hermescenter.github.io/eu-reuse-software-catalogue/"
+CAT = "https://eureuse.eu/"
 NOISE = re.compile(r"^(SNAPSHOTS:|access index regenerated|Merge |indexes regenerated)", re.I)
 
 def api(method, data=None, files=None):

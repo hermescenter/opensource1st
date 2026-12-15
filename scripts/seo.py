@@ -154,7 +154,7 @@ Publisher: Hermes Center for Transparency and Digital Human Rights. Research sna
 - [Full text for LLMs (Markdown)]({BASE}/llms-full.txt): matrix, EU framework, methodology, every country analysis and all sources in one file
 - [English reference edition]({BASE}/en/) · [Markdown]({BASE}/en/index.md)
 - [Changelog]({BASE}/en/changelog/) · [Atom feed]({BASE}/changelog.atom)
-- [EU Reuse Software Catalogue](https://hermescenter.github.io/eu-reuse-software-catalogue/): companion site with the catalogues, software, stakeholders and catalogue-health data formerly published here (moved 2026-12-14)
+- [EU Reuse Software Catalogue](https://eureuse.eu/): companion site with the catalogues, software, stakeholders and catalogue-health data formerly published here (moved 2026-12-14)
 
 ## Structured data (JSON)
 

@@ -13,7 +13,7 @@ import json
 import sys
 from pathlib import Path
 
-NEW = "https://hermescenter.github.io/eu-reuse-software-catalogue"
+NEW = "https://eureuse.eu"
 PAGES = ["en/software/", "en/stakeholders/", "en/catalogues/", "en/mapping/", "en/health/",
          "en/catalogue-health/", "en/eu-oss/", "en/eu-oss/plan/"]
 DATA = ["api/catalogues.json", "api/catalogues.csv", "api/mapping.json", "api/software.json", "api/software/",
