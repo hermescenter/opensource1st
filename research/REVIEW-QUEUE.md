@@ -6,7 +6,7 @@ Country analyses are agent-drafted. A human reviewer decides, per row below, whe
 
 | Code | Status | Confidence | Matrix entry check | Category (matrix → analysis) | Open questions |
 |---|---|---|---|---|---|
-| AT | agent-draft | medium | corrected | D → BD | 5 |
+| AT | agent-draft | medium | corrected | D → BD | 7 |
 | BE | agent-draft | low | uncertain | – | 4 |
 | BG | agent-draft | medium | confirmed | – | 5 |
 | CY | agent-draft | low | uncertain | – | 4 |
@@ -41,9 +41,9 @@ Country analyses are agent-drafted. A human reviewer decides, per row below, whe
 
 **Current:** Interoperability framework; OSS and total cost of ownership are default considerations for new public-service projects, according to the Commission country profile. Not a verified statutory comparison duty.
 
-**Proposed:** No statutory OSS priority or comparison duty identified. Federal policy: CDO-group OSS guidelines (2025), E-Government Strategy 2023, 2023 parliamentary resolution, Nov 2025 cabinet memo on digital sovereignty proposing BVergG changes. BVergG 2018 § 106 requires product-neutral specifications. Not a verified statutory duty.
+**Proposed:** No statutory OSS priority or comparison duty identified. Federal policy: OSS guideline for the federal administration (2024), E-Government Strategy 2023, Nationalrat resolutions of 2023 and 12 Dec 2025, cabinet memo of 12 Nov 2025 on digital sovereignty (BVergG anchoring still under examination, Progress Report May 2026). BVergG 2018 § 106 requires product-neutral specifications; § 24 allows optional prior market consultation. Not a verified statutory duty.
 
-**Why:** Existing row (interoperability framework, OSS and TCO as default considerations per the Commission profile; not a verified statutory comparison duty) is consistent with what was found, but is outdated: it omits the federal OSS guidelines (2025), the 2023 parliamentary resolution, and the Ministerrat memo of 12 Nov 2025 on digital sovereignty. 'Default consideration' was not verifiable from primary texts.
+**Why:** Existing row (interoperability framework, OSS and TCO as default considerations per the Commission profile; not a verified statutory comparison duty) is consistent with what was found, but is outdated: it omits the federal OSS guideline (published 2024), the 2023 parliamentary resolution, and the Ministerrat memo of 12 Nov 2025 on digital sovereignty. 'Default consideration' was not verifiable from primary texts. Re-check 16 Dec 2026: the BVergG sovereignty/open-source anchor proposed in the memo is not enacted (BVergG consolidated 16 Dec 2026, last amendment BGBl. I Nr. 8/2026); the Nationalrat resolved on 12 Dec 2025 that the memo's measures be implemented; the First Progress Report (27 May 2026) lists procurement-law anchoring as 'under examination'.
 
 ### CZ — Czechia
 
