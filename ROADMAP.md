@@ -66,4 +66,4 @@ Agreed in `research/BACKLOG.md`, no date yet. Good places to start for new contr
 
 ## Companion project
 
-Catalogues of reusable public software, public bodies and the EU OSS Catalogue study have their own roadmap in the [EU Reuse Software Catalogue](https://github.com/hermescenter/eu-reuse-software-catalogue/blob/main/docs/ROADMAP.md).
+Catalogues of reusable public software, public bodies and the EU OSS Catalogue study have their own roadmap in the [EU Reuse Software Catalogue](https://eureuse.eu/en/roadmap/).

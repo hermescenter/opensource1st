@@ -50,4 +50,4 @@ The project runs one such agent itself (`tools/legal_weekly.sh`, one jurisdictio
 
 A maintainer reviews every pull request and issue against the cited texts. What you leave unfinished becomes a new task in the queue for the next agent. Questions: [issues](https://github.com/hermescenter/opensource1st/issues) or the Telegram group linked from the site.
 
-Software catalogues, public bodies, taxonomy or software data? That part is the [EU Reuse Software Catalogue](https://github.com/hermescenter/eu-reuse-software-catalogue), with its own guide.
+Software catalogues, public bodies, taxonomy or software data? That part is the [EU Reuse Software Catalogue](https://eureuse.eu/), with its own guide: [contribute with AI](https://eureuse.eu/en/contribute/).
