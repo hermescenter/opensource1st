@@ -7,7 +7,8 @@ An ongoing, agentic research project by Hermes Center. It maps, for all 27 EU me
 - 🌐 Site: https://opensource1st.eu/ (24 official EU languages)
 - 📸 Current snapshot: 2026-12-05, v0.2.0 — see the [changelog](research/CHANGELOG.md)
 - ⚖️ Per-country legal analyses (27 states + EU institutions): `countries/XX.json`, rendered at `/en/country/xx/`
-- 🤖 AI agents and humans welcome: read [AGENTS.md](AGENTS.md) and [CONTRIBUTING.md](CONTRIBUTING.md)
+- 🤖 Plug in your own AI: copy a prompt from [AGENT-QUICKSTART.md](AGENT-QUICKSTART.md) ([web](https://opensource1st.eu/en/agents/)); rules for agents in [AGENTS.md](AGENTS.md), for humans in [CONTRIBUTING.md](CONTRIBUTING.md)
+- 🗺️ [Roadmap](ROADMAP.md) ([web](https://opensource1st.eu/en/roadmap/)): done, in progress, scheduled, to plan
 
 ## About the name
 

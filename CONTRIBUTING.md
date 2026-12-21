@@ -8,9 +8,9 @@ Thank you! This is a living research project; every correction makes it more use
 |---|---|
 | A public officer, lawyer or procurement expert | Check the analysis of **your country** (`countries/XX.json`, rendered at `/en/country/xx/`), tell us what is wrong, outdated or missing; add sources in your official language. |
 | A native speaker / legal translator | Review your language edition (`i18n/<lang>.json`) — see `research/prompts/translation-review.md`; record findings in `research/TRANSLATION-REVIEW.md`. |
-| A researcher | Pick an item from `research/BACKLOG.md`: regional law, case law, audit reports, practice and compliance. |
+| A researcher | Pick an item from the **[roadmap](ROADMAP.md)** or `research/BACKLOG.md`: regional law, case law, audit reports, practice and compliance. |
 | A developer | Improve the build (`scripts/`), accessibility, SEO/LLM files, tests. |
-| Running an AI agent | Read **[AGENTS.md](AGENTS.md)** and use the ready-made prompts in `research/prompts/`. Disclose the model in the PR. |
+| Using an AI (any LLM or coding agent) | Copy a ready-made prompt from **[AGENT-QUICKSTART.md](AGENT-QUICKSTART.md)** (also at https://opensource1st.eu/en/agents/): with repository access you get a pull request, with a plain chat assistant you get an issue. Disclose the model. |
 | Just curious | Open an issue; join the community channel linked on the site. |
 
 ## Rules of the road

@@ -5,7 +5,7 @@ Reads ``data.json`` (language-neutral facts), ``i18n/<lang>.json`` (all translat
 ``countries/*.json`` (per-jurisdiction legal analyses) and writes into ``_site/``:
 
 * ``<lang>/index.html`` (+ ``index.md``) for every language, and a root landing page / language picker;
-* ``en/country/<cc>/`` analysis pages, ``en/changelog/``, ``changelog.atom``;
+* ``en/country/<cc>/`` analysis pages, ``en/changelog/``, ``changelog.atom``, ``en/roadmap/``, ``en/agents/``;
 * ``api/countries.json`` and ``api/countries/<cc>.json``, ``data.json``;
 * ``sitemap.xml`` (hreflang + images + lastmod), ``robots.txt``, ``llms.txt``, ``llms-full.txt``, IndexNow key file.
 
@@ -19,7 +19,7 @@ import sys
 
 sys.path.insert(0, str(__import__("pathlib").Path(__file__).resolve().parent))
 from common import BASE, CATALOGUE, CONFIG, DOMAIN, OUT, REPO, ROOT, e, html_to_text, last_modified, merge, rich, table  # noqa: E402
-from pages import analysis_page, changelog_page, country_page, cta, parse_changelog  # noqa: E402
+from pages import DOC_PAGES, analysis_page, changelog_page, country_page, cta, doc_page, parse_changelog  # noqa: E402
 from seo import atom, dataset_node, graph, head_meta, llms_txt, robots, sitemap  # noqa: E402
 from redirects import write_redirects  # noqa: E402
 
@@ -163,7 +163,7 @@ def page(lang: str, t: dict, data: dict, langs: dict, avail: list[str], modified
 <ol class="refs">{reflist}</ol><p class="note">{e(rf['verification'])}</p></section>
 {cta(t, "../")}
 </main>
-<footer class="foot"><div class="wrap">{e(s['footer'])} · <a href="{REPO}">GitHub</a> · <a href="../en/changelog/" hreflang="en">{e(t['cta']['changelog'])}</a></div></footer>
+<footer class="foot"><div class="wrap">{e(s['footer'])} · <a href="{REPO}">GitHub</a> · <a href="../en/changelog/" hreflang="en">{e(t['cta']['changelog'])}</a> · <a href="../en/roadmap/" hreflang="en">Roadmap</a> · <a href="../en/agents/" hreflang="en">{e(t['cta']['agents'])}</a></div></footer>
 <script>window.I18N={strings};</script><script src="../assets/app.js"></script>
 </body></html>"""
 
@@ -192,7 +192,7 @@ def root_index(langs: dict, avail: list[str], en: dict, data: dict, modified: st
 var c=(l[0]||'en').slice(0,2).toLowerCase();if(a.indexOf(c)>=0)location.replace(c+'/');}})();</script>
 </head><body><main id="main" class="wrap picker"><h1><span class="logo">OS<sup>1st</sup></span> Open Source First</h1>
 <p class="lead">{e(s['tagline'])}</p><p>{e(h['lead'])}</p>
-<p><a class="btn pri" href="en/">Read in English</a> <a class="btn" href="en/changelog/">Changelog</a> <a class="btn" href="{REPO}" rel="noopener">GitHub</a> <a class="btn" href="{CATALOGUE}" rel="noopener">Software catalogue ↗</a></p>
+<p><a class="btn pri" href="en/">Read in English</a> <a class="btn" href="en/roadmap/">Roadmap</a> <a class="btn" href="en/changelog/">Changelog</a> <a class="btn" href="en/agents/">Contribute with your AI</a> <a class="btn" href="{REPO}" rel="noopener">GitHub</a> <a class="btn" href="{CATALOGUE}" rel="noopener">Software catalogue ↗</a></p>
 <h2>Choose your language</h2><ul class="langs">{links}</ul>
 <h2>Country analyses (English)</h2><p class="small">{cl}</p>{an_html}
 {cta(en, "")}
@@ -285,6 +285,12 @@ def main() -> int:
         "# Changelog — Open Source First\n\n" + "\n\n".join(f"## {x['title']}\n\n" + html_to_text(x["html"]) for x in entries) + "\n", "utf-8")
     (OUT / "changelog.atom").write_text(atom(entries, modified), "utf-8")
     pages.append({"loc": f"{BASE}/en/changelog/", "lastmod": entries[0]["date"] if entries else modified, "priority": "0.5", "freq": "weekly"})
+    for src, (path, *_rest) in DOC_PAGES.items():  # roadmap and agent guide (#20)
+        dhtml, durl, dmd = doc_page(src, en, avail, modified)
+        (OUT / path).mkdir(parents=True, exist_ok=True)
+        (OUT / path / "index.html").write_text(dhtml, "utf-8")
+        (OUT / path / "index.md").write_text(dmd, "utf-8")
+        pages.append({"loc": durl, "lastmod": modified, "priority": "0.6", "freq": "weekly"})
     write_redirects(OUT)  # catalogue pages moved to the EU Reuse Software Catalogue (2026-12-14)
 
     (OUT / "index.html").write_text(root_index(langs, avail, en, data, modified, order), "utf-8")

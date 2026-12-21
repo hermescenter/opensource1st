@@ -1,0 +1,35 @@
+name: AI-assisted review of a country analysis
+description: Paste the answer your AI assistant gave with the prompt in AGENT-QUICKSTART.md (case B)
+title: "[AI review] XX: "
+labels: [ai-review]
+body:
+  - type: markdown
+    attributes:
+      value: "Prompt and rules: [AGENT-QUICKSTART.md](https://github.com/hermescenter/opensource1st/blob/main/AGENT-QUICKSTART.md). No personal names or e-mail addresses, please."
+  - type: input
+    id: country
+    attributes: {label: Country (ISO code or EU)}
+    validations: {required: true}
+  - type: input
+    id: model
+    attributes: {label: Model and version, placeholder: "e.g. Mistral Large 3, ChatGPT 5.5, Qwen3 32B local"}
+    validations: {required: true}
+  - type: dropdown
+    id: web
+    attributes:
+      label: Did the model open web pages?
+      options: ["Yes, it opened the sources", "No, it answered from memory", "Not sure"]
+    validations: {required: true}
+  - type: dropdown
+    id: checked
+    attributes:
+      label: Did you check the cited sources yourself?
+      options: ["Yes, all", "Some", "No"]
+    validations: {required: true}
+  - type: textarea
+    id: answer
+    attributes: {label: The answer (corrections, missing rules, doubts), render: markdown}
+    validations: {required: true}
+  - type: textarea
+    id: notes
+    attributes: {label: Your notes, description: "Anything you know as a practitioner, and any conflict of interest."}

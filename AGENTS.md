@@ -20,6 +20,8 @@ Open Source First is a living, **agent-assisted** comparative research project o
 | `i18n/<lang>.json` | 23 translations, same keys as English (`check_i18n.py` enforces it) |
 | `countries/XX.json` | Per-jurisdiction legal analysis (schema: `research/COUNTRY-SCHEMA.md`) |
 | `research/PROTOCOL.md` | Iteration cycle and editorial rules |
+| `ROADMAP.md` | Done, in progress, scheduled, to plan (rendered at `/en/roadmap/`) |
+| `AGENT-QUICKSTART.md` | Ready-to-paste prompts and rules for any LLM (rendered at `/en/agents/`) |
 | `research/BACKLOG.md` | What to work on next, by priority |
 | `research/CHANGELOG.md` | Human-readable change log (rendered on the site and as an Atom feed) |
 | `research/prompts/` | Ready-to-use agent prompts (country research, translation review, link repair) |
@@ -49,7 +51,7 @@ One track here: **L — legal** (national and sub-national rules on pre-market e
 - Work queue: `research/queue/QUEUE.md` and `tasks.jsonl` (kinds: national, subnational, review, links); claim a task with a file in `research/queue/claims/` (see `research/queue/README.md`).
 - Matrix changes go through `research/REVIEW-QUEUE.md`; a human lawyer decides.
 
-Quick start for any agent: `AGENT-QUICKSTART.md` (one prompt). Technical pipeline and stage contract: `pipeline/PIPELINE.md`, `pipeline/stages.json`, runner `pipeline/run.py`.
+Quick start for any agent: `AGENT-QUICKSTART.md` (ready-to-paste prompts for a coding agent, a chat assistant without tools and a recurring agent, plus the rules; rendered at `/en/agents/`). What is done and what is left: `ROADMAP.md` (`/en/roadmap/`); update it when an item changes status. Technical pipeline and stage contract: `pipeline/PIPELINE.md`, `pipeline/stages.json`, runner `pipeline/run.py`.
 
 Extra rules for research agents:
 7. **Verify, then record.** LLM answers are leads; a claim enters the data only with an official URL you opened and the date.

@@ -1,4 +1,4 @@
-"""Page types besides the language editions: country analyses, changelog, call-to-action block."""
+"""Page types besides the language editions: country analyses, changelog, roadmap, agent guide, call-to-action block."""
 from __future__ import annotations
 
 import json
@@ -25,7 +25,7 @@ def cta(t: dict, up: str = "") -> str:
     needs = f'<h3>{e(c["needs_h"])}</h3><ul class="needs">' + "".join(f"<li>{e(x)}</li>" for x in c["needs"]) + "</ul>"
     return (f'<section id="contribute" class="cta"><h2>{e(c["h"])}</h2><p>{e(c["p"])}</p>{needs}<div class="btns">'
             f'<a class="btn pri" href="{REPO}" rel="noopener">{e(c["github"])}</a>'
-            f'<a class="btn" href="{REPO}/blob/main/AGENTS.md" rel="noopener">{e(c["agents"])}</a>{tg}'
+            f'<a class="btn" href="{up}en/agents/" hreflang="en">{e(c["agents"])}</a>{tg}'
             f'<a class="btn" href="{up}en/changelog/" hreflang="en">{e(c["changelog"])}</a></div></section>')
 
 
@@ -46,13 +46,13 @@ def shell(title: str, desc: str, url: str, depth: int, body: str, t: dict, avail
 <a class="skip" href="#main">{e(t['site']['skip'])}</a>
 <header class="top"><div class="wrap row">
 <a class="brand" href="{up}en/"><span class="logo">OS<sup>1st</sup></span><span>{e(t['site']['title'])}</span></a>
-<nav class="topnav"><a href="{up}en/#matrix">Matrix</a><a href="{up}en/changelog/">Changelog</a><a href="{up}en/#contribute">Contribute</a><a href="{CATALOGUE}" rel="noopener">Software catalogue ↗</a></nav>
+<nav class="topnav"><a href="{up}en/#matrix">Matrix</a><a href="{up}en/roadmap/">Roadmap</a><a href="{up}en/changelog/">Changelog</a><a href="{up}en/agents/">Contribute with AI</a><a href="{CATALOGUE}" rel="noopener">Software catalogue ↗</a></nav>
 </div></header>
 <main id="main" class="wrap">
 {body}
 {cta(t, up)}
 </main>
-<footer class="foot"><div class="wrap">{e(t['site']['footer'])} · <a href="{REPO}">GitHub</a> · <a href="{up}en/changelog/">Changelog</a></div></footer>
+<footer class="foot"><div class="wrap">{e(t['site']['footer'])} · <a href="{REPO}">GitHub</a> · <a href="{up}en/roadmap/">Roadmap</a> · <a href="{up}en/changelog/">Changelog</a> · <a href="{up}en/agents/">Contribute with AI</a></div></footer>
 </body></html>"""
 
 
@@ -193,3 +193,88 @@ def analysis_page(a: dict, avail: list[str], modified: str) -> tuple[str, str]:
     out = out.replace("<body>", "<body>" + bar, 1)
     return out, url
 
+
+
+# Repository Markdown files published as pages: source file -> (site path, title, description, schema.org type).
+DOC_PAGES = {
+    "ROADMAP.md": ("en/roadmap/", "Roadmap — Open Source First",
+                   "What Open Source First has done and what is still to do: in progress, scheduled and to plan, with the linked issues.", "WebPage"),
+    "AGENT-QUICKSTART.md": ("en/agents/", "Contribute with your own AI — Open Source First",
+                            "Ready-to-paste prompts and rules for connecting your own LLM or coding agent to the Open Source First legal research.", "WebPage"),
+}
+
+
+def _doc_links(s: str) -> str:
+    """Make repository-relative links absolute: published docs to their page, other files to GitHub."""
+    s = re.sub(r"<(https?://[^>\s]+)>", r"[\1](\1)", s)
+
+    def fix(m: re.Match) -> str:
+        target = m.group(2)
+        if target.startswith(("http://", "https://", "#")):
+            return m.group(0)
+        path, _, frag = target.partition("#")
+        url = f"{BASE}/{DOC_PAGES[path][0]}" if path in DOC_PAGES else f"{REPO}/blob/main/{path}"
+        return f"[{m.group(1)}]({url}{'#' + frag if frag else ''})"
+    return re.sub(r"\[([^\]]+)\]\(([^)\s]+)\)", fix, s)
+
+
+def md_blocks(md: str) -> str:
+    """Small Markdown renderer for the repository docs: headings, paragraphs, lists, block quotes, tables."""
+    out, lines, i = [], _doc_links(md).split("\n"), 0
+    while i < len(lines):
+        ln = lines[i]
+        if not ln.strip():
+            i += 1
+        elif m := re.match(r"(#{1,4}) (.*)", ln):
+            lvl = len(m.group(1))
+            slug = re.sub(r"[^a-z0-9]+", "-", re.sub(r"\*|`", "", m.group(2)).lower()).strip("-")
+            out.append(f'<h{lvl} id="{slug}">{md_inline(m.group(2))}</h{lvl}>')
+            i += 1
+        elif ln.startswith("|"):
+            rows = []
+            while i < len(lines) and lines[i].startswith("|"):
+                if not re.match(r"^\|[\s|:-]+\|$", lines[i]):
+                    rows.append([c.strip() for c in lines[i].strip("|").split("|")])
+                i += 1
+            head = "".join(f"<th scope=col>{md_inline(c)}</th>" for c in rows[0])
+            body = "".join("<tr>" + "".join(f"<td>{md_inline(c)}</td>" for c in r) + "</tr>" for r in rows[1:])
+            out.append(f'<div class="tw"><table><thead><tr>{head}</tr></thead><tbody>{body}</tbody></table></div>')
+        elif ln.startswith(">"):
+            buf = []
+            while i < len(lines) and lines[i].startswith(">"):
+                buf.append(lines[i][1:].strip())
+                i += 1
+            out.append('<blockquote class="prompt">' + "".join(f"<p>{md_inline(x)}</p>" for x in buf if x) + "</blockquote>")
+        elif re.match(r"(- |\d+\. )", ln):
+            tag = "ol" if ln[0].isdigit() else "ul"
+            items = []
+            while i < len(lines) and (re.match(r"(- |\d+\. )", lines[i]) or (lines[i].startswith("  ") and items)):
+                if lines[i].startswith("  "):
+                    items[-1] += " " + lines[i].strip()
+                else:
+                    items.append(re.sub(r"^(- |\d+\. )", "", lines[i]))
+                i += 1
+            out.append(f"<{tag}>" + "".join(f"<li>{md_inline(x)}</li>" for x in items) + f"</{tag}>")
+        else:
+            buf = []
+            while i < len(lines) and lines[i].strip() and not re.match(r"(#|\||>|- |\d+\. )", lines[i]):
+                buf.append(lines[i].strip())
+                i += 1
+            out.append(f"<p>{md_inline(' '.join(buf))}</p>")
+    return "\n".join(out)
+
+
+def doc_page(src: str, en: dict, avail: list[str], modified: str) -> tuple[str, str, str]:
+    """Render a repository Markdown file (ROADMAP.md, AGENT-QUICKSTART.md) as an English site page. Returns (html, url, markdown)."""
+    path, title, desc, kind = DOC_PAGES[src]
+    md = (ROOT / src).read_text("utf-8")
+    h1, _, rest = md.partition("\n")
+    url = f"{BASE}/{path}"
+    name = h1.lstrip("# ").strip()
+    body = (f'<nav class="crumbs" aria-label="Breadcrumb"><a href="../../">Open Source First</a> › {e(name)}</nav>'
+            f'<article class="doc"><h1>{e(name)}</h1>{md_blocks(rest)}'
+            f'<p class="meta">Source: <a href="{REPO}/blob/main/{src}" rel="noopener">{e(src)}</a> · updated {modified}</p></article>'
+            '<script>document.querySelectorAll("blockquote.prompt").forEach(q=>{const b=document.createElement("button");b.className="copy";'
+            'b.type="button";b.textContent="Copy prompt";b.onclick=()=>navigator.clipboard.writeText([...q.querySelectorAll("p")].map(p=>p.innerText).join("\\n")).then(()=>{b.textContent="Copied"});q.append(b)})</script>')
+    ld = graph("en", title, desc, url, modified, kind, [("Open Source First", f"{BASE}/en/"), (name, url)], avail)
+    return shell(title, desc, url, 2, body, en, avail, ld), url, md

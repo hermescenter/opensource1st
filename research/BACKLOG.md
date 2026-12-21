@@ -1,6 +1,6 @@
 # Research backlog
 
-Priority order. Each item becomes one or more research PRs. Country analyses are in `countries/XX.json`; open questions per country are listed in each file and summarised in `research/REVIEW-QUEUE.md`.
+Priority order. The public overview of what is done, in progress, scheduled and to plan is [`ROADMAP.md`](../ROADMAP.md) (`/en/roadmap/`); keep it in step with this list. Each item becomes one or more research PRs. Country analyses are in `countries/XX.json`; open questions per country are listed in each file and summarised in `research/REVIEW-QUEUE.md`.
 
 0. **Human review of the 28 agent-drafted country analyses** — check each claim against the cited primary text; adopt or reject the proposed matrix texts (`research/REVIEW-QUEUE.md`); then propagate adopted texts to the 23 translations. Several official portals could not be read by automated clients (Riigi Teataja EE, e-TAR LT, Uradni list SI, Légifrance FR, cylaw CY, gov.ie, mita.gov.mt): read them in a browser.
 1. **Independent cross-check of all 24 language editions** by ≥ 2 LLMs, then native-speaker legal review (`research/TRANSLATION-REVIEW.md`).
