@@ -126,7 +126,57 @@
   ],
   "lang": "it",
   "iso_code": "SK",
-  "gap_findings": [],
+  "gap_findings": [
+   {
+    "code": "SK",
+    "gap": "recuperare testi integrali del caso catastale",
+    "status": "narrowed",
+    "finding_en": "No full audit report on the ESKN cadastre project is linked from the NKÚ SR press release. The NKÚ SR report on its 2019 audit activity contains section 4.1.3 'Projekt elektronických služieb katastra nehnuteľností - príklad zlej praxe' (printed p.36, PDF p.19), which identifies the audit as KA 018/2019 carried out at the Office of Geodesy, Cartography and Cadastre and repeats the main findings (45 e-services, 7-year delay, functional in 8 of 72 cadastral departments, 75% EU financing planned). The full protocol itself remains unpublished/unlocated.",
+    "evidence": [
+     {
+      "url": "https://nku.gov.sk/documents/d/nku/sprava-o-vysledkoch-kontrolnej-cinnosti-nku-sr-za-rok-2019",
+      "title": "Správa o výsledkoch kontrolnej činnosti NKÚ SR za rok 2019",
+      "date": "2020",
+      "locator": "section 4.1.3, printed p.36 (PDF p.19)",
+      "evidence_type": "official_report"
+     },
+     {
+      "url": "https://www.nku.gov.sk/sk/-/elektronicke-sluzby-katastra-nehnutelnosti-su-ukazkovym-prikladom-zleho-riadenia-klucoveho-it-projektu",
+      "title": "Elektronické služby katastra nehnuteľností sú ukážkovým príkladom zlého riadenia kľúčového IT projektu",
+      "date": "2019-12-17",
+      "locator": "full release",
+      "evidence_type": "official_page"
+     }
+    ],
+    "new_case_candidate": null,
+    "reviewed_by": "agent verification run 2026-12-22 (Claude Opus 5.5 subagent, region east); not yet reviewed by a person"
+   },
+   {
+    "code": "SK",
+    "gap": "Identificare decisioni su singole licenze Big Tech ... applicazione del §15 ai singoli casi",
+    "status": "still_open",
+    "finding_en": "No NKÚ SR audit on individual Microsoft or other large-vendor licence decisions was found. Search results point to ex-ante value-for-money assessments of Microsoft licence purchases by the Ministry of Finance's Value for Money Unit (ÚHP) for the Ministry of Interior, Ministry of Defence and Ministry of Finance (2021), which are the closest official evidence of case-by-case scrutiny, but mfsr.sk / finance.gov.sk were unreachable (connection timeout from the datacenter route and WebFetch; the residential route was down), so nothing from them is recorded as fact. The 'Verejné obstarávanie' page confirms NKÚ SR has no competence over procurement supervision (that is the Public Procurement Office), which shapes where such decisions would be reviewed.",
+    "evidence": [
+     {
+      "url": "https://www.nku.gov.sk/verejne-obstaravanie",
+      "title": "Verejné obstarávanie - NKU - SR",
+      "date": null,
+      "locator": "page text",
+      "evidence_type": "official_page"
+     },
+     {
+      "url": "https://mfsr.sk/files/sk/financie/hodnota-za-peniaze/hodnotenia-investicnych-projektov/it/hodnotenie_uhp_mv_msft.pdf",
+      "title": "ÚHP assessment of the Ministry of Interior Microsoft purchase (lead, not opened: connection timeout)",
+      "date": null,
+      "locator": "not opened",
+      "evidence_type": "secondary"
+     }
+    ],
+    "new_case_candidate": null,
+    "reviewed_by": "agent verification run 2026-12-22 (Claude Opus 5.5 subagent, region east); not yet reviewed by a person"
+   }
+  ],
+  "new_case_candidates": [],
   "resolutions": []
  }
 }

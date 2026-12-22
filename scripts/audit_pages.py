@@ -28,6 +28,11 @@ VALUE_LABEL = {
     "not_assessed": "not assessed", "direct": "direct", "oss_adoption_or_project_not_comparison": "OSS adoption or project, not a comparison",
     "not_demonstrated": "not demonstrated", "unknown": "unknown", "category_comparison_without_price": "by category, without price",
     "signal_in_research_tags": "signal in tags", "core_page_rechecked": "official page re-read", "not_verified": "not verified",
+    "primary_confirmed": "confirmed on the primary source", "primary_partially_confirmed": "partly confirmed on the primary source",
+    "primary_not_confirmed": "not confirmed", "primary_contradicts_notes": "primary source contradicts the notes",
+    "primary_not_accessible": "primary source not accessible", "not_in_primary_text": "not in the primary text", "in_primary_text": "in the primary text",
+    "explicit": "explicit", "recommendation": "recommendation", "follow_up_report": "follow-up report", "referral": "referral",
+    "sanction": "sanction", "liability_proceedings": "liability proceedings", "none_in_primary_text": "none in the primary text",
 }
 FLAGS = [("jurisdictional_function", "General jurisdictional function"), ("ex_ante_audit", "Ex-ante (preventive) audit"),
          ("parliamentary_oversight_structure", "Parliamentary oversight structure"), ("national_sai_central", "National SAI audits central government"),
@@ -180,6 +185,23 @@ def resolutions_html(j: dict, res: dict) -> str:
     return f'<aside class="note" role="note"><strong>Reconciled with the legal analysis</strong><ul>{li}</ul></aside>'
 
 
+def src_check(s: dict) -> str:
+    ck = s["os1st"].get("check")
+    if not ck:
+        return ""
+    moved = f' → {link(ck["final_url"], "current address")}' if ck.get("final_url") and ck["final_url"] != s["url"] else ""
+    return f' · checked {e(ck["checked"])}: {e(ck["access"])}' + (f', {e(ck["relevance"])}' if ck.get("relevance") else "") + moved
+
+
+def candidates_html(j: dict) -> str:
+    cs = j["os1st"].get("new_case_candidates") or []
+    if not cs:
+        return ""
+    li = "".join(f'<li>{link(c.get("url"), c.get("title"))} <span class="meta">{e(c.get("body") or "")} · {e(c.get("year") or "")} · candidate found 2026-12-22, '
+                 f'not in the imported dataset</span><p>{em(c.get("summary_en") or "")}</p></li>' for c in cs)
+    return f'<h3>New precedents found after the import ({len(cs)})</h3><ul class="refs">{li}</ul>'
+
+
 def gap_findings_html(j: dict) -> str:
     fs = j["os1st"].get("gap_findings") or []
     if not fs:
@@ -196,7 +218,7 @@ def write_api(out: Path) -> None:
     juris = [json.loads(f.read_text("utf-8")) for f in sorted((DATA / "jurisdictions").glob("*.json"))]
     (d / "jurisdictions.json").write_text(json.dumps(juris, ensure_ascii=False), "utf-8")
     for name in ("institutions", "audit_cases", "sources", "research", "rechecks", "source_registry", "source_links", "backlog",
-                 "source_checks", "case_reviews", "gap_findings", "resolutions"):
+                 "source_checks", "case_reviews", "gap_findings", "resolutions", "new_case_candidates"):
         (d / f"{name}.json").write_text(json.dumps(rj(f"{name}.jsonl"), ensure_ascii=False), "utf-8")
     (d / "methodology.json").write_text((DATA / "methodology.json").read_text("utf-8"), "utf-8")
     for f in sorted((DATA / "i18n").glob("*.json")) if (DATA / "i18n").exists() else []:
@@ -295,7 +317,7 @@ def audit_pages(out: Path, en: dict, avail: list[str], modified: str) -> list[di
         ins = "".join(f'<li>{link(i["website"], i["name"])} <span class="meta">{e(i["level"])} · {e(i["territory"])} · {e(i["source_status"])}</span>'
                       f'<div>{it(i["mandate_note"])}<p><strong>Citizen route:</strong> {em(i["citizen_route"])}</p></div></li>' for i in by_cc(insts, cc))
         srcs = "".join(f'<li>{link(s["url"], s["title"])} <span class="meta">{e(s["kind"])} · registered {e(s["accessed_date"])}'
-                       f' · {e((reg.get(s["os1st"]["source_key"]) or {}).get("verification_status", "").replace("_", " "))}</span></li>' for s in by_cc(sources, cc))
+                       f' · {e((reg.get(s["os1st"]["source_key"]) or {}).get("verification_status", "").replace("_", " "))}{src_check(s)}</span></li>' for s in by_cc(sources, cc))
         jc = by_cc(cases, cc)
         tc = j["technical_capacity"]
         legal = f'<p>Pre-purchase evaluation rules: <a href="../../country/{cc.lower()}/">legal analysis of {e(j["name"])}</a>.</p>' if j["os1st"]["legal_analysis"] else ""
@@ -317,7 +339,7 @@ def audit_pages(out: Path, en: dict, avail: list[str], modified: str) -> list[di
               f'<div><h3>Declared capacity and structure</h3>{it(tc["declared_and_structure"])}<h3>Activity observed</h3>{it(tc["observed_activity"])}'
               f'<p><strong>EUROSAI ITWG:</strong> {flag(tc["itwg_member"])} — {em(tc["itwg_note"])}</p></div>'
               f'<h2>ICT audit precedents and leads ({len(jc)})</h2>' + ("".join(case_html(a, False) for a in jc) or "<p>None recorded. This is a research gap, not evidence that none exist.</p>")
-              + f'<h2>Gaps and next research</h2>{gap_findings_html(j)}<div>{it(j["gaps"]["research_priorities"])}{it(j["gaps"]["data_gaps"])}</div>'
+              + candidates_html(j) + f'<h2>Gaps and next research</h2>{gap_findings_html(j)}<div>{it(j["gaps"]["research_priorities"])}{it(j["gaps"]["data_gaps"])}</div>'
               f'<h2>Sources ({len(by_cc(sources, cc))})</h2><p class="meta">Registered by the original research; not all were read in full.</p><ul class="refs">{srcs}</ul>'
               f'{original_block(j.get("_it", []))}<p class="meta">Data: <a href="{BASE}/api/audit/jurisdictions.json">jurisdictions.json</a> · record <code>audit/data/jurisdictions/{e(cc)}.json</code> · as of {e(j["identity"]["as_of"])}</p></article>')
         ld = graph("en", jt, jd, jurl, modified, "WebPage", [("Open Source First", f"{BASE}/en/"), ("Public audit", url), (j["name"], jurl)], avail)

@@ -123,7 +123,40 @@
   ],
   "lang": "it",
   "iso_code": "EE",
-  "gap_findings": [],
+  "gap_findings": [
+   {
+    "code": "EE",
+    "gap": "casi di acquisto licenze cloud/office specifici, nonché controllo municipale",
+    "status": "narrowed",
+    "finding_en": "The NAOE states it audits all public sector entities with information technology and local governments among its emphasis areas, and it chairs the EUROSAI IT Working Group since 2020 (technical capacity). The 2019 software-development audit was verified (closed source listed as a generic technological risk). No Estonian audit on cloud or office licence purchases was identified in this pass, and the consolidated legal text (§10) was not checked.",
+    "evidence": [
+     {
+      "url": "https://riigikontroll.ee/en/auditing/auditing/what-and-who-we-audit",
+      "title": "What and who we audit | Riigikontroll",
+      "date": null,
+      "locator": "'Audit areas'",
+      "evidence_type": "official_page"
+     },
+     {
+      "url": "https://www.riigikontroll.ee/en/about-us/general/international-cooperation",
+      "title": "International cooperation | Riigikontroll",
+      "date": null,
+      "locator": "EUROSAI IT Working Group",
+      "evidence_type": "official_page"
+     },
+     {
+      "url": "https://www.riigikontroll.ee/en/about-us/contacts/contacting-naoe",
+      "title": "Contacting the NAOE",
+      "date": null,
+      "locator": "Written communication: requests for information, memoranda, requests for explanation",
+      "evidence_type": "official_page"
+     }
+    ],
+    "new_case_candidate": null,
+    "reviewed_by": "agent verification run 2026-12-22 (Claude Opus 5.5 subagent, region north); not yet reviewed by a person"
+   }
+  ],
+  "new_case_candidates": [],
   "resolutions": []
  }
 }

@@ -126,7 +126,87 @@
   ],
   "lang": "it",
   "iso_code": "BG",
-  "gap_findings": [],
+  "gap_findings": [
+   {
+    "code": "BG",
+    "gap": "reperire audit per appalti ICT specifici e rispetto dell'art.58a",
+    "status": "narrowed",
+    "finding_en": "BNAO IT audit report No 0300201421 on the EU-funds Information System for Management and Monitoring (ISUN), period 2016-2021, adopted by Decision No 534 of 7 Dec 2023, finds (p.22-23) that the decision to upgrade ISUN 2020 for the Recovery and Resilience Facility (financing up to BGN 1,644,000 incl. VAT) was assigned to the contractor of the existing development/maintenance contract; none of the decision processes was documented, there is no evidence that other options were proposed, examined and analysed or that the effectiveness of each was assessed, so it cannot be judged whether the decisions were the most economical, efficient and effective. The audit uses ISO/IEC 38500, COBIT 5 and the IDI IT-audit handbook as criteria (fn.71), showing IT-audit methodology. No assessment of compliance with art. 58a ZEU (open-source requirement) was found in this report or in the registers audit (which only cites arts 58a-58b as the basis of internal specification rules). A 2025 follow-up of the ISUN audit exists (search lead PK_ISUN-112025.pdf, not opened).",
+    "evidence": [
+     {
+      "url": "https://www.bulnao.government.bg/media/documents/OD_ISUN_OI_1223.pdf",
+      "title": "Одитен доклад № 0300201421 за извършен одит на Информационната система за управление и наблюдение (ИСУН) за периода от 01.01.2016 г. до 31.12.2021 г.",
+      "date": "2023-12-07",
+      "locator": "p.1; p.22-23 and fn.71-80",
+      "evidence_type": "official_report"
+     },
+     {
+      "url": "https://www.bulnao.government.bg/bg/documents/14342/OD_Registri_0224.pdf",
+      "title": "Одитен доклад № 0300100522 (registers)",
+      "date": "2024-01-31",
+      "locator": "p.24 fn.119",
+      "evidence_type": "official_report"
+     }
+    ],
+    "new_case_candidate": "cand-3c9606b2f6d5",
+    "reviewed_by": "agent verification run 2026-12-22 (Claude Opus 5.5 subagent, region east); not yet reviewed by a person"
+   },
+   {
+    "code": "BG",
+    "gap": "elenco territoriale e nuovi canali anticorruzione ... Nessuna prova diretta di confronto Big Tech USA vs OSS",
+    "status": "narrowed",
+    "finding_en": "BNAO technical capacity: since November 2025 BNAO pilots an AI assistant (ODIS), developed by a Sofia University AI institute, for public procurement audits; it signed an IT-audit cooperation agreement with the Romanian Court of Accounts on 10 May 2024. The National Audit Office Act (English text, amended to SG 16/2026) requires that audit-report parts on procurement violations be sent to the Public Procurement Agency (Art. 51). BNAO's English contacts page lists organisation-level channels (registry e-mail, topic phone lines). No territorial office list or dedicated anticorruption channel was confirmed, and no BNAO text comparing US big-tech and open-source software was found (the ISUN and registers audits make no such comparison).",
+    "evidence": [
+     {
+      "url": "https://www.bulnao.government.bg/en/news/press-releases/the-bnao-introduces-artificial-intelligence-in-public-procurement-audits/",
+      "title": "The BNAO Introduces Artificial Intelligence in Public Procurement Audits",
+      "date": "2025-11-10",
+      "locator": "press release text",
+      "evidence_type": "official_page"
+     },
+     {
+      "url": "https://www.bulnao.government.bg/en/about-us/legislation/national-audit-office-act/",
+      "title": "National Audit Office Act",
+      "date": "2026",
+      "locator": "Art. 51",
+      "evidence_type": "law"
+     },
+     {
+      "url": "https://www.bulnao.government.bg/en/contacts/",
+      "title": "Contacts - Bulgarian National Audit Office",
+      "date": null,
+      "locator": "page text",
+      "evidence_type": "official_page"
+     }
+    ],
+    "new_case_candidate": null,
+    "reviewed_by": "agent verification run 2026-12-22 (Claude Opus 5.5 subagent, region east); not yet reviewed by a person"
+   }
+  ],
+  "new_case_candidates": [
+   {
+    "id": "cand-3c9606b2f6d5",
+    "country_code": "BG",
+    "title": "BNAO IT audit of ISUN - upgrade awarded to incumbent without analysis of alternatives",
+    "year": 2023,
+    "body": "BNAO",
+    "url": "https://www.bulnao.government.bg/media/documents/OD_ISUN_OI_1223.pdf",
+    "summary_en": "IT audit of the EU-funds management information system 2016-2021: the upgrade of ISUN 2020 for the Recovery and Resilience Facility (up to BGN 1.644 M incl. VAT) went to the existing contractor; decisions were undocumented and no alternative options were analysed, so economy and efficiency could not be assessed.",
+    "oss_comparison_in_text": "none",
+    "amounts": [
+     {
+      "value": "1644000",
+      "currency": "BGN",
+      "kind": "prospective_ceiling",
+      "what": "maximum pre-financing for the ISUN 2020 upgrade for the RRF, incl. VAT",
+      "locator": "p.22-23"
+     }
+    ],
+    "status": "candidate, not in the imported dataset",
+    "found_for_gap": "reperire audit per appalti ICT specifici e rispetto dell'art.58a",
+    "reviewed_by": "agent verification run 2026-12-22 (Claude Opus 5.5 subagent, region east); not yet reviewed by a person"
+   }
+  ],
   "resolutions": []
  }
 }

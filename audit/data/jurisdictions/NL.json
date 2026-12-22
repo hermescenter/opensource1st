@@ -123,7 +123,149 @@
   ],
   "lang": "it",
   "iso_code": "NL",
-  "gap_findings": [],
+  "gap_findings": [
+   {
+    "code": "NL",
+    "gap": "norme sugli standard aperti con esatte soglie e ambito",
+    "status": "closed",
+    "finding_en": "Forum Standaardisatie states that the 'comply or explain' (pas toe of leg uit) obligation applies to municipalities, provinces, central government, water boards and all implementing organisations; an ICT service or product is in scope from a purchase value of at least EUR 50,000; compliance and deviations must be reported annually in the operational-management section of the annual report. Bases cited: the Instructie rijksdienst bij aanschaf van ICT-diensten en ICT-producten (annex arts 3-4), the OBDO decision of 7 April 2022 and Rijksbegrotingsvoorschriften model 3.24; HTTPS/HSTS and digital accessibility are legally mandatory under the Wet digitale overheid. The underlying legal texts were not opened.",
+    "evidence": [
+     {
+      "url": "https://www.forumstandaardisatie.nl/pas-toe-leg-uit-beleid",
+      "title": "'Pas toe of leg uit'-beleid | Forum Standaardisatie",
+      "date": null,
+      "locator": "page body (scope, EUR 50,000 threshold, reporting)",
+      "evidence_type": "official_page"
+     },
+     {
+      "url": "https://www.forumstandaardisatie.nl/open-standaarden/verplicht",
+      "title": "'Pas toe leg uit'-standaarden (verplicht) | Forum Standaardisatie",
+      "date": null,
+      "locator": "list of mandatory standards",
+      "evidence_type": "official_page"
+     }
+    ],
+    "new_case_candidate": null,
+    "reviewed_by": "agent verification run 2026-12-22 (Claude Opus 5.5 subagent, region west); not yet reviewed by a person"
+   },
+   {
+    "code": "NL",
+    "gap": "verificare i casi post-2011 sulle comparazioni OSS",
+    "status": "narrowed",
+    "finding_en": "In its 9 June 2026 answers to the House committee on Digital Affairs about the 2025 accountability audit (BZK), the Court of Audit states it did not audit digital autonomy specifically, but noted that the two central ICT providers SSC-ICT and DICTU jointly tested an open-source collaboration platform in 2025 as a possible autonomous alternative (continuing in 2026, results outside scope). It also reports a large unexplained difference in 2025 workstation tariffs (account without laptop): about EUR 1,500/year at SSC-ICT vs about EUR 3,000/year at DICTU, and procurement irregularities (e.g. EUR 80.5 m at Logius for extending expired contracts; EUR 38.5 m SSC-ICT orders above contract ceilings). No OSS vs proprietary cost comparison was found after 2011.",
+    "evidence": [
+     {
+      "url": "https://www.rekenkamer.nl/site/binaries/site-content/collections/documents/2026/06/09/beantwoording-vragen-tweede-kamer-over-het-verantwoordingsonderzoek-2025-vanuit-de-vaste-commissie-digitale-zaken/beantwoording-vragen-tweede-kamer-vo-2025-digitale-zaken.pdf",
+      "title": "Beantwoording vragen Tweede Kamer over het Verantwoordingsonderzoek 2025 vanuit de vaste commissie Digitale Zaken",
+      "date": "2026-06-09",
+      "locator": "answers to questions 18-22 (pp.7-9) and 24 (p.10)",
+      "evidence_type": "official_report"
+     }
+    ],
+    "new_case_candidate": "cand-a20d2ade9a32",
+    "reviewed_by": "agent verification run 2026-12-22 (Claude Opus 5.5 subagent, region west); not yet reviewed by a person"
+   },
+   {
+    "code": "NL",
+    "gap": "Estendere ricerca agli audit comunali, provinciali e water boards",
+    "status": "narrowed",
+    "finding_en": "Every municipality, province and water board must have a rekenkamer (association description; statutory texts not opened); the Vereniging van Rekenkamers publishes a member directory by province. One municipal example: the Lelystad municipal audit office's December 2016 ICT-policy report examined whether the municipality used open source to a sufficient extent as the council had asked around 2006; it found no policy elaboration of open source (as in most municipalities), some OSS applications in use, use of open standards to reduce supplier dependence, and inadequate follow-up of the ICT-related council motion. No cost comparison was made.",
+    "evidence": [
+     {
+      "url": "https://www.rekenkamers.nl/wat-zijn-rekenkamers/",
+      "title": "Wat zijn rekenkamers? — Vereniging van Rekenkamers",
+      "date": null,
+      "locator": "first paragraph",
+      "evidence_type": "secondary"
+     },
+     {
+      "url": "https://www.rekenkamers.nl/leden/",
+      "title": "Leden — Vereniging van Rekenkamers",
+      "date": null,
+      "locator": "member list by province",
+      "evidence_type": "secondary"
+     },
+     {
+      "url": "https://www.gemeentelelystad.nl/Docs/Rekenkamer/NvB%20ICT%20Lelystad%202017%20definitief.pdf",
+      "title": "Het ongrijpbare welbegrepen – Rekenkameronderzoek ICT-beleid (Rekenkamer gemeente Lelystad)",
+      "date": "2016-12",
+      "locator": "Samenvatting p.1-2; §2.7 'Gebruik open source' pp.21-22",
+      "evidence_type": "official_report"
+     }
+    ],
+    "new_case_candidate": "cand-f98077c13bed",
+    "reviewed_by": "agent verification run 2026-12-22 (Claude Opus 5.5 subagent, region west); not yet reviewed by a person"
+   },
+   {
+    "code": "NL",
+    "gap": "presenza di specialisti (technical audit capacity)",
+    "status": "narrowed",
+    "finding_en": "A 2026 central-government tender annex describes the Algemene Rekenkamer's I-function: a CIO office, an IV department, an Analytics department under the Director Audit and Data, and a digitalisation programme running to end 2026; about 110 applications, mostly self-managed in government data centres; it follows central-government standards (open standards list, BIO, cloud policy) on a comply-or-explain basis. This is a self-description for a procurement, not an audit document.",
+    "evidence": [
+     {
+      "url": "https://www.tenderned.nl/papi/tenderned-rs-tns/v2/publicaties/448614/documenten/15255080/content#page=2",
+      "title": "Bijlage 4.1 Beschrijving (IV)-organisatie en IV-landschap (TenderNed ref. 623495)",
+      "date": "2026-09-29",
+      "locator": "section 'Hoge colleges van staat – Algemene Rekenkamer', pp.2-3",
+      "evidence_type": "official_page"
+     }
+    ],
+    "new_case_candidate": null,
+    "reviewed_by": "agent verification run 2026-12-22 (Claude Opus 5.5 subagent, region west); not yet reviewed by a person"
+   }
+  ],
+  "new_case_candidates": [
+   {
+    "id": "cand-a20d2ade9a32",
+    "country_code": "NL",
+    "title": "Verantwoordingsonderzoek 2025 BZK – answers on digital workplace tariffs and open-source trial",
+    "year": 2026,
+    "body": "Algemene Rekenkamer",
+    "url": "https://www.rekenkamer.nl/site/binaries/site-content/collections/documents/2026/06/09/beantwoording-vragen-tweede-kamer-over-het-verantwoordingsonderzoek-2025-vanuit-de-vaste-commissie-digitale-zaken/beantwoording-vragen-tweede-kamer-vo-2025-digitale-zaken.pdf",
+    "summary_en": "Court of Audit answers (9 Jun 2026) on its 2025 accountability audit of BZK: it assessed how tariffs for the government digital workplace are set and found about EUR 1,500/year per account at SSC-ICT vs about EUR 3,000 at DICTU, without an explanation; it noted a 2025 joint open-source platform trial by both providers, without auditing it; it reports procurement irregularities at Logius, SSC-ICT and RvIG. The underlying VO 2025 BZK report (Kamerstuk 36945-VII-2) should be opened for the primary text.",
+    "oss_comparison_in_text": "adoption_only",
+    "amounts": [
+     {
+      "value": "about 1,500 per year",
+      "currency": "EUR",
+      "kind": "other",
+      "what": "2025 tariff per digital workplace account (no laptop) at SSC-ICT",
+      "locator": "answer to question 21, pp.8-9"
+     },
+     {
+      "value": "about 3,000 per year",
+      "currency": "EUR",
+      "kind": "other",
+      "what": "2025 tariff per digital workplace account (no laptop) at DICTU",
+      "locator": "answer to question 21, pp.8-9"
+     },
+     {
+      "value": "80.5 million",
+      "currency": "EUR",
+      "kind": "other",
+      "what": "irregular spending at Logius (extensions of expired contracts)",
+      "locator": "answer to question 24, p.10"
+     }
+    ],
+    "status": "candidate, not in the imported dataset",
+    "found_for_gap": "verificare i casi post-2011 sulle comparazioni OSS",
+    "reviewed_by": "agent verification run 2026-12-22 (Claude Opus 5.5 subagent, region west); not yet reviewed by a person"
+   },
+   {
+    "id": "cand-f98077c13bed",
+    "country_code": "NL",
+    "title": "Het ongrijpbare welbegrepen – Rekenkameronderzoek ICT-beleid",
+    "year": 2016,
+    "body": "Rekenkamer gemeente Lelystad",
+    "url": "https://www.gemeentelelystad.nl/Docs/Rekenkamer/NvB%20ICT%20Lelystad%202017%20definitief.pdf",
+    "summary_en": "Municipal audit office report on Lelystad's ICT policy, including whether the municipality uses open source sufficiently as asked by the council (~2006): no policy elaboration for OSS, some OSS applications in use, open standards adopted to reduce supplier dependence; follow-up of the council's ICT motion judged inadequate.",
+    "oss_comparison_in_text": "adoption_only",
+    "amounts": [],
+    "status": "candidate, not in the imported dataset",
+    "found_for_gap": "Estendere ricerca agli audit comunali, provinciali e water boards",
+    "reviewed_by": "agent verification run 2026-12-22 (Claude Opus 5.5 subagent, region west); not yet reviewed by a person"
+   }
+  ],
   "resolutions": []
  }
 }

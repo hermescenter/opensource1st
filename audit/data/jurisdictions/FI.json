@@ -126,7 +126,40 @@
   ],
   "lang": "it",
   "iso_code": "FI",
-  "gap_findings": [],
+  "gap_findings": [
+   {
+    "code": "FI",
+    "gap": "Audit Valtori previsto nel 2027",
+    "status": "narrowed",
+    "finding_en": "The NAOF report page confirms an announced (not yet published) audit of Valtori's procurements and contract management: whether service procurement rests on valid, properly tendered contracts, cost accounting behind pricing and invoicing; it cites Valtori's 2025 service revenue (~EUR 470m) and service purchases (~EUR 193m). The page text read does not state a publication year, so '2027' is unverified. The NAOF also accepts complaints on legality of state financial management. Municipal audit and a direct OSS-vs-Big-Tech cost comparison were not found; the Local Government Act translation link is broken (Finlex returns a placeholder image).",
+    "evidence": [
+     {
+      "url": "https://vtv.fi/en/report/government-ict-centre-valtoris-procurements-and-contract-management/",
+      "title": "Government ICT Centre Valtori's procurements and contract management",
+      "date": null,
+      "locator": "audit description",
+      "evidence_type": "official_page"
+     },
+     {
+      "url": "https://vtv.fi/en/what-we-do/processing-of-complaints/",
+      "title": "Processing of complaints",
+      "date": null,
+      "locator": "page body",
+      "evidence_type": "official_page"
+     },
+     {
+      "url": "https://vtv.fi/tietoa-vtvsta/tule-meille-toihin/",
+      "title": "Tule meille töihin",
+      "date": null,
+      "locator": "intro: ~150 experts, ICT and data-analytics competence",
+      "evidence_type": "official_page"
+     }
+    ],
+    "new_case_candidate": null,
+    "reviewed_by": "agent verification run 2026-12-22 (Claude Opus 5.5 subagent, region north); not yet reviewed by a person"
+   }
+  ],
+  "new_case_candidates": [],
   "resolutions": []
  }
 }

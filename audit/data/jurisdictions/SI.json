@@ -119,7 +119,57 @@
   ],
   "lang": "it",
   "iso_code": "SI",
-  "gap_findings": [],
+  "gap_findings": [
+   {
+    "code": "SI",
+    "gap": "Ricercare ulteriori casi sulle suite d'ufficio e infrastruttura cloud",
+    "status": "narrowed",
+    "finding_en": "Lead, not verified on the official site: press coverage (late 2021) reports a Court of Audit performance audit 'Učinkovitost in uspešnost vzpostavitve in delovanja državnega računalniškega oblaka' (state computing cloud, Ministry of Public Administration, 1.1.2014-30.6.2020) finding the ministry neither efficient nor effective, equipment purchases sized to approved funds rather than planned workload, no estimate of net savings and no analysis of hardware options; a response report was required. The official report was not located on rs-rs.si in this pass (site search is a form and was not used). No Court of Audit report on office suites or open-source alternatives was found. The Oncology Institute audit (2025) only lists a Microsoft licence lease among contracts reported to the council (p.49 fn.120), without assessment; the UKC Ljubljana audit (2016) mentions an open-source web portal used at one clinic (adoption only).",
+    "evidence": [
+     {
+      "url": "https://www.zurnal24.si/slovenija/kdo-je-na-ministrstvu-kradel-racunalnike-378931",
+      "title": "Press article on the Court of Audit state-cloud audit (secondary; not opened, search snippet only)",
+      "date": "2021",
+      "locator": "search snippet",
+      "evidence_type": "secondary"
+     },
+     {
+      "url": "https://www.rs-rs.si/fileadmin/user_upload/Datoteke/Revizije/2025/IS-OnkInst/ISOI-RSP-revizijsko-porocilo.pdf",
+      "title": "Revizijsko poročilo: Učinkovitost zagotavljanja informacijske podpore na Onkološkem inštitutu Ljubljana",
+      "date": "2025-11-05",
+      "locator": "p.49 fn.120",
+      "evidence_type": "official_report"
+     },
+     {
+      "url": "https://www.rs-rs.si/fileadmin/user_upload/revizija/327/InfSist_UKC_Lj.pdf",
+      "title": "Revizijsko poročilo: Informacijska podpora delovanju UKC Ljubljana",
+      "date": "2016-06-07",
+      "locator": "p.18-19 fn.44",
+      "evidence_type": "official_report"
+     }
+    ],
+    "new_case_candidate": null,
+    "reviewed_by": "agent verification run 2026-12-22 (Claude Opus 5.5 subagent, region east); not yet reviewed by a person"
+   },
+   {
+    "code": "SI",
+    "gap": "approfondire numerosità e qualifiche del team B5",
+    "status": "still_open",
+    "finding_en": "The Court of Audit 'Fields of work' page describes audit departments headed by Supreme State Auditors that also carry out development tasks, but the retrieved English text does not name a department B5 or an IT-audit unit, and gives no staff numbers or qualifications. The IT audits read (Oncology Institute 2025, UKC 2016, customs IT 2014) show the Court uses IT-governance criteria, but say nothing about team size. Annual reports (not opened) are the next source.",
+    "evidence": [
+     {
+      "url": "https://www.rs-rs.si/en/about-the-court-of-audit/institution/fields-of-work/",
+      "title": "Računsko sodišče - Fields of work",
+      "date": null,
+      "locator": "'Audit Departments' paragraph",
+      "evidence_type": "official_page"
+     }
+    ],
+    "new_case_candidate": null,
+    "reviewed_by": "agent verification run 2026-12-22 (Claude Opus 5.5 subagent, region east); not yet reviewed by a person"
+   }
+  ],
+  "new_case_candidates": [],
   "resolutions": []
  }
 }

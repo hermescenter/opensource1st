@@ -123,7 +123,80 @@
   ],
   "lang": "it",
   "iso_code": "DK",
-  "gap_findings": [],
+  "gap_findings": [
+   {
+    "code": "DK",
+    "gap": "Verificare i canali per segnalazioni dei cittadini",
+    "status": "closed",
+    "finding_en": "Rigsrevisionen's 'Giv os et praj' page invites information from citizens, businesses and organisations via a form, allows anonymity, says all submissions are reviewed and feed into audit planning, but that it does not handle complaints or individual cases; requests for access to documents may apply. The site footer also links a whistleblower scheme.",
+    "evidence": [
+     {
+      "url": "https://www.rigsrevisionen.dk/giv-os-et-praj",
+      "title": "Giv os et praj | Rigsrevisionen",
+      "date": null,
+      "locator": "page body",
+      "evidence_type": "official_page"
+     }
+    ],
+    "new_case_candidate": null,
+    "reviewed_by": "agent verification run 2026-12-22 (Claude Opus 5.5 subagent, region north); not yet reviewed by a person"
+   },
+   {
+    "code": "DK",
+    "gap": "directory dei revisori comunali e ulteriori rapporti OSS",
+    "status": "narrowed",
+    "finding_en": "Municipal accounts in Denmark are audited by state-authorised or registered public accountants appointed by the local council and approved by Ankestyrelsen, who also assess whether administration is financially appropriate (s. 42 Consolidated Act on Local Government, English translation of Act No. 47 of 2019; current Danish text not checked). No Rigsrevisionen report with an OSS comparison was found; a relevant lock-in report was verified: beretning 8/2016 on tendering of IT operation and maintenance.",
+    "evidence": [
+     {
+      "url": "https://www.elections.im.dk/local-elections/act-on-local-government-web-accessible",
+      "title": "Consolidated Act on Local Government (translation)",
+      "date": "2019-01-15",
+      "locator": "s. 42",
+      "evidence_type": "law"
+     },
+     {
+      "url": "https://www.rigsrevisionen.dk/Media/7/A/sr0816.pdf",
+      "title": "Beretning om statens udbud af it-drift og -vedligeholdelse (8/2016)",
+      "date": "2016-12",
+      "locator": "Statsrevisorernes bemærkning; chapter 1 summary",
+      "evidence_type": "official_report"
+     }
+    ],
+    "new_case_candidate": "cand-d18568e4ee15",
+    "reviewed_by": "agent verification run 2026-12-22 (Claude Opus 5.5 subagent, region north); not yet reviewed by a person"
+   }
+  ],
+  "new_case_candidates": [
+   {
+    "id": "cand-d18568e4ee15",
+    "country_code": "DK",
+    "title": "Beretning om statens udbud af it-drift og -vedligeholdelse (8/2016)",
+    "year": 2016,
+    "body": "Rigsrevisionen",
+    "url": "https://www.rigsrevisionen.dk/Media/7/A/sr0816.pdf",
+    "summary_en": "Requested by the Statsrevisorerne, the report examined 72 larger IT operation and maintenance contracts (at least DKK 5m in 2015) at 28 institutions. Eight larger contracts (SKAT, Rigspolitiet, Domstolsstyrelsen; DKK 296m in 2015, 19% of contract spend) had never been tendered, five of them legacy systems at least 25 years old; for 24 of the 72 contracts there were indications of limited competition and risk of supplier dependence. The Statsrevisorerne found this unsatisfactory and noted the risk that institutions did not benefit from general price falls; Rigsrevisionen could not assess whether competitive prices were obtained. The 28 institutions had sought independence and switching options in their latest contracts.",
+    "oss_comparison_in_text": "none",
+    "amounts": [
+     {
+      "value": "4600000000",
+      "currency": "DKK",
+      "kind": "gross_spend",
+      "what": "State expenditure on IT operation and maintenance 2014 (approx.)",
+      "locator": "Statsrevisorernes bemærkning"
+     },
+     {
+      "value": "296000000",
+      "currency": "DKK",
+      "kind": "gross_spend",
+      "what": "2015 cost of the 8 never-tendered contracts",
+      "locator": "chapter 1"
+     }
+    ],
+    "status": "candidate, not in the imported dataset",
+    "found_for_gap": "directory dei revisori comunali e ulteriori rapporti OSS",
+    "reviewed_by": "agent verification run 2026-12-22 (Claude Opus 5.5 subagent, region north); not yet reviewed by a person"
+   }
+  ],
   "resolutions": []
  }
 }

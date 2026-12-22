@@ -127,7 +127,18 @@
   ],
   "lang": "it",
   "iso_code": "LT",
-  "gap_findings": [],
+  "gap_findings": [
+   {
+    "code": "LT",
+    "gap": "directory completa SKAT dei comuni e link persistente al formulario suggerimenti; testo art.27; precedenti su sostituzione suite Big Tech",
+    "status": "still_open",
+    "finding_en": "All valstybeskontrole.lt and vpt.lrv.lt pages return a Cloudflare bot challenge (HTTP 403) on datacenter, residential and WebFetch routes; no challenge was solved. Nothing could be verified from primary sources, including the Microsoft Office 365 A3 school licence report. When verified, that case should be framed as licence take-up/need, not as an OSS comparison.",
+    "evidence": [],
+    "new_case_candidate": null,
+    "reviewed_by": "agent verification run 2026-12-22 (Claude Opus 5.5 subagent, region north); not yet reviewed by a person"
+   }
+  ],
+  "new_case_candidates": [],
   "resolutions": []
  }
 }

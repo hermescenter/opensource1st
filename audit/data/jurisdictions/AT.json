@@ -122,7 +122,71 @@
   ],
   "lang": "it",
   "iso_code": "AT",
-  "gap_findings": [],
+  "gap_findings": [
+   {
+    "code": "AT",
+    "gap": "Verificare i nove Landesrechnungshöfe e norme comunali; non individuato un confronto indipendente e quantificato",
+    "status": "narrowed",
+    "finding_en": "The Landesrechnungshof Tirol publishes a directory of Austrian control bodies (Rechnungshof Österreich, the Landesrechnungshöfe of the Länder, municipal control bodies and EURORAI), and the Rechnungshof Österreich states it audits about 5,800 entities at federal, Land and municipal level and coordinates with the Landesrechnungshöfe and the Vienna city court of audit. The two verified Austrian cases (Carinthia IT security 2024, E-ID 2023) and Salzburg's IT strategy audit (2018) contain no independent, quantified OSS-vs-proprietary comparison; Salzburg records the auditee's own rule preferring OSS for workplaces on total-cost grounds. A systematic search of each Landesrechnungshof's reports was not done.",
+    "evidence": [
+     {
+      "url": "https://www.tirol.gv.at/landtag/landesrechnungshof/links-zu-anderen-kontrolleinrichtungen/",
+      "title": "Links zu anderen Kontrolleinrichtungen | Land Tirol",
+      "date": null,
+      "locator": "link list",
+      "evidence_type": "official_page"
+     },
+     {
+      "url": "https://rechnungshof.gv.at/buergerbeteiligung",
+      "title": "Bürgerbeteiligung - Rechnungshof Österreich",
+      "date": null,
+      "locator": "'Wir prüfen'",
+      "evidence_type": "official_page"
+     },
+     {
+      "url": "https://www.salzburg.gv.at/fileadmin/Dateien/Landesrechnungshof/Berichte/2018_lrhbericht_it_strategie.pdf#page=24",
+      "title": "Strategische IT-Planung",
+      "date": "2018",
+      "locator": "4.3, p. 24",
+      "evidence_type": "official_report"
+     }
+    ],
+    "new_case_candidate": null,
+    "reviewed_by": "agent verification run 2026-12-22 (Claude Opus 5.5 subagent, region north); not yet reviewed by a person"
+   },
+   {
+    "code": "AT",
+    "gap": "canali per i cittadini (citizen channel)",
+    "status": "closed",
+    "finding_en": "The Rechnungshof Österreich runs annual summer campaigns since 2017 inviting citizens' audit suggestions (#zeigenSieauf), answers in its FAQ that citizens can propose audits once a year, and its contact page names a desk for citizens' concerns and states that tips are also accepted in anonymised form by e-mail or post.",
+    "evidence": [
+     {
+      "url": "https://rechnungshof.gv.at/buergerbeteiligung",
+      "title": "Bürgerbeteiligung - Rechnungshof Österreich",
+      "date": null,
+      "locator": "intro",
+      "evidence_type": "official_page"
+     },
+     {
+      "url": "https://www.rechnungshof.gv.at/rh/home/service/Kontakte.html",
+      "title": "Kontakte - Rechnungshof Österreich",
+      "date": null,
+      "locator": "'Anliegen von Bürgerinnen und Bürgern'",
+      "evidence_type": "official_page"
+     },
+     {
+      "url": "https://rechnungshof.gv.at/rh/home/fragen-medien/fragen-medien_2/FAQ.html",
+      "title": "FAQ - Rechnungshof Österreich",
+      "date": null,
+      "locator": "'Kann ich Prüfvorschläge machen?'",
+      "evidence_type": "official_page"
+     }
+    ],
+    "new_case_candidate": null,
+    "reviewed_by": "agent verification run 2026-12-22 (Claude Opus 5.5 subagent, region north); not yet reviewed by a person"
+   }
+  ],
+  "new_case_candidates": [],
   "resolutions": []
  }
 }

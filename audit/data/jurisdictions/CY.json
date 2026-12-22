@@ -117,7 +117,138 @@
   ],
   "lang": "it",
   "iso_code": "CY",
-  "gap_findings": [],
+  "gap_findings": [
+   {
+    "code": "CY",
+    "gap": "Acquisire i rapporti primari e-Justice e Digital Citizen",
+    "status": "narrowed",
+    "finding_en": "Digital Citizen: primary Audit Office special report ΕΕ-ΕΥ 07/2026 (24 Feb 2026) found and read (no cost estimate behind the 1.5m EUR ceiling, no assessment of hosting options, dependence on contractor; recommends open tenders). e-Justice (IBM Italia contract): no published primary letter or report on gov.cy/audit; keyword checks of the special-report list and the 2023 and 2024-25 annual reports found nothing; remains a press-based lead.",
+    "evidence": [
+     {
+      "url": "https://www.gov.cy/media/sites/12/2026/02/Ειδική-Έκθεση-ΕΕ-ΕΥ-07_2026.pdf",
+      "title": "Έλεγχος του Έργου «Ψηφιακός Πολίτης» - Ειδική Έκθεση ΕΕ-ΕΥ 07/2026",
+      "date": "2026-02-24",
+      "locator": "§§1.1-1.6 pp.1-7; recommendations p.35",
+      "evidence_type": "official_report"
+     },
+     {
+      "url": "https://www.gov.cy/audit/documents/eidikes-ektheseis-elegktikis-ypiresias/",
+      "title": "Ειδικές Εκθέσεις Ελεγκτικής Υπηρεσίας (list)",
+      "date": "2026-12-22",
+      "locator": "full list scanned for ICT titles",
+      "evidence_type": "official_page"
+     }
+    ],
+    "new_case_candidate": null,
+    "reviewed_by": "agent verification run 2026-12-22 (Claude Opus 5.5 subagent, region south); not yet reviewed by a person"
+   },
+   {
+    "code": "CY",
+    "gap": "verificare gli esiti delle raccomandazioni",
+    "status": "still_open",
+    "finding_en": "No follow-up report on the Digital Citizen or ERP recommendations was found in the special-report list. The ERP report records that the Treasury had not reacted to complaints forwarded in 2019-2020; the Digital Citizen report records the ministry's disagreement (Annex III).",
+    "evidence": [
+     {
+      "url": "https://www.gov.cy/media/sites/12/2024/08/2024-01-03-Ανάπτυξη-Πληροφοριακού-Συστήματος-Διαχείρισης-Επιχειρησιακών-Πόρων-του-Γενικού-Λογιστηρίου.pdf",
+      "title": "Ειδική Έκθεση ΓΛ/01/2024 - ERP Γενικού Λογιστηρίου",
+      "date": "2024-01-03",
+      "locator": "§4.4.2 pp.16-17",
+      "evidence_type": "official_report"
+     }
+    ],
+    "new_case_candidate": null,
+    "reviewed_by": "agent verification run 2026-12-22 (Claude Opus 5.5 subagent, region south); not yet reviewed by a person"
+   },
+   {
+    "code": "CY",
+    "gap": "Non trovato confronto documentato dei costi OSS/Big Tech",
+    "status": "narrowed",
+    "finding_en": "No OSS vs proprietary cost comparison found. However, the Audit Office's 2020 management audit of ICT contracting (ΤΥΠ/01/2020) quantifies vendor dependence: systems live on average 14 years vs ~4-year initial contracts; the initial contract is ~34% of lifetime cost; ~78% of follow-on contracts were awarded to the original contractor, mostly via negotiated procedure. It recommends cost estimates based on market research, objective justification comparing all scenarios when technical reasons are invoked, open technologies/protocols and interoperability standards, and cost-benefit thresholds reflecting whole-life cost.",
+    "evidence": [
+     {
+      "url": "https://www.gov.cy/media/sites/12/2024/08/2020-07-24-Διαχειριστικός-Έλεγχος-Διαδικασιών-Σύναψης-και-Διαχείρισης-Συμβάσεων-Πληροφορικής.pdf",
+      "title": "Διαχειριστικός Έλεγχος Διαδικασιών Σύναψης και Διαχείρισης Συμβάσεων Πληροφορικής - Ειδική Έκθεση ΤΥΠ/01/2020",
+      "date": "2020-07-24",
+      "locator": "Summary and recommendations PDF pp.5-8; statistics (14 yrs, 34%, 78%) PDF p.47",
+      "evidence_type": "official_report"
+     }
+    ],
+    "new_case_candidate": "cand-87f0a9bb44f0",
+    "reviewed_by": "agent verification run 2026-12-22 (Claude Opus 5.5 subagent, region south); not yet reviewed by a person"
+   },
+   {
+    "code": "CY",
+    "gap": "Aggiornare verifica del Computer Audit Service dopo il peer review 2018",
+    "status": "still_open",
+    "finding_en": "The old audit.gov.cy link apparently pointing to a peer-review document now redirects to the home page; not located on the new site within the time box. The Digital Citizen report describes itself as a 'technical audit' (τεχνικός έλεγχος), and the e-Justice letter was reportedly from the Audit Office's technical-audit directorate, showing some in-house technical capacity, but the organisation of an IT-audit unit was not verified.",
+    "evidence": [
+     {
+      "url": "https://www.gov.cy/media/sites/12/2026/02/Ειδική-Έκθεση-ΕΕ-ΕΥ-07_2026.pdf",
+      "title": "Ειδική Έκθεση ΕΕ-ΕΥ 07/2026",
+      "date": "2026-02-24",
+      "locator": "§2.2 Σκοπός του ελέγχου, p.8",
+      "evidence_type": "official_report"
+     }
+    ],
+    "new_case_candidate": null,
+    "reviewed_by": "agent verification run 2026-12-22 (Claude Opus 5.5 subagent, region south); not yet reviewed by a person"
+   },
+   {
+    "code": "CY",
+    "gap": "citizen channel (implicit)",
+    "status": "closed",
+    "finding_en": "Official gov.cy service lets anyone file a complaint to the Audit Office about corruption, fraud or misuse of public money by public bodies; the ERP report shows complaints received in 2019 were forwarded to the auditee and fed into the audit.",
+    "evidence": [
+     {
+      "url": "https://www.gov.cy/en/service/allegations-of-corruption-fraud-misuse-of-public-money/",
+      "title": "File a complaint to the Audit Office about a public organisation - Gov.cy",
+      "date": "2026-12-22",
+      "locator": "service page",
+      "evidence_type": "official_page"
+     },
+     {
+      "url": "https://www.gov.cy/media/sites/12/2024/08/2024-01-03-Ανάπτυξη-Πληροφοριακού-Συστήματος-Διαχείρισης-Επιχειρησιακών-Πόρων-του-Γενικού-Λογιστηρίου.pdf",
+      "title": "Ειδική Έκθεση ΓΛ/01/2024",
+      "date": "2024-01-03",
+      "locator": "§4.4.2 p.16",
+      "evidence_type": "official_report"
+     }
+    ],
+    "new_case_candidate": null,
+    "reviewed_by": "agent verification run 2026-12-22 (Claude Opus 5.5 subagent, region south); not yet reviewed by a person"
+   }
+  ],
+  "new_case_candidates": [
+   {
+    "id": "cand-87f0a9bb44f0",
+    "country_code": "CY",
+    "title": "Management audit of ICT contract award and management procedures (direct follow-on awards to original contractors)",
+    "year": 2020,
+    "body": "Audit Office of the Republic of Cyprus (Special Report ΤΥΠ/01/2020)",
+    "url": "https://www.gov.cy/media/sites/12/2024/08/2020-07-24-Διαχειριστικός-Έλεγχος-Διαδικασιών-Σύναψης-και-Διαχείρισης-Συμβάσεων-Πληροφορικής.pdf",
+    "summary_en": "Audit (June 2018-Jan 2020) of the IT Services Department found that upgrades/extensions of government information systems are mostly awarded directly to the original contractor by negotiated procedure, leaving the State in a weak negotiating position due to dependence; initial contracts cover ~34% of lifetime cost and ~78% of follow-on contracts went to the original contractor. Recommends market-based cost estimates, comparison of all scenarios, open technologies and interoperability, and whole-life cost-benefit studies.",
+    "oss_comparison_in_text": "none",
+    "amounts": [
+     {
+      "value": "34%",
+      "currency": "EUR",
+      "kind": "other",
+      "what": "Share of initial contract in total lifetime development+maintenance contract cost",
+      "locator": "PDF p.47"
+     },
+     {
+      "value": "78%",
+      "currency": "EUR",
+      "kind": "other",
+      "what": "Share of follow-on contracts awarded to the original contractor",
+      "locator": "PDF p.47"
+     }
+    ],
+    "status": "candidate, not in the imported dataset",
+    "found_for_gap": "Non trovato confronto documentato dei costi OSS/Big Tech",
+    "reviewed_by": "agent verification run 2026-12-22 (Claude Opus 5.5 subagent, region south); not yet reviewed by a person"
+   }
+  ],
   "resolutions": []
  }
 }

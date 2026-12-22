@@ -124,7 +124,149 @@
   ],
   "lang": "it",
   "iso_code": "FR",
-  "gap_findings": [],
+  "gap_findings": [
+   {
+    "code": "FR",
+    "gap": "Estendere ricerca a ciascuna CRTC, in particolare audit sui comuni che hanno adottato soluzioni OSS",
+    "status": "narrowed",
+    "finding_en": "Beyond Évry-Courcouronnes, a second CRC report with an explicit free-software finding was found and opened: CRC Auvergne-Rhône-Alpes on the Département de la Drôme (deliberated 28 March 2024). It credits heavy use of free software (LibreOffice, Zimbra, Xivo telephony), in-house skills and low external services with containing IS spending, and criticises the planned 2024 switch to Microsoft's online offer as decided without opportunity analysis, with 2.4 M€ operating costs 2023-2027 in the most favourable scenario; the chamber invites a formal opportunity note. A systematic sweep of all 23 CRTC was not possible: the ccomptes.fr site search does not filter server-side (results not keyword-restricted when fetched), and web searches surfaced no further primary CRC report on a commune's OSS migration. Still open: per-CRTC sweep.",
+    "evidence": [
+     {
+      "url": "https://www.ccomptes.fr/sites/default/files/2024-06/ARA202429.pdf#page=32",
+      "title": "Rapport d'observations définitives et sa réponse - Département de la Drôme, exercices 2018 et suivants",
+      "date": "2024-03-28",
+      "locator": "Section 'Une bascule du logiciel libre vers un système propriétaire sans réelle vision à moyen terme', PDF p. 32 (report p. 30), footnote 28",
+      "evidence_type": "official_report"
+     },
+     {
+      "url": "https://www.ccomptes.fr/sites/default/files/2024-04/IDR2024-03.pdf#page=35",
+      "title": "Commune d'Évry-Courcouronnes - Cahier 1",
+      "date": "2023-11-14",
+      "locator": "Section 4.2.3, PDF p. 35",
+      "evidence_type": "official_report"
+     }
+    ],
+    "new_case_candidate": "cand-9009b19d48bc",
+    "reviewed_by": "agent verification run 2026-12-22 (Claude Opus 5.5 subagent, region west); not yet reviewed by a person"
+   },
+   {
+    "code": "FR",
+    "gap": "distinguere controlli di gestione e decisioni della Chambre du contentieux",
+    "status": "closed",
+    "finding_en": "Since 1 January 2023 (ordonnance 2022-408, RFGP regime) the Cour des comptes' chambre du contentieux is the sole first-instance court for serious breaches of public financial order by managers within the financial courts' remit; only the Procureur général can seize it, following referrals (déférés) from Court/CRTC chambers and others. Management controls (observations définitives, recommendations) are distinct: CRTC carry out a posteriori control of accounts and management of local authorities. The citizen reporting platform (Sept 2022) is run by the Parquet général, which forwards well-documented reports to chambers or can open contentious proceedings; 996 reports in 2024, 105 on public-procurement rule breaches.",
+    "evidence": [
+     {
+      "url": "https://www.ccomptes.fr/fr/contentieux/chambre-du-contentieux",
+      "title": "La chambre du contentieux",
+      "date": null,
+      "locator": "Introductory paragraphs",
+      "evidence_type": "official_page"
+     },
+     {
+      "url": "https://www.ccomptes.fr/fr/chambres-regionales-et-territoriales/role-et-activites",
+      "title": "Rôle et activités au sein des CRTC",
+      "date": null,
+      "locator": "'Les missions des CRTC'",
+      "evidence_type": "official_page"
+     },
+     {
+      "url": "https://www.ccomptes.fr/sites/default/files/2025-09/20250919-suivi-recommandations-JF.pdf#page=102",
+      "title": "Rapport annuel sur le suivi des recommandations des juridictions financières",
+      "date": "2025-09-19",
+      "locator": "p. 102, box on the reporting platform",
+      "evidence_type": "official_report"
+     }
+    ],
+    "new_case_candidate": null,
+    "reviewed_by": "agent verification run 2026-12-22 (Claude Opus 5.5 subagent, region west); not yet reviewed by a person"
+   },
+   {
+    "code": "FR",
+    "gap": "capacità tecnica (unità IT audit, data scientist)",
+    "status": "closed",
+    "finding_en": "The Cour des comptes created a digital and data directorate (Dnum) in 2022 with about 70 staff (system engineers, security experts, technical project managers, developers, data scientists), and ran about 600 training actions (~5,000 participants) since 2021 on digital topics including IS audit. A 2025 performance audit (DVNI) included an information-systems audit carried out with DGFiP's IS service and an IS-auditor role in the team.",
+    "evidence": [
+     {
+      "url": "https://www.ccomptes.fr/sites/default/files/2025-12/202511-Livret-bilan-JF2025.pdf#page=34",
+      "title": "Récit d'une métamorphose, livret-bilan JF 2025",
+      "date": "2025-11",
+      "locator": "p. 34",
+      "evidence_type": "official_report"
+     },
+     {
+      "url": "https://www.ccomptes.fr/sites/default/files/2025-12/20251216-S2025-1695-Direction-des-verifications-nationales-et-internationales-DVNI.pdf#page=6",
+      "title": "Observations définitives - La DVNI",
+      "date": "2025-12-16",
+      "locator": "PDF pp. 5-6 (procedure)",
+      "evidence_type": "official_report"
+     }
+    ],
+    "new_case_candidate": null,
+    "reviewed_by": "agent verification run 2026-12-22 (Claude Opus 5.5 subagent, region west); not yet reviewed by a person"
+   },
+   {
+    "code": "FR",
+    "gap": "audit su licenze software, lock-in, OSS a livello Stato (oltre al rapporto 2026)",
+    "status": "narrowed",
+    "finding_en": "Two earlier Cour des comptes reports frame the 2026 office-tools report. (1) July 2024 'Le pilotage de la transformation numérique de l'État par la DINUM': promotion of free software 'semble encore balbutiante' eleven years after the 2012 circular; savings from free software are not calculated for all administrations; DINUM should rationalise catalogues on a cost-benefit basis (PDF pp. 46-47). (2) October 2025 'Les enjeux de souveraineté des systèmes d'information civils de l'État': off-the-shelf software creates de facto vendor dependency with exposure to vendors' shifts to cloud and price increases; reversibility clauses do not prevent long and costly migrations, citing Microsoft Office; notes the education ministry replacing Office with free-licence applications and DINUM developing its own suite (PDF p. 8; five recommendations). No quantified OSS-vs-proprietary comparison in these two texts beyond those statements (not fully read).",
+    "evidence": [
+     {
+      "url": "https://www.ccomptes.fr/sites/default/files/2024-07/20240710-S-2024-0754-Pilotage-transformation-numerique-Etat-par-direction-interministerielle-du-numerique.pdf#page=46",
+      "title": "Observations définitives - Le pilotage de la transformation numérique de l'État par la direction interministérielle du numérique",
+      "date": "2024-07-10",
+      "locator": "PDF pp. 46-47",
+      "evidence_type": "official_report"
+     },
+     {
+      "url": "https://www.ccomptes.fr/sites/default/files/2025-10/20251031-S2025-1479-Enjeux-souverainete-des-SI-civils-de-l-Etat.pdf#page=8",
+      "title": "Observations définitives - Les enjeux de souveraineté des systèmes d'information civils de l'État",
+      "date": "2025-10-31",
+      "locator": "Synthèse, PDF p. 8",
+      "evidence_type": "official_report"
+     }
+    ],
+    "new_case_candidate": "cand-a99ec9b883e6",
+    "reviewed_by": "agent verification run 2026-12-22 (Claude Opus 5.5 subagent, region west); not yet reviewed by a person"
+   }
+  ],
+  "new_case_candidates": [
+   {
+    "id": "cand-9009b19d48bc",
+    "country_code": "FR",
+    "title": "Département de la Drôme - bascule du logiciel libre vers un système propriétaire",
+    "year": 2024,
+    "body": "Chambre régionale des comptes Auvergne-Rhône-Alpes",
+    "url": "https://www.ccomptes.fr/sites/default/files/2024-06/ARA202429.pdf#page=32",
+    "summary_en": "The chamber notes that the department's IT costs were contained by heavy use of free software (LibreOffice, Zimbra, Xivo), internal technical skills and modest external services; it criticises the planned 2024 move from free office tools to Microsoft's online offer, decided without analysis of the existing situation or of its opportunity, with estimated operating costs of 2.4 M€ over 2023-2027 in the most favourable scenario and consequences for personal-data management and digital sovereignty. It invites the department to prepare an opportunity note weighing costs and sovereignty.",
+    "oss_comparison_in_text": "explicit",
+    "amounts": [
+     {
+      "value": "2.4 M€",
+      "currency": "EUR",
+      "kind": "estimated_cost",
+      "what": "Operating expenditure 2023-2027 of the switch to the proprietary system, most favourable scenario",
+      "locator": "PDF p. 32"
+     }
+    ],
+    "status": "candidate, not in the imported dataset",
+    "found_for_gap": "Estendere ricerca a ciascuna CRTC, in particolare audit sui comuni che hanno adottato soluzioni OSS",
+    "reviewed_by": "agent verification run 2026-12-22 (Claude Opus 5.5 subagent, region west); not yet reviewed by a person"
+   },
+   {
+    "id": "cand-a99ec9b883e6",
+    "country_code": "FR",
+    "title": "Les enjeux de souveraineté des systèmes d'information civils de l'État",
+    "year": 2025,
+    "body": "Cour des comptes",
+    "url": "https://www.ccomptes.fr/sites/default/files/2025-10/20251031-S2025-1479-Enjeux-souverainete-des-SI-civils-de-l-Etat.pdf#page=8",
+    "summary_en": "Court audit of the sovereignty of civil State information systems: dependency on hardware components, the interministerial network, US extraterritorial laws, and de facto dependency on software vendors when buying off-the-shelf software, with risk of price increases on cloud migration; reversibility clauses do not avoid costly migrations (Microsoft Office example). Notes two coexisting approaches: education ministry replacing Office with free software, DINUM building its own suite. Five recommendations.",
+    "oss_comparison_in_text": "adoption_only",
+    "amounts": [],
+    "status": "candidate, not in the imported dataset",
+    "found_for_gap": "audit su licenze software, lock-in, OSS a livello Stato (oltre al rapporto 2026)",
+    "reviewed_by": "agent verification run 2026-12-22 (Claude Opus 5.5 subagent, region west); not yet reviewed by a person"
+   }
+  ],
   "resolutions": []
  }
 }

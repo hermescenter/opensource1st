@@ -125,7 +125,119 @@
   ],
   "lang": "it",
   "iso_code": "IT",
-  "gap_findings": [],
+  "gap_findings": [
+   {
+    "code": "IT",
+    "gap": "acquisire sentenze originali e verificare gli appelli",
+    "status": "still_open",
+    "finding_en": "Neither Basilicata sent. 34/2024 nor Puglia sent. 487/2019 (22 July 2019) could be opened: the Corte dei conti banca dati is a JavaScript application whose search API requires embedded service credentials (not used), and web searches did not surface the texts. A second, academic commentary (Amministrativ@mente 4/2025, fn. 74) independently confirms the Basilicata acquittal and its reasoning. For Parco Adamello Brenta, local press reports two December 2019 acquittals on the software purchase. Appeals: unknown.",
+    "evidence": [
+     {
+      "url": "https://amministrativamente.com/index.php/formez/article/download/13773/12537#page=22",
+      "title": "Amministrativ@mente n. 4/2025 (estratto)",
+      "date": "2025",
+      "locator": "p.22 fn. 74",
+      "evidence_type": "secondary"
+     },
+     {
+      "url": "https://banchedati.corteconti.it/",
+      "title": "Banca dati della Corte dei conti",
+      "date": "2026-12-22",
+      "locator": "JS app; not queryable without credentials",
+      "evidence_type": "official_page"
+     }
+    ],
+    "new_case_candidate": null,
+    "reviewed_by": "agent verification run 2026-12-22 (Claude Opus 5.5 subagent, region south); not yet reviewed by a person"
+   },
+   {
+    "code": "IT",
+    "gap": "CAD arts. 68–69, AgID guidelines and link between prior comparative assessment and spending control",
+    "status": "narrowed",
+    "finding_en": "Art. 68 CAD requires, before acquisition, a technical-economic comparative assessment (TCO, open formats/interfaces, supplier guarantees) among in-house, reuse, OSS, cloud, proprietary and mixed solutions; proprietary licences are allowed only if the assessment shows with reasons that reuse/OSS is not possible, following AgID criteria (comma 1-ter). AgID's 2019 guidelines define TCO including migration cost and exclusions (mandatory framework contracts, completion of already-assessed projects, full IT outsourcing) and stress the decision remains under the administration's responsibility. Art. 14-bis(2)(f) CAD: AgID gives mandatory but non-binding technical opinions on technical-economic congruity of central administrations' ICT contracts above 1m EUR (negotiated) / 2m EUR (open/restricted), within 45 days. No official text found that ties a missing art. 68 assessment directly to Corte dei conti spending control; the 2019 Referto cites the AgID art. 68 guidelines only descriptively, and the Basilicata commentary shows that liability requires proof of actual loss, not an abstract cheaper alternative.",
+    "evidence": [
+     {
+      "url": "https://docs.italia.it/italia/piano-triennale-ict/codice-amministrazione-digitale-docs/it/stabile/_rst/capo_VI-articolo_68.html",
+      "title": "CAD Art. 68 Analisi comparativa delle soluzioni",
+      "date": "2026-12-22",
+      "locator": "commi 1, 1-bis, 1-ter",
+      "evidence_type": "law"
+     },
+     {
+      "url": "https://docs.italia.it/italia/piano-triennale-ict/codice-amministrazione-digitale-docs/it/stabile/_rst/capo_I-sezione_III-articolo_14-bis.html",
+      "title": "CAD Art. 14-bis Agenzia per l'Italia digitale",
+      "date": "2026-12-22",
+      "locator": "comma 2, lett. f)",
+      "evidence_type": "law"
+     },
+     {
+      "url": "https://www.agid.gov.it/sites/agid/files/2024-05/lg-acquisizione-e-riuso-software-per-pa-docs_pubblicata.pdf#page=12",
+      "title": "Linee guida su acquisizione e riuso di software per le PA",
+      "date": "2019-05-09",
+      "locator": "§2.2 p.12 (scope), §2.3.2 TCO criteria, Premessa p.5 (responsibility)",
+      "evidence_type": "official_page"
+     },
+     {
+      "url": "https://www.corteconti.it/Download?id=64ba98bf-b6b5-4a67-b132-2cb87010ed36",
+      "title": "Referto in materia di informatica pubblica",
+      "date": "2019-10-03",
+      "locator": "PDF p.77 (AgID art. 68 guidelines cited)",
+      "evidence_type": "official_report"
+     }
+    ],
+    "new_case_candidate": null,
+    "reviewed_by": "agent verification run 2026-12-22 (Claude Opus 5.5 subagent, region south); not yet reviewed by a person"
+   },
+   {
+    "code": "IT",
+    "gap": "ricercare di più nelle sezioni regionali di controllo",
+    "status": "still_open",
+    "finding_en": "Not searched systematically within the time box (banca dati not machine-accessible). The 2019 Referto (Sezioni riunite) remains the main primary control-side document: it warns that negotiated procedures without prior call 'may hide unjustified lock-in' and that governance is hard when technical skills are wholly outsourced (>400 in-house ICT companies, ~10,000 staff), and reports a SOGEI mainframe-vs-open TCO study finding open cheaper but by a negligible margin.",
+    "evidence": [
+     {
+      "url": "https://www.corteconti.it/Download?id=64ba98bf-b6b5-4a67-b132-2cb87010ed36",
+      "title": "Referto in materia di informatica pubblica",
+      "date": "2019-10-03",
+      "locator": "printed pp.149, 185, 215, 300",
+      "evidence_type": "official_report"
+     }
+    ],
+    "new_case_candidate": null,
+    "reviewed_by": "agent verification run 2026-12-22 (Claude Opus 5.5 subagent, region south); not yet reviewed by a person"
+   },
+   {
+    "code": "IT",
+    "gap": "citizen channel / technical capacity (implicit)",
+    "status": "closed",
+    "finding_en": "Citizen channel: any citizen may file an esposto with the competent regional prosecutor (in person, post or e-mail). Technical capacity: the prosecutor may appoint technical consultants (art. 63 c.g.c.) and the judge may be assisted by consultants, including public-administration staff (art. 23 c.g.c.). Limits: a regional prosecutor told a parliamentary inquiry that the prosecutor cannot run inspective investigations without a specific notitia damni and that art. 21 DL 76/2020 excluded gross negligence for commissive conduct.",
+    "evidence": [
+     {
+      "url": "https://www.corteconti.it/Home/ChiSiamo/InformazioniUtili/EspostoProcuraRegionale",
+      "title": "Esposto alla Procura regionale",
+      "date": "2026-12-22",
+      "locator": "page text",
+      "evidence_type": "official_page"
+     },
+     {
+      "url": "https://www8.brocardi.it/codice-di-giustizia-contabile/parte-ii/titolo-i/capo-ii/art63.html",
+      "title": "Art. 63 c.g.c. (Brocardi reproduction)",
+      "date": "2026-12-22",
+      "locator": "comma 1",
+      "evidence_type": "secondary"
+     },
+     {
+      "url": "https://documenti.camera.it/_dati/leg18/lavori/documentiparlamentari/indiceetesti/023/025/00000009.pdf#page=11",
+      "title": "Doc. XXIII n. 25, XVIII legislatura (extract)",
+      "date": null,
+      "locator": "printed p.139",
+      "evidence_type": "official_report"
+     }
+    ],
+    "new_case_candidate": null,
+    "reviewed_by": "agent verification run 2026-12-22 (Claude Opus 5.5 subagent, region south); not yet reviewed by a person"
+   }
+  ],
+  "new_case_candidates": [],
   "resolutions": [
    "RES-IT-14bis"
   ]

@@ -127,7 +127,26 @@
   ],
   "lang": "it",
   "iso_code": "RO",
-  "gap_findings": [],
+  "gap_findings": [
+   {
+    "code": "RO",
+    "gap": "Verificare elenco completo e numero aggiornato delle Camere de Conturi; reperire audit di performance nazionali su digitalizzazione, sul costo di licenze e sul nuovo quadro di pareri ICT preventivi",
+    "status": "still_open",
+    "finding_en": "Every curteadeconturi.ro URL tried (homepage, contact, regulatory framework, audit-report downloads, activity report, IT audit guide, recruitment notice) returned a Cloudflare JavaScript challenge (HTTP 403) on both the datacenter and residential routes, and WebFetch was also refused; the challenge was not solved. Nothing could be verified from the Court of Accounts itself. The only official confirmation obtained is indirect: the Bulgarian National Audit Office reports that it and the Romanian Court of Accounts signed a cooperation agreement on IT audit on 10 May 2024. Search snippets mention Court performance audits on the Ministry of Finance Forexebug system and the CNAS health-insurance IT platform, known only from press (not recorded as facts).",
+    "evidence": [
+     {
+      "url": "https://www.bulnao.government.bg/en/news/press-releases/the-sais-of-bulgaria-and-romania-will-cooperate-in-the-field-of-it-audit/",
+      "title": "The SAIs of Bulgaria and Romania will cooperate in the field of IT audit",
+      "date": "2024-05-10",
+      "locator": "press release text",
+      "evidence_type": "official_page"
+     }
+    ],
+    "new_case_candidate": null,
+    "reviewed_by": "agent verification run 2026-12-22 (Claude Opus 5.5 subagent, region east); not yet reviewed by a person"
+   }
+  ],
+  "new_case_candidates": [],
   "resolutions": []
  }
 }

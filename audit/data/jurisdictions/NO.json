@@ -108,7 +108,63 @@
   ],
   "lang": "it",
   "iso_code": "NO",
-  "gap_findings": [],
+  "gap_findings": [
+   {
+    "code": "NO",
+    "gap": "Audit ICT specifici e disciplina comunale non ancora verificati",
+    "status": "narrowed",
+    "finding_en": "Two Riksrevisjonen ICT audits were verified. Dokument 3:18 (2025-2026) on the Programme for common ICT services for the ministries: overall assessments 'kritikkverdig' (security work) and 'ikke tilfredsstillende'; cost frame raised to NOK 2,242m (2025 kroner) after the 2023 Depnet/U cyber attack; the external QA had recommended examining whether a third-party private closed cloud was more appropriate than reusing an internal platform. Dokument 3:16 (2024-2025): call-offs of NOK 787m under DSS's 2022 ICT-consultancy framework agreement, 31% (NOK 187m) above its maximum value of NOK 600m, and users kept buying after being told further call-offs could breach procurement rules. Municipal audit rules were not researched.",
+    "evidence": [
+     {
+      "url": "https://www.riksrevisjonen.no/globalassets/rapporter/no-2025-2026/program-felles-ikt-tjenester-for-departementsfellesskapet.pdf",
+      "title": "Riksrevisjonens undersøkelse av Program Felles IKT-tjenester for departementsfellesskapet, Dokument 3:18 (2025-2026)",
+      "date": "2026-06",
+      "locator": "4.1-4.2 overall assessments; 5.1.2 (printed p. 12) cloud vs internal platform",
+      "evidence_type": "official_report"
+     },
+     {
+      "url": "https://stortinget.no/globalassets/pdf/dokumentserien/2024-2025/dok3-202425-016.pdf",
+      "title": "Dokument 3:16 (2024-2025) - oppfølging av forbruk gjennom rammeavtalen for formidling av IKT-konsulenttjenester inngått av DSS i 2022",
+      "date": "2025-06",
+      "locator": "table of contents 4.1, 11.1-11.3",
+      "evidence_type": "parliamentary"
+     }
+    ],
+    "new_case_candidate": "cand-23cb8887bfc0",
+    "reviewed_by": "agent verification run 2026-12-22 (Claude Opus 5.5 subagent, region north); not yet reviewed by a person"
+   }
+  ],
+  "new_case_candidates": [
+   {
+    "id": "cand-23cb8887bfc0",
+    "country_code": "NO",
+    "title": "Program Felles IKT-tjenester for departementsfellesskapet (Dokument 3:18 (2025-2026))",
+    "year": 2026,
+    "body": "Riksrevisjonen",
+    "url": "https://www.riksrevisjonen.no/globalassets/rapporter/no-2025-2026/program-felles-ikt-tjenester-for-departementsfellesskapet.pdf",
+    "summary_en": "Performance audit of the programme consolidating ICT services for the ministries. The programme chose a third-party private closed cloud for unclassified information; the external quality assurer (KS2, 2021/22) recommended examining whether that was more appropriate than developing the existing internal platform Depnet/U, which was then partly planned for reuse until a serious 2023 cyber attack and an NSM recommendation against reuse. The cost frame rose from NOK 1,392m to NOK 2,242m (2025 kroner), NOK 360m of the increase due to the attack. Riksrevisjonen found the security work 'kritikkverdig' and DIO's framework conditions 'ikke tilfredsstillende'. No OSS comparison.",
+    "oss_comparison_in_text": "none",
+    "amounts": [
+     {
+      "value": "2242000000",
+      "currency": "NOK",
+      "kind": "prospective_ceiling",
+      "what": "Cost frame approved by the Storting in autumn 2024 (2025 kroner incl. VAT)",
+      "locator": "chapter 1/2 background"
+     },
+     {
+      "value": "1392000000",
+      "currency": "NOK",
+      "kind": "prospective_ceiling",
+      "what": "Original cost frame approved December 2022",
+      "locator": "5.1.2, printed p. 12"
+     }
+    ],
+    "status": "candidate, not in the imported dataset",
+    "found_for_gap": "Audit ICT specifici e disciplina comunale non ancora verificati",
+    "reviewed_by": "agent verification run 2026-12-22 (Claude Opus 5.5 subagent, region north); not yet reviewed by a person"
+   }
+  ],
   "resolutions": []
  }
 }
