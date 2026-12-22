@@ -1,0 +1,117 @@
+{
+ "code": "GR",
+ "name": "Grecia",
+ "identity": {
+  "code": "GR",
+  "name": "Grecia",
+  "institution": "Ελεγκτικό Συνέδριο — Hellenic Court of Audit",
+  "website": "https://www.elsyn.gr/en/institutional-framework",
+  "scope": "EU27",
+  "country_code": "GR",
+  "as_of": "2026-12-22",
+  "model_label": "Con funzione giurisdizionale (ECA 2024)",
+  "case_count": 1
+ },
+ "mandate": {
+  "text": "Modello giurisdizionale costituzionale, art. 98. Audit finanziario e sulla gestione, giudizi finanziari e controllo preventivo di legalità di contratti di valore elevato; legge organica 4820/2021, disciplina procedurale 4700/2020. Articoli 107–110 contemplano audit dei sistemi informatici, accesso e valutazione di efficacia/sicurezza.",
+  "jurisdictional_function": true,
+  "ex_ante_audit": true,
+  "parliamentary_oversight_structure": false,
+  "national_sai_central": true,
+  "national_sai_regional": true,
+  "national_sai_local": true,
+  "national_sai_municipalities": true,
+  "matrix_source": "https://op.europa.eu/webpub/eca/book-state-audit/en/",
+  "territorial_matrix_note": "Flag ECA 2024 sul perimetro del SAI nazionale; false non significa assenza di controllo territoriale. Per ECA riguarda solo fondi UE. Soglie, deroghe e competenze concorrenti sono descritte separatamente nelle schede."
+ },
+ "powers_and_actions": {
+  "text": "Rapporti e raccomandazioni; verifica precontrattuale con decisione ostativa quando emergano irregolarità rilevanti, ricorsi nelle modalità di legge; responsabilità finanziaria nelle fattispecie previste. Non ogni acquisto locale è preventivamente verificato."
+ },
+ "citizen_access": {
+  "contact_url": "https://www.elsyn.gr/en/contact-page",
+  "citizen_route": "Il quadro istituzionale prevede gestione delle denunce (Gazzetta governativa B6592/2022). Contatto generale e ufficio presidente (grammatia.proedrou@elsyn.gr); consultare prima i servizi competenti. Non è stata verificata la procedura di deposito online dedicata al cittadino.",
+  "directory_url": null
+ },
+ "territorial": {
+  "text": "Servizi di audit territoriali distribuiti fra Attica, altre regioni e organismi locali; elenco https://www.elsyn.gr/en/audit-and-administration-services. Competenza su conti statali, enti locali e organismi definiti dalla legge."
+ },
+ "procurement": {
+  "text": "Il controllo precontrattuale della corretta applicazione delle regole sugli appalti può riguardare contratti ICT sopra le soglie o nelle fattispecie di legge. Il testo in inglese degli artt. 324–329 l. 4700/2020 distingue fasce 300.000–1,7 milioni e oltre 1,7 milioni, con disciplina speciale da 5 milioni per cofinanziati UE; soglie e deroghe da verificare sul testo vigente nel caso concreto. Non coincide con obbligo OSS.",
+  "premarket_type": "conditional_governance",
+  "premarket_legal": "Legge 4727/2020: attestazione di pertinenza per progetti digitali ricadenti nell’ambito; verificare norme primarie. Sintesi della matrice OpenSource1st, da confermare sui testi primari applicabili al caso concreto."
+ },
+ "technical_capacity": {
+  "declared_and_structure": "Mandato tecnico esplicito: artt. 107–110 della legge organica contemplano audit dell’adeguatezza, efficacia, sicurezza e funzionamento dei sistemi informatici, accesso ai dati anche presso contraenti. Decisione 62/2026 su infrastruttura critica. Non verificati unità tecnica indipendente, disponibilità di ingegneri software o esperienza di comparazione TCO con OSS.",
+  "itwg_member": null,
+  "itwg_note": "Non identificato nell’elenco ITWG consultato; non dimostra assenza di competenze o altre reti.",
+  "observed_activity": "Rapporti rilevanti documentati: Decisione 62/2026 – sistema di comunicazione e registrazione voce per controllo traffico aereo (2026). Questi provano almeno l’attività descritta, non presenza di specialisti o capacità uniforme in ogni ente territoriale.",
+  "status": "demonstrated_activity_or_network",
+  "status_note": "Indicatore descrittivo basato sulle fonti citate; non una misura di maturità né di capacità specifica OSS/TCO. Consultare il testo della scheda; può riferirsi a una struttura, un singolo specialista o esperienza documentata."
+ },
+ "gaps": {
+  "research_priorities": "Verificare il canale formale per segnalazioni cittadine e ricercare nel repertorio greco decisioni su acquisto licenze e software. Nessun confronto esplicito Big Tech/OSS verificato.",
+  "data_gaps": "Verificare il canale formale per segnalazioni cittadine e ricercare nel repertorio greco decisioni su acquisto licenze e software. Nessun confronto esplicito Big Tech/OSS verificato."
+ },
+ "os1st": {
+  "source_dataset": {
+   "dataset": "eu-public-audit-kb-2026-12-22",
+   "pointer": "site/data/dataset.json#/countries/11",
+   "original_key_order": [
+    "code",
+    "country",
+    "institution",
+    "website",
+    "contact_url",
+    "citizen_route",
+    "territorial",
+    "mandate",
+    "intervention",
+    "procurement",
+    "gaps",
+    "technical_capabilities",
+    "scope",
+    "country_code",
+    "as_of",
+    "jurisdictional_function",
+    "ex_ante_audit",
+    "parliamentary_oversight_structure",
+    "national_sai_central",
+    "national_sai_regional",
+    "national_sai_local",
+    "national_sai_municipalities",
+    "mandate_matrix_source",
+    "territorial_matrix_note",
+    "model_label",
+    "directory_url",
+    "itwg_member",
+    "itwg_note",
+    "premarket_type",
+    "premarket_legal",
+    "technical_observed",
+    "case_count",
+    "technical_capacity_status",
+    "technical_capacity_status_note",
+    "data_gaps"
+   ]
+  },
+  "legal_analysis": "countries/GR.json",
+  "institutions": [
+   "sai-gr"
+  ],
+  "audit_cases": [
+   "audit-27583e0a5141"
+  ],
+  "sources": [
+   "src-8719a60d91cf",
+   "src-81c6a52081a8",
+   "src-3dfb306031b9",
+   "src-527ea37f4d8a",
+   "src-8dffe3ae621d",
+   "src-aea7dd56adb0",
+   "src-4e667f875ba0",
+   "src-d724b0cbf212",
+   "src-af8390002362"
+  ],
+  "lang": "it"
+ }
+}

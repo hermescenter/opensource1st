@@ -1,0 +1,905 @@
+[
+  {
+    "code": "IT",
+    "country": "Italia",
+    "institution": "Corte dei conti (Court of Auditors)",
+    "website": "https://www.corteconti.it",
+    "contact_url": "https://www.corteconti.it/Home/ChiSiamo/InformazioniUtili/EspostoProcuraRegionale",
+    "citizen_route": "Chiunque può presentare un esposto circostanziato su un presunto danno erariale alla Procura regionale territorialmente competente, di regola nella regione in cui si è verificato il fatto, consegnandolo, inviandolo per posta o attraverso i canali elettronici della sede. Distinguere la Procura (responsabilità) dalle sezioni di controllo (audit). Non è un ricorso amministrativo né attribuisce al segnalante un diritto all'apertura di un'indagine.",
+    "territorial": "Sezioni centrali e regionali indipendenti di controllo e giurisdizione, Procure regionali e relative sedi nei capoluoghi regionali; controllo su Stato, Regioni, enti locali e altri soggetti pubblici nei limiti previsti dalla legge. Il sito istituzionale contiene le articolazioni territoriali.",
+    "mandate": "Modello giurisdizionale: controllo di legittimità sugli atti previsti dalla legge, controllo finanziario e sulla gestione, giudizi di conto e responsabilità amministrativo-contabile. Costituzione artt. 100 e 103.",
+    "intervention": "Referti e deliberazioni di controllo, richieste di chiarimenti e misure correttive; nei casi previsti controllo preventivo, registrazione/rifiuto degli atti; la Procura può acquisire documenti e promuovere autonomamente l'azione di responsabilità, con eventuale condanna del giudice contabile. Una soluzione più economica in astratto non equivale automaticamente a danno erariale: occorre accertare fattispecie, costo comparabile inclusi oneri di migrazione, causalità ed elemento soggettivo.",
+    "procurement": "L'art. 68 CAD richiede una valutazione comparativa tecnico-economica fra le forme di acquisizione del software applicativo contemplate dalla norma, mentre le Linee guida AgID specificano criteri come costo complessivo, riuso, formati aperti e sicurezza. Distinguere dall'obbligo/disciplina di consultazione preliminare di mercato nel Codice dei contratti e da acquisti esclusivamente hardware. La valutazione è una traccia documentale da chiedere in audit; non è garanzia automatica di scegliere open source.",
+    "ict_cases": [
+      {
+        "title": "Referto in materia di informatica pubblica",
+        "year": 2019,
+        "body": "Corte dei conti, Sezione centrale di controllo sulla gestione",
+        "url": "https://www.corteconti.it/Download?id=64ba98bf-b6b5-4a67-b132-2cb87010ed36",
+        "summary": "Analisi della spesa e della governance digitale; il commento scientifico IRPA segnala criticità nell'esternalizzazione e perdita di competenze interne. Documento primario individuato, corroborato da commenti specialistici; non verificato integralmente.",
+        "tags": [
+          "ICT",
+          "governance",
+          "outsourcing"
+        ],
+        "oss_evidence": null,
+        "premarket_evidence": null
+      },
+      {
+        "title": "Sistema informativo dell'anagrafe zootecnica IZS Foggia, sentenza 487/2019",
+        "year": 2019,
+        "body": "Corte dei conti, Sezione giurisdizionale Puglia",
+        "url": "https://www.immediato.net/2019/10/21/zooprofilattico-di-foggia-5-dirigenti-condannati-per-danno-erariale-super-risarcimento-di-un-milione-di-euro/",
+        "summary": "Secondo fonte giornalistica, condanna in primo grado per circa un milione di euro per esternalizzazioni protratte nonostante alternativa interna più economica. Da acquisire sentenza ufficiale e verificare eventuale appello.",
+        "tags": [
+          "software",
+          "danno erariale",
+          "make-or-buy"
+        ],
+        "oss_evidence": "Nessun confronto open-source/proprietario documentato.",
+        "premarket_evidence": "Comparazione con alternativa interna economicamente vantaggiosa secondo il resoconto; non accertata la specifica violazione dell'art. 68."
+      },
+      {
+        "title": "Proroga contratti di manutenzione software, sentenza 34/2024",
+        "year": 2024,
+        "body": "Corte dei conti, Sezione giurisdizionale Basilicata",
+        "url": "https://www.bilancioecontabilita.it/il-lock-in-evita-il-danno-erariale-sulla-proroga-dei-contratti-di-manutenzione-e-gestione-del-software/",
+        "summary": "Secondo due commenti giuridici, assoluzione: una stima astratta del 20% di maggior costo non era dimostrazione sufficiente; la sostituzione del gestionale avrebbe richiesto valutazioni analitiche di conversione dati, interfacce e formazione. Documento giudiziario originale e stato dell'impugnazione da acquisire.",
+        "tags": [
+          "vendor-lock-in",
+          "TCO",
+          "software",
+          "danno erariale"
+        ],
+        "oss_evidence": "Non è un giudizio sul costo delle alternative OSS.",
+        "premarket_evidence": "Il caso evidenzia necessità di una comparazione concreta dei costi di sostituzione, non solo il prezzo di licenza."
+      },
+      {
+        "title": "Parco Adamello Brenta, software di business intelligence",
+        "year": 2018,
+        "body": "Procura regionale (inchiesta riportata dalla stampa)",
+        "url": "https://old.ladige.it/territori/giudicarie-rendena/2018/03/12/corte-dei-conti-al-parco-contestata-spesa-inutile-1.2611522",
+        "summary": "Contestazione iniziale di spesa di circa 62.000 euro; la cronaca riferisce carenze nell'indagine di mercato e scarso utilizzo delle licenze. È un'ipotesi investigativa, non una condanna verificata.",
+        "tags": [
+          "indagine",
+          "licenze",
+          "utilizzo",
+          "premarket"
+        ],
+        "oss_evidence": null,
+        "premarket_evidence": "Contestata assenza o carenza di indagine di mercato secondo fonte secondaria."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Corte dei conti — sito e strutture territoriali",
+        "url": "https://www.corteconti.it",
+        "kind": "istituzione"
+      },
+      {
+        "title": "Camera dei deputati — documentazione sugli esposti alle Procure regionali, p. 11",
+        "url": "https://documenti.camera.it/_dati/leg18/lavori/documentiparlamentari/indiceetesti/023/025/00000009.pdf#page=11",
+        "kind": "istituzione"
+      },
+      {
+        "title": "CAD art. 68 — Analisi comparativa delle soluzioni",
+        "url": "https://docs.italia.it/italia/piano-triennale-ict/codice-amministrazione-digitale-docs/it/stabile/_rst/capo_VI-articolo_68.html",
+        "kind": "norma"
+      },
+      {
+        "title": "AgID — Linee guida acquisizione e riuso del software, p. 12",
+        "url": "https://www.agid.gov.it/sites/agid/files/2024-05/lg-acquisizione-e-riuso-software-per-pa-docs_pubblicata.pdf#page=12",
+        "kind": "linee guida"
+      },
+      {
+        "title": "IRPA — commento al referto della Corte sull'informatica pubblica",
+        "url": "https://www.irpa.eu/cortedeiconti-clarizia-3/",
+        "kind": "ricerca"
+      },
+      {
+        "title": "Amministrativ@mente — analisi giuridica del lock-in, p. 22",
+        "url": "https://amministrativamente.com/index.php/formez/article/download/13773/12537#page=22",
+        "kind": "ricerca"
+      },
+      {
+        "title": "ECA Handbook — Public audit in the European Union (comparazione di mandato, copertura e organizzazione)",
+        "url": "https://op.europa.eu/webpub/eca/book-state-audit/en/",
+        "kind": "comparativa istituzionale"
+      },
+      {
+        "title": "Codice di giustizia contabile art. 23 (testo consolidato riprodotto)",
+        "url": "https://www.brocardi.it/codice-di-giustizia-contabile/parte-i/titolo-i/capo-vi/art23.html",
+        "kind": "norma"
+      },
+      {
+        "title": "Codice di giustizia contabile art. 63 (testo consolidato riprodotto)",
+        "url": "https://www8.brocardi.it/codice-di-giustizia-contabile/parte-ii/titolo-i/capo-ii/art63.html",
+        "kind": "norma"
+      }
+    ],
+    "gaps": "Priorità: acquisire sentenze originali e verificare gli appelli; ricercare di più nelle sezioni regionali di controllo, incluse relazioni sulla spesa software e atti sugli obblighi CAD. Nessuna decisione primaria verificata che quantifichi il sovraccosto di Big Tech USA rispetto a OSS. Aggiornare verifica legislativa alla data d'uso.",
+    "technical_capabilities": "Poteri espressi di acquisire competenza specialistica in sede giurisdizionale: artt. 56 e 63 del Codice di giustizia contabile consentono al PM di avvalersi di consulenti tecnici quando occorrono competenze specifiche; art. 23 consente al giudice di nominare consulenti da albi o organismi pubblici indipendenti dalle parti. Da distinguere dalla funzione di controllo amministrativo. Il referto 2019 e il caso Basilicata dimostrano analisi ICT e considerazione del TCO di migrazione (questo secondo caso è verificato su commenti, non testo ufficiale). Non verificati una unità IT specialistica permanente di audit, competenze specifiche OSS e capacità omogenea delle articolazioni regionali."
+  },
+  {
+    "code": "ES",
+    "country": "Spagna",
+    "institution": "Tribunal de Cuentas (TCu)",
+    "website": "https://www.tcu.es/es/institucion/sobre-nosotros/",
+    "contact_url": "https://sede.tcu.es/es/utilidades/Contacto/",
+    "citizen_route": "Presentazione di denuncia o segnalazione circostanziata tramite registro elettronico della sede (con identificazione elettronica ove richiesta) o registro fisico. Contatto del registro generale: registro.general@tcu.es; tel. +34 91 447 87 01. Per territori con OCEX, segnalare anche all'organo regionale competente; verificarne regolamento e canali specifici.",
+    "territorial": "TCu competente per settore pubblico statale, autonomico e locale; organi di controllo esterno autonomici (OCEX) in 13 delle 17 comunità autonome secondo rapporto annuale 2024. Coordinamento TCu–OCEX; elenco ufficiale: https://tcu.es/ca/Relacions-Externes/Nacionals/ocex/. La giurisdizione contabile è prerogativa del TCu, non degli OCEX.",
+    "mandate": "Modello giurisdizionale: funzione di fiscalización (audit di legittimità, economia, efficienza, efficacia), relazioni alle assemblee parlamentari, esclusiva giurisdizione sulla responsabilità contabile e reintegro di danni nei presupposti di legge.",
+    "intervention": "Report, raccomandazioni, risoluzioni parlamentari, monitoraggio, rinvio a procedimento di responsabilità contabile; gli OCEX possono riportare rilievi al TCu. Segnalazioni sono input per l'audit, non un diritto all'annullamento della gara.",
+    "procurement": "Ley 40/2015 art. 157: disposizioni sul riuso delle applicazioni delle amministrazioni e sulla consultazione dei cataloghi di riuso prima di sviluppo, acquisizione o manutenzione; verificare l'applicabilità concreta e la motivazione richiesta. Distinguere dalla disciplina generale delle consultazioni preliminari di mercato della Ley 9/2017.",
+    "ict_cases": [
+      {
+        "title": "Rapporto 664 – Progetto RHODAS: migrazione Windows NT verso GNU/Linux",
+        "year": 2005,
+        "body": "Tribunal de Cuentas",
+        "url": "https://www.congreso.es/gl/busqueda-de-publicaciones?_publicaciones_id_texto=CGA200510310199.CODI.&_publicaciones_legislatura=VIII&_publicaciones_mode=mostrarTextoIntegro&p_p_id=publicaciones&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal",
+        "summary": "Audit del progetto di migrazione di circa 8.000 postazioni in 197 uffici della Seguridad Social. Il TCu rilevò la possibile convenienza economica teorica, condizionata alla validità delle ipotesi e non dimostrata nella pratica perché progetto abbandonato nel 2002. Abbandono motivato informalmente con ragioni di personale e interoperabilità, senza formalizzazione sufficiente. Raccomandate analisi dei costi e approvazioni formali. Non è accertamento di danno per il mantenimento di Windows.",
+        "tags": [
+          "open-source",
+          "Linux",
+          "Microsoft",
+          "migrazione",
+          "TCO",
+          "governance"
+        ],
+        "oss_evidence": "Confronto esplicito tra software proprietario e GNU/Linux, possibile vantaggio dei costi di licenza; risparmio teorico condizionale, non realizzato né verificato ex post.",
+        "premarket_evidence": "Richiama necessità di studio tecnico-economico e motivazione formale nella scelta/abbandono della soluzione."
+      },
+      {
+        "title": "Rapporto 694 – Contratti della Seguridad Social in materia di amministrazione elettronica",
+        "year": null,
+        "body": "Tribunal de Cuentas",
+        "url": "https://www.tcu.es/repositorio/364fdcc5-7791-4d0f-8a89-d60bebba782a/694%20Contratacion%20SS%20admon%20electronica.pdf#page=57",
+        "summary": "Audit su 2002–2003, sezione III.4: analizza espressamente la valutazione di software libero rispetto a proprietario, inclusi risparmi su licenze; solo un ente esaminato aveva prodotto lo studio OSS richiesto per il 2003. Invita a studi più approfonditi per decidere. Anno di approvazione da confermare.",
+        "tags": [
+          "open-source",
+          "licenze",
+          "premarket",
+          "amministrazione elettronica"
+        ],
+        "oss_evidence": "Comparazione OSS/proprietario richiesta e trattata dal TCu; non una quantificazione verificata di sovraccosti Microsoft.",
+        "premarket_evidence": "Sollecita analisi preliminari più approfondite e documentazione dei criteri economico-tecnici."
+      },
+      {
+        "title": "Rapporto 1502 – Amministrazione elettronica degli enti locali",
+        "year": 2022,
+        "body": "Tribunal de Cuentas",
+        "url": "https://www.tcu.es/repositorio/71f23a4a-d137-4ebd-9074-33387c4144d5/I1502.pdf#page=22",
+        "summary": "Audit del 21 dicembre 2022: tra gli esempi di irregolarità contrattuale, Seseña corrispose 72.406 euro per proroghe irregolari, Azuqueca de Henares 179.220 euro tramite frazionamento mensile. Evidenza di fiscalizzazione dell'ICT comunale.",
+        "tags": [
+          "municipalità",
+          "frazionamento",
+          "proroghe",
+          "software"
+        ],
+        "oss_evidence": null,
+        "premarket_evidence": "Rilievi su programmazione e modalità di affidamento, non confronto con OSS."
+      }
+    ],
+    "sources": [
+      {
+        "title": "TCu — registro e contatti",
+        "url": "https://sede.tcu.es/es/utilidades/Contacto/",
+        "kind": "istituzione"
+      },
+      {
+        "title": "TCu — elenco OCEX",
+        "url": "https://tcu.es/ca/Relacions-Externes/Nacionals/ocex/",
+        "kind": "istituzione"
+      },
+      {
+        "title": "TCu — Rapporto annuale 2024, p. 56",
+        "url": "https://www.tcu.es/export/sites/portal/repositorio2/resumen/TC_InformeAnual_2024_es.pdf#page=56",
+        "kind": "rapporto"
+      },
+      {
+        "title": "Ley 40/2015",
+        "url": "https://boe.es/eli/es/l/2015/10/01/40",
+        "kind": "norma"
+      },
+      {
+        "title": "Congreso — presentazione da parte del presidente del TCu del rapporto RHODAS, p. 15",
+        "url": "https://www.congreso.es/public_oficiales/L8/CORT/DS/CM/CM_039.PDF#page=15",
+        "kind": "istituzione"
+      },
+      {
+        "title": "ECA Handbook — Public audit in the European Union (comparazione di mandato, copertura e organizzazione)",
+        "url": "https://op.europa.eu/webpub/eca/book-state-audit/en/",
+        "kind": "comparativa istituzionale"
+      },
+      {
+        "title": "Manuale TCu, Procedimientos Fiscalización Regularidad, p. 67, specialisti IT",
+        "url": "https://www.tcu.es/export/sites/default/.galleries/pdf/NormasManuales/ManualProcedimientosFiscalizacionRegularidad.pdf#page=67",
+        "kind": "manuale"
+      }
+    ],
+    "gaps": "Ricercare rapporti dei singoli OCEX delle comunità autonome, soprattutto sul procurement ICT di enti locali, e casi Microsoft recenti. I rapporti 664 e 694 costituiscono precedenti espliciti direttamente rilevanti ma storici e privi di stima ex post del risparmio realizzato.",
+    "technical_capabilities": "Il Manuale di regolarità TCu, p. 67, richiama la conoscenza delle tecniche informatiche da parte del team, che valuta la necessità di farsi assistere da auditor informatici specialisti in rapporto alla complessità del sistema. Evidenza sostanziale forte: rapporti 664 e 694 affrontano direttamente comparazione tecnica ed economica GNU/Linux e proprietario, fattibilità, interoperabilità, costo di licenze e decisioni progettuali. Il rapporto 1502 mostra audit e-government a livello municipale. Non verificati numerosità, unità permanente OSS/cloud o capacità omogenea dei 13 OCEX."
+  },
+  {
+    "code": "PT",
+    "country": "Portogallo",
+    "institution": "Tribunal de Contas",
+    "website": "https://www.tcontas.pt",
+    "contact_url": "https://econtas.tcontas.pt/denuncias/",
+    "citizen_route": "Canale dedicato Denúncias de infrações financeiras: persone fisiche e giuridiche possono presentare una segnalazione; preferibile identificarsi, segnalazioni anonime possono essere considerate se credibili. Modulo online, posta, email ST@tcontas.pt (centrale), ST.SAM@tcontas.pt (Madeira), SRA@tcontas.pt (Azzorre).",
+    "territorial": "Sede centrale a Lisbona e sezioni regionali delle Azzorre e Madeira; competenza su Stato, regioni autonome, amministrazioni locali e altri soggetti previsti dalla legge.",
+    "mandate": "Modello giurisdizionale: giudice finanziario e controllo esterno. Controllo preventivo (fiscalização prévia o visto per i contratti soggetti per legge), concomitante e successivo, audit finanziari e di performance, responsabilità finanziaria.",
+    "intervention": "Possibile rifiuto del visto nei casi di legge; audit e raccomandazioni, accertamenti e procedimenti di responsabilità finanziaria con sanzioni e/o reintegrazione, trasmissione al Ministério Público. Denuncia utile per analisi del rischio, audit programmati o in corso e indagini sui fatti segnalati.",
+    "procurement": "La disciplina dei contratti pubblici e delle acquisizioni ICT comprende requisiti di istruttoria e, nel perimetro applicabile, parere preventivo per spese ICT e comparazione delle alternative anche open source (D.L. 107/2012 e successive modifiche; aggiornamento puntuale necessario). Il parametro comprende costo totale e adeguatezza, non un obbligo generalizzato di OSS.",
+    "ict_cases": [
+      {
+        "title": "Relatório 8/2024 — finanziamenti per digitalizzazione e sistemi informativi della finanza pubblica",
+        "year": 2024,
+        "body": "Tribunal de Contas",
+        "url": "https://www.tcontas.pt/pt-pt/ProdutosTC/Relatorios/RelatoriosAuditoria/Documents/2024/rel008-2024-2s.pdf#page=67",
+        "summary": "Analizza procedure per licenze Oracle (€1.487.334 IVA esclusa, €1.053.057 eseguiti al 2023), aggiornamenti Oracle, SAP (€735.980) e studio costi-benefici (€19.600); rileva €672 di pagamento in eccesso per altro contratto. Rendicontazione e controllo di vendor Big Tech non equivalgono a prova del maggior costo rispetto a OSS.",
+        "tags": [
+          "Oracle",
+          "SAP",
+          "licenze",
+          "spesa ICT",
+          "TCO"
+        ],
+        "oss_evidence": "Nessun confronto OSS più conveniente verificato.",
+        "premarket_evidence": "Identifica affidamento di uno studio sui costi-benefici; non accerta che fosse carente una comparazione con OSS."
+      },
+      {
+        "title": "Sistemi informativi della finanza regionale delle Azzorre",
+        "year": 2025,
+        "body": "Tribunal de Contas, Sezione regionale Azzorre",
+        "url": "https://www.tcontas.pt/pt-pt/MenuSecundario/Noticias/Pages/n20251030-1.aspx",
+        "summary": "Audit rileva sei sistemi disomogenei e consolidamento manuale; raccomanda miglioramento di sistemi integrati e interoperabilità.",
+        "tags": [
+          "regioni",
+          "interoperabilità",
+          "consolidamento"
+        ],
+        "oss_evidence": null,
+        "premarket_evidence": null
+      },
+      {
+        "title": "Relatório 25/2015 — Sistema Nacional de Compras Públicas",
+        "year": 2015,
+        "body": "Tribunal de Contas",
+        "url": "https://www.tcontas.pt/pt-pt/ProdutosTC/Relatorios/RelatoriosAuditoria/Documents/2015/rel025-2015-2s.pdf#page=23",
+        "summary": "L’audit del sistema degli acquisti centralizzati documenta la realizzazione interna di una piattaforma open source per aggregare fabbisogni nel Ministero della Salute (64 enti nel perimetro). Descrive funzioni operative. Non si dimostra in questa sezione un risparmio monetario rispetto a piattaforme proprietarie.",
+        "tags": [
+          "open-source",
+          "e-procurement",
+          "riuso",
+          "sviluppo interno",
+          "fabbisogni"
+        ],
+        "oss_evidence": "Adozione OSS esplicitamente registrata nel rapporto (non una comparazione di TCO).",
+        "premarket_evidence": "Il sistema OSS supporta l’aggregazione della domanda prima della gara, ma l’audit non compara alternative nell’acquisto del software stesso."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Canale ufficiale denunce e contatti regionali",
+        "url": "https://econtas.tcontas.pt/denuncias/",
+        "kind": "istituzione"
+      },
+      {
+        "title": "Open Source First — quadro del Portogallo",
+        "url": "https://opensource1st.eu/en/country/pt/",
+        "kind": "progetto"
+      },
+      {
+        "title": "Diário da República — gara 2026 del Tribunal per Microsoft Enterprise Agreement (€1,86 milioni di base; non è un rapporto di audit né prova di irregolarità)",
+        "url": "https://diariodarepublica.pt/dr/detalhe/anuncio-procedimento/20679-2026-1157809684",
+        "kind": "avviso di gara"
+      },
+      {
+        "title": "ECA Handbook — Public audit in the European Union (comparazione di mandato, copertura e organizzazione)",
+        "url": "https://op.europa.eu/webpub/eca/book-state-audit/en/",
+        "kind": "comparativa istituzionale"
+      },
+      {
+        "title": "Statuto dei servizi, art. 6, team interdisciplinari",
+        "url": "https://www.tcontas.pt/pt-pt/TribunalContas/legis/estatuto-serv-apoio-tc/Documents/4_estatuto_440.pdf#page=6",
+        "kind": "norma"
+      },
+      {
+        "title": "Profilo giudice Vaz Antunes, audit con specialisti e COBIT",
+        "url": "https://www.tcontas.pt/pt-pt/TribunalContas/Equipa/Pages/Ju%C3%ADza-Conselheira-Maria-da-Concei%C3%A7%C3%A3o-dos-Santos-Vaz-Antunes.aspx",
+        "kind": "istituzione"
+      }
+    ],
+    "gaps": "Ricercare decisioni di fiscalização prévia su acquisti ICT e pronunce sulla verifica delle soluzioni OSS; verificare testo consolidato dei requisiti ICT e soglie 2026.",
+    "technical_capabilities": "Il regolamento dei servizi (art. 6) consente gruppi interdisciplinari temporanei di progetto/audit. Profilo istituzionale della giudice Vaz Antunes documenta audit con specialisti e impiego di COBIT. Il Departamento de Sistemas e Tecnologias de Informação è invece supporto strumentale interno e non prova di un team di audit IT. Evidenza di analisi dei sistemi informativi, costi Oracle/SAP, procedure e interoperabilità nei rapporti 8/2024 e Azzorre 2025. Non provata capacità di confronto OSS/fornitori nazionali rispetto a Big Tech USA."
+  },
+  {
+    "code": "GR",
+    "country": "Grecia",
+    "institution": "Ελεγκτικό Συνέδριο — Hellenic Court of Audit",
+    "website": "https://www.elsyn.gr/en/institutional-framework",
+    "contact_url": "https://www.elsyn.gr/en/contact-page",
+    "citizen_route": "Il quadro istituzionale prevede gestione delle denunce (Gazzetta governativa B6592/2022). Contatto generale e ufficio presidente (grammatia.proedrou@elsyn.gr); consultare prima i servizi competenti. Non è stata verificata la procedura di deposito online dedicata al cittadino.",
+    "territorial": "Servizi di audit territoriali distribuiti fra Attica, altre regioni e organismi locali; elenco https://www.elsyn.gr/en/audit-and-administration-services. Competenza su conti statali, enti locali e organismi definiti dalla legge.",
+    "mandate": "Modello giurisdizionale costituzionale, art. 98. Audit finanziario e sulla gestione, giudizi finanziari e controllo preventivo di legalità di contratti di valore elevato; legge organica 4820/2021, disciplina procedurale 4700/2020. Articoli 107–110 contemplano audit dei sistemi informatici, accesso e valutazione di efficacia/sicurezza.",
+    "intervention": "Rapporti e raccomandazioni; verifica precontrattuale con decisione ostativa quando emergano irregolarità rilevanti, ricorsi nelle modalità di legge; responsabilità finanziaria nelle fattispecie previste. Non ogni acquisto locale è preventivamente verificato.",
+    "procurement": "Il controllo precontrattuale della corretta applicazione delle regole sugli appalti può riguardare contratti ICT sopra le soglie o nelle fattispecie di legge. Il testo in inglese degli artt. 324–329 l. 4700/2020 distingue fasce 300.000–1,7 milioni e oltre 1,7 milioni, con disciplina speciale da 5 milioni per cofinanziati UE; soglie e deroghe da verificare sul testo vigente nel caso concreto. Non coincide con obbligo OSS.",
+    "ict_cases": [
+      {
+        "title": "Decisione 62/2026 – sistema di comunicazione e registrazione voce per controllo traffico aereo",
+        "year": 2026,
+        "body": "Hellenic Court of Audit",
+        "url": "https://www.elsyn.gr/en/node/1928",
+        "summary": "Controllo precontrattuale e rigetto del ricorso: modifica contrattuale dopo scadenza del termine, problemi di trasparenza e concorrenza. Esempio di intervento preventivo concreto su infrastruttura informatica/telecomunicazioni.",
+        "tags": [
+          "controllo preventivo",
+          "infrastruttura ICT",
+          "modifica contrattuale"
+        ],
+        "oss_evidence": null,
+        "premarket_evidence": "Presidio preventivo di legalità e concorrenza, non valutazione di prezzo di soluzioni software alternative."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Quadro istituzionale della Court of Audit",
+        "url": "https://www.elsyn.gr/en/institutional-framework",
+        "kind": "istituzione"
+      },
+      {
+        "title": "Directory servizi territoriali",
+        "url": "https://www.elsyn.gr/en/audit-and-administration-services",
+        "kind": "istituzione"
+      },
+      {
+        "title": "Legge organica consolidata 2025, artt. 107–110, p. 51",
+        "url": "https://www.elsyn.gr/sites/default/files/fek/ORGANIC%20LAW_consolidated_2025_en.pdf#page=51",
+        "kind": "norma"
+      },
+      {
+        "title": "Controllo preventivo contratti, artt. 324–329 l. 4700/2020",
+        "url": "https://www.elsyn.gr/sites/default/files/Rules%20Of%20Procedures-Public%20Contracts-324%20to%20329%20l.4700-2020_0.pdf#page=1",
+        "kind": "norma"
+      },
+      {
+        "title": "ECA Handbook — Public audit in the European Union (comparazione di mandato, copertura e organizzazione)",
+        "url": "https://op.europa.eu/webpub/eca/book-state-audit/en/",
+        "kind": "comparativa istituzionale"
+      }
+    ],
+    "gaps": "Verificare il canale formale per segnalazioni cittadine e ricercare nel repertorio greco decisioni su acquisto licenze e software. Nessun confronto esplicito Big Tech/OSS verificato.",
+    "technical_capabilities": "Mandato tecnico esplicito: artt. 107–110 della legge organica contemplano audit dell’adeguatezza, efficacia, sicurezza e funzionamento dei sistemi informatici, accesso ai dati anche presso contraenti. Decisione 62/2026 su infrastruttura critica. Non verificati unità tecnica indipendente, disponibilità di ingegneri software o esperienza di comparazione TCO con OSS."
+  },
+  {
+    "code": "MT",
+    "country": "Malta",
+    "institution": "National Audit Office (NAO)",
+    "website": "https://nao.gov.mt",
+    "contact_url": "https://nao.gov.mt/contact-us/",
+    "citizen_route": "Form e canali generali NAO trattano feedback in confidenza, tel. +356 22055000. Non verificato un distinto sistema di denuncia pubblica per l'avvio di un audit, né obbligo di intervento su istanza del cittadino.",
+    "territorial": "Ufficio nazionale, competenza su amministrazioni centrali e Local Councils; non esiste una rete di corti regionali analoga a Italia o Spagna.",
+    "mandate": "Modello non giurisdizionale: Auditor General come organo indipendente, audit finanziari, di compliance e performance; audit informatici pubblicati. Rapporti e raccomandazioni al Parlamento.",
+    "intervention": "Rilievi e raccomandazioni, follow-up pubblici, scrutinio parlamentare; eventuale inoltro delle irregolarità agli organi competenti. Non dispone della giurisdizione contabile italiana per la condanna personale.",
+    "procurement": "Regole generali degli appalti pubblici e policy tecniche MITA; la giustificazione dei bisogni ICT e l'analisi di opportunità possono essere oggetto di raccomandazione e verifica. Eventuali obblighi generali di valutazione OSS vanno distinti da pratiche interne dei singoli enti.",
+    "ict_cases": [
+      {
+        "title": "Malta Industrial Parks Ltd – IT audit",
+        "year": 2020,
+        "body": "National Audit Office",
+        "url": "https://nao.gov.mt/wp-content/uploads/2022/07/Malta-Industrial-Parks-Nov-2020.pdf#page=6",
+        "summary": "Risorse con costi annuali inutilizzate, acquisti diretti di hardware; raccomandato piano triennale di fabbisogni per software e infrastruttura, supportato da analisi costi-benefici.",
+        "tags": [
+          "costo",
+          "licenze",
+          "premarket",
+          "fabbisogni",
+          "hardware"
+        ],
+        "oss_evidence": null,
+        "premarket_evidence": "Raccomandazione esplicita di analisi costi-benefici prima degli investimenti ICT."
+      },
+      {
+        "title": "Follow-up dell'IT audit della Planning Authority (audit originario 2020)",
+        "year": 2026,
+        "body": "National Audit Office",
+        "url": "https://nao.gov.mt/wp-content/uploads/2026/02/FollowupFeb2026.pdf#page=46",
+        "summary": "Verifica attuazione delle raccomandazioni originarie su business case per acquisti ICT. L'ente ha implementato modulo di analisi del fabbisogno per acquisti oltre 10.000 euro IVA esclusa, e giustificazione scritta oltre 5.000 euro. Soglie interne dell'ente, non generalizzabili.",
+        "tags": [
+          "premarket",
+          "business case",
+          "follow-up",
+          "attuazione"
+        ],
+        "oss_evidence": null,
+        "premarket_evidence": "Caso direttamente verificabile in cui l'audit ha portato a procedura preventiva di giustificazione documentata delle decisioni ICT."
+      },
+      {
+        "title": "ITS – follow-up dell'audit ICT",
+        "year": 2018,
+        "body": "National Audit Office",
+        "url": "https://nao.gov.mt/wp-content/uploads/2018/06/followupOct2018.pdf#page=87",
+        "summary": "Controllo del ciclo dei progetti software incompletamente formalizzato e procedure centralizzate tramite MITA.",
+        "tags": [
+          "software",
+          "governance",
+          "follow-up"
+        ],
+        "oss_evidence": null,
+        "premarket_evidence": null
+      },
+      {
+        "title": "Information Technology Audit – Institute of Tourism Studies",
+        "year": 2013,
+        "body": "National Audit Office",
+        "url": "https://nao.gov.mt/wp-content/uploads/2024/04/Institute-of-Tourism-Studies-July-2013.pdf#page=54",
+        "summary": "L’audit documenta l’evoluzione di una piattaforma e-learning da un repository Microsoft SharePoint (2003) a Moodle (OSS), nel contesto di un progetto finanziato UE. È riportato un miglioramento funzionale dell’ambiente e-learning, ma erano presenti difficoltà nell’aggiornamento alla successiva versione Moodle.",
+        "tags": [
+          "Microsoft",
+          "open-source",
+          "Moodle",
+          "e-learning",
+          "migrazione"
+        ],
+        "oss_evidence": "Utilizzo concreto di Moodle a seguito di SharePoint, non confronto verificato di prezzi o costo totale.",
+        "premarket_evidence": null
+      },
+      {
+        "title": "IT Asset Management across Government Ministries and Departments",
+        "year": 2021,
+        "body": "National Audit Office",
+        "url": "https://nao.gov.mt/wp-content/uploads/2022/05/ITassetNov2021.pdf#page=44",
+        "summary": "Verifica di inventari e licenze informatici; Microsoft centralizzato da MITA, uno degli enti usava Snipe-IT open source per inventario, altri strumenti proprietari e fogli elettronici. Rilevata duplicazione/triplicazione di registrazioni e raccomandato inventario unico integrato.",
+        "tags": [
+          "Microsoft",
+          "open-source",
+          "licenze",
+          "asset management",
+          "integrazione"
+        ],
+        "oss_evidence": "Snipe-IT è citato come applicazione realmente usata; l’audit non conclude che essa abbia costo inferiore né la prescrive.",
+        "premarket_evidence": "Raccomandazione di scelta e integrazione di un sistema comune, non studio comparativo dei prezzi."
+      }
+    ],
+    "sources": [
+      {
+        "title": "NAO — contatti",
+        "url": "https://nao.gov.mt/contact-us/",
+        "kind": "istituzione"
+      },
+      {
+        "title": "Open Source First — Malta",
+        "url": "https://opensource1st.eu/en/country/mt/",
+        "kind": "progetto"
+      },
+      {
+        "title": "ECA Handbook — Public audit in the European Union (comparazione di mandato, copertura e organizzazione)",
+        "url": "https://op.europa.eu/webpub/eca/book-state-audit/en/",
+        "kind": "comparativa istituzionale"
+      },
+      {
+        "title": "National Audit Office Annual Report 2021, p. 37, IT Audits and Operations Section",
+        "url": "https://nao.gov.mt/wp-content/uploads/2022/07/AR2021report.pdf#page=37",
+        "kind": "rapporto"
+      }
+    ],
+    "gaps": "Ricercare specifici casi con comparazione produttori, licenze Microsoft e alternative aperte e canali formali per citizen reporting. Le soglie ICT della Planning Authority sono regole dell'ente, non leggi nazionali.",
+    "technical_capabilities": "Unità IT Audits and Operations formalmente documentata nel rapporto annuale 2021, p. 37; esegue audit autonomi, offre assistenza tecnica ai team di performance audit, e verifica infrastruttura, applicazioni, cybersecurity, controlli, patrimonio e utilizzo. I rapporti NAO 2020/2026 dimostrano valutazione di fabbisogni, licenze inattive, business case e verifica dell’attuazione. Non verificati organico recente e specifici confronti TCO OSS vs Big Tech."
+  },
+  {
+    "code": "CY",
+    "country": "Cipro",
+    "institution": "Audit Office of the Republic of Cyprus",
+    "website": "https://www.audit.gov.cy",
+    "contact_url": "https://www.gov.cy/en/service/allegations-of-corruption-fraud-misuse-of-public-money/",
+    "citizen_route": "Servizio dedicato alle segnalazioni di corruzione, frode e uso improprio del denaro pubblico presso ministeri, dipartimenti e organismi pubblici; tel. +357 22401491, cao@audit.gov.cy. La segnalazione non garantisce l'apertura di un audit.",
+    "territorial": "Ufficio nazionale competente per amministrazione centrale, enti locali e organismi previsti dalla legge. Non articolato in corti regionali.",
+    "mandate": "Modello non giurisdizionale: Auditor General, audit finanziari, di compliance e performance; relazioni al Presidente e al Parlamento e pubblicazione di relazioni specifiche.",
+    "intervention": "Raccomandazioni e pubblicazione di rilievi, follow-up, contestazione di spese e procedure; segnalazione a organi di investigazione o intervento da parte di autorità competenti. Non potere generale di condanna al danno erariale.",
+    "procurement": "Audit sulla concorrenza, adeguatezza dell'istruttoria, effettiva esecuzione e congruità dei costi nell'ambito delle regole sugli appalti. Nei casi sotto indicati i rilievi investono anche scelte iniziali prima del contratto.",
+    "ict_cases": [
+      {
+        "title": "Relazione ΓΛ/01/2024 – sviluppo ERP della Ragioneria generale",
+        "year": 2024,
+        "body": "Audit Office of the Republic of Cyprus",
+        "url": "https://www.audit.gov.cy/audit/audit.nsf/All/605D83DC3AA11CE2C2258A99003B16BA/%24file/2024%2001%2003%20-%20%CE%91%CE%BD%CE%AC%CF%80%CF%84%CF%85%CE%BE%CE%B7%20%CE%A0%CE%BB%CE%B7%CF%81%CE%BF%CF%86%CE%BF%CF%81%CE%B9%CE%B1%CE%BA%CE%BF%CF%8D%20%CE%A3%CF%85%CF%83%CF%84%CE%AE%CE%BC%CE%B1%CF%84%CE%BF%CF%82%20%CE%94%CE%B9%CE%B1%CF%87%CE%B5%CE%AF%CF%81%CE%B9%CF%83%CE%B7%CF%82%20%CE%95%CF%80%CE%B9%CF%87%CE%B5%CE%B9%CF%81%CE%B7%CF%83%CE%B9%CE%B1%CE%BA%CF%8E%CE%BD%20%CE%A0%CF%8C%CF%81%CF%89%CE%BD%20%CF%84%CE%BF%CF%85%20%CE%93%CE%B5%CE%BD%CE%B9%CE%BA%CE%BF%CF%8D%20%CE%9B%CE%BF%CE%B3%CE%B9%CF%83%CF%84%CE%B7%CF%81%CE%AF%CE%BF%CF%85.pdf?OpenElement=#page=4",
+        "summary": "Contratto ERP da 34 milioni di euro stipulato nel 2018 e risolto nel 2023; l'audit ha messo in discussione la concorrenza con un solo fornitore qualificato nella seconda fase, i ritardi e i risultati. La Ragioneria ha ribadito di avere effettuato l'analisi di mercato: non confondere le contestazioni con una prova definitiva di mancata valutazione.",
+        "tags": [
+          "ERP",
+          "concorrenza",
+          "single tender",
+          "terminazione"
+        ],
+        "oss_evidence": null,
+        "premarket_evidence": "Controversia sulla preparazione e sulla procedura competitiva; l'amministrazione afferma di aver fatto premarket research."
+      },
+      {
+        "title": "Progetto e-Justice, fornitore IBM Italia",
+        "year": 2024,
+        "body": "Audit Office (lettera riportata dalla stampa)",
+        "url": "https://en.philenews.com/local/audit-service-highlights-e-justice-project-mishandling/",
+        "summary": "Secondo fonte giornalistica, rilievi su modifiche del perimetro di un contratto di circa 5,82 milioni di euro, costi aggiuntivi, specifiche e proroghe; raccomandazione di considerare la risoluzione. Documento originale da acquisire.",
+        "tags": [
+          "IBM",
+          "e-Justice",
+          "software",
+          "scope creep"
+        ],
+        "oss_evidence": "Nessun confronto con alternative locali o OSS.",
+        "premarket_evidence": "Contestazioni su specifiche e modifiche, non comparazione di alternative."
+      },
+      {
+        "title": "Digital Citizen – procurement dell'applicazione e cloud",
+        "year": 2026,
+        "body": "Audit Office (rapporto riportato dalla stampa)",
+        "url": "https://en.philenews.com/insider/cyprus-audit-office-digital-citizen-app-contract-concerns/",
+        "summary": "Secondo fonte giornalistica, app ripresa dalla Grecia con componente cipriota da circa 1,5 milioni e negoziazione diretta; rilievi sull'analisi insufficiente di costo/idoneità cloud e dipendenza dal fornitore. Raccomandazioni su procedure aperte e strategia. Documento originale da acquisire.",
+        "tags": [
+          "cloud",
+          "vendor-lock-in",
+          "riuso",
+          "premarket"
+        ],
+        "oss_evidence": null,
+        "premarket_evidence": "Analisi preliminare di alternative cloud e costi contestata, secondo resoconto."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Gov.cy — segnalazioni di uso improprio dei fondi",
+        "url": "https://www.gov.cy/en/service/allegations-of-corruption-fraud-misuse-of-public-money/",
+        "kind": "istituzione"
+      },
+      {
+        "title": "Cyprus Mail — sintesi e contraddittorio sul contratto ERP",
+        "url": "https://www.cyprus-mail.com/2024/01/03/audit-office-questions-e34-million-tender",
+        "kind": "stampa"
+      },
+      {
+        "title": "ECA Handbook — Public audit in the European Union (comparazione di mandato, copertura e organizzazione)",
+        "url": "https://op.europa.eu/webpub/eca/book-state-audit/en/",
+        "kind": "comparativa istituzionale"
+      },
+      {
+        "title": "Peer review Technical Audit Division (2018), Computer Audit Service",
+        "url": "https://www.audit.gov.cy/audit/audit.nsf/all/7DD1F103D1E8A2CFC22583AE003E1C6C/%24file/%CE%88%CE%BA%CE%B8%CE%B5%CF%83%CE%B7%20%CE%BF%CE%BC%CF%8C%CF%84%CE%B9%CE%BC%CE%B7%CF%82%20%CE%B1%CE%BE%CE%B9%CE%BF%CE%BB%CF%8C%CE%B3%CE%B7%CF%83%CE%B7%CF%82%20%CE%94%CE%A4%CE%95.pdf?openelement=#page=2",
+        "kind": "peer review"
+      }
+    ],
+    "gaps": "Acquisire i rapporti primari e-Justice e Digital Citizen, verificare gli esiti delle raccomandazioni. Non trovato confronto documentato dei costi OSS/Big Tech. Aggiornare verifica del Computer Audit Service dopo il peer review 2018.",
+    "technical_capabilities": "Peer review 2018 della Technical Audit Division identifica il Computer Audit Service, che fornisce supporto IT specialistico ai team di audit. Evidenza di audit di progetti ERP, e-Justice, piattaforma digitale e contratti cloud: analisi di requisiti, concorrenza e costi. Per due casi sono disponibili solo resoconti secondari. Non verificati organico attuale e capacità TCO OSS contro Big Tech."
+  },
+  {
+    "code": "HR",
+    "country": "Croazia",
+    "institution": "Državni ured za reviziju — State Audit Office",
+    "website": "https://www.revizija.hr/en",
+    "contact_url": "https://www.revizija.hr/root/en/pages/contacts/679",
+    "citizen_route": "Contatto centrale revizija@revizija.hr, protocollo pisarnica.dur@revizija.hr; directory dei recapiti dei corrispondenti uffici regionali. Non accertato un canale distinto né un diritto del cittadino di ottenere l'avvio di un audit.",
+    "territorial": "Sede centrale di Zagabria e 20 uffici regionali con competenze territoriali; directory organizzativa https://www.revizija.hr/root/en/pages/about-us/organisation/684. Audit su amministrazioni centrali e locali e soggetti pubblici previsti dalla legge.",
+    "mandate": "Modello non giurisdizionale, audit finanziario, compliance e performance. Rapporti e raccomandazioni, comunicazione ai competenti organi istituzionali.",
+    "intervention": "Rilievi su procedure, costi e gestione, raccomandazioni e controllo dell'attuazione, segnalazioni ad altri organi in presenza di irregolarità rilevanti. Non può pronunciarsi come giudice della responsabilità finanziaria.",
+    "procurement": "Il quadro nazionale delle consultazioni preliminari, fra cui art. 198 della legge sugli appalti, contempla obblighi e/o condizioni da verificare sulla versione vigente. L'audit può verificare il sostegno documentale della scelta del contraente e del prezzo, anche quando il sistema è proprietario.",
+    "ict_cases": [
+      {
+        "title": "Audit di performance — fondi per lo sviluppo rurale FEASR, sistemi informativi amministrativi",
+        "year": 2025,
+        "body": "State Audit Office",
+        "url": "https://www.revizija.hr/UserDocsImages/izvjesca-novo/Revizije%20-%202025/IZVJESCA_%20O_OBAVLJENIM_REVIZIJAMA/REV_UCINKOVITOSTI/POTPORE_EU_POLJOPRI_FOND/DODJELA_I_KORIST_POTPORA%20_FINANCIR_IZ_EPFRR-a_U_RH%20.pdf#page=32",
+        "summary": "Rapporto primario: tecnologie proprietarie legacy incompatibili e carenze di competenze rendevano necessario rivolgersi al fornitore originario; con unico offerente l'amministrazione non aveva una base per comparare il prezzo e il fornitore determinava di fatto il costo. Rilievi anche sulla prova delle ore fatturate.",
+        "tags": [
+          "vendor-lock-in",
+          "proprietary software",
+          "comparazione prezzi",
+          "single supplier",
+          "FEASR"
+        ],
+        "oss_evidence": "Evidenza primaria del problema di dipendenza proprietaria; non quantifica un'alternativa open source concreta.",
+        "premarket_evidence": "Documenta l'impossibilità di confrontare i prezzi per effetto della dipendenza tecnologica e della scarsa concorrenza."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Directory 20 uffici regionali — organizzazione",
+        "url": "https://www.revizija.hr/root/en/pages/about-us/organisation/684",
+        "kind": "istituzione"
+      },
+      {
+        "title": "Directory recapiti centrale e territoriali",
+        "url": "https://www.revizija.hr/root/en/pages/contacts/679",
+        "kind": "istituzione"
+      },
+      {
+        "title": "Open Source First — Croazia",
+        "url": "https://opensource1st.eu/en/country/hr/",
+        "kind": "progetto"
+      },
+      {
+        "title": "ECA Handbook — Public audit in the European Union (comparazione di mandato, copertura e organizzazione)",
+        "url": "https://op.europa.eu/webpub/eca/book-state-audit/en/",
+        "kind": "comparativa istituzionale"
+      },
+      {
+        "title": "Assistants Auditor General, dirigente responsabile audit ICT",
+        "url": "https://www.revizija.hr/root/en/pages/about-us/assistants-auditor-general/687",
+        "kind": "istituzione"
+      }
+    ],
+    "gaps": "Ampliare ricerca nell'archivio in croato per software, informacijski sustav, tržišno savjetovanje, otvoreni kod, Microsoft. Precisare data finale del rapporto FEASR.",
+    "technical_capabilities": "Figura dirigenziale specialistica espressa dall’organigramma: Assistant Auditor General for Information and Communication Technology Affairs and Audit of Information and Communication Systems, Dražen Brozinić, M.Sc., Drazen.Brozinic@revizija.hr (recapito istituzionale). Evidenza tecnica: il rapporto FEASR esamina incompatibilità tecnologica, competenze informatiche, dipendenza dal fornitore, accesso al confronto dei prezzi e fatturazione delle ore. Non accertata esperienza di comparazione TCO OSS/Big Tech; capacità di rilevare lock-in esercitata."
+  },
+  {
+    "code": "SI",
+    "country": "Slovenia",
+    "institution": "Računsko sodišče Republike Slovenije — Court of Audit",
+    "website": "https://www.rs-rs.si/en/about-the-court-of-audit/about-the-court-of-audit/about-us/",
+    "contact_url": "https://www.rs-rs.si/en/audits-auditing/initiative-for-audit/",
+    "citizen_route": "Iniziativa di audit tramite canale ufficiale, presentabile anche in forma anonima; possibilità di allegati. Descrivere ente, procedura, oggetto, periodo e sospetta inefficienza/irregolarità. L'istituzione valuta indipendentemente la proposta per il proprio programma; contatto generale sloaud@rs-rs.si, tel. +386 1 478 58 03.",
+    "territorial": "Organo nazionale competente su utenti di fondi pubblici anche locali e fondi UE; non esiste un separato livello di governo regionale paragonabile alle Regioni italiane.",
+    "mandate": "Modello non giurisdizionale nonostante la denominazione Court of Audit. Audit di regolarità, efficacia, efficienza ed economia; poteri di richiesta documentale/pre-audit e di imporre rapporti di risposta sulle misure correttive, nei limiti previsti dalla legge.",
+    "intervention": "Rapporto e opinione di audit, richiesta di risposta correttiva verificabile, rapporto post-audit, eventuale segnalazione delle violazioni più gravi alle autorità competenti. Il modello di riesame delle correzioni rende più incisive le raccomandazioni pur senza giurisdizione contabile.",
+    "procurement": "Audit sulla specificazione delle esigenze, diritti sul codice, concorrenza e costi lungo il ciclo di vita. I casi dimostrano capacità di scrutinare ex post il processo decisionale prima dell'affidamento, indipendentemente dall'esistenza di un generale obbligo OSS.",
+    "ict_cases": [
+      {
+        "title": "Performance audit del supporto informatico all'UKC Ljubljana",
+        "year": 2016,
+        "body": "Court of Audit",
+        "url": "https://www.rs-rs.si/revizije-in-revidiranje/arhiv-revizij/revizija/ucinkovitost-informacijske-podpore-delovanju-ukc-ljubljana-254/",
+        "summary": "Per applicazioni sviluppate con conoscenze e contributo del personale, il centro clinico non manteneva sufficienti diritti su aggiornamenti e modifiche, rendendo impossibile selezionare competitivamente i fornitori di manutenzione meno costosi; parte del software rimaneva inutilizzato. Richiesta risposta con misure correttive.",
+        "tags": [
+          "vendor-lock-in",
+          "IP",
+          "manutenzione",
+          "software ospedaliero",
+          "follow-up"
+        ],
+        "oss_evidence": "Controllo dei diritti sul software e recupero di contendibilità; non una comparativa esplicita OSS/Big Tech.",
+        "premarket_evidence": "Rilievi sulla perdita di possibilità di concorrenza nelle successive acquisizioni e manutenzioni."
+      },
+      {
+        "title": "Audit del portale degli appalti elettronici",
+        "year": 2006,
+        "body": "Court of Audit",
+        "url": "https://www.rs-rs.si/fileadmin/user_upload/revizija/244/2020505.pdf#page=5",
+        "summary": "Raccomanda di valutare le diverse soluzioni tecniche disponibili e la fattibilità interna rispetto a fornitore esterno prima di una nuova gara. Evidenzia mancati risparmi giornalieri legati al ritardo del portale.",
+        "tags": [
+          "e-procurement",
+          "make-or-buy",
+          "premarket"
+        ],
+        "oss_evidence": null,
+        "premarket_evidence": "Esplicita richiesta di analizzare alternativamente sviluppo interno ed esterno prima della gara."
+      },
+      {
+        "title": "Audit informatico dell'Istituto oncologico di Lubiana",
+        "year": 2025,
+        "body": "Court of Audit",
+        "url": "https://www.rs-rs.si/fileadmin/user_upload/Datoteke/Revizije/2025/IS-OnkInst/ISOI-RSP-revizijsko-porocilo.pdf#page=27",
+        "summary": "L'organizzazione deve determinare prima dell'avvio della decisione obiettivi, tempi e risorse/costi completi; documenti elaborati dopo l'inizio della gara insufficienti a colmare le carenze di pianificazione.",
+        "tags": [
+          "sanità",
+          "software",
+          "premarket",
+          "costi lifecycle"
+        ],
+        "oss_evidence": null,
+        "premarket_evidence": "Valutazione esplicita dell'adeguatezza della pianificazione ex ante e dei costi/risorse."
+      },
+      {
+        "title": "Sistema informativo doganale, procedure accise",
+        "year": 2014,
+        "body": "Court of Audit",
+        "url": "https://www.rs-rs.si/revizije-in-revidiranje/arhiv-revizij/revizija/informacijski-sistem-curs-v-delu-ki-se-nanasa-na-trosarinske-postopke-208/",
+        "summary": "Specifiche di gara elaborate esternamente, compiti incompleti o inutili pagati, circa 31.976 euro di spesa aggiuntiva sul progetto eEnforcement.",
+        "tags": [
+          "software",
+          "specifiche",
+          "costi",
+          "outsourcing"
+        ],
+        "oss_evidence": null,
+        "premarket_evidence": "Audit sul processo di specificazione e programmazione dell'acquisto."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Canale iniziativa di audit",
+        "url": "https://www.rs-rs.si/en/audits-auditing/initiative-for-audit/",
+        "kind": "istituzione"
+      },
+      {
+        "title": "Contatti generali",
+        "url": "https://www.rs-rs.si/en/about-the-court-of-audit/about-the-court-of-audit/contact/",
+        "kind": "istituzione"
+      },
+      {
+        "title": "ECA Handbook — Public audit in the European Union (comparazione di mandato, copertura e organizzazione)",
+        "url": "https://op.europa.eu/webpub/eca/book-state-audit/en/",
+        "kind": "comparativa istituzionale"
+      },
+      {
+        "title": "Directory Audit Departments B5 (IT) e B2 (enti locali)",
+        "url": "https://www.rs-rs.si/en/about-the-court-of-audit/institution/fields-of-work/",
+        "kind": "istituzione"
+      }
+    ],
+    "gaps": "Ricercare ulteriori casi sulle suite d’ufficio e infrastruttura cloud; approfondire numerosità e qualifiche del team B5.",
+    "technical_capabilities": "Audit department B5 formalmente responsabile di IT audit, audit ambientale e partiti politici; elenco istituzionale individua Luka Ramovš come Supreme State Auditor. B2 segue gli enti locali: utile punto di coordinamento per iniziative municipali. Evidenza forte di audit IT su ospedali e dogane, proprietà intellettuale del software, requisiti, costi e misure correttive; comparazione make-or-buy e contendibilità della manutenzione. Non verificati numero di specialisti o precedenti TCO OSS–Big Tech USA."
+  },
+  {
+    "code": "EU",
+    "country": "Unione europea",
+    "institution": "Corte dei conti europea — European Court of Auditors (ECA)",
+    "website": "https://www.eca.europa.eu/en/legal-framework",
+    "contact_url": "https://www.eca.europa.eu/en/contact",
+    "citizen_route": "Contattare ECA e suggerire un tema di audit tramite i suoi canali generali. Non è giudice dei ricorsi individuali né è obbligata a indagare una segnalazione. Se sospetta frode contro il bilancio UE, distinguere canali OLAF ed EPPO. Se il finanziamento è esclusivamente nazionale, in genere competente l'istituzione nazionale.",
+    "territorial": "Istituzione UE, ufficio centrale in Lussemburgo; audit diretto di istituzioni, agenzie, gestori pubblici o privati dei fondi UE anche in Stati membri e comuni, limitatamente alle risorse dell'Unione e alle competenze dei trattati. Non esiste una gerarchia di comando ECA verso le SAI nazionali.",
+    "mandate": "Modello non giurisdizionale, artt. 285–287 TFUE; audit delle entrate e spese UE, legalità, regolarità e sana gestione finanziaria; rapporti annuali/speciali e pareri.",
+    "intervention": "Raccomandazioni, opinioni di audit anche negative o con riserva, pubblicazione dei rilievi e follow-up; Parlamento decide il discarico sulla gestione. Segnalazione di sospette frodi alle autorità competenti (OLAF/EPPO), non condanna diretta.",
+    "procurement": "Audita appalti di istituzioni e agenzie UE e contratti nell'attuazione di fondi europei. Può valutare debolezze della concorrenza, comparazione prezzi, assenza controlli e regolarità di affidamenti; distinguere direttive nazionali dalla disciplina finanziaria delle istituzioni UE.",
+    "ict_cases": [
+      {
+        "title": "Annual report on EU agencies 2018, rilievo su licenze software EMSA, par. 3.10.8",
+        "year": 2019,
+        "body": "European Court of Auditors",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?toc=OJ%3AC%3A2019%3A417%3AFULL&uri=uriserv%3AOJ.C_.2019.417.01.0001.01.ENG",
+        "summary": "Contratto quadro utilizzabile da oltre 50 enti; ricarichi 2–9% su un catalogo di circa 15.000 licenze, carenze nella verifica di prezzi del fornitore e applicazione dei ricarichi; 1,59 milioni di euro di pagamenti nel periodo considerato. Raccomanda miglior controllo ex ante e procedure concorrenti.",
+        "tags": [
+          "software licensing",
+          "premarket",
+          "pricing",
+          "framework",
+          "concorrenza"
+        ],
+        "oss_evidence": null,
+        "premarket_evidence": "Evidenza primaria sulla necessità di controllo dei prezzi e dei ricarichi prima di acquistare; non confronto OSS."
+      },
+      {
+        "title": "Audit in brief on EU agencies, esercizio 2020",
+        "year": 2021,
+        "body": "European Court of Auditors",
+        "url": "https://op.europa.eu/webpub/eca/audit-in-brief-on-agencies/en/",
+        "summary": "ACER: irregolarità per contratti IT in assenza della concorrenza prescritta (752.654 euro); eu-LISA: acquisti di software differenti da quelli previsti nel contratto; rilievi di regolarità.",
+        "tags": [
+          "agenzie UE",
+          "software",
+          "concorrenza",
+          "compliance"
+        ],
+        "oss_evidence": null,
+        "premarket_evidence": "Rilievi sulla concorrenza effettiva e sul rispetto del contratto quadro."
+      },
+      {
+        "title": "Special Report 28/2023 – Public procurement in the EU: less competition",
+        "year": 2023,
+        "body": "European Court of Auditors",
+        "url": "https://www.eca.europa.eu/en/publications/SR-2023-28",
+        "summary": "Audit trasversale non specifico per ICT, documenta riduzione della concorrenza negli appalti pubblici UE nel periodo esaminato e utilizza indicatori quali offerte singole. Utile come quadro empirico per indagare forniture software.",
+        "tags": [
+          "appalti",
+          "concorrenza",
+          "single bidder",
+          "benchmark"
+        ],
+        "oss_evidence": null,
+        "premarket_evidence": "Non specifico software, rilevante per metodologia di audit della contendibilità."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Quadro giuridico ECA",
+        "url": "https://www.eca.europa.eu/en/legal-framework",
+        "kind": "istituzione"
+      },
+      {
+        "title": "ECA — Trasparenza e scrutinio pubblico",
+        "url": "https://www.eca.europa.eu/en/transparency-public-scrutiny",
+        "kind": "istituzione"
+      },
+      {
+        "title": "Public Audit in the European Union — handbook, 2024",
+        "url": "https://op.europa.eu/webpub/eca/book-state-audit/en/",
+        "kind": "comparativa istituzionale"
+      },
+      {
+        "title": "Parlamento europeo, discarico ECA (2023), adozione interna Linux, Nextcloud, Nagios, Belenios, p. 9; non giudizio economico su altre istituzioni",
+        "url": "https://eur-lex.europa.eu/eli/res/2023/1830/oj/eng/pdf#page=9",
+        "kind": "istituzione"
+      },
+      {
+        "title": "AWARE — Deciding to perform an IT audit",
+        "url": "https://methodology.eca.europa.eu/aware/GAP/Pages/IT-Audit-deciding.aspx",
+        "kind": "manuale"
+      },
+      {
+        "title": "AWARE — Preparing the IT audit plan, ruolo di esperti e formazione",
+        "url": "https://methodology.eca.europa.eu/aware/GAP/Pages/IT-Audit-preparing.aspx",
+        "kind": "manuale"
+      }
+    ],
+    "gaps": "Ricercare audit con comparazione esplicita di alternative software open source e produttori UE/USA. Le evidenze su licenze Microsoft/OSS come uso interno dell'ECA non sono di per sé risultati di audit.",
+    "technical_capabilities": "La metodologia ufficiale AWARE prevede un IT audit team, auditor formati nelle Camere, analisi preliminare dei rischi IT, decisione sulle competenze necessarie, pianificazione di accessi, formazione, esperti e coinvolgimento del DATA team. Evidenza di analisi dei costi di licenze, markup, concorrenza e procedure quadro delle agenzie europee. Adozione interna Linux, Nextcloud ecc. documentata nel discarico 2023: non prova di relativa economicità. Non accertate capacità specifiche di comparazione OSS/Big Tech, né diritto a richiedere perizie individuali."
+  },
+  {
+    "code": "UK",
+    "country": "Regno Unito (comparatore extra-UE)",
+    "institution": "National Audit Office (NAO) e istituzioni di audit devolute",
+    "website": "https://www.nao.org.uk",
+    "contact_url": "https://www.nao.org.uk/about-us/contact-us/whistleblowing/guidance-for-whistleblowers/",
+    "citizen_route": "NAO accetta informazioni da whistleblower su regolarità finanziaria e value for money negli enti del proprio perimetro, anche anonime. I reclami sugli enti locali inglesi vanno invece indirizzati in genere all'auditor esterno dell'ente e agli organi competenti. Contact NAO: https://www.nao.org.uk/about-us/contact-us/.",
+    "territorial": "NAO prevalentemente governo centrale e altri enti previsti; non auditor generale dei comuni inglesi. In Scozia, Galles e Irlanda del Nord esistono distinti sistemi e istituzioni (Audit Scotland, Audit Wales, Northern Ireland Audit Office). Per l'Inghilterra, gli enti locali hanno auditor esterni ai sensi del Local Audit and Accountability Act 2014.",
+    "mandate": "Modello non giurisdizionale. Comptroller and Auditor General/NAO: audit annuale dei conti e value-for-money, riferisce al Parlamento. Gli auditor degli enti locali hanno specifici poteri previsti dalla legge e doveri di tutela dell'interesse pubblico.",
+    "intervention": "Rapporti e raccomandazioni, scrutinio parlamentare; per il local audit in Inghilterra, public interest report, deliberazione dell'ente entro un mese e specifici rimedi giuridici nelle fattispecie previste.",
+    "procurement": "Scrutinio value-for-money di licenze e contratti, comparazione delle procedure e dei costi, e distinto sistema di controllo locale. Valutare riforma della disciplina procurement e della local audit vigente prima di citare obblighi puntuali.",
+    "ict_cases": [
+      {
+        "title": "Purchasing and managing software licences",
+        "year": null,
+        "body": "National Audit Office",
+        "url": "https://www.nao.org.uk/reports/purchasing-and-managing-software-licences/",
+        "summary": "Rapporto nazionale storico: circa 95% dipartimenti acquistavano software Microsoft; negoziazioni centralizzate OGC e raccomandazioni per una migliore gestione delle licenze e confronto fra opzioni di acquisto. Non documentato accertamento che OSS fosse sempre meno costoso. Anno da confermare.",
+        "tags": [
+          "Microsoft",
+          "licenze",
+          "pricing",
+          "public procurement"
+        ],
+        "oss_evidence": "Nessun sovraccosto rispetto a OSS verificato in questa fonte.",
+        "premarket_evidence": "Invita a comparazione economica e gestione strategica degli acquisti di licenze."
+      },
+      {
+        "title": "Government’s approach to technology suppliers: addressing the challenges",
+        "year": 2025,
+        "body": "National Audit Office",
+        "url": "https://www.nao.org.uk/wp-content/uploads/2025/01/governments-approach-to-technology-suppliers-addressing-the-challenges.pdf#page=26",
+        "summary": "Rapporto tematico del 16 gennaio 2025: analisi del potere delle Big Tech e degli hyperscaler Amazon Web Services, Microsoft Azure e Google Cloud; insufficienza dei dati per decidere acquisti aggregati, complessità dei prezzi, costi/rischi di migrazione e scarse competenze digitali dei team procurement. Raccomanda strategia nazionale, piani di competenze, identificazione dei requisiti prima della gara e funzione di cliente competente. Analizza approccio complessivo e audit precedenti; non audita le singole procedure in questo rapporto.",
+        "tags": [
+          "Big Tech",
+          "cloud",
+          "Microsoft",
+          "AWS",
+          "Google",
+          "vendor-lock-in",
+          "premarket",
+          "skills"
+        ],
+        "oss_evidence": "Non compara OSS a specifiche soluzioni proprietarie; mette in guardia dall’assumere equivalenza fra prodotti e sottostimare i costi della migrazione.",
+        "premarket_evidence": "Raccomanda far collaborare specialisti tecnici e commerciali per analizzare bisogni, alternative, standard e scelta della procedura prima della gara."
+      }
+    ],
+    "sources": [
+      {
+        "title": "NAO — canale whistleblowing",
+        "url": "https://www.nao.org.uk/about-us/contact-us/whistleblowing/guidance-for-whistleblowers/",
+        "kind": "istituzione"
+      },
+      {
+        "title": "Local Audit and Accountability Act 2014, Schedule 7",
+        "url": "https://www.legislation.gov.uk/ukpga/2014/2/schedule/7",
+        "kind": "norma"
+      },
+      {
+        "title": "Governo UK — quadro accountability locale",
+        "url": "https://www.gov.uk/government/publications/overview-of-the-local-government-accountability-system/overview-of-the-local-government-accountability-system",
+        "kind": "istituzione"
+      },
+      {
+        "title": "Digital Insights Team, competenze e contatti",
+        "url": "https://www.nao.org.uk/about-us/teams/digital-insights-team/",
+        "kind": "istituzione"
+      },
+      {
+        "title": "Insights teams, expertise commerciale, digitale e analitica",
+        "url": "https://www.nao.org.uk/about-us/teams/insights-teams/",
+        "kind": "istituzione"
+      },
+      {
+        "title": "NAO comunicato e raccomandazioni sulla strategia tecnologica",
+        "url": "https://www.nao.org.uk/press-releases/public-services-can-benefit-from-government-improving-how-it-works-with-technology-suppliers/",
+        "kind": "istituzione"
+      }
+    ],
+    "gaps": "Profilo comparativo extra-UE. Da approfondire le tre nazioni devolute, i poteri e contatti locali e verificare eventuali audit che confrontino costi OSS e vendor proprietari su casi concreti.",
+    "technical_capabilities": "Digital Insights Team permanente documentato con esperti nominativi, ex CIO e specialisti con decenni di esperienza in IT, procurement e valutazione dei programmi pubblici; contatto digital.insights@nao.org.uk. Team Commercial Insights e Analysis Insights complementari. Rapporto 2025 specificamente sulle difficoltà di approvvigionamento da Big Tech/cloud, strategie, lock-in e capacità di sourcing. Non verificata capacità omogenea degli auditor locali né precedenti che provino TCO inferiore di OSS."
+  }
+]

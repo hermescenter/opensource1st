@@ -1,0 +1,124 @@
+{
+ "code": "LU",
+ "name": "Lussemburgo",
+ "identity": {
+  "code": "LU",
+  "name": "Lussemburgo",
+  "institution": "Cour des comptes",
+  "website": "https://cour-des-comptes.public.lu/fr.html",
+  "scope": "EU27",
+  "country_code": "LU",
+  "as_of": "2026-12-22",
+  "model_label": "Senza funzione giurisdizionale generale",
+  "case_count": 3
+ },
+ "mandate": {
+  "text": "Costituzione art. 119 e legge 8 giugno 1999. Organo collegiale senza giurisdizione contabile, controllo di entrate/spese statali, enti non assoggettati a un diverso regime di legge e beneficiari di sovvenzioni secondo le disposizioni applicabili.",
+  "jurisdictional_function": false,
+  "ex_ante_audit": false,
+  "parliamentary_oversight_structure": false,
+  "national_sai_central": true,
+  "national_sai_regional": false,
+  "national_sai_local": false,
+  "national_sai_municipalities": false,
+  "matrix_source": "https://op.europa.eu/webpub/eca/book-state-audit/en/",
+  "territorial_matrix_note": "Flag ECA 2024 sul perimetro del SAI nazionale; false non significa assenza di controllo territoriale. Per ECA riguarda solo fondi UE. Soglie, deroghe e competenze concorrenti sono descritte separatamente nelle schede."
+ },
+ "powers_and_actions": {
+  "text": "Relazioni generali e speciali alla Chambre des députés, raccomandazioni e risposte degli enti. Verifiche di legalità ed economicità senza annullare contratti o condannare direttamente per danno."
+ },
+ "citizen_access": {
+  "contact_url": "https://www.eurosai.org/en/who-we-are/members/Luxembourg/",
+  "citizen_route": "Contatto generale verificato: cour-des-comptes@cc.etat.lu, +352 47 44 56 1; corrispondenza 2 avenue Monterey, L-2163 Luxembourg; non verificato un percorso specifico di segnalazione pubblica per audit di economicità.",
+  "directory_url": null
+ },
+ "territorial": {
+  "text": "Controllo centrale; i comuni sono normalmente esclusi dalla competenza della Cour salvo l'utilizzo di finanziamenti statali soggetti a finalità specifiche. Vigilanza amministrativa e finanziaria locale del Ministero dell'Interno: https://maint.gouvernement.lu/fr/le-ministere/dgac/dac.html"
+ },
+ "procurement": {
+  "text": "Audit dei mercati pubblici, motivazione di eccezioni alla concorrenza e clausole contrattuali; i ricorsi sono distinti.",
+  "premarket_type": "open_question",
+  "premarket_legal": "Norme ordinarie appalti e governance IT centrale CTIE; obbligo software comparativo non verificato. Sintesi della matrice OpenSource1st, da confermare sui testi primari applicabili al caso concreto."
+ },
+ "technical_capacity": {
+  "declared_and_structure": "La legge organizzativa della Cour (art. 4) prevede espressamente accesso a tutti i dati e programmi informatici dei soggetti auditati, e possibilità di esigere elaborazioni appropriate. L'elenco pubblico dei dipendenti include un informatico oltre agli auditor, ma non è specificato se la sua funzione sia audit tecnico o supporto interno. I casi storici mostrano scrutinio finanziario di acquisti ICT, non valutazione indipendente delle alternative OSS o TCO. Unità IT audit dedicata, accesso a specialisti esterni e know-how comparativo non verificati.",
+  "itwg_member": null,
+  "itwg_note": "Non identificato nell’elenco ITWG consultato; non dimostra assenza di competenze o altre reti.",
+  "observed_activity": "Sono stati individuati rapporti ICT, ma nessun confronto tecnico-economico specifico codificato in questa versione.",
+  "status": "demonstrated_activity_or_network",
+  "status_note": "Indicatore descrittivo basato sulle fonti citate; non una misura di maturità né di capacità specifica OSS/TCO. Consultare il testo della scheda; può riferirsi a una struttura, un singolo specialista o esperienza documentata."
+ },
+ "gaps": {
+  "research_priorities": "Verificare contatto web diretto e repertorio locale, reperire audit ICT recenti e confronti indipendenti OSS/Big Tech. Due riscontri storici provengono da relazioni di commissione, non dai PDF originari dell'audit.",
+  "data_gaps": "Verificare contatto web diretto e repertorio locale, reperire audit ICT recenti e confronti indipendenti OSS/Big Tech. Due riscontri storici provengono da relazioni di commissione, non dai PDF originari dell'audit."
+ },
+ "os1st": {
+  "source_dataset": {
+   "dataset": "eu-public-audit-kb-2026-12-22",
+   "pointer": "site/data/dataset.json#/countries/16",
+   "original_key_order": [
+    "code",
+    "country",
+    "institution",
+    "website",
+    "contact_url",
+    "citizen_route",
+    "territorial",
+    "mandate",
+    "intervention",
+    "procurement",
+    "gaps",
+    "technical_capabilities",
+    "scope",
+    "country_code",
+    "as_of",
+    "jurisdictional_function",
+    "ex_ante_audit",
+    "parliamentary_oversight_structure",
+    "national_sai_central",
+    "national_sai_regional",
+    "national_sai_local",
+    "national_sai_municipalities",
+    "mandate_matrix_source",
+    "territorial_matrix_note",
+    "model_label",
+    "directory_url",
+    "itwg_member",
+    "itwg_note",
+    "premarket_type",
+    "premarket_legal",
+    "technical_observed",
+    "case_count",
+    "technical_capacity_status",
+    "technical_capacity_status_note",
+    "data_gaps"
+   ]
+  },
+  "legal_analysis": "countries/LU.json",
+  "institutions": [
+   "sai-lu"
+  ],
+  "audit_cases": [
+   "audit-f59c315b96a0",
+   "audit-ee46c4668c71",
+   "audit-87b1c9ae0b7e"
+  ],
+  "sources": [
+   "src-18f59ef2bc5e",
+   "src-cde99c9a51a2",
+   "src-95d950e1d90c",
+   "src-97f1ba7a4f0a",
+   "src-0a615f1914f3",
+   "src-9195cd3b2f7c",
+   "src-e72362ff5916",
+   "src-17bc77fbd6ff",
+   "src-ae397e47d530",
+   "src-c1146586801a",
+   "src-edd9777e1d84",
+   "src-9e5f869eefd9",
+   "src-78ca2da80bf6",
+   "src-73e74a701570"
+  ],
+  "lang": "it"
+ }
+}

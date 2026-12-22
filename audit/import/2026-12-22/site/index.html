@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>European Public Audit Observatory | OpenSource1st Research</title>
+<meta name="description" content="Base dati comparata degli organismi di controllo pubblico europei, poteri, accesso civico, audit software e procurement.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar"><div class="topinner"><a class="brand" href="#overview" aria-label="Home"><span class="logo">PA</span><span>Public Audit <b>Observatory</b><small>Research companion · OpenSource1st</small></span></a><span class="edition">Research dataset <strong id="edition">v1.0</strong><small>22 dicembre 2026</small></span></div></header>
+<div class="layout">
+<aside class="sidebar"><nav aria-label="Navigazione ricerca">
+<a href="#overview" data-nav="overview" class="active">Panoramica</a>
+<a href="#countries" data-nav="countries">Paesi e istituzioni</a>
+<a href="#institutions" data-nav="institutions">Directory territoriale</a>
+<a href="#cases" data-nav="cases">Precedenti ICT</a>
+<a href="#matrix" data-nav="matrix">Matrice comparata</a>
+<a href="#technical" data-nav="technical">Capacità tecniche</a>
+<a href="#research" data-nav="research">Studi e reti</a>
+<a href="#method" data-nav="method">Metodo e lacune</a>
+<a href="#export" data-nav="export">Dati ed esportazioni</a>
+</nav><div class="sidebar-note">Database indipendente di ricerca.<br>Verificare il diritto vigente e il rapporto originale prima di una segnalazione.</div></aside>
+<main id="main">
+<section class="view" id="overview">
+<div class="eyebrow">RICERCA COMPARATA · CONTROLLO DELLA SPESA PUBBLICA</div>
+<h1>Come l’Europa controlla gli acquisti digitali</h1>
+<p class="lead">Un osservatorio comparato su istituzioni di audit, controlli territoriali, poteri, accesso dei cittadini, procurement e capacità di valutare alternative tecniche ed economiche.</p>
+<div class="stats" id="stats"></div>
+<div class="callout"><strong>La domanda centrale</strong><p>Un acquisto di software proprietario o servizi cloud molto più costosi di una soluzione alternativa può diventare oggetto di audit? Chi lo verifica, con quali competenze, rispetto a quali regole e con quali conseguenze?</p></div>
+<div class="section-head"><div><h2>Precedenti più rilevanti</h2><p>Selezione documentata; nessun esito attribuito senza fonte.</p></div><a class="textlink" href="#cases">Tutti i casi</a></div>
+<div id="featured" class="casegrid"></div>
+<div class="section-head"><div><h2>Quattro livelli della ricerca</h2></div></div>
+<div class="pillars"><article><h3>Assetto istituzionale</h3><p>SAI nazionale, articolazioni territoriali e organismi locali distinti.</p><a href="#countries">Esplora i paesi</a></article><article><h3>Procurement & azione</h3><p>Mandato, poteri, pre-market evaluation, interventi e follow-up.</p><a href="#matrix">Confronta i poteri</a></article><article><h3>Competenza tecnica</h3><p>Team ICT, esperti, prove documentate, metodi per TCO e alternative.</p><a href="#technical">Esamina le capacità</a></article><article><h3>Ricerca e riuso</h3><p>Fonti primarie e studi, dati normalizzati, esportazioni per GitHub.</p><a href="#export">Scarica i dati</a></article></div>
+</section>
+<section class="view" id="countries" hidden>
+<div class="eyebrow">DIRECTORY ISTITUZIONALE</div><h1>Paesi e istituzioni</h1><p class="lead">Seleziona un paese per consultare i poteri di controllo, i livelli territoriali, le modalità di contatto, le relative norme e i precedenti ICT.</p>
+<div class="controls"><label>Cerca<input id="countrySearch" autocomplete="off" placeholder="Paese, organismo, contatto, normativa…"></label><label>Perimetro<select id="scope"><option value="">Tutti</option><option value="EU27">UE-27</option><option value="EU">Istituzioni UE</option><option value="benchmark">Confronti extra UE</option></select></label><label>Precedenti ICT<select id="hasCase"><option value="">Tutti</option><option value="yes">Almeno un caso</option><option value="no">Non individuato</option></select></label></div>
+<p class="count" id="countryCount"></p><div id="countryGrid" class="countrygrid"></div>
+</section>
+<section class="view" id="institutions" hidden>
+<div class="eyebrow">REGISTRO ISTITUZIONALE</div><h1>Directory territoriale e nazionale</h1><p class="lead">Organismi nazionali, regionali e indici ufficiali. L’inventario non comprende ogni amministrazione locale; i contatti individuali non confermati restano non verificati.</p>
+<div class="controls"><label>Cerca<input id="institutionSearch" placeholder="Regione, Land, organismo…"></label><label>Paese<select id="institutionCountry"></select></label><label>Livello<select id="institutionLevel"></select></label></div><p class="count" id="institutionCount"></p><div id="institutionGrid" class="countrygrid"></div></section>
+<section class="view" id="profile" hidden><div id="countryDetail"></div></section>
+<section class="view" id="cases" hidden>
+<div class="eyebrow">ARCHIVIO DELLE EVIDENZE</div><h1>Precedenti su software e infrastrutture IT</h1><p class="lead">Ricerca per prodotto, paese o tema: i casi di confronto OSS sono distinti dai rilievi su licenze inutilizzate, vendor lock-in, concorrenza e mancata valutazione dei rischi.</p>
+<div class="controls"><label>Cerca<input id="caseSearch" placeholder="Microsoft, cloud, licenze, alternative…"></label><label>Paese<select id="caseCountry"><option value="">Tutti</option></select></label><label>Tipologia<select id="caseType"><option value="">Tutte</option><option value="direct_oss">Confronto OSS / raccomandazione esplicita</option><option value="oss_adoption">Adozione / progetto OSS</option><option value="local_provider">Fornitori locali</option><option value="alternatives">Alternative, prezzi o pre-market</option><option value="bigtech">Big Tech / licenze / cloud</option><option value="ict">Audit ICT generale</option><option value="lead">Pista da verificare</option></select></label><label>Anno<select id="caseYear"><option value="">Tutti</option></select></label></div>
+<p class="count" id="caseCount"></p><div id="caseGrid" class="casegrid"></div>
+</section>
+<section class="view" id="matrix" hidden>
+<div class="eyebrow">CONFRONTO TRA ORDINAMENTI</div><h1>Matrice comparata</h1><p class="lead">Confronto qualitativo, non classifica di efficacia. Le differenze di perimetro, soglie, eccezioni e data della fonte sono decisive. Nella matrice dei flag ECA, “No” riguarda il SAI nazionale e non esclude altri organi di controllo regionali o locali.</p>
+<div class="controls"><label>Cerca nella matrice<input id="matrixSearch" placeholder="Cerca paese o competenza…"></label><label>Seleziona colonne<select id="matrixMode"><option value="institution">Territorialità, poteri e accesso civico</option><option value="flags">Flag ECA 2024: giurisdizione, prevenzione, territorialità</option><option value="procurement">Procurement e valutazione pre-market</option><option value="technical">Competenze e precedenti ICT</option></select></label></div>
+<div class="tablewrap"><table><thead id="matrixHead"></thead><tbody id="matrixBody"></tbody></table></div>
+</section>
+<section class="view" id="technical" hidden>
+<div class="eyebrow">CAPACITÀ CONOSCITIVA E TECNICA</div><h1>Chi può davvero valutare le alternative?</h1><p class="lead">Le competenze giuridiche e contabili non equivalgono a competenze ingegneristiche. Questo modulo evidenzia ciò che è documentato e ciò che resta da verificare.</p>
+<div class="callout"><strong>Tre tipi di evidenza, da non confondere</strong><p>Un team ICT documentato dimostra una capacità strutturale; un rapporto con confronto di architetture o prezzi dimostra capacità esercitata; l’adesione al gruppo ITWG indica accesso a una rete di conoscenze, non prova una capacità interna autonoma di stimare il TCO OSS.</p></div>
+<div class="controls"><label>Cerca<input id="techSearch" placeholder="Paese, team, TCO, competenze…"></label></div>
+<div id="techGrid" class="countrygrid"></div>
+<h2>Checklist per audit tecnicamente credibile</h2><div id="techChecklist" class="pillars"></div>
+</section>
+<section class="view" id="research" hidden><div class="eyebrow">BIBLIOGRAFIA DOCUMENTATA</div><h1>Studi comparati, manuali e reti</h1><p class="lead">Letteratura scientifica, fonti istituzionali, standard e metodologie. Il taglio specifico software è distinto dagli studi generali sulle SAI.</p><div id="researchList" class="researchlist"></div></section>
+<section class="view" id="method" hidden>
+<div class="eyebrow">METODOLOGIA</div><h1>Come leggere e proseguire la ricerca</h1>
+<div id="methodContent"></div>
+</section>
+<section class="view" id="export" hidden>
+<div class="eyebrow">OPEN DATA · GITHUB-READY</div><h1>Dati strutturati ed esportazioni</h1><p class="lead">I dati sono separati dall’interfaccia; identificativi stabili, fonti come URL, testi e campi strutturati. Nessun caricamento su GitHub è stato effettuato.</p>
+<div class="exports">
+<a href="data/dataset.json" download><strong>Dataset completo JSON</strong><small>Paesi, organismi, precedenti, contatti, fonti, studi, metodologia.</small><span>JSON</span></a>
+<a href="data/countries.csv" download><strong>Paesi e istituzioni</strong><small>Matrice con campi su mandato, territorialità, contatti, competenze.</small><span>CSV</span></a>
+<a href="data/institutions.csv" download><strong>Registro delle istituzioni</strong><small>SAI e organismi o directory territoriali.</small><span>CSV</span></a>
+<a href="data/audit_cases.csv" download><strong>Archivio precedenti</strong><small>Un record per audit con valutazione dell’evidenza OSS e pre-market.</small><span>CSV</span></a>
+<a href="data/sources.csv" download><strong>Registro delle fonti</strong><small>URL, tipo, paese, data di rilevazione e chiave di collegamento.</small><span>CSV</span></a>
+<a href="data/research.csv" download><strong>Bibliografia e reti</strong><small>Studi comparati, manuali, standard e risorse tecniche.</small><span>CSV</span></a>
+<a href="data/audit_observatory.sqlite" download><strong>Database relazionale</strong><small>SQLite: tabelle countries, institutions, audit_cases, sources, research.</small><span>SQLITE</span></a>
+<a href="data/schema.json" download><strong>Schema dei dati</strong><small>Definizioni e valori dell’evidenza, pronto per validazione automatica.</small><span>JSON</span></a>
+<a href="data/README.md" download><strong>Documentazione del dataset</strong><small>Metodo, limiti, tracciabilità e indicazioni per aggiornamenti.</small><span>MD</span></a>
+<a id="zipExport" href="data/observatory-github.zip" download><strong>Pacchetto completo</strong><small>Versione offline del sito e database riutilizzabile; estrai e apri index.html.</small><span>ZIP</span></a>
+</div></section>
+<footer>Public Audit Observatory · ricerca desk-based · non è un organismo pubblico né un parere giuridico o un audit formale.</footer>
+</main></div>
+<script src="data/dataset.js"></script><script src="app.js"></script>
+</body></html>

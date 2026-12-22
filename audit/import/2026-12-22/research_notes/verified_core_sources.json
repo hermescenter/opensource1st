@@ -1,0 +1,38 @@
+[
+  {
+    "url": "https://ccomptes.fr/fr/publications/les-outils-bureautiques-et-collaboratifs-au-sein-de-letat",
+    "title": "Les outils bureautiques et collaboratifs au sein de l'État",
+    "issuer": "Cour des comptes (Francia)",
+    "retrieval_date": "2026-12-22",
+    "locator": "pagina ufficiale, paragrafi sulla consultazione cittadina, perimetro e scenario cloud libero; righe 49–64 nell'estrazione web",
+    "evidence": "Il rapporto del 22 ottobre 2026 deriva da una consultazione pubblica del settembre 2024. Riguarda circa 860.000 postazioni nell'amministrazione centrale e deconcentrata; non comprende enti locali, ospedali, previdenza o operatori statali. La Corte propone di lavorare a una suite libera in cloud, interna allo Stato o ospitata in un cloud qualificato SecNumCloud. Lo scenario può evitare una futura spesa proprietaria fino a 130 milioni di euro per anno, secondo l'ipotesi del rapporto.",
+    "qualification": "L'importo è uno scenario prospettico e un tetto ipotizzato di spesa proprietaria evitabile, non un risparmio netto realizzato né una sua previsione garantita. Consultare il rapporto e la metodologia collegati dalla pagina prima di utilizzare i valori."
+  },
+  {
+    "url": "https://op.europa.eu/webpub/eca/book-state-audit/en/",
+    "title": "Public Audit in the European Union – 2024 edition",
+    "issuer": "European Court of Auditors / Publications Office of the European Union",
+    "retrieval_date": "2026-12-22",
+    "locator": "introduzione e informazioni sul perimetro, sezioni comparative e schede nazionali",
+    "evidence": "Il portale comparativo offre informazioni sulle istituzioni superiori di controllo, la loro organizzazione, mandato, status, funzioni e risultati nell'UE. L'edizione è aggiornata a dicembre 2024 e si fonda sulla cooperazione con le istituzioni nazionali. Gli organismi territoriali separati dalla SAI nazionale non sono necessariamente inclusi.",
+    "qualification": "Non è un censimento esaustivo territoriale e non dimostra l'esistenza di competenze tecniche specifiche per software. Per norme vigenti e riforme successive alla data del manuale verificare fonti nazionali."
+  },
+  {
+    "url": "https://eurosai-it.org/about/organisation",
+    "title": "Organisation – EUROSAI IT Working Group",
+    "issuer": "EUROSAI ITWG",
+    "retrieval_date": "2026-12-22",
+    "locator": "sezioni Member SAIs e obiettivi del gruppo",
+    "evidence": "La pagina ufficiale elenca 46 membri del gruppo di lavoro IT e descrive la collaborazione, lo scambio di esperienze e le attività congiunte in materia di audit informatico. La presidenza è affidata all'istituzione superiore di controllo estone.",
+    "qualification": "L'appartenenza a ITWG è evidenza di rete e scambio di pratiche, non prova dell'organico IT audit individuale, delle qualifiche del personale o di una capacità accertata di comparare TCO OSS."
+  },
+  {
+    "url": "https://www.valstybeskontrole.lt/EN/Post/18327",
+    "title": "Missed opportunity for pupils: not everyone has yet received free Ms Office Package",
+    "issuer": "National Audit Office of Lithuania",
+    "retrieval_date": "2026-12-22",
+    "locator": "comunicazione ufficiale del 4 giugno 2025, sui risultati dell'audit Digital Transformation of Education in Schools",
+    "evidence": "Il 35% delle scuole esaminate non utilizzava le licenze Microsoft Office 365 A3 acquistate dal ministero per 2,3 milioni di euro. L'ufficio stima circa 800.000 euro spesi per licenze non arrivate agli alunni, con diverse cause di mancata adozione.",
+    "qualification": "Audit sull'uso e sull'adeguatezza dell'acquisto, non confronto economico con prodotti open source. Non estendere il risultato a istituzioni fuori dal campione."
+  }
+]

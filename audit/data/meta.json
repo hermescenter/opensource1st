@@ -1,0 +1,70 @@
+{
+ "dataset": "eu-public-audit-kb-2026-12-22",
+ "title": "European public audit and digital-spending control: knowledge base",
+ "package": "OpenSource1st European Public Audit Knowledge Base",
+ "package_version": "1.0.0-handoff",
+ "dataset_version": "1.0.0",
+ "as_of": "2026-12-22",
+ "scope": "EU-27 + EU + UK, CH, NO, IS",
+ "language": "it",
+ "imported": "2026-12-22",
+ "import_path": "audit/import/2026-12-22/",
+ "canonical_file": "site/data/dataset.json",
+ "counts": {
+  "countries": 32,
+  "institutions": 75,
+  "audit_cases": 79,
+  "sources": 397,
+  "research": 31,
+  "registered_urls": 391,
+  "source_links": 1178,
+  "rechecks": 4,
+  "retrieval_plan": 391
+ },
+ "package_counts": {
+  "snapshot": "2026-12-22",
+  "country_count": 32,
+  "institution_count": 75,
+  "audit_case_count": 79,
+  "original_country_source_records": 397,
+  "research_count": 31,
+  "unique_source_urls": 391,
+  "distinct_hosts": 139,
+  "knowledge_chunks": 394,
+  "source_index_chunks": 391,
+  "rag_total_records": 785,
+  "direct_context_source_links": 1178,
+  "sources_with_direct_evidence": 268,
+  "sources_with_context": 329,
+  "sources_reopened_core": 4,
+  "sources_fulltext_archived": 0,
+  "audit_source_status_counts": {
+   "official_report_or_summary": 69,
+   "lead_or_secondary": 10
+  },
+  "chunk_type_counts": {
+   "country_identity": 32,
+   "country_mandate": 32,
+   "country_procurement": 32,
+   "country_technical": 32,
+   "country_gaps": 32,
+   "institution": 75,
+   "audit_case": 79,
+   "country_source_inventory": 32,
+   "research": 31,
+   "methodology": 13,
+   "source_recheck": 4
+  }
+ },
+ "package_validation": {
+  "record_links": "passed",
+  "unique_ids": "passed",
+  "all_original_registered_sources_in_inventory": "passed",
+  "sqlite_integrity": "passed",
+  "sqlite_foreign_keys": "passed",
+  "dataset_schema": "validated",
+  "external_full_text": "not archived",
+  "manifest_self_hash": "excluded"
+ },
+ "status": "imported research notes, not reviewed by this project; references are leads until the primary text is read"
+}

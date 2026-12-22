@@ -1,0 +1,123 @@
+{
+ "code": "EU",
+ "name": "Unione europea",
+ "identity": {
+  "code": "EU",
+  "name": "Unione europea",
+  "institution": "Corte dei conti europea — European Court of Auditors (ECA)",
+  "website": "https://www.eca.europa.eu/en/legal-framework",
+  "scope": "EU",
+  "country_code": "EU",
+  "as_of": "2026-12-22",
+  "model_label": "Senza funzione giurisdizionale generale",
+  "case_count": 3
+ },
+ "mandate": {
+  "text": "Modello non giurisdizionale, artt. 285–287 TFUE; audit delle entrate e spese UE, legalità, regolarità e sana gestione finanziaria; rapporti annuali/speciali e pareri.",
+  "jurisdictional_function": false,
+  "ex_ante_audit": false,
+  "parliamentary_oversight_structure": false,
+  "national_sai_central": true,
+  "national_sai_regional": true,
+  "national_sai_local": true,
+  "national_sai_municipalities": true,
+  "matrix_source": "https://op.europa.eu/webpub/eca/book-state-audit/en/",
+  "territorial_matrix_note": "Flag ECA 2024 sul perimetro del SAI nazionale; false non significa assenza di controllo territoriale. Per ECA riguarda solo fondi UE. Soglie, deroghe e competenze concorrenti sono descritte separatamente nelle schede."
+ },
+ "powers_and_actions": {
+  "text": "Raccomandazioni, opinioni di audit anche negative o con riserva, pubblicazione dei rilievi e follow-up; Parlamento decide il discarico sulla gestione. Segnalazione di sospette frodi alle autorità competenti (OLAF/EPPO), non condanna diretta."
+ },
+ "citizen_access": {
+  "contact_url": "https://www.eca.europa.eu/en/contact",
+  "citizen_route": "Contattare ECA e suggerire un tema di audit tramite i suoi canali generali. Non è giudice dei ricorsi individuali né è obbligata a indagare una segnalazione. Se sospetta frode contro il bilancio UE, distinguere canali OLAF ed EPPO. Se il finanziamento è esclusivamente nazionale, in genere competente l'istituzione nazionale.",
+  "directory_url": null
+ },
+ "territorial": {
+  "text": "Istituzione UE, ufficio centrale in Lussemburgo; audit diretto di istituzioni, agenzie, gestori pubblici o privati dei fondi UE anche in Stati membri e comuni, limitatamente alle risorse dell'Unione e alle competenze dei trattati. Non esiste una gerarchia di comando ECA verso le SAI nazionali."
+ },
+ "procurement": {
+  "text": "Audita appalti di istituzioni e agenzie UE e contratti nell'attuazione di fondi europei. Può valutare debolezze della concorrenza, comparazione prezzi, assenza controlli e regolarità di affidamenti; distinguere direttive nazionali dalla disciplina finanziaria delle istituzioni UE.",
+  "premarket_type": "conditional",
+  "premarket_legal": "Regolamento finanziario (UE, Euratom) 2024/2509 e regolamento (UE) 2024/903: obblighi entro il loro specifico ambito; la direttiva 2014/24/UE non impone un obbligo generale di valutazione comparativa software. Sintesi della matrice OpenSource1st, da confermare sui testi primari applicabili al caso concreto."
+ },
+ "technical_capacity": {
+  "declared_and_structure": "La metodologia ufficiale AWARE prevede un IT audit team, auditor formati nelle Camere, analisi preliminare dei rischi IT, decisione sulle competenze necessarie, pianificazione di accessi, formazione, esperti e coinvolgimento del DATA team. Evidenza di analisi dei costi di licenze, markup, concorrenza e procedure quadro delle agenzie europee. Adozione interna Linux, Nextcloud ecc. documentata nel discarico 2023: non prova di relativa economicità. Non accertate capacità specifiche di comparazione OSS/Big Tech, né diritto a richiedere perizie individuali. Evidenza aggiuntiva primaria: il rapporto attività ECA 2024 descrive il team DATA composto da data scientist e auditor IT, impiegato in tutti i tipi di audit e nella formazione. Il team e la metodologia AWARE sono documentati; capacità OSS/TCO specifica non verificata.",
+  "itwg_member": true,
+  "itwg_note": "Membro nell’elenco EUROSAI ITWG consultato; accesso documentato a una rete di cooperazione e metodologie. Non è prova di personale interno o capacità di confronto TCO.",
+  "observed_activity": "Rapporti rilevanti documentati: Annual report on EU agencies 2018, rilievo su licenze software EMSA, par. 3.10.8 (2019). Questi provano almeno l’attività descritta, non presenza di specialisti o capacità uniforme in ogni ente territoriale.",
+  "status": "documented_team_or_specialist",
+  "status_note": "Indicatore descrittivo basato sulle fonti citate; non una misura di maturità né di capacità specifica OSS/TCO. Consultare il testo della scheda; può riferirsi a una struttura, un singolo specialista o esperienza documentata."
+ },
+ "gaps": {
+  "research_priorities": "Ricercare audit con comparazione esplicita di alternative software open source e produttori UE/USA. Le evidenze su licenze Microsoft/OSS come uso interno dell'ECA non sono di per sé risultati di audit.",
+  "data_gaps": "Ricercare audit con comparazione esplicita di alternative software open source e produttori UE/USA. Le evidenze su licenze Microsoft/OSS come uso interno dell'ECA non sono di per sé risultati di audit."
+ },
+ "os1st": {
+  "source_dataset": {
+   "dataset": "eu-public-audit-kb-2026-12-22",
+   "pointer": "site/data/dataset.json#/countries/27",
+   "original_key_order": [
+    "code",
+    "country",
+    "institution",
+    "website",
+    "contact_url",
+    "citizen_route",
+    "territorial",
+    "mandate",
+    "intervention",
+    "procurement",
+    "gaps",
+    "technical_capabilities",
+    "scope",
+    "country_code",
+    "as_of",
+    "jurisdictional_function",
+    "ex_ante_audit",
+    "parliamentary_oversight_structure",
+    "national_sai_central",
+    "national_sai_regional",
+    "national_sai_local",
+    "national_sai_municipalities",
+    "mandate_matrix_source",
+    "territorial_matrix_note",
+    "model_label",
+    "directory_url",
+    "itwg_member",
+    "itwg_note",
+    "premarket_type",
+    "premarket_legal",
+    "technical_observed",
+    "case_count",
+    "technical_capacity_status",
+    "technical_capacity_status_note",
+    "data_gaps"
+   ]
+  },
+  "legal_analysis": "countries/EU.json",
+  "institutions": [
+   "sai-eu"
+  ],
+  "audit_cases": [
+   "audit-1840bcd08b43",
+   "audit-73065bf4c9e3",
+   "audit-8532987f74e5"
+  ],
+  "sources": [
+   "src-8e01f2f6c510",
+   "src-e08ea9f7dadd",
+   "src-fe5c13a29da0",
+   "src-1c94b47838ec",
+   "src-4d2c96804db1",
+   "src-ff4a7d9313f7",
+   "src-490009f4561d",
+   "src-3e5d6310d3fb",
+   "src-7cb6fcdde497",
+   "src-2ee9d0dd89b3",
+   "src-50a279c8d173",
+   "src-115c2bdb9f5b",
+   "src-30210a6deda2"
+  ],
+  "lang": "it"
+ }
+}

@@ -42,7 +42,9 @@ Every run appends to `pipeline/runs.jsonl` (stage, time, duration, exit code, co
 | links-check | check | yes, network (optional) | `scripts/check_links.py --out research/queue/linkreport.md`; also weekly on GitHub Actions (`.github/workflows/linkcheck.yml`). 403/JS portals are "manual check", not dead links |
 | legal-weekly | llm | manual / cron | `tools/legal_weekly.sh`: one budget-capped headless agent run per week on the least recently verified jurisdiction; usage in `pipeline/legal-runs.jsonl`; cron Wednesday 03:20 (suspended during the server migration) |
 | queue | transform | yes, offline | `research/queue/build_queue.py`: track L tasks (national, sub-national, review, links) |
-| site | publish | yes, offline | `scripts/build.py` → `_site/` (language editions, country pages, changelog, `/api/countries*.json`, SEO files, redirect pages for the moved catalogue URLs) |
+| audit-build | index | yes, offline | `audit/build.py`: imported public-audit knowledge base → `audit/data/` (blocks per jurisdiction, institutions, cases with evidence ladder, sources, registry, links), `audit/BACKLOG.md`, `audit/CONFLICTS.md` (track A, #21) |
+| audit-validate | check | yes, offline | `audit/check.py`: import against MANIFEST hashes, lossless round trip to the original `dataset.json`, relations (IDs, countries, sources, chunks), registry coverage |
+| site | publish | yes, offline | `scripts/build.py` → `_site/` (language editions, country pages, `/en/audit/` observatory and `/api/audit/`, changelog, `/api/countries*.json`, SEO files, redirect pages for the moved catalogue URLs) |
 | seo-check | check | yes, offline | `scripts/check_seo.py` on `_site/`: JSON-LD parses, canonical on the domain, description, og:image, sitemap coverage, noindex on redirect pages and 404, no links to the old github.io address (also runs in the Pages workflow) |
 | snapshot | release | weekly (cron) | `tools/release/weekly_snapshot.sh` / `snapshot.py` with `pipeline/snapshot.json`; see `SNAPSHOTS.md`; test: `tests/test_snapshot.py` |
 

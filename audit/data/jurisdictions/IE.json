@@ -1,0 +1,127 @@
+{
+ "code": "IE",
+ "name": "Irlanda",
+ "identity": {
+  "code": "IE",
+  "name": "Irlanda",
+  "institution": "Comptroller and Auditor General (C&AG)",
+  "website": "https://www.audit.gov.ie/",
+  "scope": "EU27",
+  "country_code": "IE",
+  "as_of": "2026-12-22",
+  "model_label": "Senza funzione giurisdizionale generale",
+  "case_count": 4
+ },
+ "mandate": {
+  "text": "Istituzione suprema di revisione indipendente per conti e value for money dell'amministrazione statale; auditor general senza poteri giurisdizionali.",
+  "jurisdictional_function": false,
+  "ex_ante_audit": false,
+  "parliamentary_oversight_structure": true,
+  "national_sai_central": true,
+  "national_sai_regional": false,
+  "national_sai_local": false,
+  "national_sai_municipalities": false,
+  "matrix_source": "https://op.europa.eu/webpub/eca/book-state-audit/en/",
+  "territorial_matrix_note": "Flag ECA 2024 sul perimetro del SAI nazionale; false non significa assenza di controllo territoriale. Per ECA riguarda solo fondi UE. Soglie, deroghe e competenze concorrenti sono descritte separatamente nelle schede."
+ },
+ "powers_and_actions": {
+  "text": "Audit e reporting, esame in Public Accounts Committee; hearing e risposte degli accounting officers, azioni degli organi gestionali, nessuna sanzione giurisdizionale diretta del C&AG."
+ },
+ "citizen_access": {
+  "contact_url": "https://www.audit.gov.ie/en/contact/issues-of-concern-about-a-body-we-audit/",
+  "citizen_route": "Canale per segnalare anche anonimamente dubbi su enti auditati, compresi impiego di fondi e value for money. Non garantisce un'indagine: considera rilevanza ed evidenza. Contatto generale privatesecretary@audit.gov.ie, +353 1 863 8600. Canale separato per protected disclosures dei lavoratori: https://www.audit.gov.ie/en/disclosures/",
+  "directory_url": null
+ },
+ "territorial": {
+  "text": "C&AG centrale, enti statali e fondi rientranti nel mandato; Local Government Audit Service (LGAS) distinto per i consigli territoriali (Local Government Act 2001 §116): https://revisedacts.lawreform.ie/eli/2001/act/37/section/116/revised/en/html Il C&AG dettaglia due organi di vigilanza sui comuni: LGAS con controlli finanziari e value for money e NOAC con scrutinio di performance, rapporti tematici e follow-up: https://www.audit.gov.ie/media/hsebfq2s/report-on-the-accounts-of-the-public-services-2017__.pdf#page=42"
+ },
+ "procurement": {
+  "text": "I rilievi su acquisti ICT compaiono anche nelle dichiarazioni di non conformità degli accounting officers incluse nei conti revisionati. Distinguere tali autodichiarazioni dalle conclusioni di special report del C&AG.",
+  "premarket_type": "governance",
+  "premarket_legal": "Circolare governativa 14/2021: supervisione delle iniziative digitali/TIC rilevanti e business case. Sintesi della matrice OpenSource1st, da confermare sui testi primari applicabili al caso concreto."
+ },
+ "technical_capacity": {
+  "declared_and_structure": "Il sito C&AG documenta un Data Analytics, IT Audit and IT Projects Team, sotto responsabilità di un Deputy Director of Audit con qualifica CISA e incarico di cybersecurity officer. Capacità di eseguire audit IT formalmente documentata; report ICT ed eGovernment dimostrano attenzione a costi di ciclo di vita, ma le autodichiarazioni sui contratti proprietari non sono una prova di confronto indipendente OSS/Big Tech. Composizione del team, expertise specifica OSS e risorse tecniche LGAS non verificate.",
+  "itwg_member": true,
+  "itwg_note": "Membro nell’elenco EUROSAI ITWG consultato; accesso documentato a una rete di cooperazione e metodologie. Non è prova di personale interno o capacità di confronto TCO.",
+  "observed_activity": "Rapporti rilevanti documentati: Central Government Termination of Major ICT Projects (2008); eGovernment – Special Report 58 (2007). Questi provano almeno l’attività descritta, non presenza di specialisti o capacità uniforme in ogni ente territoriale.",
+  "status": "documented_team_or_specialist",
+  "status_note": "Indicatore descrittivo basato sulle fonti citate; non una misura di maturità né di capacità specifica OSS/TCO. Consultare il testo della scheda; può riferirsi a una struttura, un singolo specialista o esperienza documentata."
+ },
+ "gaps": {
+  "research_priorities": "Reperire il repertorio LGAS, contatti e special report recenti sul costo delle licenze Big Tech, OSS e fornitori locali.",
+  "data_gaps": "Reperire il repertorio LGAS, contatti e special report recenti sul costo delle licenze Big Tech, OSS e fornitori locali."
+ },
+ "os1st": {
+  "source_dataset": {
+   "dataset": "eu-public-audit-kb-2026-12-22",
+   "pointer": "site/data/dataset.json#/countries/12",
+   "original_key_order": [
+    "code",
+    "country",
+    "institution",
+    "website",
+    "contact_url",
+    "citizen_route",
+    "territorial",
+    "mandate",
+    "intervention",
+    "procurement",
+    "gaps",
+    "technical_capabilities",
+    "scope",
+    "country_code",
+    "as_of",
+    "jurisdictional_function",
+    "ex_ante_audit",
+    "parliamentary_oversight_structure",
+    "national_sai_central",
+    "national_sai_regional",
+    "national_sai_local",
+    "national_sai_municipalities",
+    "mandate_matrix_source",
+    "territorial_matrix_note",
+    "model_label",
+    "directory_url",
+    "itwg_member",
+    "itwg_note",
+    "premarket_type",
+    "premarket_legal",
+    "technical_observed",
+    "case_count",
+    "technical_capacity_status",
+    "technical_capacity_status_note",
+    "data_gaps"
+   ]
+  },
+  "legal_analysis": "countries/IE.json",
+  "institutions": [
+   "sai-ie"
+  ],
+  "audit_cases": [
+   "audit-925a187812da",
+   "audit-eb53ea11e399",
+   "audit-c40d76d1768b",
+   "audit-355d2972792f"
+  ],
+  "sources": [
+   "src-4c8fe6fc9707",
+   "src-fcc6f8c35cb5",
+   "src-d14aae8629d4",
+   "src-63c2aa88f2b5",
+   "src-6d43253f07f9",
+   "src-6b29a23fb9c9",
+   "src-4a15184dd048",
+   "src-517de3ca1a87",
+   "src-c7db04d6e786",
+   "src-9c64a9ff451a",
+   "src-fff05f31b054",
+   "src-f2dc201e3fe4",
+   "src-6adf9c23e546",
+   "src-1a22eb6f808e",
+   "src-7ea54b6a63e7",
+   "src-3a34bad7f37e"
+  ],
+  "lang": "it"
+ }
+}

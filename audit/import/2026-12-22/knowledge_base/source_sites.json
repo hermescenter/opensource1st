@@ -1,0 +1,2376 @@
+[
+  {
+    "host": "amministrativamente.com",
+    "source_count": 1,
+    "country_codes": [
+      "IT"
+    ],
+    "source_keys": [
+      "web-e27cb9a32479f20b"
+    ],
+    "urls": [
+      "https://amministrativamente.com/index.php/formez/article/download/13773/12537#page=22"
+    ]
+  },
+  {
+    "host": "asocex.es",
+    "source_count": 1,
+    "country_codes": [
+      "ES"
+    ],
+    "source_keys": [
+      "web-94851971bb759aa7"
+    ],
+    "urls": [
+      "https://asocex.es/ocex/"
+    ]
+  },
+  {
+    "host": "audit.gov.ie",
+    "source_count": 2,
+    "country_codes": [
+      "IE"
+    ],
+    "source_keys": [
+      "web-80298773b2b5c242",
+      "web-0105f0c4651824a0"
+    ],
+    "urls": [
+      "https://audit.gov.ie/en/find-report/?pageNumber=1&q=&sectors=Cross-government+and+Public+Administration&topics=Project+Management&years=",
+      "https://audit.gov.ie/media/v31hj5hs/cagdocslaid290917a_103232_.pdf#page=145"
+    ]
+  },
+  {
+    "host": "bip.nik.gov.pl",
+    "source_count": 1,
+    "country_codes": [
+      "PL"
+    ],
+    "source_keys": [
+      "web-ebb8327ebc3ba2ed"
+    ],
+    "urls": [
+      "https://bip.nik.gov.pl/o-nik/struktura-organizacyjna-nik/delegatury-nik.html"
+    ]
+  },
+  {
+    "host": "boe.es",
+    "source_count": 1,
+    "country_codes": [
+      "ES"
+    ],
+    "source_keys": [
+      "web-69d46cb38710c2c4"
+    ],
+    "urls": [
+      "https://boe.es/eli/es/l/2015/10/01/40"
+    ]
+  },
+  {
+    "host": "bundesrechnungshof.de",
+    "source_count": 6,
+    "country_codes": [
+      "DE"
+    ],
+    "source_keys": [
+      "web-6fd352b202249948",
+      "web-ddef1a42d194b01d",
+      "web-27125e80f97b8b80",
+      "web-968e65b15b08bf69",
+      "web-118900fff60c2656",
+      "web-e3bde2b0fd33c847"
+    ],
+    "urls": [
+      "https://bundesrechnungshof.de",
+      "https://bundesrechnungshof.de/fileadmin/import/01_Ueber_uns/01_Wer_wir_sind/Organigramm_Bundesrechnungshof__Stand_Januar_2027_.pdf#page=1",
+      "https://bundesrechnungshof.de/fileadmin/import/___Alte_Struktur/Downloads/DE/Berichte/2025/ki-information-bundesregierung-teil2-volltext-ki-information-bundesregierung-teil2-volltext.pdf#page=28",
+      "https://bundesrechnungshof.de/karriere",
+      "https://bundesrechnungshof.de/ueber-uns/was-wir-tun/landesrechnungshoefe",
+      "https://bundesrechnungshof.de/ueber-uns/was-wir-tun/pruefungsanregungen"
+    ]
+  },
+  {
+    "host": "camaradecomptos.navarra.es",
+    "source_count": 1,
+    "country_codes": [
+      "ES"
+    ],
+    "source_keys": [
+      "web-46fbd9924699d946"
+    ],
+    "urls": [
+      "https://camaradecomptos.navarra.es/"
+    ]
+  },
+  {
+    "host": "camaradecuentasclm.es",
+    "source_count": 1,
+    "country_codes": [
+      "ES"
+    ],
+    "source_keys": [
+      "web-fb1bb258e65e607c"
+    ],
+    "urls": [
+      "https://camaradecuentasclm.es/"
+    ]
+  },
+  {
+    "host": "ccomptes.fr",
+    "source_count": 1,
+    "country_codes": [
+      "FR"
+    ],
+    "source_keys": [
+      "web-517a40f4edda70a4"
+    ],
+    "urls": [
+      "https://ccomptes.fr/fr/publications/les-outils-bureautiques-et-collaboratifs-au-sein-de-letat"
+    ]
+  },
+  {
+    "host": "cdn.rigsrevisionen.dk",
+    "source_count": 1,
+    "country_codes": [
+      "DK"
+    ],
+    "source_keys": [
+      "web-756a164ab2bf6d82"
+    ],
+    "urls": [
+      "https://cdn.rigsrevisionen.dk/rigsrevisionen/Media/8/9/902-15.pdf#page=4"
+    ]
+  },
+  {
+    "host": "cdn2.gopublic.dk",
+    "source_count": 1,
+    "country_codes": [
+      "DK"
+    ],
+    "source_keys": [
+      "web-49c5410e023d9205"
+    ],
+    "urls": [
+      "https://cdn2.gopublic.dk/rigsrevisionen/Media/638487674908320419/Aarsrapport-2023.pdf#page=22"
+    ]
+  },
+  {
+    "host": "cour-des-comptes.public.lu",
+    "source_count": 5,
+    "country_codes": [
+      "LU"
+    ],
+    "source_keys": [
+      "web-a838788bd2d0a5c1",
+      "web-39896893ffc83a58",
+      "web-1ac4cab965f543e0",
+      "web-91c86941e67dad5b",
+      "web-c1920b5e9c1c2746"
+    ],
+    "urls": [
+      "https://cour-des-comptes.public.lu/dam-assets/fr/legislation/loi-cdc.pdf#page=1",
+      "https://cour-des-comptes.public.lu/dam-assets/fr/rapports/rapport-activites/rapport-dactivit-2024-vf.pdf#page=17",
+      "https://cour-des-comptes.public.lu/dam-assets/fr/rapports/rapports-speciaux/2004/michelrodange.pdf#page=18",
+      "https://cour-des-comptes.public.lu/fr.html",
+      "https://cour-des-comptes.public.lu/fr/cour/agents.html"
+    ]
+  },
+  {
+    "host": "diariodarepublica.pt",
+    "source_count": 1,
+    "country_codes": [
+      "PT"
+    ],
+    "source_keys": [
+      "web-573f613cec4647f2"
+    ],
+    "urls": [
+      "https://diariodarepublica.pt/dr/detalhe/anuncio-procedimento/20679-2026-1157809684"
+    ]
+  },
+  {
+    "host": "digital-strategy.ec.europa.eu",
+    "source_count": 1,
+    "country_codes": [],
+    "source_keys": [
+      "web-83b1c45a5b18d825"
+    ],
+    "urls": [
+      "https://digital-strategy.ec.europa.eu/en/library/study-about-impact-open-source-software-and-hardware-technological-independence-competitiveness-and"
+    ]
+  },
+  {
+    "host": "docs.italia.it",
+    "source_count": 1,
+    "country_codes": [
+      "IT"
+    ],
+    "source_keys": [
+      "web-f462eb189d8dc7d7"
+    ],
+    "urls": [
+      "https://docs.italia.it/italia/piano-triennale-ict/codice-amministrazione-digitale-docs/it/stabile/_rst/capo_VI-articolo_68.html"
+    ]
+  },
+  {
+    "host": "documenti.camera.it",
+    "source_count": 1,
+    "country_codes": [
+      "IT"
+    ],
+    "source_keys": [
+      "web-a356fac4a8767f7d"
+    ],
+    "urls": [
+      "https://documenti.camera.it/_dati/leg18/lavori/documentiparlamentari/indiceetesti/023/025/00000009.pdf#page=11"
+    ]
+  },
+  {
+    "host": "doi.org",
+    "source_count": 4,
+    "country_codes": [],
+    "source_keys": [
+      "web-736c64626ecbef7a",
+      "web-526d16762ba05cf0",
+      "web-e8139b2ee5fdcd80",
+      "web-eaab9a076e3e229c"
+    ],
+    "urls": [
+      "https://doi.org/10.1016/j.ejpoleco.2010.07.001",
+      "https://doi.org/10.1111/faam.12188",
+      "https://doi.org/10.31297/hkju.17.1.4",
+      "https://doi.org/10.4335/20.1.129-159(2022)"
+    ]
+  },
+  {
+    "host": "e-sbirka.gov.cz",
+    "source_count": 1,
+    "country_codes": [
+      "CZ"
+    ],
+    "source_keys": [
+      "web-7f5729b678fcf48a"
+    ],
+    "urls": [
+      "https://e-sbirka.gov.cz/sb/2016/134?odkazId=114042403&zalozka=text"
+    ]
+  },
+  {
+    "host": "econtas.tcontas.pt",
+    "source_count": 1,
+    "country_codes": [
+      "PT"
+    ],
+    "source_keys": [
+      "web-5d3afd495fef62ae"
+    ],
+    "urls": [
+      "https://econtas.tcontas.pt/denuncias/"
+    ]
+  },
+  {
+    "host": "en.philenews.com",
+    "source_count": 2,
+    "country_codes": [
+      "CY"
+    ],
+    "source_keys": [
+      "web-4863446592330154",
+      "web-282a2e2b42a969a3"
+    ],
+    "urls": [
+      "https://en.philenews.com/insider/cyprus-audit-office-digital-citizen-app-contract-concerns/",
+      "https://en.philenews.com/local/audit-service-highlights-e-justice-project-mishandling/"
+    ]
+  },
+  {
+    "host": "english.rekenkamer.nl",
+    "source_count": 3,
+    "country_codes": [
+      "NL"
+    ],
+    "source_keys": [
+      "web-75861b394f74c5c0",
+      "web-d30305d601bd32fa",
+      "web-ac67055c245d3ede"
+    ],
+    "urls": [
+      "https://english.rekenkamer.nl/about-the-netherlands-court-of-audit/what-we-do/performance-audit",
+      "https://english.rekenkamer.nl/documents/2013/03/28/lessons-learned-from-government-ict-projects-2012",
+      "https://english.rekenkamer.nl/documents/2025/01/15/dutch-central-government-in-the-cloud"
+    ]
+  },
+  {
+    "host": "eur-lex.europa.eu",
+    "source_count": 2,
+    "country_codes": [
+      "EU"
+    ],
+    "source_keys": [
+      "web-63704064ab569367",
+      "web-7c82db3857395486"
+    ],
+    "urls": [
+      "https://eur-lex.europa.eu/eli/res/2023/1830/oj/eng/pdf#page=9",
+      "https://eur-lex.europa.eu/legal-content/EN/TXT/?toc=OJ%3AC%3A2019%3A417%3AFULL&uri=uriserv%3AOJ.C_.2019.417.01.0001.01.ENG"
+    ]
+  },
+  {
+    "host": "eurorai.org",
+    "source_count": 1,
+    "country_codes": [
+      "CH"
+    ],
+    "source_keys": [
+      "web-0c4c416e5a52c235"
+    ],
+    "urls": [
+      "https://eurorai.org/about-eurorai"
+    ]
+  },
+  {
+    "host": "eurosai-it.org",
+    "source_count": 8,
+    "country_codes": [
+      "AT",
+      "BE",
+      "BG",
+      "CH",
+      "CY",
+      "CZ",
+      "DE",
+      "DK",
+      "EE",
+      "ES",
+      "EU",
+      "FI",
+      "FR",
+      "GR",
+      "HR",
+      "HU",
+      "IE",
+      "IS",
+      "IT",
+      "LT",
+      "LU",
+      "LV",
+      "MT",
+      "NL",
+      "NO",
+      "PL",
+      "PT",
+      "RO",
+      "SE",
+      "SI",
+      "SK",
+      "UK"
+    ],
+    "source_keys": [
+      "web-0cc2f8c813ca645b",
+      "web-d5e65928b4e93f3f",
+      "web-e4d680e20cfed2da",
+      "web-29c14222388789e2",
+      "web-c24e7e7dde8f2347",
+      "web-cc3f5907ff41eb0f",
+      "web-14755637d82df984",
+      "web-7efcdc15c565f74a"
+    ],
+    "urls": [
+      "https://eurosai-it.org/about/activities",
+      "https://eurosai-it.org/about/activities/active-it-audit-manual",
+      "https://eurosai-it.org/about/activities/itsa",
+      "https://eurosai-it.org/about/activities/the-cube",
+      "https://eurosai-it.org/about/organisation",
+      "https://eurosai-it.org/images/public-documents/work%20plan%202024_2027/ITWG_work_plan_2024_2027.pdf#page=1",
+      "https://eurosai-it.org/news/newsletter/itwg-newsletter-1-2024/news-from-secretariat-arabosai-and-intosai/training-programme-introduction-to-public-sector-it-audit-fully-launched",
+      "https://eurosai-it.org/news/newsletter/itwg-newsletter-2-2024/news-from-itwg-secretariat-itwg-subgroups-and-arabosai-region/updates-and-new-activities-of-the-e-government-subgroup"
+    ]
+  },
+  {
+    "host": "finlex.fi",
+    "source_count": 1,
+    "country_codes": [
+      "FI"
+    ],
+    "source_keys": [
+      "web-552d851e8dfada8d"
+    ],
+    "urls": [
+      "https://finlex.fi/api/media/statute-foreign-language-translation/81545/mainPdf/main.pdf?timestamp=2015-04-10T00%3A00%3A00.000Z#page=76"
+    ]
+  },
+  {
+    "host": "hkee-tvcp.eus",
+    "source_count": 1,
+    "country_codes": [
+      "ES"
+    ],
+    "source_keys": [
+      "web-21c89339b767fcb0"
+    ],
+    "urls": [
+      "https://hkee-tvcp.eus/"
+    ]
+  },
+  {
+    "host": "interoperable-europe.ec.europa.eu",
+    "source_count": 1,
+    "country_codes": [],
+    "source_keys": [
+      "web-b0fca24f907354d1"
+    ],
+    "urls": [
+      "https://interoperable-europe.ec.europa.eu/collection/open-source-observatory-osor/public-procurement-open-source-software"
+    ]
+  },
+  {
+    "host": "isap.sejm.gov.pl",
+    "source_count": 1,
+    "country_codes": [
+      "PL"
+    ],
+    "source_keys": [
+      "web-9df926f11531a541"
+    ],
+    "urls": [
+      "https://isap.sejm.gov.pl/isap.nsf/download.xsp/WDU20260000793/U/D20260793Lj.pdf#page=56"
+    ]
+  },
+  {
+    "host": "link.springer.com",
+    "source_count": 1,
+    "country_codes": [],
+    "source_keys": [
+      "web-4377d78071e4ec0a"
+    ],
+    "urls": [
+      "https://link.springer.com/article/10.1007/s11115-025-00823-2"
+    ]
+  },
+  {
+    "host": "lrh.sachsen-anhalt.de",
+    "source_count": 1,
+    "country_codes": [
+      "DE"
+    ],
+    "source_keys": [
+      "web-1b1e1cd8c988ca63"
+    ],
+    "urls": [
+      "https://lrh.sachsen-anhalt.de/"
+    ]
+  },
+  {
+    "host": "lrvk.gov.lv",
+    "source_count": 1,
+    "country_codes": [
+      "LV"
+    ],
+    "source_keys": [
+      "web-8c0bece4658756d0"
+    ],
+    "urls": [
+      "https://lrvk.gov.lv/en/contacts"
+    ]
+  },
+  {
+    "host": "maint.gouvernement.lu",
+    "source_count": 1,
+    "country_codes": [
+      "LU"
+    ],
+    "source_keys": [
+      "web-abc430067f310c1d"
+    ],
+    "urls": [
+      "https://maint.gouvernement.lu/fr/le-ministere/dgac/dac.html"
+    ]
+  },
+  {
+    "host": "methodology.eca.europa.eu",
+    "source_count": 2,
+    "country_codes": [
+      "EU"
+    ],
+    "source_keys": [
+      "web-8962dae6acca00cf",
+      "web-8a2134bfd35b5e7d"
+    ],
+    "urls": [
+      "https://methodology.eca.europa.eu/aware/GAP/Pages/IT-Audit-deciding.aspx",
+      "https://methodology.eca.europa.eu/aware/GAP/Pages/IT-Audit-preparing.aspx"
+    ]
+  },
+  {
+    "host": "nao.gov.mt",
+    "source_count": 8,
+    "country_codes": [
+      "MT"
+    ],
+    "source_keys": [
+      "web-601780a605edfe69",
+      "web-6eaa6b0afa0effa9",
+      "web-64c9ab8b7ce3a25a",
+      "web-c801dc7becb3a0e2",
+      "web-aedd112c096fa35e",
+      "web-5d24c8b25c57dbab",
+      "web-f03a64cdb6c69ed9",
+      "web-665072455f6c5a8f"
+    ],
+    "urls": [
+      "https://nao.gov.mt",
+      "https://nao.gov.mt/contact-us/",
+      "https://nao.gov.mt/wp-content/uploads/2018/06/followupOct2018.pdf#page=87",
+      "https://nao.gov.mt/wp-content/uploads/2022/05/ITassetNov2021.pdf#page=44",
+      "https://nao.gov.mt/wp-content/uploads/2022/07/AR2021report.pdf#page=37",
+      "https://nao.gov.mt/wp-content/uploads/2022/07/Malta-Industrial-Parks-Nov-2020.pdf#page=6",
+      "https://nao.gov.mt/wp-content/uploads/2024/04/Institute-of-Tourism-Studies-July-2013.pdf#page=54",
+      "https://nao.gov.mt/wp-content/uploads/2026/02/FollowupFeb2026.pdf#page=46"
+    ]
+  },
+  {
+    "host": "njt.jog.gov.hu",
+    "source_count": 1,
+    "country_codes": [
+      "HU"
+    ],
+    "source_keys": [
+      "web-42057ef4d7d63e30"
+    ],
+    "urls": [
+      "https://njt.jog.gov.hu/jogszabaly/2018-301-20-22"
+    ]
+  },
+  {
+    "host": "nku.cz",
+    "source_count": 1,
+    "country_codes": [
+      "CZ"
+    ],
+    "source_keys": [
+      "web-3a7d6f3284def7bd"
+    ],
+    "urls": [
+      "https://nku.cz/assets/kon-zavery/k20007_en.pdf"
+    ]
+  },
+  {
+    "host": "old.ladige.it",
+    "source_count": 1,
+    "country_codes": [
+      "IT"
+    ],
+    "source_keys": [
+      "web-8de0db12264ce035"
+    ],
+    "urls": [
+      "https://old.ladige.it/territori/giudicarie-rendena/2018/03/12/corte-dei-conti-al-parco-contestata-spesa-inutile-1.2611522"
+    ]
+  },
+  {
+    "host": "op.europa.eu",
+    "source_count": 3,
+    "country_codes": [
+      "AT",
+      "BE",
+      "BG",
+      "CY",
+      "CZ",
+      "DE",
+      "DK",
+      "EE",
+      "ES",
+      "EU",
+      "FI",
+      "FR",
+      "GR",
+      "HR",
+      "HU",
+      "IE",
+      "IT",
+      "LT",
+      "LU",
+      "LV",
+      "MT",
+      "NL",
+      "PL",
+      "PT",
+      "RO",
+      "SE",
+      "SI",
+      "SK"
+    ],
+    "source_keys": [
+      "web-b7b9d0fcd1132efa",
+      "web-f2bb3938d199cad9",
+      "web-606b8f64d314e8aa"
+    ],
+    "urls": [
+      "https://op.europa.eu/webpub/eca/audit-in-brief-on-agencies/en/",
+      "https://op.europa.eu/webpub/eca/book-state-audit/en/",
+      "https://op.europa.eu/webpub/eca/book-state-audit/it/"
+    ]
+  },
+  {
+    "host": "opensource1st.eu",
+    "source_count": 29,
+    "country_codes": [
+      "AT",
+      "BE",
+      "BG",
+      "CY",
+      "CZ",
+      "DE",
+      "DK",
+      "EE",
+      "ES",
+      "EU",
+      "FI",
+      "FR",
+      "GR",
+      "HR",
+      "HU",
+      "IE",
+      "IT",
+      "LT",
+      "LU",
+      "LV",
+      "MT",
+      "NL",
+      "PL",
+      "PT",
+      "RO",
+      "SE",
+      "SI",
+      "SK"
+    ],
+    "source_keys": [
+      "web-c7685c729c5f25dc",
+      "web-e60104756dccd169",
+      "web-90d5091744d16282",
+      "web-3b0746ab404cc06e",
+      "web-f727d66f7a276bdb",
+      "web-ef032f1415d192d3",
+      "web-75319dd601a01705",
+      "web-bad3cfb15011bee9",
+      "web-337051eeb95f6842",
+      "web-848e6688e9bea665",
+      "web-e3c09a6881f9f368",
+      "web-3721f56a5faeaea3",
+      "web-374dd3e5cff1c052",
+      "web-f7bf5371df4ce005",
+      "web-0dd6c62b65d5dc38",
+      "web-87393a7c845a0ddd",
+      "web-d38d3aaff744593b",
+      "web-c9514666032b22cc",
+      "web-0f22912e6166d65a",
+      "web-f3669ff112fadb0a",
+      "web-9fbaa817ed609ec8",
+      "web-209923257110a007",
+      "web-d02703e696ae3b38",
+      "web-be65f50ff4579972",
+      "web-3ba5a5b7b3a1dd08",
+      "web-ed718331d00b68a1",
+      "web-07a3ad6065505c5a",
+      "web-35119b06dd394e6c",
+      "web-c0207bdd7066aea1"
+    ],
+    "urls": [
+      "https://opensource1st.eu/en/country/at/",
+      "https://opensource1st.eu/en/country/be/",
+      "https://opensource1st.eu/en/country/bg/",
+      "https://opensource1st.eu/en/country/cy/",
+      "https://opensource1st.eu/en/country/cz/",
+      "https://opensource1st.eu/en/country/de/",
+      "https://opensource1st.eu/en/country/dk/",
+      "https://opensource1st.eu/en/country/ee/",
+      "https://opensource1st.eu/en/country/es/",
+      "https://opensource1st.eu/en/country/eu/",
+      "https://opensource1st.eu/en/country/fi/",
+      "https://opensource1st.eu/en/country/fr/",
+      "https://opensource1st.eu/en/country/gr/",
+      "https://opensource1st.eu/en/country/hr/",
+      "https://opensource1st.eu/en/country/hu/",
+      "https://opensource1st.eu/en/country/ie/",
+      "https://opensource1st.eu/en/country/it/",
+      "https://opensource1st.eu/en/country/lt/",
+      "https://opensource1st.eu/en/country/lu/",
+      "https://opensource1st.eu/en/country/lv/",
+      "https://opensource1st.eu/en/country/mt/",
+      "https://opensource1st.eu/en/country/nl/",
+      "https://opensource1st.eu/en/country/pl/",
+      "https://opensource1st.eu/en/country/pt/",
+      "https://opensource1st.eu/en/country/ro/",
+      "https://opensource1st.eu/en/country/se/",
+      "https://opensource1st.eu/en/country/si/",
+      "https://opensource1st.eu/en/country/sk/",
+      "https://opensource1st.eu/it/"
+    ]
+  },
+  {
+    "host": "orh.bayern.de",
+    "source_count": 1,
+    "country_codes": [
+      "DE"
+    ],
+    "source_keys": [
+      "web-42d13ccfb5cbb3ec"
+    ],
+    "urls": [
+      "https://orh.bayern.de/mam/berichte/jahresberichte/archiv/orh-bericht_2001.pdf#page=63"
+    ]
+  },
+  {
+    "host": "participationcitoyenne.ccomptes.fr",
+    "source_count": 1,
+    "country_codes": [
+      "FR"
+    ],
+    "source_keys": [
+      "web-d7d61bbd2fc93c29"
+    ],
+    "urls": [
+      "https://participationcitoyenne.ccomptes.fr/"
+    ]
+  },
+  {
+    "host": "rechnungshof.baden-wuerttemberg.de",
+    "source_count": 3,
+    "country_codes": [
+      "DE"
+    ],
+    "source_keys": [
+      "web-244d2ac20f188c13",
+      "web-e42db6bfb81d9b7b",
+      "web-cd9ac01d6229060b"
+    ],
+    "urls": [
+      "https://rechnungshof.baden-wuerttemberg.de/",
+      "https://rechnungshof.baden-wuerttemberg.de/fileadmin/Denkschriften/Denkschrift_2022_-_Beitrag_Nr._6.pdf",
+      "https://rechnungshof.baden-wuerttemberg.de/ueber-uns/zusammenarbeit-mit-anderen-rechnungshoefen/links-zu-anderen-rechnungshoefen/"
+    ]
+  },
+  {
+    "host": "rechnungshof.gv.at",
+    "source_count": 3,
+    "country_codes": [
+      "AT"
+    ],
+    "source_keys": [
+      "web-7084eadfbca22b74",
+      "web-2af884921cbcf42c",
+      "web-94428b10b1421922"
+    ],
+    "urls": [
+      "https://rechnungshof.gv.at/buergerbeteiligung",
+      "https://rechnungshof.gv.at/rh/home/fragen-medien/fragen-medien_2/FAQ.html",
+      "https://rechnungshof.gv.at/rh/home/home_1/home_6/Geschaeftsverteilung_des_Rechnungshofes.pdf#page=10"
+    ]
+  },
+  {
+    "host": "rechnungshof.rlp.de",
+    "source_count": 2,
+    "country_codes": [
+      "DE"
+    ],
+    "source_keys": [
+      "web-19fdffa5ca3aec17",
+      "web-d75961aa9308b755"
+    ],
+    "urls": [
+      "https://rechnungshof.rlp.de/",
+      "https://rechnungshof.rlp.de/ueber-den-rechnungshof/aufgaben/kommunalpruefung-und-kommunalbericht"
+    ]
+  },
+  {
+    "host": "ren.is",
+    "source_count": 3,
+    "country_codes": [
+      "IS"
+    ],
+    "source_keys": [
+      "web-bf35d5508ebe3fdc",
+      "web-9f46d2aba33bb143",
+      "web-6f53ff80c1ef6fb4"
+    ],
+    "urls": [
+      "https://ren.is/english.html",
+      "https://ren.is/skyrslur/nanar?id=2030",
+      "https://ren.is/skyrslur/nanar?id=2071"
+    ]
+  },
+  {
+    "host": "revisedacts.lawreform.ie",
+    "source_count": 1,
+    "country_codes": [
+      "IE"
+    ],
+    "source_keys": [
+      "web-06303f629b70f25d"
+    ],
+    "urls": [
+      "https://revisedacts.lawreform.ie/eli/2001/act/37/section/116/revised/en/html"
+    ]
+  },
+  {
+    "host": "riigikontroll.ee",
+    "source_count": 1,
+    "country_codes": [
+      "EE"
+    ],
+    "source_keys": [
+      "web-29d405a86590b631"
+    ],
+    "urls": [
+      "https://riigikontroll.ee/en/auditing/auditing/what-and-who-we-audit"
+    ]
+  },
+  {
+    "host": "sede.tcu.es",
+    "source_count": 1,
+    "country_codes": [
+      "ES"
+    ],
+    "source_keys": [
+      "web-33a5f46d14c3657b"
+    ],
+    "urls": [
+      "https://sede.tcu.es/es/utilidades/Contacto/"
+    ]
+  },
+  {
+    "host": "signalement.ccomptes.fr",
+    "source_count": 1,
+    "country_codes": [
+      "FR"
+    ],
+    "source_keys": [
+      "web-5a8e41a11b61f658"
+    ],
+    "urls": [
+      "https://signalement.ccomptes.fr/"
+    ]
+  },
+  {
+    "host": "skr.se",
+    "source_count": 1,
+    "country_codes": [
+      "SE"
+    ],
+    "source_keys": [
+      "web-36e8ba937cca46d6"
+    ],
+    "urls": [
+      "https://skr.se/download/18.40c889381840e60521a3d864/1667222202904/SKR-God-revisionssed-2022.pdf#page=18"
+    ]
+  },
+  {
+    "host": "tcu.es",
+    "source_count": 1,
+    "country_codes": [
+      "ES"
+    ],
+    "source_keys": [
+      "web-de86567a151e793e"
+    ],
+    "urls": [
+      "https://tcu.es/ca/Relacions-Externes/Nacionals/ocex/"
+    ]
+  },
+  {
+    "host": "vpt.lrv.lt",
+    "source_count": 2,
+    "country_codes": [
+      "LT"
+    ],
+    "source_keys": [
+      "web-e18c61fd3f870127",
+      "web-c3c93b757793da84"
+    ],
+    "urls": [
+      "https://vpt.lrv.lt/en/legal-information/",
+      "https://vpt.lrv.lt/en/legal-information/relevant-bodies/"
+    ]
+  },
+  {
+    "host": "vtmis.bg",
+    "source_count": 1,
+    "country_codes": [
+      "BG"
+    ],
+    "source_keys": [
+      "web-042a9a68d2f2ef38"
+    ],
+    "urls": [
+      "https://vtmis.bg/docs/Electronic_Government_Act.pdf#page=27"
+    ]
+  },
+  {
+    "host": "vtv.fi",
+    "source_count": 15,
+    "country_codes": [
+      "FI"
+    ],
+    "source_keys": [
+      "web-fa0c0081772d0374",
+      "web-1937b58a166cedfb",
+      "web-a6111156575e66ba",
+      "web-ce66d578044a6994",
+      "web-027eeb92e4c5ad84",
+      "web-ccaaee55f5f90107",
+      "web-fcb2a6a7176a2d0f",
+      "web-b781df1ba5534dcd",
+      "web-b1497b5019c6d518",
+      "web-4e776c04cbc4eaef",
+      "web-a9ef85a63c7e6512",
+      "web-25370e1bb5279154",
+      "web-3cb12c319ca4ca84",
+      "web-f8f1cd4734560695",
+      "web-d8cf76c8430febc7"
+    ],
+    "urls": [
+      "https://vtv.fi/en/",
+      "https://vtv.fi/en/about-naof/about-naof/",
+      "https://vtv.fi/en/contact-us/",
+      "https://vtv.fi/en/contact-us/guidance/",
+      "https://vtv.fi/en/report/government-ict-centre-valtoris-procurements-and-contract-management/",
+      "https://vtv.fi/en/report/legacy-information-systems/",
+      "https://vtv.fi/en/report/planning-and-monitoring-costs-and-benefits-of-information-system-procurement/",
+      "https://vtv.fi/en/what-we-do/processing-of-complaints/",
+      "https://vtv.fi/mita-teemme/tarkastus/",
+      "https://vtv.fi/tietoa-vtvsta/tule-meille-toihin/",
+      "https://vtv.fi/wp-content/uploads/2025/08/NAOF-recommendations-12-2023-Central-governments-long-term-service-procurements.pdf#page=1",
+      "https://vtv.fi/wp-content/uploads/2025/08/interoperability-in-government-ict-contracts.pdf#page=1",
+      "https://vtv.fi/wp-content/uploads/2025/08/naof-annual-report-to-parliament-2023-r192023vp.pdf#page=48",
+      "https://vtv.fi/wp-content/uploads/2025/09/Tarkastusohjeiden-yhteinen-osa.pdf#page=13",
+      "https://vtv.fi/wp-content/uploads/2025/11/naof-audit-plan-2022-2026.pdf#page=23"
+    ]
+  },
+  {
+    "host": "wdocs-pub.chd.lu",
+    "source_count": 2,
+    "country_codes": [
+      "LU"
+    ],
+    "source_keys": [
+      "web-7c27483b32d986ce",
+      "web-feaaa21ca7fbe5a0"
+    ],
+    "urls": [
+      "https://wdocs-pub.chd.lu/docs/Dossiers_parlementaires/4938/20250513_RapportCommission.pdf#page=3",
+      "https://wdocs-pub.chd.lu/docs/Dossiers_parlementaires/5350/20250515_RapportCommission.pdf#page=5"
+    ]
+  },
+  {
+    "host": "www.acuentascanarias.org",
+    "source_count": 1,
+    "country_codes": [
+      "ES"
+    ],
+    "source_keys": [
+      "web-18cc3ff5ed0399c7"
+    ],
+    "urls": [
+      "https://www.acuentascanarias.org/"
+    ]
+  },
+  {
+    "host": "www.agid.gov.it",
+    "source_count": 1,
+    "country_codes": [
+      "IT"
+    ],
+    "source_keys": [
+      "web-dd989a71254df6cb"
+    ],
+    "urls": [
+      "https://www.agid.gov.it/sites/agid/files/2024-05/lg-acquisizione-e-riuso-software-per-pa-docs_pubblicata.pdf#page=12"
+    ]
+  },
+  {
+    "host": "www.asz.hu",
+    "source_count": 8,
+    "country_codes": [
+      "HU"
+    ],
+    "source_keys": [
+      "web-da5e0219d9b254e9",
+      "web-82d9b9331f6f5b41",
+      "web-f57ea32e040a8281",
+      "web-77fdb3d5e42f5b8f",
+      "web-e0910f3410a4f1b3",
+      "web-70a309e4584143e1",
+      "web-a8d519552d22a178",
+      "web-d9cab725b1e67704"
+    ],
+    "urls": [
+      "https://www.asz.hu/",
+      "https://www.asz.hu/contact-us",
+      "https://www.asz.hu/dokumentumok/ASZ_BESZAMOLO_B-5481_ENG_FINAL.pdf#page=9",
+      "https://www.asz.hu/en/dokumentumok/26038.pdf/",
+      "https://www.asz.hu/en/dokumentumok/26040.pdf/",
+      "https://www.asz.hu/files/A-bejelentesek-kezelese_2.pdf",
+      "https://www.asz.hu/files/ASZ_telephelyek_2025.pdf",
+      "https://www.asz.hu/gyakran-ismetelt-kerdesek"
+    ]
+  },
+  {
+    "host": "www.audit.gov.cy",
+    "source_count": 3,
+    "country_codes": [
+      "CY"
+    ],
+    "source_keys": [
+      "web-5dd8be21e09c3086",
+      "web-9d4b7fdd9ba13699",
+      "web-1c293b5f5d33d988"
+    ],
+    "urls": [
+      "https://www.audit.gov.cy",
+      "https://www.audit.gov.cy/audit/audit.nsf/All/605D83DC3AA11CE2C2258A99003B16BA/%24file/2024%2001%2003%20-%20%CE%91%CE%BD%CE%AC%CF%80%CF%84%CF%85%CE%BE%CE%B7%20%CE%A0%CE%BB%CE%B7%CF%81%CE%BF%CF%86%CE%BF%CF%81%CE%B9%CE%B1%CE%BA%CE%BF%CF%8D%20%CE%A3%CF%85%CF%83%CF%84%CE%AE%CE%BC%CE%B1%CF%84%CE%BF%CF%82%20%CE%94%CE%B9%CE%B1%CF%87%CE%B5%CE%AF%CF%81%CE%B9%CF%83%CE%B7%CF%82%20%CE%95%CF%80%CE%B9%CF%87%CE%B5%CE%B9%CF%81%CE%B7%CF%83%CE%B9%CE%B1%CE%BA%CF%8E%CE%BD%20%CE%A0%CF%8C%CF%81%CF%89%CE%BD%20%CF%84%CE%BF%CF%85%20%CE%93%CE%B5%CE%BD%CE%B9%CE%BA%CE%BF%CF%8D%20%CE%9B%CE%BF%CE%B3%CE%B9%CF%83%CF%84%CE%B7%CF%81%CE%AF%CE%BF%CF%85.pdf?OpenElement=#page=4",
+      "https://www.audit.gov.cy/audit/audit.nsf/all/7DD1F103D1E8A2CFC22583AE003E1C6C/%24file/%CE%88%CE%BA%CE%B8%CE%B5%CF%83%CE%B7%20%CE%BF%CE%BC%CF%8C%CF%84%CE%B9%CE%BC%CE%B7%CF%82%20%CE%B1%CE%BE%CE%B9%CE%BF%CE%BB%CF%8C%CE%B3%CE%B7%CF%83%CE%B7%CF%82%20%CE%94%CE%A4%CE%95.pdf?openelement=#page=2"
+    ]
+  },
+  {
+    "host": "www.audit.gov.ie",
+    "source_count": 10,
+    "country_codes": [
+      "IE"
+    ],
+    "source_keys": [
+      "web-9a4d3e799b6ed7d7",
+      "web-dafd3e6a12aed209",
+      "web-4d7eb83c5d165f7f",
+      "web-c922af94bcfdd356",
+      "web-28a602eb46835cc6",
+      "web-837fff31bd6ed6b7",
+      "web-43a2b4206bc92768",
+      "web-8106117e3d14e60f",
+      "web-ea988761f8ec3373",
+      "web-e2195f99c7552aab"
+    ],
+    "urls": [
+      "https://www.audit.gov.ie/",
+      "https://www.audit.gov.ie/en/about-us/about-the-office/seamus-mccarthy/colette-drinan/leonard-mckeown/",
+      "https://www.audit.gov.ie/en/about-us/frequently-asked-questions/",
+      "https://www.audit.gov.ie/en/contact/",
+      "https://www.audit.gov.ie/en/contact/issues-of-concern-about-a-body-we-audit/",
+      "https://www.audit.gov.ie/en/disclosures/",
+      "https://www.audit.gov.ie/en/find-report/publications/2024/vote-9-office-of-the-revenue-commissioners.pdf#page=4",
+      "https://www.audit.gov.ie/media/hsebfq2s/report-on-the-accounts-of-the-public-services-2017__.pdf#page=42",
+      "https://www.audit.gov.ie/media/qfwpvl1j/58_egovernment.pdf#page=22",
+      "https://www.audit.gov.ie/media/ycyjcq1y/freedom-of-information-guide-2025.pdf#page=5"
+    ]
+  },
+  {
+    "host": "www.bcucluj.ro",
+    "source_count": 1,
+    "country_codes": [
+      "RO"
+    ],
+    "source_keys": [
+      "web-a8d1161a24aaf680"
+    ],
+    "urls": [
+      "https://www.bcucluj.ro/sites/default/files/public/images/doc/lege-nr.-98-din-19-mai-2016-oct-2022.pdf#page=53"
+    ]
+  },
+  {
+    "host": "www.berlin.de",
+    "source_count": 1,
+    "country_codes": [
+      "DE"
+    ],
+    "source_keys": [
+      "web-4f6f7b0134e0cfe0"
+    ],
+    "urls": [
+      "https://www.berlin.de/rechnungshof/"
+    ]
+  },
+  {
+    "host": "www.bilancioecontabilita.it",
+    "source_count": 1,
+    "country_codes": [
+      "IT"
+    ],
+    "source_keys": [
+      "web-951fb2d3406885fb"
+    ],
+    "urls": [
+      "https://www.bilancioecontabilita.it/il-lock-in-evita-il-danno-erariale-sulla-proroga-dei-contratti-di-manutenzione-e-gestione-del-software/"
+    ]
+  },
+  {
+    "host": "www.brocardi.it",
+    "source_count": 1,
+    "country_codes": [
+      "IT"
+    ],
+    "source_keys": [
+      "web-b06d978cb680c3e7"
+    ],
+    "urls": [
+      "https://www.brocardi.it/codice-di-giustizia-contabile/parte-i/titolo-i/capo-vi/art23.html"
+    ]
+  },
+  {
+    "host": "www.bulnao.government.bg",
+    "source_count": 9,
+    "country_codes": [
+      "BG",
+      "RO"
+    ],
+    "source_keys": [
+      "web-ebd4d1ebd1d398ef",
+      "web-337d6d4222aa0797",
+      "web-352b9314fd447d21",
+      "web-936368ea0ac11db8",
+      "web-9f42b389821efb85",
+      "web-026f14557533d79d",
+      "web-c3f7de814733d3e7",
+      "web-72919e7c2215090d",
+      "web-bc3b4a9eafc4178b"
+    ],
+    "urls": [
+      "https://www.bulnao.government.bg/bg/documents/14342/OD_Registri_0224.pdf",
+      "https://www.bulnao.government.bg/en/",
+      "https://www.bulnao.government.bg/en/about-us/legislation/national-audit-office-act/",
+      "https://www.bulnao.government.bg/en/about-us/structure/",
+      "https://www.bulnao.government.bg/en/audit-activity/",
+      "https://www.bulnao.government.bg/en/contacts/",
+      "https://www.bulnao.government.bg/en/news/press-releases/the-bnao-introduces-artificial-intelligence-in-public-procurement-audits/",
+      "https://www.bulnao.government.bg/en/news/press-releases/the-sais-of-bulgaria-and-romania-will-cooperate-in-the-field-of-it-audit/",
+      "https://www.bulnao.government.bg/media/documents/od-trancperani-r.pdf"
+    ]
+  },
+  {
+    "host": "www.camaracuentasaragon.es",
+    "source_count": 1,
+    "country_codes": [
+      "ES"
+    ],
+    "source_keys": [
+      "web-68e41914a1842aa7"
+    ],
+    "urls": [
+      "https://www.camaracuentasaragon.es/"
+    ]
+  },
+  {
+    "host": "www.camaradecuentasmadrid.org",
+    "source_count": 1,
+    "country_codes": [
+      "ES"
+    ],
+    "source_keys": [
+      "web-0e430bc379712899"
+    ],
+    "urls": [
+      "https://www.camaradecuentasmadrid.org/"
+    ]
+  },
+  {
+    "host": "www.ccomptes.fr",
+    "source_count": 11,
+    "country_codes": [
+      "FR"
+    ],
+    "source_keys": [
+      "web-3568b64a14e5a2a5",
+      "web-c4301de1757b6715",
+      "web-6735613198e73bcb",
+      "web-baf015dfe6f16e14",
+      "web-1dfdbb0c942af4a4",
+      "web-0c01c7ba8b441b6a",
+      "web-59ead4d17e2f0384",
+      "web-5c49d14c88e7464f",
+      "web-3c193108fb2bdcfd",
+      "web-cdd33efba8a2e348",
+      "web-e89c5b53affcf38f"
+    ],
+    "urls": [
+      "https://www.ccomptes.fr",
+      "https://www.ccomptes.fr/fr/chambres-regionales-et-territoriales/role-et-activites",
+      "https://www.ccomptes.fr/fr/choisissez-linstitution-que-vous-souhaitez-contacter",
+      "https://www.ccomptes.fr/fr/contentieux/chambre-du-contentieux",
+      "https://www.ccomptes.fr/fr/le-ministere-public",
+      "https://www.ccomptes.fr/sites/default/files/2024-04/IDR2024-03.pdf#page=35",
+      "https://www.ccomptes.fr/sites/default/files/2025-09/20250919-suivi-recommandations-JF.pdf#page=102",
+      "https://www.ccomptes.fr/sites/default/files/2025-12/202511-Livret-bilan-JF2025.pdf#page=34",
+      "https://www.ccomptes.fr/sites/default/files/2025-12/20251216-S2025-1695-Direction-des-verifications-nationales-et-internationales-DVNI.pdf#page=6",
+      "https://www.ccomptes.fr/sites/default/files/2026-10/20261022-synthese-Outils-bureautiques-et-collaboratifs-des-minist%C3%A8res.pdf#page=12",
+      "https://www.ccomptes.fr/sites/default/files/2026-10/20261022_Outils-bureautiques-et-collaboratifs-des-minist%C3%A8res.pdf"
+    ]
+  },
+  {
+    "host": "www.ccontasgalicia.es",
+    "source_count": 1,
+    "country_codes": [
+      "ES"
+    ],
+    "source_keys": [
+      "web-b634e87bbdc3685c"
+    ],
+    "urls": [
+      "https://www.ccontasgalicia.es/"
+    ]
+  },
+  {
+    "host": "www.ccpa-journal.eu",
+    "source_count": 1,
+    "country_codes": [],
+    "source_keys": [
+      "web-2a2dc28c557b57f2"
+    ],
+    "urls": [
+      "https://www.ccpa-journal.eu/index.php/ccpa/article/download/719/194/"
+    ]
+  },
+  {
+    "host": "www.ccrek.be",
+    "source_count": 7,
+    "country_codes": [
+      "BE"
+    ],
+    "source_keys": [
+      "web-d87eaa727b8ed880",
+      "web-77f85ad2b82b535c",
+      "web-65782d163d2f6fd6",
+      "web-0ce50dd075ba2aa7",
+      "web-c80d4f3df72e1163",
+      "web-9b74d6b3bc44f77b",
+      "web-395ee19e34c4c071"
+    ],
+    "urls": [
+      "https://www.ccrek.be/fr",
+      "https://www.ccrek.be/sites/default/files/Docs/2009_13_EntreprisesInformatiquesPouvoirsPublics.pdf#page=9",
+      "https://www.ccrek.be/sites/default/files/Docs/2016_11_Fedict_GestionBesoinsPersonnelInformatique.pdf#page=2",
+      "https://www.ccrek.be/sites/default/files/Docs/2021_20_Activiteitenverslag_2020.pdf#page=42",
+      "https://www.ccrek.be/sites/default/files/Docs/2025_03_MarPubAdmFed.pdf#page=58",
+      "https://www.ccrek.be/sites/default/files/PDF/D%C3%A9clarationViePriv%C3%A9e_Visiteurs.pdf#page=2",
+      "https://www.ccrek.be/sites/default/files/job/attachments/2024VER_Redacteur_Examenreglement.pdf#page=2"
+    ]
+  },
+  {
+    "host": "www.ccuentas.es",
+    "source_count": 1,
+    "country_codes": [
+      "ES"
+    ],
+    "source_keys": [
+      "web-a59d65d166e9cf61"
+    ],
+    "urls": [
+      "https://www.ccuentas.es/"
+    ]
+  },
+  {
+    "host": "www.congreso.es",
+    "source_count": 2,
+    "country_codes": [
+      "ES"
+    ],
+    "source_keys": [
+      "web-29400ad27360985c",
+      "web-c2ea47333d815d6c"
+    ],
+    "urls": [
+      "https://www.congreso.es/gl/busqueda-de-publicaciones?_publicaciones_id_texto=CGA200510310199.CODI.&_publicaciones_legislatura=VIII&_publicaciones_mode=mostrarTextoIntegro&p_p_id=publicaciones&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal",
+      "https://www.congreso.es/public_oficiales/L8/CORT/DS/CM/CM_039.PDF#page=15"
+    ]
+  },
+  {
+    "host": "www.consejodecuentas.es",
+    "source_count": 1,
+    "country_codes": [
+      "ES"
+    ],
+    "source_keys": [
+      "web-6c8fa08a7de5f275"
+    ],
+    "urls": [
+      "https://www.consejodecuentas.es/"
+    ]
+  },
+  {
+    "host": "www.corteconti.it",
+    "source_count": 3,
+    "country_codes": [
+      "IT"
+    ],
+    "source_keys": [
+      "web-b94a9267560e0985",
+      "web-8c9b638d37f0acf8",
+      "web-c12c036aa4a48b4e"
+    ],
+    "urls": [
+      "https://www.corteconti.it",
+      "https://www.corteconti.it/Download?id=64ba98bf-b6b5-4a67-b132-2cb87010ed36",
+      "https://www.corteconti.it/Home/ChiSiamo/InformazioniUtili/EspostoProcuraRegionale"
+    ]
+  },
+  {
+    "host": "www.cour-des-comptes.lu",
+    "source_count": 1,
+    "country_codes": [
+      "LU"
+    ],
+    "source_keys": [
+      "web-10dba4fe88052ec4"
+    ],
+    "urls": [
+      "https://www.cour-des-comptes.lu/dam-assets/fr/rapports/rapports-speciaux/2010/servior.pdf#page=50"
+    ]
+  },
+  {
+    "host": "www.curteadeconturi.ro",
+    "source_count": 9,
+    "country_codes": [
+      "RO"
+    ],
+    "source_keys": [
+      "web-0b5277fef60cdd59",
+      "web-b4b5c10b53397feb",
+      "web-8d942ef305eecf76",
+      "web-c9b934d43b0498b3",
+      "web-546551945274cbf6",
+      "web-19d8b2cba3f155d2",
+      "web-fd3f657c1d439a9a",
+      "web-b1e32d2f3fb416b7",
+      "web-bed6df83b74429bc"
+    ],
+    "urls": [
+      "https://www.curteadeconturi.ro/",
+      "https://www.curteadeconturi.ro/contact/",
+      "https://www.curteadeconturi.ro/en/cine-suntem/cadru-de-reglementare/cadru-de-reglementare/",
+      "https://www.curteadeconturi.ro/rapoarte-audit/downloads/13264#page=7",
+      "https://www.curteadeconturi.ro/rapoarte-audit/downloads/8558",
+      "https://www.curteadeconturi.ro/uploads/b3578fec/2e705397/8f5ff376/123728f6/08da8783/a7cf8c9a/974875d0/4f7867de/GHID_AUDIT_IT_CCR_24102012.pdf",
+      "https://www.curteadeconturi.ro/uploads/b4a89484/3e45b317/f6bd022c/dbca7cb4/e8733afa/a5d71463/84d6696d/675d6bcc/Raport_de_activitate_pe_anul_2023.pdf#page=14",
+      "https://www.curteadeconturi.ro/wp-content/uploads/2025/12/Anunt_concurs_Curtea_de_Conturi.pdf#page=11",
+      "https://www.curteadeconturi.ro/wp-content/uploads/2026/10/Sinteza-RFPL-2024.pdf#page=41"
+    ]
+  },
+  {
+    "host": "www.cyprus-mail.com",
+    "source_count": 1,
+    "country_codes": [
+      "CY"
+    ],
+    "source_keys": [
+      "web-993ad63263ae7836"
+    ],
+    "urls": [
+      "https://www.cyprus-mail.com/2024/01/03/audit-office-questions-e34-million-tender"
+    ]
+  },
+  {
+    "host": "www.dekamer.be",
+    "source_count": 1,
+    "country_codes": [
+      "BE"
+    ],
+    "source_keys": [
+      "web-652d8aeb2c2a4895"
+    ],
+    "urls": [
+      "https://www.dekamer.be/kvvcr/pdf_sections/pri/fiche/en_31_00.pdf#page=2"
+    ]
+  },
+  {
+    "host": "www.eca.europa.eu",
+    "source_count": 6,
+    "country_codes": [
+      "EU"
+    ],
+    "source_keys": [
+      "web-c6b42966bd9ec751",
+      "web-08e17dfcad9034f6",
+      "web-f20e86b416c97f6f",
+      "web-bd553e3f296c7674",
+      "web-56deb4ceb5d9fc34",
+      "web-7cd91399ce5cb0c0"
+    ],
+    "urls": [
+      "https://www.eca.europa.eu/ECAPublications/AAR-2024/AAR-2024_EN.pdf#page=53",
+      "https://www.eca.europa.eu/Lists/ECADocuments/INSR22_24/INSR_e-Government_EN.pdf",
+      "https://www.eca.europa.eu/en/contact",
+      "https://www.eca.europa.eu/en/legal-framework",
+      "https://www.eca.europa.eu/en/publications/SR-2023-28",
+      "https://www.eca.europa.eu/en/transparency-public-scrutiny"
+    ]
+  },
+  {
+    "host": "www.efk.admin.ch",
+    "source_count": 5,
+    "country_codes": [
+      "CH"
+    ],
+    "source_keys": [
+      "web-7ad20dacfa3f5711",
+      "web-b0a402df5b130263",
+      "web-781ded3f23fcd6f8",
+      "web-c81628e35653c732",
+      "web-b0b3781ab144f91c"
+    ],
+    "urls": [
+      "https://www.efk.admin.ch/en/",
+      "https://www.efk.admin.ch/en/audit/dti-key-project-cloud-enabling-office-automation/",
+      "https://www.efk.admin.ch/en/competence-centres/",
+      "https://www.efk.admin.ch/en/contact/",
+      "https://www.efk.admin.ch/en/what-is-the-sfao/"
+    ]
+  },
+  {
+    "host": "www.elections.im.dk",
+    "source_count": 1,
+    "country_codes": [
+      "DK"
+    ],
+    "source_keys": [
+      "web-e4e7618ff724161f"
+    ],
+    "urls": [
+      "https://www.elections.im.dk/local-elections/act-on-local-government-web-accessible"
+    ]
+  },
+  {
+    "host": "www.elsyn.gr",
+    "source_count": 6,
+    "country_codes": [
+      "GR"
+    ],
+    "source_keys": [
+      "web-a572b141a8bae325",
+      "web-5317757345ddc946",
+      "web-2181ec84aaf9f322",
+      "web-416b3955277ea807",
+      "web-95e7363a548b73e8",
+      "web-857eb485c99fd82a"
+    ],
+    "urls": [
+      "https://www.elsyn.gr/en/audit-and-administration-services",
+      "https://www.elsyn.gr/en/contact-page",
+      "https://www.elsyn.gr/en/institutional-framework",
+      "https://www.elsyn.gr/en/node/1928",
+      "https://www.elsyn.gr/sites/default/files/Rules%20Of%20Procedures-Public%20Contracts-324%20to%20329%20l.4700-2020_0.pdf#page=1",
+      "https://www.elsyn.gr/sites/default/files/fek/ORGANIC%20LAW_consolidated_2025_en.pdf#page=51"
+    ]
+  },
+  {
+    "host": "www.emerald.com",
+    "source_count": 1,
+    "country_codes": [],
+    "source_keys": [
+      "web-ed17b307c4a11f81"
+    ],
+    "urls": [
+      "https://www.emerald.com/jpbafm/article-abstract/doi/10.1108/JPBAFM-11-2025-0312/1397817/Digital-transformation-in-Supreme-Audit?redirectedFrom=fulltext"
+    ]
+  },
+  {
+    "host": "www.europarl.europa.eu",
+    "source_count": 1,
+    "country_codes": [],
+    "source_keys": [
+      "web-c01c89442203a023"
+    ],
+    "urls": [
+      "https://www.europarl.europa.eu/RegData/etudes/STUD/2025/779113/BUDG_STU%282025%29779113_EN.pdf"
+    ]
+  },
+  {
+    "host": "www.eurosai.org",
+    "source_count": 2,
+    "country_codes": [
+      "BE",
+      "LU"
+    ],
+    "source_keys": [
+      "web-66338a09a53da962",
+      "web-9031e8f6f068b5e4"
+    ],
+    "urls": [
+      "https://www.eurosai.org/en/who-we-are/members/Belgium/",
+      "https://www.eurosai.org/en/who-we-are/members/Luxembourg/"
+    ]
+  },
+  {
+    "host": "www.fsr.dk",
+    "source_count": 1,
+    "country_codes": [
+      "DK"
+    ],
+    "source_keys": [
+      "web-993f663ea4ba40b1"
+    ],
+    "urls": [
+      "https://www.fsr.dk/Files/Files/Dokumenter/V%C3%A6rkt%C3%B8jer/SIGNATUR/Magasiner/SIGNATUR_%20nummer%203_%202018.pdf#page=9"
+    ]
+  },
+  {
+    "host": "www.gesetze-im-internet.de",
+    "source_count": 3,
+    "country_codes": [
+      "DE"
+    ],
+    "source_keys": [
+      "web-921cacd32ca75deb",
+      "web-d3fde012387d94e8",
+      "web-acb3d57f93a20de4"
+    ],
+    "urls": [
+      "https://www.gesetze-im-internet.de/bho/BJNR012840969.html",
+      "https://www.gesetze-im-internet.de/egovg/__16a.html",
+      "https://www.gesetze-im-internet.de/gg/art_114.html"
+    ]
+  },
+  {
+    "host": "www.gov.cy",
+    "source_count": 1,
+    "country_codes": [
+      "CY"
+    ],
+    "source_keys": [
+      "web-8b430dacce5374c2"
+    ],
+    "urls": [
+      "https://www.gov.cy/en/service/allegations-of-corruption-fraud-misuse-of-public-money/"
+    ]
+  },
+  {
+    "host": "www.gov.uk",
+    "source_count": 1,
+    "country_codes": [
+      "UK"
+    ],
+    "source_keys": [
+      "web-71dccaa7f0e4474a"
+    ],
+    "urls": [
+      "https://www.gov.uk/government/publications/overview-of-the-local-government-accountability-system/overview-of-the-local-government-accountability-system"
+    ]
+  },
+  {
+    "host": "www.hamburg.de",
+    "source_count": 2,
+    "country_codes": [
+      "DE"
+    ],
+    "source_keys": [
+      "web-25a1438fd060588d",
+      "web-7a8925d89243e53d"
+    ],
+    "urls": [
+      "https://www.hamburg.de/politik-und-verwaltung/behoerden/rechnungshof",
+      "https://www.hamburg.de/resource/blob/1136702/fea817cea7e98dd41c12b1573eb18107/jahresbericht-2026-pdf-data.pdf#page=78"
+    ]
+  },
+  {
+    "host": "www.immediato.net",
+    "source_count": 1,
+    "country_codes": [
+      "IT"
+    ],
+    "source_keys": [
+      "web-fac99868b623175b"
+    ],
+    "urls": [
+      "https://www.immediato.net/2019/10/21/zooprofilattico-di-foggia-5-dirigenti-condannati-per-danno-erariale-super-risarcimento-di-un-milione-di-euro/"
+    ]
+  },
+  {
+    "host": "www.intosai.org",
+    "source_count": 1,
+    "country_codes": [],
+    "source_keys": [
+      "web-15ab04142e390e31"
+    ],
+    "urls": [
+      "https://www.intosai.org/what-we-do/knowledge-sharing/working-groups.html"
+    ]
+  },
+  {
+    "host": "www.irpa.eu",
+    "source_count": 1,
+    "country_codes": [
+      "IT"
+    ],
+    "source_keys": [
+      "web-c1e0d9242dbc0a0b"
+    ],
+    "urls": [
+      "https://www.irpa.eu/cortedeiconti-clarizia-3/"
+    ]
+  },
+  {
+    "host": "www.iub.gov.lv",
+    "source_count": 1,
+    "country_codes": [
+      "LV"
+    ],
+    "source_keys": [
+      "web-bab47f491386f546"
+    ],
+    "urls": [
+      "https://www.iub.gov.lv/en/supplier-guide"
+    ]
+  },
+  {
+    "host": "www.legislation.gov.uk",
+    "source_count": 1,
+    "country_codes": [
+      "UK"
+    ],
+    "source_keys": [
+      "web-319b3cd1d8939d2f"
+    ],
+    "urls": [
+      "https://www.legislation.gov.uk/ukpga/2014/2/schedule/7"
+    ]
+  },
+  {
+    "host": "www.lrh-brandenburg.de",
+    "source_count": 1,
+    "country_codes": [
+      "DE"
+    ],
+    "source_keys": [
+      "web-ea16930245441d84"
+    ],
+    "urls": [
+      "https://www.lrh-brandenburg.de/"
+    ]
+  },
+  {
+    "host": "www.lrh-mv.de",
+    "source_count": 1,
+    "country_codes": [
+      "DE"
+    ],
+    "source_keys": [
+      "web-67506eb3e27a2dd6"
+    ],
+    "urls": [
+      "https://www.lrh-mv.de/"
+    ]
+  },
+  {
+    "host": "www.lrh.niedersachsen.de",
+    "source_count": 1,
+    "country_codes": [
+      "DE"
+    ],
+    "source_keys": [
+      "web-6f9449f15c5ffc00"
+    ],
+    "urls": [
+      "https://www.lrh.niedersachsen.de/"
+    ]
+  },
+  {
+    "host": "www.lrh.nrw.de",
+    "source_count": 1,
+    "country_codes": [
+      "DE"
+    ],
+    "source_keys": [
+      "web-37fb756497a390ce"
+    ],
+    "urls": [
+      "https://www.lrh.nrw.de/"
+    ]
+  },
+  {
+    "host": "www.lrh.schleswig-holstein.de",
+    "source_count": 1,
+    "country_codes": [
+      "DE"
+    ],
+    "source_keys": [
+      "web-5a5eff0236f47402"
+    ],
+    "urls": [
+      "https://www.lrh.schleswig-holstein.de/"
+    ]
+  },
+  {
+    "host": "www.lrvk.gov.lv",
+    "source_count": 5,
+    "country_codes": [
+      "LV"
+    ],
+    "source_keys": [
+      "web-952b97611d76ddd1",
+      "web-8745afda9cd73f2d",
+      "web-9c5d1f4986bd08fc",
+      "web-cbcd271a9545fde8",
+      "web-5e4e794f6064a239"
+    ],
+    "urls": [
+      "https://www.lrvk.gov.lv/en",
+      "https://www.lrvk.gov.lv/en/about-us/sao-of-latvia/structure",
+      "https://www.lrvk.gov.lv/en/audit-summaries/audit-summaries/risk-assessment-and-determination-of-audit-topics",
+      "https://www.lrvk.gov.lv/en/international-cooperation/international-cooperation/advisory-support-to-other-sais/expertise-on-behalf-of-international-organizations",
+      "https://www.lrvk.gov.lv/en/news/implementing-cloud-computing-in-state-administration-requires-a-clear-strategy-coordination-and-practical-support"
+    ]
+  },
+  {
+    "host": "www.nao.org.uk",
+    "source_count": 9,
+    "country_codes": [
+      "UK"
+    ],
+    "source_keys": [
+      "web-d8a0b99da01b86a6",
+      "web-a870004560a57ddd",
+      "web-d18dc6d0210eb46a",
+      "web-cd8fb54e47df35d8",
+      "web-699a30f2a4adbc77",
+      "web-003aaceef070ada6",
+      "web-df2ad9856c3a4faa",
+      "web-a4750bd6af281819",
+      "web-c02e9e923759fb37"
+    ],
+    "urls": [
+      "https://www.nao.org.uk",
+      "https://www.nao.org.uk/about-us/contact-us/",
+      "https://www.nao.org.uk/about-us/contact-us/whistleblowing/guidance-for-whistleblowers/",
+      "https://www.nao.org.uk/about-us/teams/digital-insights-team/",
+      "https://www.nao.org.uk/about-us/teams/insights-teams/",
+      "https://www.nao.org.uk/press-releases/public-services-can-benefit-from-government-improving-how-it-works-with-technology-suppliers/",
+      "https://www.nao.org.uk/reports/purchasing-and-managing-software-licences/",
+      "https://www.nao.org.uk/wp-content/uploads/2021/04/guidance-for-audit-committees-on-cloud-services-2024.pdf",
+      "https://www.nao.org.uk/wp-content/uploads/2025/01/governments-approach-to-technology-suppliers-addressing-the-challenges.pdf#page=26"
+    ]
+  },
+  {
+    "host": "www.nik.gov.pl",
+    "source_count": 9,
+    "country_codes": [
+      "PL"
+    ],
+    "source_keys": [
+      "web-61bf7aacb26bc12d",
+      "web-08e56d8f151f78be",
+      "web-064349d7624dbd5d",
+      "web-b204484f2ecabe51",
+      "web-2a65db880bdc6082",
+      "web-4529f156801a608f",
+      "web-edb3b4429a49913b",
+      "web-0fd544ed79d4ac57",
+      "web-2e4394f09f4e6906"
+    ],
+    "urls": [
+      "https://www.nik.gov.pl/aktualnosci/spojnosc-i-infrastruktura/zarzadzenie-oprogramowaniem-administracja-publiczna.html",
+      "https://www.nik.gov.pl/aktualnosci/transkrypcje/transkrypcja-wideo-konferencja-prasowa-zakup-oprogramowania-hermes.html",
+      "https://www.nik.gov.pl/en/",
+      "https://www.nik.gov.pl/en/about-us/organisation/",
+      "https://www.nik.gov.pl/en/news/nik-audits-polish-election-bureau.html",
+      "https://www.nik.gov.pl/kontakt/skargi-i-wnioski/",
+      "https://www.nik.gov.pl/plik/id%2C31066.pdf#page=166",
+      "https://www.nik.gov.pl/skargi-i-wnioski/dane-adresowe/wydzial-skarg-i-wnioskow-dane-adresowe.html",
+      "https://www.nik.gov.pl/skargi-i-wnioski/informacje/"
+    ]
+  },
+  {
+    "host": "www.nku.cz",
+    "source_count": 8,
+    "country_codes": [
+      "CZ"
+    ],
+    "source_keys": [
+      "web-c2e96bada1555ecb",
+      "web-cf451831d2d7599f",
+      "web-d1bef89163ad4d5d",
+      "web-93e87750c4a2e94f",
+      "web-9fecb956eae46fac",
+      "web-fa4c7b2e434f22dc",
+      "web-fccc1fa8c1ea0bfe",
+      "web-da6de284ee5fafae"
+    ],
+    "urls": [
+      "https://www.nku.cz/cz/kontrola/",
+      "https://www.nku.cz/cz/o-nas/organizacni-struktura/sekce-kontrolni/uzemni-odbory-id13422/",
+      "https://www.nku.cz/cz/otevreny-urad/poskytovani-informaci/poskytnute-informace-dle-zak-106/nalezitosti-individualniho-podnetu-ke-kontrole-id8208/",
+      "https://www.nku.cz/en/",
+      "https://www.nku.cz/en/about-us/",
+      "https://www.nku.cz/en/about-us/organizational-structure/audit-section/",
+      "https://www.nku.cz/en/contacts/",
+      "https://www.nku.cz/en/for-media/press-releases/the-ministry-of-finance-purchased-5-900-licences-for-the-state-treasury-integrated-information-system--but-it-did-not-use-one-third-of-them-id12621/"
+    ]
+  },
+  {
+    "host": "www.nku.gov.sk",
+    "source_count": 9,
+    "country_codes": [
+      "SK"
+    ],
+    "source_keys": [
+      "web-3a73b076b85e9b20",
+      "web-c581b5623a656925",
+      "web-252f4b6c278e4d59",
+      "web-57077e6228f3e95f",
+      "web-5cbbcc2a140918bd",
+      "web-5f58497489535061",
+      "web-c01a6d2dbdc7dc5e",
+      "web-7ed071be1a2f93c6",
+      "web-dcc73f7b944fb577"
+    ],
+    "urls": [
+      "https://www.nku.gov.sk/aktuality/-/asset_publisher/OkVQsC5cs53F/content/obcania-kontaktovali-kontrolorov-i-pocas-koronakrizy-niektore-podnety-urad-preveri-tento-rok-duplikat-1",
+      "https://www.nku.gov.sk/en/web/nku-en",
+      "https://www.nku.gov.sk/en/web/nku-en/intosai",
+      "https://www.nku.gov.sk/kontakt-pre-verejnos%C5%A5",
+      "https://www.nku.gov.sk/sk/-/elektronicke-sluzby-katastra-nehnutelnosti-su-ukazkovym-prikladom-zleho-riadenia-klucoveho-it-projektu",
+      "https://www.nku.gov.sk/sk/-/spolocnost-slovensko-it-nenaplnila-ambiciozne-ciele-a-je-nevyhnutne-rozhodnut-o-jej-buducnosti",
+      "https://www.nku.gov.sk/sk/podavanie-staznosti-podnetov-a-inych-podani",
+      "https://www.nku.gov.sk/verejne-obstaravanie",
+      "https://www.nku.gov.sk/web/nku-en/about-us"
+    ]
+  },
+  {
+    "host": "www.oecd.org",
+    "source_count": 1,
+    "country_codes": [],
+    "source_keys": [
+      "web-8d57649538937d8f"
+    ],
+    "urls": [
+      "https://www.oecd.org/en/publications/2026/05/strengthening-the-independence-of-supreme-audit-institutions_9b8f56ad/full-report/summary-of-recommendations_a036ffd9.html"
+    ]
+  },
+  {
+    "host": "www.orh.bayern.de",
+    "source_count": 1,
+    "country_codes": [
+      "DE"
+    ],
+    "source_keys": [
+      "web-86df8f9ac09c219e"
+    ],
+    "urls": [
+      "https://www.orh.bayern.de/"
+    ]
+  },
+  {
+    "host": "www.psc-intosai.org",
+    "source_count": 2,
+    "country_codes": [],
+    "source_keys": [
+      "web-e79db9001c7a75ed",
+      "web-2f4d08325dcc2148"
+    ],
+    "urls": [
+      "https://www.psc-intosai.org/wp-content/uploads/2022/05/2_1_ISSAI-300-Endorsement-version-1.pdf#page=13",
+      "https://www.psc-intosai.org/wp-content/uploads/2022/06/80_-Annex-1_2_INTOSAI-P-10.pdf"
+    ]
+  },
+  {
+    "host": "www.rechnungshof-hessen.de",
+    "source_count": 1,
+    "country_codes": [
+      "DE"
+    ],
+    "source_keys": [
+      "web-8434eef457355ae0"
+    ],
+    "urls": [
+      "https://www.rechnungshof-hessen.de/"
+    ]
+  },
+  {
+    "host": "www.rechnungshof.bremen.de",
+    "source_count": 1,
+    "country_codes": [
+      "DE"
+    ],
+    "source_keys": [
+      "web-e5fb2591ff1deaca"
+    ],
+    "urls": [
+      "https://www.rechnungshof.bremen.de/"
+    ]
+  },
+  {
+    "host": "www.rechnungshof.gv.at",
+    "source_count": 6,
+    "country_codes": [
+      "AT"
+    ],
+    "source_keys": [
+      "web-36894f1f8f6580ca",
+      "web-6701580c43e08644",
+      "web-b0f6ef0d0332ca81",
+      "web-b4619a7c7ee423a3",
+      "web-7ced424ac47a92b2",
+      "web-96debb693d4be579"
+    ],
+    "urls": [
+      "https://www.rechnungshof.gv.at/",
+      "https://www.rechnungshof.gv.at/rh/home/home/2023_7_E-ID.pdf#page=56",
+      "https://www.rechnungshof.gv.at/rh/home/home/2024_2_Kaernten_Management_IT_Kaernten.pdf#page=73",
+      "https://www.rechnungshof.gv.at/rh/home/service/Kontakte.html",
+      "https://www.rechnungshof.gv.at/rh/home/was-wir-tun/was-wir-tun/Pruefen_und_Empfehlen.html",
+      "https://www.rechnungshof.gv.at/rh/home/wer-wir-sind/RechnungshofOesterreich/RechnungshofOesterreich_1/Organigramm_Rechnungshof_ACA_2026_EN.pdf#page=1"
+    ]
+  },
+  {
+    "host": "www.rechnungshof.saarland.de",
+    "source_count": 1,
+    "country_codes": [
+      "DE"
+    ],
+    "source_keys": [
+      "web-a5e5ec6fea790051"
+    ],
+    "urls": [
+      "https://www.rechnungshof.saarland.de/"
+    ]
+  },
+  {
+    "host": "www.rechnungshof.sachsen.de",
+    "source_count": 1,
+    "country_codes": [
+      "DE"
+    ],
+    "source_keys": [
+      "web-e0a5e13074bbfac7"
+    ],
+    "urls": [
+      "https://www.rechnungshof.sachsen.de/"
+    ]
+  },
+  {
+    "host": "www.rechnungshof.thueringen.de",
+    "source_count": 1,
+    "country_codes": [
+      "DE"
+    ],
+    "source_keys": [
+      "web-e4db0bb3a1a63a08"
+    ],
+    "urls": [
+      "https://www.rechnungshof.thueringen.de/"
+    ]
+  },
+  {
+    "host": "www.rekenkamer.nl",
+    "source_count": 6,
+    "country_codes": [
+      "NL"
+    ],
+    "source_keys": [
+      "web-67f9801440addbd0",
+      "web-98880be3dc76d76a",
+      "web-f49e821693061f98",
+      "web-d5075f0e6bd87472",
+      "web-277028dbfd3fee39",
+      "web-ae9835b0b44c05e7"
+    ],
+    "urls": [
+      "https://www.rekenkamer.nl/",
+      "https://www.rekenkamer.nl/actueel/nieuws/2025/05/28/webapp-ons-geld-ontcijferd-vernieuwd",
+      "https://www.rekenkamer.nl/binaries/rekenkamer/documenten/rapporten/2011/03/15/open-standaarden-en-opensourcesoftware-bij-de-rijksoverheid/Open%2Bstandaarden%2Ben%2Bopensourcesoftware%2Bbij%2Bde%2Brijksoverheid.pdf#page=13",
+      "https://www.rekenkamer.nl/organisatie-algemene-rekenkamer/werken-bij/collegas-aan-het-woord/zinnig-zuinig-en-zorgvuldig",
+      "https://www.rekenkamer.nl/service/contact",
+      "https://www.rekenkamer.nl/service/contact/hoe-kan-ik-een-suggestie-doen-voor-een-onderzoek-voor-de-algemene-rekenkamer"
+    ]
+  },
+  {
+    "host": "www.rekenkamers.nl",
+    "source_count": 2,
+    "country_codes": [
+      "NL"
+    ],
+    "source_keys": [
+      "web-47634bd3173f184d",
+      "web-7d5ade64972674e1"
+    ],
+    "urls": [
+      "https://www.rekenkamers.nl/leden/",
+      "https://www.rekenkamers.nl/wat-zijn-rekenkamers/"
+    ]
+  },
+  {
+    "host": "www.revizija.hr",
+    "source_count": 5,
+    "country_codes": [
+      "HR"
+    ],
+    "source_keys": [
+      "web-34284fdf966904f0",
+      "web-8d44c4ff1e571fa8",
+      "web-b7ce44da086007ac",
+      "web-46d8b344870190c2",
+      "web-c2b9ba233033df9b"
+    ],
+    "urls": [
+      "https://www.revizija.hr/UserDocsImages/izvjesca-novo/Revizije%20-%202025/IZVJESCA_%20O_OBAVLJENIM_REVIZIJAMA/REV_UCINKOVITOSTI/POTPORE_EU_POLJOPRI_FOND/DODJELA_I_KORIST_POTPORA%20_FINANCIR_IZ_EPFRR-a_U_RH%20.pdf#page=32",
+      "https://www.revizija.hr/en",
+      "https://www.revizija.hr/root/en/pages/about-us/assistants-auditor-general/687",
+      "https://www.revizija.hr/root/en/pages/about-us/organisation/684",
+      "https://www.revizija.hr/root/en/pages/contacts/679"
+    ]
+  },
+  {
+    "host": "www.rigsrevisionen.dk",
+    "source_count": 4,
+    "country_codes": [
+      "DK"
+    ],
+    "source_keys": [
+      "web-5688a222d41af5a2",
+      "web-68363311c07f4b32",
+      "web-5fc32b0f0cfaa098",
+      "web-6d77ce4a2dcecd0f"
+    ],
+    "urls": [
+      "https://www.rigsrevisionen.dk/Media/3/4/statens-brug-af-konsulenter.pdf#page=29",
+      "https://www.rigsrevisionen.dk/Media/5/A/rs-2014.pdf#page=20",
+      "https://www.rigsrevisionen.dk/nyheder/2026/nov/notat-til-statsrevisorerne-3",
+      "https://www.rigsrevisionen.dk/om-os"
+    ]
+  },
+  {
+    "host": "www.riigikontroll.ee",
+    "source_count": 7,
+    "country_codes": [
+      "EE"
+    ],
+    "source_keys": [
+      "web-e54d58d0f0f6c7b5",
+      "web-061bfadb39569ba3",
+      "web-0166f126d48a67a2",
+      "web-55c260208de2bdd6",
+      "web-da795845b82ab077",
+      "web-fa364329e60a6ac1",
+      "web-6a00af5757593a07"
+    ],
+    "urls": [
+      "https://www.riigikontroll.ee/auditiaruanded/avaliku-sektori-tarkvaraarenduse-projektide-juhtimine",
+      "https://www.riigikontroll.ee/en/",
+      "https://www.riigikontroll.ee/en/about-us/contacts/contacting-naoe",
+      "https://www.riigikontroll.ee/en/about-us/general/international-cooperation",
+      "https://www.riigikontroll.ee/en/about-us/general/introduction-naoe",
+      "https://www.riigikontroll.ee/en/news/national-audit-office-analysed-why-states-software-development-projects-fail-times",
+      "https://www.riigikontroll.ee/en/news/national-audit-office-estonia-launches-international-e-learning-programme-auditing-ai"
+    ]
+  },
+  {
+    "host": "www.riksrevisionen.se",
+    "source_count": 7,
+    "country_codes": [
+      "SE"
+    ],
+    "source_keys": [
+      "web-d9fb255e2f181944",
+      "web-0a0697ec6ee53ce6",
+      "web-673bf2155b73fb8c",
+      "web-145b6347780754fc",
+      "web-f68b9c7cba3d4fde",
+      "web-0a22e578f101af81",
+      "web-c43c4918891ede7e"
+    ],
+    "urls": [
+      "https://www.riksrevisionen.se/annons/1457843",
+      "https://www.riksrevisionen.se/download/18.4de678441a1f891d2363fc/1795181599107/RiR-2026-29-rapport.pdf?trk=public_post_comment-text#page=57",
+      "https://www.riksrevisionen.se/en/",
+      "https://www.riksrevisionen.se/en/contact-us.html",
+      "https://www.riksrevisionen.se/granskningar/granskningsrapporter/2026/it-system-i-staten---inkop-utveckling-och-forvaltning.html",
+      "https://www.riksrevisionen.se/kontakta-oss.html",
+      "https://www.riksrevisionen.se/nyhetsarkiv/nyhetsarkiv/2025-04-29-stora-kostnadsokningar-och-forseningar-i-statliga-it-projekt.html"
+    ]
+  },
+  {
+    "host": "www.riksrevisjonen.no",
+    "source_count": 4,
+    "country_codes": [
+      "NO"
+    ],
+    "source_keys": [
+      "web-68ccab97b7e8f7ab",
+      "web-bc1ea44ce5b1efb0",
+      "web-92b2bd126f04e19d",
+      "web-7ceece8eaeef7de1"
+    ],
+    "urls": [
+      "https://www.riksrevisjonen.no/en/",
+      "https://www.riksrevisjonen.no/en/about-the-oag/about-us/",
+      "https://www.riksrevisjonen.no/en/about-the-oag/about-us/strategicplan/",
+      "https://www.riksrevisjonen.no/en/contact/"
+    ]
+  },
+  {
+    "host": "www.rs-rs.si",
+    "source_count": 8,
+    "country_codes": [
+      "SI"
+    ],
+    "source_keys": [
+      "web-086dd6c1e4f8db1f",
+      "web-53b2a797d6906721",
+      "web-6a09b3a35ec927c9",
+      "web-30b33d06678f0190",
+      "web-df70bf4c4edb1256",
+      "web-e4ac0b5489084d0a",
+      "web-035b4853b6d22da8",
+      "web-527d7bf5d3e3be0a"
+    ],
+    "urls": [
+      "https://www.rs-rs.si/en/about-the-court-of-audit/about-the-court-of-audit/about-us/",
+      "https://www.rs-rs.si/en/about-the-court-of-audit/about-the-court-of-audit/contact/",
+      "https://www.rs-rs.si/en/about-the-court-of-audit/institution/fields-of-work/",
+      "https://www.rs-rs.si/en/audits-auditing/initiative-for-audit/",
+      "https://www.rs-rs.si/fileadmin/user_upload/Datoteke/Revizije/2025/IS-OnkInst/ISOI-RSP-revizijsko-porocilo.pdf#page=27",
+      "https://www.rs-rs.si/fileadmin/user_upload/revizija/244/2020505.pdf#page=5",
+      "https://www.rs-rs.si/revizije-in-revidiranje/arhiv-revizij/revizija/informacijski-sistem-curs-v-delu-ki-se-nanasa-na-trosarinske-postopke-208/",
+      "https://www.rs-rs.si/revizije-in-revidiranje/arhiv-revizij/revizija/ucinkovitost-informacijske-podpore-delovanju-ukc-ljubljana-254/"
+    ]
+  },
+  {
+    "host": "www.saeima.lv",
+    "source_count": 1,
+    "country_codes": [
+      "LV"
+    ],
+    "source_keys": [
+      "web-9f7788768c0017b5"
+    ],
+    "urls": [
+      "https://www.saeima.lv/en/news/saeima-news/34833-saeima-ratifies-ljubljana-the-hague-convention/35841-saeima-supports-public-procurement-reform-for-more-efficient-and-transparent-use-of-public-funds"
+    ]
+  },
+  {
+    "host": "www.salzburg.gv.at",
+    "source_count": 1,
+    "country_codes": [
+      "AT"
+    ],
+    "source_keys": [
+      "web-57b00c459eefbe4e"
+    ],
+    "urls": [
+      "https://www.salzburg.gv.at/fileadmin/Dateien/Landesrechnungshof/Berichte/2018_lrhbericht_it_strategie.pdf#page=24"
+    ]
+  },
+  {
+    "host": "www.sciencedirect.com",
+    "source_count": 1,
+    "country_codes": [],
+    "source_keys": [
+      "web-f4f9c71c271e11bd"
+    ],
+    "urls": [
+      "https://www.sciencedirect.com/org/science/article/abs/pii/S1096336723000066"
+    ]
+  },
+  {
+    "host": "www.sindicastur.es",
+    "source_count": 1,
+    "country_codes": [
+      "ES"
+    ],
+    "source_keys": [
+      "web-540703f3b16179bd"
+    ],
+    "urls": [
+      "https://www.sindicastur.es/"
+    ]
+  },
+  {
+    "host": "www.sindicatura.cat",
+    "source_count": 1,
+    "country_codes": [
+      "ES"
+    ],
+    "source_keys": [
+      "web-700ee9e0b019a7d0"
+    ],
+    "urls": [
+      "https://www.sindicatura.cat/"
+    ]
+  },
+  {
+    "host": "www.sindicaturaib.org",
+    "source_count": 1,
+    "country_codes": [
+      "ES"
+    ],
+    "source_keys": [
+      "web-2c5e3c00f8cc7ca1"
+    ],
+    "urls": [
+      "https://www.sindicaturaib.org/"
+    ]
+  },
+  {
+    "host": "www.sindicom.gva.es",
+    "source_count": 1,
+    "country_codes": [
+      "ES"
+    ],
+    "source_keys": [
+      "web-6e8c4fa6ee369b4e"
+    ],
+    "urls": [
+      "https://www.sindicom.gva.es/"
+    ]
+  },
+  {
+    "host": "www.slov-lex.sk",
+    "source_count": 1,
+    "country_codes": [
+      "SK"
+    ],
+    "source_keys": [
+      "web-8dfbf3287343542c"
+    ],
+    "urls": [
+      "https://www.slov-lex.sk/ezbierky-fe/pravne-predpisy/SK/ZZ/2019/95/"
+    ]
+  },
+  {
+    "host": "www.tcontas.pt",
+    "source_count": 6,
+    "country_codes": [
+      "PT"
+    ],
+    "source_keys": [
+      "web-3bec5c451685b467",
+      "web-5d0f2639948737c4",
+      "web-0f14655ce00f977f",
+      "web-34be205323a5d1d7",
+      "web-cefcfa2cdde2f5b7",
+      "web-9644f819187d4c09"
+    ],
+    "urls": [
+      "https://www.tcontas.pt",
+      "https://www.tcontas.pt/pt-pt/MenuSecundario/Noticias/Pages/n20251030-1.aspx",
+      "https://www.tcontas.pt/pt-pt/ProdutosTC/Relatorios/RelatoriosAuditoria/Documents/2015/rel025-2015-2s.pdf#page=23",
+      "https://www.tcontas.pt/pt-pt/ProdutosTC/Relatorios/RelatoriosAuditoria/Documents/2024/rel008-2024-2s.pdf#page=67",
+      "https://www.tcontas.pt/pt-pt/TribunalContas/Equipa/Pages/Ju%C3%ADza-Conselheira-Maria-da-Concei%C3%A7%C3%A3o-dos-Santos-Vaz-Antunes.aspx",
+      "https://www.tcontas.pt/pt-pt/TribunalContas/legis/estatuto-serv-apoio-tc/Documents/4_estatuto_440.pdf#page=6"
+    ]
+  },
+  {
+    "host": "www.tcu.es",
+    "source_count": 5,
+    "country_codes": [
+      "ES"
+    ],
+    "source_keys": [
+      "web-2a9756b4068f0e6e",
+      "web-9ea568e4e57b30f1",
+      "web-db0f5e70d145c25b",
+      "web-6eb1cfe56420ab90",
+      "web-1d93d4b20a97457a"
+    ],
+    "urls": [
+      "https://www.tcu.es/es/institucion/sobre-nosotros/",
+      "https://www.tcu.es/export/sites/default/.galleries/pdf/NormasManuales/ManualProcedimientosFiscalizacionRegularidad.pdf#page=67",
+      "https://www.tcu.es/export/sites/portal/repositorio2/resumen/TC_InformeAnual_2024_es.pdf#page=56",
+      "https://www.tcu.es/repositorio/364fdcc5-7791-4d0f-8a89-d60bebba782a/694%20Contratacion%20SS%20admon%20electronica.pdf#page=57",
+      "https://www.tcu.es/repositorio/71f23a4a-d137-4ebd-9074-33387c4144d5/I1502.pdf#page=22"
+    ]
+  },
+  {
+    "host": "www.tenderned.nl",
+    "source_count": 1,
+    "country_codes": [
+      "NL"
+    ],
+    "source_keys": [
+      "web-97706856dff407fa"
+    ],
+    "urls": [
+      "https://www.tenderned.nl/papi/tenderned-rs-tns/v2/publicaties/448614/documenten/15255080/content#page=2"
+    ]
+  },
+  {
+    "host": "www.tirol.gv.at",
+    "source_count": 1,
+    "country_codes": [
+      "AT"
+    ],
+    "source_keys": [
+      "web-f5bbe353185cfbbb"
+    ],
+    "urls": [
+      "https://www.tirol.gv.at/landtag/landesrechnungshof/links-zu-anderen-kontrolleinrichtungen/"
+    ]
+  },
+  {
+    "host": "www.uk.rigsrevisionen.dk",
+    "source_count": 4,
+    "country_codes": [
+      "DK"
+    ],
+    "source_keys": [
+      "web-0b561332c576fb76",
+      "web-1da0da39c8bab6fa",
+      "web-34177d7ade484283",
+      "web-4b7611e177ec6dbd"
+    ],
+    "urls": [
+      "https://www.uk.rigsrevisionen.dk/",
+      "https://www.uk.rigsrevisionen.dk/contact",
+      "https://www.uk.rigsrevisionen.dk/our-work/follow-up-on-audits",
+      "https://www.uk.rigsrevisionen.dk/our-work/standards-on-public-sector-auditing-and-the-issais"
+    ]
+  },
+  {
+    "host": "www.utgjiu.ro",
+    "source_count": 1,
+    "country_codes": [],
+    "source_keys": [
+      "web-e6652cc7340e4348"
+    ],
+    "urls": [
+      "https://www.utgjiu.ro/revista/ec/pdf/2023-05/13_sanda.pdf"
+    ]
+  },
+  {
+    "host": "www.valstybeskontrole.lt",
+    "source_count": 9,
+    "country_codes": [
+      "LT"
+    ],
+    "source_keys": [
+      "web-4c31207730c0d670",
+      "web-7f31d5c58aa4af34",
+      "web-c71f5188c85750b3",
+      "web-3a14a714902d9807",
+      "web-5cfc396ae8368fd7",
+      "web-e64a44fd1291ffea",
+      "web-c6c574bc2d206cbc",
+      "web-59d982dae9fad684",
+      "web-aa17d31324e1367f"
+    ],
+    "urls": [
+      "https://www.valstybeskontrole.lt/EN/Post/17607/national-audit-office-assessed-the-digitalisation-of-public-and-administrative-services-not-all-electronic-services-are",
+      "https://www.valstybeskontrole.lt/EN/Post/18327",
+      "https://www.valstybeskontrole.lt/EN/Post/18755/9-out-of-11-municipal-audits-reviewed-had-shortcomings-the-national-audit-office-urges-to-improve-their-quality",
+      "https://www.valstybeskontrole.lt/EN/Product/Download/4794#page=18",
+      "https://www.valstybeskontrole.lt/EN/Product/Download/4867",
+      "https://www.valstybeskontrole.lt/EN/Questions/List",
+      "https://www.valstybeskontrole.lt/EN/national-audit",
+      "https://www.valstybeskontrole.lt/EN/post/17131/contacts",
+      "https://www.valstybeskontrole.lt/kontaktai.aspx"
+    ]
+  },
+  {
+    "host": "www8.brocardi.it",
+    "source_count": 1,
+    "country_codes": [
+      "IT"
+    ],
+    "source_keys": [
+      "web-299c3026cbd75044"
+    ],
+    "urls": [
+      "https://www8.brocardi.it/codice-di-giustizia-contabile/parte-ii/titolo-i/capo-ii/art63.html"
+    ]
+  }
+]

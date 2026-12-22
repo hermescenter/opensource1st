@@ -1,0 +1,453 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "European Public Audit Observatory",
+  "type": "object",
+  "required": [
+    "version",
+    "as_of",
+    "countries",
+    "institutions",
+    "audit_cases",
+    "sources",
+    "research",
+    "methodology"
+  ],
+  "properties": {
+    "version": {
+      "type": "string"
+    },
+    "as_of": {
+      "type": "string",
+      "format": "date"
+    },
+    "scope": {
+      "type": "string"
+    },
+    "countries": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/country"
+      }
+    },
+    "institutions": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/institution"
+      }
+    },
+    "audit_cases": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/audit_case"
+      }
+    },
+    "sources": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/source"
+      }
+    },
+    "research": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/research_item"
+      }
+    },
+    "methodology": {
+      "type": "object"
+    }
+  },
+  "$defs": {
+    "country": {
+      "type": "object",
+      "required": [
+        "code",
+        "country",
+        "institution",
+        "scope",
+        "territorial",
+        "mandate",
+        "citizen_route",
+        "intervention",
+        "procurement",
+        "premarket_legal",
+        "technical_capabilities",
+        "technical_observed",
+        "gaps"
+      ],
+      "properties": {
+        "as_of": {
+          "type": "string"
+        },
+        "case_count": {
+          "type": "integer"
+        },
+        "citizen_route": {
+          "type": "string"
+        },
+        "code": {
+          "type": "string"
+        },
+        "contact_details": {
+          "type": [
+            "null",
+            "string"
+          ]
+        },
+        "contact_url": {
+          "type": "string"
+        },
+        "country": {
+          "type": "string"
+        },
+        "country_code": {
+          "type": "string"
+        },
+        "data_gaps": {
+          "type": "string"
+        },
+        "directory_url": {
+          "type": [
+            "null",
+            "string"
+          ]
+        },
+        "ex_ante_audit": {
+          "type": [
+            "boolean",
+            "null"
+          ],
+          "description": "Flag SAI ECA 2024: controllo preventivo previsto; distinto da pre-market evaluation."
+        },
+        "gaps": {
+          "type": "string"
+        },
+        "institution": {
+          "type": "string"
+        },
+        "intervention": {
+          "type": "string"
+        },
+        "itwg_member": {
+          "type": [
+            "boolean",
+            "null"
+          ],
+          "description": "True: presente nell’elenco; null: non confermato, non assenza."
+        },
+        "itwg_note": {
+          "type": "string"
+        },
+        "jurisdiction_model": {
+          "type": [
+            "null",
+            "string"
+          ]
+        },
+        "jurisdictional_function": {
+          "type": [
+            "boolean",
+            "null"
+          ],
+          "description": "Funzione giurisdizionale generale secondo ECA 2024; benchmark qualificati nel testo."
+        },
+        "mandate": {
+          "type": "string"
+        },
+        "mandate_matrix_source": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "model_label": {
+          "type": "string"
+        },
+        "national_sai_central": {
+          "type": "boolean"
+        },
+        "national_sai_local": {
+          "type": [
+            "boolean",
+            "null"
+          ]
+        },
+        "national_sai_municipalities": {
+          "type": [
+            "boolean",
+            "null"
+          ]
+        },
+        "national_sai_regional": {
+          "type": [
+            "boolean",
+            "null"
+          ]
+        },
+        "parliamentary_oversight_structure": {
+          "type": [
+            "boolean",
+            "null"
+          ]
+        },
+        "premarket_legal": {
+          "type": "string"
+        },
+        "premarket_type": {
+          "type": "string"
+        },
+        "procurement": {
+          "type": "string"
+        },
+        "scope": {
+          "type": "string"
+        },
+        "technical_capabilities": {
+          "type": "string"
+        },
+        "technical_capacity_status": {
+          "type": "string",
+          "description": "Indicatore descrittivo, non punteggio."
+        },
+        "technical_capacity_status_note": {
+          "type": "string"
+        },
+        "technical_observed": {
+          "type": "string"
+        },
+        "territorial": {
+          "type": "string"
+        },
+        "territorial_directory": {
+          "type": [
+            "null",
+            "string"
+          ]
+        },
+        "territorial_matrix_note": {
+          "type": "string"
+        },
+        "website": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": true
+    },
+    "institution": {
+      "type": "object",
+      "required": [
+        "id",
+        "country_code",
+        "level",
+        "name",
+        "website",
+        "source_url"
+      ],
+      "properties": {
+        "citizen_route": {
+          "type": "string"
+        },
+        "contact_url": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "country_code": {
+          "type": "string"
+        },
+        "id": {
+          "type": "string"
+        },
+        "level": {
+          "type": "string"
+        },
+        "mandate_note": {
+          "type": "string"
+        },
+        "name": {
+          "type": "string"
+        },
+        "source_status": {
+          "type": "string",
+          "description": "Tipo di evidenza; non una certificazione del documento."
+        },
+        "source_url": {
+          "type": "string"
+        },
+        "territory": {
+          "type": "string"
+        },
+        "website": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": true
+    },
+    "audit_case": {
+      "type": "object",
+      "required": [
+        "id",
+        "country_code",
+        "title",
+        "year",
+        "body",
+        "url",
+        "summary",
+        "oss_evidence",
+        "premarket_evidence",
+        "categories",
+        "source_status"
+      ],
+      "properties": {
+        "accessed_date": {
+          "type": "string"
+        },
+        "body": {
+          "type": "string"
+        },
+        "categories": {
+          "type": "array"
+        },
+        "country_code": {
+          "type": "string"
+        },
+        "evidence_note": {
+          "type": "string"
+        },
+        "featured": {
+          "type": "boolean"
+        },
+        "featured_rank": {
+          "type": "integer"
+        },
+        "id": {
+          "type": "string"
+        },
+        "local_provider_comparison_status": {
+          "type": "string"
+        },
+        "oss_comparison_status": {
+          "type": "string",
+          "description": "Direct: esplicito riferimento comparativo o adozione OSS; non prova risparmio netto."
+        },
+        "oss_evidence": {
+          "type": [
+            "null",
+            "string"
+          ]
+        },
+        "premarket_evidence": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "premarket_status": {
+          "type": "string"
+        },
+        "source_id": {
+          "type": "string"
+        },
+        "source_status": {
+          "type": "string",
+          "description": "Tipo di evidenza; non una certificazione del documento."
+        },
+        "specific_vendor_names": {
+          "type": "array"
+        },
+        "summary": {
+          "type": "string"
+        },
+        "tags": {
+          "type": "array"
+        },
+        "title": {
+          "type": "string"
+        },
+        "url": {
+          "type": "string"
+        },
+        "us_vendor_named": {
+          "type": "boolean"
+        },
+        "year": {
+          "type": [
+            "integer",
+            "null"
+          ]
+        }
+      },
+      "additionalProperties": true
+    },
+    "source": {
+      "type": "object",
+      "required": [
+        "id",
+        "country_code",
+        "title",
+        "url",
+        "kind"
+      ],
+      "properties": {
+        "accessed_date": {
+          "type": "string"
+        },
+        "country_code": {
+          "type": "string"
+        },
+        "id": {
+          "type": "string"
+        },
+        "kind": {
+          "type": "string"
+        },
+        "title": {
+          "type": "string"
+        },
+        "url": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": true
+    },
+    "research_item": {
+      "type": "object",
+      "required": [
+        "id",
+        "title",
+        "year",
+        "url",
+        "summary",
+        "kind"
+      ],
+      "properties": {
+        "accessed_date": {
+          "type": "string"
+        },
+        "id": {
+          "type": "string"
+        },
+        "kind": {
+          "type": "string"
+        },
+        "summary": {
+          "type": "string"
+        },
+        "title": {
+          "type": "string"
+        },
+        "url": {
+          "type": "string"
+        },
+        "year": {
+          "type": [
+            "integer",
+            "null"
+          ]
+        }
+      },
+      "additionalProperties": true
+    }
+  }
+}

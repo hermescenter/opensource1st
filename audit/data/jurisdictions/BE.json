@@ -1,0 +1,122 @@
+{
+ "code": "BE",
+ "name": "Belgio",
+ "identity": {
+  "code": "BE",
+  "name": "Belgio",
+  "institution": "Cour des comptes / Rekenhof / Rechnungshof",
+  "website": "https://www.ccrek.be/fr",
+  "scope": "EU27",
+  "country_code": "BE",
+  "as_of": "2026-12-22",
+  "model_label": "Con funzione giurisdizionale (ECA 2024)",
+  "case_count": 3
+ },
+ "mandate": {
+  "text": "Controllo di legalità, regolarità e performance; poteri giurisdizionali limitati ai conti e alla responsabilità dei contabili pubblici, non un generale giudizio sul danno erariale per il dirigente che acquista IT. Possibile ricorso in Cassazione.",
+  "jurisdictional_function": true,
+  "ex_ante_audit": false,
+  "parliamentary_oversight_structure": false,
+  "national_sai_central": true,
+  "national_sai_regional": true,
+  "national_sai_local": true,
+  "national_sai_municipalities": false,
+  "matrix_source": "https://op.europa.eu/webpub/eca/book-state-audit/en/",
+  "territorial_matrix_note": "Flag ECA 2024 sul perimetro del SAI nazionale; false non significa assenza di controllo territoriale. Per ECA riguarda solo fondi UE. Soglie, deroghe e competenze concorrenti sono descritte separatamente nelle schede."
+ },
+ "powers_and_actions": {
+  "text": "Relazioni e osservazioni alle assemblee competenti, audit sulle gestioni, procedimenti contabili nei limiti del mandato. Il rimedio di annullamento dell'appalto è distinto."
+ },
+ "citizen_access": {
+  "contact_url": "https://www.eurosai.org/en/who-we-are/members/Belgium/",
+  "citizen_route": "Corrispondenza generale con il Premier Président, Rue de la Régence 2, 1000 Bruxelles; telefono centrale +32 2 551 81 11 (EUROSAI). L'email international@ccrek.be è per rapporti internazionali, non canale cittadino dedicato. Non verificato un diritto del cittadino di ottenere audit. Dichiarazione sui contatti: https://www.ccrek.be/sites/default/files/PDF/D%C3%A9clarationViePriv%C3%A9e_Visiteurs.pdf#page=2",
+  "directory_url": null
+ },
+ "territorial": {
+  "text": "La stessa Cour des comptes, con due camere linguistiche e 12 membri, controlla Stato federale, Comunità, Regioni, istituzioni pubbliche e Province. Le amministrazioni comunali non rientrano normalmente nel mandato ordinario; vigilanza differenziata per Regione."
+ },
+ "procurement": {
+  "text": "Le analisi di legalità e performance riguardano gare, motivazione, eccezioni alla competizione, gestione contrattuale e razionalizzazione del fabbisogno.",
+  "premarket_type": "open_question",
+  "premarket_legal": "Legge appalti 17 giugno 2016 e principi ordinari; obbligo software-specifico non verificato a livello federale/regionale. Sintesi della matrice OpenSource1st, da confermare sui testi primari applicabili al caso concreto."
+ },
+ "technical_capacity": {
+  "declared_and_structure": "Il rapporto annuale 2020 documenta DataLab, gruppo di specialisti di analisi dati attivo dal 2018 anche a supporto degli altri team di audit. La documentazione di reclutamento 2024 distingue informatici, tecnici, programmatori e revisori nei livelli del personale; 8 direzioni operative divise tra audit finanziario e tematico. Gli audit Ypto e Fedict provano capacità di analizzare appalti ICT e opzioni di sourcing. Non verificata unità dedicata all'audit tecnico di architetture software né competenze documentate di comparazione TCO OSS/Big Tech; l'esistenza di DataLab non dimostra tale capacità.",
+  "itwg_member": true,
+  "itwg_note": "Membro nell’elenco EUROSAI ITWG consultato; accesso documentato a una rete di cooperazione e metodologie. Non è prova di personale interno o capacità di confronto TCO.",
+  "observed_activity": "Rapporti rilevanti documentati: Gestion par l’État fédéral de ses besoins en personnel informatique (2016); Collaborations avec l'asbl Smals (2009). Questi provano almeno l’attività descritta, non presenza di specialisti o capacità uniforme in ogni ente territoriale.",
+  "status": "demonstrated_activity_or_network",
+  "status_note": "Indicatore descrittivo basato sulle fonti citate; non una misura di maturità né di capacità specifica OSS/TCO. Consultare il testo della scheda; può riferirsi a una struttura, un singolo specialista o esperienza documentata."
+ },
+ "gaps": {
+  "research_priorities": "Canale dedicato per cittadini, indici delle autorità regionali di controllo comunale e ricerca di audit comparativi sui costi OSS ancora da approfondire.",
+  "data_gaps": "Canale dedicato per cittadini, indici delle autorità regionali di controllo comunale e ricerca di audit comparativi sui costi OSS ancora da approfondire."
+ },
+ "os1st": {
+  "source_dataset": {
+   "dataset": "eu-public-audit-kb-2026-12-22",
+   "pointer": "site/data/dataset.json#/countries/1",
+   "original_key_order": [
+    "code",
+    "country",
+    "institution",
+    "website",
+    "contact_url",
+    "citizen_route",
+    "territorial",
+    "mandate",
+    "intervention",
+    "procurement",
+    "gaps",
+    "technical_capabilities",
+    "scope",
+    "country_code",
+    "as_of",
+    "jurisdictional_function",
+    "ex_ante_audit",
+    "parliamentary_oversight_structure",
+    "national_sai_central",
+    "national_sai_regional",
+    "national_sai_local",
+    "national_sai_municipalities",
+    "mandate_matrix_source",
+    "territorial_matrix_note",
+    "model_label",
+    "directory_url",
+    "itwg_member",
+    "itwg_note",
+    "premarket_type",
+    "premarket_legal",
+    "technical_observed",
+    "case_count",
+    "technical_capacity_status",
+    "technical_capacity_status_note",
+    "data_gaps"
+   ]
+  },
+  "legal_analysis": "countries/BE.json",
+  "institutions": [
+   "sai-be"
+  ],
+  "audit_cases": [
+   "audit-85c17ce1383e",
+   "audit-d3bf8c7f042e",
+   "audit-db58d1b04d2e"
+  ],
+  "sources": [
+   "src-6a4204ec6248",
+   "src-866d746217eb",
+   "src-c89f2a00e92b",
+   "src-4e91f7e10127",
+   "src-9c81935d5864",
+   "src-6e89ddb0c20f",
+   "src-0cd97493a41b",
+   "src-b7a19efbf587",
+   "src-291fae2c0022",
+   "src-9f49f4dea04e",
+   "src-7809e9463ee7",
+   "src-6ef3cb19801c"
+  ],
+  "lang": "it"
+ }
+}

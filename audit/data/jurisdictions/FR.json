@@ -1,0 +1,127 @@
+{
+ "code": "FR",
+ "name": "Francia",
+ "identity": {
+  "code": "FR",
+  "name": "Francia",
+  "institution": "Cour des comptes e Chambres régionales et territoriales des comptes (CRTC)",
+  "website": "https://www.ccomptes.fr",
+  "scope": "EU27",
+  "country_code": "FR",
+  "as_of": "2026-12-22",
+  "model_label": "Con funzione giurisdizionale (ECA 2024)",
+  "case_count": 2
+ },
+ "mandate": {
+  "text": "Controllo finanziario, regolarità, gestione, valutazione delle politiche. Dal 2023 una Chambre du contentieux nazionale giudica determinate infrazioni della gestione finanziaria pubblica; il ministère public promuove l'azione; non ogni osservazione economica costituisce illecito sanzionabile.",
+  "jurisdictional_function": true,
+  "ex_ante_audit": false,
+  "parliamentary_oversight_structure": false,
+  "national_sai_central": true,
+  "national_sai_regional": false,
+  "national_sai_local": false,
+  "national_sai_municipalities": false,
+  "matrix_source": "https://op.europa.eu/webpub/eca/book-state-audit/en/",
+  "territorial_matrix_note": "Flag ECA 2024 sul perimetro del SAI nazionale; false non significa assenza di controllo territoriale. Per ECA riguarda solo fondi UE. Soglie, deroghe e competenze concorrenti sono descritte separatamente nelle schede."
+ },
+ "powers_and_actions": {
+  "text": "Raccomandazioni, relazioni, follow-up; il ministère public valuta eventuale azione contenziosa o trasmissione alle autorità competenti. Sanzioni giurisdizionali in specifiche fattispecie. Il cittadino non può imporre il procedimento."
+ },
+ "citizen_access": {
+  "contact_url": "https://signalement.ccomptes.fr/",
+  "citizen_route": "Due canali distinti: segnalazioni documentate di irregolarità, anche in anonimato, sul portale sicuro https://signalement.ccomptes.fr/ (ricezione da parte del ministère public); proposta di temi di controllo nelle campagne annuali https://participationcitoyenne.ccomptes.fr/ . Il secondo canale ha effettivamente originato l'audit di ottobre 2026 sugli strumenti collaborativi statali.",
+  "directory_url": "https://www.ccomptes.fr/fr/choisissez-linstitution-que-vous-souhaitez-contacter"
+ },
+ "territorial": {
+  "text": "Cour centrale + Chambres régionales et territoriales des comptes, competenti per collettività territoriali (comuni, dipartimenti, regioni, enti collegati). Indice e ruoli: https://www.ccomptes.fr/fr/chambres-regionales-et-territoriales/role-et-activites"
+ },
+ "procurement": {
+  "text": "Il controllo di gestione può appurare efficienza e correttezza degli acquisti; il giudizio sull'infrazione presuppone elementi ulteriori rispetto al mero prezzo elevato. Il tema può essere proposto anche preventivamente in una campagna.",
+  "premarket_type": "conditional_governance",
+  "premarket_legal": "Loi 2016-1321 art. 16 incoraggia OSS/formati aperti; Décret 2019-1088 e 2026-193: pareri DINUM per progetti statali qualificati, incluse determinate SaaS/suite. Sintesi della matrice OpenSource1st, da confermare sui testi primari applicabili al caso concreto."
+ },
+ "technical_capacity": {
+  "declared_and_structure": "Il bilancio ufficiale JF2025 documenta Direction du numérique et des données (Dnum) creata nel 2022, circa 70 agenti di profili diversi (ingegneri sistemi, sicurezza, sviluppatori, data scientist e responsabili progetti); dal 2021 circa 600 iniziative formative sul digitale con circa 5.000 partecipazioni, incluse cybersicurezza e audit dei sistemi informativi. Un rapporto del 2025 sulla DVNI attesta una revisora specializzata in sistemi informativi nel gruppo istruttorio. L'audit sulle suite 2026 costituisce prova concreta di confronto costi e alternative OSS/Microsoft. Non tutti i 70 agenti sono auditor e la distribuzione di competenze specifiche nelle CRTC non è quantificata.",
+  "itwg_member": true,
+  "itwg_note": "Membro nell’elenco EUROSAI ITWG consultato; accesso documentato a una rete di cooperazione e metodologie. Non è prova di personale interno o capacità di confronto TCO.",
+  "observed_activity": "Rapporti rilevanti documentati: Les outils bureautiques et collaboratifs au sein de l'État (2026); Commune d'Évry-Courcouronnes (2024). Questi provano almeno l’attività descritta, non presenza di specialisti o capacità uniforme in ogni ente territoriale.",
+  "status": "documented_team_or_specialist",
+  "status_note": "Indicatore descrittivo basato sulle fonti citate; non una misura di maturità né di capacità specifica OSS/TCO. Consultare il testo della scheda; può riferirsi a una struttura, un singolo specialista o esperienza documentata."
+ },
+ "gaps": {
+  "research_priorities": "Estendere ricerca a ciascuna CRTC, in particolare audit sui comuni che hanno adottato soluzioni OSS; distinguere controlli di gestione e decisioni della Chambre du contentieux.",
+  "data_gaps": "Estendere ricerca a ciascuna CRTC, in particolare audit sui comuni che hanno adottato soluzioni OSS; distinguere controlli di gestione e decisioni della Chambre du contentieux."
+ },
+ "os1st": {
+  "source_dataset": {
+   "dataset": "eu-public-audit-kb-2026-12-22",
+   "pointer": "site/data/dataset.json#/countries/9",
+   "original_key_order": [
+    "code",
+    "country",
+    "institution",
+    "website",
+    "contact_url",
+    "citizen_route",
+    "territorial",
+    "mandate",
+    "intervention",
+    "procurement",
+    "gaps",
+    "technical_capabilities",
+    "scope",
+    "country_code",
+    "as_of",
+    "jurisdictional_function",
+    "ex_ante_audit",
+    "parliamentary_oversight_structure",
+    "national_sai_central",
+    "national_sai_regional",
+    "national_sai_local",
+    "national_sai_municipalities",
+    "mandate_matrix_source",
+    "territorial_matrix_note",
+    "model_label",
+    "directory_url",
+    "itwg_member",
+    "itwg_note",
+    "premarket_type",
+    "premarket_legal",
+    "technical_observed",
+    "case_count",
+    "technical_capacity_status",
+    "technical_capacity_status_note",
+    "data_gaps"
+   ]
+  },
+  "legal_analysis": "countries/FR.json",
+  "institutions": [
+   "sai-fr",
+   "inst-a0e5bd3f1185"
+  ],
+  "audit_cases": [
+   "audit-bfb42abf91b9",
+   "audit-341943deb920"
+  ],
+  "sources": [
+   "src-96845b02e713",
+   "src-b481f188fe19",
+   "src-ded46e6e5c46",
+   "src-966a42c15a58",
+   "src-d722ba5e52ec",
+   "src-c2a4a8563e85",
+   "src-cc6c6306ae81",
+   "src-6d4f5bfe82b6",
+   "src-b38bc2a04ef3",
+   "src-1e46dbd1bbc0",
+   "src-2e347eea0fb7",
+   "src-82284da33dc6",
+   "src-71faf5c6f4b7",
+   "src-f42ef9418c02",
+   "src-b6467f685563",
+   "src-419e57ac81f2",
+   "src-baed6c28c4e3"
+  ],
+  "lang": "it"
+ }
+}

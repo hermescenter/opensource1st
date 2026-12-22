@@ -5,7 +5,7 @@ Reads ``data.json`` (language-neutral facts), ``i18n/<lang>.json`` (all translat
 ``countries/*.json`` (per-jurisdiction legal analyses) and writes into ``_site/``:
 
 * ``<lang>/index.html`` (+ ``index.md``) for every language, and a root landing page / language picker;
-* ``en/country/<cc>/`` analysis pages, ``en/changelog/``, ``changelog.atom``, ``en/roadmap/``, ``en/agents/``;
+* ``en/country/<cc>/`` analysis pages, ``en/changelog/``, ``changelog.atom``, ``en/roadmap/``, ``en/agents/``, ``en/audit/`` (+ ``api/audit/``);
 * ``api/countries.json`` and ``api/countries/<cc>.json``, ``data.json``;
 * ``sitemap.xml`` (hreflang + images + lastmod), ``robots.txt``, ``llms.txt``, ``llms-full.txt``, IndexNow key file.
 
@@ -19,6 +19,7 @@ import sys
 
 sys.path.insert(0, str(__import__("pathlib").Path(__file__).resolve().parent))
 from common import BASE, CATALOGUE, CONFIG, DOMAIN, OUT, REPO, ROOT, e, html_to_text, last_modified, merge, rich, table  # noqa: E402
+from audit_pages import audit_pages  # noqa: E402
 from pages import DOC_PAGES, analysis_page, changelog_page, country_page, cta, doc_page, parse_changelog  # noqa: E402
 from seo import atom, dataset_node, graph, head_meta, llms_txt, robots, sitemap  # noqa: E402
 from redirects import write_redirects  # noqa: E402
@@ -291,6 +292,7 @@ def main() -> int:
         (OUT / path / "index.html").write_text(dhtml, "utf-8")
         (OUT / path / "index.md").write_text(dmd, "utf-8")
         pages.append({"loc": durl, "lastmod": modified, "priority": "0.6", "freq": "weekly"})
+    pages += audit_pages(OUT, en, avail, modified)  # European public audit observatory (#21)
     write_redirects(OUT)  # catalogue pages moved to the EU Reuse Software Catalogue (2026-12-14)
 
     (OUT / "index.html").write_text(root_index(langs, avail, en, data, modified, order), "utf-8")

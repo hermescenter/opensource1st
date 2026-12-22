@@ -1,0 +1,120 @@
+{
+ "code": "CY",
+ "name": "Cipro",
+ "identity": {
+  "code": "CY",
+  "name": "Cipro",
+  "institution": "Audit Office of the Republic of Cyprus",
+  "website": "https://www.audit.gov.cy",
+  "scope": "EU27",
+  "country_code": "CY",
+  "as_of": "2026-12-22",
+  "model_label": "Senza funzione giurisdizionale generale",
+  "case_count": 3
+ },
+ "mandate": {
+  "text": "Modello non giurisdizionale: Auditor General, audit finanziari, di compliance e performance; relazioni al Presidente e al Parlamento e pubblicazione di relazioni specifiche.",
+  "jurisdictional_function": false,
+  "ex_ante_audit": false,
+  "parliamentary_oversight_structure": false,
+  "national_sai_central": true,
+  "national_sai_regional": false,
+  "national_sai_local": true,
+  "national_sai_municipalities": true,
+  "matrix_source": "https://op.europa.eu/webpub/eca/book-state-audit/en/",
+  "territorial_matrix_note": "Flag ECA 2024 sul perimetro del SAI nazionale; false non significa assenza di controllo territoriale. Per ECA riguarda solo fondi UE. Soglie, deroghe e competenze concorrenti sono descritte separatamente nelle schede."
+ },
+ "powers_and_actions": {
+  "text": "Raccomandazioni e pubblicazione di rilievi, follow-up, contestazione di spese e procedure; segnalazione a organi di investigazione o intervento da parte di autorità competenti. Non potere generale di condanna al danno erariale."
+ },
+ "citizen_access": {
+  "contact_url": "https://www.gov.cy/en/service/allegations-of-corruption-fraud-misuse-of-public-money/",
+  "citizen_route": "Servizio dedicato alle segnalazioni di corruzione, frode e uso improprio del denaro pubblico presso ministeri, dipartimenti e organismi pubblici; tel. +357 22401491, cao@audit.gov.cy. La segnalazione non garantisce l'apertura di un audit.",
+  "directory_url": null
+ },
+ "territorial": {
+  "text": "Ufficio nazionale competente per amministrazione centrale, enti locali e organismi previsti dalla legge. Non articolato in corti regionali."
+ },
+ "procurement": {
+  "text": "Audit sulla concorrenza, adeguatezza dell'istruttoria, effettiva esecuzione e congruità dei costi nell'ambito delle regole sugli appalti. Nei casi sotto indicati i rilievi investono anche scelte iniziali prima del contratto.",
+  "premarket_type": "open_question",
+  "premarket_legal": "Legge appalti 73(I)/2016, governance centrale IT; nessun confronto software-specifico verificato. Sintesi della matrice OpenSource1st, da confermare sui testi primari applicabili al caso concreto."
+ },
+ "technical_capacity": {
+  "declared_and_structure": "Peer review 2018 della Technical Audit Division identifica il Computer Audit Service, che fornisce supporto IT specialistico ai team di audit. Evidenza di audit di progetti ERP, e-Justice, piattaforma digitale e contratti cloud: analisi di requisiti, concorrenza e costi. Per due casi sono disponibili solo resoconti secondari. Non verificati organico attuale e capacità TCO OSS contro Big Tech.",
+  "itwg_member": true,
+  "itwg_note": "Membro nell’elenco EUROSAI ITWG consultato; accesso documentato a una rete di cooperazione e metodologie. Non è prova di personale interno o capacità di confronto TCO.",
+  "observed_activity": "Rapporti rilevanti documentati: Progetto e-Justice, fornitore IBM Italia (2024); Digital Citizen – procurement dell'applicazione e cloud (2026). Questi provano almeno l’attività descritta, non presenza di specialisti o capacità uniforme in ogni ente territoriale.",
+  "status": "documented_team_or_specialist",
+  "status_note": "Indicatore descrittivo basato sulle fonti citate; non una misura di maturità né di capacità specifica OSS/TCO. Consultare il testo della scheda; può riferirsi a una struttura, un singolo specialista o esperienza documentata."
+ },
+ "gaps": {
+  "research_priorities": "Acquisire i rapporti primari e-Justice e Digital Citizen, verificare gli esiti delle raccomandazioni. Non trovato confronto documentato dei costi OSS/Big Tech. Aggiornare verifica del Computer Audit Service dopo il peer review 2018.",
+  "data_gaps": "Acquisire i rapporti primari e-Justice e Digital Citizen, verificare gli esiti delle raccomandazioni. Non trovato confronto documentato dei costi OSS/Big Tech. Aggiornare verifica del Computer Audit Service dopo il peer review 2018."
+ },
+ "os1st": {
+  "source_dataset": {
+   "dataset": "eu-public-audit-kb-2026-12-22",
+   "pointer": "site/data/dataset.json#/countries/4",
+   "original_key_order": [
+    "code",
+    "country",
+    "institution",
+    "website",
+    "contact_url",
+    "citizen_route",
+    "territorial",
+    "mandate",
+    "intervention",
+    "procurement",
+    "gaps",
+    "technical_capabilities",
+    "scope",
+    "country_code",
+    "as_of",
+    "jurisdictional_function",
+    "ex_ante_audit",
+    "parliamentary_oversight_structure",
+    "national_sai_central",
+    "national_sai_regional",
+    "national_sai_local",
+    "national_sai_municipalities",
+    "mandate_matrix_source",
+    "territorial_matrix_note",
+    "model_label",
+    "directory_url",
+    "itwg_member",
+    "itwg_note",
+    "premarket_type",
+    "premarket_legal",
+    "technical_observed",
+    "case_count",
+    "technical_capacity_status",
+    "technical_capacity_status_note",
+    "data_gaps"
+   ]
+  },
+  "legal_analysis": "countries/CY.json",
+  "institutions": [
+   "sai-cy"
+  ],
+  "audit_cases": [
+   "audit-02eafeb030e3",
+   "audit-d5939fd9dd53",
+   "audit-2e621c494b64"
+  ],
+  "sources": [
+   "src-0c214b31e8b2",
+   "src-b8cd8fec40eb",
+   "src-a363595a0208",
+   "src-b55d42d64cba",
+   "src-2fbe287aeefc",
+   "src-2a3f78b61b87",
+   "src-93e3bc62bf2b",
+   "src-518536155318",
+   "src-ed6b361c9e12",
+   "src-d9de4bee621d"
+  ],
+  "lang": "it"
+ }
+}

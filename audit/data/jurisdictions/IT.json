@@ -1,0 +1,128 @@
+{
+ "code": "IT",
+ "name": "Italia",
+ "identity": {
+  "code": "IT",
+  "name": "Italia",
+  "institution": "Corte dei conti (Court of Auditors)",
+  "website": "https://www.corteconti.it",
+  "scope": "EU27",
+  "country_code": "IT",
+  "as_of": "2026-12-22",
+  "model_label": "Con funzione giurisdizionale (ECA 2024)",
+  "case_count": 4
+ },
+ "mandate": {
+  "text": "Modello giurisdizionale: controllo di legittimità sugli atti previsti dalla legge, controllo finanziario e sulla gestione, giudizi di conto e responsabilità amministrativo-contabile. Costituzione artt. 100 e 103.",
+  "jurisdictional_function": true,
+  "ex_ante_audit": true,
+  "parliamentary_oversight_structure": false,
+  "national_sai_central": true,
+  "national_sai_regional": true,
+  "national_sai_local": true,
+  "national_sai_municipalities": true,
+  "matrix_source": "https://op.europa.eu/webpub/eca/book-state-audit/en/",
+  "territorial_matrix_note": "Flag ECA 2024 sul perimetro del SAI nazionale; false non significa assenza di controllo territoriale. Per ECA riguarda solo fondi UE. Soglie, deroghe e competenze concorrenti sono descritte separatamente nelle schede."
+ },
+ "powers_and_actions": {
+  "text": "Referti e deliberazioni di controllo, richieste di chiarimenti e misure correttive; nei casi previsti controllo preventivo, registrazione/rifiuto degli atti; la Procura può acquisire documenti e promuovere autonomamente l'azione di responsabilità, con eventuale condanna del giudice contabile. Una soluzione più economica in astratto non equivale automaticamente a danno erariale: occorre accertare fattispecie, costo comparabile inclusi oneri di migrazione, causalità ed elemento soggettivo."
+ },
+ "citizen_access": {
+  "contact_url": "https://www.corteconti.it/Home/ChiSiamo/InformazioniUtili/EspostoProcuraRegionale",
+  "citizen_route": "Chiunque può presentare un esposto circostanziato su un presunto danno erariale alla Procura regionale territorialmente competente, di regola nella regione in cui si è verificato il fatto, consegnandolo, inviandolo per posta o attraverso i canali elettronici della sede. Distinguere la Procura (responsabilità) dalle sezioni di controllo (audit). Non è un ricorso amministrativo né attribuisce al segnalante un diritto all'apertura di un'indagine.",
+  "directory_url": "https://www.corteconti.it/Home/ChiSiamo/InformazioniUtili/EspostoProcuraRegionale"
+ },
+ "territorial": {
+  "text": "Sezioni centrali e regionali indipendenti di controllo e giurisdizione, Procure regionali e relative sedi nei capoluoghi regionali; controllo su Stato, Regioni, enti locali e altri soggetti pubblici nei limiti previsti dalla legge. Il sito istituzionale contiene le articolazioni territoriali."
+ },
+ "procurement": {
+  "text": "L'art. 68 CAD richiede una valutazione comparativa tecnico-economica fra le forme di acquisizione del software applicativo contemplate dalla norma, mentre le Linee guida AgID specificano criteri come costo complessivo, riuso, formati aperti e sicurezza. Distinguere dall'obbligo/disciplina di consultazione preliminare di mercato nel Codice dei contratti e da acquisti esclusivamente hardware. La valutazione è una traccia documentale da chiedere in audit; non è garanzia automatica di scegliere open source.",
+  "premarket_type": "mandatory_comparative",
+  "premarket_legal": "CAD artt. 68–69 e Linee guida AgID: valutazione comparativa tecnico-economica obbligatoria nell’ambito, riuso e OSS, motivazione del ricorso al proprietario; distinguere acquisti hardware e consultazioni di mercato. Sintesi della matrice OpenSource1st, da confermare sui testi primari applicabili al caso concreto."
+ },
+ "technical_capacity": {
+  "declared_and_structure": "Poteri espressi di acquisire competenza specialistica in sede giurisdizionale: artt. 56 e 63 del Codice di giustizia contabile consentono al PM di avvalersi di consulenti tecnici quando occorrono competenze specifiche; art. 23 consente al giudice di nominare consulenti da albi o organismi pubblici indipendenti dalle parti. Da distinguere dalla funzione di controllo amministrativo. Il referto 2019 e il caso Basilicata dimostrano analisi ICT e considerazione del TCO di migrazione (questo secondo caso è verificato su commenti, non testo ufficiale). Non verificati una unità IT specialistica permanente di audit, competenze specifiche OSS e capacità omogenea delle articolazioni regionali.",
+  "itwg_member": true,
+  "itwg_note": "Membro nell’elenco EUROSAI ITWG consultato; accesso documentato a una rete di cooperazione e metodologie. Non è prova di personale interno o capacità di confronto TCO.",
+  "observed_activity": "Rapporti rilevanti documentati: Sistema informativo dell'anagrafe zootecnica IZS Foggia, sentenza 487/2019 (2019). Questi provano almeno l’attività descritta, non presenza di specialisti o capacità uniforme in ogni ente territoriale.",
+  "status": "demonstrated_activity_or_network",
+  "status_note": "Indicatore descrittivo basato sulle fonti citate; non una misura di maturità né di capacità specifica OSS/TCO. Consultare il testo della scheda; può riferirsi a una struttura, un singolo specialista o esperienza documentata."
+ },
+ "gaps": {
+  "research_priorities": "Priorità: acquisire sentenze originali e verificare gli appelli; ricercare di più nelle sezioni regionali di controllo, incluse relazioni sulla spesa software e atti sugli obblighi CAD. Nessuna decisione primaria verificata che quantifichi il sovraccosto di Big Tech USA rispetto a OSS. Aggiornare verifica legislativa alla data d'uso.",
+  "data_gaps": "Priorità: acquisire sentenze originali e verificare gli appelli; ricercare di più nelle sezioni regionali di controllo, incluse relazioni sulla spesa software e atti sugli obblighi CAD. Nessuna decisione primaria verificata che quantifichi il sovraccosto di Big Tech USA rispetto a OSS. Aggiornare verifica legislativa alla data d'uso."
+ },
+ "os1st": {
+  "source_dataset": {
+   "dataset": "eu-public-audit-kb-2026-12-22",
+   "pointer": "site/data/dataset.json#/countries/13",
+   "original_key_order": [
+    "code",
+    "country",
+    "institution",
+    "website",
+    "contact_url",
+    "citizen_route",
+    "territorial",
+    "mandate",
+    "intervention",
+    "procurement",
+    "gaps",
+    "technical_capabilities",
+    "scope",
+    "country_code",
+    "as_of",
+    "jurisdictional_function",
+    "ex_ante_audit",
+    "parliamentary_oversight_structure",
+    "national_sai_central",
+    "national_sai_regional",
+    "national_sai_local",
+    "national_sai_municipalities",
+    "mandate_matrix_source",
+    "territorial_matrix_note",
+    "model_label",
+    "directory_url",
+    "itwg_member",
+    "itwg_note",
+    "premarket_type",
+    "premarket_legal",
+    "technical_observed",
+    "case_count",
+    "technical_capacity_status",
+    "technical_capacity_status_note",
+    "data_gaps"
+   ]
+  },
+  "legal_analysis": "countries/IT.json",
+  "institutions": [
+   "sai-it",
+   "inst-41dc68537edf"
+  ],
+  "audit_cases": [
+   "audit-1d9aea18fcd6",
+   "audit-9cf40115866e",
+   "audit-11f4486ca3da",
+   "audit-bff1301be3bd"
+  ],
+  "sources": [
+   "src-4aae4e208f1d",
+   "src-029378e49dc1",
+   "src-5a525ed98508",
+   "src-f58e381a16dd",
+   "src-1e12c38bede7",
+   "src-69e4d3886b35",
+   "src-3ec8533bb612",
+   "src-d34d2e5262a6",
+   "src-61134de5e03a",
+   "src-ec4c2d085fda",
+   "src-1a8801e8e474",
+   "src-563aa3903f2b",
+   "src-f8fe5ca3020e",
+   "src-21c13e7b7c6a",
+   "src-c90ffb45ab30",
+   "src-83d28a42c63e"
+  ],
+  "lang": "it"
+ }
+}

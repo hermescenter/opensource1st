@@ -1,0 +1,115 @@
+{
+ "code": "CH",
+ "name": "Svizzera",
+ "identity": {
+  "code": "CH",
+  "name": "Svizzera",
+  "institution": "Eidgenössische Finanzkontrolle (EFK) – Swiss Federal Audit Office",
+  "website": "https://www.efk.admin.ch/en/",
+  "scope": "benchmark",
+  "country_code": "CH",
+  "as_of": "2026-12-22",
+  "model_label": "Benchmark: consultare il mandato narrativo",
+  "case_count": 1
+ },
+ "mandate": {
+  "text": "Audit indipendente delle finanze e della gestione federale; non è un tribunale contabile con condanna risarcitoria propria.",
+  "jurisdictional_function": null,
+  "ex_ante_audit": null,
+  "parliamentary_oversight_structure": null,
+  "national_sai_central": true,
+  "national_sai_regional": null,
+  "national_sai_local": null,
+  "national_sai_municipalities": null,
+  "matrix_source": null,
+  "territorial_matrix_note": "Benchmark extra UE; modello territoriale descritto in forma narrativa."
+ },
+ "powers_and_actions": {
+  "text": "Rilievi, raccomandazioni, audit dei progetti chiave, pubblicazione e trasmissione agli organi competenti; verifica correttivi secondo mandato."
+ },
+ "citizen_access": {
+  "contact_url": "https://www.efk.admin.ch/en/contact/",
+  "citizen_route": "Canale sicuro esplicitamente aperto anche ai privati per segnalazioni di irregolarità nell'amministrazione federale, organizzazioni affiliate o beneficiari di sovvenzioni; possibile anonimato. Telefono +41 58 463 11 11.",
+  "directory_url": null
+ },
+ "territorial": {
+  "text": "Controllo federale; i cantoni e i comuni hanno sistemi propri, non subordinati automaticamente alla SFAO. Per la copertura territoriale consultare EURORAI e i siti dei singoli cantoni."
+ },
+ "procurement": {
+  "text": "Audit sul processo di acquisto e implementazione, inclusi aspetti tecnici ed economici. Non equivale a un ricorso in gara.",
+  "premarket_type": "not_mapped",
+  "premarket_legal": "Fuori dal perimetro della matrice giuridica UE-27; consultare la scheda procurement e approfondire la normativa nazionale."
+ },
+ "technical_capacity": {
+  "itwg_member": true,
+  "itwg_note": "Membro nell’elenco EUROSAI ITWG consultato; accesso documentato a una rete di cooperazione e metodologie. Non è prova di personale interno o capacità di confronto TCO.",
+  "declared_and_structure": "Centri di competenza SFAO per performance e trasformazione digitale (modello DigiTrans), costi/price audit, procurement e team multidisciplinari; audit CEBA. Non verificato un team con confronto tecnico OSS/proprietario caso per caso.",
+  "observed_activity": "Rapporti rilevanti documentati: DTI key project Cloud Enabling Office Automation (2024). Questi provano almeno l’attività descritta, non presenza di specialisti o capacità uniforme in ogni ente territoriale.",
+  "status": "documented_team_or_specialist",
+  "status_note": "Indicatore descrittivo basato sulle fonti citate; non una misura di maturità né di capacità specifica OSS/TCO. Consultare il testo della scheda; può riferirsi a una struttura, un singolo specialista o esperienza documentata."
+ },
+ "gaps": {
+  "research_priorities": "Approfondire rapporto integrale CEBA e rapporti cantonali; verificare costi di alternative OSS e indipendenza.",
+  "data_gaps": "Approfondire rapporto integrale CEBA e rapporti cantonali; verificare costi di alternative OSS e indipendenza."
+ },
+ "os1st": {
+  "source_dataset": {
+   "dataset": "eu-public-audit-kb-2026-12-22",
+   "pointer": "site/data/dataset.json#/countries/31",
+   "original_key_order": [
+    "code",
+    "country",
+    "institution",
+    "website",
+    "contact_url",
+    "citizen_route",
+    "territorial",
+    "mandate",
+    "intervention",
+    "procurement",
+    "gaps",
+    "scope",
+    "country_code",
+    "as_of",
+    "jurisdictional_function",
+    "ex_ante_audit",
+    "parliamentary_oversight_structure",
+    "national_sai_central",
+    "national_sai_regional",
+    "national_sai_local",
+    "national_sai_municipalities",
+    "mandate_matrix_source",
+    "territorial_matrix_note",
+    "model_label",
+    "directory_url",
+    "itwg_member",
+    "itwg_note",
+    "premarket_type",
+    "premarket_legal",
+    "technical_capabilities",
+    "technical_observed",
+    "case_count",
+    "technical_capacity_status",
+    "technical_capacity_status_note",
+    "data_gaps"
+   ]
+  },
+  "legal_analysis": null,
+  "institutions": [
+   "sai-ch"
+  ],
+  "audit_cases": [
+   "audit-e57730983a5d"
+  ],
+  "sources": [
+   "src-fb14740ffa75",
+   "src-6ba6f0fe4c23",
+   "src-707ad054fd82",
+   "src-a72debaa0fb7",
+   "src-adfa94d540e7",
+   "src-c30f13ae98f6",
+   "src-46981d47e895"
+  ],
+  "lang": "it"
+ }
+}

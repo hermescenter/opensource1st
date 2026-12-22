@@ -154,6 +154,7 @@ Publisher: Hermes Center for Transparency and Digital Human Rights. Research sna
 - [Full text for LLMs (Markdown)]({BASE}/llms-full.txt): matrix, EU framework, methodology, every country analysis and all sources in one file
 - [English reference edition]({BASE}/en/) · [Markdown]({BASE}/en/index.md)
 - [Changelog]({BASE}/en/changelog/) · [Atom feed]({BASE}/changelog.atom)
+- [Public audit of digital spending in Europe]({BASE}/en/audit/): which audit institution can check overspending on proprietary software or IT services in 32 jurisdictions; mandates, powers, citizen channels, technical capacity, 79 ICT audit precedents and leads (imported research notes in Italian, under review; data at {BASE}/api/audit/)
 - [Roadmap]({BASE}/en/roadmap/) ([Markdown]({BASE}/en/roadmap/index.md)): done, in progress, scheduled and to plan
 - [Contribute with your own AI]({BASE}/en/agents/) ([Markdown]({BASE}/en/agents/index.md)): ready-to-paste prompts and the rules for agents
 - [EU Reuse Software Catalogue](https://eureuse.eu/): companion site with the catalogues, software, stakeholders and catalogue-health data formerly published here (moved 2026-12-14)

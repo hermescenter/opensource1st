@@ -1,163 +1,199 @@
 {
-  "about": "Every stage of the Open Source First data pipeline (legal research only: track L): what it reads, what it writes, what it needs. Run with `python3 pipeline/run.py`. When you add or change a stage, update this file, pipeline/PIPELINE.md and research/tracks/legal.md (and AGENTS.md if agents must behave differently). The catalogue stages moved to hermescenter/eu-reuse-software-catalogue on 2026-12-14.",
-  "stages": [
-    {
-      "id": "legal-validate",
-      "track": "L",
-      "cmd": [
-        "python3",
-        "scripts/check_countries.py"
-      ],
-      "reads": [
-        "countries/*.json"
-      ],
-      "writes": [],
-      "network": false,
-      "kind": "check"
-    },
-    {
-      "id": "i18n-validate",
-      "track": "L",
-      "cmd": [
-        "python3",
-        "scripts/check_i18n.py"
-      ],
-      "reads": [
-        "i18n/*.json"
-      ],
-      "writes": [],
-      "network": false,
-      "kind": "check"
-    },
-    {
-      "id": "links-check",
-      "track": "L",
-      "cmd": [
-        "python3",
-        "scripts/check_links.py",
-        "--out",
-        "research/queue/linkreport.md"
-      ],
-      "reads": [
-        "data.json",
-        "countries/*.json"
-      ],
-      "writes": [
-        "research/queue/linkreport.md"
-      ],
-      "network": true,
-      "kind": "check",
-      "optional": true
-    },
-    {
-      "id": "legal-weekly",
-      "track": "L",
-      "cmd": [
-        "tools/legal_weekly.sh"
-      ],
-      "reads": [
-        "countries/*.json",
-        "research/tracks/legal.md",
-        "research/COUNTRY-SCHEMA.md"
-      ],
-      "writes": [
-        "countries/<CC>.json",
-        "research/REVIEW-QUEUE.md",
-        "research/CHANGELOG.md",
-        "pipeline/legal-runs.jsonl"
-      ],
-      "network": true,
-      "kind": "llm",
-      "manual": "headless Claude run, budget-capped, one jurisdiction per run (the least recently verified); cron Wednesday 03:20 once crons are re-enabled; commits and pushes itself"
-    },
-    {
-      "id": "queue",
-      "track": "L",
-      "cmd": [
-        "python3",
-        "research/queue/build_queue.py"
-      ],
-      "reads": [
-        "countries/*.json",
-        "data.json",
-        "research/queue/linkreport.md (optional)",
-        "research/queue/claims/*"
-      ],
-      "writes": [
-        "research/queue/tasks.jsonl",
-        "research/queue/QUEUE.md"
-      ],
-      "network": false,
-      "kind": "transform"
-    },
-    {
-      "id": "site",
-      "track": "L",
-      "cmd": [
-        "python3",
-        "scripts/build.py"
-      ],
-      "reads": [
-        "data.json",
-        "i18n/*.json",
-        "countries/*.json",
-        "analyses/**",
-        "research/CHANGELOG.md",
-        "assets/**",
-        "site.json"
-      ],
-      "writes": [
-        "_site/**"
-      ],
-      "network": false,
-      "kind": "publish",
-      "note": "also writes redirect pages for the catalogue URLs that moved to the EU Reuse Software Catalogue (scripts/redirects.py) and api/moved.json; /api/countries.json and /api/countries/<cc>.json are a stable contract (consumed by eu-reuse legal-sync)"
-    },
-    {
-      "id": "seo-check",
-      "track": "L",
-      "cmd": [
-        "python3",
-        "scripts/check_seo.py"
-      ],
-      "reads": [
-        "_site/**"
-      ],
-      "writes": [],
-      "network": false,
-      "kind": "check",
-      "note": "SEO/GEO signals of the built site: JSON-LD parses, canonical, description, og:image, sitemap coverage, noindex on redirects and 404, no old github.io links (issue #13)"
-    },
-    {
-      "id": "snapshot",
-      "track": "L",
-      "cmd": [
-        "tools/release/weekly_snapshot.sh"
-      ],
-      "reads": [
-        "pipeline/snapshot.json",
-        "pubblicazione/",
-        "countries/",
-        "research/",
-        "i18n/",
-        "analyses/",
-        "outreach/",
-        "pipeline/"
-      ],
-      "writes": [
-        "/home/mxmap.it/snapshots/opensource1st/**",
-        "SNAPSHOTS.md"
-      ],
-      "network": false,
-      "kind": "release",
-      "manual": "weekly public snapshot (cron Sunday 04:50, see SNAPSHOTS.md); test: tests/test_snapshot.py"
-    }
-  ],
-  "default_offline": [
-    "legal-validate",
-    "i18n-validate",
-    "queue",
-    "site",
-    "seo-check"
-  ]
+ "about": "Every stage of the Open Source First data pipeline (legal research only: track L): what it reads, what it writes, what it needs. Run with `python3 pipeline/run.py`. When you add or change a stage, update this file, pipeline/PIPELINE.md and research/tracks/legal.md (and AGENTS.md if agents must behave differently). The catalogue stages moved to hermescenter/eu-reuse-software-catalogue on 2026-12-14.",
+ "stages": [
+  {
+   "id": "legal-validate",
+   "track": "L",
+   "cmd": [
+    "python3",
+    "scripts/check_countries.py"
+   ],
+   "reads": [
+    "countries/*.json"
+   ],
+   "writes": [],
+   "network": false,
+   "kind": "check"
+  },
+  {
+   "id": "i18n-validate",
+   "track": "L",
+   "cmd": [
+    "python3",
+    "scripts/check_i18n.py"
+   ],
+   "reads": [
+    "i18n/*.json"
+   ],
+   "writes": [],
+   "network": false,
+   "kind": "check"
+  },
+  {
+   "id": "links-check",
+   "track": "L",
+   "cmd": [
+    "python3",
+    "scripts/check_links.py",
+    "--out",
+    "research/queue/linkreport.md"
+   ],
+   "reads": [
+    "data.json",
+    "countries/*.json"
+   ],
+   "writes": [
+    "research/queue/linkreport.md"
+   ],
+   "network": true,
+   "kind": "check",
+   "optional": true
+  },
+  {
+   "id": "legal-weekly",
+   "track": "L",
+   "cmd": [
+    "tools/legal_weekly.sh"
+   ],
+   "reads": [
+    "countries/*.json",
+    "research/tracks/legal.md",
+    "research/COUNTRY-SCHEMA.md"
+   ],
+   "writes": [
+    "countries/<CC>.json",
+    "research/REVIEW-QUEUE.md",
+    "research/CHANGELOG.md",
+    "pipeline/legal-runs.jsonl"
+   ],
+   "network": true,
+   "kind": "llm",
+   "manual": "headless Claude run, budget-capped, one jurisdiction per run (the least recently verified); cron Wednesday 03:20 once crons are re-enabled; commits and pushes itself"
+  },
+  {
+   "id": "queue",
+   "track": "L",
+   "cmd": [
+    "python3",
+    "research/queue/build_queue.py"
+   ],
+   "reads": [
+    "countries/*.json",
+    "data.json",
+    "research/queue/linkreport.md (optional)",
+    "research/queue/claims/*"
+   ],
+   "writes": [
+    "research/queue/tasks.jsonl",
+    "research/queue/QUEUE.md"
+   ],
+   "network": false,
+   "kind": "transform"
+  },
+  {
+   "id": "audit-build",
+   "track": "A",
+   "cmd": [
+    "python3",
+    "audit/build.py"
+   ],
+   "reads": [
+    "audit/import/2026-12-22/**",
+    "countries/*.json"
+   ],
+   "writes": [
+    "audit/data/**",
+    "audit/BACKLOG.md",
+    "audit/CONFLICTS.md"
+   ],
+   "network": false,
+   "kind": "index"
+  },
+  {
+   "id": "audit-validate",
+   "track": "A",
+   "cmd": [
+    "python3",
+    "audit/check.py"
+   ],
+   "reads": [
+    "audit/import/2026-12-22/**",
+    "audit/data/**"
+   ],
+   "writes": [],
+   "network": false,
+   "kind": "check"
+  },
+  {
+   "id": "site",
+   "track": "L",
+   "cmd": [
+    "python3",
+    "scripts/build.py"
+   ],
+   "reads": [
+    "data.json",
+    "i18n/*.json",
+    "countries/*.json",
+    "analyses/**",
+    "research/CHANGELOG.md",
+    "assets/**",
+    "site.json"
+   ],
+   "writes": [
+    "_site/**"
+   ],
+   "network": false,
+   "kind": "publish",
+   "note": "also writes redirect pages for the catalogue URLs that moved to the EU Reuse Software Catalogue (scripts/redirects.py) and api/moved.json; /api/countries.json and /api/countries/<cc>.json are a stable contract (consumed by eu-reuse legal-sync)"
+  },
+  {
+   "id": "seo-check",
+   "track": "L",
+   "cmd": [
+    "python3",
+    "scripts/check_seo.py"
+   ],
+   "reads": [
+    "_site/**"
+   ],
+   "writes": [],
+   "network": false,
+   "kind": "check",
+   "note": "SEO/GEO signals of the built site: JSON-LD parses, canonical, description, og:image, sitemap coverage, noindex on redirects and 404, no old github.io links (issue #13)"
+  },
+  {
+   "id": "snapshot",
+   "track": "L",
+   "cmd": [
+    "tools/release/weekly_snapshot.sh"
+   ],
+   "reads": [
+    "pipeline/snapshot.json",
+    "pubblicazione/",
+    "countries/",
+    "research/",
+    "i18n/",
+    "analyses/",
+    "outreach/",
+    "pipeline/"
+   ],
+   "writes": [
+    "/home/mxmap.it/snapshots/opensource1st/**",
+    "SNAPSHOTS.md"
+   ],
+   "network": false,
+   "kind": "release",
+   "manual": "weekly public snapshot (cron Sunday 04:50, see SNAPSHOTS.md); test: tests/test_snapshot.py"
+  }
+ ],
+ "default_offline": [
+  "legal-validate",
+  "i18n-validate",
+  "queue",
+  "audit-build",
+  "audit-validate",
+  "site",
+  "seo-check"
+ ]
 }

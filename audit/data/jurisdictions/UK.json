@@ -1,0 +1,119 @@
+{
+ "code": "UK",
+ "name": "Regno Unito (comparatore extra-UE)",
+ "identity": {
+  "code": "UK",
+  "name": "Regno Unito (comparatore extra-UE)",
+  "institution": "National Audit Office (NAO) e istituzioni di audit devolute",
+  "website": "https://www.nao.org.uk",
+  "scope": "benchmark",
+  "country_code": "UK",
+  "as_of": "2026-12-22",
+  "model_label": "Benchmark: consultare il mandato narrativo",
+  "case_count": 2
+ },
+ "mandate": {
+  "text": "Modello non giurisdizionale. Comptroller and Auditor General/NAO: audit annuale dei conti e value-for-money, riferisce al Parlamento. Gli auditor degli enti locali hanno specifici poteri previsti dalla legge e doveri di tutela dell'interesse pubblico.",
+  "jurisdictional_function": null,
+  "ex_ante_audit": null,
+  "parliamentary_oversight_structure": null,
+  "national_sai_central": true,
+  "national_sai_regional": null,
+  "national_sai_local": null,
+  "national_sai_municipalities": null,
+  "matrix_source": null,
+  "territorial_matrix_note": "Benchmark extra UE; modello territoriale descritto in forma narrativa."
+ },
+ "powers_and_actions": {
+  "text": "Rapporti e raccomandazioni, scrutinio parlamentare; per il local audit in Inghilterra, public interest report, deliberazione dell'ente entro un mese e specifici rimedi giuridici nelle fattispecie previste."
+ },
+ "citizen_access": {
+  "contact_url": "https://www.nao.org.uk/about-us/contact-us/whistleblowing/guidance-for-whistleblowers/",
+  "citizen_route": "NAO accetta informazioni da whistleblower su regolarità finanziaria e value for money negli enti del proprio perimetro, anche anonime. I reclami sugli enti locali inglesi vanno invece indirizzati in genere all'auditor esterno dell'ente e agli organi competenti. Contact NAO: https://www.nao.org.uk/about-us/contact-us/.",
+  "directory_url": null
+ },
+ "territorial": {
+  "text": "NAO prevalentemente governo centrale e altri enti previsti; non auditor generale dei comuni inglesi. In Scozia, Galles e Irlanda del Nord esistono distinti sistemi e istituzioni (Audit Scotland, Audit Wales, Northern Ireland Audit Office). Per l'Inghilterra, gli enti locali hanno auditor esterni ai sensi del Local Audit and Accountability Act 2014."
+ },
+ "procurement": {
+  "text": "Scrutinio value-for-money di licenze e contratti, comparazione delle procedure e dei costi, e distinto sistema di controllo locale. Valutare riforma della disciplina procurement e della local audit vigente prima di citare obblighi puntuali.",
+  "premarket_type": "not_mapped",
+  "premarket_legal": "Fuori dal perimetro della matrice giuridica UE-27; consultare la scheda procurement e approfondire la normativa nazionale."
+ },
+ "technical_capacity": {
+  "declared_and_structure": "Digital Insights Team permanente documentato con esperti nominativi, ex CIO e specialisti con decenni di esperienza in IT, procurement e valutazione dei programmi pubblici; contatto digital.insights@nao.org.uk. Team Commercial Insights e Analysis Insights complementari. Rapporto 2025 specificamente sulle difficoltà di approvvigionamento da Big Tech/cloud, strategie, lock-in e capacità di sourcing. Non verificata capacità omogenea degli auditor locali né precedenti che provino TCO inferiore di OSS.",
+  "itwg_member": true,
+  "itwg_note": "Membro nell’elenco EUROSAI ITWG consultato; accesso documentato a una rete di cooperazione e metodologie. Non è prova di personale interno o capacità di confronto TCO.",
+  "observed_activity": "Rapporti rilevanti documentati: Purchasing and managing software licences (s.d.); Government’s approach to technology suppliers: addressing the challenges (2025). Questi provano almeno l’attività descritta, non presenza di specialisti o capacità uniforme in ogni ente territoriale.",
+  "status": "documented_team_or_specialist",
+  "status_note": "Indicatore descrittivo basato sulle fonti citate; non una misura di maturità né di capacità specifica OSS/TCO. Consultare il testo della scheda; può riferirsi a una struttura, un singolo specialista o esperienza documentata."
+ },
+ "gaps": {
+  "research_priorities": "Profilo comparativo extra-UE. Da approfondire le tre nazioni devolute, i poteri e contatti locali e verificare eventuali audit che confrontino costi OSS e vendor proprietari su casi concreti.",
+  "data_gaps": "Profilo comparativo extra-UE. Da approfondire le tre nazioni devolute, i poteri e contatti locali e verificare eventuali audit che confrontino costi OSS e vendor proprietari su casi concreti."
+ },
+ "os1st": {
+  "source_dataset": {
+   "dataset": "eu-public-audit-kb-2026-12-22",
+   "pointer": "site/data/dataset.json#/countries/30",
+   "original_key_order": [
+    "code",
+    "country",
+    "institution",
+    "website",
+    "contact_url",
+    "citizen_route",
+    "territorial",
+    "mandate",
+    "intervention",
+    "procurement",
+    "gaps",
+    "technical_capabilities",
+    "scope",
+    "country_code",
+    "as_of",
+    "jurisdictional_function",
+    "ex_ante_audit",
+    "parliamentary_oversight_structure",
+    "national_sai_central",
+    "national_sai_regional",
+    "national_sai_local",
+    "national_sai_municipalities",
+    "mandate_matrix_source",
+    "territorial_matrix_note",
+    "model_label",
+    "directory_url",
+    "itwg_member",
+    "itwg_note",
+    "premarket_type",
+    "premarket_legal",
+    "technical_observed",
+    "case_count",
+    "technical_capacity_status",
+    "technical_capacity_status_note",
+    "data_gaps"
+   ]
+  },
+  "legal_analysis": null,
+  "institutions": [
+   "sai-uk"
+  ],
+  "audit_cases": [
+   "audit-6e3887daf1bd",
+   "audit-58a86a0ca861"
+  ],
+  "sources": [
+   "src-164edd8a5a84",
+   "src-f12c28df5bb3",
+   "src-1103e954b9be",
+   "src-cad54335a27d",
+   "src-ba32ba4dec86",
+   "src-34e7c9d7fdde",
+   "src-3f2a6909294e",
+   "src-cc5741540e76",
+   "src-5f3b51dea4fc",
+   "src-310554a23282"
+  ],
+  "lang": "it"
+ }
+}

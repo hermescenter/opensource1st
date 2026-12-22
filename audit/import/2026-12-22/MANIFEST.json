@@ -1,0 +1,1697 @@
+{
+  "package": "OpenSource1st European Public Audit Knowledge Base",
+  "version": "1.0.0-handoff",
+  "snapshot": "2026-12-22",
+  "counts": {
+    "snapshot": "2026-12-22",
+    "country_count": 32,
+    "institution_count": 75,
+    "audit_case_count": 79,
+    "original_country_source_records": 397,
+    "research_count": 31,
+    "unique_source_urls": 391,
+    "distinct_hosts": 139,
+    "knowledge_chunks": 394,
+    "source_index_chunks": 391,
+    "rag_total_records": 785,
+    "direct_context_source_links": 1178,
+    "sources_with_direct_evidence": 268,
+    "sources_with_context": 329,
+    "sources_reopened_core": 4,
+    "sources_fulltext_archived": 0,
+    "audit_source_status_counts": {
+      "official_report_or_summary": 69,
+      "lead_or_secondary": 10
+    },
+    "chunk_type_counts": {
+      "country_identity": 32,
+      "country_mandate": 32,
+      "country_procurement": 32,
+      "country_technical": 32,
+      "country_gaps": 32,
+      "institution": 75,
+      "audit_case": 79,
+      "country_source_inventory": 32,
+      "research": 31,
+      "methodology": 13,
+      "source_recheck": 4
+    }
+  },
+  "validation": {
+    "record_links": "passed",
+    "unique_ids": "passed",
+    "all_original_registered_sources_in_inventory": "passed",
+    "sqlite_integrity": "passed",
+    "sqlite_foreign_keys": "passed",
+    "dataset_schema": "validated",
+    "external_full_text": "not archived",
+    "manifest_self_hash": "excluded"
+  },
+  "files": [
+    {
+      "path": "HANDOFF_AI.md",
+      "bytes": 8489,
+      "sha256": "160af670dede8c104f1f3010810387cf4823afe55fd1a631fe391940d21d148c"
+    },
+    {
+      "path": "START_HERE.md",
+      "bytes": 4456,
+      "sha256": "a3e342c3918accb7481fe030780619ddf0a70a26a34e2bbedf0f1a63470f9ba4"
+    },
+    {
+      "path": "knowledge_base/README.md",
+      "bytes": 5786,
+      "sha256": "0d1bed841b60b1d22f177b76d8ba5fff2d317b6e1fdb024b862a6d2b07f23bd5"
+    },
+    {
+      "path": "knowledge_base/bibliography.json",
+      "bytes": 20095,
+      "sha256": "337520cfaa114d8897483d48a00ab8ae40b3958d832ff46b41dccf6a19a84c42"
+    },
+    {
+      "path": "knowledge_base/corpus.jsonl",
+      "bytes": 720446,
+      "sha256": "6e94efbf315dad4dd55ad2608665d5b4175c2d68ec45d48a4c921a41eefe7e3f"
+    },
+    {
+      "path": "knowledge_base/corpus_index.csv",
+      "bytes": 173814,
+      "sha256": "14b38462069eff599f33561df105559e79e0e0f47164cb0a70d6bd24b53ca1b5"
+    },
+    {
+      "path": "knowledge_base/dossiers/audits/audit-02eafeb030e3.md",
+      "bytes": 1355,
+      "sha256": "b1cd65ddd0c1cd35cebb7b610263ae5e4479ac08dd95c80da2e63a6a856daf63"
+    },
+    {
+      "path": "knowledge_base/dossiers/audits/audit-03e752cb6ffd.md",
+      "bytes": 1856,
+      "sha256": "76d8ce55ab933d01211ad31f7399cfa2d48925c7866950853756c4b15625b81a"
+    },
+    {
+      "path": "knowledge_base/dossiers/audits/audit-0494f6639ad8.md",
+      "bytes": 1449,
+      "sha256": "497cbd3198b0692ae66e9e7816c5137eaf563f0922c131dc24de6e78663273da"
+    },
+    {
+      "path": "knowledge_base/dossiers/audits/audit-11f4486ca3da.md",
+      "bytes": 1438,
+      "sha256": "97c45ea15d3b78a522eafcd35935345dfa7744fd7fd8bab933f0edd910410181"
+    },
+    {
+      "path": "knowledge_base/dossiers/audits/audit-120f76b6b49e.md",
+      "bytes": 1153,
+      "sha256": "d324bdea21d97fb5c3d108330b5fce7778e96debf27ec114f84dcae427e3f4d7"
+    },
+    {
+      "path": "knowledge_base/dossiers/audits/audit-12fd4a122686.md",
+      "bytes": 1797,
+      "sha256": "669f49010fda1c401081d6651a5b2ed550580371eccb9d860fed2103bafe7d85"
+    },
+    {
+      "path": "knowledge_base/dossiers/audits/audit-17e2419c4026.md",
+      "bytes": 1461,
+      "sha256": "589b7521ffc818375154c0d158d63fb13826c34c98a47140e7ed0a828d0c91c1"
+    },
+    {
+      "path": "knowledge_base/dossiers/audits/audit-1840bcd08b43.md",
+      "bytes": 1259,
+      "sha256": "5e5850b32b5667dda16ce2367f51c65392ec38edcc7524d04d29b5c124b01ff3"
+    },
+    {
+      "path": "knowledge_base/dossiers/audits/audit-19d346f76751.md",
+      "bytes": 1056,
+      "sha256": "ca0d2b50f96701c926b950c95c2bc1e6028de4d69e5c320181c7eebe7772202e"
+    },
+    {
+      "path": "knowledge_base/dossiers/audits/audit-1d4b695333b8.md",
+      "bytes": 1651,
+      "sha256": "d0a9b2a396f06cd6bd2bb269cddad7a54bf0f8d2e64dc687b0e5ed36f959d280"
+    },
+    {
+      "path": "knowledge_base/dossiers/audits/audit-1d9aea18fcd6.md",
+      "bytes": 1488,
+      "sha256": "87751f5f501ec6ee579c2028e4d6d9c8dad7ea8338b41d2df5945c7568f86b5c"
+    },
+    {
+      "path": "knowledge_base/dossiers/audits/audit-262575e3ae32.md",
+      "bytes": 1441,
+      "sha256": "8e6de9eca1ed39834d4b2dd4304a7ff9227768a57c6729c7d9016cb8dd88b5d1"
+    },
+    {
+      "path": "knowledge_base/dossiers/audits/audit-27583e0a5141.md",
+      "bytes": 1284,
+      "sha256": "8e1fc065c1e4d3a8d2d641d67349680a6740975c48cbaaef2359b4298ab30c06"
+    },
+    {
+      "path": "knowledge_base/dossiers/audits/audit-2d9f6021034b.md",
+      "bytes": 1104,
+      "sha256": "ca7a9852aabeeb12f97b05c72027815d3464422834412a8e8f4784ffdf5d3ce5"
+    },
+    {
+      "path": "knowledge_base/dossiers/audits/audit-2e621c494b64.md",
+      "bytes": 2017,
+      "sha256": "836956d858d483b7c393897f4daced599ff916991f9f1b0964f4cb471a1b24a1"
+    },
+    {
+      "path": "knowledge_base/dossiers/audits/audit-341943deb920.md",
+      "bytes": 1267,
+      "sha256": "011be08f66adab43bed0b3e5b7adf32c45741ec284393699ab2384829c3fc0d1"
+    },
+    {
+      "path": "knowledge_base/dossiers/audits/audit-355d2972792f.md",
+      "bytes": 1084,
+      "sha256": "b9d3a3ace951c33ab69242cd4cbf4180917f625bf3b465582811a5e066f956c3"
+    },
+    {
+      "path": "knowledge_base/dossiers/audits/audit-3ac45f63b6b6.md",
+      "bytes": 1683,
+      "sha256": "2f908ff711428fbd2781275a8a92571ef939662ff3a0d594c3e042c6c7757ff9"
+    },
+    {
+      "path": "knowledge_base/dossiers/audits/audit-3feec0f66b1b.md",
+      "bytes": 1661,
+      "sha256": "1c2315399a119cb9556232bc211f622fead686749706494cb8e239b39b06f3a7"
+    },
+    {
+      "path": "knowledge_base/dossiers/audits/audit-403207c2dbfe.md",
+      "bytes": 1121,
+      "sha256": "20b90150bf388ad72a5d6772d26e88d8459f6da967011be7d212fa555e93e308"
+    },
+    {
+      "path": "knowledge_base/dossiers/audits/audit-465f2e9665ef.md",
+      "bytes": 1487,
+      "sha256": "7720e6b565043724b4ceb9161194656ba358567abef3deb8e3e7ff1c6b46013b"
+    },
+    {
+      "path": "knowledge_base/dossiers/audits/audit-4722069518ae.md",
+      "bytes": 1527,
+      "sha256": "1e38e12335b2f1da37d5f7c53ebea252e7937762bbb30aff7df441483102f808"
+    },
+    {
+      "path": "knowledge_base/dossiers/audits/audit-4d6129fd8eb0.md",
+      "bytes": 1580,
+      "sha256": "379ca0c44a945cecc53674170f45016d6b21171d29fe574d53b2e110c42445a9"
+    },
+    {
+      "path": "knowledge_base/dossiers/audits/audit-52322d4e9b63.md",
+      "bytes": 1214,
+      "sha256": "974c782865786a5188c0370b8f719bd534fbf3f71c3b27e711d556520ff14f51"
+    },
+    {
+      "path": "knowledge_base/dossiers/audits/audit-5270b51939cf.md",
+      "bytes": 1265,
+      "sha256": "e96b04b9433ed3714f3c18c3ed87ca3a44558c7eab4f8508d60be588b987a4dc"
+    },
+    {
+      "path": "knowledge_base/dossiers/audits/audit-535ef82971b9.md",
+      "bytes": 1430,
+      "sha256": "0b6164cf57dbace4afc98e28b37d3898306a8dc9ca972d178b98e8c73782b941"
+    },
+    {
+      "path": "knowledge_base/dossiers/audits/audit-5664208c75b8.md",
+      "bytes": 1129,
+      "sha256": "163e2bc3d8314b665488c62ba8ecc96311364d2a38a67aecc68a76bdc68f8d3e"
+    },
+    {
+      "path": "knowledge_base/dossiers/audits/audit-57c340b68225.md",
+      "bytes": 1280,
+      "sha256": "c1434a11be366828477b372bba0e676877809b8c30ecba97eb18028e2d19b713"
+    },
+    {
+      "path": "knowledge_base/dossiers/audits/audit-58a86a0ca861.md",
+      "bytes": 1383,
+      "sha256": "7fdfc0722b6a144bb3b86fe9f2653175373cb177657a9417890b728208a85374"
+    },
+    {
+      "path": "knowledge_base/dossiers/audits/audit-5d56129b6c0d.md",
+      "bytes": 1428,
+      "sha256": "613b12872c0de461e78f1d2de57f9bac5fffc4621c8acc8ff42d5bbc625194f6"
+    },
+    {
+      "path": "knowledge_base/dossiers/audits/audit-6c7150000b34.md",
+      "bytes": 1257,
+      "sha256": "81df0a2727f956223a46a8a5e1fabdf1e51ca240b73e4c152c0e7d018f5ef8a6"
+    },
+    {
+      "path": "knowledge_base/dossiers/audits/audit-6d6388416d00.md",
+      "bytes": 1211,
+      "sha256": "423f5fcf836d4aeda0f27a8d09ad4e06743e112c07884bba8d2ea6c2c91c575b"
+    },
+    {
+      "path": "knowledge_base/dossiers/audits/audit-6e3887daf1bd.md",
+      "bytes": 1887,
+      "sha256": "e9020b4341eeadc37d95d6bf9b81ba9290e4bbfe10dbba0d39438004c2aec383"
+    },
+    {
+      "path": "knowledge_base/dossiers/audits/audit-73065bf4c9e3.md",
+      "bytes": 1192,
+      "sha256": "0f97cd1160eaa2db2a2b3ead26094c1acc33fa16d5cd136f9ec5ea63fbaa1663"
+    },
+    {
+      "path": "knowledge_base/dossiers/audits/audit-752dc80036f0.md",
+      "bytes": 1510,
+      "sha256": "ad1d61a836b3aca56f4fb31415b6583136542b08a6c8b0ab1538b8af706007bc"
+    },
+    {
+      "path": "knowledge_base/dossiers/audits/audit-77d63eed7f20.md",
+      "bytes": 1163,
+      "sha256": "ac8082b3f9b1a64cb17af66df4dfc71312b94e5ee75b1467ff3f7dd5ee3e23bc"
+    },
+    {
+      "path": "knowledge_base/dossiers/audits/audit-7874cf7c8a5f.md",
+      "bytes": 1516,
+      "sha256": "ad2a7cee8f0c9238977f603f81d0a0be8f9ea05bfaa4c908a38d1c441eb109c7"
+    },
+    {
+      "path": "knowledge_base/dossiers/audits/audit-79f79e60389e.md",
+      "bytes": 1655,
+      "sha256": "72c8c28829bd2a411c499210969a42d607737b79f789ab458bba86060d344947"
+    },
+    {
+      "path": "knowledge_base/dossiers/audits/audit-7bafb3edbbe6.md",
+      "bytes": 1192,
+      "sha256": "92c961eccdea6f29cda9cf921bff667f0554b4f62ff9b527b4606136d1937e96"
+    },
+    {
+      "path": "knowledge_base/dossiers/audits/audit-7c46dfff7f9a.md",
+      "bytes": 1593,
+      "sha256": "971b69bf0d725ef6a9a0df3d12b40db6839be22b6a0ab897c54d60a5b43fa9cf"
+    },
+    {
+      "path": "knowledge_base/dossiers/audits/audit-805e9eb75234.md",
+      "bytes": 1519,
+      "sha256": "8dc63cbcfa9e53997dba2adb5a4a60bb3edc1fff09b821c96b76541beace435a"
+    },
+    {
+      "path": "knowledge_base/dossiers/audits/audit-8090c785c033.md",
+      "bytes": 1210,
+      "sha256": "95c54f287ea366ea53fc3a88f90bd4c644900a561f488893e23e71539dbdb988"
+    },
+    {
+      "path": "knowledge_base/dossiers/audits/audit-830193775fd3.md",
+      "bytes": 1370,
+      "sha256": "e1b041279f4345dcaed85acdede2b31c16c26dbaf63a2d03e93948ed81309cdc"
+    },
+    {
+      "path": "knowledge_base/dossiers/audits/audit-8532987f74e5.md",
+      "bytes": 1450,
+      "sha256": "3481fe9d9ad77f30bdb18b02bef148e7e179b8024b0d16394684e4cade7fc5b4"
+    },
+    {
+      "path": "knowledge_base/dossiers/audits/audit-85c17ce1383e.md",
+      "bytes": 1311,
+      "sha256": "be57024c860934032224b1649255c59ffc013093b2177b83cee0151b106ba643"
+    },
+    {
+      "path": "knowledge_base/dossiers/audits/audit-87b1c9ae0b7e.md",
+      "bytes": 1134,
+      "sha256": "3ce14aae2b65b8c26deb48e236001c8ebeea9017f7ddeb0674f384b5988305c3"
+    },
+    {
+      "path": "knowledge_base/dossiers/audits/audit-8c7e0fde228e.md",
+      "bytes": 1236,
+      "sha256": "425af39e6aef0f06626eafeab4c77c1c2fbba33b22352d8565319b5bd7bba1e5"
+    },
+    {
+      "path": "knowledge_base/dossiers/audits/audit-8fe7d8eb4175.md",
+      "bytes": 1126,
+      "sha256": "636f480fd19d284089ab81fdc94c5f0dd99f67f09b74a511fd31ea88763b078c"
+    },
+    {
+      "path": "knowledge_base/dossiers/audits/audit-925a187812da.md",
+      "bytes": 1292,
+      "sha256": "60c21aaf9ebea398065f1c4d738f1cf54a477c66a555caf1987f479fd8fe80e3"
+    },
+    {
+      "path": "knowledge_base/dossiers/audits/audit-960a9679bbaa.md",
+      "bytes": 1376,
+      "sha256": "cb73130eadffdaae3bb7cabbdfac3f92223e829b95dd9719fcd7b344d2cb3987"
+    },
+    {
+      "path": "knowledge_base/dossiers/audits/audit-9777a9f88274.md",
+      "bytes": 1267,
+      "sha256": "4f8ad9d4c02e902c8d27e6c5cc71287211b2b36a39b9c92f1d2a2e66a4bbe064"
+    },
+    {
+      "path": "knowledge_base/dossiers/audits/audit-9cf40115866e.md",
+      "bytes": 1228,
+      "sha256": "687f45bdc3477652d6a3789bae77c562a6356ef98ee83dc15201b3f669de4775"
+    },
+    {
+      "path": "knowledge_base/dossiers/audits/audit-a4117f5149fe.md",
+      "bytes": 1577,
+      "sha256": "c4d2415d8b0be7a7ca8478ee2c643f4ef8de64689a68abcbe236406af3953f0d"
+    },
+    {
+      "path": "knowledge_base/dossiers/audits/audit-ad44466954ca.md",
+      "bytes": 1287,
+      "sha256": "77eea946f53c59eb4b1b005b792e96f73764653ad9b6b19f7671cb3628d33cc2"
+    },
+    {
+      "path": "knowledge_base/dossiers/audits/audit-b55ab2721b5a.md",
+      "bytes": 1892,
+      "sha256": "ee1aa450c86141347b1798a7c4c5badb88edf40edec161b84c2af3bb3b47a916"
+    },
+    {
+      "path": "knowledge_base/dossiers/audits/audit-b59cddf62c56.md",
+      "bytes": 1242,
+      "sha256": "25046a0dc15401f3ec6a45d8601088238569406b4f4e49815dfd0d193b1c5d51"
+    },
+    {
+      "path": "knowledge_base/dossiers/audits/audit-bcd9a893a2da.md",
+      "bytes": 1674,
+      "sha256": "deea0ff72641f5a8be5295a8f53bdbcbdf987a97e7f92dceecd00026f92148e5"
+    },
+    {
+      "path": "knowledge_base/dossiers/audits/audit-bfb42abf91b9.md",
+      "bytes": 2019,
+      "sha256": "90fc4350d54b71ff66a957b8b8f6cd2e636e86a032b21d798ad3783613879ddf"
+    },
+    {
+      "path": "knowledge_base/dossiers/audits/audit-bff1301be3bd.md",
+      "bytes": 1287,
+      "sha256": "4f80551fe29bee7d3f8f56052bb594b3b3f47c549b967696fdfdd743d78314c4"
+    },
+    {
+      "path": "knowledge_base/dossiers/audits/audit-c40d76d1768b.md",
+      "bytes": 1208,
+      "sha256": "175a39eb76b9e05f43418ceb6b1a9f24cdcb66419bcdac3a8bf43433de208048"
+    },
+    {
+      "path": "knowledge_base/dossiers/audits/audit-cb35225812fe.md",
+      "bytes": 1286,
+      "sha256": "887303e77f654a387e11fb879944daae6ec262c19efb8256341708de1c3b8103"
+    },
+    {
+      "path": "knowledge_base/dossiers/audits/audit-d0176a1bb0a8.md",
+      "bytes": 1426,
+      "sha256": "722660ca8a1c0b7fdf9c4434101adfc73a8d8e484411db8df75ac2c7d4c10af2"
+    },
+    {
+      "path": "knowledge_base/dossiers/audits/audit-d1d86479cf73.md",
+      "bytes": 1161,
+      "sha256": "d2380e8ff6e9b51f319774d6d2b70edcc828e8cee0cff27a68e786e2decebb96"
+    },
+    {
+      "path": "knowledge_base/dossiers/audits/audit-d3bf8c7f042e.md",
+      "bytes": 1271,
+      "sha256": "298a50b468d0bd93a05e79d2e6f79c310f02e059b3cbc23e74cb516a04801d52"
+    },
+    {
+      "path": "knowledge_base/dossiers/audits/audit-d5939fd9dd53.md",
+      "bytes": 1290,
+      "sha256": "e11b507d4ee0b3f0742a8cdeb003ff543af7d3420696bce24c30cf88622bfe56"
+    },
+    {
+      "path": "knowledge_base/dossiers/audits/audit-d5e0eacb2e67.md",
+      "bytes": 1275,
+      "sha256": "65f1a3119b24f7757d705c4523cd2087deae3ef4f7691b0164bedcde6412c2a6"
+    },
+    {
+      "path": "knowledge_base/dossiers/audits/audit-db58d1b04d2e.md",
+      "bytes": 1226,
+      "sha256": "c9f7badc54f5c38ea84429b516de436c20c255d40e6e55fa60a55a366edaa7b5"
+    },
+    {
+      "path": "knowledge_base/dossiers/audits/audit-dc503fbed8c3.md",
+      "bytes": 1639,
+      "sha256": "488a899e2a08638355a679a55775089d06f169d60200b2689fe6cddf40f9ea85"
+    },
+    {
+      "path": "knowledge_base/dossiers/audits/audit-dffdde852cf4.md",
+      "bytes": 1370,
+      "sha256": "1cf6e482c455f100ff71ea8a7cfdf5f19337e929d34c7495a87cb85dcfda7576"
+    },
+    {
+      "path": "knowledge_base/dossiers/audits/audit-e23360bac494.md",
+      "bytes": 1712,
+      "sha256": "ea3e6426691621c3b3afef2e6b4944c1f9eaf8c7db5112192a49aaa7e737a201"
+    },
+    {
+      "path": "knowledge_base/dossiers/audits/audit-e57730983a5d.md",
+      "bytes": 1266,
+      "sha256": "32473fe9d79010bcc9b32b72aef40f6ea63bdef7e1d8c2f678dfb687c3995d3c"
+    },
+    {
+      "path": "knowledge_base/dossiers/audits/audit-eb4af373201a.md",
+      "bytes": 1301,
+      "sha256": "1952fcf184111c4ac319df2206270c844548d974e8324d28a6b9b8a7482c4e73"
+    },
+    {
+      "path": "knowledge_base/dossiers/audits/audit-eb53ea11e399.md",
+      "bytes": 1373,
+      "sha256": "b4dad7445e8dbd029e44b577065cdb7c792bfe9f6265fd948375b63c4cdfba22"
+    },
+    {
+      "path": "knowledge_base/dossiers/audits/audit-ee46c4668c71.md",
+      "bytes": 1304,
+      "sha256": "306dc8691049d2db6b75ea8989a259a60d1c37b5c76b906c1410b204fc3b94a5"
+    },
+    {
+      "path": "knowledge_base/dossiers/audits/audit-f59c315b96a0.md",
+      "bytes": 1252,
+      "sha256": "5860164a9f80abb190910e20c8968d7d751a7935a4e3c8d91085265f90ac765a"
+    },
+    {
+      "path": "knowledge_base/dossiers/audits/audit-fac049b1a7a5.md",
+      "bytes": 1531,
+      "sha256": "4bd81058400d07ff9146c8ecd80fb7a73ac8186314cc8e9143e031ae7f4c02ed"
+    },
+    {
+      "path": "knowledge_base/dossiers/audits/audit-fc1f18fae98e.md",
+      "bytes": 1507,
+      "sha256": "59e649077006e228aae8894e00f33864348082e025d564166051d8c699bfcab5"
+    },
+    {
+      "path": "knowledge_base/dossiers/audits/audit-fcdbd536493d.md",
+      "bytes": 1545,
+      "sha256": "3aa6b194269e6a0e1b48f352c0ca3d0287e6dd86ecf1a43a8922e4bea56e4fb0"
+    },
+    {
+      "path": "knowledge_base/dossiers/audits/audit-ff191b416561.md",
+      "bytes": 1451,
+      "sha256": "ad51316e60e5a8d2601d15bc0bf725e79e4a13418c0695918f465edb9d798d7a"
+    },
+    {
+      "path": "knowledge_base/dossiers/countries/AT.md",
+      "bytes": 18772,
+      "sha256": "6647c88a4f3c9a685f6c8f3bdee37c6b6459d0f3630b76391ac2282ac0435021"
+    },
+    {
+      "path": "knowledge_base/dossiers/countries/BE.md",
+      "bytes": 17554,
+      "sha256": "d8073755aed3ae9dd38ce8f037c219e0397911b37314911f04073952fa07238f"
+    },
+    {
+      "path": "knowledge_base/dossiers/countries/BG.md",
+      "bytes": 18354,
+      "sha256": "57a1c63ca06e946dce948fffb57951b3730c79730528d3a54764b52523e6c692"
+    },
+    {
+      "path": "knowledge_base/dossiers/countries/CH.md",
+      "bytes": 10561,
+      "sha256": "4dbc2f9b2bf00856a5cb01cead5139154929eb7918de86abc2d8eaf052234529"
+    },
+    {
+      "path": "knowledge_base/dossiers/countries/CY.md",
+      "bytes": 20275,
+      "sha256": "323052ead345fec96a85d34b8b943f2c3313308d12131f2dea484aa1eb1d74f8"
+    },
+    {
+      "path": "knowledge_base/dossiers/countries/CZ.md",
+      "bytes": 18864,
+      "sha256": "bb76b98e27338c97171a93867c0eadd29f82103943e8b2d601cd989c68eb61a7"
+    },
+    {
+      "path": "knowledge_base/dossiers/countries/DE.md",
+      "bytes": 39284,
+      "sha256": "d5baa690a44f3660b0116783d28ee4f1c55ef930ece06eca3fb5bf26cbf7a5a4"
+    },
+    {
+      "path": "knowledge_base/dossiers/countries/DK.md",
+      "bytes": 17956,
+      "sha256": "38464331f3de3d55cc6bfd79f473eca14d8c591e3169ef9d2861b5f5cad6adde"
+    },
+    {
+      "path": "knowledge_base/dossiers/countries/EE.md",
+      "bytes": 15716,
+      "sha256": "2f95ee4b361c5150818f372433009ad5d353252136c71762008ab821a33e19ec"
+    },
+    {
+      "path": "knowledge_base/dossiers/countries/ES.md",
+      "bytes": 33596,
+      "sha256": "c6df5481f53c3b6dd365c0804660004a32d8121f63b9c4a37f62c05b5dd6a439"
+    },
+    {
+      "path": "knowledge_base/dossiers/countries/EU.md",
+      "bytes": 18800,
+      "sha256": "b0b4049338e238a127288e13960e715299d172af720fd3d854c6f06eaff1936a"
+    },
+    {
+      "path": "knowledge_base/dossiers/countries/FI.md",
+      "bytes": 22055,
+      "sha256": "9c6f11796f0b42e47528fb3f2b0b5a73832fb2a1a5e13b3de2f129649996aafc"
+    },
+    {
+      "path": "knowledge_base/dossiers/countries/FR.md",
+      "bytes": 20430,
+      "sha256": "6fa8ede78eb96757c5a8daee07982a442d1946b629e9ed3dad1eee0c83be8409"
+    },
+    {
+      "path": "knowledge_base/dossiers/countries/GR.md",
+      "bytes": 13942,
+      "sha256": "e4348b0aefb89d31ad6d9c60222326114a946077f105c54599b6ab8795dd854e"
+    },
+    {
+      "path": "knowledge_base/dossiers/countries/HR.md",
+      "bytes": 13501,
+      "sha256": "c185e5bb28a27e998ed0eeab350a33aa1ec692a26460ca0a5766311b6075e76d"
+    },
+    {
+      "path": "knowledge_base/dossiers/countries/HU.md",
+      "bytes": 16707,
+      "sha256": "75ce1b47a28eaf2cb96db81011ab506b055c9238922313d599c9fbac20e17ac9"
+    },
+    {
+      "path": "knowledge_base/dossiers/countries/IE.md",
+      "bytes": 20553,
+      "sha256": "753b273b6bf2d81cea56e4ac3a28f799035eecffe9d0843604851734945fd56f"
+    },
+    {
+      "path": "knowledge_base/dossiers/countries/IS.md",
+      "bytes": 10524,
+      "sha256": "06a290c4ed9aaa6061c2ab1fcb91b5394f6b0407c322eb43ebb19d5ede9fdf2a"
+    },
+    {
+      "path": "knowledge_base/dossiers/countries/IT.md",
+      "bytes": 25386,
+      "sha256": "331b6efae71791f8b63207c08f1beca10b379309692b785d9077c1f3d59bfd20"
+    },
+    {
+      "path": "knowledge_base/dossiers/countries/LT.md",
+      "bytes": 18719,
+      "sha256": "da2f0efe0729ccc60ea59de7b1e5b62033733e7392207315d348301fa21393e1"
+    },
+    {
+      "path": "knowledge_base/dossiers/countries/LU.md",
+      "bytes": 18313,
+      "sha256": "dd53760afb87c4961dfb8cdcb3ac9c6468488bef4fd4538289154904ab1892b3"
+    },
+    {
+      "path": "knowledge_base/dossiers/countries/LV.md",
+      "bytes": 16770,
+      "sha256": "f4cb98a6b0945ffbc9b949245e48fa9d4c3f9f71e42eac5de8e0a3e97482eb50"
+    },
+    {
+      "path": "knowledge_base/dossiers/countries/MT.md",
+      "bytes": 19259,
+      "sha256": "adcd4c4dc38b5048c43b8e659baf5652012b1fb6dcf7e974a17d0cd5e5e1089c"
+    },
+    {
+      "path": "knowledge_base/dossiers/countries/NL.md",
+      "bytes": 20057,
+      "sha256": "f6139921b0747185ed59ad292225223165552c475a017c965dc6b66693b3bbf9"
+    },
+    {
+      "path": "knowledge_base/dossiers/countries/NO.md",
+      "bytes": 8174,
+      "sha256": "c1e84f62a67e55841336a60620cd6e43725833137a58b900e4b1826f4410569e"
+    },
+    {
+      "path": "knowledge_base/dossiers/countries/PL.md",
+      "bytes": 19711,
+      "sha256": "200c655159a74089dabdc10e51fc75a91b24ce6cd4f90d81cdaefb250c531568"
+    },
+    {
+      "path": "knowledge_base/dossiers/countries/PT.md",
+      "bytes": 18330,
+      "sha256": "a2603679d1ac3abf80686d0884916da28645d25e9c7b617cb6f02e2747893bd8"
+    },
+    {
+      "path": "knowledge_base/dossiers/countries/RO.md",
+      "bytes": 19927,
+      "sha256": "4580d2df2d6234cfb3074c59b987982ba786055d651bbcf864db27c4d6cb31b2"
+    },
+    {
+      "path": "knowledge_base/dossiers/countries/SE.md",
+      "bytes": 15910,
+      "sha256": "fd4b6e1f33bf2b261618127ad0c0ba9635d92ac28faeed258ee0dec4d36c19b2"
+    },
+    {
+      "path": "knowledge_base/dossiers/countries/SI.md",
+      "bytes": 19614,
+      "sha256": "949bf86be5fe383a35f853d41adc5541e85cb6e44441b1306b6c7a9e7b7689f3"
+    },
+    {
+      "path": "knowledge_base/dossiers/countries/SK.md",
+      "bytes": 18056,
+      "sha256": "2d56c5f61a7a56a41a5d9576a0fa6890ec71d870af1ee0b1cc8597e703706d71"
+    },
+    {
+      "path": "knowledge_base/dossiers/countries/UK.md",
+      "bytes": 17240,
+      "sha256": "3defa56734a72e7fb3b82aaee80344b325f3b8abe88929342bf008ac0ec1e033"
+    },
+    {
+      "path": "knowledge_base/dossiers/methodology.md",
+      "bytes": 10303,
+      "sha256": "a2e73348066a7c4be630d8e0ffe4fe51ac68476bf4031f5cc5113838c91f1974"
+    },
+    {
+      "path": "knowledge_base/dossiers/research/research-08e17dfcad90.md",
+      "bytes": 682,
+      "sha256": "8e7406226af8e603ddcb82cd28bcbef1cf797984c281de949bb58f10d84f4af2"
+    },
+    {
+      "path": "knowledge_base/dossiers/research/research-0c4c416e5a52.md",
+      "bytes": 654,
+      "sha256": "b1ff3b624bc6dae69eeaf4d0b6c452189f2cde8141fc257ca20bf9dd57c8899f"
+    },
+    {
+      "path": "knowledge_base/dossiers/research/research-0cc2f8c813ca.md",
+      "bytes": 694,
+      "sha256": "054cd2632e2afb0de798f571d272420bdf0adb5a53219e863f6819168b629fd3"
+    },
+    {
+      "path": "knowledge_base/dossiers/research/research-14755637d82d.md",
+      "bytes": 887,
+      "sha256": "a96d9a77c569ba33338cdbaadfe5ca0fc2bc9c55172672e9f925204efdb36004"
+    },
+    {
+      "path": "knowledge_base/dossiers/research/research-15ab04142e39.md",
+      "bytes": 626,
+      "sha256": "9305fa751a7c6c6e8e40c468c19d93c79b4f0f6f5c0573f7c6b00148c695f6d4"
+    },
+    {
+      "path": "knowledge_base/dossiers/research/research-29c142223887.md",
+      "bytes": 799,
+      "sha256": "bb3d17504b36646a30121c518e5096bbdf8953a01bb73a99836f8aa1f2807d37"
+    },
+    {
+      "path": "knowledge_base/dossiers/research/research-2a2dc28c557b.md",
+      "bytes": 685,
+      "sha256": "19c039f39d1bc7dff004ddcc9b3136d61b6d0306fac67ebf871706730806f8df"
+    },
+    {
+      "path": "knowledge_base/dossiers/research/research-2f4d08325dcc.md",
+      "bytes": 618,
+      "sha256": "a988bc9f5438629d2d8105f1fbbe607aa929045de74016cd372538974517edbd"
+    },
+    {
+      "path": "knowledge_base/dossiers/research/research-4377d78071e4.md",
+      "bytes": 791,
+      "sha256": "4d61444c72de974c63309da53804f6f1b7f6505dc146a160065e4f234b9bfac6"
+    },
+    {
+      "path": "knowledge_base/dossiers/research/research-526d16762ba0.md",
+      "bytes": 699,
+      "sha256": "dacd5d8ee8121889f2ec3f8a00350852e7331bd8bc2212f824bb4e34b55ffe9e"
+    },
+    {
+      "path": "knowledge_base/dossiers/research/research-56deb4ceb5d9.md",
+      "bytes": 795,
+      "sha256": "082472088bce1958c6b001578f8ce2a043aa9682f53aff2015f768754e27fb73"
+    },
+    {
+      "path": "knowledge_base/dossiers/research/research-736c64626ecb.md",
+      "bytes": 738,
+      "sha256": "a1784e0c640b673c7106c89d7be925b41a6a356248110ffe0cfdfef37b834f5b"
+    },
+    {
+      "path": "knowledge_base/dossiers/research/research-7efcdc15c565.md",
+      "bytes": 742,
+      "sha256": "be88799807ec04d5b82aaa3f490d71cbe31d2b8915a714c5677241a444d5dd56"
+    },
+    {
+      "path": "knowledge_base/dossiers/research/research-83b1c45a5b18.md",
+      "bytes": 834,
+      "sha256": "3b243335fc8372ae908efc4eb2bfdedc63ae17f26c388f7899805846d5f6561e"
+    },
+    {
+      "path": "knowledge_base/dossiers/research/research-8d5764953893.md",
+      "bytes": 766,
+      "sha256": "487967d1a0ceba5769dca1277156a5ef9216214c460ab9780294b3b56a80a660"
+    },
+    {
+      "path": "knowledge_base/dossiers/research/research-a4750bd6af28.md",
+      "bytes": 723,
+      "sha256": "1d99373957ce67064302a7b1194667a9e2e24aade9e072bd55ef8537224a2e7c"
+    },
+    {
+      "path": "knowledge_base/dossiers/research/research-b0fca24f9073.md",
+      "bytes": 651,
+      "sha256": "c1f1dff4379923e141071261729a0c3cbbb629b6fc31c75e5557b7d721d8b8e0"
+    },
+    {
+      "path": "knowledge_base/dossiers/research/research-c01c89442203.md",
+      "bytes": 686,
+      "sha256": "e00cd6827fc94d08bf6527971990d405f016381377649c9b32999171bb62bf80"
+    },
+    {
+      "path": "knowledge_base/dossiers/research/research-c0207bdd7066.md",
+      "bytes": 691,
+      "sha256": "cc4b07061bcf21ba21da5bcd5660b318b5769a75ea3ab23efcc7a54afbefeb6b"
+    },
+    {
+      "path": "knowledge_base/dossiers/research/research-c24e7e7dde8f.md",
+      "bytes": 652,
+      "sha256": "1e7a3a3464cc1e105461c09fa0f04e7e53a1f3b566ead568f854b98299a08f9d"
+    },
+    {
+      "path": "knowledge_base/dossiers/research/research-c6b42966bd9e.md",
+      "bytes": 772,
+      "sha256": "921bef63ef7a56d5dd8c8d00387da6212e318b11a5cb42d27975f8dfd4d3ad12"
+    },
+    {
+      "path": "knowledge_base/dossiers/research/research-cc3f5907ff41.md",
+      "bytes": 710,
+      "sha256": "c4aacc68db0bae6d0666336630b95b8f4eb5d66aea0475b729db782ebb89f75a"
+    },
+    {
+      "path": "knowledge_base/dossiers/research/research-d5e65928b4e9.md",
+      "bytes": 608,
+      "sha256": "48b17a841792268ce3af2b577c1e149259d7d492e1523da8428e0733cef8eced"
+    },
+    {
+      "path": "knowledge_base/dossiers/research/research-e4d680e20cfe.md",
+      "bytes": 631,
+      "sha256": "b5595fa8bedf64988fc8299b922476bdb445d68f87e6e6fc48c924b0da3eb1d4"
+    },
+    {
+      "path": "knowledge_base/dossiers/research/research-e6652cc7340e.md",
+      "bytes": 680,
+      "sha256": "257e40c3f81fe3bf9932f59c72eac3128866af38da528028230974ad0babe8c0"
+    },
+    {
+      "path": "knowledge_base/dossiers/research/research-e79db9001c7a.md",
+      "bytes": 699,
+      "sha256": "7d228aeba3b24ce088292e325b523b05c7bf10794240c945c7b9795e7a87bd54"
+    },
+    {
+      "path": "knowledge_base/dossiers/research/research-e8139b2ee5fd.md",
+      "bytes": 793,
+      "sha256": "dafb05713d4ed587b8acce2e0a4139b612cc9e0127e7db01d2a69483c5d89d83"
+    },
+    {
+      "path": "knowledge_base/dossiers/research/research-eaab9a076e3e.md",
+      "bytes": 680,
+      "sha256": "30d5bbd37be2d80489fee7ff4f493d0a6cf831ff6e28847c69e2e9693478dbde"
+    },
+    {
+      "path": "knowledge_base/dossiers/research/research-ed17b307c4a1.md",
+      "bytes": 870,
+      "sha256": "abd1600f8ef5aadaf0fdddb9a19c5db8a139120666da126345c17c9adc246571"
+    },
+    {
+      "path": "knowledge_base/dossiers/research/research-f2bb3938d199.md",
+      "bytes": 780,
+      "sha256": "634ee5451acf79a483e2134e5576e027dd6e934fe821d3c961a61c0ea681af85"
+    },
+    {
+      "path": "knowledge_base/dossiers/research/research-f4f9c71c271e.md",
+      "bytes": 816,
+      "sha256": "f76433b79e2970410bed3318fe66e140c78ff7b7f52a5483f012949657de48eb"
+    },
+    {
+      "path": "knowledge_base/dossiers/sources_by_host/amministrativamente.com-190581.md",
+      "bytes": 438,
+      "sha256": "19fa9b71bc3937da9c16e940a04b21183f3439b2ef8729cd416e7e4da217aa6b"
+    },
+    {
+      "path": "knowledge_base/dossiers/sources_by_host/asocex.es-760120.md",
+      "bytes": 722,
+      "sha256": "4e1b0358d9346e99765030dd8d8b78938c2f04a3a424c0d96e0dcfe0d9085afd"
+    },
+    {
+      "path": "knowledge_base/dossiers/sources_by_host/audit.gov.ie-78750d.md",
+      "bytes": 953,
+      "sha256": "5d1ae22c5cd76b5e4a1a9eb47b31d5843703292d277ff1864525615df59f5adf"
+    },
+    {
+      "path": "knowledge_base/dossiers/sources_by_host/bip.nik.gov.pl-143d75.md",
+      "bytes": 482,
+      "sha256": "22a8d5de63f023b1fd440d60181b3719da9880d290bbafa01003484d78e48710"
+    },
+    {
+      "path": "knowledge_base/dossiers/sources_by_host/boe.es-ec7db0.md",
+      "bytes": 364,
+      "sha256": "bdf209a446f242bf192a11aa0e11ba498ba1120374973b3e708f4b7c80b98abe"
+    },
+    {
+      "path": "knowledge_base/dossiers/sources_by_host/bundesrechnungshof.de-5ace5a.md",
+      "bytes": 2549,
+      "sha256": "e19cf351221f5d90a35d8a0a37f2983bea02063fe1ea5d32221ccf42ce5c52b2"
+    },
+    {
+      "path": "knowledge_base/dossiers/sources_by_host/camaradecomptos.navarra.es-89cb29.md",
+      "bytes": 413,
+      "sha256": "31f9495942e88c85768313e07f43d6b188dee45440b0cfa7ef532d90a21fd537"
+    },
+    {
+      "path": "knowledge_base/dossiers/sources_by_host/camaradecuentasclm.es-794ab2.md",
+      "bytes": 385,
+      "sha256": "383e226960f53368a7adf9c79516f854d6e3ded92c1736422f5489f3f314c9c3"
+    },
+    {
+      "path": "knowledge_base/dossiers/sources_by_host/ccomptes.fr-d7c054.md",
+      "bytes": 510,
+      "sha256": "42416997432563df28daef59cb37c6e9b7a808c8cb4c79bd9b124bf9893e90dd"
+    },
+    {
+      "path": "knowledge_base/dossiers/sources_by_host/cdn.rigsrevisionen.dk-be30a4.md",
+      "bytes": 424,
+      "sha256": "a60a58aa49394e4d02089030a8b55ad6068677ccbebc7dbda0e0283591363cfb"
+    },
+    {
+      "path": "knowledge_base/dossiers/sources_by_host/cdn2.gopublic.dk-72efac.md",
+      "bytes": 432,
+      "sha256": "07a573af0564d96b65e1b675de024ed86ae4c3f470ec3405fe56692f9ef198e7"
+    },
+    {
+      "path": "knowledge_base/dossiers/sources_by_host/cour-des-comptes.public.lu-3667e6.md",
+      "bytes": 2109,
+      "sha256": "7269a7f8c6b0184203148308334e601c4e634cfb0e3d2d3f9638564376ad7b27"
+    },
+    {
+      "path": "knowledge_base/dossiers/sources_by_host/diariodarepublica.pt-0aadf7.md",
+      "bytes": 565,
+      "sha256": "2cf656ae9863b03c735e0dd7a30983dfc1e7849091e0836644a2f8d74bf04b29"
+    },
+    {
+      "path": "knowledge_base/dossiers/sources_by_host/digital-strategy.ec.europa.eu-4a109a.md",
+      "bytes": 598,
+      "sha256": "e033387e817fcfff794c9af0189f37d34af5977ad8c97656a335b7a5d15313fe"
+    },
+    {
+      "path": "knowledge_base/dossiers/sources_by_host/docs.italia.it-29ded9.md",
+      "bytes": 502,
+      "sha256": "8927bd0da82990c292c302f17219693860a9262b89eee3f4adb2385558c76f22"
+    },
+    {
+      "path": "knowledge_base/dossiers/sources_by_host/documenti.camera.it-1ef189.md",
+      "bytes": 527,
+      "sha256": "584f72946c9e3efc4b9ed16e96fb9aaed3168788342f1785031767dca9c5e6c5"
+    },
+    {
+      "path": "knowledge_base/dossiers/sources_by_host/doi.org-c99fa6.md",
+      "bytes": 1676,
+      "sha256": "55351cb6334f8b021565948ef4e420f1a82350626088e6689ba021b811da8eb8"
+    },
+    {
+      "path": "knowledge_base/dossiers/sources_by_host/e-sbirka.gov.cz-588c00.md",
+      "bytes": 407,
+      "sha256": "b4ca5ea6067c2606329e50ba3b7af96949d33000c1a126e35dfa67881027fdb8"
+    },
+    {
+      "path": "knowledge_base/dossiers/sources_by_host/econtas.tcontas.pt-205771.md",
+      "bytes": 425,
+      "sha256": "db1fa23d65fac1e52be5a00d502a8f590915b8fca8ee16c53f82d771a7f71789"
+    },
+    {
+      "path": "knowledge_base/dossiers/sources_by_host/en.philenews.com-7e7413.md",
+      "bytes": 962,
+      "sha256": "5e0ce69885091c4b694ed591fc8944eb02081b787abca07cf835765a879b948e"
+    },
+    {
+      "path": "knowledge_base/dossiers/sources_by_host/english.rekenkamer.nl-5fff00.md",
+      "bytes": 1302,
+      "sha256": "00e4aa5b1bd4ee2c67c4d48d327467d9558a178cf113012698e02580a50b7bd3"
+    },
+    {
+      "path": "knowledge_base/dossiers/sources_by_host/eur-lex.europa.eu-ceb285.md",
+      "bytes": 1020,
+      "sha256": "9887dc7a91739b240d4d5fd7c4480896b7efb27e4be55bb3c295d374863a84bd"
+    },
+    {
+      "path": "knowledge_base/dossiers/sources_by_host/eurorai.org-71bebc.md",
+      "bytes": 387,
+      "sha256": "3a89ed9477e0f06881b27e4843df2e30abd86ecdc4eddf0c8de2422510f51e09"
+    },
+    {
+      "path": "knowledge_base/dossiers/sources_by_host/eurosai-it.org-223d4b.md",
+      "bytes": 5406,
+      "sha256": "b124c9bc78dd5d5c9cbd980bba25d8b0783caaaaad512ac8f78863774f681d56"
+    },
+    {
+      "path": "knowledge_base/dossiers/sources_by_host/finlex.fi-a5cdab.md",
+      "bytes": 490,
+      "sha256": "4921bb6205e795505bbb8117535d7d4a4d9d3a6868fa657116ca41ede3413e0f"
+    },
+    {
+      "path": "knowledge_base/dossiers/sources_by_host/hkee-tvcp.eus-73a831.md",
+      "bytes": 397,
+      "sha256": "00cb27e194f7927abbb486699ed3f7e279a950e5c750e68fa8c2fc64018ae18a"
+    },
+    {
+      "path": "knowledge_base/dossiers/sources_by_host/interoperable-europe.ec.europa.eu-509cd7.md",
+      "bytes": 487,
+      "sha256": "d0c3c20d495234d2090b25755006d90a4e21951b5f58f456f557165fdd7418dd"
+    },
+    {
+      "path": "knowledge_base/dossiers/sources_by_host/isap.sejm.gov.pl-733e83.md",
+      "bytes": 442,
+      "sha256": "6690280535c651856ba753ff107a6ae0f02a0653d825684862e4d4746635cb6d"
+    },
+    {
+      "path": "knowledge_base/dossiers/sources_by_host/link.springer.com-72abc5.md",
+      "bytes": 484,
+      "sha256": "f91c3111f779ab13e6c7324f2a7bbcd72e4a35ea606d3084a29c37c4a821f71b"
+    },
+    {
+      "path": "knowledge_base/dossiers/sources_by_host/lrh.sachsen-anhalt.de-7e5324.md",
+      "bytes": 378,
+      "sha256": "440223b982d62fc66e30347fb48a117d2dd8d33f7b828d6fa0f13e6d396625ea"
+    },
+    {
+      "path": "knowledge_base/dossiers/sources_by_host/lrvk.gov.lv-42069e.md",
+      "bytes": 458,
+      "sha256": "387a38c20b5495149855c721aaa027e5d9d1c9adb7b0b0fcd82c2154fcdf2174"
+    },
+    {
+      "path": "knowledge_base/dossiers/sources_by_host/maint.gouvernement.lu-61f252.md",
+      "bytes": 403,
+      "sha256": "1160814599feb0a0c7396246e5fd1b5597bbbad0df5169a29f0008d9c7334297"
+    },
+    {
+      "path": "knowledge_base/dossiers/sources_by_host/methodology.eca.europa.eu-1069d7.md",
+      "bytes": 838,
+      "sha256": "c0f573c371254e71063041d996ecae7c4b3c3d7e5cea01403a725560edc19602"
+    },
+    {
+      "path": "knowledge_base/dossiers/sources_by_host/nao.gov.mt-2e13c2.md",
+      "bytes": 3481,
+      "sha256": "7255a2a24cbbddf58f14046219a283b8be89d18d1a45bb5f5959eb0ae6a498cc"
+    },
+    {
+      "path": "knowledge_base/dossiers/sources_by_host/njt.jog.gov.hu-dd1f1b.md",
+      "bytes": 386,
+      "sha256": "f3a4a065fb1071f6ef30275b8af6134263c11bd156ec358d078f367e3340d305"
+    },
+    {
+      "path": "knowledge_base/dossiers/sources_by_host/nku.cz-a6cc64.md",
+      "bytes": 480,
+      "sha256": "3ee7ce48835d1f01bd34613deec3741dd81459d973fde36659cf0685f1e10f65"
+    },
+    {
+      "path": "knowledge_base/dossiers/sources_by_host/old.ladige.it-015d6b.md",
+      "bytes": 527,
+      "sha256": "cd5f4035f1fcec7f0cf5b0aec1919bd61948dd5b0ead731fc3b55df264b8e612"
+    },
+    {
+      "path": "knowledge_base/dossiers/sources_by_host/op.europa.eu-aa959c.md",
+      "bytes": 3310,
+      "sha256": "f29b1fb12ac4e0ba0f6b38547c3b021bc905a25043c9e0435fc7b9ab2e86e4d7"
+    },
+    {
+      "path": "knowledge_base/dossiers/sources_by_host/opensource1st.eu-ba923b.md",
+      "bytes": 11490,
+      "sha256": "897524d12a68c4bc6a5fb8921d024f2c93951d03d4afad896b3be5bb107dead7"
+    },
+    {
+      "path": "knowledge_base/dossiers/sources_by_host/orh.bayern.de-571262.md",
+      "bytes": 490,
+      "sha256": "d03ed76296845e9588d149f3813d7541d4aba618460c374f81a4e6d14a26769a"
+    },
+    {
+      "path": "knowledge_base/dossiers/sources_by_host/participationcitoyenne.ccomptes.fr-cbd61a.md",
+      "bytes": 378,
+      "sha256": "7045ffdfacf6fae72e7829416df3ddc2333d7676aa2c55d3b1202f707adc4473"
+    },
+    {
+      "path": "knowledge_base/dossiers/sources_by_host/rechnungshof.baden-wuerttemberg.de-d37c17.md",
+      "bytes": 1731,
+      "sha256": "f77bbf62ddbba1fa09d842a2cbfae4e6f83a92d9429bd4e5194b8ca65802585a"
+    },
+    {
+      "path": "knowledge_base/dossiers/sources_by_host/rechnungshof.gv.at-1bf2fc.md",
+      "bytes": 1136,
+      "sha256": "1913a510bd75105af691d35c7de469127d313801ff66d0bdf657a4ff378441c3"
+    },
+    {
+      "path": "knowledge_base/dossiers/sources_by_host/rechnungshof.rlp.de-ce2dee.md",
+      "bytes": 767,
+      "sha256": "0e0f4b03184e03472ac9bd12cc55f5220acc8e012609e5348b0054de4da590f2"
+    },
+    {
+      "path": "knowledge_base/dossiers/sources_by_host/ren.is-a9f5b7.md",
+      "bytes": 1389,
+      "sha256": "10c6dc68f34ae9d6830d1bc6903bbcf2b146ddde2c7ba1e25b906268d9281847"
+    },
+    {
+      "path": "knowledge_base/dossiers/sources_by_host/revisedacts.lawreform.ie-5a8696.md",
+      "bytes": 453,
+      "sha256": "b1a0f19a09a8f03f1f646fcc5d1e6608686c2ce0ef4fe4ffc9ca5f4aa97101c1"
+    },
+    {
+      "path": "knowledge_base/dossiers/sources_by_host/riigikontroll.ee-2cbec0.md",
+      "bytes": 475,
+      "sha256": "3511856266b35755e4bfaf5af8d7ca988837add532de10ac76a36067bc22d1f0"
+    },
+    {
+      "path": "knowledge_base/dossiers/sources_by_host/sede.tcu.es-27be72.md",
+      "bytes": 431,
+      "sha256": "008c800eb6a5281edd1cd9dd682ac9f906c208c0b1041afe0f677a6fd5bd1a19"
+    },
+    {
+      "path": "knowledge_base/dossiers/sources_by_host/signalement.ccomptes.fr-f6e8dd.md",
+      "bytes": 482,
+      "sha256": "74008d1739ba693c8c42884ac8c6c8c214be794fae7748772e44d189b3a32148"
+    },
+    {
+      "path": "knowledge_base/dossiers/sources_by_host/skr.se-9f78f7.md",
+      "bytes": 435,
+      "sha256": "0b1c13432c29fb36135c51072229b7ea863a67e169ee8545c4a13ca8e5e10a4e"
+    },
+    {
+      "path": "knowledge_base/dossiers/sources_by_host/tcu.es-62c69e.md",
+      "bytes": 370,
+      "sha256": "1efdaf603dbc1662197db1e9d2911c39d2a81f7075998c73c484eac4c9f5a460"
+    },
+    {
+      "path": "knowledge_base/dossiers/sources_by_host/vpt.lrv.lt-6bb40c.md",
+      "bytes": 741,
+      "sha256": "e09350cb69b38f2a55cf6720ac42201227ba3478b71264488b98ad1cbb8777f5"
+    },
+    {
+      "path": "knowledge_base/dossiers/sources_by_host/vtmis.bg-7b7f8e.md",
+      "bytes": 409,
+      "sha256": "e45996b8c60227c8472fcb8f44027c2e986257c792a48f44658417b49d11b6a7"
+    },
+    {
+      "path": "knowledge_base/dossiers/sources_by_host/vtv.fi-0febcb.md",
+      "bytes": 5975,
+      "sha256": "79c1a9fbd485f1804972cb3c7707ef7accc8eb3a218f28ece2822b62e16629d2"
+    },
+    {
+      "path": "knowledge_base/dossiers/sources_by_host/wdocs-pub.chd.lu-8ce391.md",
+      "bytes": 1033,
+      "sha256": "f6161b3ba5fcd665a2571f2573c553e1118fa35c4bcaa40dcc02e042bb000edc"
+    },
+    {
+      "path": "knowledge_base/dossiers/sources_by_host/www.acuentascanarias.org-b1f203.md",
+      "bytes": 383,
+      "sha256": "88ea4913a427640febfc0db6f8ea66e24b14676506deef06fb5944e7809831d0"
+    },
+    {
+      "path": "knowledge_base/dossiers/sources_by_host/www.agid.gov.it-6b5fbd.md",
+      "bytes": 487,
+      "sha256": "797348e4416a5da21332437e98084b307ea98e300aa57e2a1b899461a408f60d"
+    },
+    {
+      "path": "knowledge_base/dossiers/sources_by_host/www.asz.hu-b89ac4.md",
+      "bytes": 3319,
+      "sha256": "56cf0ada504ab21efbdae9d63f90c7e025c3e4f35ae550506eeaa8af4e1dc880"
+    },
+    {
+      "path": "knowledge_base/dossiers/sources_by_host/www.audit.gov.cy-2bd2c8.md",
+      "bytes": 2099,
+      "sha256": "d74ee33bdb483c61eb122db2cdd4da1b2a0831ae2c54399a8b6c8428e64c5340"
+    },
+    {
+      "path": "knowledge_base/dossiers/sources_by_host/www.audit.gov.ie-c86eab.md",
+      "bytes": 3986,
+      "sha256": "09cbcb0217d39606b06d6078298465f67ff3ef6be74f8b3e5a7bd1af7a800862"
+    },
+    {
+      "path": "knowledge_base/dossiers/sources_by_host/www.bcucluj.ro-d77cf7.md",
+      "bytes": 468,
+      "sha256": "7d1089d6df42145c263d4f73a6f69f90006abf697d2abcff218b4e1b9685c461"
+    },
+    {
+      "path": "knowledge_base/dossiers/sources_by_host/www.berlin.de-639497.md",
+      "bytes": 365,
+      "sha256": "593bba8759df9c092c9b27d75daf5dbe70c01d7b6b31472bc248b39e39242f8d"
+    },
+    {
+      "path": "knowledge_base/dossiers/sources_by_host/www.bilancioecontabilita.it-e14acb.md",
+      "bytes": 584,
+      "sha256": "d62fe490b4cbf0e85c6c3b968f8723a4be796416a69f5941c40120f18bbee5a7"
+    },
+    {
+      "path": "knowledge_base/dossiers/sources_by_host/www.brocardi.it-6e8db0.md",
+      "bytes": 482,
+      "sha256": "075fc273833967c3029fbc1ac8e8d2123d29c83696cff7797e4b036d6bf0aca7"
+    },
+    {
+      "path": "knowledge_base/dossiers/sources_by_host/www.bulnao.government.bg-cb63bd.md",
+      "bytes": 4031,
+      "sha256": "6006a9fa89eca12c3b3be51df7a94671af9259abf6ee8fbc2fcdf2812271f6cb"
+    },
+    {
+      "path": "knowledge_base/dossiers/sources_by_host/www.camaracuentasaragon.es-675185.md",
+      "bytes": 384,
+      "sha256": "b0e1f2ab77d360e7a52cc0cc5cb93f04fedb16755a75cf4c9ecf45094c013f7f"
+    },
+    {
+      "path": "knowledge_base/dossiers/sources_by_host/www.camaradecuentasmadrid.org-72711e.md",
+      "bytes": 405,
+      "sha256": "cf9f49f6da1472fbe3c9532bd68907a386cb0b4245b82005654bfce588be7b5c"
+    },
+    {
+      "path": "knowledge_base/dossiers/sources_by_host/www.ccomptes.fr-530060.md",
+      "bytes": 4502,
+      "sha256": "413f49a7d991462b9d849911aabd4ee67dcb039f5976459de3f55c36c1b8c6f6"
+    },
+    {
+      "path": "knowledge_base/dossiers/sources_by_host/www.ccontasgalicia.es-ae12e7.md",
+      "bytes": 374,
+      "sha256": "1dfda75f0ca1f090f8d603c5fd7f51fcd30139fb175c8d18f08b1c8a52e0ca15"
+    },
+    {
+      "path": "knowledge_base/dossiers/sources_by_host/www.ccpa-journal.eu-e13688.md",
+      "bytes": 474,
+      "sha256": "17cb66a03c34a7a6e6f270782bd813f1c1d0d482f3980d050be5a4cdf26717e0"
+    },
+    {
+      "path": "knowledge_base/dossiers/sources_by_host/www.ccrek.be-ff6dec.md",
+      "bytes": 3032,
+      "sha256": "8128142036937849aee48b216d76981359794d4babe4d326d4553d772ba7f72a"
+    },
+    {
+      "path": "knowledge_base/dossiers/sources_by_host/www.ccuentas.es-5fb5e2.md",
+      "bytes": 365,
+      "sha256": "4a4951a5a04fdc18a4b196c63ad4feaec256d765d4cc17c2a62d905228050842"
+    },
+    {
+      "path": "knowledge_base/dossiers/sources_by_host/www.congreso.es-543f09.md",
+      "bytes": 1120,
+      "sha256": "1490a1fb5d86652b0a88f7c2e0d93159fc6bfd770fa1c15436c5ae5b24e31a75"
+    },
+    {
+      "path": "knowledge_base/dossiers/sources_by_host/www.consejodecuentas.es-70b277.md",
+      "bytes": 387,
+      "sha256": "ce320ca05d79d1f1e1c85bb6018494184ca7ad43be38a2d6bb85b653fc302238"
+    },
+    {
+      "path": "knowledge_base/dossiers/sources_by_host/www.corteconti.it-4023eb.md",
+      "bytes": 1442,
+      "sha256": "d2b75bb1db70d1024360f0a8e03820a50ac7e572b4c7d63ed6fc255d7e50c6ab"
+    },
+    {
+      "path": "knowledge_base/dossiers/sources_by_host/www.cour-des-comptes.lu-0f651a.md",
+      "bytes": 464,
+      "sha256": "a4ad8f31f03a21e4e9a8cab45eaa409eca3c65553ac0525ab9607f146b6c62fc"
+    },
+    {
+      "path": "knowledge_base/dossiers/sources_by_host/www.curteadeconturi.ro-e530e9.md",
+      "bytes": 4005,
+      "sha256": "6a46e99105a14cd9c58f734a04afa0ba505b511f3cfa842025f5c19cad06a4be"
+    },
+    {
+      "path": "knowledge_base/dossiers/sources_by_host/www.cyprus-mail.com-d7c0c3.md",
+      "bytes": 448,
+      "sha256": "2a6f588f0b70d4b25a894beeed487b6349fd899e1c2c4dfd5de62d60e7fbefb1"
+    },
+    {
+      "path": "knowledge_base/dossiers/sources_by_host/www.dekamer.be-84abfb.md",
+      "bytes": 415,
+      "sha256": "d44e7a0588275d07cbb6eb012320f52febf7f93d28d66e5181b3fbbbfcd5ddfa"
+    },
+    {
+      "path": "knowledge_base/dossiers/sources_by_host/www.eca.europa.eu-fe093e.md",
+      "bytes": 2763,
+      "sha256": "78a6edcd2656b27a893b1013a2609db76a635113c8a3cdafa318fda20d71d606"
+    },
+    {
+      "path": "knowledge_base/dossiers/sources_by_host/www.efk.admin.ch-5e9c2f.md",
+      "bytes": 2063,
+      "sha256": "0bf1dd9bb61c097a45a1462bcb7942c521d9e1ea02ab69e82102a672662bd166"
+    },
+    {
+      "path": "knowledge_base/dossiers/sources_by_host/www.elections.im.dk-5474a2.md",
+      "bytes": 451,
+      "sha256": "139147ad5863be7bb9752d8fa68fccbb55ae2e226fbba1a36c91c9aa7f7ad45d"
+    },
+    {
+      "path": "knowledge_base/dossiers/sources_by_host/www.elsyn.gr-dbd554.md",
+      "bytes": 2666,
+      "sha256": "7e50dfe84f5e37f9b4fe655f16753ac40b7756d8653ad4a9f23a041cbc320199"
+    },
+    {
+      "path": "knowledge_base/dossiers/sources_by_host/www.emerald.com-3270b2.md",
+      "bytes": 594,
+      "sha256": "4eb8f8f7a2dc1a3e756315e83eceddd75818ba89c3f1c8a8e4d280706a89ce6c"
+    },
+    {
+      "path": "knowledge_base/dossiers/sources_by_host/www.europarl.europa.eu-2a1970.md",
+      "bytes": 465,
+      "sha256": "2936175d07264e8b6ac7685f584f901dcb4d04847826d689fe9f9b429cf348d3"
+    },
+    {
+      "path": "knowledge_base/dossiers/sources_by_host/www.eurosai.org-49ca96.md",
+      "bytes": 865,
+      "sha256": "ade7ec05ec27e0caff50b3e2780c53107cf822756802ff7fd8eb6a9b076aa5a0"
+    },
+    {
+      "path": "knowledge_base/dossiers/sources_by_host/www.fsr.dk-7023e5.md",
+      "bytes": 461,
+      "sha256": "bed60974926bcc1c9cbbbeca975554c58c38ccfc1487224a67cb6837d75735f9"
+    },
+    {
+      "path": "knowledge_base/dossiers/sources_by_host/www.gesetze-im-internet.de-bb9fe3.md",
+      "bytes": 1115,
+      "sha256": "f28b41b25af224633ae83257a3b931b23fbdb244583ca6e2172a0190a80c2126"
+    },
+    {
+      "path": "knowledge_base/dossiers/sources_by_host/www.gov.cy-544c48.md",
+      "bytes": 485,
+      "sha256": "24257e55d90aaa7d7e6c1fe0c8960e259d8d5d9742950e1570b3ec3f05f40d81"
+    },
+    {
+      "path": "knowledge_base/dossiers/sources_by_host/www.gov.uk-fe0219.md",
+      "bytes": 500,
+      "sha256": "6498cefa290b498aef53354ec9931e8f69e67c9aca8b4529e90fecf52ccd2fd0"
+    },
+    {
+      "path": "knowledge_base/dossiers/sources_by_host/www.hamburg.de-fd748c.md",
+      "bytes": 881,
+      "sha256": "16b35b11529ab93878d8fcdd57df7f87c969a39f7871ff71560c50e599645381"
+    },
+    {
+      "path": "knowledge_base/dossiers/sources_by_host/www.immediato.net-4254c7.md",
+      "bytes": 574,
+      "sha256": "938f9b73c5c78dad1e0daff4189020e15a213710433838b2204e150a913111b6"
+    },
+    {
+      "path": "knowledge_base/dossiers/sources_by_host/www.intosai.org-ccdac4.md",
+      "bytes": 414,
+      "sha256": "8cf89c03e2f1667b1e3bdd259f9d29644b45853eb118ca563f3504dcbb16653b"
+    },
+    {
+      "path": "knowledge_base/dossiers/sources_by_host/www.irpa.eu-e28966.md",
+      "bytes": 392,
+      "sha256": "edc236db870b80d13701bcd3e0c6149f8c834e93b78cdf9048daf934857124df"
+    },
+    {
+      "path": "knowledge_base/dossiers/sources_by_host/www.iub.gov.lv-2e23c7.md",
+      "bytes": 400,
+      "sha256": "e71ccb895682db74c755e74538730fc4dced0e7f9835ec5c17951bc1ed94d3a8"
+    },
+    {
+      "path": "knowledge_base/dossiers/sources_by_host/www.legislation.gov.uk-9fb02d.md",
+      "bytes": 437,
+      "sha256": "e33339793fac32714a387decf45a79893618d43a16081f97748b71f50c647750"
+    },
+    {
+      "path": "knowledge_base/dossiers/sources_by_host/www.lrh-brandenburg.de-1c9034.md",
+      "bytes": 377,
+      "sha256": "18963d29b35ad856afd02b565713808b837b9d7814dc29f5c49bf29053c5c2b6"
+    },
+    {
+      "path": "knowledge_base/dossiers/sources_by_host/www.lrh-mv.de-9ad6fb.md",
+      "bytes": 370,
+      "sha256": "1f9c39706ef70cca922fbe445a466f7643f968f30bc2dbde6e5aa9ad3f977580"
+    },
+    {
+      "path": "knowledge_base/dossiers/sources_by_host/www.lrh.niedersachsen.de-52c746.md",
+      "bytes": 388,
+      "sha256": "c18b51eb6b7d8d8d34097cff1dc9b0a778f08c6f41aa40f33c229e52a8581495"
+    },
+    {
+      "path": "knowledge_base/dossiers/sources_by_host/www.lrh.nrw.de-076a08.md",
+      "bytes": 369,
+      "sha256": "6f41822a4081e9408961fed571bda07781de390ba7f4bee6807809c02ddaace5"
+    },
+    {
+      "path": "knowledge_base/dossiers/sources_by_host/www.lrh.schleswig-holstein.de-329029.md",
+      "bytes": 398,
+      "sha256": "179f4eafdd1077949f48ea6bb5dbd93d3705206c4b9949fc4519f946c84723fe"
+    },
+    {
+      "path": "knowledge_base/dossiers/sources_by_host/www.lrvk.gov.lv-e66311.md",
+      "bytes": 2359,
+      "sha256": "f97d77dc8f43a5b271b1cde3bcb3545d3794385b33db4a09ad4ecc7169cbc999"
+    },
+    {
+      "path": "knowledge_base/dossiers/sources_by_host/www.nao.org.uk-324dab.md",
+      "bytes": 3915,
+      "sha256": "85d8378b8bbd50b2ddf5d827cb1288769144d129e06aa1d6d19cef7b3e42968f"
+    },
+    {
+      "path": "knowledge_base/dossiers/sources_by_host/www.nik.gov.pl-3d1298.md",
+      "bytes": 3801,
+      "sha256": "a2124128cedc1dc57d708f979e28c37934642ae2dc089d1ad071f44ad274f6a6"
+    },
+    {
+      "path": "knowledge_base/dossiers/sources_by_host/www.nku.cz-69bf7b.md",
+      "bytes": 3418,
+      "sha256": "d1f940df8a12f906133961fc7fd05961bb9b56e59bc81b886fbd7669f641de4e"
+    },
+    {
+      "path": "knowledge_base/dossiers/sources_by_host/www.nku.gov.sk-ae9933.md",
+      "bytes": 3905,
+      "sha256": "0c209d1a3e802e1292282f287ecd2dc135712574ae36c7803505f30264387a65"
+    },
+    {
+      "path": "knowledge_base/dossiers/sources_by_host/www.oecd.org-91cf76.md",
+      "bytes": 530,
+      "sha256": "8d58b6de37113badadfff7e1cd977852e35ae5d3a22d203003836a5a533770c5"
+    },
+    {
+      "path": "knowledge_base/dossiers/sources_by_host/www.orh.bayern.de-2c0f5a.md",
+      "bytes": 370,
+      "sha256": "b4784e6975750b01257c1eb20e6e512e180b90620ef21e0724dced95c26a611f"
+    },
+    {
+      "path": "knowledge_base/dossiers/sources_by_host/www.psc-intosai.org-802d3a.md",
+      "bytes": 848,
+      "sha256": "73df978fb0d6eb6dca0157d1597bad4e9e9b0b96347873df0a98f107aefd3c90"
+    },
+    {
+      "path": "knowledge_base/dossiers/sources_by_host/www.rechnungshof-hessen.de-5c4f66.md",
+      "bytes": 378,
+      "sha256": "0ecf9f5ea2dc5e220526c88e9a7250faa8221ec4bafd88d674bd1dcc3d55b42f"
+    },
+    {
+      "path": "knowledge_base/dossiers/sources_by_host/www.rechnungshof.bremen.de-e44fab.md",
+      "bytes": 396,
+      "sha256": "501fac2b00a7dee42194eccc2b12e89355fb75553496ca04bedb6a47d3d0dfa1"
+    },
+    {
+      "path": "knowledge_base/dossiers/sources_by_host/www.rechnungshof.gv.at-74a8bd.md",
+      "bytes": 2498,
+      "sha256": "29dfb049d66617afa54116521b19fdb3b6b4934bfcfeae0babe2a1c2d5562e18"
+    },
+    {
+      "path": "knowledge_base/dossiers/sources_by_host/www.rechnungshof.saarland.de-d21dbc.md",
+      "bytes": 386,
+      "sha256": "4ccf186ffe28b5dbaf8e14c7d3272c0ab9cce33ccbf0e46a0aed55cc70918af1"
+    },
+    {
+      "path": "knowledge_base/dossiers/sources_by_host/www.rechnungshof.sachsen.de-1e9f46.md",
+      "bytes": 382,
+      "sha256": "24d705001a5cd285c7ed841e8df1f9895c8e1d0caea809f3dec3ddf5ace8a2f2"
+    },
+    {
+      "path": "knowledge_base/dossiers/sources_by_host/www.rechnungshof.thueringen.de-130bc5.md",
+      "bytes": 386,
+      "sha256": "33e193d81110f3d71991d7ed4fffbb7327ff71e385d8ecd69e0ce1d50f0dd272"
+    },
+    {
+      "path": "knowledge_base/dossiers/sources_by_host/www.rekenkamer.nl-2b9033.md",
+      "bytes": 2694,
+      "sha256": "24f2eac4cc505a7113bb48e2f0cdb004d619825157051010ef5d34f5316ec0e5"
+    },
+    {
+      "path": "knowledge_base/dossiers/sources_by_host/www.rekenkamers.nl-bb9467.md",
+      "bytes": 779,
+      "sha256": "41b763a6eabd7f1a370d51e163dad6cd6a810f38d4800365d6a45cacbf62d421"
+    },
+    {
+      "path": "knowledge_base/dossiers/sources_by_host/www.revizija.hr-fef915.md",
+      "bytes": 2345,
+      "sha256": "3e58cbb96a384419d91846bb500a20d411bcbe01e70aac83c4971f58585b6844"
+    },
+    {
+      "path": "knowledge_base/dossiers/sources_by_host/www.rigsrevisionen.dk-fb8be8.md",
+      "bytes": 1642,
+      "sha256": "753fa48e1b6a900d297a9e9f09d2eb552c7588ecf285b77a7c670ee0745ab4e8"
+    },
+    {
+      "path": "knowledge_base/dossiers/sources_by_host/www.riigikontroll.ee-48dec3.md",
+      "bytes": 2993,
+      "sha256": "547e285ecd2544f4c3318efb36689db6856bf5b88d454c416f26f4078427a900"
+    },
+    {
+      "path": "knowledge_base/dossiers/sources_by_host/www.riksrevisionen.se-a0c7cc.md",
+      "bytes": 2964,
+      "sha256": "a3e99afbafeb61ead919ec1a22a583193ac213e14f06c503a20c7ba284941603"
+    },
+    {
+      "path": "knowledge_base/dossiers/sources_by_host/www.riksrevisjonen.no-47a19e.md",
+      "bytes": 1604,
+      "sha256": "c0dd9c753f0b7a45a8b8d8de77aacba8e27c48f1ef15006465fe53aea36b69e5"
+    },
+    {
+      "path": "knowledge_base/dossiers/sources_by_host/www.rs-rs.si-3d51f3.md",
+      "bytes": 3689,
+      "sha256": "5e074ed735d64d4eeac222d0b27705909dcc6f291668bb2a3b509449fb0949de"
+    },
+    {
+      "path": "knowledge_base/dossiers/sources_by_host/www.saeima.lv-b9647f.md",
+      "bytes": 545,
+      "sha256": "e4e0040154209e5bfba8a5cca24f0c6c90d87f52fa8e4385b1904a048128ed9f"
+    },
+    {
+      "path": "knowledge_base/dossiers/sources_by_host/www.salzburg.gv.at-adb698.md",
+      "bytes": 478,
+      "sha256": "26c229cdb766c5be8bed90ab00a7d04316971f60faeb31d2c3204b9cde39e1d3"
+    },
+    {
+      "path": "knowledge_base/dossiers/sources_by_host/www.sciencedirect.com-036945.md",
+      "bytes": 523,
+      "sha256": "83293a5417da5075f164bcd86fe0deb45be7ae846474c7d23c0bbe5c552f22d8"
+    },
+    {
+      "path": "knowledge_base/dossiers/sources_by_host/www.sindicastur.es-be5572.md",
+      "bytes": 388,
+      "sha256": "c3483f433533841c66ce369dc4a6ddb1ca8c705386aecb76e051692779438024"
+    },
+    {
+      "path": "knowledge_base/dossiers/sources_by_host/www.sindicatura.cat-eec88c.md",
+      "bytes": 376,
+      "sha256": "d0ccc95d9bfcb65165566d77b89d5d9586c45bdf63b1bd6e631b487458bd4999"
+    },
+    {
+      "path": "knowledge_base/dossiers/sources_by_host/www.sindicaturaib.org-1650e0.md",
+      "bytes": 388,
+      "sha256": "5d84d49e9c54269b3fbd05686e3c623c0ea3a43389eb4a531b9c6a51d3f671d5"
+    },
+    {
+      "path": "knowledge_base/dossiers/sources_by_host/www.sindicom.gva.es-220d62.md",
+      "bytes": 390,
+      "sha256": "37f8b8e83ebd2b57251366b1a15a74be35b070c53da209841181e061a4dfe608"
+    },
+    {
+      "path": "knowledge_base/dossiers/sources_by_host/www.slov-lex.sk-093265.md",
+      "bytes": 402,
+      "sha256": "b7324aca7dfbf9402613ac7402ba0fcce9f25af07710a5cdf1253fab7464290c"
+    },
+    {
+      "path": "knowledge_base/dossiers/sources_by_host/www.tcontas.pt-2850ab.md",
+      "bytes": 2768,
+      "sha256": "88cbec778e4f5435f59423181e9c334f54f962b7f5a91890525c1606d42e4141"
+    },
+    {
+      "path": "knowledge_base/dossiers/sources_by_host/www.tcu.es-d5252f.md",
+      "bytes": 2366,
+      "sha256": "77e2889bb4f6fca5e14f21ec1800f2a30f9f5d013a107de706b1753463c28e79"
+    },
+    {
+      "path": "knowledge_base/dossiers/sources_by_host/www.tenderned.nl-ef3997.md",
+      "bytes": 469,
+      "sha256": "04f9de387a982461df8d80c63c3efb4d69a62a1122426e6bf82d901f6d4cb304"
+    },
+    {
+      "path": "knowledge_base/dossiers/sources_by_host/www.tirol.gv.at-6a395f.md",
+      "bytes": 458,
+      "sha256": "7bc79d5366883acbb1d3416047f2822454876384940e8c93cbf3d661a74eb5a7"
+    },
+    {
+      "path": "knowledge_base/dossiers/sources_by_host/www.uk.rigsrevisionen.dk-10ca3a.md",
+      "bytes": 1554,
+      "sha256": "cd2b50f1075a6346864240732b2e8f0e8c617b56ab2efdcc3265bd113aa898a7"
+    },
+    {
+      "path": "knowledge_base/dossiers/sources_by_host/www.utgjiu.ro-9dbc51.md",
+      "bytes": 477,
+      "sha256": "bb4b79a6a79183e91c16b545b39816e36976be43eb18f12514e0328f7388fb3b"
+    },
+    {
+      "path": "knowledge_base/dossiers/sources_by_host/www.valstybeskontrole.lt-6088b7.md",
+      "bytes": 3916,
+      "sha256": "595d12a0725f38b73ea71172854065f6028ac57dd9d9b6a3e714c65e4e644b4d"
+    },
+    {
+      "path": "knowledge_base/dossiers/sources_by_host/www8.brocardi.it-3069c2.md",
+      "bytes": 485,
+      "sha256": "d684b80e19b259b31b4b8183a53014459e12e0ef668687fe18c61c667f5afb55"
+    },
+    {
+      "path": "knowledge_base/dossiers/verified_core_sources.md",
+      "bytes": 4569,
+      "sha256": "b28e4587f3db4e6eaf4a5c5d208a76b3d3d268277fd464952d3d5580f69d2cfe"
+    },
+    {
+      "path": "knowledge_base/knowledge.sqlite",
+      "bytes": 4251648,
+      "sha256": "b04e0ebc78cca061a6b8d485fc01b404f29b09ce3f6b6716820b76db435180d5"
+    },
+    {
+      "path": "knowledge_base/rag_corpus_complete.jsonl",
+      "bytes": 1074079,
+      "sha256": "c8e22f0f5188a12867e917a117b608287753786c3f3ea8422a81ecb90d6c50e5"
+    },
+    {
+      "path": "knowledge_base/retrieval_plan.jsonl",
+      "bytes": 215753,
+      "sha256": "6db6ceeaf446bde3729e1421b1ed0bb59f035f382edd74b9b32e25bbe0bb34db"
+    },
+    {
+      "path": "knowledge_base/source_index_corpus.jsonl",
+      "bytes": 353633,
+      "sha256": "e7c72bb0681a11c10dcffadff5941e36c0ba690d89832c5d7b20ad564f9ae496"
+    },
+    {
+      "path": "knowledge_base/source_links.csv",
+      "bytes": 141898,
+      "sha256": "4fb24a0bf2f26ddfb199659b9556321b2a9e7942e1703a938db1a2fb215381c8"
+    },
+    {
+      "path": "knowledge_base/source_links.jsonl",
+      "bytes": 209007,
+      "sha256": "e34b28f35fb4b1c1874f70d0dd40ecf042bc2c397b8fb08fde4578027fbc0fdb"
+    },
+    {
+      "path": "knowledge_base/source_registry.csv",
+      "bytes": 403765,
+      "sha256": "d33cae2e8e188adf58bdb6f4a73e897b652bfb8d2904ab70726a633d43190442"
+    },
+    {
+      "path": "knowledge_base/source_registry.json",
+      "bytes": 602839,
+      "sha256": "e8a2d1e11da784f573c46e7bb61507c18042fbe61639478e9d606a1d9c079967"
+    },
+    {
+      "path": "knowledge_base/source_registry.jsonl",
+      "bytes": 513389,
+      "sha256": "08f2feb7da85aee3d16b1fee85ec18e9c33087bf5b4b24a8c89799d3e50b1d96"
+    },
+    {
+      "path": "knowledge_base/source_sites.csv",
+      "bytes": 47239,
+      "sha256": "0df6958fd5b9d93e93aca6c87deef1177943de28a3b86b2d5efd8356a81585be"
+    },
+    {
+      "path": "knowledge_base/source_sites.json",
+      "bytes": 66415,
+      "sha256": "4653cf2456fc82536ca3ceb3bd6abee478fac97f820936dac6b59592f201030b"
+    },
+    {
+      "path": "knowledge_base/source_urls.txt",
+      "bytes": 29142,
+      "sha256": "d1a808fc146a457dded1a838700b22442bb7344c6d693992588de1cd9b4ab571"
+    },
+    {
+      "path": "knowledge_base/stats.json",
+      "bytes": 907,
+      "sha256": "0d808c876a8bcdf33f5b4f44e035aac39d0176ec4f06f64c1784ebd570cf3775"
+    },
+    {
+      "path": "research_notes/README.md",
+      "bytes": 1332,
+      "sha256": "d3bed9e28ffb8ad2a307afe6cf7ca6d7c6c60ac4622dbe9e3078ef738dd9d2e6"
+    },
+    {
+      "path": "research_notes/benchmarks.json",
+      "bytes": 5964,
+      "sha256": "f71c3071305d57fae884264d32d9584b1e2e234c9066c4a439b7fb6cef0dc9d3"
+    },
+    {
+      "path": "research_notes/core_research.json",
+      "bytes": 10508,
+      "sha256": "24b415975d8ae787f445db16d24095441b159198a387007e29c0559262885b0e"
+    },
+    {
+      "path": "research_notes/east.json",
+      "bytes": 59589,
+      "sha256": "71f5fc52b9c1fb42b8fc033ba2838e387b8bebddd55365af2a20a7fc14dcf94f"
+    },
+    {
+      "path": "research_notes/east_research.json",
+      "bytes": 6679,
+      "sha256": "a5d59cb9e8875679b8d932ea4e8cf4be2105d688c90ce8345ce404b07b2aff9c"
+    },
+    {
+      "path": "research_notes/northwest.json",
+      "bytes": 63244,
+      "sha256": "e304ddea18956656238390c2c5f289c9de8dd839b9735fc1bd856eba50dc6696"
+    },
+    {
+      "path": "research_notes/south.json",
+      "bytes": 64998,
+      "sha256": "cfd380a59def219f1d887db144f694d62415656ab39ae2f5d52052a59f13206c"
+    },
+    {
+      "path": "research_notes/territorial.json",
+      "bytes": 8729,
+      "sha256": "dd1f27cce01146f45e6df8d887f5adc990778e729eeecf709c0d20775e5c59ed"
+    },
+    {
+      "path": "research_notes/verified_core_sources.json",
+      "bytes": 3743,
+      "sha256": "4cf8aa2eddbf97acc2fcd19abe1cfeea8cd301e6dc963af93fcd07aa5ac10919"
+    },
+    {
+      "path": "scripts/build_knowledge_base.py",
+      "bytes": 21438,
+      "sha256": "70ba678de176af6a76864161ac9af4712a263304ea3b78e3a1a0191268e632cd"
+    },
+    {
+      "path": "scripts/query_knowledge.py",
+      "bytes": 1226,
+      "sha256": "42eabefa198ae4c24d12a5b9044289276d792cc01567c073827fce3cc98bbbef"
+    },
+    {
+      "path": "scripts/rebuild_dataset.py",
+      "bytes": 35594,
+      "sha256": "bafee42db0a14e1ce0560e2793ead0e6ae55feefca78d3a23f5fd33f6e2b76ae"
+    },
+    {
+      "path": "scripts/validate_and_manifest.py",
+      "bytes": 4377,
+      "sha256": "f7a4ae0a9ce4efb969693685c4be17fc4e90920cc26465bc7dbea0d8ddea048e"
+    },
+    {
+      "path": "site/app.js",
+      "bytes": 13321,
+      "sha256": "fd360c9a8e5f0db70106c1881eaa1f949538aa038262520e04066caad7fb85bd"
+    },
+    {
+      "path": "site/data/README.md",
+      "bytes": 2601,
+      "sha256": "603362a9d5a6c7bced8e6df5a5e662a17bcdefc53a825b797d83114dea6b3790"
+    },
+    {
+      "path": "site/data/audit_cases.csv",
+      "bytes": 78386,
+      "sha256": "64377aeaab9c92783f6e6125a83c692a8fa828acae2487e5d45b637e4465335c"
+    },
+    {
+      "path": "site/data/audit_observatory.sqlite",
+      "bytes": 462848,
+      "sha256": "08e9e48c6888c9eefa83a8af7ef8e63a561776c7fd26d72c2c189675ca373510"
+    },
+    {
+      "path": "site/data/countries.csv",
+      "bytes": 121371,
+      "sha256": "0c4fb0aede62b65f373137b1d871fbe7323bbebb1e4ea7028b9eef5655673250"
+    },
+    {
+      "path": "site/data/dataset.js",
+      "bytes": 433588,
+      "sha256": "637c67a548823be0a3d9a62f019083866374670f284afa17af055bb370234522"
+    },
+    {
+      "path": "site/data/dataset.json",
+      "bytes": 483447,
+      "sha256": "087595ea2df3ea952d35c26000234b42e534654bb8456e01afd711da234be208"
+    },
+    {
+      "path": "site/data/institutions.csv",
+      "bytes": 42951,
+      "sha256": "c5ca96b222b0fae879ac1f57eb5758276ff3c89136c6c9fbcf21ba6c3d191cbc"
+    },
+    {
+      "path": "site/data/observatory-github.zip",
+      "bytes": 425410,
+      "sha256": "43bd3563b880bc38e602267b9d1425fb72d74cea2409365011eb5f9c1bd978f8"
+    },
+    {
+      "path": "site/data/research.csv",
+      "bytes": 14666,
+      "sha256": "81a51bb9e921fadbde3447e05e6af1511ef58aae2e4d0c64d8a1ea12d3ed0453"
+    },
+    {
+      "path": "site/data/schema.json",
+      "bytes": 9438,
+      "sha256": "7c9c3edff7d110f150956ad5616c245100cfc56b3821a236008a34c37cc909ea"
+    },
+    {
+      "path": "site/data/sources.csv",
+      "bytes": 67423,
+      "sha256": "2a4c0b48b86981bcaf0d57c598ea62e3a23c99874bf4656da40dfb28e9ced92e"
+    },
+    {
+      "path": "site/index.html",
+      "bytes": 11096,
+      "sha256": "efc355a62426dc0122caf4a7508d9be0d81f79b5579c81ece5e8cfab4eaecd11"
+    },
+    {
+      "path": "site/style.css",
+      "bytes": 10075,
+      "sha256": "f65af83a5711564ed279299f6883121d1b56d984e59f495afe1a9423b7a50695"
+    }
+  ]
+}

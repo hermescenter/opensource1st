@@ -1,0 +1,807 @@
+[
+  {
+    "code": "PL",
+    "country": "Polonia",
+    "institution": "Najwyższa Izba Kontroli (NIK) — Supreme Audit Office",
+    "website": "https://www.nik.gov.pl/en/",
+    "contact_url": "https://www.nik.gov.pl/kontakt/skargi-i-wnioski/",
+    "contact_details": "skargi@nik.gov.pl; formulario ufficiale per reclami, richieste e richieste di audit",
+    "citizen_route": "Chiunque può trasmettere reclami, domande, richieste di controllo e petizioni, via formulario, lettera o secondo i canali pubblicati. La corrispondenza anonima non è esaminata nel merito. Le segnalazioni sono input per l'analisi dei rischi, non un diritto all'avvio di un audit.",
+    "territorial": "Sede centrale e 16 delegature, una in ciascun voivodato, con competenza concreta di audit. La NIK può controllare gli enti locali, secondo i criteri di liceità, economicità e diligenza, e i beneficiari privati nei limiti dell'utilizzo di risorse pubbliche. Directory: https://bip.nik.gov.pl/o-nik/struktura-organizacyjna-nik/delegatury-nik.html ; per il controllo ordinario finanziario degli enti locali esistono anche le Regionalne Izby Obrachunkowe (RIO), da approfondire separatamente.",
+    "territorial_directory": "https://bip.nik.gov.pl/o-nik/struktura-organizacyjna-nik/delegatury-nik.html",
+    "jurisdiction_model": "Organo collegiale di controllo esterno sotto il Sejm, senza giurisdizione contabile propria.",
+    "mandate": "Costituzione, legge NIK del 23 dicembre 1994. Audit di legalità, economicità, efficacia e diligenza per l'amministrazione statale; per gli enti locali criteri di legalità, prudenza economica e diligenza. Accesso ai documenti, ispezioni, informazioni, testimonianze, esperti.",
+    "intervention": "Risultanze e raccomandazioni all'ente; controllo del seguito, pubblicazione e trasmissione al Sejm e alle commissioni. Segnalazione alle autorità competenti per eventuali responsabilità penali o finanziarie; non è il giudice che annulla direttamente un appalto. Il Sejm può disporre specifici audit.",
+    "procurement": "Legge sugli appalti pubblici, art. 83: analisi dei fabbisogni e requisiti prima della procedura per i casi soggetti alla disposizione; considera risorse interne, modalità alternative, mercato, valori stimati, concorrenza e rischi. Verificare soglie e deroghe, la versione consolidata e data di acquisto. L'audit HERMES è un esempio diretto di verifica di economicità e mancata analisi pre-acquisto, senza implicare retroattività dell'art. 83.",
+    "ict_cases": [
+      {
+        "title": "Zawarcie i realizacja umowy na zakup oprogramowania HERMES",
+        "year": 2025,
+        "body": "NIK",
+        "url": "https://www.nik.gov.pl/aktualnosci/transkrypcje/transkrypcja-wideo-konferencja-prasowa-zakup-oprogramowania-hermes.html",
+        "summary": "Secondo le risultanze ufficiali della NIK, oltre 15,5 milioni PLN furono spesi per l'acquisto del 2020 in violazione delle norme d'appalto, senza adeguata analisi dei bisogni; il mercato era stato esplorato solo parzialmente e risultavano disponibili programmi con funzionalità equivalenti a circa metà del prezzo. Il fornitore e il software erano stati sostanzialmente predeterminati. Verifica diretta ex post dell'istruttoria e del valore ottenibile.",
+        "tags": [
+          "software",
+          "procurement",
+          "pre-market",
+          "alternative",
+          "economy"
+        ],
+        "oss_evidence": "Non risultano identificate come open source o locali le alternative più economiche; non qualificare il caso come confronto Big Tech USA–OSS.",
+        "premarket_evidence": "Diretta: assenza di analisi dei bisogni, insufficiente conoscenza del mercato e alternative equivalenti meno costose ignorate."
+      },
+      {
+        "title": "Nielegalne, awaryjne, nieprzydatne — oprogramowanie komputerowe w administracji publicznej",
+        "year": 2024,
+        "body": "NIK",
+        "url": "https://www.nik.gov.pl/aktualnosci/spojnosc-i-infrastruktura/zarzadzenie-oprogramowaniem-administracja-publiczna.html",
+        "summary": "Audit specifico sulla gestione del software in 17 enti: acquisti talvolta non giustificati, troppe licenze poi non utilizzate, violazioni degli appalti e durevole dipendenza dal licenziante privato; nessun ente effettuava un controllo sistematico efficace dei programmi su workstation. L'88% aveva software non autorizzato.",
+        "tags": [
+          "software",
+          "licensing",
+          "vendor-lock-in",
+          "procurement",
+          "pre-market"
+        ],
+        "oss_evidence": "Vendor lock-in da licenze private; nessun confronto documentato di costi fra specifici prodotti USA e OSS.",
+        "premarket_evidence": "Diretta: pianificazione, acquisizione e implementazione non sempre ottimali; fabbisogni e quantità di licenze mal valutati."
+      }
+    ],
+    "sources": [
+      {
+        "title": "ECA Public Audit in the EU 2024, profilo Polonia",
+        "url": "https://op.europa.eu/webpub/eca/book-state-audit/en/",
+        "kind": "comparative official"
+      },
+      {
+        "title": "NIK organizzazione e sedi",
+        "url": "https://www.nik.gov.pl/en/about-us/organisation/",
+        "kind": "official"
+      },
+      {
+        "title": "Delegatury NIK, directory",
+        "url": "https://bip.nik.gov.pl/o-nik/struktura-organizacyjna-nik/delegatury-nik.html",
+        "kind": "official contact"
+      },
+      {
+        "title": "Regole per reclami e petizioni",
+        "url": "https://www.nik.gov.pl/skargi-i-wnioski/informacje/",
+        "kind": "official contact"
+      },
+      {
+        "title": "Ufficio petizioni e reclami",
+        "url": "https://www.nik.gov.pl/skargi-i-wnioski/dane-adresowe/wydzial-skarg-i-wnioskow-dane-adresowe.html",
+        "kind": "official contact"
+      },
+      {
+        "title": "Legge appalti pubblici, art. 83",
+        "url": "https://isap.sejm.gov.pl/isap.nsf/download.xsp/WDU20260000793/U/D20260793Lj.pdf#page=56",
+        "kind": "law"
+      },
+      {
+        "title": "NIK, ricorso a esperti IT interni ed esterni nell’audit elettorale",
+        "url": "https://www.nik.gov.pl/en/news/nik-audits-polish-election-bureau.html",
+        "kind": "official"
+      },
+      {
+        "title": "NIK, attività 2024 di EUROSAI ITWG",
+        "url": "https://www.nik.gov.pl/plik/id%2C31066.pdf#page=166",
+        "kind": "official"
+      }
+    ],
+    "gaps": "Approfondire le RIO e i report per singolo ministero; verificare se casi su licenze Microsoft nominino effettivamente una soluzione OSS scartata. Nessun caso verificato di comparazione esplicita Big Tech USA vs OSS.",
+    "technical_capabilities": "Capacità di audit informatico dimostrata; nel 2014 NIK annuncia utilizzo di esperti IT interni ed esterni nell’audit sul sistema elettorale. Ha presieduto EUROSAI ITWG dal 2014 al 2020; nel 2024 è ancora membro attivo e collabora su metodi di audit IT. L’organigramma include un ufficio sicurezza e sistemi IT (funzione amministrativa interna, non va scambiata con unità di audit). Il caso licenze prova capacità di verificare quantità, utilizzo, dipendenze; HERMES documenta controllo delle alternative di mercato. Non accertata capacità specialistica dedicata a TCO completo OSS versus Big Tech/fornitore locale né consistenza attuale di esperti e certificazioni."
+  },
+  {
+    "code": "CZ",
+    "country": "Cechia",
+    "institution": "Nejvyšší kontrolní úřad (NKÚ) — Supreme Audit Office",
+    "website": "https://www.nku.cz/en/",
+    "contact_url": "https://www.nku.cz/en/contacts/",
+    "contact_details": "Komunardů 1634/44, 170 00 Praha 7; contatti ufficiali e ufficio internazionale indicati sul sito; modalità e requisiti individuali su https://www.nku.cz/cz/otevreny-urad/poskytovani-informaci/poskytnute-informace-dle-zak-106/nalezitosti-individualniho-podnetu-ke-kontrole-id8208/",
+    "citizen_route": "Segnalazioni del pubblico sono input alla selezione e analisi dei rischi; il collegio approva il piano annuale e può aggiungere audit. Un esposto non impone un audit. Per una spesa puramente comunale rivolgersi al competente krajský úřad o al canale di audit locale.",
+    "territorial": "SAO centrale con uffici territoriali che eseguono audit di competenza statale; directory: https://www.nku.cz/cz/o-nas/organizacni-struktura/sekce-kontrolni/uzemni-odbory-id13422/. Il mandato nazionale non comprende le finanze proprie di comuni, città e regioni; il controllo dei bilanci locali è disciplinato dalla legge 420/2004, con ruolo delle autorità regionali e revisori abilitati. Non confondere gli uffici territoriali NKÚ con un mandato comunale generale.",
+    "territorial_directory": "https://www.nku.cz/cz/o-nas/organizacni-struktura/sekce-kontrolni/uzemni-odbory-id13422/",
+    "jurisdiction_model": "Collegiale costituzionale indipendente, non giurisdizionale, senza poteri esecutivi.",
+    "mandate": "Costituzione e legge 166/1993: audit di beni statali, bilancio dello Stato, fondi raccolti ex lege ed esteri/UE. Valuta legalità, accuratezza formale e sostanziale, economicità, efficacia, efficienza.",
+    "intervention": "Conclusioni trasmesse al governo, Camera, Senato e pubblicate; il governo discute gli audit alla presenza del presidente NKÚ e normalmente adotta una risoluzione con misure correttive. Commissione parlamentare bilancio e follow-up. Non annulla direttamente contratti, né giudica risarcimenti.",
+    "procurement": "Legge 134/2016, §33: consultazione preliminare di mercato facoltativa (attenzione a concorrenza e non discriminazione). La legge 365/2000 disciplina concetto e pianificazione dei sistemi informativi della PA; l'audit 20/07 verifica anche requisiti discriminatori, frammentazione illegittima e mancato concetto ICT.",
+    "ict_cases": [
+      {
+        "title": "Audit 20/07 — Funds spent on information and communication technologies at the Ministry of Agriculture",
+        "year": 2021,
+        "body": "NKÚ",
+        "url": "https://nku.cz/assets/kon-zavery/k20007_en.pdf",
+        "summary": "Per il 2016–2019 forte dipendenza del fondo agricolo SAIF dal fornitore principale: 2.057 milioni CZK per supporto e sviluppo; costi ICT per dipendente quattro volte il benchmark della PA, prezzi unitari più alti di servizi comparabili. Quasi 417 milioni CZK in licenze SAP e manutenzione senza monitorarne l'utilizzo. Requisiti discriminatori, frazionamento illegittimo e assenza di concetto ICT; l'audit precisa che il campione di contratti e l'uso dei sistemi non hanno evidenziato spesa inefficace.",
+        "tags": [
+          "ICT",
+          "procurement",
+          "vendor-lock-in",
+          "SAP",
+          "benchmark",
+          "pre-market"
+        ],
+        "oss_evidence": "SAP è un fornitore tedesco, non Big Tech USA. Lock-in e confronto prezzi reali, ma nessuna dimostrazione di alternativa OSS equivalente.",
+        "premarket_evidence": "Diretta su pianificazione di ICT, qualifiche tecniche e specifiche di gara, confronto unitario di prezzi e mancato concetto informativo."
+      },
+      {
+        "title": "Audit 21/05 — State Treasury Integrated Information System: 5,900 licences, one third unused",
+        "year": 2022,
+        "body": "NKÚ",
+        "url": "https://www.nku.cz/en/for-media/press-releases/the-ministry-of-finance-purchased-5-900-licences-for-the-state-treasury-integrated-information-system--but-it-did-not-use-one-third-of-them-id12621/",
+        "summary": "Ministero delle finanze, audit 2015–2020. Circa un terzo di 5.900 licenze inutilizzato; almeno 10,5 milioni CZK di manutenzione delle licenze inutilizzate. Riduzione di 400 licenze subordinata all'acquisizione di altro software per oltre 94 milioni CZK. Ritardi nella decisione sulla migrazione da piattaforma SAP con fine supporto attesa 2027 rischiavano di restringere il tempo di gara.",
+        "tags": [
+          "software",
+          "licensing",
+          "SAP",
+          "vendor-lock-in",
+          "pre-market"
+        ],
+        "oss_evidence": "Non si individua nel comunicato una comparazione con OSS; piattaforma SAP.",
+        "premarket_evidence": "Diretta sul rischio di rinviare la scelta della futura piattaforma, comprimendo tempi di concorrenza e rischio economicità."
+      }
+    ],
+    "sources": [
+      {
+        "title": "ECA Public Audit in the EU 2024, profilo Cechia",
+        "url": "https://op.europa.eu/webpub/eca/book-state-audit/en/",
+        "kind": "comparative official"
+      },
+      {
+        "title": "Mandato nazionale NKÚ",
+        "url": "https://www.nku.cz/en/about-us/",
+        "kind": "official"
+      },
+      {
+        "title": "Uffici territoriali",
+        "url": "https://www.nku.cz/cz/o-nas/organizacni-struktura/sekce-kontrolni/uzemni-odbory-id13422/",
+        "kind": "official contact"
+      },
+      {
+        "title": "Requisiti segnalazione individuale e audit comunale",
+        "url": "https://www.nku.cz/cz/otevreny-urad/poskytovani-informaci/poskytnute-informace-dle-zak-106/nalezitosti-individualniho-podnetu-ke-kontrole-id8208/",
+        "kind": "official contact"
+      },
+      {
+        "title": "Programmazione audit",
+        "url": "https://www.nku.cz/cz/kontrola/",
+        "kind": "official"
+      },
+      {
+        "title": "Legge appalti §33",
+        "url": "https://e-sbirka.gov.cz/sb/2016/134?odkazId=114042403&zalozka=text",
+        "kind": "law"
+      },
+      {
+        "title": "NKÚ, Audit Section e supporto agli audit IT",
+        "url": "https://www.nku.cz/en/about-us/organizational-structure/audit-section/",
+        "kind": "official"
+      }
+    ],
+    "gaps": "Mappare i singoli audit territoriali dei kraj e revisori comunali. Mancano precedenti verificati di sostituzione di Big Tech USA con OSS.",
+    "technical_capabilities": "L’organigramma documenta un Department of System Support of Audits nell’area audit che presta assistenza agli audit IT, gestisce metodi e collabora nell’elaborazione dati. La pratica conferma analisi di manutenzione, licenze SAP, lock-in e prezzi unitari. Non è documentata una metodologia di TCO comparativo OSS contro Big Tech o fornitori locali né quantità di specialisti o affidamento sistematico a esperti esterni."
+  },
+  {
+    "code": "SK",
+    "country": "Slovacchia",
+    "institution": "Najvyšší kontrolný úrad Slovenskej republiky (NKÚ SR) — Supreme Audit Office",
+    "website": "https://www.nku.gov.sk/en/web/nku-en",
+    "contact_url": "https://www.nku.gov.sk/sk/podavanie-staznosti-podnetov-a-inych-podani",
+    "contact_details": "info@nku.gov.sk; Priemyselná 2, 824 73 Bratislava; tel +421 2 501 14 403",
+    "citizen_route": "Chiunque può presentare podnety/sťažnosti tramite posta, sportello, formulario web o portale slovensko.sk; l'ufficio valuta competenza e analisi dei rischi, include talora segnalazioni nel piano. Non sostituisce le autorità che decidono ricorsi amministrativi.",
+    "territorial": "Sede di Bratislava più 7 uffici regionali (Banská Bystrica, Košice, Nitra, Prešov, Trenčín, Trnava, Žilina). Il mandato copre Stato, enti locali e unità territoriali superiori e fondi UE; pagina con contatti territoriali: https://www.nku.gov.sk/kontakt-pre-verejnos%C5%A5.",
+    "territorial_directory": "https://www.nku.gov.sk/kontakt-pre-verejnos%C5%A5",
+    "jurisdiction_model": "Westminster/monocratico costituzionale, senza giurisdizione propria.",
+    "mandate": "Costituzione articoli 60–63, legge 39/1993: controllo fondi e proprietà pubblici, anche municipali, economicità, efficienza, efficacia e legalità, accesso a documenti e luoghi.",
+    "intervention": "Rapporti e misure correttive, verifica del seguito, relazione annuale al Parlamento, commissioni competenti e governo; audit vincolante se ordinato dal Parlamento entro competenza. L'autorità di supervisione e ricorso degli appalti è distinta (ÚVO), come chiarisce NKÚ sul proprio sito.",
+    "procurement": "Legge 95/2019 §15 sulle tecnologie informatiche nella PA: analisi e motivazione della soluzione e delle alternative nei grandi progetti soggetti, anche profili economici; verificare portata e testo applicabile. Legge appalti separata e vigilanza ÚVO. Audit sulla creazione di Slovensko IT mostra l'esame della motivazione economica prima di un investimento, non un caso di sanzione ai sensi del §15.",
+    "ict_cases": [
+      {
+        "title": "Spoločnosť Slovensko IT nenaplnila ambiciózne ciele",
+        "year": 2024,
+        "body": "NKÚ SR",
+        "url": "https://www.nku.gov.sk/sk/-/spolocnost-slovensko-it-nenaplnila-ambiciozne-ciele-a-je-nevyhnutne-rozhodnut-o-jej-buducnosti",
+        "summary": "La società statale Slovensko IT, creata nel 2020 per servizi IT e cloud, era stata costituita senza analisi della sua giustificazione e in violazione della legge sulle regole di bilancio; quasi 7 milioni EUR impiegati e nessuna valutazione dei benefici o obiettivi strategici al momento del controllo.",
+        "tags": [
+          "ICT",
+          "make-or-buy",
+          "pre-market",
+          "business-case",
+          "cloud"
+        ],
+        "oss_evidence": "Non dimostra preferenza verso fornitori locali o OSS; riguarda una soluzione statale locale non adeguatamente dimostrata.",
+        "premarket_evidence": "Diretta sulla mancata analisi ex ante della giustificazione economica e organizzativa della società."
+      },
+      {
+        "title": "Elektronické služby katastra nehnuteľností — cattiva gestione del progetto IT catastale",
+        "year": 2019,
+        "body": "NKÚ SR",
+        "url": "https://www.nku.gov.sk/sk/-/elektronicke-sluzby-katastra-nehnutelnosti-su-ukazkovym-prikladom-zleho-riadenia-klucoveho-it-projektu",
+        "summary": "Il comunicato ufficiale descrive un progetto IT non completato e non passato alla fase di sostenibilità; quota di costi a carico dello Stato giunta a circa 52%, circa 17,073 milioni EUR, rispetto al 13% previsto. Evidenza limitata al risultato indicizzato: il documento completo deve essere recuperato.",
+        "tags": [
+          "ICT",
+          "cost-overrun",
+          "project-governance"
+        ],
+        "oss_evidence": "Nessun confronto OSS verificato.",
+        "premarket_evidence": "Indiretta: pianificazione e finanziamento del progetto; non prova una specifica mancata consultazione di mercato."
+      }
+    ],
+    "sources": [
+      {
+        "title": "ECA Public Audit in the EU 2024, profilo Slovacchia",
+        "url": "https://op.europa.eu/webpub/eca/book-state-audit/en/",
+        "kind": "comparative official"
+      },
+      {
+        "title": "SAO, mandato e sette uffici territoriali",
+        "url": "https://www.nku.gov.sk/web/nku-en/about-us",
+        "kind": "official"
+      },
+      {
+        "title": "Contatti territoriali",
+        "url": "https://www.nku.gov.sk/kontakt-pre-verejnos%C5%A5",
+        "kind": "official contact"
+      },
+      {
+        "title": "Segnalazioni e reclami",
+        "url": "https://www.nku.gov.sk/sk/podavanie-staznosti-podnetov-a-inych-podani",
+        "kind": "official contact"
+      },
+      {
+        "title": "Cittadini e segnalazioni durante Covid",
+        "url": "https://www.nku.gov.sk/aktuality/-/asset_publisher/OkVQsC5cs53F/content/obcania-kontaktovali-kontrolorov-i-pocas-koronakrizy-niektore-podnety-urad-preveri-tento-rok-duplikat-1",
+        "kind": "official"
+      },
+      {
+        "title": "Competenze relative agli appalti",
+        "url": "https://www.nku.gov.sk/verejne-obstaravanie",
+        "kind": "official"
+      },
+      {
+        "title": "Legge 95/2019",
+        "url": "https://www.slov-lex.sk/ezbierky-fe/pravne-predpisy/SK/ZZ/2019/95/",
+        "kind": "law"
+      },
+      {
+        "title": "NKÚ, cooperazione INTOSAI ed EUROSAI IT",
+        "url": "https://www.nku.gov.sk/en/web/nku-en/intosai",
+        "kind": "official"
+      }
+    ],
+    "gaps": "Identificare decisioni su singole licenze Big Tech, recuperare testi integrali del caso catastale, verificare edizioni legislative e applicazione del §15 ai singoli casi.",
+    "technical_capabilities": "Adesione verificata alle reti di audit IT INTOSAI e EUROSAI, con esperienza documentata su progetti informatici e premesse economiche degli investimenti. Non individuata un’unità tecnica dedicata o evidenza sull’accesso a specialisti esterni: l’adesione alla rete non dimostra da sola capacità operativa specifica di TCO OSS versus Big Tech/locali."
+  },
+  {
+    "code": "HU",
+    "country": "Ungheria",
+    "institution": "Állami Számvevőszék (ÁSZ) — State Audit Office",
+    "website": "https://www.asz.hu/",
+    "contact_url": "https://www.asz.hu/gyakran-ismetelt-kerdesek",
+    "contact_details": "Apáczai Csere János utca 10, Budapest 1052; tel +36 1 484 9100; regole per segnalazioni nei link ufficiali.",
+    "citizen_route": "È possibile presentare una segnalazione di interesse pubblico o reclamo da chiunque, se l'ÁSZ è competente; altrimenti compete all'autorità abilitata. Regolamento aggiornato sulle segnalazioni secondo legge XXV/2023: https://www.asz.hu/files/A-bejelentesek-kezelese_2.pdf",
+    "territorial": "Organo nazionale con sede a Budapest e uffici di controllo nelle contee; elenco ufficiale sedi 2025: https://www.asz.hu/files/ASZ_telephelyek_2025.pdf. Controlla amministrazioni locali, patrimoni comunali e imprese controllate, oltre a fondi e contratti pubblici.",
+    "territorial_directory": "https://www.asz.hu/files/ASZ_telephelyek_2025.pdf",
+    "jurisdiction_model": "SAI finanziario-economica dell'Assemblea Nazionale, non giurisdizionale.",
+    "mandate": "Legge fondamentale, legge LXVI/2011; generale competenza su fondi pubblici e patrimonio statale e locale, inclusi acquisti finanziati dai sottosistemi delle finanze pubbliche. Analisi di conformità, finalità, efficienza ed efficacia.",
+    "intervention": "Rapporti, raccomandazioni e piani d'azione degli enti; può avviare procedimenti presso le autorità competenti contro enti o responsabili. Le conclusioni del rapporto in sé non sono impugnabili in sede amministrativa o giudiziaria secondo profilo ECA; non equivale a una sentenza di condanna.",
+    "procurement": "Decreto 301/2018: governance di acquisizioni IT centralizzate tramite DKÜ. La SAI controlla preparazione, necessità, approvazioni, svolgimento e contabilità; verifica anche il funzionamento economico del canale centralizzato. Il caso VMware mostra che legittimità formale e risparmio non coincidono.",
+    "ict_cases": [
+      {
+        "title": "Rapporto 26040 — acquisti di licenze VMware e supporto della Szerencsejáték Zrt.",
+        "year": 2026,
+        "body": "ÁSZ",
+        "url": "https://www.asz.hu/en/dokumentumok/26040.pdf/",
+        "summary": "Audit degli acquisti IT della società di gioco statale. Cinque contratti VMware di virtualizzazione per 901,4 milioni HUF (2021–23), di cui 726 milioni con il principale partner. Fra acquisti 2022, la suddivisione prescritta dalla procedura centralizzata ha condotto a un prezzo complessivo lordo superiore di 8.042.723 HUF al valore stimato dalle offerte indicative originali: quindi mancato risparmio, pur essendo procedura regolare e acquisti finalizzati a stabilità dei servizi. Rilievi anche su registri licenze e pubblicità contratti; tre raccomandazioni.",
+        "tags": [
+          "software",
+          "licensing",
+          "VMware",
+          "US-vendor",
+          "procurement",
+          "pre-market",
+          "benchmark"
+        ],
+        "oss_evidence": "Prodotto VMware identificato, ma importi comparati per modalità di acquisto, non alternative open source (es. KVM) o fornitori UE. Non attribuire all'audit una raccomandazione di migrazione.",
+        "premarket_evidence": "Diretta: esame della preparazione, decisioni di acquisto, offerte indicative e confronto prezzi effettivi/valori stimati."
+      },
+      {
+        "title": "Rapporto 26038 — Registro software e licenze del Támogatáskezelő",
+        "year": 2026,
+        "body": "ÁSZ",
+        "url": "https://www.asz.hu/en/dokumentumok/26038.pdf/",
+        "summary": "Registri software e licenze incompleti e non aggiornati, scadenze non controllate; rinnovi per il sistema OPR stipulati dopo l'inizio dell'utilizzo e rischio per la continuità del servizio, anche per dati insufficienti del registro centrale DKÜ. Raccomandazioni al responsabile.",
+        "tags": [
+          "licensing",
+          "software",
+          "procurement",
+          "pre-market"
+        ],
+        "oss_evidence": "Nessuna comparazione OSS verificata.",
+        "premarket_evidence": "Diretta sulla pianificazione anticipata dei fabbisogni e delle scadenze."
+      }
+    ],
+    "sources": [
+      {
+        "title": "ECA Public Audit in the EU 2024, profilo Ungheria",
+        "url": "https://op.europa.eu/webpub/eca/book-state-audit/en/",
+        "kind": "comparative official"
+      },
+      {
+        "title": "Contatti ASZ",
+        "url": "https://www.asz.hu/contact-us",
+        "kind": "official contact"
+      },
+      {
+        "title": "FAQ mandato e segnalazioni",
+        "url": "https://www.asz.hu/gyakran-ismetelt-kerdesek",
+        "kind": "official"
+      },
+      {
+        "title": "Directory uffici nelle contee",
+        "url": "https://www.asz.hu/files/ASZ_telephelyek_2025.pdf",
+        "kind": "official contact"
+      },
+      {
+        "title": "Regolamento segnalazioni e tutela",
+        "url": "https://www.asz.hu/files/A-bejelentesek-kezelese_2.pdf",
+        "kind": "official contact"
+      },
+      {
+        "title": "Decreto 301/2018",
+        "url": "https://njt.jog.gov.hu/jogszabaly/2018-301-20-22",
+        "kind": "law"
+      },
+      {
+        "title": "ASZ, relazione annuale 2023, struttura e competenze digitali",
+        "url": "https://www.asz.hu/dokumentumok/ASZ_BESZAMOLO_B-5481_ENG_FINAL.pdf#page=9",
+        "kind": "official"
+      }
+    ],
+    "gaps": "Verificare il canale formale più recente di whistleblowing; cercare gli eventuali audit che esaminino alternative di virtualizzazione Open Source o spese Microsoft.",
+    "technical_capabilities": "Nel 2023 istituita una direzione IT responsabile anche di un nuovo Digital Data Analysis Department: riguarda soprattutto capacità interne e analitiche, non prova una specifica unità di audit IT esterno. Il caso sugli acquisti di licenze mostra analisi documentale e di costi. TCO comparato fra OSS, fornitori locali e Big Tech, consistenza tecnica e uso di esperti esterni non documentati."
+  },
+  {
+    "code": "RO",
+    "country": "Romania",
+    "institution": "Curtea de Conturi a României — Romanian Court of Accounts",
+    "website": "https://www.curteadeconturi.ro/",
+    "contact_url": "https://www.curteadeconturi.ro/contact/",
+    "contact_details": "Str. Lev Nicolaevich Tolstoy 22–24, Sector 1, Bucharest; tel 021 307 87 31; modulo petizione e accesso a informazioni sul sito.",
+    "citizen_route": "Formulario ufficiale per petiții/sesizări e accesso alle informazioni; la Corte riceve e gestisce petizioni secondo OG 27/2002 e ha svolto audit di conformità ad-hoc conseguenti a segnalazioni di cittadini: relazione 2025 delle strutture territoriali riporta 518 missioni su questioni comunali/territoriali. L'attivazione dipende da competenza e contenuto.",
+    "territorial": "Dipartimenti centrali fra cui audit di performance e direzione controllo appalti; rete di Camere de Conturi a livello județelor e Bucarest. Il rapporto 2023 conferma il livello territoriale per contea; ECA 2024 descrive 42 camere territoriali e quella della capitale (conteggio testuale, da verificare). Audit di consigli di contea, città, comuni, enti e società pubbliche; autorità di audit fondi UE operativamente autonoma.",
+    "territorial_directory": "https://www.curteadeconturi.ro/contact/",
+    "jurisdiction_model": "Corte di controllo indipendente con plenaria collegiale, senza funzione giurisdizionale; controversie nei giudici ordinari.",
+    "mandate": "Costituzione art. 140, legge 94/1992. Audit finanziario, di conformità e di performance sull'uso di risorse pubbliche nazionali, locali e delle imprese a maggioranza pubblica.",
+    "intervention": "Rapporti pubblici, raccomandazioni e misure correttive con follow-up; relazioni a Parlamento e autorità locali deliberative, audit ad-hoc di competenza; trasmissione all'autorità competente se emergono irregolarità rilevanti. Il contenzioso derivante dall'audit è deciso da giudici.",
+    "procurement": "Legge 98/2016, art.139: consultazione preliminare di mercato ammessa ma non generalmente obbligatoria. La Corte ha una struttura di controllo appalti e un manuale IT specifico. Un caso sanitario dimostra la verifica concreta di necessità, stime, motivazioni di valore e titolarità del codice sorgente.",
+    "ict_cases": [
+      {
+        "title": "Follow-up — Spitalul Clinic de Urgență pentru Copii M.S. Curie",
+        "year": 2024,
+        "body": "Curtea de Conturi",
+        "url": "https://www.curteadeconturi.ro/rapoarte-audit/downloads/8558",
+        "summary": "Follow-up di misure 2021 su organizzazione, pianificazione e monitoraggio degli appalti. Richiesto riesame contratti, ricerca di codici sorgente mancanti, verifica upgrade e ragioni per comprare servizi esterni quando esiste personale interno competente. Il follow-up controlla note di fabbisogno, stime e giustificazione economica negli acquisti diretti; l'ente ha adottato una procedura nel 2022 e una commissione di verifica.",
+        "tags": [
+          "software",
+          "source-code",
+          "procurement",
+          "pre-market",
+          "make-or-buy",
+          "follow-up"
+        ],
+        "oss_evidence": "La ricerca di codice sorgente non equivale a requisito di licenza OSS; è prova di audit sulla disponibilità del codice.",
+        "premarket_evidence": "Diretta verifica di note di necessità e valore; confronto implicito make-or-buy, non prova una specifica violazione dell'art.139."
+      },
+      {
+        "title": "Follow-up TVR Târgu-Mureș, n. 86382/17.12.2025",
+        "year": 2025,
+        "body": "Curtea de Conturi",
+        "url": "https://www.curteadeconturi.ro/rapoarte-audit/downloads/13264#page=7",
+        "summary": "Controllo di acquisto 2021 di cinque laptop Lenovo con cinque licenze Microsoft Windows 11 Pro e componenti per 20.368,44 RON. La Corte contesta la contabilizzazione dei componenti e dei computer come materiale d'inventario invece di immobilizzazioni, e controllo interno meramente formale.",
+        "tags": [
+          "software",
+          "Microsoft",
+          "US-vendor",
+          "accounting"
+        ],
+        "oss_evidence": "Nome Microsoft documentato nel rapporto; nessuna valutazione di adeguatezza o costo rispetto a OSS. Caso contabile, non evidenza che l'acquisto fosse economicamente ingiustificato.",
+        "premarket_evidence": "Non specifica: è un audit contabile su un acquisto effettuato."
+      }
+    ],
+    "sources": [
+      {
+        "title": "ECA Public Audit in the EU 2024, profilo Romania",
+        "url": "https://op.europa.eu/webpub/eca/book-state-audit/en/",
+        "kind": "comparative official"
+      },
+      {
+        "title": "Contatti e formulari di petizione",
+        "url": "https://www.curteadeconturi.ro/contact/",
+        "kind": "official contact"
+      },
+      {
+        "title": "Quadro normativo",
+        "url": "https://www.curteadeconturi.ro/en/cine-suntem/cadru-de-reglementare/cadru-de-reglementare/",
+        "kind": "law"
+      },
+      {
+        "title": "Rapporto attività 2023: organizzazione territoriale",
+        "url": "https://www.curteadeconturi.ro/uploads/b4a89484/3e45b317/f6bd022c/dbca7cb4/e8733afa/a5d71463/84d6696d/675d6bcc/Raport_de_activitate_pe_anul_2023.pdf#page=14",
+        "kind": "official"
+      },
+      {
+        "title": "Rapporto finanze locali, audit da petizioni",
+        "url": "https://www.curteadeconturi.ro/wp-content/uploads/2026/10/Sinteza-RFPL-2024.pdf#page=41",
+        "kind": "official audit"
+      },
+      {
+        "title": "Manuale di audit sistemi IT",
+        "url": "https://www.curteadeconturi.ro/uploads/b3578fec/2e705397/8f5ff376/123728f6/08da8783/a7cf8c9a/974875d0/4f7867de/GHID_AUDIT_IT_CCR_24102012.pdf",
+        "kind": "official methodology"
+      },
+      {
+        "title": "Legge 98/2016, versione 2022, art.139",
+        "url": "https://www.bcucluj.ro/sites/default/files/public/images/doc/lege-nr.-98-din-19-mai-2016-oct-2022.pdf#page=53",
+        "kind": "law"
+      },
+      {
+        "title": "CCR, reclutamento auditor pubblico esterno specializzato IT",
+        "url": "https://www.curteadeconturi.ro/wp-content/uploads/2025/12/Anunt_concurs_Curtea_de_Conturi.pdf#page=11",
+        "kind": "official"
+      },
+      {
+        "title": "BNAO-CCR, accordo di cooperazione tecnica IT 2024",
+        "url": "https://www.bulnao.government.bg/en/news/press-releases/the-sais-of-bulgaria-and-romania-will-cooperate-in-the-field-of-it-audit/",
+        "kind": "official"
+      }
+    ],
+    "gaps": "Verificare elenco completo e numero aggiornato delle Camere de Conturi; reperire audit di performance nazionali su digitalizzazione, sul costo di licenze e sul nuovo quadro di pareri ICT preventivi. Nessun confronto Big Tech USA vs OSS verificato.",
+    "technical_capabilities": "Capacità organizzativa specifica: report attività 2023 menziona audit dei sistemi IT coordinato dalla presidenza; bando di reclutamento per auditor pubblico esterno specializzato nell’audit dei sistemi informatici con compito di assistere anche gli altri team. Manuale 2012 prescriveva valutazioni e checklist per i sistemi IT finanziario-contabili; cooperazione 2024 con BNAO per formazione, manuale e pilot. Audit pratico su disponibilità codice sorgente e prestazioni esterne. Non verificato numero attuale di specialisti o TCO comparativo OSS/Big Tech/locale."
+  },
+  {
+    "code": "BG",
+    "country": "Bulgaria",
+    "institution": "Сметна палата — Bulgarian National Audit Office (BNAO)",
+    "website": "https://www.bulnao.government.bg/en/",
+    "contact_url": "https://www.bulnao.government.bg/en/contacts/",
+    "contact_details": "president@bulnao.government.bg; contatto pubblico al sito con modulo di feedback, tel 02 980-36-90.",
+    "citizen_route": "Canale pubblico per corrispondenza e feedback. Il formulario è visibile e accetta mittente, email, oggetto e testo; non dimostra l'obbligo di avviare un audit sull'esposto. Verificare procedura speciale per segnalazione esterna di irregolarità e competenza dopo l'ampliamento 2026.",
+    "territorial": "Mandato nazionale su tutti i bilanci dei comuni (265 nella scheda ECA 2024), enti pubblici e imprese con almeno 50% di capitale statale o municipale. Le direzioni audit nazionali sono descritte nell'organigramma; elenco di uffici regionali non verificato.",
+    "territorial_directory": "https://www.bulnao.government.bg/en/about-us/structure/",
+    "jurisdiction_model": "Organo nazionale a direzione collegiale (presidente, due vicepresidenti, due membri secondo legge 2015), non tribunale contabile giurisdizionale.",
+    "mandate": "Costituzione art.91 e legge del 2015 aggiornata febbraio 2026. Audit finanziari, di compliance, performance e ad hoc su attivi e risorse pubbliche, inclusi fondi UE. L'emendamento 2026 include compiti di prevenzione della corruzione e conflitti, da non confondere con responsabilità giurisdizionale.",
+    "intervention": "Rapporti all'Assemblea nazionale, raccomandazioni, controllo della loro attuazione, comunicazioni a organismi competenti; specifiche sanzioni amministrative e procedure di rinvio derivanti dalla legge audit vanno distinte da condanna giudiziale.",
+    "procurement": "Electronic Government Act, art.58a: prescrive caratteristiche open source per specifiche di sviluppo/aggiornamento nei casi coperti; non costituisce un obbligo generale di confronto di ogni prodotto commerciale acquistabile. La BNAO può esaminare la legalità degli appalti e l'economia della spesa; ha annunciato nel 2025 strumenti AI per audit appalti (metodologia, non caso di audit di un prodotto).",
+    "ict_cases": [
+      {
+        "title": "Оптимизиране на организацията на регистрите на държавната администрация — ottimizzazione dei registri pubblici",
+        "year": 2024,
+        "body": "BNAO",
+        "url": "https://www.bulnao.government.bg/bg/documents/14342/OD_Registri_0224.pdf",
+        "summary": "Audit sul periodo 2019–2022 riguardante digitalizzazione e interoperabilità dei registri statali, con esame presso Ministero dell'e-government e diverse amministrazioni, e verifiche in situ dei requisiti normativi dei sistemi informativi. Rapporto e criteri pubblicati. Il documento è un caso di audit IT qualificato, ma le conclusioni puntuali economiche richiedono traduzione e verifica completa.",
+        "tags": [
+          "ICT",
+          "e-government",
+          "interoperability",
+          "compliance"
+        ],
+        "oss_evidence": "Non verificato se il rapporto esamini requisiti OSS art.58a o alternative più economiche.",
+        "premarket_evidence": "Non verificata una specifica valutazione delle alternative di mercato; l'audit riguarda la conformità e l'ottimizzazione dei registri."
+      },
+      {
+        "title": "Audit di trasparenza e accesso a informazioni pubbliche della PA centrale",
+        "year": 2019,
+        "body": "BNAO",
+        "url": "https://www.bulnao.government.bg/media/documents/od-trancperani-r.pdf",
+        "summary": "Relazione di performance su trasparenza e amministrazione centrale, compreso uso del portale open data e raccomandazioni al premier e al responsabile della State e-Government Agency. Non è audit specifico dell'approvvigionamento software.",
+        "tags": [
+          "digital-government",
+          "open-data",
+          "performance"
+        ],
+        "oss_evidence": "Open data non equivale a software open source.",
+        "premarket_evidence": "Nessuna."
+      }
+    ],
+    "sources": [
+      {
+        "title": "ECA Public Audit in the EU 2024, profilo Bulgaria",
+        "url": "https://op.europa.eu/webpub/eca/book-state-audit/en/",
+        "kind": "comparative official"
+      },
+      {
+        "title": "National Audit Office Act, consolidato 2026",
+        "url": "https://www.bulnao.government.bg/en/about-us/legislation/national-audit-office-act/",
+        "kind": "law"
+      },
+      {
+        "title": "Mandato e audit",
+        "url": "https://www.bulnao.government.bg/en/audit-activity/",
+        "kind": "official"
+      },
+      {
+        "title": "Contatti e feedback",
+        "url": "https://www.bulnao.government.bg/en/contacts/",
+        "kind": "official contact"
+      },
+      {
+        "title": "Struttura",
+        "url": "https://www.bulnao.government.bg/en/about-us/structure/",
+        "kind": "official"
+      },
+      {
+        "title": "Electronic Government Act, art.58a",
+        "url": "https://vtmis.bg/docs/Electronic_Government_Act.pdf#page=27",
+        "kind": "law"
+      },
+      {
+        "title": "Introduzione AI negli audit appalti",
+        "url": "https://www.bulnao.government.bg/en/news/press-releases/the-bnao-introduces-artificial-intelligence-in-public-procurement-audits/",
+        "kind": "official methodology"
+      },
+      {
+        "title": "BNAO-CCR, accordo supporto esperti, formazione e audit IT pilota",
+        "url": "https://www.bulnao.government.bg/en/news/press-releases/the-sais-of-bulgaria-and-romania-will-cooperate-in-the-field-of-it-audit/",
+        "kind": "official"
+      }
+    ],
+    "gaps": "Priorità: reperire audit per appalti ICT specifici e rispetto dell'art.58a, incluse fonti bulgare, elenco territoriale e nuovi canali anticorruzione. Nessuna prova diretta di confronto Big Tech USA vs OSS.",
+    "technical_capabilities": "Capacità tecnica in consolidamento: accordo bilaterale 2024 con Romania esplicitamente per supporto di esperti nella costruzione del manuale IT, formazione dipendenti e sviluppo di un audit IT pilota BNAO. Esistono audit di performance su registri digitali e interoperabilità. Il caso dell’AI nell’audit appalti dimostra interesse per strumenti interni, non conoscenza specialistica della tecnologia acquistata. Non accertata unità raffinata, certificazioni o TCO OSS comparativo; non presupporre maturità in base alla sola adozione dell’AI."
+  },
+  {
+    "code": "EE",
+    "country": "Estonia",
+    "institution": "Riigikontroll — National Audit Office of Estonia",
+    "website": "https://www.riigikontroll.ee/en/",
+    "contact_url": "https://www.riigikontroll.ee/en/about-us/contacts/contacting-naoe",
+    "contact_details": "riigikontroll@riigikontroll.ee; Kiriku 2/4, 15013 Tallinn.",
+    "citizen_route": "Inviare per email o per posta un memorandum per segnalare problemi o proporre aree d'intervento, oppure una richiesta di informazione o spiegazione. Il sito indica 5 giorni lavorativi per richieste di informazione e generalmente 15 giorni per memorandum/spiegazione; nessun automatismo di audit su richiesta.",
+    "territorial": "Organismo nazionale centrale. Limite essenziale: per i beni/risorse proprie dei comuni, controllo finanziario e di legalità ma non generale performance audit; per beni statali trasferiti, sovvenzioni vincolate e fondi destinati a funzioni statali, anche performance audit. Il cittadino che segnali mero eccesso di costo di acquisto comunale deve precisare origine dei fondi e violazione concreta, altrimenti cercare il controllo locale.",
+    "territorial_directory": "https://riigikontroll.ee/en/auditing/auditing/what-and-who-we-audit",
+    "jurisdiction_model": "Auditor General costituzionale monocratico, indipendente, senza giurisdizione propria.",
+    "mandate": "Costituzione cap.XI, National Audit Office Act 2002. Audit di spesa statale: economicità, efficienza, efficacia, legalità, con limitazione comunale sopra.",
+    "intervention": "Rapporti e raccomandazioni pubblici a Parlamento, governo e commissione State Budget Control; risposte degli enti e monitoraggio delle raccomandazioni; eventuali ulteriori procedimenti da autorità competenti. Non annulla in autonomia una gara.",
+    "procurement": "Public Procurement Act §10 (consultazione di mercato e coinvolgimento preliminare di operatori), e governance dei sistemi pubblici RIHA. L'audit 2019 dei progetti software valuta fabbisogni ed elementi tecnologici; non siamo in presenza di una decisione sulla scelta di uno specifico vendor.",
+    "ict_cases": [
+      {
+        "title": "Management of public sector software development projects",
+        "year": 2019,
+        "body": "Riigikontroll",
+        "url": "https://www.riigikontroll.ee/en/news/national-audit-office-analysed-why-states-software-development-projects-fail-times",
+        "summary": "Quattro su nove progetti non avevano rispettato almeno uno fra scadenza, budget e funzionalità. Cause: obiettivi o requisiti mal definiti, utenti non coinvolti, stime errate, carenze gestionali e rischi tecnologici. La relazione elenca come rischi anche piattaforme non sostenibili, codice chiuso e restrizioni legali; raccomanda ottimizzare i processi prima dello sviluppo, fasi più piccole e preparazione delle persone.",
+        "tags": [
+          "software",
+          "closed-source",
+          "pre-market",
+          "risk",
+          "project-governance"
+        ],
+        "oss_evidence": "Esplicita identificazione del codice sorgente chiuso come rischio, non confronto monetario Big Tech USA vs OSS.",
+        "premarket_evidence": "Diretta sul bisogno di definire e ottimizzare processi, requisiti, ruoli e stime prima di sviluppare; non verifica formale di consultazione §10."
+      }
+    ],
+    "sources": [
+      {
+        "title": "ECA Public Audit in the EU 2024, profilo Estonia",
+        "url": "https://op.europa.eu/webpub/eca/book-state-audit/en/",
+        "kind": "comparative official"
+      },
+      {
+        "title": "Oggetto e destinatari dell'audit",
+        "url": "https://riigikontroll.ee/en/auditing/auditing/what-and-who-we-audit",
+        "kind": "official"
+      },
+      {
+        "title": "Come contattare la Riigikontroll",
+        "url": "https://www.riigikontroll.ee/en/about-us/contacts/contacting-naoe",
+        "kind": "official contact"
+      },
+      {
+        "title": "Introduzione istituzionale",
+        "url": "https://www.riigikontroll.ee/en/about-us/general/introduction-naoe",
+        "kind": "official"
+      },
+      {
+        "title": "Rapporto software 2019 estone",
+        "url": "https://www.riigikontroll.ee/auditiaruanded/avaliku-sektori-tarkvaraarenduse-projektide-juhtimine",
+        "kind": "official audit"
+      },
+      {
+        "title": "Riigikontroll, presidenza EUROSAI ITWG e cooperazione internazionale",
+        "url": "https://www.riigikontroll.ee/en/about-us/general/international-cooperation",
+        "kind": "official"
+      },
+      {
+        "title": "Riigikontroll, formazione europea IT/AI audit",
+        "url": "https://www.riigikontroll.ee/en/news/national-audit-office-estonia-launches-international-e-learning-programme-auditing-ai",
+        "kind": "official"
+      }
+    ],
+    "gaps": "Verificare fonte primaria consolidata §10 e casi di acquisto licenze cloud/office specifici, nonché controllo municipale per economicità di risorse proprie. Nessuna comparazione monetaria esplicita USA-OSS verificata.",
+    "technical_capabilities": "Forte evidenza istituzionale: Riigikontroll presiede EUROSAI ITWG dal 2020 e dirige sviluppo e-learning internazionale con altri SAI; corso IT audit con Germania e corso AI audit 2026. L’audit software 2019 valuta implementazione, governance e rischi da software closed source. Capacità tecnica documentata, ma non verificati organico oggi, accesso effettivo a specialisti esterni in ogni audit, o un metodo/caso TCO integrale OSS versus Big Tech e locali."
+  },
+  {
+    "code": "LV",
+    "country": "Lettonia",
+    "institution": "Latvijas Republikas Valsts kontrole — State Audit Office (SAO)",
+    "website": "https://www.lrvk.gov.lv/en",
+    "contact_url": "https://lrvk.gov.lv/en/contacts",
+    "contact_details": "pasts@lrvk.gov.lv; Skanstes iela 50, Riga LV-1013; tel +371 2328 2272. Auditor General e membri del consiglio ricevono su appuntamento il lunedì.",
+    "citizen_route": "Contatti diretti tramite email e appuntamento; il Public Cooperation Council coinvolge cittadini nell'individuazione delle tematiche di audit e ne segue l'inclusione; canale whistleblowing distinto, consultabile sul sito. La selezione è basata sui rischi e non è obbligata dal singolo esposto.",
+    "territorial": "Mandato nazionale pieno su bilanci e proprietà statali e municipali, società pubbliche e anche soggetti privati che gestiscono risorse o appalti pubblici; struttura funzionale di dipartimenti a Riga, non corte separata per ogni comune. Il profilo ECA 2024 riporta 36 municipi e 7 major cities, da aggiornare se riformati.",
+    "territorial_directory": "https://www.lrvk.gov.lv/en/about-us/sao-of-latvia/structure",
+    "jurisdiction_model": "Istituzione suprema collegiale con Auditor General, senza funzione giudicante generale; eccezionale potere legale di recupero delle perdite amministrative.",
+    "mandate": "Costituzione, State Audit Office Law 2002: audit finanziario, di conformità e performance su Stato, enti e risorse locali, appalti e beneficiari pubblici.",
+    "intervention": "Raccomandazioni, obbligo di monitorare il seguito, rapporti a Saeima e governo; notifica ad autorità di enforcement per violazioni. Può attivare recupero perdite al bilancio statale o locale individuate da audit causate da malpractice, se responsabile non risarcisce volontariamente e l'ente o suo superiore non provvede: non confondere con giurisdizione contabile ordinaria.",
+    "procurement": "Public Procurement Office (IUB) fornisce guida su pianificazione e consultazione; riforma 2026 da verificare per entrata in vigore e soglie. Il precedente cloud 2025 esamina proprio calcolo risparmi, scelta di cloud nazionale/privato, criteri per fornitori locali o stranieri, capacità e sicurezza.",
+    "ict_cases": [
+      {
+        "title": "Implementing cloud computing in state administration requires a clear strategy, coordination and practical support",
+        "year": 2025,
+        "body": "Valsts kontrole",
+        "url": "https://www.lrvk.gov.lv/en/news/implementing-cloud-computing-in-state-administration-requires-a-clear-strategy-coordination-and-practical-support",
+        "summary": "Spese ICT statali salite da €147m (2020) a €352m (2024); previsti ulteriori €12,5m per quattro data centre nazionali entro 2026, ma senza calcoli del risparmio cloud. Il 44% degli enti usa cloud privati stranieri, l'11% cloud privati lettoni; mancano criteri chiari per decidere quando usare fornitori locali vs stranieri. SAO raccomanda coordinamento, strategia, requisiti di sicurezza, supporto pratico e calcolo dei benefici. L'audit non conclude che fornitori locali siano sempre più economici.",
+        "tags": [
+          "cloud",
+          "infrastructure",
+          "local-vendors",
+          "foreign-vendors",
+          "pre-market",
+          "TCO"
+        ],
+        "oss_evidence": "Confronto esplicito di categoria fornitori esteri vs locali e cloud pubblico; non quantifica differenza di TCO fra vendor statunitensi e OSS.",
+        "premarket_evidence": "Diretta: assenza calcolo risparmi, criteri di selezione e requisiti uniformi; criticità dell'analisi precedente alla scelta cloud."
+      }
+    ],
+    "sources": [
+      {
+        "title": "ECA Public Audit in the EU 2024, profilo Lettonia",
+        "url": "https://op.europa.eu/webpub/eca/book-state-audit/en/",
+        "kind": "comparative official"
+      },
+      {
+        "title": "Contatti SAO",
+        "url": "https://lrvk.gov.lv/en/contacts",
+        "kind": "official contact"
+      },
+      {
+        "title": "Struttura SAO",
+        "url": "https://www.lrvk.gov.lv/en/about-us/sao-of-latvia/structure",
+        "kind": "official"
+      },
+      {
+        "title": "Selezione argomenti sulla base dei rischi",
+        "url": "https://www.lrvk.gov.lv/en/audit-summaries/audit-summaries/risk-assessment-and-determination-of-audit-topics",
+        "kind": "official"
+      },
+      {
+        "title": "Supplier Guide to Public Procurement (IUB)",
+        "url": "https://www.iub.gov.lv/en/supplier-guide",
+        "kind": "official procurement"
+      },
+      {
+        "title": "Riforma appalti 2026 — Saeima",
+        "url": "https://www.saeima.lv/en/news/saeima-news/34833-saeima-ratifies-ljubljana-the-hague-convention/35841-saeima-supports-public-procurement-reform-for-more-efficient-and-transparent-use-of-public-funds",
+        "kind": "official procurement"
+      },
+      {
+        "title": "SAO, expertise internazionale in audit sistemi informatici",
+        "url": "https://www.lrvk.gov.lv/en/international-cooperation/international-cooperation/advisory-support-to-other-sais/expertise-on-behalf-of-international-organizations",
+        "kind": "official"
+      }
+    ],
+    "gaps": "Verificare canale esterno di segnalazione, art. e versione consolidata appalti dopo riforma 2026, scaricare integralmente il report cloud in lettone per eventuali marchi nominati. Nessun confronto monetario specifico USA-OSS verificato.",
+    "technical_capabilities": "Il SAO offre ad altri SAI supporto specialistico per audit dei sistemi informatici e miglioramento delle relative metodologie. Nel caso cloud 2025, confronta ricorso a fornitori esteri, domestici e data centre pubblici, e rileva l’assenza di criteri costi/risparmi: evidenza particolarmente pertinente alla scelta strategica di mercato. Non statistiche on staff/esperti o metodo/caso di TCO completo fra OSS e Big Tech/locali."
+  },
+  {
+    "code": "LT",
+    "country": "Lituania",
+    "institution": "Valstybės Kontrolė — National Audit Office of Lithuania",
+    "website": "https://www.valstybeskontrole.lt/EN/national-audit",
+    "contact_url": "https://www.valstybeskontrole.lt/EN/post/17131/contacts",
+    "contact_details": "nao@valstybeskontrole.lt; Vinco Kudirkos St 15, LT-01114 Vilnius; +370 608 92 636.",
+    "citizen_route": "La NAO invita i residenti a suggerire temi di audit e valutazione durante tutto l'anno tramite la sezione Suggest topics for audits and assessments. Non risolve controversie individuali sul servizio, cerca problemi sistemici. In comunicazione dell'8/12/2026 riferisce 196 segnalazioni dal 2023 al 2026 e incoraggia proposte per il piano 2027.",
+    "territorial": "NAO nazionale e servizi di controllo e audit municipali (SKAT), enti istituiti dai consigli comunali che fanno audit esterni finanziari, di conformità e performance su bilancio, proprietà e imprese comunali. La NAO controlla il trasferimento delle risorse statali ai comuni e verifica la qualità degli audit locali; le competenze sono complementari. Per i contatti SKAT usare il sito del singolo comune.",
+    "territorial_directory": "https://www.valstybeskontrole.lt/EN/Questions/List",
+    "jurisdiction_model": "Auditor General monocratico indipendente, responsabile verso il Seimas, non giurisdizionale.",
+    "mandate": "Costituzione e legge 1995 (riformulata 2021), legalità ed efficienza delle risorse e beni statali, audit finanziari, performance e compliance, monitoraggio della politica di bilancio e coordinamento/verifiche esterne della qualità dei servizi di audit comunali.",
+    "intervention": "Raccomandazioni e verifica attuazione, anche tramite database; commissione parlamentare Audit contribuisce con proprie decisioni. Per audit comunali l'ente locale e il suo servizio di audit sono referenti diretti; eventuali azioni sanzionatorie competono all'autorità abilitata.",
+    "procurement": "Legge appalti, art.27 sulla consultazione di mercato in ipotesi normativamente definite; fonte e versione consolidata da verificare per i presupposti. La Public Procurement Office (VPT) è distinta e vigila sugli appalti. Il rapporto Microsoft dimostra un controllo che porta a raccomandazione concreta di analisi delle licenze prima del prossimo acquisto.",
+    "ict_cases": [
+      {
+        "title": "Digital Transformation of Education in Schools — Microsoft Office 365 A3",
+        "year": 2025,
+        "body": "Valstybės Kontrolė",
+        "url": "https://www.valstybeskontrole.lt/EN/Product/Download/4794#page=18",
+        "summary": "Ministero dell'istruzione: €2,3 milioni per licenze Microsoft Office 365 A3 nel 2022–24. 35% (28/80) delle scuole esaminate non utilizzava le licenze; circa €800.000 di licenze non arrivate agli alunni, con 15% di scuole neppure informate e alcune che mantennero il livello A1. Raccomandazione di coinvolgere le scuole nell'analisi di utilizzo e acquisire il numero ottimale di licenze; rapporto illustrato alla commissione parlamentare il 4 giugno 2025.",
+        "tags": [
+          "software",
+          "Microsoft",
+          "US-vendor",
+          "licensing",
+          "schools",
+          "pre-market",
+          "economy"
+        ],
+        "oss_evidence": "Caso direttamente riferito a un vendor USA e spreco quantificato. Non è confronto con suite OSS; A1 è alternativa di livello di servizio sempre Microsoft.",
+        "premarket_evidence": "Diretta raccomandazione di analizzare l'utilizzo delle licenze acquistate e dimensionare i futuri acquisti."
+      },
+      {
+        "title": "Consolidation of the State's information resources infrastructure",
+        "year": 2025,
+        "body": "Valstybės Kontrolė",
+        "url": "https://www.valstybeskontrole.lt/EN/Product/Download/4867",
+        "summary": "Audit 2020–24 sulla consolidazione delle infrastrutture IT e della fornitura centralizzata, con obiettivo di ridurre costi di acquisto e mantenimento. Il 22% (4 su 18) dei servizi selezionati non era disponibile nel 2024; esaminati pianificazione, controllo e monitoraggio, protezione dati e disponibilità di servizi standardizzati.",
+        "tags": [
+          "ICT",
+          "infrastructure",
+          "shared-services",
+          "TCO",
+          "planning"
+        ],
+        "oss_evidence": "Non confronta alternative OSS o fornitori USA.",
+        "premarket_evidence": "Valutazione delle condizioni e pianificazione per raggiungere obiettivi economici; non accertata specifica mancata indagine di mercato."
+      }
+    ],
+    "sources": [
+      {
+        "title": "ECA Public Audit in the EU 2024, profilo Lituania",
+        "url": "https://op.europa.eu/webpub/eca/book-state-audit/en/",
+        "kind": "comparative official"
+      },
+      {
+        "title": "Contatti",
+        "url": "https://www.valstybeskontrole.lt/EN/post/17131/contacts",
+        "kind": "official contact"
+      },
+      {
+        "title": "Contatto email pubblico",
+        "url": "https://www.valstybeskontrole.lt/kontaktai.aspx",
+        "kind": "official contact"
+      },
+      {
+        "title": "Ruolo dei servizi di controllo e audit comunali",
+        "url": "https://www.valstybeskontrole.lt/EN/Questions/List",
+        "kind": "official"
+      },
+      {
+        "title": "Invito pubblico a proporre temi di audit",
+        "url": "https://www.valstybeskontrole.lt/EN/national-audit",
+        "kind": "official contact"
+      },
+      {
+        "title": "Qualità degli audit locali — 9/11 con criticità",
+        "url": "https://www.valstybeskontrole.lt/EN/Post/18755/9-out-of-11-municipal-audits-reviewed-had-shortcomings-the-national-audit-office-urges-to-improve-their-quality",
+        "kind": "official audit"
+      },
+      {
+        "title": "Autorità appalti distinte",
+        "url": "https://vpt.lrv.lt/en/legal-information/relevant-bodies/",
+        "kind": "official procurement"
+      },
+      {
+        "title": "Legislazione appalti VPT",
+        "url": "https://vpt.lrv.lt/en/legal-information/",
+        "kind": "official procurement"
+      },
+      {
+        "title": "Comunicazione ufficiale caso Microsoft",
+        "url": "https://www.valstybeskontrole.lt/EN/Post/18327",
+        "kind": "official audit"
+      },
+      {
+        "title": "NAO LT, manuale IT audit e standard ISACA",
+        "url": "https://www.valstybeskontrole.lt/EN/national-audit",
+        "kind": "official"
+      },
+      {
+        "title": "NAO LT, audit 2023 e presenza di Information Technology Audit Department",
+        "url": "https://www.valstybeskontrole.lt/EN/Post/17607/national-audit-office-assessed-the-digitalisation-of-public-and-administrative-services-not-all-electronic-services-are",
+        "kind": "official"
+      }
+    ],
+    "gaps": "Reperire directory completa SKAT dei comuni e link persistente al formulario suggerimenti; verificare testo art.27 e precedenti su sostituzione suite Big Tech con software OSS.",
+    "technical_capabilities": "La National Audit Office ha un manuale IT audit conforme a principi INTOSAI e standard/linee guida ISACA. Le comunicazioni 2022–2023 confermano esistenza di un Information Technology Audit Department (denominazione/assetto 2026 da riconfermare). L’audit Microsoft 365 documenta capacità di stimare licenze non utilizzate in base ai dati delle scuole e rivedere quantità; non verifica equivalenza funzionale e TCO OSS/locali versus Big Tech. Disponibilità di esperti esterni e loro certificazioni non verificate."
+  }
+]

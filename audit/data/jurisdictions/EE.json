@@ -1,0 +1,126 @@
+{
+ "code": "EE",
+ "name": "Estonia",
+ "identity": {
+  "code": "EE",
+  "name": "Estonia",
+  "institution": "Riigikontroll — National Audit Office of Estonia",
+  "website": "https://www.riigikontroll.ee/en/",
+  "jurisdiction_model": "Auditor General costituzionale monocratico, indipendente, senza giurisdizione propria.",
+  "scope": "EU27",
+  "country_code": "EE",
+  "as_of": "2026-12-22",
+  "model_label": "Senza funzione giurisdizionale generale",
+  "case_count": 1
+ },
+ "mandate": {
+  "text": "Costituzione cap.XI, National Audit Office Act 2002. Audit di spesa statale: economicità, efficienza, efficacia, legalità, con limitazione comunale sopra.",
+  "jurisdictional_function": false,
+  "ex_ante_audit": false,
+  "parliamentary_oversight_structure": false,
+  "national_sai_central": true,
+  "national_sai_regional": true,
+  "national_sai_local": true,
+  "national_sai_municipalities": true,
+  "matrix_source": "https://op.europa.eu/webpub/eca/book-state-audit/en/",
+  "territorial_matrix_note": "Flag ECA 2024 sul perimetro del SAI nazionale; false non significa assenza di controllo territoriale. Per ECA riguarda solo fondi UE. Soglie, deroghe e competenze concorrenti sono descritte separatamente nelle schede."
+ },
+ "powers_and_actions": {
+  "text": "Rapporti e raccomandazioni pubblici a Parlamento, governo e commissione State Budget Control; risposte degli enti e monitoraggio delle raccomandazioni; eventuali ulteriori procedimenti da autorità competenti. Non annulla in autonomia una gara."
+ },
+ "citizen_access": {
+  "contact_url": "https://www.riigikontroll.ee/en/about-us/contacts/contacting-naoe",
+  "contact_details": "riigikontroll@riigikontroll.ee; Kiriku 2/4, 15013 Tallinn.",
+  "citizen_route": "Inviare per email o per posta un memorandum per segnalare problemi o proporre aree d'intervento, oppure una richiesta di informazione o spiegazione. Il sito indica 5 giorni lavorativi per richieste di informazione e generalmente 15 giorni per memorandum/spiegazione; nessun automatismo di audit su richiesta.",
+  "directory_url": "https://riigikontroll.ee/en/auditing/auditing/what-and-who-we-audit"
+ },
+ "territorial": {
+  "text": "Organismo nazionale centrale. Limite essenziale: per i beni/risorse proprie dei comuni, controllo finanziario e di legalità ma non generale performance audit; per beni statali trasferiti, sovvenzioni vincolate e fondi destinati a funzioni statali, anche performance audit. Il cittadino che segnali mero eccesso di costo di acquisto comunale deve precisare origine dei fondi e violazione concreta, altrimenti cercare il controllo locale.",
+  "directory": "https://riigikontroll.ee/en/auditing/auditing/what-and-who-we-audit"
+ },
+ "procurement": {
+  "text": "Public Procurement Act §10 (consultazione di mercato e coinvolgimento preliminare di operatori), e governance dei sistemi pubblici RIHA. L'audit 2019 dei progetti software valuta fabbisogni ed elementi tecnologici; non siamo in presenza di una decisione sulla scelta di uno specifico vendor.",
+  "premarket_type": "conditional_governance",
+  "premarket_legal": "RIHA: registrazione, approvazioni e conformità architetturale, riuso, interoperabilità per sistemi ricadenti nell’ambito. Sintesi della matrice OpenSource1st, da confermare sui testi primari applicabili al caso concreto."
+ },
+ "technical_capacity": {
+  "declared_and_structure": "Forte evidenza istituzionale: Riigikontroll presiede EUROSAI ITWG dal 2020 e dirige sviluppo e-learning internazionale con altri SAI; corso IT audit con Germania e corso AI audit 2026. L’audit software 2019 valuta implementazione, governance e rischi da software closed source. Capacità tecnica documentata, ma non verificati organico oggi, accesso effettivo a specialisti esterni in ogni audit, o un metodo/caso TCO integrale OSS versus Big Tech e locali.",
+  "itwg_member": true,
+  "itwg_note": "Membro nell’elenco EUROSAI ITWG consultato; accesso documentato a una rete di cooperazione e metodologie. Non è prova di personale interno o capacità di confronto TCO.",
+  "observed_activity": "Rapporti rilevanti documentati: Management of public sector software development projects (2019). Questi provano almeno l’attività descritta, non presenza di specialisti o capacità uniforme in ogni ente territoriale.",
+  "status": "documented_team_or_specialist",
+  "status_note": "Indicatore descrittivo basato sulle fonti citate; non una misura di maturità né di capacità specifica OSS/TCO. Consultare il testo della scheda; può riferirsi a una struttura, un singolo specialista o esperienza documentata."
+ },
+ "gaps": {
+  "research_priorities": "Verificare fonte primaria consolidata §10 e casi di acquisto licenze cloud/office specifici, nonché controllo municipale per economicità di risorse proprie. Nessuna comparazione monetaria esplicita USA-OSS verificata.",
+  "data_gaps": "Verificare fonte primaria consolidata §10 e casi di acquisto licenze cloud/office specifici, nonché controllo municipale per economicità di risorse proprie. Nessuna comparazione monetaria esplicita USA-OSS verificata."
+ },
+ "os1st": {
+  "source_dataset": {
+   "dataset": "eu-public-audit-kb-2026-12-22",
+   "pointer": "site/data/dataset.json#/countries/7",
+   "original_key_order": [
+    "code",
+    "country",
+    "institution",
+    "website",
+    "contact_url",
+    "contact_details",
+    "citizen_route",
+    "territorial",
+    "territorial_directory",
+    "jurisdiction_model",
+    "mandate",
+    "intervention",
+    "procurement",
+    "gaps",
+    "technical_capabilities",
+    "scope",
+    "country_code",
+    "as_of",
+    "jurisdictional_function",
+    "ex_ante_audit",
+    "parliamentary_oversight_structure",
+    "national_sai_central",
+    "national_sai_regional",
+    "national_sai_local",
+    "national_sai_municipalities",
+    "mandate_matrix_source",
+    "territorial_matrix_note",
+    "model_label",
+    "directory_url",
+    "itwg_member",
+    "itwg_note",
+    "premarket_type",
+    "premarket_legal",
+    "technical_observed",
+    "case_count",
+    "technical_capacity_status",
+    "technical_capacity_status_note",
+    "data_gaps"
+   ]
+  },
+  "legal_analysis": "countries/EE.json",
+  "institutions": [
+   "sai-ee",
+   "inst-65e96d895a30"
+  ],
+  "audit_cases": [
+   "audit-dc503fbed8c3"
+  ],
+  "sources": [
+   "src-f424df8d6dad",
+   "src-e3974cdcb529",
+   "src-47f0f0f744c2",
+   "src-b24ea6035f51",
+   "src-2628427bdda0",
+   "src-44f4aad84526",
+   "src-c4e391ea1684",
+   "src-4364f613a4f3",
+   "src-253833d0f2e3",
+   "src-3025113bd5aa",
+   "src-1ed28239e09c"
+  ],
+  "lang": "it"
+ }
+}
