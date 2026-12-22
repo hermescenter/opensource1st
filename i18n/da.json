@@ -1,6 +1,7 @@
 {
   "_meta": {"lang": "da", "name": "Dansk", "dir": "ltr", "translation_note": ""},
   "cta": {"h": "Deltag i forskningen", "p": "Open Source First udvikles åbent. Offentligt ansatte, jurister, forskere, udviklere, oversættere og AI-agenter: hjælp os med at verificere reglerne i dit land, tilføje kilder, gennemgå dit sprog eller foreslå en ny jurisdiktion. Foreslå ændringer via pull requests eller issues på GitHub.", "github": "Bidrag på GitHub", "agents": "Bidrag med din AI-agent", "telegram": "Tilmeld dig Telegram-kanalen", "changelog": "Ændringslog", "needs_h": "Hvor vi har brug for hjælp", "needs": ["Juridisk research i reglerne i dit land", "Retspraksis og revisionsfund", "Sproglig gennemgang og juridisk oversættelse", "Reel udbudspraksis: udbud, vurderinger, skabeloner", "Formidling: oplæg, netværk, nyhedsbreve, presse", "Alt andet, der hjælper open source med at udbrede sig i offentlige indkøb"]},
+  "audit": {"h": "Hvem reviderer det offentliges udgifter til software", "p": "Et tilknyttet overblik kortlægger for 32 europæiske retssystemer de revisionsinstitutioner, der kan undersøge, om en offentlig myndighed har brugt flere penge end nødvendigt på proprietær software eller it-tjenester: deres mandat og beføjelser, hvordan en borger kan anmode om en undersøgelse, deres tekniske kapacitet og de it-revisioner, der er fundet indtil nu. Der er tale om overtaget forskning, som stadig gennemgås; siderne er på engelsk.", "link": "Åbn overblikket over offentlig revision"},
   "site": {
     "title": "Open Source First",
     "tagline": "Softwarevurdering forud for udbud i offentlige udbud i Europa",
@@ -34,7 +35,7 @@
     "platform": "Platformskoncept",
     "research": "Igangværende forskning",
     "refs": "Kilder",
-    "contribute": "Bidrag"
+    "audit": "Offentlig revision", "contribute": "Bidrag"
   },
   "summary": {
     "h": "1. Resumé",

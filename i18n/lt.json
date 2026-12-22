@@ -1,6 +1,7 @@
 {
   "_meta": {"lang": "lt", "name": "Lietuvių", "dir": "ltr", "translation_note": ""},
   "cta": {"h": "Prisijunkite prie tyrimo", "p": "Open Source First kuriamas atvirai. Valstybės tarnautojai, teisininkai, tyrėjai, kūrėjai, vertėjai ir dirbtinio intelekto agentai: padėkite mums patikrinti jūsų šalies taisykles, pridėti šaltinių, peržiūrėti vertimą į jūsų kalbą arba pasiūlyti naują jurisdikciją. Siūlykite pakeitimus per pull request arba issue „GitHub“ platformoje.", "github": "Prisidėkite GitHub", "agents": "Prisidėkite su savo DI agentu", "telegram": "Prisijunkite prie „Telegram“ kanalo", "changelog": "Pakeitimų žurnalas", "needs_h": "Kur reikia pagalbos", "needs": ["Teisinis tyrimas apie jūsų šalies taisykles", "Teismų praktika ir audito išvados", "Kalbos peržiūra ir teisinis vertimas", "Tikroji pirkimų praktika: konkursai, vertinimai, šablonai", "Sklaida: pranešimai, tinklai, naujienlaiškiai, žiniasklaida", "Viskas, kas padeda skleisti atvirąjį kodą viešuosiuose pirkimuose"]},
+  "audit": {"h": "Kas tikrina viešąsias išlaidas programinei įrangai", "p": "Susijusi apžvalga 32 Europos teisinėms sistemoms pateikia audito institucijas, galinčias patikrinti, ar administracija nuosavybinei programinei įrangai ar IT paslaugoms išleido daugiau nei reikėjo: jų įgaliojimus ir galias, kaip pilietis gali prašyti audito, techninius gebėjimus ir iki šiol rastus IT auditus. Tai perimtas tyrimas, kuris dar peržiūrimas; puslapiai yra anglų kalba.", "link": "Atverti viešosios kontrolės apžvalgą"},
   "site": {
     "title": "Open Source First",
     "tagline": "Programinės įrangos vertinimas prieš viešuosius pirkimus Europoje",
@@ -34,7 +35,7 @@
     "platform": "Platformos koncepcija",
     "research": "Vykdomi tyrimai",
     "refs": "Šaltiniai",
-    "contribute": "Prisidėkite"
+    "audit": "Valstybės kontrolė", "contribute": "Prisidėkite"
   },
   "summary": {
     "h": "1. Santrauka",

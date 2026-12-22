@@ -43,6 +43,53 @@ def en_names() -> dict[str, str]:
     return {**BENCH_NAMES, **names}
 
 
+JURIS_TR = {  # translatable original country field -> (block, field) in the jurisdiction file
+    "citizen_route": ("citizen_access", "citizen_route"), "territorial": ("territorial", "text"), "mandate": ("mandate", "text"),
+    "intervention": ("powers_and_actions", "text"), "procurement": ("procurement", "text"), "gaps": ("gaps", "research_priorities"),
+    "technical_capabilities": ("technical_capacity", "declared_and_structure"), "territorial_matrix_note": ("mandate", "territorial_matrix_note"),
+    "model_label": ("identity", "model_label"), "itwg_note": ("technical_capacity", "itwg_note"), "premarket_legal": ("procurement", "premarket_legal"),
+    "technical_observed": ("technical_capacity", "observed_activity"), "technical_capacity_status_note": ("technical_capacity", "status_note"),
+    "data_gaps": ("gaps", "data_gaps"), "contact_details": ("citizen_access", "contact_details"),
+}
+TR_FIELDS = {"institutions": ["territory", "citizen_route", "source_status", "mandate_note", "level"],
+             "audit_cases": ["summary", "oss_evidence", "premarket_evidence", "evidence_note"], "research": ["summary", "kind"], "sources": ["kind"]}
+
+
+def original_block(pairs: list[tuple[str, object]]) -> str:
+    """The imported Italian text, kept next to the English translation."""
+    body = "".join(f"<p><strong>{e(k)}:</strong> {e(v)}</p>" for k, v in pairs if isinstance(v, str) and v.strip())
+    return f'<details class="orig"><summary>Original research notes (Italian)</summary><div lang="it">{body}</div></details>' if body else ""
+
+
+def localize(en: dict, juris: list[dict], tables: dict[str, list[dict]], method: dict, rechecks: list[dict]) -> None:
+    """Swap Italian display texts for the English translation (audit/i18n/en.json); keep the original under '_it'."""
+    for j in juris:
+        j["_it"] = []
+        for f, (b, k) in JURIS_TR.items():
+            key = f"countries/{j['code']}/{f}"
+            if key in en and j[b].get(k) is not None:
+                j["_it"].append((k.replace("_", " "), j[b][k]))
+                j[b][k] = en[key]
+    for t, fields in TR_FIELDS.items():
+        for r in tables[t]:
+            r["_it"] = []
+            for f in fields:
+                key = f"{t}/{r['id']}/{f}"
+                if key in en and r.get(f) is not None:
+                    r["_it"].append((f.replace("_", " "), r[f]))
+                    r[f] = en[key]
+    for i, sct in enumerate(method.get("sections", [])):
+        sct["title"] = en.get(f"methodology/sections/{i}/title", sct["title"])
+        sct["text"] = en.get(f"methodology/sections/{i}/text", sct.get("text"))
+        sct["items"] = [en.get(f"methodology/sections/{i}/items/{n}", x) for n, x in enumerate(sct.get("items", []))]
+    for i, x in enumerate(method.get("technical_checklist", [])):
+        x["title"] = en.get(f"methodology/technical_checklist/{i}/title", x["title"])
+        x["text"] = en.get(f"methodology/technical_checklist/{i}/text", x["text"])
+    for i, r in enumerate(rechecks):
+        for f in ("issuer", "locator", "evidence", "qualification"):
+            r[f] = en.get(f"rechecks/{i}/{f}", r[f])
+
+
 def rj(name: str) -> list[dict]:
     return [json.loads(x) for x in (DATA / name).read_text("utf-8").splitlines() if x.strip()]
 
@@ -53,7 +100,13 @@ def it(text: object) -> str:
         return '<span class="na">not verified / not specified</span>'
     s = html.escape(str(text), quote=False)
     s = URL_RE.sub(lambda m: f'<a href="{m.group(0).rstrip(".,;)")}" rel="noopener">{m.group(0)}</a>', s)
+    s = re.sub(r"(?<![\w*])\*([^*\n<>]+?)\*(?![\w*])", r"<em>\1</em>", s)  # *term of art* in the translation
     return "".join(f"<p>{p}</p>" for p in s.split("\n\n") if p.strip())
+
+
+def em(text: object) -> str:
+    """Escape a short text and render *term* as italics (terms of art in the translation)."""
+    return re.sub(r"(?<![\w*])\*([^*\n<>]+?)\*(?![\w*])", r"<em>\1</em>", e(text))
 
 
 def flag(v: object) -> str:
@@ -66,8 +119,8 @@ def link(url: str | None, label: str | None = None) -> str:
 
 def notice() -> str:
     return ('<aside class="note" role="note"><strong>Imported research, under review.</strong> A desk-research knowledge base (snapshot 2026-12-22), '
-            'integrated in <a href="' + REPO + '/issues/21" rel="noopener">#21</a>. The research notes are in Italian; source titles are in their original '
-            'languages. Not legal advice, not a formal audit, not a finding of loss. References are leads until the primary text is read, and the absence '
+            'integrated in <a href="' + REPO + '/issues/21" rel="noopener">#21</a>. The research notes were written in Italian; this page shows an English '
+            'translation (machine-assisted, checked for completeness), with the original under each text. Source titles are in their original languages. Not legal advice, not a formal audit, not a finding of loss. References are leads until the primary text is read, and the absence '
             'of a case is not evidence of absence. Nothing here implies that the use of proprietary or foreign software was inefficient or unlawful.</aside>')
 
 
@@ -79,10 +132,61 @@ def case_html(a: dict, show_country: bool = True) -> str:
     return (f'<article class="case" id="{e(a["id"])}" data-country="{e(a["country_code"])}" data-status="{e(a["source_status"])}" {attrs}>'
             f'<h3><a href="{e(a["url"])}" rel="noopener" lang="und">{e(a["title"])}</a></h3>'
             f'<p class="meta">{cc}{e(a["body"])} · {e(a["year"] or "year not given")} · {e(a["source_status"].replace("_", " "))}</p>'
-            f'<div lang="it">{it(a["summary"])}'
-            + (f'<p><strong>Open source:</strong> {e(a["oss_evidence"])}</p>' if a.get("oss_evidence") else "")
-            + (f'<p><strong>Pre-market:</strong> {e(a["premarket_evidence"])}</p>' if a.get("premarket_evidence") else "")
-            + f'<p class="meta">{e(a["evidence_note"])}</p></div><ul class="ladder">{chips}</ul></article>')
+            f'<div>{it(a["summary"])}'
+            + (f'<p><strong>Open source:</strong> {em(a["oss_evidence"])}</p>' if a.get("oss_evidence") else "")
+            + (f'<p><strong>Pre-market:</strong> {em(a["premarket_evidence"])}</p>' if a.get("premarket_evidence") else "")
+            + f'<p class="meta">{em(a["evidence_note"])}</p></div><ul class="ladder">{chips}</ul>{recheck_html(a)}{review_html(a)}{original_block(a.get("_it", []))}</article>')
+
+
+RECHECKS: list[dict] = []  # localized rechecks, set by audit_pages()
+
+
+def recheck_html(a: dict) -> str:
+    """Qualification of an official page re-read for the package (e.g. a prospective ceiling is not a saving)."""
+    out = ""
+    for k in a["os1st"].get("rechecks") or []:
+        if k < len(RECHECKS):
+            r = RECHECKS[k]
+            out += (f'<aside class="note" role="note"><strong>Official page re-read {e(r["retrieval_date"])}</strong> ({e(r["locator"])}): {em(r["evidence"])} '
+                    f'<strong>Qualification:</strong> {em(r["qualification"])}</aside>')
+    return out
+
+
+def review_html(a: dict) -> str:
+    """Primary-source review of a case (audit/review/case_reviews.jsonl), if any."""
+    rv = a["os1st"].get("review")
+    if not rv:
+        return ""
+    amounts = "".join(f"<li>{e(x.get('value'))} {e(x.get('currency') or '')} — {e((x.get('kind') or '').replace('_', ' '))}: {e(x.get('what') or '')}"
+                      f"{' (' + e(x['locator']) + ')' if x.get('locator') else ''}</li>" for x in rv.get("amounts") or [])
+    rows = [("Verdict", rv["verdict"].replace("_", " ")), ("Primary document", None), ("Where", rv.get("locator")), ("Period", rv.get("period")),
+            ("Sample", rv.get("sample")), ("Compared", rv.get("comparison_criterion")), ("Action", (rv.get("action_type") or "").replace("_", " ")),
+            ("Administration's response", rv.get("administration_response")), ("Follow-up", rv.get("follow_up_status")),
+            ("Correction to the imported notes", rv.get("corrections_to_notes"))]
+    body = "".join(f"<tr><th scope=row>{e(k)}</th><td>{link(rv.get('primary_url'), rv.get('primary_type') or 'document') if k == 'Primary document' else e(v)}</td></tr>"
+                   for k, v in rows if k == "Primary document" or v)
+    return (f'<details class="review" open><summary>Primary-source review, {e(rv["checked"])}</summary><div class="tw"><table><tbody>{body}</tbody></table></div>'
+            + (f"<p><strong>Amounts (as typed in the source):</strong></p><ul>{amounts}</ul>" if amounts else "")
+            + (f'<p>{e(rv["notes_en"])}</p>' if rv.get("notes_en") else "") + "</details>")
+
+
+def resolutions_html(j: dict, res: dict) -> str:
+    rs = [res[x] for x in j["os1st"].get("resolutions") or [] if x in res]
+    if not rs:
+        return ""
+    li = "".join(f'<li><strong>{e(r["resolution"].replace("_", " "))}</strong> ({e(r["decided"])}): {e(r["finding_en"])} '
+                 + " ".join(link(ev.get("url") or ev.get("issue"), ev.get("locator") or "source") for ev in r.get("evidence") or [] if ev.get("url") or ev.get("issue"))
+                 + "</li>" for r in rs)
+    return f'<aside class="note" role="note"><strong>Reconciled with the legal analysis</strong><ul>{li}</ul></aside>'
+
+
+def gap_findings_html(j: dict) -> str:
+    fs = j["os1st"].get("gap_findings") or []
+    if not fs:
+        return ""
+    li = "".join(f'<li><strong>{e(x["status"].replace("_", " "))}</strong> — <em>{e(x["gap"])}</em>: {e(x["finding_en"])} '
+                 + " ".join(link(ev.get("url"), ev.get("title") or "source") for ev in x.get("evidence") or []) + "</li>" for x in fs)
+    return f"<h3>Research after the import (2026-12-22)</h3><ul class=\"refs\">{li}</ul><h3>Gaps recorded by the original research</h3>"
 
 
 def write_api(out: Path) -> None:
@@ -91,9 +195,12 @@ def write_api(out: Path) -> None:
     (d / "meta.json").write_text((DATA / "meta.json").read_text("utf-8"), "utf-8")
     juris = [json.loads(f.read_text("utf-8")) for f in sorted((DATA / "jurisdictions").glob("*.json"))]
     (d / "jurisdictions.json").write_text(json.dumps(juris, ensure_ascii=False), "utf-8")
-    for name in ("institutions", "audit_cases", "sources", "research", "rechecks", "source_registry", "source_links", "backlog"):
+    for name in ("institutions", "audit_cases", "sources", "research", "rechecks", "source_registry", "source_links", "backlog",
+                 "source_checks", "case_reviews", "gap_findings", "resolutions"):
         (d / f"{name}.json").write_text(json.dumps(rj(f"{name}.jsonl"), ensure_ascii=False), "utf-8")
     (d / "methodology.json").write_text((DATA / "methodology.json").read_text("utf-8"), "utf-8")
+    for f in sorted((DATA / "i18n").glob("*.json")) if (DATA / "i18n").exists() else []:
+        (d / f"i18n-{f.name}").write_text(f.read_text("utf-8"), "utf-8")
 
 
 def audit_pages(out: Path, en: dict, avail: list[str], modified: str) -> list[dict]:
@@ -106,9 +213,14 @@ def audit_pages(out: Path, en: dict, avail: list[str], modified: str) -> list[di
     juris.sort(key=lambda j: (j["identity"]["scope"] != "EU27", j["code"] == "EU", j["name"]))
     insts, cases, sources = rj("institutions.jsonl"), rj("audit_cases.jsonl"), rj("sources.jsonl")
     research, rechecks = rj("research.jsonl"), rj("rechecks.jsonl")
+    resolutions = {r["id"]: r for r in rj("resolutions.jsonl")} if (DATA / "resolutions.jsonl").exists() else {}
     reg = {r["source_key"]: r for r in rj("source_registry.jsonl")}
     method = json.loads((DATA / "methodology.json").read_text("utf-8"))
     write_api(out)
+    enf = DATA / "i18n" / "en.json"
+    localize(json.loads(enf.read_text("utf-8")) if enf.exists() else {}, juris,
+             {"institutions": insts, "audit_cases": cases, "research": research, "sources": sources}, method, rechecks)
+    RECHECKS[:] = rechecks
     pages = []
     asof = meta["as_of"]
 
@@ -131,15 +243,15 @@ def audit_pages(out: Path, en: dict, avail: list[str], modified: str) -> list[di
     opts_s = "".join(f'<option value="{k}">{e(lbl)}</option>' for k, lbl, _ in LADDER)
     featured = sorted(cases, key=lambda a: (not a["featured"], a["featured_rank"], a["country_code"], -(a["year"] or 0)))
     res = "".join(f'<li><a href="{e(r["url"])}" rel="noopener">{e(r["title"])}</a> <span class="meta">{e(r["kind"])} · {e(r["year"] or "")}</span>'
-                  f'<div lang="it">{it(r["summary"])}</div></li>' for r in research)
-    meth = "".join(f'<h3>{e(s["title"])}</h3><div lang="it">{it(s.get("text"))}<ul>' + "".join(f"<li>{it(x)}</li>" for x in s.get("items", [])) + "</ul></div>"
+                  f'<div>{it(r["summary"])}</div></li>' for r in research)
+    meth = "".join(f'<h3>{e(s["title"])}</h3><div>{it(s.get("text"))}<ul>' + "".join(f"<li>{it(x)}</li>" for x in s.get("items", [])) + "</ul></div>"
                    for s in method.get("sections", []))
     checklist = method.get("technical_checklist")
     if checklist:
-        meth += '<h3>Technical checklist for comparing alternatives</h3><div lang="it"><ul>' + "".join(
+        meth += '<h3>Technical checklist for comparing alternatives</h3><div><ul>' + "".join(
             f"<li><strong>{e(x.get('title', ''))}</strong> {e(x.get('text', ''))}</li>" if isinstance(x, dict) else f"<li>{it(x)}</li>" for x in checklist) + "</ul></div>"
     rc = "".join(f'<li><a href="{e(r["url"])}" rel="noopener">{e(r["title"])}</a> <span class="meta">{e(r["issuer"])} · re-read {e(r["retrieval_date"])} · {e(r["locator"])}</span>'
-                 f'<div lang="it">{it(r["evidence"])}<p><strong>Qualification:</strong> {e(r["qualification"])}</p></div></li>' for r in rechecks)
+                 f'<div>{it(r["evidence"])}<p><strong>Qualification:</strong> {em(r["qualification"])}</p></div></li>' for r in rechecks)
     body = (f'<nav class="crumbs" aria-label="Breadcrumb"><a href="../../">Open Source First</a> › Public audit</nav>'
             f'<article class="doc audit"><h1>Public audit of digital spending in Europe</h1>'
             f'<p class="lead">Which independent body can check whether a public administration spent more than necessary on proprietary products or IT services, '
@@ -181,7 +293,7 @@ def audit_pages(out: Path, en: dict, avail: list[str], modified: str) -> list[di
         jd = f"{j['identity']['institution']}: mandate, powers, citizen channel, technical capacity and ICT audit precedents ({cc}), from the European public audit observatory."
         flags = "".join(f'<tr><th scope="row">{e(lbl)}</th><td>{flag(j["mandate"].get(k))}</td></tr>' for k, lbl in FLAGS)
         ins = "".join(f'<li>{link(i["website"], i["name"])} <span class="meta">{e(i["level"])} · {e(i["territory"])} · {e(i["source_status"])}</span>'
-                      f'<div lang="it">{it(i["mandate_note"])}<p><strong>Citizen route:</strong> {e(i["citizen_route"])}</p></div></li>' for i in by_cc(insts, cc))
+                      f'<div>{it(i["mandate_note"])}<p><strong>Citizen route:</strong> {em(i["citizen_route"])}</p></div></li>' for i in by_cc(insts, cc))
         srcs = "".join(f'<li>{link(s["url"], s["title"])} <span class="meta">{e(s["kind"])} · registered {e(s["accessed_date"])}'
                        f' · {e((reg.get(s["os1st"]["source_key"]) or {}).get("verification_status", "").replace("_", " "))}</span></li>' for s in by_cc(sources, cc))
         jc = by_cc(cases, cc)
@@ -190,24 +302,24 @@ def audit_pages(out: Path, en: dict, avail: list[str], modified: str) -> list[di
         jb = (f'<nav class="crumbs" aria-label="Breadcrumb"><a href="../../../">Open Source First</a> › <a href="../">Public audit</a> › {e(j["name"])}</nav>'
               f'<article class="doc audit"><h1>{e(j["name"])}: public audit of digital spending</h1>{notice()}'
               f'<p class="lead">{link(j["identity"]["website"], j["identity"]["institution"])} · {e(j["identity"]["model_label"])}</p>{legal}'
-              f'<h2>Mandate</h2><div lang="it">{it(j["mandate"]["text"])}</div>'
+              f'<h2>Mandate</h2><div>{it(j["mandate"]["text"])}</div>'
               f'<div class="tw"><table><caption>ECA 2024 comparison flags ({link(j["mandate"]["matrix_source"], "source")})</caption><tbody>{flags}</tbody></table></div>'
-              f'<p class="meta" lang="it">{e(j["mandate"]["territorial_matrix_note"])}</p>'
-              f'<h2>Powers and actions</h2><div lang="it">{it(j["powers_and_actions"]["text"])}</div>'
-              f'<h2>How a citizen can ask for an audit</h2><div lang="it">{it(j["citizen_access"]["citizen_route"])}'
+              f'<p class="meta">{em(j["mandate"]["territorial_matrix_note"])}</p>'
+              f'<h2>Powers and actions</h2><div>{it(j["powers_and_actions"]["text"])}</div>'
+              f'<h2>How a citizen can ask for an audit</h2><div>{it(j["citizen_access"]["citizen_route"])}'
               + (f'<p><strong>Contact details:</strong> {e(j["citizen_access"]["contact_details"])}</p>' if j["citizen_access"].get("contact_details") else "")
               + f'</div><p>Channel: {link(j["citizen_access"]["contact_url"])}' + (f' · directory: {link(j["citizen_access"]["directory_url"])}' if j["citizen_access"].get("directory_url") else "") + '</p>'
-              f'<h2>Territorial level</h2><div lang="it">{it(j["territorial"]["text"])}</div>'
+              f'<h2>Territorial level</h2><div>{it(j["territorial"]["text"])}</div>'
               + (f'<p>Territorial directory: {link(j["territorial"]["directory"])}</p>' if j["territorial"].get("directory") else "")
               + (f'<ul class="refs">{ins}</ul>' if ins else "")
-              + f'<h2>Procurement and pre-market evaluation</h2><div lang="it">{it(j["procurement"]["text"])}<p><strong>Pre-market rule ({e(j["procurement"]["premarket_type"].replace("_", " "))}):</strong> {e(j["procurement"]["premarket_legal"])}</p></div>'
-              f'<h2>Technical capacity</h2><p><strong>Status:</strong> {e(tc["status"].replace("_", " "))} — <span lang="it">{e(tc["status_note"])}</span></p>'
-              f'<div lang="it"><h3>Declared capacity and structure</h3>{it(tc["declared_and_structure"])}<h3>Activity observed</h3>{it(tc["observed_activity"])}'
-              f'<p><strong>EUROSAI ITWG:</strong> {flag(tc["itwg_member"])} — {e(tc["itwg_note"])}</p></div>'
+              + f'<h2>Procurement and pre-market evaluation</h2><div>{it(j["procurement"]["text"])}<p><strong>Pre-market rule ({e(j["procurement"]["premarket_type"].replace("_", " "))}):</strong> {em(j["procurement"]["premarket_legal"])}</p></div>{resolutions_html(j, resolutions)}'
+              f'<h2>Technical capacity</h2><p><strong>Status:</strong> {e(tc["status"].replace("_", " "))} — <span>{em(tc["status_note"])}</span></p>'
+              f'<div><h3>Declared capacity and structure</h3>{it(tc["declared_and_structure"])}<h3>Activity observed</h3>{it(tc["observed_activity"])}'
+              f'<p><strong>EUROSAI ITWG:</strong> {flag(tc["itwg_member"])} — {em(tc["itwg_note"])}</p></div>'
               f'<h2>ICT audit precedents and leads ({len(jc)})</h2>' + ("".join(case_html(a, False) for a in jc) or "<p>None recorded. This is a research gap, not evidence that none exist.</p>")
-              + f'<h2>Gaps and next research</h2><div lang="it">{it(j["gaps"]["research_priorities"])}{it(j["gaps"]["data_gaps"])}</div>'
+              + f'<h2>Gaps and next research</h2>{gap_findings_html(j)}<div>{it(j["gaps"]["research_priorities"])}{it(j["gaps"]["data_gaps"])}</div>'
               f'<h2>Sources ({len(by_cc(sources, cc))})</h2><p class="meta">Registered by the original research; not all were read in full.</p><ul class="refs">{srcs}</ul>'
-              f'<p class="meta">Data: <a href="{BASE}/api/audit/jurisdictions.json">jurisdictions.json</a> · record <code>audit/data/jurisdictions/{e(cc)}.json</code> · as of {e(j["identity"]["as_of"])}</p></article>')
+              f'{original_block(j.get("_it", []))}<p class="meta">Data: <a href="{BASE}/api/audit/jurisdictions.json">jurisdictions.json</a> · record <code>audit/data/jurisdictions/{e(cc)}.json</code> · as of {e(j["identity"]["as_of"])}</p></article>')
         ld = graph("en", jt, jd, jurl, modified, "WebPage", [("Open Source First", f"{BASE}/en/"), ("Public audit", url), (j["name"], jurl)], avail)
         (out / "en" / "audit" / cc.lower()).mkdir(parents=True, exist_ok=True)
         (out / "en" / "audit" / cc.lower() / "index.html").write_text(shell(jt, jd, jurl, 3, jb, en, avail, ld), "utf-8")

@@ -1,6 +1,7 @@
 {
   "_meta": {"lang": "cs", "name": "Čeština", "dir": "ltr", "translation_note": ""},
   "cta": {"h": "Zapojte se do výzkumu", "p": "Open Source First vzniká otevřeně. Úředníci, právníci, výzkumníci, vývojáři, překladatelé i AI agenti: pomozte nám ověřit pravidla ve vaší zemi, doplnit zdroje, zkontrolovat překlad do vašeho jazyka nebo navrhnout další jurisdikci. Změny navrhujte přes pull requesty nebo issues na GitHubu.", "github": "Přispět na GitHubu", "agents": "Přispět se svým AI agentem", "telegram": "Připojit se ke kanálu na Telegramu", "changelog": "Seznam změn", "needs_h": "Kde potřebujeme pomoc", "needs": ["Právní rešerše pravidel ve vaší zemi", "Judikatura a zjištění auditů", "Jazyková revize a právní překlad", "Skutečná praxe zadávání: zakázky, posouzení, vzory", "Šíření: přednášky, sítě, newslettery, média", "Cokoli dalšího, co pomáhá šířit open source ve veřejných zakázkách"]},
+  "audit": {"h": "Kdo kontroluje veřejné výdaje na software", "p": "Doprovodný přehled mapuje pro 32 evropských právních řádů kontrolní instituce, které mohou ověřit, zda veřejná správa vynaložila na proprietární software nebo IT služby více, než bylo nutné: jejich mandát a pravomoci, jak může občan podat podnět ke kontrole, technickou kapacitu a dosud nalezené kontroly v oblasti IT. Jde o převzatý výzkum, který se teprve ověřuje; stránky jsou v angličtině.", "link": "Otevřít přehled veřejné kontroly"},
   "site": {
     "title": "Open Source First",
     "tagline": "Hodnocení softwaru před zadáním veřejných zakázek v Evropě",
@@ -34,7 +35,7 @@
     "platform": "Koncepce platformy",
     "research": "Probíhající výzkum",
     "refs": "Zdroje",
-    "contribute": "Zapojit se"
+    "audit": "Veřejná kontrola", "contribute": "Zapojit se"
   },
   "summary": {
     "h": "1. Shrnutí",

@@ -114,6 +114,11 @@
    "src-5f3b51dea4fc",
    "src-310554a23282"
   ],
-  "lang": "it"
+  "lang": "it",
+  "iso_code": "GB",
+  "gap_findings": [],
+  "resolutions": [
+   "RES-UK-code"
+  ]
  }
 }

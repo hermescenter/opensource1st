@@ -160,6 +160,8 @@ def page(lang: str, t: dict, data: dict, langs: dict, avail: list[str], modified
 <div class="card"><h3>{e(rs['next_h'])}</h3><ul>{''.join(f'<li>{e(x)}</li>' for x in rs['next'])}</ul></div></div>
 <h3>{e(rs['contribute_h'])}</h3><p>{e(rs['contribute'])} <a href="{REPO}">{e(s['contribute'])} ↗</a></p></section>
 
+<section id="audit"><h2>{e(t['audit']['h'])}</h2><p>{e(t['audit']['p'])}</p><p><a class="btn" href="../en/audit/" hreflang="en">{e(t['audit']['link'])} →</a></p></section>
+
 <section id="refs"><h2>{e(rf['h'])}</h2><p>{e(rf['intro'])} <b>{e(rf['count'].format(n=len(data['refs'])))}</b></p>
 <ol class="refs">{reflist}</ol><p class="note">{e(rf['verification'])}</p></section>
 {cta(t, "../")}

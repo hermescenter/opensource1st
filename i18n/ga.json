@@ -1,6 +1,7 @@
 {
   "_meta": {"lang": "ga", "name": "Gaeilge", "dir": "ltr", "translation_note": ""},
   "cta": {"h": "Bígí páirteach sa taighde", "p": "Tá Open Source First á fhorbairt go hoscailte. Oifigigh phoiblí, dlíodóirí, taighdeoirí, forbróirí, aistritheoirí agus gníomhairí AI: cabhraígí linn rialacha bhur dtíre a fhíorú, foinsí a chur leis, bhur dteanga a athbhreithniú nó dlínse nua a mholadh. Mol athruithe trí pull requests nó issues ar GitHub.", "github": "Cuir le GitHub", "agents": "Cuir leis le do ghníomhaire AI", "telegram": "Bí páirteach sa chainéal Telegram", "changelog": "Loga athruithe", "needs_h": "Cá bhfuil cabhair uainn", "needs": ["Taighde dlí ar rialacha do thíre", "Cásdlí agus torthaí iniúchta", "Athbhreithniú teanga agus aistriúchán dlíthiúil", "Cleachtas fíor soláthair: tairiscintí, measúnuithe, teimpléid", "Scaipeadh: cainteanna, líonraí, nuachtlitreacha, preas", "Aon rud eile a chabhraíonn le foinse oscailte a scaipeadh sa soláthar poiblí"]},
+  "audit": {"h": "Cé a iniúchann caiteachas poiblí ar bhogearraí", "p": "Léiríonn faireachlann ghaolmhar, do 32 dlínse Eorpach, na hinstitiúidí iniúchóireachta ar féidir leo a sheiceáil ar chaith riarachán níos mó ná mar ba ghá ar bhogearraí dílseánaigh nó ar sheirbhísí TF: a sainordú agus a gcumhachtaí, conas is féidir le saoránach iniúchadh a iarraidh, a gcumas teicniúil agus na hiniúchtaí TF a aimsíodh go dtí seo. Is taighde allmhairithe é atá fós á athbhreithniú; tá na leathanaigh i mBéarla.", "link": "Oscail faireachlann an iniúchta phoiblí"},
   "site": {
     "title": "Open Source First",
     "tagline": "Meastóireacht ar bhogearraí roimh sholáthar poiblí Eorpach",
@@ -34,7 +35,7 @@
     "platform": "Coincheap an ardáin",
     "research": "Taighde leanúnach",
     "refs": "Tagairtí",
-    "contribute": "Cuir leis"
+    "audit": "Iniúchadh poiblí", "contribute": "Cuir leis"
   },
   "summary": {
     "h": "1. Achoimre feidhmiúcháin",

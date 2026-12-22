@@ -1,6 +1,7 @@
 {
   "_meta": {"lang": "nl", "name": "Nederlands", "dir": "ltr", "translation_note": ""},
   "cta": {"h": "Doe mee aan het onderzoek", "p": "Open Source First wordt openlijk gebouwd. Ambtenaren, juristen, onderzoekers, ontwikkelaars, vertalers en AI-agenten: help ons de regels van uw land te controleren, bronnen toe te voegen, uw taalversie na te lezen of een nieuwe jurisdictie voor te stellen. Stel wijzigingen voor via pull requests of issues op GitHub.", "github": "Draag bij op GitHub", "agents": "Draag bij met uw AI-agent", "telegram": "Word lid van het Telegram-kanaal", "changelog": "Wijzigingslogboek", "needs_h": "Waar we hulp bij nodig hebben", "needs": ["Juridisch onderzoek naar de regels van uw land", "Rechtspraak en auditbevindingen", "Taalkundige controle en juridische vertaling", "Echte aanbestedingspraktijk: aanbestedingen, beoordelingen, modellen", "Verspreiding: lezingen, netwerken, nieuwsbrieven, pers", "Alles wat helpt om open source te verspreiden in overheidsopdrachten"]},
+  "audit": {"h": "Wie controleert overheidsuitgaven aan software", "p": "Een bijbehorend overzicht brengt voor 32 Europese rechtsstelsels de rekenkamers en controle-instanties in kaart die kunnen nagaan of een overheid meer dan nodig heeft uitgegeven aan propriëtaire software of IT-diensten: mandaat en bevoegdheden, hoe een burger om een onderzoek kan vragen, technische capaciteit en de tot nu toe gevonden IT-audits. Het gaat om overgenomen onderzoek dat nog wordt beoordeeld; de pagina's zijn in het Engels.", "link": "Open het overzicht van de overheidsaudit"},
   "site": {
     "title": "Open Source First",
     "tagline": "Voorafgaande beoordeling van software bij Europese overheidsopdrachten",
@@ -34,7 +35,7 @@
     "platform": "Platformconcept",
     "research": "Lopend onderzoek",
     "refs": "Bronnen",
-    "contribute": "Bijdragen"
+    "audit": "Overheidsaudit", "contribute": "Bijdragen"
   },
   "summary": {
     "h": "1. Samenvatting",

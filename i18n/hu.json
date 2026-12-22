@@ -1,6 +1,7 @@
 {
   "_meta": {"lang": "hu", "name": "Magyar", "dir": "ltr", "translation_note": ""},
   "cta": {"h": "Csatlakozzon a kutatáshoz", "p": "Az Open Source First nyíltan készül. Közigazgatási dolgozók, jogászok, kutatók, fejlesztők, fordítók és MI-ügynökök: segítsenek ellenőrizni az Ön országának szabályait, forrásokat hozzáadni, átnézni a saját nyelvű változatot, vagy új joghatóságot javasolni. Javasoljon módosításokat pull requesttel vagy issue-val a GitHubon.", "github": "Közreműködés a GitHubon", "agents": "Közreműködés MI-ügynökével", "telegram": "Csatlakozás a Telegram-csatornához", "changelog": "Változásnapló", "needs_h": "Miben kérünk segítséget", "needs": ["Jogi kutatás az Ön országának szabályairól", "Joggyakorlat és ellenőrzési megállapítások", "Nyelvi lektorálás és jogi fordítás", "Valós közbeszerzési gyakorlat: eljárások, értékelések, minták", "Terjesztés: előadások, hálózatok, hírlevelek, sajtó", "Minden más, ami segíti a nyílt forráskód terjedését a közbeszerzésben"]},
+  "audit": {"h": "Ki ellenőrzi a közpénzből vásárolt szoftvereket", "p": "Egy kapcsolódó áttekintés 32 európai jogrendszerben mutatja be azokat az ellenőrző intézményeket, amelyek vizsgálhatják, hogy egy közigazgatási szerv a szükségesnél többet költött-e zárt forráskódú szoftverre vagy informatikai szolgáltatásra: megbízatásukat és hatáskörüket, azt, hogyan kezdeményezhet egy állampolgár ellenőrzést, műszaki kapacitásukat és az eddig feltárt informatikai ellenőrzéseket. Átvett, még felülvizsgálat alatt álló kutatásról van szó; az oldalak angol nyelvűek.", "link": "Az állami ellenőrzési áttekintés megnyitása"},
   "site": {
     "title": "Open Source First",
     "tagline": "Szoftverek beszerzés előtti értékelése az európai közbeszerzésekben",
@@ -34,7 +35,7 @@
     "platform": "Platformkoncepció",
     "research": "Folyamatban lévő kutatás",
     "refs": "Hivatkozások",
-    "contribute": "Közreműködés"
+    "audit": "Állami ellenőrzés", "contribute": "Közreműködés"
   },
   "summary": {
     "h": "1. Vezetői összefoglaló",

@@ -123,6 +123,11 @@
    "src-c90ffb45ab30",
    "src-83d28a42c63e"
   ],
-  "lang": "it"
+  "lang": "it",
+  "iso_code": "IT",
+  "gap_findings": [],
+  "resolutions": [
+   "RES-IT-14bis"
+  ]
  }
 }

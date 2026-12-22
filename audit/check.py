@@ -18,7 +18,7 @@ import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from build import IMP, JURIS_MAP, OUT, ROOT, TABLES, read_jl  # noqa: E402
+from build import I18N, IMP, JURIS_MAP, OUT, REVIEW, ROOT, TABLES, read_jl, translatable  # noqa: E402
 
 REDACTED = {"START_HERE.md"}
 
@@ -120,10 +120,40 @@ def main() -> int:
     if missing:
         errs.append(f"research notes: {len(missing)} URLs not in the registry, e.g. {missing[:3]}")
 
+    # 4. Translations: complete, and URLs, e-mails and figures carried over unchanged.
+    rechecks = json.loads((IMP / "research_notes/verified_core_sources.json").read_text("utf-8"))
+    texts = translatable(ds, rechecks)
+    tr_stats = []
+    for f in sorted(I18N.glob("*.json")) if I18N.exists() else []:
+        tr = json.loads(f.read_text("utf-8"))
+        miss = [k for k in texts if not (tr.get(k) or "").strip()]
+        extra = [k for k in tr if k not in texts]
+        if miss:
+            errs.append(f"i18n/{f.name}: {len(miss)} texts not translated, e.g. {miss[:3]}")
+        if extra:
+            errs.append(f"i18n/{f.name}: {len(extra)} keys that are not in the source, e.g. {extra[:3]}")
+        for k, src in texts.items():
+            t = tr.get(k) or ""
+            for tok in set(re.findall(r"https?://\S+|[\w.+-]+@[\w-]+\.[\w.]+", src)):
+                if tok.rstrip(".,;)") not in t:
+                    errs.append(f"i18n/{f.name}: {k} lost {tok[:60]}")
+        tr_stats.append(f"{f.stem} {len(texts) - len(miss)}/{len(texts)}")
+    # 5. Review layer points at existing records.
+    case_ids = {a["id"] for a in tables["audit_cases"]}
+    for r in read_jl(REVIEW / "case_reviews.jsonl") if (REVIEW / "case_reviews.jsonl").exists() else []:
+        if r["case_id"] not in case_ids:
+            errs.append(f"review: unknown case {r['case_id']}")
+    for r in read_jl(REVIEW / "source_checks.jsonl") if (REVIEW / "source_checks.jsonl").exists() else []:
+        if r["source_key"] not in reg:
+            errs.append(f"review: unknown source_key {r['source_key']}")
+    for r in read_jl(REVIEW / "gap_findings.jsonl") if (REVIEW / "gap_findings.jsonl").exists() else []:
+        if r["code"] not in codes:
+            errs.append(f"review: unknown jurisdiction {r['code']}")
+
     for e in errs:
         print("AUDIT:", e, file=sys.stderr)
     print(f"check_audit: {len(ds['countries'])} jurisdictions, " + ", ".join(f"{len(tables[t])} {t}" for t in TABLES)
-          + f", {len(reg)} registered URLs, {len(notes_urls)} URLs in research notes; {len(errs)} problems")
+          + f", {len(reg)} registered URLs, {len(notes_urls)} URLs in research notes, translations {', '.join(tr_stats) or 'none'}; {len(errs)} problems")
     return 1 if errs else 0
 
 

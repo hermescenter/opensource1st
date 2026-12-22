@@ -116,3 +116,6 @@ a.cn{font-weight:600}.an{font-size:11px;opacity:.7}
 .audit .refs li{margin:.6rem 0}
 .audit caption{text-align:left;font-size:.85rem;padding:.3rem 0}
 @media (prefers-color-scheme:dark){.audit .note{background:#2a2410}.audit .case{background:#141a26;border-color:#2c3650}.audit .ladder li{background:#1b2232;border-color:#2c3650}}
+.audit details.orig,.audit details.review{margin:.6rem 0;font-size:.9rem}
+.audit details.orig summary,.audit details.review summary{cursor:pointer;color:#374151;font-weight:600}
+.audit details.review{border-left:3px solid #2f6f4f;padding-left:.7rem}
