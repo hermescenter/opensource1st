@@ -1,7 +1,7 @@
 {
   "_meta": {"lang": "ro", "name": "Română", "dir": "ltr", "translation_note": ""},
   "cta": {"h": "Alăturați-vă cercetării", "p": "Open Source First se construiește în mod deschis. Funcționari publici, juriști, cercetători, dezvoltatori, traducători și agenți de IA: ajutați-ne să verificăm regulile țării dumneavoastră, să adăugăm surse, să revizuim versiunea în limba dumneavoastră sau să propunem o nouă jurisdicție. Propuneți modificări prin pull request-uri sau issues pe GitHub.", "github": "Contribuiți pe GitHub", "agents": "Contribuiți cu agentul dumneavoastră de IA", "telegram": "Alăturați-vă canalului de Telegram", "changelog": "Jurnal de modificări", "needs_h": "Unde avem nevoie de ajutor", "needs": ["Cercetare juridică privind regulile țării dumneavoastră", "Jurisprudență și constatări de audit", "Revizuire lingvistică și traducere juridică", "Practica reală a achizițiilor: proceduri, evaluări, modele", "Diseminare: prezentări, rețele, buletine informative, presă", "Orice altceva care ajută la răspândirea open source în achizițiile publice"]},
-  "audit": {"h": "Cine controlează cheltuielile publice cu software", "p": "Un observator asociat prezintă, pentru 32 de jurisdicții europene, instituțiile de control care pot verifica dacă o administrație a cheltuit mai mult decât era necesar pe software proprietar sau servicii IT: mandatul și competențele lor, cum poate un cetățean să solicite un control, capacitatea tehnică și precedentele de audit IT identificate până acum. Este o cercetare preluată, aflată în curs de verificare; paginile sunt în limba engleză.", "link": "Deschide observatorul controlului public"},
+  "audit": {"h": "Cine controlează cheltuielile publice cu software", "p": "Un observator asociat prezintă, pentru 32 de jurisdicții europene, instituțiile de control care pot verifica dacă o administrație a cheltuit mai mult decât era necesar pentru software proprietar sau servicii IT: mandatul și competențele lor, cum poate un cetățean să solicite un control, capacitatea tehnică și precedentele de audit IT identificate până acum. Este o cercetare preluată, aflată în curs de verificare; paginile sunt în limba engleză.", "link": "Deschide observatorul auditului public"},
   "site": {
     "title": "Open Source First",
     "tagline": "Evaluarea software-ului înainte de achiziție în achizițiile publice europene",
@@ -35,7 +35,7 @@
     "platform": "Conceptul platformei",
     "research": "Cercetare în curs",
     "refs": "Referințe",
-    "audit": "Control public", "contribute": "Contribuiți"
+    "audit": "Audit public", "contribute": "Contribuiți"
   },
   "summary": {
     "h": "1. Rezumat",

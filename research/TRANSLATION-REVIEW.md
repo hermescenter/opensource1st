@@ -58,3 +58,7 @@ Applied (12): bg `cta.p` + AT row, et PT row (*eelarvamused* = “prejudices”,
 Highest-value open points for native reviewers (flagged by both, not applied): official titles of Directive 2014/24/EU Arts. 40–41 and Regulation (EU) 2024/903 in cs, el, hr, sl, sv, it; *comparative assessment* / *market consultation* terminology (da, et, sv, fi); Irish and Maltese rendering of “pull request”/“issue” (ga, mt); the German gloss *(sollen)* kept in the bg DE row; meaning shifts proposed for the LT row in fi/pl/cs (low-value vs. below the small-procurement threshold).
 
 - **2026-12-05:** new strings `cta.needs_h` and `cta.needs` (support wanted: legal research, case law, language review, practice, dissemination) added in all languages, machine-translated and not yet reviewed (ga and mt least certain).
+
+## 2026-12-22 — "Public audit" section (#21)
+
+New strings `nav.audit` and `audit.{h,p,link}` in all 24 languages. Drafted by Claude Opus 5.5, then reviewed by a second, separate agent run for faithfulness, national public-audit terminology and naturalness: 9 languages confirmed (it, es, pt, cs, sk, sl, da, mt, ga), 14 corrected (el "εισηγμένη" meant "listed"; fr "juridictions" read as courts → "ordres juridiques"; et/lv/lt nav labels were the proper names of the national audit offices → generic terms; hu heading meaning; bg "въведено"; ro "Audit public"; fi "Julkisen talouden tarkastus"; de, pl, hr, sv, nl phrasing). A review by a different model family and by native speakers is still welcome.
