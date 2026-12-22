@@ -127,7 +127,57 @@
   ],
   "lang": "it",
   "iso_code": "PL",
-  "gap_findings": [],
+  "gap_findings": [
+   {
+    "code": "PL",
+    "gap": "verificare se casi su licenze Microsoft nominino effettivamente una soluzione OSS scartata",
+    "status": "narrowed",
+    "finding_en": "In the two NIK cases checked, no Microsoft-licence case naming a rejected open-source solution was found. The NIK software-management audit (LPO.430.001.2023, 17 bodies) contains no mention of open-source software in its full text; it addresses licence counts, legality, lock-in to integrated-system authors and SaaS. The HERMES post-audit statement (I/24/002, 6 Feb 2025) is the only NIK text found that mentions open source in a comparison: it quotes an internal note of 23 March 2020 stating that part of the purchased system's functions could be achieved with open-source (free) tools, which however require advanced Linux skills; the costed alternatives were two commercial OSINT systems. A 2025 NIK document mentioning a Windows Server 2025 Datacenter licence purchase surfaced in search but was not identified or opened.",
+    "evidence": [
+     {
+      "url": "https://www.nik.gov.pl/plik/id,29153,vp,31988.pdf",
+      "title": "Informacja o wynikach kontroli - Zarządzanie oprogramowaniem komputerowym przez administrację publiczną (LPO.430.001.2023)",
+      "date": "2024-04-29",
+      "locator": "full-text search; p.7, p.24-25",
+      "evidence_type": "official_report"
+     },
+     {
+      "url": "https://www.nik.gov.pl/kontrole/wyniki-kontroli-nik/pobierz,lrz~i_24_002_202503180814411742282081~id0~01,typ,kj.pdf",
+      "title": "Wystąpienie pokontrolne I/24/002 - Prokuratura Krajowa (HERMES)",
+      "date": "2025-02-06",
+      "locator": "p.27-28",
+      "evidence_type": "official_report"
+     }
+    ],
+    "new_case_candidate": null,
+    "reviewed_by": "agent verification run 2026-12-22 (Claude Opus 5.5 subagent, region east); not yet reviewed by a person"
+   },
+   {
+    "code": "PL",
+    "gap": "Approfondire le RIO e i report per singolo ministero",
+    "status": "still_open",
+    "finding_en": "Not addressed in depth in this pass. Context verified: NIK has 8 audit departments and 16 regional branches (one per voivodeship) that audit directly; the BIP list of branches is behind an Incapsula bot wall. The software-management audit itself was run by the Poznań branch and covered municipal offices, the Ministry of Finance and a state IT company, and led to four notifications on single-source awards at municipal offices (Poznań x3, Szczecin x1). Regional Accounting Chambers (RIO) were not searched.",
+    "evidence": [
+     {
+      "url": "https://www.nik.gov.pl/en/about-us/organisation/",
+      "title": "Organisational structure of the NIK",
+      "date": null,
+      "locator": "intro paragraph",
+      "evidence_type": "official_page"
+     },
+     {
+      "url": "https://www.nik.gov.pl/plik/id,29153,vp,31988.pdf",
+      "title": "Informacja o wynikach kontroli LPO.430.001.2023",
+      "date": "2024-04-29",
+      "locator": "p.1; p.44",
+      "evidence_type": "official_report"
+     }
+    ],
+    "new_case_candidate": null,
+    "reviewed_by": "agent verification run 2026-12-22 (Claude Opus 5.5 subagent, region east); not yet reviewed by a person"
+   }
+  ],
+  "new_case_candidates": [],
   "resolutions": []
  }
 }

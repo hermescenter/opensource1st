@@ -118,7 +118,57 @@
   ],
   "lang": "it",
   "iso_code": "PT",
-  "gap_findings": [],
+  "gap_findings": [
+   {
+    "code": "PT",
+    "gap": "Ricercare decisioni di fiscalização prévia su acquisti ICT",
+    "status": "narrowed",
+    "finding_en": "Lead found but not verified on the official site: Tribunal de Contas 1st Section Acórdão n.º 04/2015 (3 Feb 2015) refused the visa for a Ministry of Defence contract for SAP licence maintenance services, appealed in Recurso Ordinário 05/2015 (Acórdão 15/2015, 28 May 2015); only a third-party copy (lawinsider) surfaced; guessed tcontas.pt URLs returned 404. Outcome and grounds to verify on the TC jurisprudence database.",
+    "evidence": [
+     {
+      "url": "https://www.lawinsider.com/pt/contracts/a3bHEWlYPD5",
+      "title": "Recurso Ordinário n.º 05/2015, Processo n.º 2306/2014 (third-party copy, not opened)",
+      "date": "2015-05-28",
+      "locator": "search snippet only",
+      "evidence_type": "secondary"
+     }
+    ],
+    "new_case_candidate": null,
+    "reviewed_by": "agent verification run 2026-12-22 (Claude Opus 5.5 subagent, region south); not yet reviewed by a person"
+   },
+   {
+    "code": "PT",
+    "gap": "pronunce sulla verifica delle soluzioni OSS; capacità tecnica; canale cittadini (implicit)",
+    "status": "narrowed",
+    "finding_en": "No TC pronouncement on verification of OSS solutions found. Report 25/2015 records an in-house free-software procurement-aggregation platform (adoption only). Technical capacity: the support-services statute creates a Departamento de Sistemas e Tecnologias de Informação (instrumental) and allows temporary interdisciplinary audit teams. Citizen channel: online 'Denúncias' portal of the Tribunal de Contas. Thresholds 2026 and consolidated ICT requirements not checked.",
+    "evidence": [
+     {
+      "url": "https://www.tcontas.pt/pt-pt/TribunalContas/legis/estatuto-serv-apoio-tc/Documents/4_estatuto_440.pdf#page=6",
+      "title": "Estatuto dos Serviços de Apoio do Tribunal de Contas (DL 440/99, as amended)",
+      "date": "2023-12-26",
+      "locator": "art. 5(4)(c), art. 6, p.6",
+      "evidence_type": "law"
+     },
+     {
+      "url": "https://econtas.tcontas.pt/denuncias/",
+      "title": "Denúncias | Tribunal de Contas",
+      "date": "2026-12-22",
+      "locator": "page",
+      "evidence_type": "official_page"
+     },
+     {
+      "url": "https://www.tcontas.pt/pt-pt/ProdutosTC/Relatorios/RelatoriosAuditoria/Documents/2015/rel025-2015-2s.pdf#page=23",
+      "title": "Relatório 25/2015 - 2.ª S.",
+      "date": "2015-10",
+      "locator": "p.23",
+      "evidence_type": "official_report"
+     }
+    ],
+    "new_case_candidate": null,
+    "reviewed_by": "agent verification run 2026-12-22 (Claude Opus 5.5 subagent, region south); not yet reviewed by a person"
+   }
+  ],
+  "new_case_candidates": [],
   "resolutions": []
  }
 }

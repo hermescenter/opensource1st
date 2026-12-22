@@ -177,6 +177,9 @@ def main() -> int:
     for r in review("gap_findings.jsonl"):
         gap_f[r["code"]].append(r)
     res = review("resolutions.jsonl")
+    cands = defaultdict(list)
+    for r in review("new_case_candidates.jsonl"):
+        cands[r["country_code"]].append(r)
 
     if OUT.exists():
         for f in sorted(OUT.rglob("*"), reverse=True):
@@ -230,7 +233,7 @@ def main() -> int:
                         "legal_analysis": f"countries/{c['code']}.json" if c["code"] in os1st else None,
                         "institutions": idx[c["code"]]["institutions"], "audit_cases": idx[c["code"]]["audit_cases"],
                         "sources": idx[c["code"]]["sources"], "lang": "it", "iso_code": ISO.get(c["code"], c["code"]),
-                        "gap_findings": gap_f.get(c["code"], []),
+                        "gap_findings": gap_f.get(c["code"], []), "new_case_candidates": cands.get(c["code"], []),
                         "resolutions": [x["id"] for x in res if x["target"].startswith(f"jurisdictions/{c['code']}.")]}
         (OUT / "jurisdictions" / f"{c['code']}.json").write_text(json.dumps(rec, ensure_ascii=False, indent=1) + "\n", "utf-8")
 
@@ -244,6 +247,7 @@ def main() -> int:
     jl(OUT / "case_reviews.jsonl", [case_rv[k] for k in sorted(case_rv)])
     jl(OUT / "gap_findings.jsonl", [x for k in sorted(gap_f) for x in gap_f[k]])
     jl(OUT / "resolutions.jsonl", res)
+    jl(OUT / "new_case_candidates.jsonl", [x for k in sorted(cands) for x in cands[k]])
     texts = translatable(ds, rechecks)
     (OUT / "i18n").mkdir()
     (OUT / "i18n" / "it.json").write_text(json.dumps(texts, ensure_ascii=False, indent=0) + "\n", "utf-8")

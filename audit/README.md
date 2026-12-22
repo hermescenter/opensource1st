@@ -13,7 +13,7 @@ Site: `/en/audit/`, one page per jurisdiction at `/en/audit/xx/`, data at `/api/
 
 ## Status
 
-These are imported research notes. This project has **not yet reviewed** them.
+These are imported research notes. On 2026-12-22 every case was read on its primary source where reachable and every source was checked (`review/README.md`): 44 cases confirmed, 24 partly confirmed, 11 not accessible, none contradicted. That review was done by AI agents; **no person has reviewed it yet**.
 
 - **Desk research.** It is not legal advice, not a formal audit and not a finding of loss to the public purse.
 - **References are leads until the primary text is read.** Only 4 official pages were re-read when the package was made, and 10 of the 79 cases rest on press or secondary sources.

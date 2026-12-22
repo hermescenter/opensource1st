@@ -143,7 +143,79 @@
   ],
   "lang": "it",
   "iso_code": "DE",
-  "gap_findings": [],
+  "gap_findings": [
+   {
+    "code": "DE",
+    "gap": "aggiornare la comparazione dei costi citata nel 2001",
+    "status": "narrowed",
+    "finding_en": "No newer Länder or federal audit report with a quantified OSS-vs-proprietary cost comparison was found. Two later Land audit texts were verified instead: Baden-Württemberg's Denkschrift 2022 No. 6 (Office 2021 option estimated at EUR 32m and probably uneconomic; recommends a sovereignty-oriented target workplace including OSS options, no OSS costing) and its Jahresbericht 2025 No. 10, which finds the tax administration's ~20,500 thin-client workplaces mainly OSS-based with 'a high degree of digital sovereignty' and recommends feeding that experience into the state's future workplace, again without a cost comparison. Hamburg's Jahresbericht 2026 shows the counter-case of a failed OSS project (Dataport Phoenix, ~EUR 140m) on governance grounds.",
+    "evidence": [
+     {
+      "url": "https://rechnungshof.baden-wuerttemberg.de/fileadmin/Denkschriften/Jahresbericht_2025/Jahresbericht_2025_-_Beitrag_Nr._10.pdf",
+      "title": "Jahresbericht 2025, Beitrag Nr. 10: IT-Arbeitsplätze in der Steuerverwaltung (Landtagsdrucksache 17/9210)",
+      "date": "2025",
+      "locator": "10.2.2 Open-Source-Produkte, printed p. 142; 10.3.1 recommendation p. 143",
+      "evidence_type": "official_report"
+     },
+     {
+      "url": "https://rechnungshof.baden-wuerttemberg.de/fileadmin/Denkschriften/Denkschrift_2022_-_Beitrag_Nr._6.pdf",
+      "title": "Denkschrift 2022, Beitrag Nr. 6: Landes-IT zwischen Cloud und digitaler Souveränität",
+      "date": "2022",
+      "locator": "pp. 89-92",
+      "evidence_type": "official_report"
+     }
+    ],
+    "new_case_candidate": "cand-800281f979fe",
+    "reviewed_by": "agent verification run 2026-12-22 (Claude Opus 5.5 subagent, region north); not yet reviewed by a person"
+   },
+   {
+    "code": "DE",
+    "gap": "Completare una mappatura delle competenze comunali e norme di procurement per tutti i Länder",
+    "status": "narrowed",
+    "finding_en": "Federal and Länder competences are separate: the Bundesrechnungshof states that, consistent with budget autonomy under the Basic Law, Bund and Länder have independent audit institutions, none can instruct another, and they exchange findings and coordinate on principles (Art. 114 GG covers only the federal court). Municipal audit is a Länder matter: e.g. the Rechnungshof Rheinland-Pfalz carries out the supra-local audit (überörtliche Prüfung) of municipalities and publishes a Kommunalbericht. Websites of 15 of 16 Landesrechnungshöfe were reachable (Schleswig-Holstein failed with a TLS/SNI error). A full Land-by-Land map of municipal audit bodies and Länder procurement rules was not completed.",
+    "evidence": [
+     {
+      "url": "https://bundesrechnungshof.de/ueber-uns/was-wir-tun/landesrechnungshoefe",
+      "title": "Bundesrechnungshof - Landesrechnungshöfe",
+      "date": null,
+      "locator": "'Zusammenarbeit mit den Landesrechnungshöfen'",
+      "evidence_type": "official_page"
+     },
+     {
+      "url": "https://rechnungshof.rlp.de/ueber-den-rechnungshof/aufgaben/kommunalpruefung-und-kommunalbericht",
+      "title": "Kommunalprüfung und Kommunalbericht . Rechnungshof Rheinland-Pfalz",
+      "date": null,
+      "locator": "first paragraph",
+      "evidence_type": "official_page"
+     },
+     {
+      "url": "https://www.gesetze-im-internet.de/gg/art_114.html",
+      "title": "Art 114 GG",
+      "date": null,
+      "locator": "Art. 114(2)",
+      "evidence_type": "law"
+     }
+    ],
+    "new_case_candidate": null,
+    "reviewed_by": "agent verification run 2026-12-22 (Claude Opus 5.5 subagent, region north); not yet reviewed by a person"
+   }
+  ],
+  "new_case_candidates": [
+   {
+    "id": "cand-800281f979fe",
+    "country_code": "DE",
+    "title": "Jahresbericht 2025, Beitrag Nr. 10 – IT-Arbeitsplätze in der Steuerverwaltung",
+    "year": 2025,
+    "body": "Rechnungshof Baden-Württemberg",
+    "url": "https://rechnungshof.baden-wuerttemberg.de/fileadmin/Denkschriften/Jahresbericht_2025/Jahresbericht_2025_-_Beitrag_Nr._10.pdf",
+    "summary_en": "The Land court of audit found that the tax administration's data centre (LZfD) modernised about 20,500 tax workplaces with thin clients, consistent standardisation and mainly open-source products, including an open-source operating system, reaching a high degree of digital sovereignty. It notes the state is examining alternatives besides proprietary software for the 'workplace of the future' but that integrated proprietary specialist applications hamper OSS use, and recommends that the Interior Ministry and BITBW use the tax administration's experience. No cost comparison is given. Footnote cites the 2022 Denkschrift as Drucksache 17/3306, while the 2022 PDF itself shows 17/3006 - to be checked.",
+    "oss_comparison_in_text": "adoption_only",
+    "amounts": [],
+    "status": "candidate, not in the imported dataset",
+    "found_for_gap": "aggiornare la comparazione dei costi citata nel 2001",
+    "reviewed_by": "agent verification run 2026-12-22 (Claude Opus 5.5 subagent, region north); not yet reviewed by a person"
+   }
+  ],
   "resolutions": []
  }
 }

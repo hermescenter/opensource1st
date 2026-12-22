@@ -118,7 +118,33 @@
   ],
   "lang": "it",
   "iso_code": "SE",
-  "gap_findings": [],
+  "gap_findings": [
+   {
+    "code": "SE",
+    "gap": "Ricercare le relazioni degli auditor comunali e regionali",
+    "status": "narrowed",
+    "finding_en": "Municipal audit in Sweden is commissioned by elected municipal auditors and often carried out by external audit firms. Example verified: a November 2022 audit report for Stockholm city on steering, regulation and follow-up of outsourced IT (about 80% of the city's IT outsourced), covering ordering competence, procurement requirements and contract terms, dependencies between contracts and supplier follow-up. The SKR 'God revisionssed' link is 404. No quantified OSS/Big Tech comparison by a Swedish auditor was found; RiR 2026:29 reports IT chiefs citing few bidders and lock-in as obstacles to competitive prices.",
+    "evidence": [
+     {
+      "url": "https://start.stockholm.se/globalassets/start/om-stockholms-stad/politik-och-demokrati/revision/revisionsrapporter/2022/bilaga_revisionsrapport_2022_nr_6_outsourcad_it_verksamhet.pdf",
+      "title": "Granskning av styrning, reglering och uppföljning av outsourcad it-verksamhet, Stockholms stad (revisionsrapport 2022 nr 6, bilaga)",
+      "date": "2022-11",
+      "locator": "1.1 Bakgrund; table of contents 2.3-2.5",
+      "evidence_type": "official_report"
+     },
+     {
+      "url": "https://www.riksrevisionen.se/download/18.4de678441a1f891d2363fc/1795181599107/RiR-2026-29-rapport.pdf?trk=public_post_comment-text#page=57",
+      "title": "RiR 2026:29",
+      "date": "2026-11",
+      "locator": "5.2, PDF p. 57-59",
+      "evidence_type": "official_report"
+     }
+    ],
+    "new_case_candidate": null,
+    "reviewed_by": "agent verification run 2026-12-22 (Claude Opus 5.5 subagent, region north); not yet reviewed by a person"
+   }
+  ],
+  "new_case_candidates": [],
   "resolutions": []
  }
 }

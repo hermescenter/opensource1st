@@ -125,7 +125,80 @@
   ],
   "lang": "it",
   "iso_code": "HU",
-  "gap_findings": [],
+  "gap_findings": [
+   {
+    "code": "HU",
+    "gap": "cercare gli eventuali audit che esaminino alternative di virtualizzazione Open Source o spese Microsoft",
+    "status": "narrowed",
+    "finding_en": "ÁSZ report 26039 (2026) audited a net HUF 60.5 million, 12-month purchase of office-application and operating-system licences at the National Centre of Expert and Research Services (NSZKK); its 2024 inventory of 6,571 software items was dominated by Microsoft operating systems and groupware (perpetual) and Microsoft office applications (57.6% of 1,744 subscription licences). ÁSZ found the purchase well prepared, regular and expedient (mini-competition under the central framework, contract with the lowest-price supplier) and the licences effectively used; the only shortcoming was an inadequate licence register. No open-source or alternative-product comparison appears in the summary. Report 26023 (KAV Nonprofit Kft., net HUF 200.35 million IT purchases in 2023) notes the free, limited-function device-management software preinstalled on tablets did not meet security needs, so a full licence was justified - a free-vs-paid vendor tier, not open source. No ÁSZ report examining open-source virtualisation alternatives was found.",
+    "evidence": [
+     {
+      "url": "https://www.asz.hu/dokumentumok/26039.pdf",
+      "title": "Jelentés - A központi költségvetési szervek egyes informatikai beszerzéseinek célzott ellenőrzése - Nemzeti Szakértői és Kutató Központ (26039)",
+      "date": "2026",
+      "locator": "Összefoglalás, printed p.5 (PDF p.6)",
+      "evidence_type": "official_report"
+     },
+     {
+      "url": "https://www.asz.hu/dokumentumok/26023.pdf",
+      "title": "Jelentés - A többségi állami tulajdonban lévő gazdasági társaságok beszerzéseinek ellenőrzése - KAV Nonprofit Kft. (26023)",
+      "date": "2026",
+      "locator": "Összefoglalás p.5 (PDF p.6); results printed p.7 (PDF p.8), sample item 4",
+      "evidence_type": "official_report"
+     }
+    ],
+    "new_case_candidate": "cand-3eed004e4661",
+    "reviewed_by": "agent verification run 2026-12-22 (Claude Opus 5.5 subagent, region east); not yet reviewed by a person"
+   },
+   {
+    "code": "HU",
+    "gap": "Verificare il canale formale più recente di whistleblowing",
+    "status": "narrowed",
+    "finding_en": "ÁSZ's published rules on complaints and public-interest disclosures (PDF created 21 Nov 2023, applying Act XXV of 2023 on complaints, public-interest disclosures and whistleblowing) state that anyone may file a complaint or public-interest disclosure, which ÁSZ examines on the merits where it is competent. Channels: in person at headquarters or audit offices, by post, by phone via the central call centre, by e-mail, via the government e-gateway, via an online form on the ÁSZ website, or through the protected electronic system of the Commissioner for Fundamental Rights (ajbh.hu), with confidentiality rules for the latter. Whether a newer version exists could not be checked because asz.hu HTML pages return a Cloudflare challenge.",
+    "evidence": [
+     {
+      "url": "https://www.asz.hu/files/A-bejelentesek-kezelese_2.pdf",
+      "title": "A panaszok és a közérdekű bejelentések kezdeményezése, azok kezelése, a bejelentő és a személyes adatok védelme",
+      "date": "2023-11-21",
+      "locator": "section 1",
+      "evidence_type": "official_page"
+     }
+    ],
+    "new_case_candidate": null,
+    "reviewed_by": "agent verification run 2026-12-22 (Claude Opus 5.5 subagent, region east); not yet reviewed by a person"
+   }
+  ],
+  "new_case_candidates": [
+   {
+    "id": "cand-3eed004e4661",
+    "country_code": "HU",
+    "title": "ÁSZ 26039 - office-suite and operating-system licence purchase at the National Centre of Expert and Research Services",
+    "year": 2026,
+    "body": "ÁSZ",
+    "url": "https://www.asz.hu/dokumentumok/26039.pdf",
+    "summary_en": "Targeted ÁSZ audit of a net HUF 60.5 million, 12-month office-application and operating-system licence purchase (Microsoft products dominate the inventory). Purchase found regular, expedient and effective; licence register inadequate. No alternative-product comparison.",
+    "oss_comparison_in_text": "none",
+    "amounts": [
+     {
+      "value": "60500000",
+      "currency": "HUF",
+      "kind": "gross_spend",
+      "what": "net purchase value of 12-month office and OS licences",
+      "locator": "p.5"
+     },
+     {
+      "value": "411900000",
+      "currency": "HUF",
+      "kind": "gross_spend",
+      "what": "2024 spend on line K321 IT services",
+      "locator": "p.5"
+     }
+    ],
+    "status": "candidate, not in the imported dataset",
+    "found_for_gap": "cercare gli eventuali audit che esaminino alternative di virtualizzazione Open Source o spese Microsoft",
+    "reviewed_by": "agent verification run 2026-12-22 (Claude Opus 5.5 subagent, region east); not yet reviewed by a person"
+   }
+  ],
   "resolutions": []
  }
 }

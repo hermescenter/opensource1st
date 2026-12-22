@@ -123,7 +123,43 @@
   ],
   "lang": "it",
   "iso_code": "LV",
-  "gap_findings": [],
+  "gap_findings": [
+   {
+    "code": "LV",
+    "gap": "scaricare integralmente il report cloud in lettone per eventuali marchi nominati",
+    "status": "still_open",
+    "finding_en": "The State Audit Office site (lrvk.gov.lv) timed out on both routes, so neither the full cloud report nor the external reporting channel could be read. The SAO press release (2 Oct 2025) was read as republished on LV portāls: it reports 44% of institutions using foreign and 11% Latvian private cloud services, no clear criteria for when foreign or local providers may be used (framed as security and transparency risk), no savings calculations, and four recommendations to VARAM. It does not claim local providers are cheaper. Named brands remain unverified.",
+    "evidence": [
+     {
+      "url": "https://lvportals.lv/dienaskartiba/381140-makondatosanas-ieviesana-valsts-parvalde-prasa-skaidru-strategiju-koordinaciju-un-praktisku-atbalstu-iestadem-2025",
+      "title": "Mākoņdatošanas ieviešana valsts pārvaldē prasa skaidru stratēģiju, koordināciju un praktisku atbalstu iestādēm (SAO press release republished)",
+      "date": "2025-10-02",
+      "locator": "'Lēna infrastruktūras attīstība un nenoteiktība par privātajiem pakalpojumiem'",
+      "evidence_type": "secondary"
+     }
+    ],
+    "new_case_candidate": null,
+    "reviewed_by": "agent verification run 2026-12-22 (Claude Opus 5.5 subagent, region north); not yet reviewed by a person"
+   },
+   {
+    "code": "LV",
+    "gap": "art. e versione consolidata appalti dopo riforma 2026",
+    "status": "still_open",
+    "finding_en": "The Saeima news URL on the 2026 procurement reform now redirects to the Saeima welcome page; the IUB supplier guide (published 10.09.2026, machine-translated) lists the applicable procurement laws but the consolidated post-reform articles were not checked.",
+    "evidence": [
+     {
+      "url": "https://www.iub.gov.lv/en/supplier-guide",
+      "title": "Supplier Guide to Public Procurement | IUB",
+      "date": "2026-09-10",
+      "locator": "intro",
+      "evidence_type": "official_page"
+     }
+    ],
+    "new_case_candidate": null,
+    "reviewed_by": "agent verification run 2026-12-22 (Claude Opus 5.5 subagent, region north); not yet reviewed by a person"
+   }
+  ],
+  "new_case_candidates": [],
   "resolutions": []
  }
 }

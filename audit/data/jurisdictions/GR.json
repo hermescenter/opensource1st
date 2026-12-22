@@ -114,7 +114,57 @@
   ],
   "lang": "it",
   "iso_code": "GR",
-  "gap_findings": [],
+  "gap_findings": [
+   {
+    "code": "GR",
+    "gap": "Verificare il canale formale per segnalazioni cittadine",
+    "status": "closed",
+    "finding_en": "Art. 78 of the Organic Law 4820/2021 (as amended) provides that the Audit Chambers decide whether to audit following anonymous or named complaints or requests, based on number, systemic nature, reliability and financial risk, and may inform complainants of conclusions; art. 58(2) states complainants have no individual vested interest in the audit. The English contact page offers only a generic web form; no dedicated online complaint form was identified.",
+    "evidence": [
+     {
+      "url": "https://www.elsyn.gr/sites/default/files/fek/ORGANIC%20LAW_consolidated_2025_en.pdf",
+      "title": "Law 4820/2021 Organic Law of the Hellenic Court of Audit (consolidated 2025, English)",
+      "date": "2025",
+      "locator": "art. 78, printed p.30 (PDF p.40); art. 58, PDF p.34",
+      "evidence_type": "law"
+     },
+     {
+      "url": "https://www.elsyn.gr/en/contact-page",
+      "title": "Contact | Hellenic Court of Audit",
+      "date": "2026-12-22",
+      "locator": "contact form",
+      "evidence_type": "official_page"
+     }
+    ],
+    "new_case_candidate": null,
+    "reviewed_by": "agent verification run 2026-12-22 (Claude Opus 5.5 subagent, region south); not yet reviewed by a person"
+   },
+   {
+    "code": "GR",
+    "gap": "ricercare nel repertorio greco decisioni su acquisto licenze e software",
+    "status": "still_open",
+    "finding_en": "No Court of Audit decision on software licence purchases (e.g. Microsoft) was found by web search; elsyn.gr case-law search not systematically run within the time box. The Court's IT-audit capacity is, however, documented: Organic Law arts 107-110 (IT-systems reliability audits, digital audits on full populations, audits of automated/AI payment processes by specialised staff, mandatory access to auditees' and contractors' systems) and an 'Audit Informatics Commissioner's Unit' in the organisation chart.",
+    "evidence": [
+     {
+      "url": "https://www.elsyn.gr/sites/default/files/fek/ORGANIC%20LAW_consolidated_2025_en.pdf",
+      "title": "Law 4820/2021 (consolidated 2025, English)",
+      "date": "2025",
+      "locator": "Part VI ch. A, arts 107-110, printed p.41 (PDF p.51)",
+      "evidence_type": "law"
+     },
+     {
+      "url": "https://www.elsyn.gr/en/audit-and-administration-services",
+      "title": "Audit and administration services | Hellenic Court of Audit",
+      "date": "2026-12-22",
+      "locator": "list of Commissioner's Units",
+      "evidence_type": "official_page"
+     }
+    ],
+    "new_case_candidate": null,
+    "reviewed_by": "agent verification run 2026-12-22 (Claude Opus 5.5 subagent, region south); not yet reviewed by a person"
+   }
+  ],
+  "new_case_candidates": [],
   "resolutions": []
  }
 }

@@ -120,7 +120,120 @@
   ],
   "lang": "it",
   "iso_code": null,
-  "gap_findings": [],
+  "gap_findings": [
+   {
+    "code": "EU",
+    "gap": "Ricercare audit con comparazione esplicita di alternative software open source e produttori UE/USA",
+    "status": "narrowed",
+    "finding_en": "No ECA audit with an explicit comparison of open-source and proprietary software, or of EU and US vendors, was found in the reports opened or by targeted web searches restricted to eca.europa.eu. The closest audit finding is pre-market. In its annual report on EU agencies for 2020 (Box 2.1 and 'Actions to be taken 1'), the ECA found missing ex-ante controls on the Commission's 2018 framework contract (for more than 60 EU bodies) for software licences and IT services, under which an intermediary adds a mark-up to supplier prices and there is no price list. The ECA said agencies should systematically carry out market research before signing order forms, including a detailed assessment of needs, an analysis of the solutions available on the market and a price estimate. The same intermediary-contract issue recurs in the 2018 report (EMSA para. 3.10.8; EIT para. 3.9.10: 'the framework contract itself may restrict competition').",
+    "evidence": [
+     {
+      "url": "https://www.eca.europa.eu/Lists/ECADocuments/AGENCIES_2020/AGENCIES_2020_EN.pdf#page=42",
+      "title": "ECA annual report on EU agencies for the financial year 2020",
+      "date": "2021",
+      "locator": "Box 2.1 and 'Actions to be taken 1' (printed p. 41-42, PDF p. 42); EASME para. 3.38.10 (PDF p. 317)",
+      "evidence_type": "official_report"
+     },
+     {
+      "url": "https://www.eca.europa.eu/Lists/ECADocuments/AGENCIES_2018/AGENCIES_2018_EN.pdf#page=74",
+      "title": "ECA annual report on EU agencies for the financial year 2018 (OJ C 417, 11.12.2019)",
+      "date": "2019-12-11",
+      "locator": "EMSA para. 3.10.8 (OJ C 417/73); EIT para. 3.9.10",
+      "evidence_type": "official_report"
+     }
+    ],
+    "new_case_candidate": "cand-7e933753a243",
+    "reviewed_by": "agent verification run 2026-12-22 (Claude Opus 5.5 subagent, region west); not yet reviewed by a person"
+   },
+   {
+    "code": "EU",
+    "gap": "capacità tecnica (technical audit capacity of the ECA)",
+    "status": "closed",
+    "finding_en": "The ECA has a DATA team (Data and Technology for Audit) of data scientists and IT auditors that in 2024 took part in performance, financial and compliance audits across all chambers. In 2024 the ECA updated its IT audit methodology in AWARE and prepared to audit SUMMA, the Commission's new financial system, from 2025. AWARE states that an experienced IT auditor, usually from the IT audit team, carries out the initial IT risk assessment that decides between a full IT audit and a review of minimum IT controls. The ECA is also listed as a member of the EUROSAI IT Working Group.",
+    "evidence": [
+     {
+      "url": "https://www.eca.europa.eu/ECAPublications/AAR-2024/AAR-2024_EN.pdf#page=53",
+      "title": "European Court of Auditors – Our activities in 2024",
+      "date": "2025",
+      "locator": "'Advanced data science services and IT audit', printed p. 52 (PDF p. 53)",
+      "evidence_type": "official_report"
+     },
+     {
+      "url": "https://methodology.eca.europa.eu/aware/GAP/Pages/IT-Audit-deciding.aspx",
+      "title": "AWARE — Deciding to perform an IT audit",
+      "date": null,
+      "locator": "page body",
+      "evidence_type": "official_page"
+     },
+     {
+      "url": "https://eurosai-it.org/about/organisation",
+      "title": "Organisation - EUROSAI IT Working Group",
+      "date": null,
+      "locator": "member list",
+      "evidence_type": "official_page"
+     }
+    ],
+    "new_case_candidate": null,
+    "reviewed_by": "agent verification run 2026-12-22 (Claude Opus 5.5 subagent, region west); not yet reviewed by a person"
+   },
+   {
+    "code": "EU",
+    "gap": "canali per cittadini (citizen channels to the ECA)",
+    "status": "closed",
+    "finding_en": "The ECA offers a public web contact form for information requests and for suggesting audit topics, and a separate form for reporting serious irregularities, with whistle-blower protection and a confidentiality option. It also links to OLAF and the EPPO for reporting fraud or crime. Decision No 14-2024 governs how the ECA passes suspected illegal activities, including unsolicited denunciations from third parties, to OLAF and the EPPO.",
+    "evidence": [
+     {
+      "url": "https://www.eca.europa.eu/en/contact",
+      "title": "Contact form | European Court of Auditors",
+      "date": null,
+      "locator": "page body",
+      "evidence_type": "official_page"
+     },
+     {
+      "url": "https://www.eca.europa.eu/en/transparency-public-scrutiny",
+      "title": "Public scrutiny of EU finances | European Court of Auditors",
+      "date": null,
+      "locator": "whistleblowing section; Decision No 14-2024",
+      "evidence_type": "official_page"
+     }
+    ],
+    "new_case_candidate": null,
+    "reviewed_by": "agent verification run 2026-12-22 (Claude Opus 5.5 subagent, region west); not yet reviewed by a person"
+   },
+   {
+    "code": "EU",
+    "gap": "evidenze su licenze Microsoft/OSS come uso interno dell'ECA",
+    "status": "still_open",
+    "finding_en": "The imported claim that the EP discharge resolution (EUR-Lex eli/res/2023/1830, p. 9) records ECA-internal use of Linux, Nextcloud, Nagios and Belenios could not be verified: EUR-Lex returned an anti-bot challenge on every route. The ECA's own 2024 activity report shows internal pilots of Microsoft Copilot and M365 Forms (printed p. 53). This is internal IT use, not an audit finding, and implies nothing about cost or efficiency.",
+    "evidence": [
+     {
+      "url": "https://www.eca.europa.eu/ECAPublications/AAR-2024/AAR-2024_EN.pdf#page=54",
+      "title": "European Court of Auditors – Our activities in 2024",
+      "date": "2025",
+      "locator": "'Innovation', printed p. 53",
+      "evidence_type": "official_report"
+     }
+    ],
+    "new_case_candidate": null,
+    "reviewed_by": "agent verification run 2026-12-22 (Claude Opus 5.5 subagent, region west); not yet reviewed by a person"
+   }
+  ],
+  "new_case_candidates": [
+   {
+    "id": "cand-7e933753a243",
+    "country_code": "EU",
+    "title": "Annual report on EU agencies 2020: market research before order forms under the software-licence framework contract without price list",
+    "year": 2021,
+    "body": "European Court of Auditors",
+    "url": "https://www.eca.europa.eu/Lists/ECADocuments/AGENCIES_2020/AGENCIES_2020_EN.pdf#page=42",
+    "summary_en": "The ECA found weak ex-ante controls on purchases under the Commission's 2018 inter-institutional framework contract for software licences and IT services, where an intermediary adds a mark-up and there is no price list. It said agencies should systematically do market research before signing order forms: a detailed assessment of the products and services needed, an analysis of the solutions available on the market and a price estimate.",
+    "oss_comparison_in_text": "none",
+    "amounts": [],
+    "status": "candidate, not in the imported dataset",
+    "found_for_gap": "Ricercare audit con comparazione esplicita di alternative software open source e produttori UE/USA",
+    "reviewed_by": "agent verification run 2026-12-22 (Claude Opus 5.5 subagent, region west); not yet reviewed by a person"
+   }
+  ],
   "resolutions": []
  }
 }

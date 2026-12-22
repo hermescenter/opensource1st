@@ -23,6 +23,8 @@ The two meet on the jurisdiction code. Every audit record points to the legal an
 | `data/source_registry.jsonl` | 391 | One record per exact URL: host, origins, statuses, direct and context chunks, rights |
 | `data/source_links.jsonl` | 1,178 | Chunk ↔ source relations, `direct` or `context` |
 | `data/backlog.jsonl` | generated | Research backlog: gaps, leads to verify, source queue |
+| `review/` | 4 + reports | Resolutions, case reviews, source checks, gap findings, new candidates (see `review/README.md`) |
+| `i18n/en.json` | 1,664 | English translation of every Italian text, by key; originals in `data/i18n/it.json` |
 | `BACKLOG.md`, `CONFLICTS.md` | generated | Readable backlog; differences and overlaps with the legal analysis |
 
 The retrieval corpus (`knowledge_base/corpus.jsonl`, `source_index_corpus.jsonl`), the SQLite databases, the Markdown dossiers and the research notes stay in `import/` and are used from there. The chunk IDs in `source_links.jsonl` resolve in the corpus.
@@ -65,6 +67,8 @@ A field missing from the original stays missing (`contact_details`, `territorial
 | `economy_finding` | `signal_in_research_tags`, `not_assessed` | cost, TCO, pricing, economy… tags |
 | `concrete_action` | `signal_in_research_tags`, `not_assessed` | tag `follow-up` |
 | `verified_result` | `core_page_rechecked`, `not_verified` | `research_notes/verified_core_sources.json` |
+
+After a primary-source review (`review/case_reviews.jsonl`), the steps are restated from the primary text: `verified_result` becomes `primary_confirmed`, `primary_partially_confirmed`, `primary_not_confirmed`, `primary_contradicts_notes` or `primary_not_accessible`; for confirmed cases `explicit_oss_comparison`, `local_provider_comparison` (`not_in_primary_text` when absent), `economy_finding` (`in_primary_text`) and `concrete_action` (the action type) follow the review, and `basis` names the document and locator. The import-time values stay in the import.
 
 `direct` means an explicit comparative reference or OSS adoption in the document. It is not proof of a net saving. A "signal" is a research tag to be checked in the report, not a finding. Nothing in the ladder says that the use of proprietary or foreign software was inefficient, unlawful or harmful. Gross spend, estimated cost, net saving and realised saving are different things and are never equated.
 

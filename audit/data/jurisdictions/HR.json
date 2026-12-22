@@ -113,7 +113,57 @@
   ],
   "lang": "it",
   "iso_code": "HR",
-  "gap_findings": [],
+  "gap_findings": [
+   {
+    "code": "HR",
+    "gap": "Precisare data finale del rapporto FEASR",
+    "status": "closed",
+    "finding_en": "The EAFRD performance audit report is dated Zagreb, 24 March 2026 (KLASA 041-01/25-10/2, URBROJ 613-01-17-26-26), although it is filed in the 'Revizije - 2025' folder of the SAO website.",
+    "evidence": [
+     {
+      "url": "https://www.revizija.hr/UserDocsImages/izvjesca-novo/Revizije%20-%202025/IZVJESCA_%20O_OBAVLJENIM_REVIZIJAMA/REV_UCINKOVITOSTI/POTPORE_EU_POLJOPRI_FOND/DODJELA_I_KORIST_POTPORA%20_FINANCIR_IZ_EPFRR-a_U_RH%20.pdf",
+      "title": "Izvješće o obavljenoj reviziji učinkovitosti - Dodjela i korištenje potpora iz Europskog poljoprivrednog fonda za ruralni razvoj u Republici Hrvatskoj",
+      "date": "2026-03-24",
+      "locator": "cover page (PDF p.1)",
+      "evidence_type": "official_report"
+     }
+    ],
+    "new_case_candidate": null,
+    "reviewed_by": "agent verification run 2026-12-22 (Claude Opus 5.5 subagent, region east); not yet reviewed by a person"
+   },
+   {
+    "code": "HR",
+    "gap": "Ampliare ricerca nell'archivio in croato per software, informacijski sustav, tržišno savjetovanje, otvoreni kod, Microsoft",
+    "status": "narrowed",
+    "finding_en": "Searches in Croatian (informacijski sustav, licence, Microsoft, otvoreni kod) surfaced no SAO report assessing Microsoft licences or open-source alternatives. The 2021 financial audit of the Central State Office for the Development of the Digital Society (published 2023) only reports amounts (e.g. software development services HRK 12,589,570 for e-Citizens; investments in computer programs HRK 22,246,553 and licences HRK 3,571,315) without assessing product choice. The EAFRD performance audit is the strongest SAO text: it recommends that the paying agency follow the April 2024 national 'Guidelines for selecting and procuring software solutions and services', which the SAO quotes as warning that excessive dependence on one supplier can cause high migration costs (printed p.96-97). Capacity: the SAO has an Assistant Auditor General for ICT affairs and audit of information and communication systems.",
+    "evidence": [
+     {
+      "url": "https://www.revizija.hr/UserDocsImages/izvjesca-novo/Revizije%20-%202023/IZVJESCA_%20O_OBAVLJENIM_REVIZIJAMA/FINANCIJSKE_REVIZIJE/PRORACUNSKI_KORISNICI_DRZAVNOG_PRORACUNA//SREDISNJI%20DRZAVNI%20URED%20ZA%20RAZVOJ%20DIGITALNOG%20DRUSTVA.pdf",
+      "title": "Izvješće o obavljenoj financijskoj reviziji - Središnji državni ured za razvoj digitalnog društva (2021)",
+      "date": "2023",
+      "locator": "PDF p.14 and p.21",
+      "evidence_type": "official_report"
+     },
+     {
+      "url": "https://www.revizija.hr/UserDocsImages/izvjesca-novo/Revizije%20-%202025/IZVJESCA_%20O_OBAVLJENIM_REVIZIJAMA/REV_UCINKOVITOSTI/POTPORE_EU_POLJOPRI_FOND/DODJELA_I_KORIST_POTPORA%20_FINANCIR_IZ_EPFRR-a_U_RH%20.pdf",
+      "title": "EAFRD performance audit report",
+      "date": "2026-03-24",
+      "locator": "printed p.96-97 (PDF p.130-131)",
+      "evidence_type": "official_report"
+     },
+     {
+      "url": "https://www.revizija.hr/root/en/pages/about-us/assistants-auditor-general/687",
+      "title": "Assistants Auditor General - State Audit Office",
+      "date": null,
+      "locator": "list of Assistant Auditors General",
+      "evidence_type": "official_page"
+     }
+    ],
+    "new_case_candidate": null,
+    "reviewed_by": "agent verification run 2026-12-22 (Claude Opus 5.5 subagent, region east); not yet reviewed by a person"
+   }
+  ],
+  "new_case_candidates": [],
   "resolutions": []
  }
 }

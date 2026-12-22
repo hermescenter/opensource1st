@@ -116,7 +116,115 @@
   ],
   "lang": "it",
   "iso_code": "GB",
-  "gap_findings": [],
+  "gap_findings": [
+   {
+    "code": "UK",
+    "gap": "approfondire le tre nazioni devolute, i poteri e contatti locali",
+    "status": "narrowed",
+    "finding_en": "Citizen/whistleblower channels verified for the devolved audit bodies: Audit Scotland, the Accounts Commission, the Auditor General for Scotland and appointed firms are prescribed persons under the Public Interest Disclosure (Prescribed Persons) Order 2014 (disclosures by employees about public bodies they audit); Audit Wales accepts disclosures to the Auditor General under PIDA 1998 on value for money, fraud and corruption; NIAO published (20 March 2026) a report on Raising Concerns in the NI public sector. The NAO does not handle local-authority concerns (refers to the local external auditor). England local audit: LAAA 2014 Sch.7 public interest reports and written recommendations. Powers of the devolved bodies over local government were not read in statute.",
+    "evidence": [
+     {
+      "url": "https://audit.scot/contact-us/whistleblowing",
+      "title": "Whistleblowing | Audit Scotland",
+      "date": null,
+      "locator": "page body",
+      "evidence_type": "official_page"
+     },
+     {
+      "url": "https://www.audit.wales/whistleblowing",
+      "title": "Whistleblowing | Audit Wales",
+      "date": null,
+      "locator": "page body",
+      "evidence_type": "official_page"
+     },
+     {
+      "url": "https://www.niauditoffice.gov.uk/publications/html-document/ni-audit-office-raising-concerns-northern-ireland-public-sector",
+      "title": "NI Audit Office - Raising Concerns in the Northern Ireland Public Sector",
+      "date": "2026-03-20",
+      "locator": "media release text",
+      "evidence_type": "official_page"
+     },
+     {
+      "url": "https://www.nao.org.uk/about-us/contact-us/whistleblowing/guidance-for-whistleblowers/",
+      "title": "Guidance for whistleblowers - NAO",
+      "date": null,
+      "locator": "'We do not consider concerns about local authorities'",
+      "evidence_type": "official_page"
+     },
+     {
+      "url": "https://www.legislation.gov.uk/ukpga/2014/2/schedule/7",
+      "title": "Local Audit and Accountability Act 2014, Schedule 7",
+      "date": "2014",
+      "locator": "paras 1-2",
+      "evidence_type": "law"
+     }
+    ],
+    "new_case_candidate": null,
+    "reviewed_by": "agent verification run 2026-12-22 (Claude Opus 5.5 subagent, region west); not yet reviewed by a person"
+   },
+   {
+    "code": "UK",
+    "gap": "audit che confrontino costi OSS e vendor proprietari su casi concreti",
+    "status": "still_open",
+    "finding_en": "No UK audit comparing OSS and proprietary costs on concrete cases was found. The NAO 2003 software licences report (95% Microsoft, TCO recommendation) and the 2025 technology suppliers report do not compare OSS. A relevant new ICT audit is NIAO 'Major IT projects in Northern Ireland' (4 July 2025): 29 major IT projects (GBP 5.2bn whole-life cost), legacy contracts extended on average almost eight years, extensions on five examined projects worth over GBP 573m, no consistent IT system cost data. Technical capacity: NAO Digital Insights and Analysis Insights teams; NAO cloud guidance (Sept 2024) covers lock-in and exit.",
+    "evidence": [
+     {
+      "url": "https://www.niauditoffice.gov.uk/files/niauditoffice/documents/2025-07/NI%20Audit%20Office%20Report%20-%20Major%20IT%20Projects%20in%20NI_0.pdf",
+      "title": "Major IT projects in Northern Ireland",
+      "date": "2025-07-04",
+      "locator": "Executive Summary paras 2-10 (PDF pp.12-13)",
+      "evidence_type": "official_report"
+     },
+     {
+      "url": "https://www.nao.org.uk/wp-content/uploads/2021/04/guidance-for-audit-committees-on-cloud-services-2024.pdf",
+      "title": "Guidance for audit committees on cloud services",
+      "date": "2024-09",
+      "locator": "strategic assessment section (lock-in and exit)",
+      "evidence_type": "official_report"
+     },
+     {
+      "url": "https://www.nao.org.uk/about-us/teams/digital-insights-team/",
+      "title": "Digital Insights team - NAO",
+      "date": "2025-09-17",
+      "locator": "page body",
+      "evidence_type": "official_page"
+     }
+    ],
+    "new_case_candidate": "cand-1d40da374c9e",
+    "reviewed_by": "agent verification run 2026-12-22 (Claude Opus 5.5 subagent, region west); not yet reviewed by a person"
+   }
+  ],
+  "new_case_candidates": [
+   {
+    "id": "cand-1d40da374c9e",
+    "country_code": "UK",
+    "title": "Major IT projects in Northern Ireland",
+    "year": 2025,
+    "body": "Northern Ireland Audit Office",
+    "url": "https://www.niauditoffice.gov.uk/files/niauditoffice/documents/2025-07/NI%20Audit%20Office%20Report%20-%20Major%20IT%20Projects%20in%20NI_0.pdf",
+    "summary_en": "Overview of 29 major IT projects (over GBP 25m whole-life cost each; GBP 5.2bn total) in NI departments and ALBs, April 2022-March 2025. Almost 60% of live projects rated Red/Amber; no NICS-wide IT strategy; little information on annual IT system costs. 24 of 29 projects replace legacy systems whose contracts were extended on average almost eight years (longest 18); extensions on five examined projects exceed GBP 573m, and extending contracts without competition limits assurance on value for money.",
+    "oss_comparison_in_text": "none",
+    "amounts": [
+     {
+      "value": "5.2 billion",
+      "currency": "GBP",
+      "kind": "estimated_cost",
+      "what": "current total estimated whole-life cost of 29 major IT projects",
+      "locator": "Executive Summary para 2"
+     },
+     {
+      "value": "573 million",
+      "currency": "GBP",
+      "kind": "gross_spend",
+      "what": "value of legacy contract extensions on five examined projects ('in excess of')",
+      "locator": "Executive Summary para 9"
+     }
+    ],
+    "status": "candidate, not in the imported dataset",
+    "found_for_gap": "audit che confrontino costi OSS e vendor proprietari su casi concreti",
+    "reviewed_by": "agent verification run 2026-12-22 (Claude Opus 5.5 subagent, region west); not yet reviewed by a person"
+   }
+  ],
   "resolutions": [
    "RES-UK-code"
   ]

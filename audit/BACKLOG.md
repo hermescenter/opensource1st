@@ -6,747 +6,371 @@ Order of work suggested by the handoff: France, Germany, Spain, Netherlands, Lit
 
 ## Status
 
-- Leads (press or secondary): 10; reviewed on the primary source: 0 — open 10
-- Other cases: 69; reviewed: 0 — open 69
-- Registered sources: 391; checked: 0 — open 391
-- Jurisdictions with gap research: 0 of 32
+- Leads (press or secondary): 10; reviewed on the primary source: 10 — confirmed 4, not_accessible 3, partially_confirmed 3
+- Other cases: 69; reviewed: 69 — confirmed 40, partially_confirmed 21, not_accessible 8
+- Registered sources: 391; checked: 391 — ok 301, captcha 38, blocked 19, redirect 14, not_found 9, timeout 9, login 1
+- Jurisdictions with gap research: 32 of 32
 
 ## Leads
 
-- [open] `AUD-verify-audit-02eafeb030e3` CY: primary document for "Digital Citizen – procurement dell'applicazione e cloud" — https://en.philenews.com/insider/cyprus-audit-office-digital-citizen-app-contract-concerns/
-- [open] `AUD-verify-audit-d5939fd9dd53` CY: primary document for "Progetto e-Justice, fornitore IBM Italia" — https://en.philenews.com/local/audit-service-highlights-e-justice-project-mishandling/
-- [open] `AUD-verify-audit-ad44466954ca` IS: primary document for "Innkaup ríkisaðila á upplýsingatækni (hraðúttekt) – Acquisti IT degli enti statali, audit rapido" — https://ren.is/skyrslur/nanar?id=2071
-- [open] `AUD-verify-audit-2d9f6021034b` IS: primary document for "Samningur ríkisins við Microsoft – Contratto dello Stato con Microsoft" — https://ren.is/skyrslur/nanar?id=2030
-- [open] `AUD-verify-audit-1d9aea18fcd6` IT: primary document for "Proroga contratti di manutenzione software, sentenza 34/2024" — https://www.bilancioecontabilita.it/il-lock-in-evita-il-danno-erariale-sulla-proroga-dei-contratti-di-manutenzione-e-gestione-del-software/
-- [open] `AUD-verify-audit-9cf40115866e` IT: primary document for "Referto in materia di informatica pubblica" — https://www.corteconti.it/Download?id=64ba98bf-b6b5-4a67-b132-2cb87010ed36
-- [open] `AUD-verify-audit-11f4486ca3da` IT: primary document for "Sistema informativo dell'anagrafe zootecnica IZS Foggia, sentenza 487/2019" — https://www.immediato.net/2019/10/21/zooprofilattico-di-foggia-5-dirigenti-condannati-per-danno-erariale-super-risarcimento-di-un-milione-di-euro/
-- [open] `AUD-verify-audit-bff1301be3bd` IT: primary document for "Parco Adamello Brenta, software di business intelligence" — https://old.ladige.it/territori/giudicarie-rendena/2018/03/12/corte-dei-conti-al-parco-contestata-spesa-inutile-1.2611522
-- [open] `AUD-verify-audit-f59c315b96a0` LU: primary document for "Marchés d'experts et d'études – rapport de commission parlementaire" — https://wdocs-pub.chd.lu/docs/Dossiers_parlementaires/5350/20250515_RapportCommission.pdf#page=5
-- [open] `AUD-verify-audit-ee46c4668c71` LU: primary document for "Compte général de l'exercice 2000 – rapport de commission" — https://wdocs-pub.chd.lu/docs/Dossiers_parlementaires/4938/20250513_RapportCommission.pdf#page=3
+- [confirmed] `AUD-verify-audit-02eafeb030e3` CY: primary document for "Digital Citizen – procurement dell'applicazione e cloud" — https://en.philenews.com/insider/cyprus-audit-office-digital-citizen-app-contract-concerns/ → primary: https://www.gov.cy/media/sites/12/2026/02/Ειδική-Έκθεση-ΕΕ-ΕΥ-07_2026.pdf
+- [not_accessible] `AUD-verify-audit-d5939fd9dd53` CY: primary document for "Progetto e-Justice, fornitore IBM Italia" — https://en.philenews.com/local/audit-service-highlights-e-justice-project-mishandling/
+- [confirmed] `AUD-verify-audit-ad44466954ca` IS: primary document for "Innkaup ríkisaðila á upplýsingatækni (hraðúttekt) – Acquisti IT degli enti statali, audit rapido" — https://ren.is/skyrslur/nanar?id=2071 → primary: https://rikisendurskodun.is/reskjol/files/Skyrslur/2025_innkaup_rikisadila_a_upplysingataekni.pdf
+- [confirmed] `AUD-verify-audit-2d9f6021034b` IS: primary document for "Samningur ríkisins við Microsoft – Contratto dello Stato con Microsoft" — https://ren.is/skyrslur/nanar?id=2030 → primary: https://rikisendurskodun.is/reskjol/files/Skyrslur/2023-samningur-rikisins-vid-microsoft.pdf
+- [not_accessible] `AUD-verify-audit-1d9aea18fcd6` IT: primary document for "Proroga contratti di manutenzione software, sentenza 34/2024" — https://www.bilancioecontabilita.it/il-lock-in-evita-il-danno-erariale-sulla-proroga-dei-contratti-di-manutenzione-e-gestione-del-software/
+- [partially_confirmed] `AUD-verify-audit-9cf40115866e` IT: primary document for "Referto in materia di informatica pubblica" — https://www.corteconti.it/Download?id=64ba98bf-b6b5-4a67-b132-2cb87010ed36 → primary: https://www.corteconti.it/Download?id=64ba98bf-b6b5-4a67-b132-2cb87010ed36
+- [not_accessible] `AUD-verify-audit-11f4486ca3da` IT: primary document for "Sistema informativo dell'anagrafe zootecnica IZS Foggia, sentenza 487/2019" — https://www.immediato.net/2019/10/21/zooprofilattico-di-foggia-5-dirigenti-condannati-per-danno-erariale-super-risarcimento-di-un-milione-di-euro/
+- [partially_confirmed] `AUD-verify-audit-bff1301be3bd` IT: primary document for "Parco Adamello Brenta, software di business intelligence" — https://old.ladige.it/territori/giudicarie-rendena/2018/03/12/corte-dei-conti-al-parco-contestata-spesa-inutile-1.2611522
+- [confirmed] `AUD-verify-audit-f59c315b96a0` LU: primary document for "Marchés d'experts et d'études – rapport de commission parlementaire" — https://wdocs-pub.chd.lu/docs/Dossiers_parlementaires/5350/20250515_RapportCommission.pdf#page=5 → primary: https://cour-des-comptes.public.lu/dam-assets/fr/rapports/rapports-generaux/rapport-gen-2003.pdf#page=32
+- [partially_confirmed] `AUD-verify-audit-ee46c4668c71` LU: primary document for "Compte général de l'exercice 2000 – rapport de commission" — https://wdocs-pub.chd.lu/docs/Dossiers_parlementaires/4938/20250513_RapportCommission.pdf#page=3 → primary: https://cour-des-comptes.public.lu/dam-assets/fr/rapports/rapports-generaux/rapport-gen-2000.pdf#page=27
 
 ## Cases still without a primary-source review
 
-- `AUD-verify-audit-7bafb3edbbe6` AT: primary document for "Management der IT-Sicherheit im Land Kärnten" — https://www.rechnungshof.gv.at/rh/home/home/2024_2_Kaernten_Management_IT_Kaernten.pdf#page=73
-- `AUD-verify-audit-d1d86479cf73` AT: primary document for "E-ID" — https://www.rechnungshof.gv.at/rh/home/home/2023_7_E-ID.pdf#page=56
-- `AUD-verify-audit-5270b51939cf` AT: primary document for "Strategische IT-Planung" — https://www.salzburg.gv.at/fileadmin/Dateien/Landesrechnungshof/Berichte/2018_lrhbericht_it_strategie.pdf#page=24
-- `AUD-verify-audit-85c17ce1383e` BE: primary document for "Marchés publics fédéraux – Ypto" — https://www.ccrek.be/sites/default/files/Docs/2025_03_MarPubAdmFed.pdf#page=58
-- `AUD-verify-audit-d3bf8c7f042e` BE: primary document for "Gestion par l’État fédéral de ses besoins en personnel informatique" — https://www.ccrek.be/sites/default/files/Docs/2016_11_Fedict_GestionBesoinsPersonnelInformatique.pdf#page=2
-- `AUD-verify-audit-db58d1b04d2e` BE: primary document for "Collaborations avec l'asbl Smals" — https://www.ccrek.be/sites/default/files/Docs/2009_13_EntreprisesInformatiquesPouvoirsPublics.pdf#page=9
-- `AUD-verify-audit-1d4b695333b8` BG: primary document for "Оптимизиране на организацията на регистрите на държавната администрация — ottimizzazione dei registri pubblici" — https://www.bulnao.government.bg/bg/documents/14342/OD_Registri_0224.pdf
-- `AUD-verify-audit-6d6388416d00` BG: primary document for "Audit di trasparenza e accesso a informazioni pubbliche della PA centrale" — https://www.bulnao.government.bg/media/documents/od-trancperani-r.pdf
-- `AUD-verify-audit-3feec0f66b1b` CZ: primary document for "Audit 21/05 — State Treasury Integrated Information System: 5,900 licences, one third unused" — https://www.nku.cz/en/for-media/press-releases/the-ministry-of-finance-purchased-5-900-licences-for-the-state-treasury-integrated-information-system--but-it-did-not-use-one-third-of-them-id12621/
-- `AUD-verify-audit-e23360bac494` CZ: primary document for "Audit 20/07 — Funds spent on information and communication technologies at the Ministry of Agriculture" — https://nku.cz/assets/kon-zavery/k20007_en.pdf
-- `AUD-verify-audit-2e621c494b64` CY: primary document for "Relazione ΓΛ/01/2024 – sviluppo ERP della Ragioneria generale" — https://www.audit.gov.cy/audit/audit.nsf/All/605D83DC3AA11CE2C2258A99003B16BA/%24file/2024%2001%2003%20-%20%CE%91%CE%BD%CE%AC%CF%80%CF%84%CF%85%CE%BE%CE%B7%20%CE%A0%CE%BB%CE%B7%CF%81%CE%BF%CF%86%CE%BF%CF%81%CE%B9%CE%B1%CE%BA%CE%BF%CF%8D%20%CE%A3%CF%85%CF%83%CF%84%CE%AE%CE%BC%CE%B1%CF%84%CE%BF%CF%82%20%CE%94%CE%B9%CE%B1%CF%87%CE%B5%CE%AF%CF%81%CE%B9%CF%83%CE%B7%CF%82%20%CE%95%CF%80%CE%B9%CF%87%CE%B5%CE%B9%CF%81%CE%B7%CF%83%CE%B9%CE%B1%CE%BA%CF%8E%CE%BD%20%CE%A0%CF%8C%CF%81%CF%89%CE%BD%20%CF%84%CE%BF%CF%85%20%CE%93%CE%B5%CE%BD%CE%B9%CE%BA%CE%BF%CF%8D%20%CE%9B%CE%BF%CE%B3%CE%B9%CF%83%CF%84%CE%B7%CF%81%CE%AF%CE%BF%CF%85.pdf?OpenElement=#page=4
-- `AUD-verify-audit-79f79e60389e` HR: primary document for "Audit di performance — fondi per lo sviluppo rurale FEASR, sistemi informativi amministrativi" — https://www.revizija.hr/UserDocsImages/izvjesca-novo/Revizije%20-%202025/IZVJESCA_%20O_OBAVLJENIM_REVIZIJAMA/REV_UCINKOVITOSTI/POTPORE_EU_POLJOPRI_FOND/DODJELA_I_KORIST_POTPORA%20_FINANCIR_IZ_EPFRR-a_U_RH%20.pdf#page=32
-- `AUD-verify-audit-403207c2dbfe` DK: primary document for "Notat til Statsrevisorerne – follow-up su acquisti e consulenze IT" — https://www.rigsrevisionen.dk/nyheder/2026/nov/notat-til-statsrevisorerne-3
-- `AUD-verify-audit-960a9679bbaa` DK: primary document for "Revisionen af statsregnskabet 2014 – software license management" — https://www.rigsrevisionen.dk/Media/5/A/rs-2014.pdf#page=20
-- `AUD-verify-audit-77d63eed7f20` DK: primary document for "Statens brug af konsulenter" — https://www.rigsrevisionen.dk/Media/3/4/statens-brug-af-konsulenter.pdf#page=29
-- `AUD-verify-audit-dc503fbed8c3` EE: primary document for "Management of public sector software development projects" — https://www.riigikontroll.ee/en/news/national-audit-office-analysed-why-states-software-development-projects-fail-times
-- `AUD-verify-audit-6c7150000b34` FI: primary document for "Central government's long-term service procurements" — https://vtv.fi/wp-content/uploads/2025/08/NAOF-recommendations-12-2023-Central-governments-long-term-service-procurements.pdf#page=1
-- `AUD-verify-audit-eb4af373201a` FI: primary document for "Legacy information systems" — https://vtv.fi/en/report/legacy-information-systems/
-- `AUD-verify-audit-9777a9f88274` FI: primary document for "Planning and monitoring costs and benefits of information system procurement" — https://vtv.fi/en/report/planning-and-monitoring-costs-and-benefits-of-information-system-procurement/
-- `AUD-verify-audit-5664208c75b8` FI: primary document for "Interoperability in government ICT contracts" — https://vtv.fi/wp-content/uploads/2025/08/interoperability-in-government-ict-contracts.pdf#page=1
-- `AUD-verify-audit-bfb42abf91b9` FR: primary document for "Les outils bureautiques et collaboratifs au sein de l'État" — https://ccomptes.fr/fr/publications/les-outils-bureautiques-et-collaboratifs-au-sein-de-letat
-- `AUD-verify-audit-341943deb920` FR: primary document for "Commune d'Évry-Courcouronnes" — https://www.ccomptes.fr/sites/default/files/2024-04/IDR2024-03.pdf#page=35
-- `AUD-verify-audit-262575e3ae32` DE: primary document for "Jahresbericht 2026 – Dataport / Phoenix" — https://www.hamburg.de/resource/blob/1136702/fea817cea7e98dd41c12b1573eb18107/jahresbericht-2026-pdf-data.pdf#page=78
-- `AUD-verify-audit-4722069518ae` DE: primary document for "KI-Information der Bundesregierung – Teil 2" — https://bundesrechnungshof.de/fileadmin/import/___Alte_Struktur/Downloads/DE/Berichte/2025/ki-information-bundesregierung-teil2-volltext-ki-information-bundesregierung-teil2-volltext.pdf#page=28
-- `AUD-verify-audit-830193775fd3` DE: primary document for "Denkschrift 2022 – Digitale Souveränität stärken (Beitrag 6)" — https://rechnungshof.baden-wuerttemberg.de/fileadmin/Denkschriften/Denkschrift_2022_-_Beitrag_Nr._6.pdf
-- `AUD-verify-audit-fac049b1a7a5` DE: primary document for "Jahresbericht 2001 – Einsatz von Open Source Software (Beitrag 20)" — https://orh.bayern.de/mam/berichte/jahresberichte/archiv/orh-bericht_2001.pdf#page=63
-- `AUD-verify-audit-27583e0a5141` GR: primary document for "Decisione 62/2026 – sistema di comunicazione e registrazione voce per controllo traffico aereo" — https://www.elsyn.gr/en/node/1928
-- `AUD-verify-audit-925a187812da` IE: primary document for "Appropriation account 2023 – Vote 9 Office of the Revenue Commissioners" — https://www.audit.gov.ie/en/find-report/publications/2024/vote-9-office-of-the-revenue-commissioners.pdf#page=4
-- `AUD-verify-audit-eb53ea11e399` IE: primary document for "Appropriation accounts 2016 – Revenue Commissioners" — https://audit.gov.ie/media/v31hj5hs/cagdocslaid290917a_103232_.pdf#page=145
-- `AUD-verify-audit-c40d76d1768b` IE: primary document for "Central Government Termination of Major ICT Projects" — https://audit.gov.ie/en/find-report/?pageNumber=1&q=&sectors=Cross-government+and+Public+Administration&topics=Project+Management&years=
-- `AUD-verify-audit-355d2972792f` IE: primary document for "eGovernment – Special Report 58" — https://www.audit.gov.ie/media/qfwpvl1j/58_egovernment.pdf#page=22
-- `AUD-verify-audit-03e752cb6ffd` LV: primary document for "Implementing cloud computing in state administration requires a clear strategy, coordination and practical support" — https://www.lrvk.gov.lv/en/news/implementing-cloud-computing-in-state-administration-requires-a-clear-strategy-coordination-and-practical-support
 - `AUD-verify-audit-535ef82971b9` LT: primary document for "Consolidation of the State's information resources infrastructure" — https://www.valstybeskontrole.lt/EN/Product/Download/4867
 - `AUD-verify-audit-3ac45f63b6b6` LT: primary document for "Digital Transformation of Education in Schools — Microsoft Office 365 A3" — https://www.valstybeskontrole.lt/EN/Product/Download/4794#page=18
-- `AUD-verify-audit-87b1c9ae0b7e` LU: primary document for "Rapport spécial – Lycée Michel Rodange" — https://cour-des-comptes.public.lu/dam-assets/fr/rapports/rapports-speciaux/2004/michelrodange.pdf#page=18
 - `AUD-verify-audit-dffdde852cf4` MT: primary document for "Follow-up dell'IT audit della Planning Authority (audit originario 2020)" — https://nao.gov.mt/wp-content/uploads/2026/02/FollowupFeb2026.pdf#page=46
 - `AUD-verify-audit-17e2419c4026` MT: primary document for "IT Asset Management across Government Ministries and Departments" — https://nao.gov.mt/wp-content/uploads/2022/05/ITassetNov2021.pdf#page=44
 - `AUD-verify-audit-52322d4e9b63` MT: primary document for "Malta Industrial Parks Ltd – IT audit" — https://nao.gov.mt/wp-content/uploads/2022/07/Malta-Industrial-Parks-Nov-2020.pdf#page=6
-- `AUD-verify-audit-19d346f76751` MT: primary document for "ITS – follow-up dell'audit ICT" — https://nao.gov.mt/wp-content/uploads/2018/06/followupOct2018.pdf#page=87
 - `AUD-verify-audit-5d56129b6c0d` MT: primary document for "Information Technology Audit – Institute of Tourism Studies" — https://nao.gov.mt/wp-content/uploads/2024/04/Institute-of-Tourism-Studies-July-2013.pdf#page=54
-- `AUD-verify-audit-805e9eb75234` NL: primary document for "Dutch central government in the cloud (Dark clouds looming)" — https://english.rekenkamer.nl/documents/2025/01/15/dutch-central-government-in-the-cloud
-- `AUD-verify-audit-120f76b6b49e` NL: primary document for "Lessons learned from government ICT projects 2012" — https://english.rekenkamer.nl/documents/2013/03/28/lessons-learned-from-government-ict-projects-2012
-- `AUD-verify-audit-4d6129fd8eb0` NL: primary document for "Open standaarden en opensourcesoftware bij de rijksoverheid" — https://www.rekenkamer.nl/binaries/rekenkamer/documenten/rapporten/2011/03/15/open-standaarden-en-opensourcesoftware-bij-de-rijksoverheid/Open%2Bstandaarden%2Ben%2Bopensourcesoftware%2Bbij%2Bde%2Brijksoverheid.pdf#page=13
-- `AUD-verify-audit-bcd9a893a2da` PL: primary document for "Zawarcie i realizacja umowy na zakup oprogramowania HERMES" — https://www.nik.gov.pl/aktualnosci/transkrypcje/transkrypcja-wideo-konferencja-prasowa-zakup-oprogramowania-hermes.html
-- `AUD-verify-audit-fcdbd536493d` PL: primary document for "Nielegalne, awaryjne, nieprzydatne — oprogramowanie komputerowe w administracji publicznej" — https://www.nik.gov.pl/aktualnosci/spojnosc-i-infrastruktura/zarzadzenie-oprogramowaniem-administracja-publiczna.html
-- `AUD-verify-audit-8fe7d8eb4175` PT: primary document for "Sistemi informativi della finanza regionale delle Azzorre" — https://www.tcontas.pt/pt-pt/MenuSecundario/Noticias/Pages/n20251030-1.aspx
-- `AUD-verify-audit-752dc80036f0` PT: primary document for "Relatório 8/2024 — finanziamenti per digitalizzazione e sistemi informativi della finanza pubblica" — https://www.tcontas.pt/pt-pt/ProdutosTC/Relatorios/RelatoriosAuditoria/Documents/2024/rel008-2024-2s.pdf#page=67
-- `AUD-verify-audit-fc1f18fae98e` PT: primary document for "Relatório 25/2015 — Sistema Nacional de Compras Públicas" — https://www.tcontas.pt/pt-pt/ProdutosTC/Relatorios/RelatoriosAuditoria/Documents/2015/rel025-2015-2s.pdf#page=23
-- `AUD-verify-audit-6e3887daf1bd` UK: primary document for "Government’s approach to technology suppliers: addressing the challenges" — https://www.nao.org.uk/wp-content/uploads/2025/01/governments-approach-to-technology-suppliers-addressing-the-challenges.pdf#page=26
-- `AUD-verify-audit-58a86a0ca861` UK: primary document for "Purchasing and managing software licences" — https://www.nao.org.uk/reports/purchasing-and-managing-software-licences/
 - `AUD-verify-audit-ff191b416561` RO: primary document for "Follow-up TVR Târgu-Mureș, n. 86382/17.12.2025" — https://www.curteadeconturi.ro/rapoarte-audit/downloads/13264#page=7
 - `AUD-verify-audit-7c46dfff7f9a` RO: primary document for "Follow-up — Spitalul Clinic de Urgență pentru Copii M.S. Curie" — https://www.curteadeconturi.ro/rapoarte-audit/downloads/8558
-- `AUD-verify-audit-465f2e9665ef` SK: primary document for "Spoločnosť Slovensko IT nenaplnila ambiciózne ciele" — https://www.nku.gov.sk/sk/-/spolocnost-slovensko-it-nenaplnila-ambiciozne-ciele-a-je-nevyhnutne-rozhodnut-o-jej-buducnosti
-- `AUD-verify-audit-0494f6639ad8` SK: primary document for "Elektronické služby katastra nehnuteľností — cattiva gestione del progetto IT catastale" — https://www.nku.gov.sk/sk/-/elektronicke-sluzby-katastra-nehnutelnosti-su-ukazkovym-prikladom-zleho-riadenia-klucoveho-it-projektu
-- `AUD-verify-audit-d5e0eacb2e67` SI: primary document for "Audit informatico dell'Istituto oncologico di Lubiana" — https://www.rs-rs.si/fileadmin/user_upload/Datoteke/Revizije/2025/IS-OnkInst/ISOI-RSP-revizijsko-porocilo.pdf#page=27
-- `AUD-verify-audit-7874cf7c8a5f` SI: primary document for "Performance audit del supporto informatico all'UKC Ljubljana" — https://www.rs-rs.si/revizije-in-revidiranje/arhiv-revizij/revizija/ucinkovitost-informacijske-podpore-delovanju-ukc-ljubljana-254/
-- `AUD-verify-audit-8090c785c033` SI: primary document for "Sistema informativo doganale, procedure accise" — https://www.rs-rs.si/revizije-in-revidiranje/arhiv-revizij/revizija/informacijski-sistem-curs-v-delu-ki-se-nanasa-na-trosarinske-postopke-208/
-- `AUD-verify-audit-8c7e0fde228e` SI: primary document for "Audit del portale degli appalti elettronici" — https://www.rs-rs.si/fileadmin/user_upload/revizija/244/2020505.pdf#page=5
-- `AUD-verify-audit-57c340b68225` ES: primary document for "Rapporto 1502 – Amministrazione elettronica degli enti locali" — https://www.tcu.es/repositorio/71f23a4a-d137-4ebd-9074-33387c4144d5/I1502.pdf#page=22
-- `AUD-verify-audit-b55ab2721b5a` ES: primary document for "Rapporto 664 – Progetto RHODAS: migrazione Windows NT verso GNU/Linux" — https://www.congreso.es/gl/busqueda-de-publicaciones?_publicaciones_id_texto=CGA200510310199.CODI.&_publicaciones_legislatura=VIII&_publicaciones_mode=mostrarTextoIntegro&p_p_id=publicaciones&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal
-- `AUD-verify-audit-a4117f5149fe` ES: primary document for "Rapporto 694 – Contratti della Seguridad Social in materia di amministrazione elettronica" — https://www.tcu.es/repositorio/364fdcc5-7791-4d0f-8a89-d60bebba782a/694%20Contratacion%20SS%20admon%20electronica.pdf#page=57
-- `AUD-verify-audit-d0176a1bb0a8` SE: primary document for "It-system i staten – inköp, utveckling och förvaltning (RiR 2026:29)" — https://www.riksrevisionen.se/granskningar/granskningsrapporter/2026/it-system-i-staten---inkop-utveckling-och-forvaltning.html
-- `AUD-verify-audit-b59cddf62c56` SE: primary document for "Stora kostnadsökningar och förseningar i statliga it-projekt" — https://www.riksrevisionen.se/nyhetsarkiv/nyhetsarkiv/2025-04-29-stora-kostnadsokningar-och-forseningar-i-statliga-it-projekt.html
-- `AUD-verify-audit-e57730983a5d` CH: primary document for "DTI key project Cloud Enabling Office Automation" — https://www.efk.admin.ch/en/audit/dti-key-project-cloud-enabling-office-automation/
-- `AUD-verify-audit-cb35225812fe` HU: primary document for "Rapporto 26038 — Registro software e licenze del Támogatáskezelő" — https://www.asz.hu/en/dokumentumok/26038.pdf/
-- `AUD-verify-audit-12fd4a122686` HU: primary document for "Rapporto 26040 — acquisti di licenze VMware e supporto della Szerencsejáték Zrt." — https://www.asz.hu/en/dokumentumok/26040.pdf/
-- `AUD-verify-audit-1840bcd08b43` EU: primary document for "Special Report 28/2023 – Public procurement in the EU: less competition" — https://www.eca.europa.eu/en/publications/SR-2023-28
-- `AUD-verify-audit-73065bf4c9e3` EU: primary document for "Audit in brief on EU agencies, esercizio 2020" — https://op.europa.eu/webpub/eca/audit-in-brief-on-agencies/en/
-- `AUD-verify-audit-8532987f74e5` EU: primary document for "Annual report on EU agencies 2018, rilievo su licenze software EMSA, par. 3.10.8" — https://eur-lex.europa.eu/legal-content/EN/TXT/?toc=OJ%3AC%3A2019%3A417%3AFULL&uri=uriserv%3AOJ.C_.2019.417.01.0001.01.ENG
 
 ## Sources not reachable or not yet checked
 
 | Source | Countries | Priority | Status |
 |---|---|---|---|
-| https://amministrativamente.com/index.php/formez/article/download/13773/12537#page=22 | IT | P1 | open |
-| https://audit.gov.ie/en/find-report/?pageNumber=1&q=&sectors=Cross-government+and+Public+Administration&topics=Project+Management&years= | IE | P1 | open |
-| https://audit.gov.ie/media/v31hj5hs/cagdocslaid290917a_103232_.pdf#page=145 | IE | P1 | open |
-| https://boe.es/eli/es/l/2015/10/01/40 | ES | P1 | open |
-| https://bundesrechnungshof.de/fileadmin/import/___Alte_Struktur/Downloads/DE/Berichte/2025/ki-information-bundesregierung-teil2-volltext-ki-information-bundesregierung-teil2-volltext.pdf#page=28 | DE | P1 | open |
-| https://ccomptes.fr/fr/publications/les-outils-bureautiques-et-collaboratifs-au-sein-de-letat | FR | P1 | open |
-| https://cdn.rigsrevisionen.dk/rigsrevisionen/Media/8/9/902-15.pdf#page=4 | DK | P1 | open |
-| https://cour-des-comptes.public.lu/dam-assets/fr/legislation/loi-cdc.pdf#page=1 | LU | P1 | open |
-| https://cour-des-comptes.public.lu/dam-assets/fr/rapports/rapports-speciaux/2004/michelrodange.pdf#page=18 | LU | P1 | open |
-| https://docs.italia.it/italia/piano-triennale-ict/codice-amministrazione-digitale-docs/it/stabile/_rst/capo_VI-articolo_68.html | IT | P1 | open |
-| https://e-sbirka.gov.cz/sb/2016/134?odkazId=114042403&zalozka=text | CZ | P1 | open |
-| https://en.philenews.com/insider/cyprus-audit-office-digital-citizen-app-contract-concerns/ | CY | P1 | open |
-| https://en.philenews.com/local/audit-service-highlights-e-justice-project-mishandling/ | CY | P1 | open |
-| https://english.rekenkamer.nl/documents/2013/03/28/lessons-learned-from-government-ict-projects-2012 | NL | P1 | open |
-| https://english.rekenkamer.nl/documents/2025/01/15/dutch-central-government-in-the-cloud | NL | P1 | open |
-| https://eur-lex.europa.eu/legal-content/EN/TXT/?toc=OJ%3AC%3A2019%3A417%3AFULL&uri=uriserv%3AOJ.C_.2019.417.01.0001.01.ENG | EU | P1 | open |
-| https://eurosai-it.org/about/activities | — | P1 | open |
-| https://eurosai-it.org/about/activities/active-it-audit-manual | — | P1 | open |
-| https://eurosai-it.org/about/activities/the-cube | — | P1 | open |
-| https://finlex.fi/api/media/statute-foreign-language-translation/81545/mainPdf/main.pdf?timestamp=2015-04-10T00%3A00%3A00.000Z#page=76 | FI | P1 | open |
-| https://isap.sejm.gov.pl/isap.nsf/download.xsp/WDU20260000793/U/D20260793Lj.pdf#page=56 | PL | P1 | open |
-| https://link.springer.com/article/10.1007/s11115-025-00823-2 | — | P1 | open |
-| https://methodology.eca.europa.eu/aware/GAP/Pages/IT-Audit-deciding.aspx | EU | P1 | open |
-| https://methodology.eca.europa.eu/aware/GAP/Pages/IT-Audit-preparing.aspx | EU | P1 | open |
-| https://nao.gov.mt/wp-content/uploads/2018/06/followupOct2018.pdf#page=87 | MT | P1 | open |
-| https://nao.gov.mt/wp-content/uploads/2022/05/ITassetNov2021.pdf#page=44 | MT | P1 | open |
-| https://nao.gov.mt/wp-content/uploads/2022/07/Malta-Industrial-Parks-Nov-2020.pdf#page=6 | MT | P1 | open |
-| https://nao.gov.mt/wp-content/uploads/2024/04/Institute-of-Tourism-Studies-July-2013.pdf#page=54 | MT | P1 | open |
-| https://nao.gov.mt/wp-content/uploads/2026/02/FollowupFeb2026.pdf#page=46 | MT | P1 | open |
-| https://njt.jog.gov.hu/jogszabaly/2018-301-20-22 | HU | P1 | open |
-| https://nku.cz/assets/kon-zavery/k20007_en.pdf | CZ | P1 | open |
-| https://old.ladige.it/territori/giudicarie-rendena/2018/03/12/corte-dei-conti-al-parco-contestata-spesa-inutile-1.2611522 | IT | P1 | open |
-| https://op.europa.eu/webpub/eca/audit-in-brief-on-agencies/en/ | EU | P1 | open |
-| https://op.europa.eu/webpub/eca/book-state-audit/en/ | AT,BE,BG,CY,CZ,DE,DK,EE,ES,EU,FI,FR,GR,HR,HU,IE,IT,LT,LU,LV,MT,NL,PL,PT,RO,SE,SI,SK | P1 | open |
-| https://opensource1st.eu/en/country/at/ | AT | P1 | open |
-| https://opensource1st.eu/en/country/be/ | BE | P1 | open |
-| https://opensource1st.eu/en/country/bg/ | BG | P1 | open |
-| https://opensource1st.eu/en/country/cy/ | CY | P1 | open |
-| https://opensource1st.eu/en/country/cz/ | CZ | P1 | open |
-| https://opensource1st.eu/en/country/de/ | DE | P1 | open |
-| https://opensource1st.eu/en/country/dk/ | DK | P1 | open |
-| https://opensource1st.eu/en/country/ee/ | EE | P1 | open |
-| https://opensource1st.eu/en/country/es/ | ES | P1 | open |
-| https://opensource1st.eu/en/country/eu/ | EU | P1 | open |
-| https://opensource1st.eu/en/country/fi/ | FI | P1 | open |
-| https://opensource1st.eu/en/country/fr/ | FR | P1 | open |
-| https://opensource1st.eu/en/country/gr/ | GR | P1 | open |
-| https://opensource1st.eu/en/country/hr/ | HR | P1 | open |
-| https://opensource1st.eu/en/country/hu/ | HU | P1 | open |
-| https://opensource1st.eu/en/country/ie/ | IE | P1 | open |
-| https://opensource1st.eu/en/country/it/ | IT | P1 | open |
-| https://opensource1st.eu/en/country/lt/ | LT | P1 | open |
-| https://opensource1st.eu/en/country/lu/ | LU | P1 | open |
-| https://opensource1st.eu/en/country/lv/ | LV | P1 | open |
-| https://opensource1st.eu/en/country/mt/ | MT | P1 | open |
-| https://opensource1st.eu/en/country/nl/ | NL | P1 | open |
-| https://opensource1st.eu/en/country/pl/ | PL | P1 | open |
-| https://opensource1st.eu/en/country/pt/ | PT | P1 | open |
-| https://opensource1st.eu/en/country/ro/ | RO | P1 | open |
-| https://opensource1st.eu/en/country/se/ | SE | P1 | open |
-| https://opensource1st.eu/en/country/si/ | SI | P1 | open |
-| https://opensource1st.eu/en/country/sk/ | SK | P1 | open |
-| https://orh.bayern.de/mam/berichte/jahresberichte/archiv/orh-bericht_2001.pdf#page=63 | DE | P1 | open |
-| https://rechnungshof.baden-wuerttemberg.de/fileadmin/Denkschriften/Denkschrift_2022_-_Beitrag_Nr._6.pdf | DE | P1 | open |
-| https://ren.is/skyrslur/nanar?id=2030 | IS | P1 | open |
-| https://ren.is/skyrslur/nanar?id=2071 | IS | P1 | open |
-| https://revisedacts.lawreform.ie/eli/2001/act/37/section/116/revised/en/html | IE | P1 | open |
-| https://vpt.lrv.lt/en/legal-information/ | LT | P1 | open |
-| https://vpt.lrv.lt/en/legal-information/relevant-bodies/ | LT | P1 | open |
-| https://vtmis.bg/docs/Electronic_Government_Act.pdf#page=27 | BG | P1 | open |
-| https://vtv.fi/en/report/legacy-information-systems/ | FI | P1 | open |
-| https://vtv.fi/en/report/planning-and-monitoring-costs-and-benefits-of-information-system-procurement/ | FI | P1 | open |
-| https://vtv.fi/wp-content/uploads/2025/08/NAOF-recommendations-12-2023-Central-governments-long-term-service-procurements.pdf#page=1 | FI | P1 | open |
-| https://vtv.fi/wp-content/uploads/2025/08/interoperability-in-government-ict-contracts.pdf#page=1 | FI | P1 | open |
-| https://vtv.fi/wp-content/uploads/2025/08/naof-annual-report-to-parliament-2023-r192023vp.pdf#page=48 | FI | P1 | open |
-| https://wdocs-pub.chd.lu/docs/Dossiers_parlementaires/4938/20250513_RapportCommission.pdf#page=3 | LU | P1 | open |
-| https://wdocs-pub.chd.lu/docs/Dossiers_parlementaires/5350/20250515_RapportCommission.pdf#page=5 | LU | P1 | open |
-| https://www.asz.hu/en/dokumentumok/26038.pdf/ | HU | P1 | open |
-| https://www.asz.hu/en/dokumentumok/26040.pdf/ | HU | P1 | open |
-| https://www.audit.gov.cy/audit/audit.nsf/All/605D83DC3AA11CE2C2258A99003B16BA/%24file/2024%2001%2003%20-%20%CE%91%CE%BD%CE%AC%CF%80%CF%84%CF%85%CE%BE%CE%B7%20%CE%A0%CE%BB%CE%B7%CF%81%CE%BF%CF%86%CE%BF%CF%81%CE%B9%CE%B1%CE%BA%CE%BF%CF%8D%20%CE%A3%CF%85%CF%83%CF%84%CE%AE%CE%BC%CE%B1%CF%84%CE%BF%CF%82%20%CE%94%CE%B9%CE%B1%CF%87%CE%B5%CE%AF%CF%81%CE%B9%CF%83%CE%B7%CF%82%20%CE%95%CF%80%CE%B9%CF%87%CE%B5%CE%B9%CF%81%CE%B7%CF%83%CE%B9%CE%B1%CE%BA%CF%8E%CE%BD%20%CE%A0%CF%8C%CF%81%CF%89%CE%BD%20%CF%84%CE%BF%CF%85%20%CE%93%CE%B5%CE%BD%CE%B9%CE%BA%CE%BF%CF%8D%20%CE%9B%CE%BF%CE%B3%CE%B9%CF%83%CF%84%CE%B7%CF%81%CE%AF%CE%BF%CF%85.pdf?OpenElement=#page=4 | CY | P1 | open |
-| https://www.audit.gov.cy/audit/audit.nsf/all/7DD1F103D1E8A2CFC22583AE003E1C6C/%24file/%CE%88%CE%BA%CE%B8%CE%B5%CF%83%CE%B7%20%CE%BF%CE%BC%CF%8C%CF%84%CE%B9%CE%BC%CE%B7%CF%82%20%CE%B1%CE%BE%CE%B9%CE%BF%CE%BB%CF%8C%CE%B3%CE%B7%CF%83%CE%B7%CF%82%20%CE%94%CE%A4%CE%95.pdf?openelement=#page=2 | CY | P1 | open |
-| https://www.audit.gov.ie/en/find-report/publications/2024/vote-9-office-of-the-revenue-commissioners.pdf#page=4 | IE | P1 | open |
-| https://www.audit.gov.ie/media/hsebfq2s/report-on-the-accounts-of-the-public-services-2017__.pdf#page=42 | IE | P1 | open |
-| https://www.audit.gov.ie/media/qfwpvl1j/58_egovernment.pdf#page=22 | IE | P1 | open |
-| https://www.bcucluj.ro/sites/default/files/public/images/doc/lege-nr.-98-din-19-mai-2016-oct-2022.pdf#page=53 | RO | P1 | open |
-| https://www.bilancioecontabilita.it/il-lock-in-evita-il-danno-erariale-sulla-proroga-dei-contratti-di-manutenzione-e-gestione-del-software/ | IT | P1 | open |
-| https://www.brocardi.it/codice-di-giustizia-contabile/parte-i/titolo-i/capo-vi/art23.html | IT | P1 | open |
-| https://www.bulnao.government.bg/bg/documents/14342/OD_Registri_0224.pdf | BG | P1 | open |
-| https://www.bulnao.government.bg/en/about-us/legislation/national-audit-office-act/ | BG | P1 | open |
-| https://www.bulnao.government.bg/media/documents/od-trancperani-r.pdf | BG | P1 | open |
-| https://www.ccomptes.fr/sites/default/files/2024-04/IDR2024-03.pdf#page=35 | FR | P1 | open |
-| https://www.ccomptes.fr/sites/default/files/2025-09/20250919-suivi-recommandations-JF.pdf#page=102 | FR | P1 | open |
-| https://www.ccomptes.fr/sites/default/files/2025-12/20251216-S2025-1695-Direction-des-verifications-nationales-et-internationales-DVNI.pdf#page=6 | FR | P1 | open |
-| https://www.ccomptes.fr/sites/default/files/2026-10/20261022-synthese-Outils-bureautiques-et-collaboratifs-des-minist%C3%A8res.pdf#page=12 | FR | P1 | open |
-| https://www.ccomptes.fr/sites/default/files/2026-10/20261022_Outils-bureautiques-et-collaboratifs-des-minist%C3%A8res.pdf | FR | P1 | open |
-| https://www.ccpa-journal.eu/index.php/ccpa/article/download/719/194/ | — | P1 | open |
-| https://www.ccrek.be/sites/default/files/Docs/2009_13_EntreprisesInformatiquesPouvoirsPublics.pdf#page=9 | BE | P1 | open |
-| https://www.ccrek.be/sites/default/files/Docs/2016_11_Fedict_GestionBesoinsPersonnelInformatique.pdf#page=2 | BE | P1 | open |
-| https://www.ccrek.be/sites/default/files/Docs/2025_03_MarPubAdmFed.pdf#page=58 | BE | P1 | open |
-| https://www.congreso.es/gl/busqueda-de-publicaciones?_publicaciones_id_texto=CGA200510310199.CODI.&_publicaciones_legislatura=VIII&_publicaciones_mode=mostrarTextoIntegro&p_p_id=publicaciones&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal | ES | P1 | open |
-| https://www.corteconti.it/Download?id=64ba98bf-b6b5-4a67-b132-2cb87010ed36 | IT | P1 | open |
-| https://www.curteadeconturi.ro/en/cine-suntem/cadru-de-reglementare/cadru-de-reglementare/ | RO | P1 | open |
-| https://www.curteadeconturi.ro/rapoarte-audit/downloads/13264#page=7 | RO | P1 | open |
-| https://www.curteadeconturi.ro/rapoarte-audit/downloads/8558 | RO | P1 | open |
-| https://www.curteadeconturi.ro/wp-content/uploads/2026/10/Sinteza-RFPL-2024.pdf#page=41 | RO | P1 | open |
-| https://www.eca.europa.eu/ECAPublications/AAR-2024/AAR-2024_EN.pdf#page=53 | EU | P1 | open |
-| https://www.eca.europa.eu/Lists/ECADocuments/INSR22_24/INSR_e-Government_EN.pdf | — | P1 | open |
-| https://www.eca.europa.eu/en/publications/SR-2023-28 | EU | P1 | open |
-| https://www.efk.admin.ch/en/audit/dti-key-project-cloud-enabling-office-automation/ | CH | P1 | open |
-| https://www.efk.admin.ch/en/competence-centres/ | CH | P1 | open |
-| https://www.elections.im.dk/local-elections/act-on-local-government-web-accessible | DK | P1 | open |
-| https://www.elsyn.gr/en/node/1928 | GR | P1 | open |
-| https://www.elsyn.gr/sites/default/files/Rules%20Of%20Procedures-Public%20Contracts-324%20to%20329%20l.4700-2020_0.pdf#page=1 | GR | P1 | open |
-| https://www.elsyn.gr/sites/default/files/fek/ORGANIC%20LAW_consolidated_2025_en.pdf#page=51 | GR | P1 | open |
-| https://www.emerald.com/jpbafm/article-abstract/doi/10.1108/JPBAFM-11-2025-0312/1397817/Digital-transformation-in-Supreme-Audit?redirectedFrom=fulltext | — | P1 | open |
-| https://www.gesetze-im-internet.de/bho/BJNR012840969.html | DE | P1 | open |
-| https://www.gesetze-im-internet.de/egovg/__16a.html | DE | P1 | open |
-| https://www.gesetze-im-internet.de/gg/art_114.html | DE | P1 | open |
-| https://www.hamburg.de/resource/blob/1136702/fea817cea7e98dd41c12b1573eb18107/jahresbericht-2026-pdf-data.pdf#page=78 | DE | P1 | open |
-| https://www.immediato.net/2019/10/21/zooprofilattico-di-foggia-5-dirigenti-condannati-per-danno-erariale-super-risarcimento-di-un-milione-di-euro/ | IT | P1 | open |
-| https://www.intosai.org/what-we-do/knowledge-sharing/working-groups.html | — | P1 | open |
-| https://www.irpa.eu/cortedeiconti-clarizia-3/ | IT | P1 | open |
-| https://www.iub.gov.lv/en/supplier-guide | LV | P1 | open |
-| https://www.legislation.gov.uk/ukpga/2014/2/schedule/7 | UK | P1 | open |
-| https://www.lrvk.gov.lv/en/news/implementing-cloud-computing-in-state-administration-requires-a-clear-strategy-coordination-and-practical-support | LV | P1 | open |
-| https://www.nao.org.uk/reports/purchasing-and-managing-software-licences/ | UK | P1 | open |
-| https://www.nao.org.uk/wp-content/uploads/2021/04/guidance-for-audit-committees-on-cloud-services-2024.pdf | — | P1 | open |
-| https://www.nao.org.uk/wp-content/uploads/2025/01/governments-approach-to-technology-suppliers-addressing-the-challenges.pdf#page=26 | UK | P1 | open |
-| https://www.nik.gov.pl/aktualnosci/spojnosc-i-infrastruktura/zarzadzenie-oprogramowaniem-administracja-publiczna.html | PL | P1 | open |
-| https://www.nik.gov.pl/aktualnosci/transkrypcje/transkrypcja-wideo-konferencja-prasowa-zakup-oprogramowania-hermes.html | PL | P1 | open |
-| https://www.nku.cz/en/for-media/press-releases/the-ministry-of-finance-purchased-5-900-licences-for-the-state-treasury-integrated-information-system--but-it-did-not-use-one-third-of-them-id12621/ | CZ | P1 | open |
-| https://www.nku.gov.sk/sk/-/elektronicke-sluzby-katastra-nehnutelnosti-su-ukazkovym-prikladom-zleho-riadenia-klucoveho-it-projektu | SK | P1 | open |
-| https://www.nku.gov.sk/sk/-/spolocnost-slovensko-it-nenaplnila-ambiciozne-ciele-a-je-nevyhnutne-rozhodnut-o-jej-buducnosti | SK | P1 | open |
-| https://www.psc-intosai.org/wp-content/uploads/2022/05/2_1_ISSAI-300-Endorsement-version-1.pdf#page=13 | — | P1 | open |
-| https://www.psc-intosai.org/wp-content/uploads/2022/06/80_-Annex-1_2_INTOSAI-P-10.pdf | — | P1 | open |
-| https://www.rechnungshof.gv.at/rh/home/home/2023_7_E-ID.pdf#page=56 | AT | P1 | open |
-| https://www.rechnungshof.gv.at/rh/home/home/2024_2_Kaernten_Management_IT_Kaernten.pdf#page=73 | AT | P1 | open |
-| https://www.rekenkamer.nl/binaries/rekenkamer/documenten/rapporten/2011/03/15/open-standaarden-en-opensourcesoftware-bij-de-rijksoverheid/Open%2Bstandaarden%2Ben%2Bopensourcesoftware%2Bbij%2Bde%2Brijksoverheid.pdf#page=13 | NL | P1 | open |
-| https://www.revizija.hr/UserDocsImages/izvjesca-novo/Revizije%20-%202025/IZVJESCA_%20O_OBAVLJENIM_REVIZIJAMA/REV_UCINKOVITOSTI/POTPORE_EU_POLJOPRI_FOND/DODJELA_I_KORIST_POTPORA%20_FINANCIR_IZ_EPFRR-a_U_RH%20.pdf#page=32 | HR | P1 | open |
-| https://www.rigsrevisionen.dk/Media/3/4/statens-brug-af-konsulenter.pdf#page=29 | DK | P1 | open |
-| https://www.rigsrevisionen.dk/Media/5/A/rs-2014.pdf#page=20 | DK | P1 | open |
-| https://www.rigsrevisionen.dk/nyheder/2026/nov/notat-til-statsrevisorerne-3 | DK | P1 | open |
-| https://www.riigikontroll.ee/auditiaruanded/avaliku-sektori-tarkvaraarenduse-projektide-juhtimine | EE | P1 | open |
-| https://www.riigikontroll.ee/en/news/national-audit-office-analysed-why-states-software-development-projects-fail-times | EE | P1 | open |
-| https://www.riksrevisionen.se/download/18.4de678441a1f891d2363fc/1795181599107/RiR-2026-29-rapport.pdf?trk=public_post_comment-text#page=57 | SE | P1 | open |
-| https://www.riksrevisionen.se/granskningar/granskningsrapporter/2026/it-system-i-staten---inkop-utveckling-och-forvaltning.html | SE | P1 | open |
-| https://www.riksrevisionen.se/nyhetsarkiv/nyhetsarkiv/2025-04-29-stora-kostnadsokningar-och-forseningar-i-statliga-it-projekt.html | SE | P1 | open |
-| https://www.rs-rs.si/fileadmin/user_upload/Datoteke/Revizije/2025/IS-OnkInst/ISOI-RSP-revizijsko-porocilo.pdf#page=27 | SI | P1 | open |
-| https://www.rs-rs.si/fileadmin/user_upload/revizija/244/2020505.pdf#page=5 | SI | P1 | open |
-| https://www.rs-rs.si/revizije-in-revidiranje/arhiv-revizij/revizija/informacijski-sistem-curs-v-delu-ki-se-nanasa-na-trosarinske-postopke-208/ | SI | P1 | open |
-| https://www.rs-rs.si/revizije-in-revidiranje/arhiv-revizij/revizija/ucinkovitost-informacijske-podpore-delovanju-ukc-ljubljana-254/ | SI | P1 | open |
-| https://www.saeima.lv/en/news/saeima-news/34833-saeima-ratifies-ljubljana-the-hague-convention/35841-saeima-supports-public-procurement-reform-for-more-efficient-and-transparent-use-of-public-funds | LV | P1 | open |
-| https://www.salzburg.gv.at/fileadmin/Dateien/Landesrechnungshof/Berichte/2018_lrhbericht_it_strategie.pdf#page=24 | AT | P1 | open |
-| https://www.sciencedirect.com/org/science/article/abs/pii/S1096336723000066 | — | P1 | open |
-| https://www.slov-lex.sk/ezbierky-fe/pravne-predpisy/SK/ZZ/2019/95/ | SK | P1 | open |
-| https://www.tcontas.pt/pt-pt/MenuSecundario/Noticias/Pages/n20251030-1.aspx | PT | P1 | open |
-| https://www.tcontas.pt/pt-pt/ProdutosTC/Relatorios/RelatoriosAuditoria/Documents/2015/rel025-2015-2s.pdf#page=23 | PT | P1 | open |
-| https://www.tcontas.pt/pt-pt/ProdutosTC/Relatorios/RelatoriosAuditoria/Documents/2024/rel008-2024-2s.pdf#page=67 | PT | P1 | open |
-| https://www.tcontas.pt/pt-pt/TribunalContas/legis/estatuto-serv-apoio-tc/Documents/4_estatuto_440.pdf#page=6 | PT | P1 | open |
-| https://www.tcu.es/export/sites/default/.galleries/pdf/NormasManuales/ManualProcedimientosFiscalizacionRegularidad.pdf#page=67 | ES | P1 | open |
-| https://www.tcu.es/repositorio/364fdcc5-7791-4d0f-8a89-d60bebba782a/694%20Contratacion%20SS%20admon%20electronica.pdf#page=57 | ES | P1 | open |
-| https://www.tcu.es/repositorio/71f23a4a-d137-4ebd-9074-33387c4144d5/I1502.pdf#page=22 | ES | P1 | open |
-| https://www.utgjiu.ro/revista/ec/pdf/2023-05/13_sanda.pdf | — | P1 | open |
-| https://www.valstybeskontrole.lt/EN/Post/18327 | LT | P1 | open |
-| https://www.valstybeskontrole.lt/EN/Post/18755/9-out-of-11-municipal-audits-reviewed-had-shortcomings-the-national-audit-office-urges-to-improve-their-quality | LT | P1 | open |
-| https://www.valstybeskontrole.lt/EN/Product/Download/4794#page=18 | LT | P1 | open |
-| https://www.valstybeskontrole.lt/EN/Product/Download/4867 | LT | P1 | open |
-| https://www8.brocardi.it/codice-di-giustizia-contabile/parte-ii/titolo-i/capo-ii/art63.html | IT | P1 | open |
-| https://asocex.es/ocex/ | ES | P2 | open |
-| https://bip.nik.gov.pl/o-nik/struktura-organizacyjna-nik/delegatury-nik.html | PL | P2 | open |
-| https://bundesrechnungshof.de | DE | P2 | open |
-| https://bundesrechnungshof.de/ueber-uns/was-wir-tun/landesrechnungshoefe | DE | P2 | open |
-| https://bundesrechnungshof.de/ueber-uns/was-wir-tun/pruefungsanregungen | DE | P2 | open |
-| https://camaradecomptos.navarra.es/ | ES | P2 | open |
-| https://camaradecuentasclm.es/ | ES | P2 | open |
-| https://cour-des-comptes.public.lu/dam-assets/fr/rapports/rapport-activites/rapport-dactivit-2024-vf.pdf#page=17 | LU | P2 | open |
-| https://cour-des-comptes.public.lu/fr.html | LU | P2 | open |
-| https://documenti.camera.it/_dati/leg18/lavori/documentiparlamentari/indiceetesti/023/025/00000009.pdf#page=11 | IT | P2 | open |
-| https://econtas.tcontas.pt/denuncias/ | PT | P2 | open |
-| https://eur-lex.europa.eu/eli/res/2023/1830/oj/eng/pdf#page=9 | EU | P2 | open |
-| https://eurorai.org/about-eurorai | CH | P2 | open |
-| https://eurosai-it.org/about/organisation | AT,BE,BG,CH,CY,CZ,DE,DK,EE,ES,EU,FI,FR,GR,HR,HU,IE,IS,IT,LT,LU,LV,MT,NL,NO,PL,PT,RO,SE,SI,SK,UK | P2 | open |
-| https://hkee-tvcp.eus/ | ES | P2 | open |
-| https://lrh.sachsen-anhalt.de/ | DE | P2 | open |
-| https://lrvk.gov.lv/en/contacts | LV | P2 | open |
-| https://nao.gov.mt | MT | P2 | open |
-| https://nao.gov.mt/contact-us/ | MT | P2 | open |
-| https://rechnungshof.baden-wuerttemberg.de/ | DE | P2 | open |
-| https://rechnungshof.baden-wuerttemberg.de/ueber-uns/zusammenarbeit-mit-anderen-rechnungshoefen/links-zu-anderen-rechnungshoefen/ | DE | P2 | open |
-| https://rechnungshof.gv.at/buergerbeteiligung | AT | P2 | open |
-| https://rechnungshof.rlp.de/ | DE | P2 | open |
-| https://ren.is/english.html | IS | P2 | open |
-| https://riigikontroll.ee/en/auditing/auditing/what-and-who-we-audit | EE | P2 | open |
-| https://sede.tcu.es/es/utilidades/Contacto/ | ES | P2 | open |
-| https://signalement.ccomptes.fr/ | FR | P2 | open |
-| https://tcu.es/ca/Relacions-Externes/Nacionals/ocex/ | ES | P2 | open |
-| https://vtv.fi/en/ | FI | P2 | open |
-| https://vtv.fi/en/contact-us/ | FI | P2 | open |
-| https://vtv.fi/en/what-we-do/processing-of-complaints/ | FI | P2 | open |
-| https://www.acuentascanarias.org/ | ES | P2 | open |
-| https://www.asz.hu/ | HU | P2 | open |
-| https://www.asz.hu/contact-us | HU | P2 | open |
-| https://www.asz.hu/files/A-bejelentesek-kezelese_2.pdf | HU | P2 | open |
-| https://www.asz.hu/files/ASZ_telephelyek_2025.pdf | HU | P2 | open |
-| https://www.asz.hu/gyakran-ismetelt-kerdesek | HU | P2 | open |
-| https://www.audit.gov.cy | CY | P2 | open |
-| https://www.audit.gov.ie/ | IE | P2 | open |
-| https://www.audit.gov.ie/en/contact/ | IE | P2 | open |
-| https://www.audit.gov.ie/en/contact/issues-of-concern-about-a-body-we-audit/ | IE | P2 | open |
-| https://www.berlin.de/rechnungshof/ | DE | P2 | open |
-| https://www.bulnao.government.bg/en/ | BG | P2 | open |
-| https://www.bulnao.government.bg/en/about-us/structure/ | BG | P2 | open |
-| https://www.bulnao.government.bg/en/contacts/ | BG | P2 | open |
-| https://www.camaracuentasaragon.es/ | ES | P2 | open |
-| https://www.camaradecuentasmadrid.org/ | ES | P2 | open |
-| https://www.ccomptes.fr | FR | P2 | open |
-| https://www.ccomptes.fr/fr/chambres-regionales-et-territoriales/role-et-activites | FR | P2 | open |
-| https://www.ccomptes.fr/fr/choisissez-linstitution-que-vous-souhaitez-contacter | FR | P2 | open |
-| https://www.ccontasgalicia.es/ | ES | P2 | open |
-| https://www.ccrek.be/fr | BE | P2 | open |
-| https://www.ccuentas.es/ | ES | P2 | open |
-| https://www.congreso.es/public_oficiales/L8/CORT/DS/CM/CM_039.PDF#page=15 | ES | P2 | open |
-| https://www.consejodecuentas.es/ | ES | P2 | open |
-| https://www.corteconti.it | IT | P2 | open |
-| https://www.corteconti.it/Home/ChiSiamo/InformazioniUtili/EspostoProcuraRegionale | IT | P2 | open |
-| https://www.curteadeconturi.ro/ | RO | P2 | open |
-| https://www.curteadeconturi.ro/contact/ | RO | P2 | open |
-| https://www.eca.europa.eu/en/contact | EU | P2 | open |
-| https://www.eca.europa.eu/en/legal-framework | EU | P2 | open |
-| https://www.eca.europa.eu/en/transparency-public-scrutiny | EU | P2 | open |
-| https://www.efk.admin.ch/en/ | CH | P2 | open |
-| https://www.efk.admin.ch/en/contact/ | CH | P2 | open |
-| https://www.elsyn.gr/en/audit-and-administration-services | GR | P2 | open |
-| https://www.elsyn.gr/en/contact-page | GR | P2 | open |
-| https://www.elsyn.gr/en/institutional-framework | GR | P2 | open |
-| https://www.eurosai.org/en/who-we-are/members/Belgium/ | BE | P2 | open |
-| https://www.eurosai.org/en/who-we-are/members/Luxembourg/ | LU | P2 | open |
-| https://www.gov.cy/en/service/allegations-of-corruption-fraud-misuse-of-public-money/ | CY | P2 | open |
-| https://www.gov.uk/government/publications/overview-of-the-local-government-accountability-system/overview-of-the-local-government-accountability-system | UK | P2 | open |
-| https://www.hamburg.de/politik-und-verwaltung/behoerden/rechnungshof | DE | P2 | open |
-| https://www.lrh-brandenburg.de/ | DE | P2 | open |
-| https://www.lrh-mv.de/ | DE | P2 | open |
-| https://www.lrh.niedersachsen.de/ | DE | P2 | open |
-| https://www.lrh.nrw.de/ | DE | P2 | open |
-| https://www.lrh.schleswig-holstein.de/ | DE | P2 | open |
-| https://www.lrvk.gov.lv/en | LV | P2 | open |
-| https://www.lrvk.gov.lv/en/about-us/sao-of-latvia/structure | LV | P2 | open |
-| https://www.nao.org.uk | UK | P2 | open |
-| https://www.nao.org.uk/about-us/contact-us/whistleblowing/guidance-for-whistleblowers/ | UK | P2 | open |
-| https://www.nao.org.uk/about-us/teams/digital-insights-team/ | UK | P2 | open |
-| https://www.nao.org.uk/about-us/teams/insights-teams/ | UK | P2 | open |
-| https://www.nao.org.uk/press-releases/public-services-can-benefit-from-government-improving-how-it-works-with-technology-suppliers/ | UK | P2 | open |
-| https://www.nik.gov.pl/en/ | PL | P2 | open |
-| https://www.nik.gov.pl/kontakt/skargi-i-wnioski/ | PL | P2 | open |
-| https://www.nik.gov.pl/skargi-i-wnioski/dane-adresowe/wydzial-skarg-i-wnioskow-dane-adresowe.html | PL | P2 | open |
-| https://www.nik.gov.pl/skargi-i-wnioski/informacje/ | PL | P2 | open |
-| https://www.nku.cz/cz/o-nas/organizacni-struktura/sekce-kontrolni/uzemni-odbory-id13422/ | CZ | P2 | open |
-| https://www.nku.cz/cz/otevreny-urad/poskytovani-informaci/poskytnute-informace-dle-zak-106/nalezitosti-individualniho-podnetu-ke-kontrole-id8208/ | CZ | P2 | open |
-| https://www.nku.cz/en/ | CZ | P2 | open |
-| https://www.nku.cz/en/contacts/ | CZ | P2 | open |
-| https://www.nku.gov.sk/en/web/nku-en | SK | P2 | open |
-| https://www.nku.gov.sk/kontakt-pre-verejnos%C5%A5 | SK | P2 | open |
-| https://www.nku.gov.sk/sk/podavanie-staznosti-podnetov-a-inych-podani | SK | P2 | open |
-| https://www.orh.bayern.de/ | DE | P2 | open |
-| https://www.rechnungshof-hessen.de/ | DE | P2 | open |
-| https://www.rechnungshof.bremen.de/ | DE | P2 | open |
-| https://www.rechnungshof.gv.at/ | AT | P2 | open |
-| https://www.rechnungshof.gv.at/rh/home/service/Kontakte.html | AT | P2 | open |
-| https://www.rechnungshof.saarland.de/ | DE | P2 | open |
-| https://www.rechnungshof.sachsen.de/ | DE | P2 | open |
-| https://www.rechnungshof.thueringen.de/ | DE | P2 | open |
-| https://www.rekenkamer.nl/ | NL | P2 | open |
-| https://www.rekenkamer.nl/actueel/nieuws/2025/05/28/webapp-ons-geld-ontcijferd-vernieuwd | NL | P2 | open |
-| https://www.rekenkamer.nl/service/contact | NL | P2 | open |
-| https://www.rekenkamers.nl/leden/ | NL | P2 | open |
-| https://www.rekenkamers.nl/wat-zijn-rekenkamers/ | NL | P2 | open |
-| https://www.revizija.hr/en | HR | P2 | open |
-| https://www.revizija.hr/root/en/pages/about-us/assistants-auditor-general/687 | HR | P2 | open |
-| https://www.revizija.hr/root/en/pages/about-us/organisation/684 | HR | P2 | open |
-| https://www.revizija.hr/root/en/pages/contacts/679 | HR | P2 | open |
-| https://www.riigikontroll.ee/en/ | EE | P2 | open |
-| https://www.riigikontroll.ee/en/about-us/contacts/contacting-naoe | EE | P2 | open |
-| https://www.riksrevisionen.se/en/ | SE | P2 | open |
-| https://www.riksrevisionen.se/en/contact-us.html | SE | P2 | open |
-| https://www.riksrevisionen.se/kontakta-oss.html | SE | P2 | open |
-| https://www.riksrevisjonen.no/en/ | NO | P2 | open |
-| https://www.riksrevisjonen.no/en/contact/ | NO | P2 | open |
-| https://www.rs-rs.si/en/about-the-court-of-audit/about-the-court-of-audit/about-us/ | SI | P2 | open |
-| https://www.rs-rs.si/en/about-the-court-of-audit/about-the-court-of-audit/contact/ | SI | P2 | open |
-| https://www.rs-rs.si/en/about-the-court-of-audit/institution/fields-of-work/ | SI | P2 | open |
-| https://www.rs-rs.si/en/audits-auditing/initiative-for-audit/ | SI | P2 | open |
-| https://www.sindicastur.es/ | ES | P2 | open |
-| https://www.sindicatura.cat/ | ES | P2 | open |
-| https://www.sindicaturaib.org/ | ES | P2 | open |
-| https://www.sindicom.gva.es/ | ES | P2 | open |
-| https://www.tcontas.pt | PT | P2 | open |
-| https://www.tcontas.pt/pt-pt/TribunalContas/Equipa/Pages/Ju%C3%ADza-Conselheira-Maria-da-Concei%C3%A7%C3%A3o-dos-Santos-Vaz-Antunes.aspx | PT | P2 | open |
-| https://www.tcu.es/es/institucion/sobre-nosotros/ | ES | P2 | open |
-| https://www.tirol.gv.at/landtag/landesrechnungshof/links-zu-anderen-kontrolleinrichtungen/ | AT | P2 | open |
-| https://www.uk.rigsrevisionen.dk/ | DK | P2 | open |
-| https://www.uk.rigsrevisionen.dk/contact | DK | P2 | open |
-| https://www.valstybeskontrole.lt/EN/Questions/List | LT | P2 | open |
-| https://www.valstybeskontrole.lt/EN/national-audit | LT | P2 | open |
-| https://www.valstybeskontrole.lt/EN/post/17131/contacts | LT | P2 | open |
-| https://www.valstybeskontrole.lt/kontaktai.aspx | LT | P2 | open |
-| https://bundesrechnungshof.de/fileadmin/import/01_Ueber_uns/01_Wer_wir_sind/Organigramm_Bundesrechnungshof__Stand_Januar_2027_.pdf#page=1 | DE | P3 | open |
-| https://bundesrechnungshof.de/karriere | DE | P3 | open |
-| https://cdn2.gopublic.dk/rigsrevisionen/Media/638487674908320419/Aarsrapport-2023.pdf#page=22 | DK | P3 | open |
-| https://cour-des-comptes.public.lu/fr/cour/agents.html | LU | P3 | open |
-| https://diariodarepublica.pt/dr/detalhe/anuncio-procedimento/20679-2026-1157809684 | PT | P3 | open |
-| https://digital-strategy.ec.europa.eu/en/library/study-about-impact-open-source-software-and-hardware-technological-independence-competitiveness-and | — | P3 | open |
-| https://doi.org/10.1016/j.ejpoleco.2010.07.001 | — | P3 | open |
-| https://doi.org/10.1111/faam.12188 | — | P3 | open |
-| https://doi.org/10.31297/hkju.17.1.4 | — | P3 | open |
-| https://doi.org/10.4335/20.1.129-159(2022) | — | P3 | open |
-| https://english.rekenkamer.nl/about-the-netherlands-court-of-audit/what-we-do/performance-audit | NL | P3 | open |
-| https://eurosai-it.org/about/activities/itsa | — | P3 | open |
-| https://eurosai-it.org/images/public-documents/work%20plan%202024_2027/ITWG_work_plan_2024_2027.pdf#page=1 | — | P3 | open |
-| https://eurosai-it.org/news/newsletter/itwg-newsletter-1-2024/news-from-secretariat-arabosai-and-intosai/training-programme-introduction-to-public-sector-it-audit-fully-launched | — | P3 | open |
-| https://eurosai-it.org/news/newsletter/itwg-newsletter-2-2024/news-from-itwg-secretariat-itwg-subgroups-and-arabosai-region/updates-and-new-activities-of-the-e-government-subgroup | — | P3 | open |
-| https://interoperable-europe.ec.europa.eu/collection/open-source-observatory-osor/public-procurement-open-source-software | — | P3 | open |
-| https://maint.gouvernement.lu/fr/le-ministere/dgac/dac.html | LU | P3 | open |
-| https://nao.gov.mt/wp-content/uploads/2022/07/AR2021report.pdf#page=37 | MT | P3 | open |
-| https://op.europa.eu/webpub/eca/book-state-audit/it/ | AT,BE,DE,DK,FI,FR,IE,LU,NL,SE | P3 | open |
-| https://opensource1st.eu/it/ | — | P3 | open |
-| https://participationcitoyenne.ccomptes.fr/ | FR | P3 | open |
-| https://rechnungshof.gv.at/rh/home/fragen-medien/fragen-medien_2/FAQ.html | AT | P3 | open |
-| https://rechnungshof.gv.at/rh/home/home_1/home_6/Geschaeftsverteilung_des_Rechnungshofes.pdf#page=10 | AT | P3 | open |
-| https://rechnungshof.rlp.de/ueber-den-rechnungshof/aufgaben/kommunalpruefung-und-kommunalbericht | DE | P3 | open |
-| https://skr.se/download/18.40c889381840e60521a3d864/1667222202904/SKR-God-revisionssed-2022.pdf#page=18 | SE | P3 | open |
-| https://vtv.fi/en/about-naof/about-naof/ | FI | P3 | open |
-| https://vtv.fi/en/contact-us/guidance/ | FI | P3 | open |
-| https://vtv.fi/en/report/government-ict-centre-valtoris-procurements-and-contract-management/ | FI | P3 | open |
-| https://vtv.fi/mita-teemme/tarkastus/ | FI | P3 | open |
-| https://vtv.fi/tietoa-vtvsta/tule-meille-toihin/ | FI | P3 | open |
-| https://vtv.fi/wp-content/uploads/2025/09/Tarkastusohjeiden-yhteinen-osa.pdf#page=13 | FI | P3 | open |
-| https://vtv.fi/wp-content/uploads/2025/11/naof-audit-plan-2022-2026.pdf#page=23 | FI | P3 | open |
-| https://www.agid.gov.it/sites/agid/files/2024-05/lg-acquisizione-e-riuso-software-per-pa-docs_pubblicata.pdf#page=12 | IT | P3 | open |
-| https://www.asz.hu/dokumentumok/ASZ_BESZAMOLO_B-5481_ENG_FINAL.pdf#page=9 | HU | P3 | open |
-| https://www.audit.gov.ie/en/about-us/about-the-office/seamus-mccarthy/colette-drinan/leonard-mckeown/ | IE | P3 | open |
-| https://www.audit.gov.ie/en/about-us/frequently-asked-questions/ | IE | P3 | open |
-| https://www.audit.gov.ie/en/disclosures/ | IE | P3 | open |
-| https://www.audit.gov.ie/media/ycyjcq1y/freedom-of-information-guide-2025.pdf#page=5 | IE | P3 | open |
-| https://www.bulnao.government.bg/en/audit-activity/ | BG | P3 | open |
-| https://www.bulnao.government.bg/en/news/press-releases/the-bnao-introduces-artificial-intelligence-in-public-procurement-audits/ | BG | P3 | open |
-| https://www.bulnao.government.bg/en/news/press-releases/the-sais-of-bulgaria-and-romania-will-cooperate-in-the-field-of-it-audit/ | BG,RO | P3 | open |
-| https://www.ccomptes.fr/fr/contentieux/chambre-du-contentieux | FR | P3 | open |
-| https://www.ccomptes.fr/fr/le-ministere-public | FR | P3 | open |
-| https://www.ccomptes.fr/sites/default/files/2025-12/202511-Livret-bilan-JF2025.pdf#page=34 | FR | P3 | open |
-| https://www.ccrek.be/sites/default/files/Docs/2021_20_Activiteitenverslag_2020.pdf#page=42 | BE | P3 | open |
-| https://www.ccrek.be/sites/default/files/PDF/D%C3%A9clarationViePriv%C3%A9e_Visiteurs.pdf#page=2 | BE | P3 | open |
-| https://www.ccrek.be/sites/default/files/job/attachments/2024VER_Redacteur_Examenreglement.pdf#page=2 | BE | P3 | open |
-| https://www.cour-des-comptes.lu/dam-assets/fr/rapports/rapports-speciaux/2010/servior.pdf#page=50 | LU | P3 | open |
-| https://www.curteadeconturi.ro/uploads/b3578fec/2e705397/8f5ff376/123728f6/08da8783/a7cf8c9a/974875d0/4f7867de/GHID_AUDIT_IT_CCR_24102012.pdf | RO | P3 | open |
-| https://www.curteadeconturi.ro/uploads/b4a89484/3e45b317/f6bd022c/dbca7cb4/e8733afa/a5d71463/84d6696d/675d6bcc/Raport_de_activitate_pe_anul_2023.pdf#page=14 | RO | P3 | open |
-| https://www.curteadeconturi.ro/wp-content/uploads/2025/12/Anunt_concurs_Curtea_de_Conturi.pdf#page=11 | RO | P3 | open |
-| https://www.cyprus-mail.com/2024/01/03/audit-office-questions-e34-million-tender | CY | P3 | open |
-| https://www.dekamer.be/kvvcr/pdf_sections/pri/fiche/en_31_00.pdf#page=2 | BE | P3 | open |
-| https://www.efk.admin.ch/en/what-is-the-sfao/ | CH | P3 | open |
-| https://www.europarl.europa.eu/RegData/etudes/STUD/2025/779113/BUDG_STU%282025%29779113_EN.pdf | — | P3 | open |
-| https://www.fsr.dk/Files/Files/Dokumenter/V%C3%A6rkt%C3%B8jer/SIGNATUR/Magasiner/SIGNATUR_%20nummer%203_%202018.pdf#page=9 | DK | P3 | open |
-| https://www.lrvk.gov.lv/en/audit-summaries/audit-summaries/risk-assessment-and-determination-of-audit-topics | LV | P3 | open |
-| https://www.lrvk.gov.lv/en/international-cooperation/international-cooperation/advisory-support-to-other-sais/expertise-on-behalf-of-international-organizations | LV | P3 | open |
-| https://www.nao.org.uk/about-us/contact-us/ | UK | P3 | open |
-| https://www.nik.gov.pl/en/about-us/organisation/ | PL | P3 | open |
-| https://www.nik.gov.pl/en/news/nik-audits-polish-election-bureau.html | PL | P3 | open |
-| https://www.nik.gov.pl/plik/id%2C31066.pdf#page=166 | PL | P3 | open |
-| https://www.nku.cz/cz/kontrola/ | CZ | P3 | open |
-| https://www.nku.cz/en/about-us/ | CZ | P3 | open |
-| https://www.nku.cz/en/about-us/organizational-structure/audit-section/ | CZ | P3 | open |
-| https://www.nku.gov.sk/aktuality/-/asset_publisher/OkVQsC5cs53F/content/obcania-kontaktovali-kontrolorov-i-pocas-koronakrizy-niektore-podnety-urad-preveri-tento-rok-duplikat-1 | SK | P3 | open |
-| https://www.nku.gov.sk/en/web/nku-en/intosai | SK | P3 | open |
-| https://www.nku.gov.sk/verejne-obstaravanie | SK | P3 | open |
-| https://www.nku.gov.sk/web/nku-en/about-us | SK | P3 | open |
-| https://www.oecd.org/en/publications/2026/05/strengthening-the-independence-of-supreme-audit-institutions_9b8f56ad/full-report/summary-of-recommendations_a036ffd9.html | — | P3 | open |
-| https://www.rechnungshof.gv.at/rh/home/was-wir-tun/was-wir-tun/Pruefen_und_Empfehlen.html | AT | P3 | open |
-| https://www.rechnungshof.gv.at/rh/home/wer-wir-sind/RechnungshofOesterreich/RechnungshofOesterreich_1/Organigramm_Rechnungshof_ACA_2026_EN.pdf#page=1 | AT | P3 | open |
-| https://www.rekenkamer.nl/organisatie-algemene-rekenkamer/werken-bij/collegas-aan-het-woord/zinnig-zuinig-en-zorgvuldig | NL | P3 | open |
-| https://www.rekenkamer.nl/service/contact/hoe-kan-ik-een-suggestie-doen-voor-een-onderzoek-voor-de-algemene-rekenkamer | NL | P3 | open |
-| https://www.rigsrevisionen.dk/om-os | DK | P3 | open |
-| https://www.riigikontroll.ee/en/about-us/general/international-cooperation | EE | P3 | open |
-| https://www.riigikontroll.ee/en/about-us/general/introduction-naoe | EE | P3 | open |
-| https://www.riigikontroll.ee/en/news/national-audit-office-estonia-launches-international-e-learning-programme-auditing-ai | EE | P3 | open |
-| https://www.riksrevisionen.se/annons/1457843 | SE | P3 | open |
-| https://www.riksrevisjonen.no/en/about-the-oag/about-us/ | NO | P3 | open |
-| https://www.riksrevisjonen.no/en/about-the-oag/about-us/strategicplan/ | NO | P3 | open |
-| https://www.tcu.es/export/sites/portal/repositorio2/resumen/TC_InformeAnual_2024_es.pdf#page=56 | ES | P3 | open |
-| https://www.tenderned.nl/papi/tenderned-rs-tns/v2/publicaties/448614/documenten/15255080/content#page=2 | NL | P3 | open |
-| https://www.uk.rigsrevisionen.dk/our-work/follow-up-on-audits | DK | P3 | open |
-| https://www.uk.rigsrevisionen.dk/our-work/standards-on-public-sector-auditing-and-the-issais | DK | P3 | open |
-| https://www.valstybeskontrole.lt/EN/Post/17607/national-audit-office-assessed-the-digitalisation-of-public-and-administrative-services-not-all-electronic-services-are | LT | P3 | open |
+| https://en.philenews.com/insider/cyprus-audit-office-digital-citizen-app-contract-concerns/ | CY | P1 | captcha |
+| https://en.philenews.com/local/audit-service-highlights-e-justice-project-mishandling/ | CY | P1 | captcha |
+| https://eur-lex.europa.eu/legal-content/EN/TXT/?toc=OJ%3AC%3A2019%3A417%3AFULL&uri=uriserv%3AOJ.C_.2019.417.01.0001.01.ENG | EU | P1 | blocked |
+| https://finlex.fi/api/media/statute-foreign-language-translation/81545/mainPdf/main.pdf?timestamp=2015-04-10T00%3A00%3A00.000Z#page=76 | FI | P1 | not_found |
+| https://link.springer.com/article/10.1007/s11115-025-00823-2 | — | P1 | blocked |
+| https://nao.gov.mt/wp-content/uploads/2018/06/followupOct2018.pdf#page=87 | MT | P1 | blocked |
+| https://nao.gov.mt/wp-content/uploads/2022/05/ITassetNov2021.pdf#page=44 | MT | P1 | blocked |
+| https://nao.gov.mt/wp-content/uploads/2022/07/Malta-Industrial-Parks-Nov-2020.pdf#page=6 | MT | P1 | blocked |
+| https://nao.gov.mt/wp-content/uploads/2024/04/Institute-of-Tourism-Studies-July-2013.pdf#page=54 | MT | P1 | blocked |
+| https://nao.gov.mt/wp-content/uploads/2026/02/FollowupFeb2026.pdf#page=46 | MT | P1 | blocked |
+| https://ren.is/skyrslur/nanar?id=2030 | IS | P1 | blocked |
+| https://ren.is/skyrslur/nanar?id=2071 | IS | P1 | blocked |
+| https://vpt.lrv.lt/en/legal-information/ | LT | P1 | captcha |
+| https://vpt.lrv.lt/en/legal-information/relevant-bodies/ | LT | P1 | captcha |
+| https://www.asz.hu/en/dokumentumok/26038.pdf/ | HU | P1 | captcha |
+| https://www.asz.hu/en/dokumentumok/26040.pdf/ | HU | P1 | captcha |
+| https://www.ccrek.be/sites/default/files/Docs/2009_13_EntreprisesInformatiquesPouvoirsPublics.pdf#page=9 | BE | P1 | captcha |
+| https://www.ccrek.be/sites/default/files/Docs/2016_11_Fedict_GestionBesoinsPersonnelInformatique.pdf#page=2 | BE | P1 | captcha |
+| https://www.ccrek.be/sites/default/files/Docs/2025_03_MarPubAdmFed.pdf#page=58 | BE | P1 | captcha |
+| https://www.congreso.es/gl/busqueda-de-publicaciones?_publicaciones_id_texto=CGA200510310199.CODI.&_publicaciones_legislatura=VIII&_publicaciones_mode=mostrarTextoIntegro&p_p_id=publicaciones&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal | ES | P1 | blocked |
+| https://www.curteadeconturi.ro/en/cine-suntem/cadru-de-reglementare/cadru-de-reglementare/ | RO | P1 | captcha |
+| https://www.curteadeconturi.ro/rapoarte-audit/downloads/13264#page=7 | RO | P1 | captcha |
+| https://www.curteadeconturi.ro/rapoarte-audit/downloads/8558 | RO | P1 | captcha |
+| https://www.curteadeconturi.ro/wp-content/uploads/2026/10/Sinteza-RFPL-2024.pdf#page=41 | RO | P1 | captcha |
+| https://www.elsyn.gr/sites/default/files/Rules%20Of%20Procedures-Public%20Contracts-324%20to%20329%20l.4700-2020_0.pdf#page=1 | GR | P1 | not_found |
+| https://www.lrvk.gov.lv/en/news/implementing-cloud-computing-in-state-administration-requires-a-clear-strategy-coordination-and-practical-support | LV | P1 | timeout |
+| https://www.rekenkamer.nl/binaries/rekenkamer/documenten/rapporten/2011/03/15/open-standaarden-en-opensourcesoftware-bij-de-rijksoverheid/Open%2Bstandaarden%2Ben%2Bopensourcesoftware%2Bbij%2Bde%2Brijksoverheid.pdf#page=13 | NL | P1 | not_found |
+| https://www.sciencedirect.com/org/science/article/abs/pii/S1096336723000066 | — | P1 | blocked |
+| https://www.valstybeskontrole.lt/EN/Post/18327 | LT | P1 | captcha |
+| https://www.valstybeskontrole.lt/EN/Post/18755/9-out-of-11-municipal-audits-reviewed-had-shortcomings-the-national-audit-office-urges-to-improve-their-quality | LT | P1 | captcha |
+| https://www.valstybeskontrole.lt/EN/Product/Download/4794#page=18 | LT | P1 | captcha |
+| https://www.valstybeskontrole.lt/EN/Product/Download/4867 | LT | P1 | captcha |
+| https://bip.nik.gov.pl/o-nik/struktura-organizacyjna-nik/delegatury-nik.html | PL | P2 | captcha |
+| https://eur-lex.europa.eu/eli/res/2023/1830/oj/eng/pdf#page=9 | EU | P2 | blocked |
+| https://hkee-tvcp.eus/ | ES | P2 | blocked |
+| https://lrvk.gov.lv/en/contacts | LV | P2 | timeout |
+| https://nao.gov.mt | MT | P2 | blocked |
+| https://nao.gov.mt/contact-us/ | MT | P2 | blocked |
+| https://ren.is/english.html | IS | P2 | blocked |
+| https://www.asz.hu/ | HU | P2 | captcha |
+| https://www.asz.hu/contact-us | HU | P2 | captcha |
+| https://www.asz.hu/gyakran-ismetelt-kerdesek | HU | P2 | captcha |
+| https://www.ccontasgalicia.es/ | ES | P2 | timeout |
+| https://www.ccrek.be/fr | BE | P2 | captcha |
+| https://www.congreso.es/public_oficiales/L8/CORT/DS/CM/CM_039.PDF#page=15 | ES | P2 | blocked |
+| https://www.curteadeconturi.ro/ | RO | P2 | captcha |
+| https://www.curteadeconturi.ro/contact/ | RO | P2 | captcha |
+| https://www.lrh.schleswig-holstein.de/ | DE | P2 | blocked |
+| https://www.lrvk.gov.lv/en | LV | P2 | timeout |
+| https://www.lrvk.gov.lv/en/about-us/sao-of-latvia/structure | LV | P2 | timeout |
+| https://www.sindicom.gva.es/ | ES | P2 | timeout |
+| https://www.valstybeskontrole.lt/EN/Questions/List | LT | P2 | captcha |
+| https://www.valstybeskontrole.lt/EN/national-audit | LT | P2 | captcha |
+| https://www.valstybeskontrole.lt/EN/post/17131/contacts | LT | P2 | captcha |
+| https://www.valstybeskontrole.lt/kontaktai.aspx | LT | P2 | captcha |
+| https://diariodarepublica.pt/dr/detalhe/anuncio-procedimento/20679-2026-1157809684 | PT | P3 | login |
+| https://doi.org/10.1111/faam.12188 | — | P3 | captcha |
+| https://doi.org/10.4335/20.1.129-159(2022) | — | P3 | not_found |
+| https://nao.gov.mt/wp-content/uploads/2022/07/AR2021report.pdf#page=37 | MT | P3 | blocked |
+| https://participationcitoyenne.ccomptes.fr/ | FR | P3 | captcha |
+| https://skr.se/download/18.40c889381840e60521a3d864/1667222202904/SKR-God-revisionssed-2022.pdf#page=18 | SE | P3 | not_found |
+| https://www.ccrek.be/sites/default/files/Docs/2021_20_Activiteitenverslag_2020.pdf#page=42 | BE | P3 | captcha |
+| https://www.ccrek.be/sites/default/files/PDF/D%C3%A9clarationViePriv%C3%A9e_Visiteurs.pdf#page=2 | BE | P3 | captcha |
+| https://www.ccrek.be/sites/default/files/job/attachments/2024VER_Redacteur_Examenreglement.pdf#page=2 | BE | P3 | captcha |
+| https://www.curteadeconturi.ro/uploads/b3578fec/2e705397/8f5ff376/123728f6/08da8783/a7cf8c9a/974875d0/4f7867de/GHID_AUDIT_IT_CCR_24102012.pdf | RO | P3 | captcha |
+| https://www.curteadeconturi.ro/uploads/b4a89484/3e45b317/f6bd022c/dbca7cb4/e8733afa/a5d71463/84d6696d/675d6bcc/Raport_de_activitate_pe_anul_2023.pdf#page=14 | RO | P3 | captcha |
+| https://www.curteadeconturi.ro/wp-content/uploads/2025/12/Anunt_concurs_Curtea_de_Conturi.pdf#page=11 | RO | P3 | captcha |
+| https://www.dekamer.be/kvvcr/pdf_sections/pri/fiche/en_31_00.pdf#page=2 | BE | P3 | timeout |
+| https://www.fsr.dk/Files/Files/Dokumenter/V%C3%A6rkt%C3%B8jer/SIGNATUR/Magasiner/SIGNATUR_%20nummer%203_%202018.pdf#page=9 | DK | P3 | not_found |
+| https://www.lrvk.gov.lv/en/audit-summaries/audit-summaries/risk-assessment-and-determination-of-audit-topics | LV | P3 | timeout |
+| https://www.lrvk.gov.lv/en/international-cooperation/international-cooperation/advisory-support-to-other-sais/expertise-on-behalf-of-international-organizations | LV | P3 | timeout |
+| https://www.nik.gov.pl/plik/id%2C31066.pdf#page=166 | PL | P3 | not_found |
+| https://www.oecd.org/en/publications/2026/05/strengthening-the-independence-of-supreme-audit-institutions_9b8f56ad/full-report/summary-of-recommendations_a036ffd9.html | — | P3 | captcha |
+| https://www.rekenkamer.nl/organisatie-algemene-rekenkamer/werken-bij/collegas-aan-het-woord/zinnig-zuinig-en-zorgvuldig | NL | P3 | not_found |
+| https://www.riksrevisionen.se/annons/1457843 | SE | P3 | not_found |
+| https://www.valstybeskontrole.lt/EN/Post/17607/national-audit-office-assessed-the-digitalisation-of-public-and-administrative-services-not-all-electronic-services-are | LT | P3 | captcha |
 
 ## Gaps per jurisdiction (as recorded by the original research, Italian)
 
-### AT: research priorities — open
+### AT: research priorities — researched (narrowed 1, closed 1)
 
 Verificare i nove Landesrechnungshöfe e norme comunali; non individuato un confronto indipendente e quantificato con una specifica soluzione Big Tech.
 
-### AT: data gaps — open
+### AT: data gaps — researched (narrowed 1, closed 1)
 
 Verificare i nove Landesrechnungshöfe e norme comunali; non individuato un confronto indipendente e quantificato con una specifica soluzione Big Tech.
 
-### BE: research priorities — open
+### BE: research priorities — researched (still_open 1, narrowed 2, closed 1)
 
 Canale dedicato per cittadini, indici delle autorità regionali di controllo comunale e ricerca di audit comparativi sui costi OSS ancora da approfondire.
 
-### BE: data gaps — open
+### BE: data gaps — researched (still_open 1, narrowed 2, closed 1)
 
 Canale dedicato per cittadini, indici delle autorità regionali di controllo comunale e ricerca di audit comparativi sui costi OSS ancora da approfondire.
 
-### BG: research priorities — open
+### BG: research priorities — researched (narrowed 2)
 
 Priorità: reperire audit per appalti ICT specifici e rispetto dell'art.58a, incluse fonti bulgare, elenco territoriale e nuovi canali anticorruzione. Nessuna prova diretta di confronto Big Tech USA vs OSS.
 
-### BG: data gaps — open
+### BG: data gaps — researched (narrowed 2)
 
 Priorità: reperire audit per appalti ICT specifici e rispetto dell'art.58a, incluse fonti bulgare, elenco territoriale e nuovi canali anticorruzione. Nessuna prova diretta di confronto Big Tech USA vs OSS.
 
-### CZ: research priorities — open
+### CZ: research priorities — researched (still_open 1, narrowed 1)
 
 Mappare i singoli audit territoriali dei kraj e revisori comunali. Mancano precedenti verificati di sostituzione di Big Tech USA con OSS.
 
-### CZ: data gaps — open
+### CZ: data gaps — researched (still_open 1, narrowed 1)
 
 Mappare i singoli audit territoriali dei kraj e revisori comunali. Mancano precedenti verificati di sostituzione di Big Tech USA con OSS.
 
-### CY: research priorities — open
+### CY: research priorities — researched (narrowed 2, still_open 2, closed 1)
 
 Acquisire i rapporti primari e-Justice e Digital Citizen, verificare gli esiti delle raccomandazioni. Non trovato confronto documentato dei costi OSS/Big Tech. Aggiornare verifica del Computer Audit Service dopo il peer review 2018.
 
-### CY: data gaps — open
+### CY: data gaps — researched (narrowed 2, still_open 2, closed 1)
 
 Acquisire i rapporti primari e-Justice e Digital Citizen, verificare gli esiti delle raccomandazioni. Non trovato confronto documentato dei costi OSS/Big Tech. Aggiornare verifica del Computer Audit Service dopo il peer review 2018.
 
-### HR: research priorities — open
+### HR: research priorities — researched (closed 1, narrowed 1)
 
 Ampliare ricerca nell'archivio in croato per software, informacijski sustav, tržišno savjetovanje, otvoreni kod, Microsoft. Precisare data finale del rapporto FEASR.
 
-### HR: data gaps — open
+### HR: data gaps — researched (closed 1, narrowed 1)
 
 Ampliare ricerca nell'archivio in croato per software, informacijski sustav, tržišno savjetovanje, otvoreni kod, Microsoft. Precisare data finale del rapporto FEASR.
 
-### DK: research priorities — open
+### DK: research priorities — researched (closed 1, narrowed 1)
 
 Verificare i canali per segnalazioni dei cittadini, directory dei revisori comunali e ulteriori rapporti OSS.
 
-### DK: data gaps — open
+### DK: data gaps — researched (closed 1, narrowed 1)
 
 Verificare i canali per segnalazioni dei cittadini, directory dei revisori comunali e ulteriori rapporti OSS.
 
-### EE: research priorities — open
+### EE: research priorities — researched (narrowed 1)
 
 Verificare fonte primaria consolidata §10 e casi di acquisto licenze cloud/office specifici, nonché controllo municipale per economicità di risorse proprie. Nessuna comparazione monetaria esplicita USA-OSS verificata.
 
-### EE: data gaps — open
+### EE: data gaps — researched (narrowed 1)
 
 Verificare fonte primaria consolidata §10 e casi di acquisto licenze cloud/office specifici, nonché controllo municipale per economicità di risorse proprie. Nessuna comparazione monetaria esplicita USA-OSS verificata.
 
-### FI: research priorities — open
+### FI: research priorities — researched (narrowed 1)
 
 Audit Valtori previsto nel 2027, non precedente già concluso: https://vtv.fi/en/report/government-ict-centre-valtoris-procurements-and-contract-management/ . Estendere ricerca agli auditor dei comuni e al confronto diretto dei costi tra OSS e Big Tech.
 
-### FI: data gaps — open
+### FI: data gaps — researched (narrowed 1)
 
 Audit Valtori previsto nel 2027, non precedente già concluso: https://vtv.fi/en/report/government-ict-centre-valtoris-procurements-and-contract-management/ . Estendere ricerca agli auditor dei comuni e al confronto diretto dei costi tra OSS e Big Tech.
 
-### FR: research priorities — open
+### FR: research priorities — researched (narrowed 2, closed 2)
 
 Estendere ricerca a ciascuna CRTC, in particolare audit sui comuni che hanno adottato soluzioni OSS; distinguere controlli di gestione e decisioni della Chambre du contentieux.
 
-### FR: data gaps — open
+### FR: data gaps — researched (narrowed 2, closed 2)
 
 Estendere ricerca a ciascuna CRTC, in particolare audit sui comuni che hanno adottato soluzioni OSS; distinguere controlli di gestione e decisioni della Chambre du contentieux.
 
-### DE: research priorities — open
+### DE: research priorities — researched (narrowed 2)
 
 Completare una mappatura delle competenze comunali e norme di procurement per tutti i Länder; aggiornare la comparazione dei costi citata nel 2001.
 
-### DE: data gaps — open
+### DE: data gaps — researched (narrowed 2)
 
 Completare una mappatura delle competenze comunali e norme di procurement per tutti i Länder; aggiornare la comparazione dei costi citata nel 2001.
 
-### GR: research priorities — open
+### GR: research priorities — researched (closed 1, still_open 1)
 
 Verificare il canale formale per segnalazioni cittadine e ricercare nel repertorio greco decisioni su acquisto licenze e software. Nessun confronto esplicito Big Tech/OSS verificato.
 
-### GR: data gaps — open
+### GR: data gaps — researched (closed 1, still_open 1)
 
 Verificare il canale formale per segnalazioni cittadine e ricercare nel repertorio greco decisioni su acquisto licenze e software. Nessun confronto esplicito Big Tech/OSS verificato.
 
-### IE: research priorities — open
+### IE: research priorities — researched (closed 1, narrowed 1, still_open 1)
 
 Reperire il repertorio LGAS, contatti e special report recenti sul costo delle licenze Big Tech, OSS e fornitori locali.
 
-### IE: data gaps — open
+### IE: data gaps — researched (closed 1, narrowed 1, still_open 1)
 
 Reperire il repertorio LGAS, contatti e special report recenti sul costo delle licenze Big Tech, OSS e fornitori locali.
 
-### IT: research priorities — open
+### IT: research priorities — researched (still_open 2, narrowed 1, closed 1)
 
 Priorità: acquisire sentenze originali e verificare gli appelli; ricercare di più nelle sezioni regionali di controllo, incluse relazioni sulla spesa software e atti sugli obblighi CAD. Nessuna decisione primaria verificata che quantifichi il sovraccosto di Big Tech USA rispetto a OSS. Aggiornare verifica legislativa alla data d'uso.
 
-### IT: data gaps — open
+### IT: data gaps — researched (still_open 2, narrowed 1, closed 1)
 
 Priorità: acquisire sentenze originali e verificare gli appelli; ricercare di più nelle sezioni regionali di controllo, incluse relazioni sulla spesa software e atti sugli obblighi CAD. Nessuna decisione primaria verificata che quantifichi il sovraccosto di Big Tech USA rispetto a OSS. Aggiornare verifica legislativa alla data d'uso.
 
-### LV: research priorities — open
+### LV: research priorities — researched (still_open 2)
 
 Verificare canale esterno di segnalazione, art. e versione consolidata appalti dopo riforma 2026, scaricare integralmente il report cloud in lettone per eventuali marchi nominati. Nessun confronto monetario specifico USA-OSS verificato.
 
-### LV: data gaps — open
+### LV: data gaps — researched (still_open 2)
 
 Verificare canale esterno di segnalazione, art. e versione consolidata appalti dopo riforma 2026, scaricare integralmente il report cloud in lettone per eventuali marchi nominati. Nessun confronto monetario specifico USA-OSS verificato.
 
-### LT: research priorities — open
+### LT: research priorities — researched (still_open 1)
 
 Reperire directory completa SKAT dei comuni e link persistente al formulario suggerimenti; verificare testo art.27 e precedenti su sostituzione suite Big Tech con software OSS.
 
-### LT: data gaps — open
+### LT: data gaps — researched (still_open 1)
 
 Reperire directory completa SKAT dei comuni e link persistente al formulario suggerimenti; verificare testo art.27 e precedenti su sostituzione suite Big Tech con software OSS.
 
-### LU: research priorities — open
+### LU: research priorities — researched (closed 2, narrowed 1)
 
 Verificare contatto web diretto e repertorio locale, reperire audit ICT recenti e confronti indipendenti OSS/Big Tech. Due riscontri storici provengono da relazioni di commissione, non dai PDF originari dell'audit.
 
-### LU: data gaps — open
+### LU: data gaps — researched (closed 2, narrowed 1)
 
 Verificare contatto web diretto e repertorio locale, reperire audit ICT recenti e confronti indipendenti OSS/Big Tech. Due riscontri storici provengono da relazioni di commissione, non dai PDF originari dell'audit.
 
-### MT: research priorities — open
+### MT: research priorities — researched (still_open 1)
 
 Ricercare specifici casi con comparazione produttori, licenze Microsoft e alternative aperte e canali formali per citizen reporting. Le soglie ICT della Planning Authority sono regole dell'ente, non leggi nazionali.
 
-### MT: data gaps — open
+### MT: data gaps — researched (still_open 1)
 
 Ricercare specifici casi con comparazione produttori, licenze Microsoft e alternative aperte e canali formali per citizen reporting. Le soglie ICT della Planning Authority sono regole dell'ente, non leggi nazionali.
 
-### NL: research priorities — open
+### NL: research priorities — researched (closed 1, narrowed 3)
 
 Estendere ricerca agli audit comunali, provinciali e water boards; verificare i casi post-2011 sulle comparazioni OSS, e le norme sugli standard aperti con esatte soglie e ambito.
 
-### NL: data gaps — open
+### NL: data gaps — researched (closed 1, narrowed 3)
 
 Estendere ricerca agli audit comunali, provinciali e water boards; verificare i casi post-2011 sulle comparazioni OSS, e le norme sugli standard aperti con esatte soglie e ambito.
 
-### PL: research priorities — open
+### PL: research priorities — researched (narrowed 1, still_open 1)
 
 Approfondire le RIO e i report per singolo ministero; verificare se casi su licenze Microsoft nominino effettivamente una soluzione OSS scartata. Nessun caso verificato di comparazione esplicita Big Tech USA vs OSS.
 
-### PL: data gaps — open
+### PL: data gaps — researched (narrowed 1, still_open 1)
 
 Approfondire le RIO e i report per singolo ministero; verificare se casi su licenze Microsoft nominino effettivamente una soluzione OSS scartata. Nessun caso verificato di comparazione esplicita Big Tech USA vs OSS.
 
-### PT: research priorities — open
+### PT: research priorities — researched (narrowed 2)
 
 Ricercare decisioni di fiscalização prévia su acquisti ICT e pronunce sulla verifica delle soluzioni OSS; verificare testo consolidato dei requisiti ICT e soglie 2026.
 
-### PT: data gaps — open
+### PT: data gaps — researched (narrowed 2)
 
 Ricercare decisioni di fiscalização prévia su acquisti ICT e pronunce sulla verifica delle soluzioni OSS; verificare testo consolidato dei requisiti ICT e soglie 2026.
 
-### RO: research priorities — open
+### RO: research priorities — researched (still_open 1)
 
 Verificare elenco completo e numero aggiornato delle Camere de Conturi; reperire audit di performance nazionali su digitalizzazione, sul costo di licenze e sul nuovo quadro di pareri ICT preventivi. Nessun confronto Big Tech USA vs OSS verificato.
 
-### RO: data gaps — open
+### RO: data gaps — researched (still_open 1)
 
 Verificare elenco completo e numero aggiornato delle Camere de Conturi; reperire audit di performance nazionali su digitalizzazione, sul costo di licenze e sul nuovo quadro di pareri ICT preventivi. Nessun confronto Big Tech USA vs OSS verificato.
 
-### SK: research priorities — open
+### SK: research priorities — researched (narrowed 1, still_open 1)
 
 Identificare decisioni su singole licenze Big Tech, recuperare testi integrali del caso catastale, verificare edizioni legislative e applicazione del §15 ai singoli casi.
 
-### SK: data gaps — open
+### SK: data gaps — researched (narrowed 1, still_open 1)
 
 Identificare decisioni su singole licenze Big Tech, recuperare testi integrali del caso catastale, verificare edizioni legislative e applicazione del §15 ai singoli casi.
 
-### SI: research priorities — open
+### SI: research priorities — researched (narrowed 1, still_open 1)
 
 Ricercare ulteriori casi sulle suite d’ufficio e infrastruttura cloud; approfondire numerosità e qualifiche del team B5.
 
-### SI: data gaps — open
+### SI: data gaps — researched (narrowed 1, still_open 1)
 
 Ricercare ulteriori casi sulle suite d’ufficio e infrastruttura cloud; approfondire numerosità e qualifiche del team B5.
 
-### ES: research priorities — open
+### ES: research priorities — researched (narrowed 1, closed 3)
 
 Ricercare rapporti dei singoli OCEX delle comunità autonome, soprattutto sul procurement ICT di enti locali, e casi Microsoft recenti. I rapporti 664 e 694 costituiscono precedenti espliciti direttamente rilevanti ma storici e privi di stima ex post del risparmio realizzato.
 
-### ES: data gaps — open
+### ES: data gaps — researched (narrowed 1, closed 3)
 
 Ricercare rapporti dei singoli OCEX delle comunità autonome, soprattutto sul procurement ICT di enti locali, e casi Microsoft recenti. I rapporti 664 e 694 costituiscono precedenti espliciti direttamente rilevanti ma storici e privi di stima ex post del risparmio realizzato.
 
-### SE: research priorities — open
+### SE: research priorities — researched (narrowed 1)
 
 Ricercare le relazioni degli auditor comunali e regionali; nessun confronto indipendente OSS/Big Tech quantificato reperito nel campione.
 
-### SE: data gaps — open
+### SE: data gaps — researched (narrowed 1)
 
 Ricercare le relazioni degli auditor comunali e regionali; nessun confronto indipendente OSS/Big Tech quantificato reperito nel campione.
 
-### HU: research priorities — open
+### HU: research priorities — researched (narrowed 2)
 
 Verificare il canale formale più recente di whistleblowing; cercare gli eventuali audit che esaminino alternative di virtualizzazione Open Source o spese Microsoft.
 
-### HU: data gaps — open
+### HU: data gaps — researched (narrowed 2)
 
 Verificare il canale formale più recente di whistleblowing; cercare gli eventuali audit che esaminino alternative di virtualizzazione Open Source o spese Microsoft.
 
-### EU: research priorities — open
+### EU: research priorities — researched (narrowed 1, closed 2, still_open 1)
 
 Ricercare audit con comparazione esplicita di alternative software open source e produttori UE/USA. Le evidenze su licenze Microsoft/OSS come uso interno dell'ECA non sono di per sé risultati di audit.
 
-### EU: data gaps — open
+### EU: data gaps — researched (narrowed 1, closed 2, still_open 1)
 
 Ricercare audit con comparazione esplicita di alternative software open source e produttori UE/USA. Le evidenze su licenze Microsoft/OSS come uso interno dell'ECA non sono di per sé risultati di audit.
 
-### IS: research priorities — open
+### IS: research priorities — researched (closed 1)
 
 Casi Microsoft e procurement: testo integrale non accessibile mediante ricerca; approfondire risultati e contatto specifico per segnalazioni; audit municipali.
 
-### IS: data gaps — open
+### IS: data gaps — researched (closed 1)
 
 Casi Microsoft e procurement: testo integrale non accessibile mediante ricerca; approfondire risultati e contatto specifico per segnalazioni; audit municipali.
 
-### NO: research priorities — open
+### NO: research priorities — researched (narrowed 1)
 
 Audit ICT specifici e disciplina comunale non ancora verificati in dettaglio; non significa assenza.
 
-### NO: data gaps — open
+### NO: data gaps — researched (narrowed 1)
 
 Audit ICT specifici e disciplina comunale non ancora verificati in dettaglio; non significa assenza.
 
-### UK: research priorities — open
+### UK: research priorities — researched (narrowed 1, still_open 1)
 
 Profilo comparativo extra-UE. Da approfondire le tre nazioni devolute, i poteri e contatti locali e verificare eventuali audit che confrontino costi OSS e vendor proprietari su casi concreti.
 
-### UK: data gaps — open
+### UK: data gaps — researched (narrowed 1, still_open 1)
 
 Profilo comparativo extra-UE. Da approfondire le tre nazioni devolute, i poteri e contatti locali e verificare eventuali audit che confrontino costi OSS e vendor proprietari su casi concreti.
 
-### CH: research priorities — open
+### CH: research priorities — researched (narrowed 1)
 
 Approfondire rapporto integrale CEBA e rapporti cantonali; verificare costi di alternative OSS e indipendenza.
 
-### CH: data gaps — open
+### CH: data gaps — researched (narrowed 1)
 
 Approfondire rapporto integrale CEBA e rapporti cantonali; verificare costi di alternative OSS e indipendenza.
 

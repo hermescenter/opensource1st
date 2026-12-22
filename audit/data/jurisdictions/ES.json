@@ -135,7 +135,135 @@
   ],
   "lang": "it",
   "iso_code": "ES",
-  "gap_findings": [],
+  "gap_findings": [
+   {
+    "code": "ES",
+    "gap": "Ricercare rapporti dei singoli OCEX delle comunità autonome, soprattutto sul procurement ICT",
+    "status": "narrowed",
+    "finding_en": "Cámara de Comptos de Navarra report 2016/21 on IT contracting and management in the Foral Administration (2011-2015): 2015 IT spend 43m EUR; awards found compliant; but knowledge of most IT products lies with private contractors and public instrumental companies, creating dependence and loss of in-house technical knowledge. A Microsoft licence audit showed 6,200 contracted vs 12,035 deployed products (regularisation valued at 2m EUR); the government exercised a buy-out clause buying licences for ~4.69m EUR (extraordinary credit 3.9m EUR approved May 2016). Recommendations: secure control of contracts/assignments and assess IT staffing; publish the staff plan.",
+    "evidence": [
+     {
+      "url": "https://camaradecomptos.navarra.es/sites/default/files/assets/files/informes/2016/InformeComptos1621_firmado.pdf",
+      "title": "Informe de fiscalización s/ la contratación y gestión de la informática en la Administración Foral 2011-2015",
+      "date": "2016-06-28",
+      "locator": "printed pp.20-21 (§IV.2 subsequent events; §IV.3 conclusion and recommendations); Microsoft rental contract 2013 3,456,823 EUR in sample table",
+      "evidence_type": "official_report"
+     }
+    ],
+    "new_case_candidate": "cand-a2f855594b9b",
+    "reviewed_by": "agent verification run 2026-12-22 (Claude Opus 5.5 subagent, region south); not yet reviewed by a person"
+   },
+   {
+    "code": "ES",
+    "gap": "procurement ICT di enti locali; riuso (implicit)",
+    "status": "closed",
+    "finding_en": "Tribunal de Cuentas report 1502 (2022) audits compliance with art. 157 Ley 40/2015: five Castilla-La Mancha councils bought private e-admin platforms without consulting the CTT reuse directory or justifying non-reuse (breach of art. 157 LRJSP and art. 7 LO 2/2012). Councils using provincial-council platforms spent about half as much as those on private platforms. This is a direct precedent of an audit institution enforcing a prior reuse check.",
+    "evidence": [
+     {
+      "url": "https://www.tcu.es/repositorio2/INFORME/2022/I1502.pdf",
+      "title": "Informe nº 1.502 - administración electrónica en ayuntamientos 20.000-50.000 hab. de Castilla-La Mancha",
+      "date": "2022-12-21",
+      "locator": "PDF p.25; conclusions PDF pp.79-80",
+      "evidence_type": "official_report"
+     },
+     {
+      "url": "https://boe.es/eli/es/l/2015/10/01/40",
+      "title": "Ley 40/2015",
+      "date": "2015-10-01",
+      "locator": "art. 157",
+      "evidence_type": "law"
+     }
+    ],
+    "new_case_candidate": null,
+    "reviewed_by": "agent verification run 2026-12-22 (Claude Opus 5.5 subagent, region south); not yet reviewed by a person"
+   },
+   {
+    "code": "ES",
+    "gap": "I rapporti 664 e 694 ... privi di stima ex post del risparmio realizzato",
+    "status": "closed",
+    "finding_en": "Confirmed: neither report contains a realised-saving estimate. 664 (RHODAS, MAP not Seguridad Social) gives conditional/prospective savings ('hundreds of millions' if premises hold) and a minimum >=5m EUR licence cost of the proprietary rollout decided without study; 694 quantifies only ~70m EUR licence spend (2002-2003) and gives qualitative pros/cons, recommending studies.",
+    "evidence": [
+     {
+      "url": "https://www.tcu.es/repositorio2/INFORME/2005/664-Proyecto-Rhodas.pdf",
+      "title": "Informe nº 664 Proyecto RHODAS",
+      "date": "2005-03-30",
+      "locator": "§§3.2-3.4 PDF pp.20-21",
+      "evidence_type": "official_report"
+     },
+     {
+      "url": "https://www.tcu.es/repositorio2/INFORME/2005/694-Contratacion-SS-admon-electronica.pdf",
+      "title": "Informe nº 694",
+      "date": "2005-10-27",
+      "locator": "PDF pp.33-35, 55-58",
+      "evidence_type": "official_report"
+     }
+    ],
+    "new_case_candidate": null,
+    "reviewed_by": "agent verification run 2026-12-22 (Claude Opus 5.5 subagent, region south); not yet reviewed by a person"
+   },
+   {
+    "code": "ES",
+    "gap": "capacità tecnica (implicit)",
+    "status": "closed",
+    "finding_en": "TCu regularity-audit manual (2015, amended 2016) sets IT-environment audit methodology (COBIT, ITIL, MAGERIT) and says teams assess whether they need IT-audit specialists. The TCu Prosecutor reviews TCu and OCEX reports for accounting liability (244 reports reviewed in 2024, presumed liability in 38).",
+    "evidence": [
+     {
+      "url": "https://www.tcu.es/export/sites/portal/.galleries/Documentos-oficiales/Fiscalizacion/Normas-manuales-y-guias/ManualProcedimientosFiscalizacionRegularidad.pdf#page=67",
+      "title": "Manual de procedimientos de fiscalización de regularidad",
+      "date": "2015-06-30",
+      "locator": "§5.1-5.2 p.67",
+      "evidence_type": "official_page"
+     },
+     {
+      "url": "https://www.tcu.es/export/sites/portal/repositorio2/resumen/TC_InformeAnual_2024_es.pdf#page=56",
+      "title": "Informe Anual 2024",
+      "date": "2024",
+      "locator": "p.56",
+      "evidence_type": "official_report"
+     }
+    ],
+    "new_case_candidate": null,
+    "reviewed_by": "agent verification run 2026-12-22 (Claude Opus 5.5 subagent, region south); not yet reviewed by a person"
+   }
+  ],
+  "new_case_candidates": [
+   {
+    "id": "cand-a2f855594b9b",
+    "country_code": "ES",
+    "title": "Contratación y gestión de la informática en la Administración Foral (2011-2015)",
+    "year": 2016,
+    "body": "Cámara de Comptos de Navarra",
+    "url": "https://camaradecomptos.navarra.es/sites/default/files/assets/files/informes/2016/InformeComptos1621_firmado.pdf",
+    "summary_en": "Regional audit of Navarre's IT spending and contracting (43m EUR in 2015). Awards were lawful, but the administration depends on contractors and public instrumental companies that hold the knowledge of most IT products, with erosion of in-house expertise. A vendor licence-compliance audit found 12,035 Microsoft products deployed vs 6,200 contracted; instead of a 2m EUR regularisation the government bought the licences outright for about 4.69m EUR.",
+    "oss_comparison_in_text": "none",
+    "amounts": [
+     {
+      "value": "43000000",
+      "currency": "EUR",
+      "kind": "gross_spend",
+      "what": "Total IT spend of the Foral Administration in 2015 (press page)",
+      "locator": "report web page summary"
+     },
+     {
+      "value": "2000000 (excl. VAT)",
+      "currency": "EUR",
+      "kind": "estimated_cost",
+      "what": "Valuation of licence regularisation after vendor audit",
+      "locator": "p.21"
+     },
+     {
+      "value": "4690000",
+      "currency": "EUR",
+      "kind": "gross_spend",
+      "what": "Approximate cost of buy-out purchase of licences",
+      "locator": "p.21"
+     }
+    ],
+    "status": "candidate, not in the imported dataset",
+    "found_for_gap": "Ricercare rapporti dei singoli OCEX delle comunità autonome, soprattutto sul procurement ICT",
+    "reviewed_by": "agent verification run 2026-12-22 (Claude Opus 5.5 subagent, region south); not yet reviewed by a person"
+   }
+  ],
   "resolutions": []
  }
 }

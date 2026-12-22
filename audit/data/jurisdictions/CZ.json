@@ -126,7 +126,87 @@
   ],
   "lang": "it",
   "iso_code": "CZ",
-  "gap_findings": [],
+  "gap_findings": [
+   {
+    "code": "CZ",
+    "gap": "Mancano precedenti verificati di sostituzione di Big Tech USA con OSS",
+    "status": "still_open",
+    "finding_en": "No NKÚ report documenting a replacement of US big-tech software with open source was found. A new relevant lock-in case was found instead: NKÚ audit 24/26 (approved by the NKÚ Board on 10 Nov 2025, Resolution 10/XVII/2025; period 2016-31 Jan 2025; Ministry of Foreign Affairs and Ministry of the Interior) on IT for visa and consular services. For the passports system (IS ePasy) the supplier is the exclusive owner of the source code, so the Ministry is in 'vendor lock-in'; after a new support contract with the same supplier on 29 July 2022 the average annual support price rose from CZK 1,156,716 to CZK 15,347,458, which NKÚ attributes to the lock-in (point 4.14). The Ministry extended the contract by an amendment of 31 Oct 2024 with an untrue justification, contrary to the Public Procurement Act (point 4.15). This is about source-code ownership of custom software, not open source vs proprietary products.",
+    "evidence": [
+     {
+      "url": "https://www.nku.cz/assets/kon-zavery/k24026.pdf",
+      "title": "Kontrolní závěr z kontrolní akce 24/26 - Peněžní prostředky související s informační podporou vízových služeb a dalších konzulárních činností",
+      "date": "2025-11-10",
+      "locator": "p.1 (scope, approval); p.4 summary Ad 1.3; p.12 points 4.14-4.15",
+      "evidence_type": "official_report"
+     }
+    ],
+    "new_case_candidate": "cand-fc5291e2d791",
+    "reviewed_by": "agent verification run 2026-12-22 (Claude Opus 5.5 subagent, region east); not yet reviewed by a person"
+   },
+   {
+    "code": "CZ",
+    "gap": "Mappare i singoli audit territoriali dei kraj e revisori comunali",
+    "status": "narrowed",
+    "finding_en": "Official NKÚ pages confirm seven territorial departments (besides Prague) that take part in NKÚ audits in their regions, and that audits start from internal or external suggestions (Government, Chamber of Deputies, Senate) with individual citizen suggestions possible (formal requirements published). These are NKÚ branches, not regional (kraj) audit bodies; no mapping of kraj-level or municipal auditors was done in this pass.",
+    "evidence": [
+     {
+      "url": "https://www.nku.cz/cz/o-nas/organizacni-struktura/sekce-kontrolni/uzemni-odbory-id13422/",
+      "title": "Územní odbory | NKÚ",
+      "date": null,
+      "locator": "intro paragraph",
+      "evidence_type": "official_page"
+     },
+     {
+      "url": "https://www.nku.cz/cz/kontrola/",
+      "title": "Kontrola | NKÚ",
+      "date": null,
+      "locator": "'Podnět ke kontrolní akci'",
+      "evidence_type": "official_page"
+     },
+     {
+      "url": "https://www.nku.cz/cz/otevreny-urad/poskytovani-informaci/poskytnute-informace-dle-zak-106/nalezitosti-individualniho-podnetu-ke-kontrole-id8208/",
+      "title": "Náležitosti individuálního podnětu ke kontrole | NKÚ",
+      "date": null,
+      "locator": "page text",
+      "evidence_type": "official_page"
+     }
+    ],
+    "new_case_candidate": null,
+    "reviewed_by": "agent verification run 2026-12-22 (Claude Opus 5.5 subagent, region east); not yet reviewed by a person"
+   }
+  ],
+  "new_case_candidates": [
+   {
+    "id": "cand-fc5291e2d791",
+    "country_code": "CZ",
+    "title": "NKÚ 24/26 - passport IT system: vendor lock-in through supplier-owned source code, support price x13",
+    "year": 2025,
+    "body": "NKÚ",
+    "url": "https://www.nku.cz/assets/kon-zavery/k24026.pdf",
+    "summary_en": "Ministry of Foreign Affairs: supplier exclusively owns the source code of the passport system; after a 2022 contract with the same supplier average annual support cost rose from CZK 1.16 M to CZK 15.35 M, assessed by NKÚ as the result of vendor lock-in; contract extended in 2024 in breach of the Public Procurement Act.",
+    "oss_comparison_in_text": "none",
+    "amounts": [
+     {
+      "value": "1156716",
+      "currency": "CZK",
+      "kind": "gross_spend",
+      "what": "average annual support price for IS ePasy before the 2022 contract",
+      "locator": "p.12 point 4.14"
+     },
+     {
+      "value": "15347458",
+      "currency": "CZK",
+      "kind": "gross_spend",
+      "what": "average annual support price after the 2022 contract with the same supplier",
+      "locator": "p.12 point 4.14"
+     }
+    ],
+    "status": "candidate, not in the imported dataset",
+    "found_for_gap": "Mancano precedenti verificati di sostituzione di Big Tech USA con OSS",
+    "reviewed_by": "agent verification run 2026-12-22 (Claude Opus 5.5 subagent, region east); not yet reviewed by a person"
+   }
+  ],
   "resolutions": []
  }
 }

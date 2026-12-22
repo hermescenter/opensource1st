@@ -124,7 +124,118 @@
   ],
   "lang": "it",
   "iso_code": "IE",
-  "gap_findings": [],
+  "gap_findings": [
+   {
+    "code": "IE",
+    "gap": "Reperire il repertorio LGAS",
+    "status": "closed",
+    "finding_en": "The Local Government Audit Service sits in the Department of Housing, Local Government and Heritage; gov.ie hosts all local authority audit reports since 2012, the LGAS value-for-money reports and yearly overviews. Legal basis: Local Government Act 2001 s.116 (independent local government auditors; Director of Audit directs the VfM Unit). The VfM report list (last updated 27 May 2026) contains no ICT/software topic.",
+    "evidence": [
+     {
+      "url": "https://www.gov.ie/en/department-of-housing-local-government-and-heritage/organisation-information/local-government-audit-service/",
+      "title": "Local government audit service",
+      "date": "2021-11-03",
+      "locator": "page body: links to audit reports since 2012, VfM reports, yearly overviews",
+      "evidence_type": "official_page"
+     },
+     {
+      "url": "https://www.gov.ie/en/department-of-housing-local-government-and-heritage/collections/value-for-money-reports/",
+      "title": "Value for Money Reports",
+      "date": "2026-05-27",
+      "locator": "collection list (no ICT report listed)",
+      "evidence_type": "official_page"
+     },
+     {
+      "url": "https://revisedacts.lawreform.ie/eli/2001/act/37/section/116/revised/en/html",
+      "title": "Local Government Act 2001, s.116",
+      "date": "2001",
+      "locator": "s.116(1)-(5)",
+      "evidence_type": "law"
+     }
+    ],
+    "new_case_candidate": null,
+    "reviewed_by": "agent verification run 2026-12-22 (Claude Opus 5.5 subagent, region west); not yet reviewed by a person"
+   },
+   {
+    "code": "IE",
+    "gap": "contatti",
+    "status": "narrowed",
+    "finding_en": "C&AG citizen channel verified: 'Issues of concern about a body we audit' accepts identified or anonymous concerns on improper use of public funds or value for money; Disclosures page sets out the external reporting channel under the Protected Disclosures (Amendment) Act 2022. A dedicated LGAS citizen contact page was not located.",
+    "evidence": [
+     {
+      "url": "https://www.audit.gov.ie/en/contact/issues-of-concern-about-a-body-we-audit/",
+      "title": "Issues of concern about a body we audit",
+      "date": null,
+      "locator": "page body",
+      "evidence_type": "official_page"
+     },
+     {
+      "url": "https://www.audit.gov.ie/en/disclosures/",
+      "title": "Disclosures",
+      "date": null,
+      "locator": "'External reporting channel'",
+      "evidence_type": "official_page"
+     }
+    ],
+    "new_case_candidate": null,
+    "reviewed_by": "agent verification run 2026-12-22 (Claude Opus 5.5 subagent, region west); not yet reviewed by a person"
+   },
+   {
+    "code": "IE",
+    "gap": "special report recenti sul costo delle licenze Big Tech, OSS e fornitori locali",
+    "status": "still_open",
+    "finding_en": "C&AG report search for 'software' and 'ICT' returned no report on Big Tech licence costs, OSS or local suppliers. Closest ICT audits: RoAPS 2016 Chapter 13 (Department of Justice and Equality ICT systems), which records agencies moving from in-house development to procuring an established market application, and 2009 Annual Report Chapter 39 'HSE ICT governance' (not opened). Technical capacity: the Office has a 'Data Analytics, IT Audit and IT Projects Team' under a Deputy Director of Audit.",
+    "evidence": [
+     {
+      "url": "https://www.audit.gov.ie/en/find-report/?q=ICT",
+      "title": "Find Report (query ICT)",
+      "date": "2026-12-22",
+      "locator": "result list",
+      "evidence_type": "official_page"
+     },
+     {
+      "url": "https://www.audit.gov.ie/media/daqboi14/chapter13-development-of-ict-systems-by-the-department-of-justice-and-equality.pdf",
+      "title": "Report on the Accounts of the Public Services 2016, Chapter 13: Development of ICT Systems by the Department of Justice and Equality",
+      "date": "2017-09",
+      "locator": "paras 13.3, 13.11, 13.16, 13.26-13.29, Recommendations 13.1-13.3 (printed pp.187-193)",
+      "evidence_type": "official_report"
+     },
+     {
+      "url": "https://www.audit.gov.ie/en/about-us/about-the-office/seamus-mccarthy/colette-drinan/leonard-mckeown/",
+      "title": "Deputy Director of Audit profile",
+      "date": null,
+      "locator": "profile text",
+      "evidence_type": "official_page"
+     }
+    ],
+    "new_case_candidate": "cand-630c0fdda36e",
+    "reviewed_by": "agent verification run 2026-12-22 (Claude Opus 5.5 subagent, region west); not yet reviewed by a person"
+   }
+  ],
+  "new_case_candidates": [
+   {
+    "id": "cand-630c0fdda36e",
+    "country_code": "IE",
+    "title": "Development of ICT Systems by the Department of Justice and Equality (RoAPS 2016, Chapter 13)",
+    "year": 2017,
+    "body": "Comptroller and Auditor General (Ireland)",
+    "url": "https://www.audit.gov.ie/media/daqboi14/chapter13-development-of-ict-systems-by-the-department-of-justice-and-equality.pdf",
+    "summary_en": "Examines three ICT projects built by the Department's ICT Division for agencies 2012-2016 (EUR 4.6m direct external contractor costs, excluding in-house staff time). Found missing business cases/budgets and governance shortcomings. The Insolvency Service and Charities Regulator moved to tendering for market systems instead of continuing in-house development. Recommends business cases with evaluation of options, detailed budgets and better governance; all agreed by the Accounting Officer.",
+    "oss_comparison_in_text": "none",
+    "amounts": [
+     {
+      "value": "4.639 million",
+      "currency": "EUR",
+      "kind": "gross_spend",
+      "what": "direct ICT project costs (external contractors) to March 2017, three agencies",
+      "locator": "Figure 13.2"
+     }
+    ],
+    "status": "candidate, not in the imported dataset",
+    "found_for_gap": "special report recenti sul costo delle licenze Big Tech, OSS e fornitori locali",
+    "reviewed_by": "agent verification run 2026-12-22 (Claude Opus 5.5 subagent, region west); not yet reviewed by a person"
+   }
+  ],
   "resolutions": []
  }
 }

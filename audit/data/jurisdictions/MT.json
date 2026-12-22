@@ -120,7 +120,26 @@
   ],
   "lang": "it",
   "iso_code": "MT",
-  "gap_findings": [],
+  "gap_findings": [
+   {
+    "code": "MT",
+    "gap": "Ricercare specifici casi con comparazione produttori, licenze Microsoft e alternative aperte e canali formali per citizen reporting",
+    "status": "still_open",
+    "finding_en": "nao.gov.mt and parlament.mt return Cloudflare blocks on both routes, so no NAO report could be opened except the 2018 follow-up volume via a WGEA-hosted copy (ITS chapter: software project life cycle not implemented, licence inventory complete). Citizen reporting channel (nao.gov.mt/contact-us) not verified. All Malta leads need re-checking from an unblocked browser.",
+    "evidence": [
+     {
+      "url": "https://wgea.org/wp-content/uploads/formidable/2/followupoct2018.pdf",
+      "title": "Follow-up Reports by the National Audit Office 2018 (copy hosted by WGEA)",
+      "date": "2018-10",
+      "locator": "PDF pp.85-99",
+      "evidence_type": "secondary"
+     }
+    ],
+    "new_case_candidate": null,
+    "reviewed_by": "agent verification run 2026-12-22 (Claude Opus 5.5 subagent, region south); not yet reviewed by a person"
+   }
+  ],
+  "new_case_candidates": [],
   "resolutions": []
  }
 }
