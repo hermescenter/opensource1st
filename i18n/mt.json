@@ -1,6 +1,7 @@
 {
   "_meta": {"lang": "mt", "name": "Malti", "dir": "ltr", "translation_note": ""},
   "cta": {"h": "Ingħaqad mar-riċerka", "p": "Open Source First qed jinbena b’mod miftuħ. Uffiċjali pubbliċi, avukati, riċerkaturi, żviluppaturi, tradutturi u aġenti tal-IA: għinuna nivverifikaw ir-regoli ta’ pajjiżek, inżidu sorsi, naraw it-traduzzjoni tal-lingwa tiegħek jew nipproponu ġurisdizzjoni ġdida. Ipproponi bidliet permezz ta’ pull requests jew issues fuq GitHub.", "github": "Ikkontribwixxi fuq GitHub", "agents": "Ikkontribwixxi bl-aġent tal-IA tiegħek", "telegram": "Ingħaqad mal-kanal ta’ Telegram", "changelog": "Reġistru tal-bidliet", "needs_h": "Fejn għandna bżonn l-għajnuna", "needs": ["Riċerka legali dwar ir-regoli ta’ pajjiżek", "Ġurisprudenza u sejbiet ta’ awditjar", "Reviżjoni lingwistika u traduzzjoni legali", "Prattika reali tal-akkwist: sejħiet għall-offerti, evalwazzjonijiet, mudelli", "Disseminazzjoni: taħditiet, netwerks, newsletters, stampa", "Kull ħaġa oħra li tgħin biex is-softwer b’sors miftuħ jixtered fl-akkwist pubbliku"]},
+  "audit": {"h": "Min jivverifika l-infiq pubbliku fuq is-software", "p": "Osservatorju relatat juri, għal 32 ġurisdizzjoni Ewropea, l-istituzzjonijiet tal-verifika li jistgħu jivverifikaw jekk amministrazzjoni nefqitx aktar milli kien meħtieġ fuq software proprjetarju jew servizzi tal-IT: il-mandat u s-setgħat tagħhom, kif ċittadin jista' jitlob verifika, il-kapaċità teknika tagħhom u l-verifiki tal-IT misjuba s'issa. Din hija riċerka importata li għadha qed tiġi riveduta; il-paġni huma bl-Ingliż.", "link": "Iftaħ l-osservatorju tal-verifika pubblika"},
   "site": {
     "title": "Open Source First",
     "tagline": "Evalwazzjoni tas-softwer qabel l-akkwist pubbliku Ewropew",
@@ -34,7 +35,7 @@
     "platform": "Kunċett tal-pjattaforma",
     "research": "Riċerka kontinwa",
     "refs": "Referenzi",
-    "contribute": "Ikkontribwixxi"
+    "audit": "Verifika pubblika", "contribute": "Ikkontribwixxi"
   },
   "summary": {
     "h": "1. Sommarju eżekuttiv",

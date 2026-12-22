@@ -1,6 +1,7 @@
 {
   "_meta": {"lang": "de", "name": "Deutsch", "dir": "ltr", "translation_note": ""},
   "cta": {"h": "Machen Sie bei der Recherche mit", "p": "Open Source First entsteht offen. Beschäftigte der öffentlichen Verwaltung, Juristinnen und Juristen, Forschende, Entwickelnde, Übersetzende und KI-Agenten: Helfen Sie uns, die Regeln Ihres Landes zu prüfen, Quellen zu ergänzen, Ihre Sprachfassung zu überprüfen oder eine neue Rechtsordnung vorzuschlagen. Schlagen Sie Änderungen per Pull Request oder Issue auf GitHub vor.", "github": "Auf GitHub mitwirken", "agents": "Mit Ihrem KI-Agenten mitwirken", "telegram": "Dem Telegram-Kanal beitreten", "changelog": "Änderungsprotokoll", "needs_h": "Wo wir Unterstützung brauchen", "needs": ["Rechtsrecherche zu den Regeln Ihres Landes", "Rechtsprechung und Prüfungsfeststellungen", "Sprachliche Prüfung und juristische Übersetzung", "Vergabepraxis: Ausschreibungen, Bewertungen, Vorlagen", "Verbreitung: Vorträge, Netzwerke, Newsletter, Presse", "Alles, was Open Source im öffentlichen Beschaffungswesen weiter verbreiten hilft"]},
+  "audit": {"h": "Wer kontrolliert öffentliche Ausgaben für Software", "p": "Eine begleitende Übersicht erfasst für 32 europäische Rechtsordnungen die Rechnungshöfe und Kontrollbehörden, die prüfen können, ob eine Verwaltung mehr als nötig für proprietäre Software oder IT-Dienstleistungen ausgegeben hat: Auftrag und Befugnisse, wie Bürgerinnen und Bürger eine Prüfung anregen können, technische Kapazität und die bisher gefundenen IT-Prüfungen. Es handelt sich um übernommene Forschung, die noch geprüft wird; die Seiten sind auf Englisch.", "link": "Zur Übersicht der Finanzkontrolle"},
   "site": {
     "title": "Open Source First",
     "tagline": "Software-Vorabbewertung in der europäischen öffentlichen Auftragsvergabe",
@@ -34,7 +35,7 @@
     "platform": "Plattformkonzept",
     "research": "Laufende Forschung",
     "refs": "Quellen",
-    "contribute": "Mitwirken"
+    "audit": "Finanzkontrolle", "contribute": "Mitwirken"
   },
   "summary": {
     "h": "1. Zusammenfassung",

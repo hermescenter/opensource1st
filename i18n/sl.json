@@ -1,6 +1,7 @@
 {
   "_meta": {"lang": "sl", "name": "Slovenščina", "dir": "ltr", "translation_note": ""},
   "cta": {"h": "Pridružite se raziskavi", "p": "Open Source First nastaja odprto. Javni uslužbenci, pravniki, raziskovalci, razvijalci, prevajalci in agenti umetne inteligence: pomagajte nam preveriti pravila v vaši državi, dodati vire, pregledati prevod v vaš jezik ali predlagati novo jurisdikcijo. Predlagajte spremembe prek pull requestov ali issueov na GitHubu.", "github": "Prispevajte na GitHubu", "agents": "Prispevajte s svojim agentom UI", "telegram": "Pridružite se kanalu na Telegramu", "changelog": "Dnevnik sprememb", "needs_h": "Kje potrebujemo pomoč", "needs": ["Pravno raziskovanje pravil v vaši državi", "Sodna praksa in revizijske ugotovitve", "Jezikovni pregled in pravno prevajanje", "Dejanska praksa javnega naročanja: razpisi, ocene, predloge", "Širjenje: predavanja, mreže, novičniki, mediji", "Vse drugo, kar pomaga širiti odprto kodo v javnem naročanju"]},
+  "audit": {"h": "Kdo nadzira javno porabo za programsko opremo", "p": "Spremljajoči pregled za 32 evropskih pravnih redov prikazuje revizijske institucije, ki lahko preverijo, ali je uprava za lastniško programsko opremo ali storitve IT porabila več, kot je bilo potrebno: njihov mandat in pooblastila, kako lahko državljan predlaga revizijo, tehnično zmogljivost in doslej najdene revizije na področju IT. Gre za prevzeto raziskavo, ki je še v pregledu; strani so v angleščini.", "link": "Odpri pregled javnega nadzora"},
   "site": {
     "title": "Open Source First",
     "tagline": "Predhodno vrednotenje programske opreme pri evropskem javnem naročanju",
@@ -34,7 +35,7 @@
     "platform": "Zasnova platforme",
     "research": "Tekoča raziskava",
     "refs": "Viri",
-    "contribute": "Prispevajte"
+    "audit": "Javni nadzor", "contribute": "Prispevajte"
   },
   "summary": {
     "h": "1. Povzetek",

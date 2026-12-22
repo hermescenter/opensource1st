@@ -1,6 +1,7 @@
 {
   "_meta": {"lang": "fi", "name": "Suomi", "dir": "ltr", "translation_note": ""},
   "cta": {"h": "Osallistu tutkimukseen", "p": "Open Source First rakentuu avoimesti. Julkisen sektorin työntekijät, juristit, tutkijat, kehittäjät, kääntäjät ja tekoälyagentit: auta meitä tarkistamaan maasi säännöt, lisäämään lähteitä, tarkastamaan oman kielesi käännös tai ehdottamaan uutta lainkäyttöaluetta. Ehdota muutoksia GitHubissa pull requestien tai issueiden kautta.", "github": "Osallistu GitHubissa", "agents": "Osallistu tekoälyagentillasi", "telegram": "Liity Telegram-kanavaan", "changelog": "Muutosloki", "needs_h": "Missä tarvitsemme apua", "needs": ["Oikeudellinen selvitys maasi säännöistä", "Oikeuskäytäntö ja tarkastushavainnot", "Kielentarkastus ja oikeudellinen kääntäminen", "Todellinen hankintakäytäntö: kilpailutukset, arvioinnit, pohjat", "Levittäminen: esitelmät, verkostot, uutiskirjeet, media", "Kaikki muu, mikä auttaa avointa lähdekoodia leviämään julkisissa hankinnoissa"]},
+  "audit": {"h": "Kuka valvoo julkisia ohjelmistomenoja", "p": "Siihen liittyvä katsaus kartoittaa 32 eurooppalaisessa oikeusjärjestyksessä ne tarkastuslaitokset, jotka voivat selvittää, onko hallinto käyttänyt suljettuihin ohjelmistoihin tai tietotekniikkapalveluihin enemmän kuin oli tarpeen: niiden toimeksiannon ja toimivallan, miten kansalainen voi pyytää tarkastusta, teknisen osaamisen sekä tähän mennessä löydetyt tietotekniikkatarkastukset. Kyse on tuodusta tutkimuksesta, jota vielä tarkistetaan; sivut ovat englanniksi.", "link": "Avaa julkisen tarkastuksen katsaus"},
   "site": {
     "title": "Open Source First",
     "tagline": "Ohjelmistojen ennakkoarviointi eurooppalaisissa julkisissa hankinnoissa",
@@ -34,7 +35,7 @@
     "platform": "Alustakonsepti",
     "research": "Jatkuva tutkimus",
     "refs": "Lähteet",
-    "contribute": "Osallistu"
+    "audit": "Julkinen tarkastus", "contribute": "Osallistu"
   },
   "summary": {
     "h": "1. Tiivistelmä",

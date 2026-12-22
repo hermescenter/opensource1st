@@ -63,6 +63,49 @@ ECONOMY_TAGS = {"cost", "TCO", "tco", "pricing", "economy", "costi", "costo", "c
                 "cost-overrun", "danno erariale", "spesa ICT", "benchmark"}
 
 
+REVIEW = ROOT / "audit" / "review"
+I18N = ROOT / "audit" / "i18n"
+ISO = {"UK": "GB", "EU": None}
+TRANSLATABLE = {
+    "countries": ["citizen_route", "territorial", "mandate", "intervention", "procurement", "gaps", "technical_capabilities",
+                  "territorial_matrix_note", "model_label", "itwg_note", "premarket_legal", "technical_observed",
+                  "technical_capacity_status_note", "data_gaps", "contact_details", "country"],
+    "institutions": ["territory", "citizen_route", "source_status", "mandate_note", "level"],
+    "audit_cases": ["summary", "oss_evidence", "premarket_evidence", "evidence_note"],
+    "research": ["summary", "kind"], "sources": ["kind"],
+}
+
+
+def translatable(ds: dict, rechecks: list[dict]) -> dict[str, str]:
+    """Every Italian text of the package, by stable key (table/id/field). Source titles stay in their original languages."""
+    out: dict[str, str] = {}
+
+    def add(k: str, v: object) -> None:
+        if isinstance(v, str) and v.strip():
+            out[k] = v
+    for t, fields in TRANSLATABLE.items():
+        for r in ds[t]:
+            for f in fields:
+                add(f"{t}/{r.get('id') or r.get('code')}/{f}", r.get(f))
+    for i, sct in enumerate(ds["methodology"]["sections"]):
+        add(f"methodology/sections/{i}/title", sct["title"])
+        add(f"methodology/sections/{i}/text", sct.get("text"))
+        for j, x in enumerate(sct.get("items", [])):
+            add(f"methodology/sections/{i}/items/{j}", x)
+    for i, x in enumerate(ds["methodology"]["technical_checklist"]):
+        add(f"methodology/technical_checklist/{i}/title", x["title"])
+        add(f"methodology/technical_checklist/{i}/text", x["text"])
+    for i, r in enumerate(rechecks):
+        for f in ("issuer", "locator", "evidence", "qualification"):
+            add(f"rechecks/{i}/{f}", r[f])
+    return out
+
+
+def review(name: str) -> list[dict]:
+    f = REVIEW / name
+    return read_jl(f) if f.exists() else []
+
+
 def jl(path: Path, rows: list[dict]) -> None:
     path.write_text("".join(json.dumps(r, ensure_ascii=False, sort_keys=False) + "\n" for r in rows), "utf-8")
 
@@ -71,7 +114,7 @@ def read_jl(path: Path) -> list[dict]:
     return [json.loads(x) for x in path.read_text("utf-8").splitlines() if x.strip()]
 
 
-def ladder(case: dict, rechecked_urls: set[str]) -> dict:
+def ladder(case: dict, rechecked_urls: set[str], rv: dict | None = None) -> dict:
     """Operative evidence ladder (HANDOFF_AI.md, 'Output atteso'). Each step restates an original qualification."""
     tags, cats = set(case.get("tags") or []), set(case.get("categories") or [])
     oss = {"direct": "direct", "adoption_or_project": "oss_adoption_or_project_not_comparison",
@@ -93,7 +136,29 @@ def ladder(case: dict, rechecked_urls: set[str]) -> dict:
         "verified_result": {"value": "core_page_rechecked" if case["url"] in rechecked_urls else "not_verified",
                             "basis": "official page re-read on 2026-12-22 (research_notes/verified_core_sources.json)" if case["url"] in rechecked_urls
                             else "primary report not re-read for this import; no claim-level locator"},
-    }
+    } | (review_steps(rv) if rv else {})
+
+
+def review_steps(rv: dict) -> dict:
+    """Steps updated by a primary-source review (audit/review/case_reviews.jsonl); the import-time values stay in the import."""
+    out = {"verified_result": {"value": {"confirmed": "primary_confirmed", "partially_confirmed": "primary_partially_confirmed",
+                                          "not_confirmed": "primary_not_confirmed", "contradicted": "primary_contradicts_notes",
+                                          "not_accessible": "primary_not_accessible"}.get(rv["verdict"], rv["verdict"]),
+                               "basis": f"primary source reviewed {rv['checked']}: {rv.get('primary_url') or 'not found'} ({rv.get('locator') or 'no locator'})"}}
+    if rv["verdict"] in ("confirmed", "partially_confirmed"):
+        if rv.get("oss_comparison_in_text") in ("explicit", "adoption_only", "none"):
+            out["explicit_oss_comparison"] = {"value": {"explicit": "direct", "adoption_only": "oss_adoption_or_project_not_comparison",
+                                                        "none": "not_in_primary_text"}[rv["oss_comparison_in_text"]], "basis": f"primary text reviewed {rv['checked']}"}
+        if rv.get("local_provider_comparison_in_text") in ("explicit", "none"):
+            out["local_provider_comparison"] = {"value": "explicit" if rv["local_provider_comparison_in_text"] == "explicit" else "not_in_primary_text",
+                                                "basis": f"primary text reviewed {rv['checked']}"}
+        if rv.get("amounts") or rv.get("finding_type") == "economy":
+            out["economy_finding"] = {"value": "in_primary_text", "basis": "amounts or economy finding recorded from the primary text: "
+                                      + "; ".join(f"{a.get('value')} {a.get('currency', '')} ({a.get('kind')})" for a in rv.get("amounts") or [])}
+        if rv.get("action_type") not in (None, "unknown"):
+            out["concrete_action"] = {"value": "none_in_primary_text" if rv["action_type"] == "none" else rv["action_type"],
+                                      "basis": f"primary text reviewed {rv['checked']}; follow-up: {rv.get('follow_up_status') or 'not verified'}"}
+    return out
 
 
 def main() -> int:
@@ -106,6 +171,12 @@ def main() -> int:
     by_url = {r["url"]: r["source_key"] for r in registry}
     rechecked = {r["url"] for r in rechecks}
     os1st = {f.stem.upper(): json.loads(f.read_text("utf-8")) for f in (ROOT / "countries").glob("*.json")}
+    case_rv = {r["case_id"]: r for r in review("case_reviews.jsonl")}
+    src_ck = {r["source_key"]: r for r in review("source_checks.jsonl")}
+    gap_f = defaultdict(list)
+    for r in review("gap_findings.jsonl"):
+        gap_f[r["code"]].append(r)
+    res = review("resolutions.jsonl")
 
     if OUT.exists():
         for f in sorted(OUT.rglob("*"), reverse=True):
@@ -125,10 +196,15 @@ def main() -> int:
             add: dict = {"source_dataset": prov(t, i)}
             if "url" in r:
                 add["source_key"] = by_url.get(r["url"])
+                if add["source_key"] in src_ck:
+                    add["check"] = src_ck[add["source_key"]]
             if t == "institutions":
                 add["level_type"] = LEVEL_TYPE.get(r["level"])
             if t == "audit_cases":
-                add["evidence_ladder"] = ladder(r, rechecked)
+                add["evidence_ladder"] = ladder(r, rechecked, case_rv.get(r["id"]))
+                if r["id"] in case_rv:
+                    add["review"] = case_rv[r["id"]]
+                add["rechecks"] = [k for k, x in enumerate(rechecks) if x["url"] == r["url"]]
             if t in ("institutions", "audit_cases", "sources") and r.get("country_code") in os1st:
                 add["legal_analysis"] = f"countries/{r['country_code']}.json"
             rows.append({**r, "os1st": add})
@@ -153,7 +229,9 @@ def main() -> int:
         rec["os1st"] = {"source_dataset": {**prov("countries", i), "original_key_order": list(c)},
                         "legal_analysis": f"countries/{c['code']}.json" if c["code"] in os1st else None,
                         "institutions": idx[c["code"]]["institutions"], "audit_cases": idx[c["code"]]["audit_cases"],
-                        "sources": idx[c["code"]]["sources"], "lang": "it"}
+                        "sources": idx[c["code"]]["sources"], "lang": "it", "iso_code": ISO.get(c["code"], c["code"]),
+                        "gap_findings": gap_f.get(c["code"], []),
+                        "resolutions": [x["id"] for x in res if x["target"].startswith(f"jurisdictions/{c['code']}.")]}
         (OUT / "jurisdictions" / f"{c['code']}.json").write_text(json.dumps(rec, ensure_ascii=False, indent=1) + "\n", "utf-8")
 
     (OUT / "methodology.json").write_text(json.dumps(ds["methodology"], ensure_ascii=False, indent=1) + "\n", "utf-8")
@@ -162,6 +240,16 @@ def main() -> int:
                                                "source_dataset": {"dataset": DATASET_ID, "pointer": f"research_notes/verified_core_sources.json#/{i}"}}}
                                for i, r in enumerate(rechecks)])
     jl(OUT / "source_registry.jsonl", registry)
+    jl(OUT / "source_checks.jsonl", [src_ck[k] for k in sorted(src_ck)])
+    jl(OUT / "case_reviews.jsonl", [case_rv[k] for k in sorted(case_rv)])
+    jl(OUT / "gap_findings.jsonl", [x for k in sorted(gap_f) for x in gap_f[k]])
+    jl(OUT / "resolutions.jsonl", res)
+    texts = translatable(ds, rechecks)
+    (OUT / "i18n").mkdir()
+    (OUT / "i18n" / "it.json").write_text(json.dumps(texts, ensure_ascii=False, indent=0) + "\n", "utf-8")
+    for f in sorted(I18N.glob("*.json")) if I18N.exists() else []:
+        tr = json.loads(f.read_text("utf-8"))
+        (OUT / "i18n" / f.name).write_text(json.dumps({k: tr[k] for k in texts if k in tr}, ensure_ascii=False, indent=0) + "\n", "utf-8")
     jl(OUT / "source_links.jsonl", links)
 
     meta = {"dataset": DATASET_ID, "title": "European public audit and digital-spending control: knowledge base",
@@ -174,74 +262,93 @@ def main() -> int:
             "status": "imported research notes, not reviewed by this project; references are leads until the primary text is read"}
     (OUT / "meta.json").write_text(json.dumps(meta, ensure_ascii=False, indent=1) + "\n", "utf-8")
 
-    backlog = build_backlog(ds, plan)
+    backlog = build_backlog(ds, plan, case_rv, src_ck, gap_f)
     jl(OUT / "backlog.jsonl", backlog)
     (ROOT / "audit" / "BACKLOG.md").write_text(backlog_md(backlog, plan), "utf-8")
-    (ROOT / "audit" / "CONFLICTS.md").write_text(conflicts_md(ds, os1st, registry), "utf-8")
+    (ROOT / "audit" / "CONFLICTS.md").write_text(conflicts_md(ds, os1st, registry, res), "utf-8")
     print(f"audit/data: {len(ds['countries'])} jurisdictions, " + ", ".join(f"{len(ds[t])} {t}" for t in TABLES)
           + f", {len(registry)} registered URLs, {len(links)} links, {len(backlog)} backlog items")
     return 0
 
 
-def build_backlog(ds: dict, plan: list[dict]) -> list[dict]:
-    """Research backlog: country gaps, cases resting on leads, and the source verification queue (counts by priority)."""
+def build_backlog(ds: dict, plan: list[dict], case_rv: dict, src_ck: dict, gap_f: dict) -> list[dict]:
+    """Research backlog with status: country gaps, cases (leads first), and the source verification queue."""
     items = []
     for c in ds["countries"]:
+        found = gap_f.get(c["code"], [])
+        st = Counter(x["status"] for x in found)
         for field in ("gaps", "data_gaps"):
             if c.get(field):
                 items.append({"id": f"AUD-{c['code']}-{field}", "kind": "jurisdiction_gap", "country_code": c["code"],
                               "title": f"{c['code']}: {'research priorities' if field == 'gaps' else 'data gaps'}", "text": c[field],
-                              "origin": f"countries[{c['code']}].{field}"})
+                              "origin": f"countries[{c['code']}].{field}",
+                              "status": "researched" if found else "open", "findings": dict(st)})
     for a in ds["audit_cases"]:
-        if a["source_status"] == "lead_or_secondary":
-            items.append({"id": f"AUD-verify-{a['id']}", "kind": "verify_lead", "country_code": a["country_code"],
-                          "title": f"{a['country_code']}: read the primary document for \"{a['title']}\"", "text": a.get("evidence_note") or "",
-                          "origin": f"audit_cases[{a['id']}]", "url": a["url"]})
-    pr = Counter((p.get("priority"), cc) for p in plan for cc in (p.get("country_codes") or ["—"]))
-    for (prio, cc), n in sorted(pr.items(), key=lambda x: (str(x[0][0]), str(x[0][1]))):
-        items.append({"id": f"AUD-sources-{prio}-{cc}", "kind": "verify_sources", "country_code": cc, "priority": prio,
-                      "title": f"{cc}: verify {n} registered source(s), priority {prio}", "text": "See knowledge_base/retrieval_plan.jsonl: read the original, record title, date, page/section, evidence type, reuse terms.",
-                      "origin": "knowledge_base/retrieval_plan.jsonl", "count": n})
+        rv = case_rv.get(a["id"])
+        items.append({"id": f"AUD-verify-{a['id']}", "kind": "verify_lead" if a["source_status"] == "lead_or_secondary" else "verify_case",
+                      "country_code": a["country_code"], "title": f"{a['country_code']}: primary document for \"{a['title']}\"",
+                      "origin": f"audit_cases[{a['id']}]", "url": a["url"],
+                      "status": rv["verdict"] if rv else "open", "primary_url": rv.get("primary_url") if rv else None})
+    for p in plan:
+        ck = src_ck.get(p["source_key"])
+        items.append({"id": f"AUD-src-{p['source_key']}", "kind": "verify_source", "country_code": ",".join(p.get("country_codes") or []) or "—",
+                      "priority": p.get("priority"), "url": p["url"], "status": ck["access"] if ck else "open",
+                      "relevance": ck.get("relevance") if ck else None})
     return items
 
 
 def backlog_md(items: list[dict], plan: list[dict]) -> str:
+    leads = [x for x in items if x["kind"] == "verify_lead"]
+    cases = [x for x in items if x["kind"] == "verify_case"]
+    srcs = [x for x in items if x["kind"] == "verify_source"]
+    gaps = [x for x in items if x["kind"] == "jurisdiction_gap"]
     out = ["# Audit observatory: research backlog", "",
-           "Generated by `audit/build.py` from the imported knowledge base (#21). Do not edit by hand: change the data or the generator.",
-           "", "Order of work suggested by the handoff: France, Germany, Spain, Netherlands, Lithuania, Latvia, Italy, technical capacity (ECA, EUROSAI ITWG).",
-           "", "## Primary documents still to read (cases resting on leads or secondary sources)", ""]
-    out += [f"- `{x['id']}` {x['title']} — {x['url']}" for x in items if x["kind"] == "verify_lead"]
-    out += ["", "## Source verification queue", "", "| Country | Priority | Sources |", "|---|---|---|"]
-    out += [f"| {x['country_code']} | {x['priority']} | {x['count']} |" for x in items if x["kind"] == "verify_sources"]
+           "Generated by `audit/build.py` from the imported knowledge base and the review layer (`audit/review/`, #21). Do not edit by hand.",
+           "", "Order of work suggested by the handoff: France, Germany, Spain, Netherlands, Lithuania, Latvia, Italy, technical capacity (ECA, EUROSAI ITWG).", "",
+           "## Status", "",
+           f"- Leads (press or secondary): {len(leads)}; reviewed on the primary source: {sum(x['status'] != 'open' for x in leads)} — " + ", ".join(f"{k} {v}" for k, v in Counter(x['status'] for x in leads).most_common()),
+           f"- Other cases: {len(cases)}; reviewed: {sum(x['status'] != 'open' for x in cases)} — " + ", ".join(f"{k} {v}" for k, v in Counter(x['status'] for x in cases).most_common()),
+           f"- Registered sources: {len(srcs)}; checked: {sum(x['status'] != 'open' for x in srcs)} — " + ", ".join(f"{k} {v}" for k, v in Counter(x['status'] for x in srcs).most_common()),
+           f"- Jurisdictions with gap research: {len({x['country_code'] for x in gaps if x['status'] == 'researched'})} of {len({x['country_code'] for x in gaps})}", "",
+           "## Leads", ""]
+    out += [f"- [{x['status']}] `{x['id']}` {x['title']} — {x['url']}" + (f" → primary: {x['primary_url']}" if x.get("primary_url") else "") for x in leads]
+    out += ["", "## Cases still without a primary-source review", ""]
+    out += [f"- `{x['id']}` {x['title']} — {x['url']}" for x in cases if x["status"] in ("open", "not_accessible")] or ["- none"]
+    out += ["", "## Sources not reachable or not yet checked", "", "| Source | Countries | Priority | Status |", "|---|---|---|---|"]
+    out += [f"| {x['url']} | {x['country_code']} | {x['priority']} | {x['status']} |" for x in srcs if x["status"] not in ("ok", "redirect")]
     out += ["", "## Gaps per jurisdiction (as recorded by the original research, Italian)", ""]
-    for x in items:
-        if x["kind"] == "jurisdiction_gap":
-            out += [f"### {x['title']}", "", x["text"], ""]
+    for x in gaps:
+        out += [f"### {x['title']} — {x['status']}" + (f" ({', '.join(f'{k} {v}' for k, v in x['findings'].items())})" if x["findings"] else ""), "", x["text"], ""]
     return "\n".join(out) + "\n"
 
 
-def conflicts_md(ds: dict, os1st: dict, registry: list[dict]) -> str:
-    """Differences and overlaps with the existing Open Source First data, for a human reviewer."""
+def conflicts_md(ds: dict, os1st: dict, registry: list[dict], res: list[dict]) -> str:
+    """Differences and overlaps with the existing Open Source First data, and how each was resolved."""
     out = ["# Audit observatory vs existing Open Source First data", "",
-           "Generated by `audit/build.py` (#21). Nothing here has been changed in `countries/` or in the matrix: each line is for review.", ""]
+           "Generated by `audit/build.py` (#21). Nothing has been changed in `countries/` or in the matrix. Resolutions are in `audit/review/resolutions.jsonl`, for maintainer review.", ""]
     codes = {c["code"] for c in ds["countries"]}
-    out += ["## Jurisdiction keys", "",
+    out += ["## Resolutions", "", "| ID | Target | Resolution | Finding |", "|---|---|---|---|"]
+    out += [f"| {r['id']} | `{r['target']}` | {r['resolution']} | {r['finding_en']} |" for r in res]
+    out += ["", "## Jurisdiction keys", "",
             f"- In the knowledge base but without an Open Source First legal analysis: {', '.join(sorted(codes - set(os1st)))} (benchmarks outside the EU).",
             f"- With an Open Source First analysis but not in the knowledge base: {', '.join(sorted(set(os1st) - codes)) or 'none'}.",
-            "- Greece is `GR` in both. The United Kingdom is `UK` in the knowledge base (ISO 3166 would be `GB`); kept as received.", ""]
+            "- Greece is `GR` in both. The United Kingdom stays `UK` as the key; `os1st.iso_code` = `GB` (RES-UK-code).", ""]
     out += ["## Pre-market rule: knowledge-base type vs Open Source First categories", "",
-            "The knowledge base says its `premarket_legal` text is a summary of the Open Source First matrix. Rows marked ⚠ need a look:",
-            "the knowledge base reports no mapped rule while Open Source First has one, or the reverse.", "",
+            "A row is flagged ⚠ when the knowledge base reports no mapped rule while the legal analysis has a software-specific (A), ICT-governance (C) or",
+            "open-source/standards (D) rule, when it reports a mandatory rule without category A, or when the legal analysis has only E and the knowledge base a typed rule.",
+            "Category B (general procurement law) alone is not a conflict.", "",
             "| Code | KB premarket_type | OS1st categories | OS1st confidence | Check |", "|---|---|---|---|---|"]
+    resolved = {r["target"].split("/")[1].split(".")[0] for r in res if ".procurement." in r["target"]}
     for c in sorted(ds["countries"], key=lambda x: x["code"]):
         o = os1st.get(c["code"])
         if not o:
             continue
-        cats = "".join(o["categories"])
-        flag = "⚠" if ((c["premarket_type"] in ("not_mapped", "open_question") and set(cats) - {"E"})
-                       or (c["premarket_type"].startswith("mandatory") and "A" not in cats)
-                       or ("E" in cats and c["premarket_type"] not in ("not_mapped", "open_question"))) else ""
-        out.append(f"| {c['code']} | {c['premarket_type']} | {cats} | {o['confidence']} | {flag} |")
+        cats = set(o["categories"])
+        flag = ((c["premarket_type"] in ("not_mapped", "open_question") and cats & {"A", "C", "D"})
+                or (c["premarket_type"].startswith("mandatory") and "A" not in cats)
+                or (cats == {"E"} and c["premarket_type"] not in ("not_mapped", "open_question")))
+        mark = "⚠" if flag else ("resolved" if c["code"] in resolved else "")
+        out.append(f"| {c['code']} | {c['premarket_type']} | {''.join(o['categories'])} | {o['confidence']} | {mark} |")
     os_urls: dict[str, list[str]] = defaultdict(list)
     for cc, o in os1st.items():
         for x in o.get("instruments", []) + o.get("new_sources", []):
@@ -250,7 +357,7 @@ def conflicts_md(ds: dict, os1st: dict, registry: list[dict]) -> str:
     reg = {r["url"] for r in registry}
     shared = sorted(u for u in reg if u in os_urls)
     out += ["", "## Sources cited by both", "",
-            f"{len(shared)} URLs registered in the knowledge base are also cited in `countries/*.json` (exact match). They are where the two datasets can be cross-checked first:", ""]
+            f"{len(shared)} URLs registered in the knowledge base are also cited in `countries/*.json` (exact match):", ""]
     out += [f"- {u} ({', '.join(sorted(set(os_urls[u])))})" for u in shared]
     dup = Counter(s["url"] for s in ds["sources"])
     multi = [(u, n) for u, n in dup.items() if n > 1]
@@ -259,13 +366,6 @@ def conflicts_md(ds: dict, os1st: dict, registry: list[dict]) -> str:
             "(same URL registered for several jurisdictions or kinds). Kept as separate records: they carry different country and kind.",
             "- `site/data/observatory-github.zip` is an earlier standalone export identical to `site/` (same dataset.json); kept in the import, not ingested.",
             f"- The registry has {len(registry)} URL records; it adds URLs found in the research notes and rechecks to the {len(dup)} of `sources`.", ""]
-    it = next((c for c in ds["countries"] if c["code"] == "IT"), None)
-    if it:
-        out += ["## Known open points to reconcile", "",
-                "- Italy: the knowledge base describes CAD arts. 68–69 and the AgID guidelines; Open Source First issue #17 records corrections "
-                "(non-binding AgID opinion under art. 14-bis(2)(f) CAD, guidelines of 9 May 2019). Reconcile when #17 is closed.",
-                "- France: the up-to-€130m/year figure is a prospective ceiling of avoidable proprietary spend in the Cour des comptes scenario, "
-                "not a realised or net saving (`rechecks.jsonl`). Keep that qualification wherever it is quoted.", ""]
     return "\n".join(out) + "\n"
 
 

@@ -119,6 +119,11 @@
    "src-78ca2da80bf6",
    "src-73e74a701570"
   ],
-  "lang": "it"
+  "lang": "it",
+  "iso_code": "LU",
+  "gap_findings": [],
+  "resolutions": [
+   "RES-LU-premarket"
+  ]
  }
 }
