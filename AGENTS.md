@@ -20,6 +20,7 @@ Open Source First is a living, **agent-assisted** comparative research project o
 | `i18n/<lang>.json` | 23 translations, same keys as English (`check_i18n.py` enforces it) |
 | `countries/XX.json` | Per-jurisdiction legal analysis (schema: `research/COUNTRY-SCHEMA.md`) |
 | `research/PROTOCOL.md` | Iteration cycle and editorial rules |
+| `audit/` | European public audit observatory: imported knowledge base (`import/`), normalized data (`data/`), `build.py`, `check.py`, `SCHEMA.md`, `BACKLOG.md`, `CONFLICTS.md` |
 | `ROADMAP.md` | Done, in progress, scheduled, to plan (rendered at `/en/roadmap/`) |
 | `AGENT-QUICKSTART.md` | Ready-to-paste prompts and rules for any LLM (rendered at `/en/agents/`) |
 | `research/BACKLOG.md` | What to work on next, by priority |
@@ -36,6 +37,8 @@ Open Source First is a living, **agent-assisted** comparative research project o
 
 **Scope.** Open Source First is only the comparative legal analysis of pre-market software evaluation in EU software acquisition. The software catalogue part (catalogues, public bodies and in-house IT companies, associations, taxonomy, software identity, repository and catalogue health, access failures, LLM cross-review) moved on 2026-12-14, with its history, to the **EU Reuse Software Catalogue**: [repository](https://github.com/hermescenter/eu-reuse-software-catalogue) · [site](https://eureuse.eu/). Work on those tracks there. The old URLs here redirect (`scripts/redirects.py`). `/api/countries.json` and `/api/countries/<cc>.json` are consumed by that site: keep their shape stable.
 
+A companion module studies **who can audit** that evaluation and the spending behind it: the European public audit observatory (`audit/`, `/en/audit/`, #21). It maps supreme audit institutions and regional audit bodies, their powers and citizen channels, their technical capacity and their ICT audit precedents. Its rules are in `audit/README.md`: imported research notes, under review; never infer waste or illegality from the use of proprietary or foreign software.
+
 ## Commands (run before every PR)
 
 ```bash
@@ -45,7 +48,7 @@ python3 -m http.server -d _site 8000     # then open http://localhost:8000/en/ (
 
 ## Legal track and the work queue
 
-One track here: **L — legal** (national and sub-national rules on pre-market evaluation, open-source priority, reuse, comparative assessment, market consultation, exit/lock-in).
+Two tracks here: **A — public audit** (`audit/README.md`, `audit/SCHEMA.md`, backlog in `audit/BACKLOG.md`) and **L — legal** (national and sub-national rules on pre-market evaluation, open-source priority, reuse, comparative assessment, market consultation, exit/lock-in).
 
 - Spec: `research/tracks/legal.md`; schema `research/COUNTRY-SCHEMA.md`; prompt `research/prompts/country-agent.md`.
 - Work queue: `research/queue/QUEUE.md` and `tasks.jsonl` (kinds: national, subnational, review, links); claim a task with a file in `research/queue/claims/` (see `research/queue/README.md`).

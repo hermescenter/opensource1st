@@ -1,0 +1,123 @@
+{
+ "code": "MT",
+ "name": "Malta",
+ "identity": {
+  "code": "MT",
+  "name": "Malta",
+  "institution": "National Audit Office (NAO)",
+  "website": "https://nao.gov.mt",
+  "scope": "EU27",
+  "country_code": "MT",
+  "as_of": "2026-12-22",
+  "model_label": "Senza funzione giurisdizionale generale",
+  "case_count": 5
+ },
+ "mandate": {
+  "text": "Modello non giurisdizionale: Auditor General come organo indipendente, audit finanziari, di compliance e performance; audit informatici pubblicati. Rapporti e raccomandazioni al Parlamento.",
+  "jurisdictional_function": false,
+  "ex_ante_audit": false,
+  "parliamentary_oversight_structure": true,
+  "national_sai_central": true,
+  "national_sai_regional": false,
+  "national_sai_local": true,
+  "national_sai_municipalities": false,
+  "matrix_source": "https://op.europa.eu/webpub/eca/book-state-audit/en/",
+  "territorial_matrix_note": "Flag ECA 2024 sul perimetro del SAI nazionale; false non significa assenza di controllo territoriale. Per ECA riguarda solo fondi UE. Soglie, deroghe e competenze concorrenti sono descritte separatamente nelle schede."
+ },
+ "powers_and_actions": {
+  "text": "Rilievi e raccomandazioni, follow-up pubblici, scrutinio parlamentare; eventuale inoltro delle irregolarità agli organi competenti. Non dispone della giurisdizione contabile italiana per la condanna personale."
+ },
+ "citizen_access": {
+  "contact_url": "https://nao.gov.mt/contact-us/",
+  "citizen_route": "Form e canali generali NAO trattano feedback in confidenza, tel. +356 22055000. Non verificato un distinto sistema di denuncia pubblica per l'avvio di un audit, né obbligo di intervento su istanza del cittadino.",
+  "directory_url": null
+ },
+ "territorial": {
+  "text": "Ufficio nazionale, competenza su amministrazioni centrali e Local Councils; non esiste una rete di corti regionali analoga a Italia o Spagna."
+ },
+ "procurement": {
+  "text": "Regole generali degli appalti pubblici e policy tecniche MITA; la giustificazione dei bisogni ICT e l'analisi di opportunità possono essere oggetto di raccomandazione e verifica. Eventuali obblighi generali di valutazione OSS vanno distinti da pratiche interne dei singoli enti.",
+  "premarket_type": "policy",
+  "premarket_legal": "MITA GMICT P 0097: considerare OSS, costi del ciclo di vita, riuso pubblico e motivazione del mancato riuso; policy TIC, non legge primaria generale. Sintesi della matrice OpenSource1st, da confermare sui testi primari applicabili al caso concreto."
+ },
+ "technical_capacity": {
+  "declared_and_structure": "Unità IT Audits and Operations formalmente documentata nel rapporto annuale 2021, p. 37; esegue audit autonomi, offre assistenza tecnica ai team di performance audit, e verifica infrastruttura, applicazioni, cybersecurity, controlli, patrimonio e utilizzo. I rapporti NAO 2020/2026 dimostrano valutazione di fabbisogni, licenze inattive, business case e verifica dell’attuazione. Non verificati organico recente e specifici confronti TCO OSS vs Big Tech.",
+  "itwg_member": true,
+  "itwg_note": "Membro nell’elenco EUROSAI ITWG consultato; accesso documentato a una rete di cooperazione e metodologie. Non è prova di personale interno o capacità di confronto TCO.",
+  "observed_activity": "Rapporti rilevanti documentati: Malta Industrial Parks Ltd – IT audit (2020); Follow-up dell'IT audit della Planning Authority (audit originario 2020) (2026); Information Technology Audit – Institute of Tourism Studies (2013); IT Asset Management across Government Ministries and Departments (2021). Questi provano almeno l’attività descritta, non presenza di specialisti o capacità uniforme in ogni ente territoriale.",
+  "status": "documented_team_or_specialist",
+  "status_note": "Indicatore descrittivo basato sulle fonti citate; non una misura di maturità né di capacità specifica OSS/TCO. Consultare il testo della scheda; può riferirsi a una struttura, un singolo specialista o esperienza documentata."
+ },
+ "gaps": {
+  "research_priorities": "Ricercare specifici casi con comparazione produttori, licenze Microsoft e alternative aperte e canali formali per citizen reporting. Le soglie ICT della Planning Authority sono regole dell'ente, non leggi nazionali.",
+  "data_gaps": "Ricercare specifici casi con comparazione produttori, licenze Microsoft e alternative aperte e canali formali per citizen reporting. Le soglie ICT della Planning Authority sono regole dell'ente, non leggi nazionali."
+ },
+ "os1st": {
+  "source_dataset": {
+   "dataset": "eu-public-audit-kb-2026-12-22",
+   "pointer": "site/data/dataset.json#/countries/17",
+   "original_key_order": [
+    "code",
+    "country",
+    "institution",
+    "website",
+    "contact_url",
+    "citizen_route",
+    "territorial",
+    "mandate",
+    "intervention",
+    "procurement",
+    "gaps",
+    "technical_capabilities",
+    "scope",
+    "country_code",
+    "as_of",
+    "jurisdictional_function",
+    "ex_ante_audit",
+    "parliamentary_oversight_structure",
+    "national_sai_central",
+    "national_sai_regional",
+    "national_sai_local",
+    "national_sai_municipalities",
+    "mandate_matrix_source",
+    "territorial_matrix_note",
+    "model_label",
+    "directory_url",
+    "itwg_member",
+    "itwg_note",
+    "premarket_type",
+    "premarket_legal",
+    "technical_observed",
+    "case_count",
+    "technical_capacity_status",
+    "technical_capacity_status_note",
+    "data_gaps"
+   ]
+  },
+  "legal_analysis": "countries/MT.json",
+  "institutions": [
+   "sai-mt"
+  ],
+  "audit_cases": [
+   "audit-dffdde852cf4",
+   "audit-17e2419c4026",
+   "audit-52322d4e9b63",
+   "audit-19d346f76751",
+   "audit-5d56129b6c0d"
+  ],
+  "sources": [
+   "src-4f756652f5ac",
+   "src-d038f412d187",
+   "src-31e35d79178a",
+   "src-0efa3a26a104",
+   "src-d649cf58450a",
+   "src-2b4e8dccdb2f",
+   "src-b07f9894e545",
+   "src-cdef5963c059",
+   "src-00d4dedf820d",
+   "src-013b5d98bd44",
+   "src-6ca37c1f4d60"
+  ],
+  "lang": "it"
+ }
+}

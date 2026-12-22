@@ -1,0 +1,130 @@
+{
+ "code": "PL",
+ "name": "Polonia",
+ "identity": {
+  "code": "PL",
+  "name": "Polonia",
+  "institution": "Najwyższa Izba Kontroli (NIK) — Supreme Audit Office",
+  "website": "https://www.nik.gov.pl/en/",
+  "jurisdiction_model": "Organo collegiale di controllo esterno sotto il Sejm, senza giurisdizione contabile propria.",
+  "scope": "EU27",
+  "country_code": "PL",
+  "as_of": "2026-12-22",
+  "model_label": "Senza funzione giurisdizionale generale",
+  "case_count": 2
+ },
+ "mandate": {
+  "text": "Costituzione, legge NIK del 23 dicembre 1994. Audit di legalità, economicità, efficacia e diligenza per l'amministrazione statale; per gli enti locali criteri di legalità, prudenza economica e diligenza. Accesso ai documenti, ispezioni, informazioni, testimonianze, esperti.",
+  "jurisdictional_function": false,
+  "ex_ante_audit": false,
+  "parliamentary_oversight_structure": true,
+  "national_sai_central": true,
+  "national_sai_regional": false,
+  "national_sai_local": true,
+  "national_sai_municipalities": true,
+  "matrix_source": "https://op.europa.eu/webpub/eca/book-state-audit/en/",
+  "territorial_matrix_note": "Flag ECA 2024 sul perimetro del SAI nazionale; false non significa assenza di controllo territoriale. Per ECA riguarda solo fondi UE. Soglie, deroghe e competenze concorrenti sono descritte separatamente nelle schede."
+ },
+ "powers_and_actions": {
+  "text": "Risultanze e raccomandazioni all'ente; controllo del seguito, pubblicazione e trasmissione al Sejm e alle commissioni. Segnalazione alle autorità competenti per eventuali responsabilità penali o finanziarie; non è il giudice che annulla direttamente un appalto. Il Sejm può disporre specifici audit."
+ },
+ "citizen_access": {
+  "contact_url": "https://www.nik.gov.pl/kontakt/skargi-i-wnioski/",
+  "contact_details": "skargi@nik.gov.pl; formulario ufficiale per reclami, richieste e richieste di audit",
+  "citizen_route": "Chiunque può trasmettere reclami, domande, richieste di controllo e petizioni, via formulario, lettera o secondo i canali pubblicati. La corrispondenza anonima non è esaminata nel merito. Le segnalazioni sono input per l'analisi dei rischi, non un diritto all'avvio di un audit.",
+  "directory_url": "https://bip.nik.gov.pl/o-nik/struktura-organizacyjna-nik/delegatury-nik.html"
+ },
+ "territorial": {
+  "text": "Sede centrale e 16 delegature, una in ciascun voivodato, con competenza concreta di audit. La NIK può controllare gli enti locali, secondo i criteri di liceità, economicità e diligenza, e i beneficiari privati nei limiti dell'utilizzo di risorse pubbliche. Directory: https://bip.nik.gov.pl/o-nik/struktura-organizacyjna-nik/delegatury-nik.html ; per il controllo ordinario finanziario degli enti locali esistono anche le Regionalne Izby Obrachunkowe (RIO), da approfondire separatamente.",
+  "directory": "https://bip.nik.gov.pl/o-nik/struktura-organizacyjna-nik/delegatury-nik.html"
+ },
+ "procurement": {
+  "text": "Legge sugli appalti pubblici, art. 83: analisi dei fabbisogni e requisiti prima della procedura per i casi soggetti alla disposizione; considera risorse interne, modalità alternative, mercato, valori stimati, concorrenza e rischi. Verificare soglie e deroghe, la versione consolidata e data di acquisto. L'audit HERMES è un esempio diretto di verifica di economicità e mancata analisi pre-acquisto, senza implicare retroattività dell'art. 83.",
+  "premarket_type": "conditional",
+  "premarket_legal": "Art. 83 legge appalti: analisi fabbisogni, alternative, mercato, costi e rischi per gli appalti ordinari ricadenti sopra soglia UE. Sintesi della matrice OpenSource1st, da confermare sui testi primari applicabili al caso concreto."
+ },
+ "technical_capacity": {
+  "declared_and_structure": "Capacità di audit informatico dimostrata; nel 2014 NIK annuncia utilizzo di esperti IT interni ed esterni nell’audit sul sistema elettorale. Ha presieduto EUROSAI ITWG dal 2014 al 2020; nel 2024 è ancora membro attivo e collabora su metodi di audit IT. L’organigramma include un ufficio sicurezza e sistemi IT (funzione amministrativa interna, non va scambiata con unità di audit). Il caso licenze prova capacità di verificare quantità, utilizzo, dipendenze; HERMES documenta controllo delle alternative di mercato. Non accertata capacità specialistica dedicata a TCO completo OSS versus Big Tech/fornitore locale né consistenza attuale di esperti e certificazioni.",
+  "itwg_member": true,
+  "itwg_note": "Membro nell’elenco EUROSAI ITWG consultato; accesso documentato a una rete di cooperazione e metodologie. Non è prova di personale interno o capacità di confronto TCO.",
+  "observed_activity": "Rapporti rilevanti documentati: Zawarcie i realizacja umowy na zakup oprogramowania HERMES (2025); Nielegalne, awaryjne, nieprzydatne — oprogramowanie komputerowe w administracji publicznej (2024). Questi provano almeno l’attività descritta, non presenza di specialisti o capacità uniforme in ogni ente territoriale.",
+  "status": "documented_team_or_specialist",
+  "status_note": "Indicatore descrittivo basato sulle fonti citate; non una misura di maturità né di capacità specifica OSS/TCO. Consultare il testo della scheda; può riferirsi a una struttura, un singolo specialista o esperienza documentata."
+ },
+ "gaps": {
+  "research_priorities": "Approfondire le RIO e i report per singolo ministero; verificare se casi su licenze Microsoft nominino effettivamente una soluzione OSS scartata. Nessun caso verificato di comparazione esplicita Big Tech USA vs OSS.",
+  "data_gaps": "Approfondire le RIO e i report per singolo ministero; verificare se casi su licenze Microsoft nominino effettivamente una soluzione OSS scartata. Nessun caso verificato di comparazione esplicita Big Tech USA vs OSS."
+ },
+ "os1st": {
+  "source_dataset": {
+   "dataset": "eu-public-audit-kb-2026-12-22",
+   "pointer": "site/data/dataset.json#/countries/19",
+   "original_key_order": [
+    "code",
+    "country",
+    "institution",
+    "website",
+    "contact_url",
+    "contact_details",
+    "citizen_route",
+    "territorial",
+    "territorial_directory",
+    "jurisdiction_model",
+    "mandate",
+    "intervention",
+    "procurement",
+    "gaps",
+    "technical_capabilities",
+    "scope",
+    "country_code",
+    "as_of",
+    "jurisdictional_function",
+    "ex_ante_audit",
+    "parliamentary_oversight_structure",
+    "national_sai_central",
+    "national_sai_regional",
+    "national_sai_local",
+    "national_sai_municipalities",
+    "mandate_matrix_source",
+    "territorial_matrix_note",
+    "model_label",
+    "directory_url",
+    "itwg_member",
+    "itwg_note",
+    "premarket_type",
+    "premarket_legal",
+    "technical_observed",
+    "case_count",
+    "technical_capacity_status",
+    "technical_capacity_status_note",
+    "data_gaps"
+   ]
+  },
+  "legal_analysis": "countries/PL.json",
+  "institutions": [
+   "sai-pl",
+   "inst-98cb80ba98cd"
+  ],
+  "audit_cases": [
+   "audit-bcd9a893a2da",
+   "audit-fcdbd536493d"
+  ],
+  "sources": [
+   "src-0b2a45211a3f",
+   "src-4aeda1fa1c47",
+   "src-a780cb02820d",
+   "src-3e6fec4795da",
+   "src-629d862b4c4d",
+   "src-8fba10cdb34a",
+   "src-cf87349cff2a",
+   "src-114e131e8772",
+   "src-48db7591b106",
+   "src-5bab2597a6fb",
+   "src-d16063dcc7c9",
+   "src-3948b11a01b2",
+   "src-e0a9330d1167",
+   "src-13eede57d8c2"
+  ],
+  "lang": "it"
+ }
+}

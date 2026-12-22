@@ -1,0 +1,461 @@
+[
+  {
+    "id": "research-f2bb3938d199",
+    "type": "document",
+    "title": "Public Audit in the European Union – 2024 edition (online handbook)",
+    "URL": "https://op.europa.eu/webpub/eca/book-state-audit/en/",
+    "issued": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
+    "genre": "Manuale istituzionale comparato",
+    "abstract": "Portale ECA costruito con le SAI nazionali: mandato, status, organizzazione, attività, destinatari dei rapporti, follow-up, giurisdizione e contatti. Copre UE e Stati membri; esplicitamente non censisce gli organismi territoriali separati. È la fonte-base per la matrice istituzionale, non per l'analisi di singoli casi software."
+  },
+  {
+    "id": "research-c01c89442203",
+    "type": "document",
+    "title": "Parliamentary budgetary control: an international overview",
+    "URL": "https://www.europarl.europa.eu/RegData/etudes/STUD/2025/779113/BUDG_STU%282025%29779113_EN.pdf",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "genre": "Studio istituzionale comparato",
+    "abstract": "Studio per il Parlamento europeo: modelli giudiziario, Westminster e collegiale, poteri giurisdizionali e relazioni con i parlamenti. Capitolo sulle SAI, pp. 54–55. Non tratta sistematicamente il software."
+  },
+  {
+    "id": "research-e8139b2ee5fd",
+    "type": "document",
+    "title": "External Financial Auditing of Local And Regional Governments by Regional Audit Institutions in the European Union",
+    "URL": "https://doi.org/10.31297/hkju.17.1.4",
+    "issued": {
+      "date-parts": [
+        [
+          2017
+        ]
+      ]
+    },
+    "genre": "Articolo scientifico",
+    "abstract": "Rudy Chouvel; Croatian and Comparative Public Administration 17(1), 57–80. Comparazione di quattro modelli di controllo esterno locale e regionale; identifica organismi territoriali in sei Stati secondo il perimetro e l'epoca dello studio. Utile per disegnare la tassonomia territoriale, da aggiornare con normativa vigente."
+  },
+  {
+    "id": "research-736c64626ecb",
+    "type": "document",
+    "title": "Does organizational design of supreme audit institutions matter? A cross-country assessment",
+    "URL": "https://doi.org/10.1016/j.ejpoleco.2010.07.001",
+    "issued": {
+      "date-parts": [
+        [
+          2011
+        ]
+      ]
+    },
+    "genre": "Articolo scientifico",
+    "abstract": "Blume e Voigt, European Journal of Political Economy 27(2), 215–229. Analisi empirica fino a 40 paesi; non emerge una relazione robusta generale fra modello, indipendenza, mandato o implementazione e risultati economici. Le associazioni non implicano causalità. Non riguarda l'ICT."
+  },
+  {
+    "id": "research-526d16762ba0",
+    "type": "document",
+    "title": "Supreme audit institutions in a high-impact context: A comparative analysis of performance audit in four Nordic countries",
+    "URL": "https://doi.org/10.1111/faam.12188",
+    "issued": {
+      "date-parts": [
+        [
+          2019
+        ]
+      ]
+    },
+    "genre": "Articolo scientifico",
+    "abstract": "Financial Accountability & Management 35(2), 158–181. Survey e regressione comparata di Danimarca, Finlandia, Norvegia e Svezia su effetti degli audit di performance; utile per distinguere raccomandazioni e impatto effettivo."
+  },
+  {
+    "id": "research-eaab9a076e3e",
+    "type": "document",
+    "title": "A Comparative Analysis of the Scope and Content of External Audit of Financial Reports Concerned with Spanish Regional Governments",
+    "URL": "https://doi.org/10.4335/20.1.129-159(2022)",
+    "issued": {
+      "date-parts": [
+        [
+          2022
+        ]
+      ]
+    },
+    "genre": "Articolo scientifico",
+    "abstract": "Vela-Bargues, Dasí-González e Gimeno-Ruíz; studio su differenze delle verifiche regionali spagnole e posizione finanziaria, utile per la granularità territoriale. Non è comparazione ICT."
+  },
+  {
+    "id": "research-8d5764953893",
+    "type": "document",
+    "title": "Strengthening the Independence of Supreme Audit Institutions",
+    "URL": "https://www.oecd.org/en/publications/2026/05/strengthening-the-independence-of-supreme-audit-institutions_9b8f56ad/full-report/summary-of-recommendations_a036ffd9.html",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "genre": "Studio istituzionale comparato",
+    "abstract": "OCSE/IDI: follow-up strutturato, relazioni con esecutivo e legislature, indipendenza e applicazione ISSAI. Quadro per verificare come un rilievo si traduca in azione, non prova dell'efficacia di un singolo paese."
+  },
+  {
+    "id": "research-0cc2f8c813ca",
+    "type": "document",
+    "title": "EUROSAI IT Working Group – Activities, cooperative audits and Active IT Audit Manual",
+    "URL": "https://eurosai-it.org/about/activities",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "genre": "Rete tecnica di audit",
+    "abstract": "Rete delle SAI europee; progetti CUBE, ITSA/ITASA, audit cooperativi, manuale IT e formazione. Contatto del segretariato presso Riigikontroll (Estonia). Punto d'ingresso specifico per audit software e infrastrutture, non database esaustivo di esposti."
+  },
+  {
+    "id": "research-d5e65928b4e9",
+    "type": "document",
+    "title": "Active IT Audit Manual (AITAM)",
+    "URL": "https://eurosai-it.org/about/activities/active-it-audit-manual",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "genre": "Manuale tecnico",
+    "abstract": "Guida pratica per pianificare e condurre audit ICT coerenti con gli standard. Utile per elaborare una checklist indipendente di controlli su appalti software e tecnologie, non fonte di obblighi nazionali."
+  },
+  {
+    "id": "research-0c4c416e5a52",
+    "type": "document",
+    "title": "EURORAI – European Organisation of Regional External Public Finance Audit Institutions",
+    "URL": "https://eurorai.org/about-eurorai",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "genre": "Directory territoriale",
+    "abstract": "Rete degli organi territoriali di controllo esterno. L'elenco dei membri e le pubblicazioni consentono di approfondire Länder, comunità autonome e altri organismi locali; l'adesione non è un censimento completo."
+  },
+  {
+    "id": "research-2f4d08325dcc",
+    "type": "document",
+    "title": "INTOSAI-P 10 – Mexico Declaration on SAI Independence",
+    "URL": "https://www.psc-intosai.org/wp-content/uploads/2022/06/80_-Annex-1_2_INTOSAI-P-10.pdf",
+    "issued": {
+      "date-parts": [
+        [
+          2019
+        ]
+      ]
+    },
+    "genre": "Standard audit",
+    "abstract": "Principio 7: sistemi di follow-up delle raccomandazioni con comunicazione a legislatura, commissioni o organi di governo. Standard internazionale, non legge nazionale."
+  },
+  {
+    "id": "research-83b1c45a5b18",
+    "type": "document",
+    "title": "Study about the impact of open source software and hardware on technological independence, competitiveness and innovation in the EU economy",
+    "URL": "https://digital-strategy.ec.europa.eu/en/library/study-about-impact-open-source-software-and-hardware-technological-independence-competitiveness-and",
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "genre": "Studio settoriale OSS",
+    "abstract": "Studio commissionato dalla Commissione europea sull'impatto economico e strategico dell'open source. Contestualizza la valutazione economica e l'indipendenza tecnologica; non dimostra l'equivalenza o il TCO di un singolo appalto."
+  },
+  {
+    "id": "research-56deb4ceb5d9",
+    "type": "document",
+    "title": "Special report 28/2023: Public procurement in the EU – Less competition for contracts awarded for works, goods and services in the 10 years up to 2021",
+    "URL": "https://www.eca.europa.eu/en/publications/SR-2023-28",
+    "issued": {
+      "date-parts": [
+        [
+          2023
+        ]
+      ]
+    },
+    "genre": "Audit trasversale procurement",
+    "abstract": "Audit trasversale ECA sull'evoluzione della concorrenza negli appalti e sui fattori che la riducono. Mostra perché valutare mercato e barriere è utile, ma non conclude che un fornitore nazionale debba essere preferito per nazionalità né prescrive l'open source."
+  },
+  {
+    "id": "research-b0fca24f9073",
+    "type": "document",
+    "title": "Public Procurement of Open Source Software – OSOR",
+    "URL": "https://interoperable-europe.ec.europa.eu/collection/open-source-observatory-osor/public-procurement-open-source-software",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "genre": "Risorsa OSS e appalti",
+    "abstract": "Hub ufficiale di risorse su acquisizione, riuso, trasparenza e vantaggi del software open source. Fonte di contesto distinta dai rapporti di audit e dalla legge."
+  },
+  {
+    "id": "research-c0207bdd7066",
+    "type": "document",
+    "title": "Open Source First – Valutazione preliminare all'acquisizione di software",
+    "URL": "https://opensource1st.eu/it/",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "genre": "Progetto di riferimento",
+    "abstract": "Ricerca Hermes Center, versione 0.2.0 del 5 dicembre 2026: matrice UE-27, norme specifiche, metodologia di comparazione e catalogo di fonti. La presente base dati integra il lato controllo e follow-up; i singoli obblighi vanno verificati nelle fonti normative primarie."
+  },
+  {
+    "id": "research-c24e7e7dde8f",
+    "type": "document",
+    "title": "EUROSAI ITWG – Organisation and member SAIs",
+    "URL": "https://eurosai-it.org/about/organisation",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "genre": "Directory tecnica",
+    "abstract": "Elenco nominale 46 membri, presidenza della SAI estone. Il flag di adesione nel dataset riflette questo elenco; per Grecia e Lussemburgo non è stato trovato un riscontro nell'elenco. L'adesione non misura quantità o qualifiche di specialisti interni."
+  },
+  {
+    "id": "research-e4d680e20cfe",
+    "type": "document",
+    "title": "EUROSAI ITWG – ITSA & ITASA",
+    "URL": "https://eurosai-it.org/about/activities/itsa",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "genre": "Metodo di maturità tecnica",
+    "abstract": "Workshop di autovalutazione IT governance e maturità della funzione IT audit, supportati da moderatori di altre SAI; l'ITASA è particolarmente pertinente per valutare carenze di capacità tecnica e sviluppare piani di miglioramento."
+  },
+  {
+    "id": "research-e79db9001c7a",
+    "type": "document",
+    "title": "ISSAI 300 – Fundamental Principles of Performance Auditing",
+    "URL": "https://www.psc-intosai.org/wp-content/uploads/2022/05/2_1_ISSAI-300-Endorsement-version-1.pdf#page=13",
+    "issued": {
+      "date-parts": [
+        [
+          2013
+        ]
+      ]
+    },
+    "genre": "Standard audit",
+    "abstract": "Par. 30: il team deve avere competenze professionali necessarie e, per conoscenze specialistiche, può ricorrere a esperti esterni. Non prova che ogni SAI abbia tali risorse né che il cittadino possa obbligarla ad acquisirle."
+  },
+  {
+    "id": "research-c6b42966bd9e",
+    "type": "document",
+    "title": "ECA – Our activities in 2024, Advanced data science services and IT audit",
+    "URL": "https://www.eca.europa.eu/ECAPublications/AAR-2024/AAR-2024_EN.pdf#page=53",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "genre": "Evidenza capacità tecnica",
+    "abstract": "Il team Data and Technology for Audit (DATA), data scientist e auditor IT, ha partecipato a tutte le tipologie di audit nel 2024; aggiornamento del metodo IT audit in AWARE e formazione. Prova istituzionale concreta di capacità strutturale, non automatica capacità di confrontare ogni prodotto OSS."
+  },
+  {
+    "id": "research-15ab04142e39",
+    "type": "document",
+    "title": "INTOSAI – Working Group on IT Audit (WGITA)",
+    "URL": "https://www.intosai.org/what-we-do/knowledge-sharing/working-groups.html",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "genre": "Rete tecnica di audit",
+    "abstract": "Rete mondiale per directory di audit IT, standard, formazione e individuazione di expertise fra membri. Utile per richieste di supporto metodologico, distinta da un'autorità di supervisione."
+  },
+  {
+    "id": "research-a4750bd6af28",
+    "type": "document",
+    "title": "UK National Audit Office – Guidance for audit committees on cloud services",
+    "URL": "https://www.nao.org.uk/wp-content/uploads/2021/04/guidance-for-audit-committees-on-cloud-services-2024.pdf",
+    "issued": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
+    "genre": "Manuale tecnico",
+    "abstract": "Guida pratica per audit committee: distingue lock-in commerciale e tecnico; raccomanda strategie di uscita, accesso ai dati, proprietà intellettuale e standard aperti. Non è sentenza né rapporto di audit di un singolo appalto."
+  },
+  {
+    "id": "research-f4f9c71c271e",
+    "type": "document",
+    "title": "Hancu-Budui & Zorio-Grima — Supreme audit institutions in Europe: synergies, institutional transparency, gender equality and sustainability engagement",
+    "URL": "https://www.sciencedirect.com/org/science/article/abs/pii/S1096336723000066",
+    "issued": {
+      "date-parts": [
+        [
+          2023
+        ]
+      ]
+    },
+    "genre": "research paper",
+    "abstract": "Journal of Public Budgeting, Accounting & Financial Management. Analisi quantitativa di 29 ISC europee: classificazione comparativa per governance, organizzazione, risorse e trasparenza, con metodologia e dati replicabili. Non indaga specificamente procurement IT o open source."
+  },
+  {
+    "id": "research-e6652cc7340e",
+    "type": "document",
+    "title": "Sanda & Militaru — European Supreme Audit Institutions: The Constitutional and Legal Coordinates of Diagonal Public Accountability",
+    "URL": "https://www.utgjiu.ro/revista/ec/pdf/2023-05/13_sanda.pdf",
+    "issued": {
+      "date-parts": [
+        [
+          2023
+        ]
+      ]
+    },
+    "genre": "research paper",
+    "abstract": "Studio comparativo dei fondamenti costituzionali e legali, rapporto con il legislativo e modelli istituzionali di accountability nei paesi UE. Non focalizzato sulla spesa software."
+  },
+  {
+    "id": "research-2a2dc28c557b",
+    "type": "document",
+    "title": "Hudáková Stašová – Audit Activities of the Supreme Audit Offices in the V4 Countries: Comparative Analysis",
+    "URL": "https://www.ccpa-journal.eu/index.php/ccpa/article/download/719/194/",
+    "issued": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
+    "genre": "research paper",
+    "abstract": "Confronto delle attività di audit delle ISC di Polonia, Ungheria, Cechia e Slovacchia e dei relativi indicatori; utile per metodo di confronto tra attività, non affronta acquisti IT specifici."
+  },
+  {
+    "id": "research-ed17b307c4a1",
+    "type": "document",
+    "title": "Viana, Romão & Fernandes — Digital transformation in Supreme Audit Institutions: an exploratory analysis of the Napoleonic model in the European Union",
+    "URL": "https://www.emerald.com/jpbafm/article-abstract/doi/10.1108/JPBAFM-11-2025-0312/1397817/Digital-transformation-in-Supreme-Audit?redirectedFrom=fulltext",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "genre": "research paper",
+    "abstract": "Studio basato su interviste nelle ISC di modello napoleonico. Focalizzato sulla trasformazione digitale degli organi di controllo, utile per capire le capacità tecnologiche istituzionali; distinto dal controllo della spesa software delle amministrazioni."
+  },
+  {
+    "id": "research-4377d78071e4",
+    "type": "document",
+    "title": "Dobrowolski et al. — Towards Public Value: the Impact of Supreme Audit Institutions on Financial Ombudspersons in Poland and Spain",
+    "URL": "https://link.springer.com/article/10.1007/s11115-025-00823-2",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "genre": "research paper",
+    "abstract": "Studio ad accesso aperto sulla capacità delle ISC di monitorare l'attuazione duratura delle raccomandazioni sugli ombudsman finanziari. Gli autori trovano un effetto sulla responsabilizzazione minore di quello riportato da altri lavori; pertinente al follow-up, non specifico per IT/OSS."
+  },
+  {
+    "id": "research-cc3f5907ff41",
+    "type": "document",
+    "title": "EUROSAI IT Working Group – Work Plan 2024–2027",
+    "URL": "https://eurosai-it.org/images/public-documents/work%20plan%202024_2027/ITWG_work_plan_2024_2027.pdf#page=1",
+    "issued": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
+    "genre": "official programme",
+    "abstract": "Rete europea di autorità di controllo specializzata in IT audit e uso interno di tecnologie: formazione, cooperazione, progetti di audit congiunti. Interlocutore naturale per un progetto su procurement software e competenza specialistica."
+  },
+  {
+    "id": "research-29c142223887",
+    "type": "document",
+    "title": "EUROSAI ITWG – The CUBE (Control space for e-government audit)",
+    "URL": "https://eurosai-it.org/about/activities/the-cube",
+    "issued": null,
+    "genre": "official audit corpus",
+    "abstract": "Banca dati internazionale di audit e-government delle ISC con rapporti, metodologie, articoli e classificazione per tema, rischio e obiettivi. È una delle fonti più mirate per ampliare in maniera riproducibile il censimento di audit software; coerenza e copertura dei rapporti da verificare. Curata con contributo guida della NIK polacca."
+  },
+  {
+    "id": "research-7efcdc15c565",
+    "type": "document",
+    "title": "EUROSAI ITWG – Updates and new activities of the e-Government Subgroup",
+    "URL": "https://eurosai-it.org/news/newsletter/itwg-newsletter-2-2024/news-from-itwg-secretariat-itwg-subgroups-and-arabosai-region/updates-and-new-activities-of-the-e-government-subgroup",
+    "issued": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
+    "genre": "official methodology",
+    "abstract": "Descrive CUBE e Active IT Audit Manual (AITAM, aitam.tcontas.pt) per sistematizzare i rapporti e permettere analisi comparata di rischi, evidenze, problemi e raccomandazioni."
+  },
+  {
+    "id": "research-14755637d82d",
+    "type": "document",
+    "title": "EUROSAI ITWG – Introduction to Public Sector IT Audit",
+    "URL": "https://eurosai-it.org/news/newsletter/itwg-newsletter-1-2024/news-from-secretariat-arabosai-and-intosai/training-programme-introduction-to-public-sector-it-audit-fully-launched",
+    "issued": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
+    "genre": "official training",
+    "abstract": "Sette corsi, circa 90 ore, sui sistemi, software, dati, governance, sicurezza, acquisti IT, sviluppo, operazioni e gestione applicativa dal punto di vista degli auditor. Offre base per definire item di capacità tecnica nella rilevazione, ma la disponibilità del corso non dimostra che ogni ISC disponga di competenze o l'abbia frequentato."
+  },
+  {
+    "id": "research-08e17dfcad90",
+    "type": "document",
+    "title": "European Court of Auditors – Special report 24/2022 on e-government actions targeting businesses",
+    "URL": "https://www.eca.europa.eu/Lists/ECADocuments/INSR22_24/INSR_e-Government_EN.pdf",
+    "issued": {
+      "date-parts": [
+        [
+          2022
+        ]
+      ]
+    },
+    "genre": "EU audit report",
+    "abstract": "Audit di valutazione dell'azione europea e-government, oggetto pertinente al digitale della PA e coordinamento fra Stati membri. Non costituisce prova di confronto economico tra Big Tech e OSS."
+  }
+]

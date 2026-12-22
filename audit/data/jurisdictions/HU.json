@@ -1,0 +1,128 @@
+{
+ "code": "HU",
+ "name": "Ungheria",
+ "identity": {
+  "code": "HU",
+  "name": "Ungheria",
+  "institution": "Állami Számvevőszék (ÁSZ) — State Audit Office",
+  "website": "https://www.asz.hu/",
+  "jurisdiction_model": "SAI finanziario-economica dell'Assemblea Nazionale, non giurisdizionale.",
+  "scope": "EU27",
+  "country_code": "HU",
+  "as_of": "2026-12-22",
+  "model_label": "Senza funzione giurisdizionale generale",
+  "case_count": 2
+ },
+ "mandate": {
+  "text": "Legge fondamentale, legge LXVI/2011; generale competenza su fondi pubblici e patrimonio statale e locale, inclusi acquisti finanziati dai sottosistemi delle finanze pubbliche. Analisi di conformità, finalità, efficienza ed efficacia.",
+  "jurisdictional_function": false,
+  "ex_ante_audit": false,
+  "parliamentary_oversight_structure": true,
+  "national_sai_central": true,
+  "national_sai_regional": false,
+  "national_sai_local": true,
+  "national_sai_municipalities": true,
+  "matrix_source": "https://op.europa.eu/webpub/eca/book-state-audit/en/",
+  "territorial_matrix_note": "Flag ECA 2024 sul perimetro del SAI nazionale; false non significa assenza di controllo territoriale. Per ECA riguarda solo fondi UE. Soglie, deroghe e competenze concorrenti sono descritte separatamente nelle schede."
+ },
+ "powers_and_actions": {
+  "text": "Rapporti, raccomandazioni e piani d'azione degli enti; può avviare procedimenti presso le autorità competenti contro enti o responsabili. Le conclusioni del rapporto in sé non sono impugnabili in sede amministrativa o giudiziaria secondo profilo ECA; non equivale a una sentenza di condanna."
+ },
+ "citizen_access": {
+  "contact_url": "https://www.asz.hu/gyakran-ismetelt-kerdesek",
+  "contact_details": "Apáczai Csere János utca 10, Budapest 1052; tel +36 1 484 9100; regole per segnalazioni nei link ufficiali.",
+  "citizen_route": "È possibile presentare una segnalazione di interesse pubblico o reclamo da chiunque, se l'ÁSZ è competente; altrimenti compete all'autorità abilitata. Regolamento aggiornato sulle segnalazioni secondo legge XXV/2023: https://www.asz.hu/files/A-bejelentesek-kezelese_2.pdf",
+  "directory_url": "https://www.asz.hu/files/ASZ_telephelyek_2025.pdf"
+ },
+ "territorial": {
+  "text": "Organo nazionale con sede a Budapest e uffici di controllo nelle contee; elenco ufficiale sedi 2025: https://www.asz.hu/files/ASZ_telephelyek_2025.pdf. Controlla amministrazioni locali, patrimoni comunali e imprese controllate, oltre a fondi e contratti pubblici.",
+  "directory": "https://www.asz.hu/files/ASZ_telephelyek_2025.pdf"
+ },
+ "procurement": {
+  "text": "Decreto 301/2018: governance di acquisizioni IT centralizzate tramite DKÜ. La SAI controlla preparazione, necessità, approvazioni, svolgimento e contabilità; verifica anche il funzionamento economico del canale centralizzato. Il caso VMware mostra che legittimità formale e risparmio non coincidono.",
+  "premarket_type": "conditional_governance",
+  "premarket_legal": "Decreto 301/2018: governance centralizzata dei fabbisogni/acquisti IT attraverso DKÜ. Sintesi della matrice OpenSource1st, da confermare sui testi primari applicabili al caso concreto."
+ },
+ "technical_capacity": {
+  "declared_and_structure": "Nel 2023 istituita una direzione IT responsabile anche di un nuovo Digital Data Analysis Department: riguarda soprattutto capacità interne e analitiche, non prova una specifica unità di audit IT esterno. Il caso sugli acquisti di licenze mostra analisi documentale e di costi. TCO comparato fra OSS, fornitori locali e Big Tech, consistenza tecnica e uso di esperti esterni non documentati.",
+  "itwg_member": true,
+  "itwg_note": "Membro nell’elenco EUROSAI ITWG consultato; accesso documentato a una rete di cooperazione e metodologie. Non è prova di personale interno o capacità di confronto TCO.",
+  "observed_activity": "Rapporti rilevanti documentati: Rapporto 26040 — acquisti di licenze VMware e supporto della Szerencsejáték Zrt. (2026); Rapporto 26038 — Registro software e licenze del Támogatáskezelő (2026). Questi provano almeno l’attività descritta, non presenza di specialisti o capacità uniforme in ogni ente territoriale.",
+  "status": "documented_team_or_specialist",
+  "status_note": "Indicatore descrittivo basato sulle fonti citate; non una misura di maturità né di capacità specifica OSS/TCO. Consultare il testo della scheda; può riferirsi a una struttura, un singolo specialista o esperienza documentata."
+ },
+ "gaps": {
+  "research_priorities": "Verificare il canale formale più recente di whistleblowing; cercare gli eventuali audit che esaminino alternative di virtualizzazione Open Source o spese Microsoft.",
+  "data_gaps": "Verificare il canale formale più recente di whistleblowing; cercare gli eventuali audit che esaminino alternative di virtualizzazione Open Source o spese Microsoft."
+ },
+ "os1st": {
+  "source_dataset": {
+   "dataset": "eu-public-audit-kb-2026-12-22",
+   "pointer": "site/data/dataset.json#/countries/26",
+   "original_key_order": [
+    "code",
+    "country",
+    "institution",
+    "website",
+    "contact_url",
+    "contact_details",
+    "citizen_route",
+    "territorial",
+    "territorial_directory",
+    "jurisdiction_model",
+    "mandate",
+    "intervention",
+    "procurement",
+    "gaps",
+    "technical_capabilities",
+    "scope",
+    "country_code",
+    "as_of",
+    "jurisdictional_function",
+    "ex_ante_audit",
+    "parliamentary_oversight_structure",
+    "national_sai_central",
+    "national_sai_regional",
+    "national_sai_local",
+    "national_sai_municipalities",
+    "mandate_matrix_source",
+    "territorial_matrix_note",
+    "model_label",
+    "directory_url",
+    "itwg_member",
+    "itwg_note",
+    "premarket_type",
+    "premarket_legal",
+    "technical_observed",
+    "case_count",
+    "technical_capacity_status",
+    "technical_capacity_status_note",
+    "data_gaps"
+   ]
+  },
+  "legal_analysis": "countries/HU.json",
+  "institutions": [
+   "sai-hu",
+   "inst-2b554bb907d7"
+  ],
+  "audit_cases": [
+   "audit-cb35225812fe",
+   "audit-12fd4a122686"
+  ],
+  "sources": [
+   "src-8750a304eec0",
+   "src-e72bbdf135d6",
+   "src-ff46c50e4408",
+   "src-dbfa02b33f3e",
+   "src-520989bbb88b",
+   "src-96411245c9d6",
+   "src-158936884b8f",
+   "src-fda11f50df37",
+   "src-e968ec92a8c9",
+   "src-5e6df507b1f0",
+   "src-38c0d9123393",
+   "src-58c35d854183"
+  ],
+  "lang": "it"
+ }
+}

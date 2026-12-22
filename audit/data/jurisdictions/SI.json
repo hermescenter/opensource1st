@@ -1,0 +1,122 @@
+{
+ "code": "SI",
+ "name": "Slovenia",
+ "identity": {
+  "code": "SI",
+  "name": "Slovenia",
+  "institution": "Računsko sodišče Republike Slovenije — Court of Audit",
+  "website": "https://www.rs-rs.si/en/about-the-court-of-audit/about-the-court-of-audit/about-us/",
+  "scope": "EU27",
+  "country_code": "SI",
+  "as_of": "2026-12-22",
+  "model_label": "Senza funzione giurisdizionale generale",
+  "case_count": 4
+ },
+ "mandate": {
+  "text": "Modello non giurisdizionale nonostante la denominazione Court of Audit. Audit di regolarità, efficacia, efficienza ed economia; poteri di richiesta documentale/pre-audit e di imporre rapporti di risposta sulle misure correttive, nei limiti previsti dalla legge.",
+  "jurisdictional_function": false,
+  "ex_ante_audit": true,
+  "parliamentary_oversight_structure": false,
+  "national_sai_central": true,
+  "national_sai_regional": true,
+  "national_sai_local": true,
+  "national_sai_municipalities": true,
+  "matrix_source": "https://op.europa.eu/webpub/eca/book-state-audit/en/",
+  "territorial_matrix_note": "Flag ECA 2024 sul perimetro del SAI nazionale; false non significa assenza di controllo territoriale. Per ECA riguarda solo fondi UE. Soglie, deroghe e competenze concorrenti sono descritte separatamente nelle schede."
+ },
+ "powers_and_actions": {
+  "text": "Rapporto e opinione di audit, richiesta di risposta correttiva verificabile, rapporto post-audit, eventuale segnalazione delle violazioni più gravi alle autorità competenti. Il modello di riesame delle correzioni rende più incisive le raccomandazioni pur senza giurisdizione contabile."
+ },
+ "citizen_access": {
+  "contact_url": "https://www.rs-rs.si/en/audits-auditing/initiative-for-audit/",
+  "citizen_route": "Iniziativa di audit tramite canale ufficiale, presentabile anche in forma anonima; possibilità di allegati. Descrivere ente, procedura, oggetto, periodo e sospetta inefficienza/irregolarità. L'istituzione valuta indipendentemente la proposta per il proprio programma; contatto generale sloaud@rs-rs.si, tel. +386 1 478 58 03.",
+  "directory_url": null
+ },
+ "territorial": {
+  "text": "Organo nazionale competente su utenti di fondi pubblici anche locali e fondi UE; non esiste un separato livello di governo regionale paragonabile alle Regioni italiane."
+ },
+ "procurement": {
+  "text": "Audit sulla specificazione delle esigenze, diritti sul codice, concorrenza e costi lungo il ciclo di vita. I casi dimostrano capacità di scrutinare ex post il processo decisionale prima dell'affidamento, indipendentemente dall'esistenza di un generale obbligo OSS.",
+  "premarket_type": "policy",
+  "premarket_legal": "Policy OSS/interoperabilità; non verificato obbligo di valutazione comparativa software equivalente al CAD. Sintesi della matrice OpenSource1st, da confermare sui testi primari applicabili al caso concreto."
+ },
+ "technical_capacity": {
+  "declared_and_structure": "Audit department B5 formalmente responsabile di IT audit, audit ambientale e partiti politici; elenco istituzionale individua Luka Ramovš come Supreme State Auditor. B2 segue gli enti locali: utile punto di coordinamento per iniziative municipali. Evidenza forte di audit IT su ospedali e dogane, proprietà intellettuale del software, requisiti, costi e misure correttive; comparazione make-or-buy e contendibilità della manutenzione. Non verificati numero di specialisti o precedenti TCO OSS–Big Tech USA.",
+  "itwg_member": true,
+  "itwg_note": "Membro nell’elenco EUROSAI ITWG consultato; accesso documentato a una rete di cooperazione e metodologie. Non è prova di personale interno o capacità di confronto TCO.",
+  "observed_activity": "Rapporti rilevanti documentati: Audit del portale degli appalti elettronici (2006); Audit informatico dell'Istituto oncologico di Lubiana (2025). Questi provano almeno l’attività descritta, non presenza di specialisti o capacità uniforme in ogni ente territoriale.",
+  "status": "documented_team_or_specialist",
+  "status_note": "Indicatore descrittivo basato sulle fonti citate; non una misura di maturità né di capacità specifica OSS/TCO. Consultare il testo della scheda; può riferirsi a una struttura, un singolo specialista o esperienza documentata."
+ },
+ "gaps": {
+  "research_priorities": "Ricercare ulteriori casi sulle suite d’ufficio e infrastruttura cloud; approfondire numerosità e qualifiche del team B5.",
+  "data_gaps": "Ricercare ulteriori casi sulle suite d’ufficio e infrastruttura cloud; approfondire numerosità e qualifiche del team B5."
+ },
+ "os1st": {
+  "source_dataset": {
+   "dataset": "eu-public-audit-kb-2026-12-22",
+   "pointer": "site/data/dataset.json#/countries/23",
+   "original_key_order": [
+    "code",
+    "country",
+    "institution",
+    "website",
+    "contact_url",
+    "citizen_route",
+    "territorial",
+    "mandate",
+    "intervention",
+    "procurement",
+    "gaps",
+    "technical_capabilities",
+    "scope",
+    "country_code",
+    "as_of",
+    "jurisdictional_function",
+    "ex_ante_audit",
+    "parliamentary_oversight_structure",
+    "national_sai_central",
+    "national_sai_regional",
+    "national_sai_local",
+    "national_sai_municipalities",
+    "mandate_matrix_source",
+    "territorial_matrix_note",
+    "model_label",
+    "directory_url",
+    "itwg_member",
+    "itwg_note",
+    "premarket_type",
+    "premarket_legal",
+    "technical_observed",
+    "case_count",
+    "technical_capacity_status",
+    "technical_capacity_status_note",
+    "data_gaps"
+   ]
+  },
+  "legal_analysis": "countries/SI.json",
+  "institutions": [
+   "sai-si"
+  ],
+  "audit_cases": [
+   "audit-d5e0eacb2e67",
+   "audit-7874cf7c8a5f",
+   "audit-8090c785c033",
+   "audit-8c7e0fde228e"
+  ],
+  "sources": [
+   "src-d28e85af353b",
+   "src-f387bcc0210e",
+   "src-337313c0375b",
+   "src-bcbbb9988b21",
+   "src-9f608ce3fa8f",
+   "src-fbe6294f387e",
+   "src-6b5e0eda75ea",
+   "src-908a447a5325",
+   "src-cb7fa030d803",
+   "src-e3b58975c465",
+   "src-bfa2406353ba"
+  ],
+  "lang": "it"
+ }
+}

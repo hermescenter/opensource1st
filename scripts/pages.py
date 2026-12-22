@@ -46,7 +46,7 @@ def shell(title: str, desc: str, url: str, depth: int, body: str, t: dict, avail
 <a class="skip" href="#main">{e(t['site']['skip'])}</a>
 <header class="top"><div class="wrap row">
 <a class="brand" href="{up}en/"><span class="logo">OS<sup>1st</sup></span><span>{e(t['site']['title'])}</span></a>
-<nav class="topnav"><a href="{up}en/#matrix">Matrix</a><a href="{up}en/roadmap/">Roadmap</a><a href="{up}en/changelog/">Changelog</a><a href="{up}en/agents/">Contribute with AI</a><a href="{CATALOGUE}" rel="noopener">Software catalogue ↗</a></nav>
+<nav class="topnav"><a href="{up}en/#matrix">Matrix</a><a href="{up}en/audit/">Public audit</a><a href="{up}en/roadmap/">Roadmap</a><a href="{up}en/changelog/">Changelog</a><a href="{up}en/agents/">Contribute with AI</a><a href="{CATALOGUE}" rel="noopener">Software catalogue ↗</a></nav>
 </div></header>
 <main id="main" class="wrap">
 {body}

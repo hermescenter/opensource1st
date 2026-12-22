@@ -1,0 +1,86 @@
+[
+  {
+    "title": "Public audit in the European Union – 2024 edition (European Court of Auditors)",
+    "year": 2024,
+    "url": "https://op.europa.eu/webpub/eca/book-state-audit/en/",
+    "summary": "Atlante istituzionale ufficiale per confrontare le ISC dei 27 Stati e la Corte dei conti europea: modelli d'istituzione, mandato, poteri, risorse, attività, relazioni con parlamenti e amministrazioni. Fonte di base per gli aspetti territoriali e giurisdizionali, non uno studio IT o una verifica delle modifiche normative successive.",
+    "kind": "official comparative directory"
+  },
+  {
+    "title": "Hancu-Budui & Zorio-Grima — Supreme audit institutions in Europe: synergies, institutional transparency, gender equality and sustainability engagement",
+    "year": 2023,
+    "url": "https://www.sciencedirect.com/org/science/article/abs/pii/S1096336723000066",
+    "summary": "Journal of Public Budgeting, Accounting & Financial Management. Analisi quantitativa di 29 ISC europee: classificazione comparativa per governance, organizzazione, risorse e trasparenza, con metodologia e dati replicabili. Non indaga specificamente procurement IT o open source.",
+    "kind": "research paper"
+  },
+  {
+    "title": "Sanda & Militaru — European Supreme Audit Institutions: The Constitutional and Legal Coordinates of Diagonal Public Accountability",
+    "year": 2023,
+    "url": "https://www.utgjiu.ro/revista/ec/pdf/2023-05/13_sanda.pdf",
+    "summary": "Studio comparativo dei fondamenti costituzionali e legali, rapporto con il legislativo e modelli istituzionali di accountability nei paesi UE. Non focalizzato sulla spesa software.",
+    "kind": "research paper"
+  },
+  {
+    "title": "Hudáková Stašová – Audit Activities of the Supreme Audit Offices in the V4 Countries: Comparative Analysis",
+    "year": 2024,
+    "url": "https://www.ccpa-journal.eu/index.php/ccpa/article/download/719/194/",
+    "summary": "Confronto delle attività di audit delle ISC di Polonia, Ungheria, Cechia e Slovacchia e dei relativi indicatori; utile per metodo di confronto tra attività, non affronta acquisti IT specifici.",
+    "kind": "research paper"
+  },
+  {
+    "title": "Viana, Romão & Fernandes — Digital transformation in Supreme Audit Institutions: an exploratory analysis of the Napoleonic model in the European Union",
+    "year": 2026,
+    "url": "https://www.emerald.com/jpbafm/article-abstract/doi/10.1108/JPBAFM-11-2025-0312/1397817/Digital-transformation-in-Supreme-Audit?redirectedFrom=fulltext",
+    "summary": "Studio basato su interviste nelle ISC di modello napoleonico. Focalizzato sulla trasformazione digitale degli organi di controllo, utile per capire le capacità tecnologiche istituzionali; distinto dal controllo della spesa software delle amministrazioni.",
+    "kind": "research paper"
+  },
+  {
+    "title": "Dobrowolski et al. — Towards Public Value: the Impact of Supreme Audit Institutions on Financial Ombudspersons in Poland and Spain",
+    "year": 2025,
+    "url": "https://link.springer.com/article/10.1007/s11115-025-00823-2",
+    "summary": "Studio ad accesso aperto sulla capacità delle ISC di monitorare l'attuazione duratura delle raccomandazioni sugli ombudsman finanziari. Gli autori trovano un effetto sulla responsabilizzazione minore di quello riportato da altri lavori; pertinente al follow-up, non specifico per IT/OSS.",
+    "kind": "research paper"
+  },
+  {
+    "title": "EUROSAI IT Working Group – Work Plan 2024–2027",
+    "year": 2024,
+    "url": "https://eurosai-it.org/images/public-documents/work%20plan%202024_2027/ITWG_work_plan_2024_2027.pdf#page=1",
+    "summary": "Rete europea di autorità di controllo specializzata in IT audit e uso interno di tecnologie: formazione, cooperazione, progetti di audit congiunti. Interlocutore naturale per un progetto su procurement software e competenza specialistica.",
+    "kind": "official programme"
+  },
+  {
+    "title": "EUROSAI ITWG – The CUBE (Control space for e-government audit)",
+    "year": null,
+    "url": "https://eurosai-it.org/about/activities/the-cube",
+    "summary": "Banca dati internazionale di audit e-government delle ISC con rapporti, metodologie, articoli e classificazione per tema, rischio e obiettivi. È una delle fonti più mirate per ampliare in maniera riproducibile il censimento di audit software; coerenza e copertura dei rapporti da verificare. Curata con contributo guida della NIK polacca.",
+    "kind": "official audit corpus"
+  },
+  {
+    "title": "EUROSAI ITWG – Updates and new activities of the e-Government Subgroup",
+    "year": 2024,
+    "url": "https://eurosai-it.org/news/newsletter/itwg-newsletter-2-2024/news-from-itwg-secretariat-itwg-subgroups-and-arabosai-region/updates-and-new-activities-of-the-e-government-subgroup",
+    "summary": "Descrive CUBE e Active IT Audit Manual (AITAM, aitam.tcontas.pt) per sistematizzare i rapporti e permettere analisi comparata di rischi, evidenze, problemi e raccomandazioni.",
+    "kind": "official methodology"
+  },
+  {
+    "title": "EUROSAI ITWG – Introduction to Public Sector IT Audit",
+    "year": 2024,
+    "url": "https://eurosai-it.org/news/newsletter/itwg-newsletter-1-2024/news-from-secretariat-arabosai-and-intosai/training-programme-introduction-to-public-sector-it-audit-fully-launched",
+    "summary": "Sette corsi, circa 90 ore, sui sistemi, software, dati, governance, sicurezza, acquisti IT, sviluppo, operazioni e gestione applicativa dal punto di vista degli auditor. Offre base per definire item di capacità tecnica nella rilevazione, ma la disponibilità del corso non dimostra che ogni ISC disponga di competenze o l'abbia frequentato.",
+    "kind": "official training"
+  },
+  {
+    "title": "European Court of Auditors – Special report 24/2022 on e-government actions targeting businesses",
+    "year": 2022,
+    "url": "https://www.eca.europa.eu/Lists/ECADocuments/INSR22_24/INSR_e-Government_EN.pdf",
+    "summary": "Audit di valutazione dell'azione europea e-government, oggetto pertinente al digitale della PA e coordinamento fra Stati membri. Non costituisce prova di confronto economico tra Big Tech e OSS.",
+    "kind": "EU audit report"
+  },
+  {
+    "title": "OSOR – Public Procurement of Open Source Software",
+    "year": null,
+    "url": "https://interoperable-europe.ec.europa.eu/collection/open-source-observatory-osor/public-procurement-open-source-software",
+    "summary": "Guida istituzionale al procurement OSS, utile per una metodologia di comparazione imparziale di criteri tecnici e TCO. Non è un audit pubblico né accertamento del maggior costo dei prodotti proprietari.",
+    "kind": "official procurement guide"
+  }
+]

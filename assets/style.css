@@ -103,3 +103,16 @@ a.cn{font-weight:600}.an{font-size:11px;opacity:.7}
 .doc blockquote.prompt p{margin:.4rem 0}
 .doc .copy{position:absolute;right:.6rem;bottom:.6rem;font:600 .85rem system-ui,sans-serif;padding:.3rem .8rem;border:1px solid #0f1f4d;border-radius:6px;background:#0f1f4d;color:#fff;cursor:pointer}
 @media (prefers-color-scheme:dark){.doc blockquote.prompt{background:#141a26;border-color:#2c3650;border-left-color:#c9a227}}
+/* #21: public audit observatory */
+.audit .note{margin:1rem 0;padding:.8rem 1rem;border-left:4px solid #c9a227;background:#fffbea;border-radius:6px}
+.audit .na{color:#6b7280;font-style:italic}
+.audit .case{margin:1rem 0;padding:.8rem 1rem;border:1px solid #d9dee8;border-radius:8px;background:#fff}
+.audit .case h3{margin:.1rem 0 .3rem;font-size:1.05rem}
+.audit .ladder{display:flex;flex-wrap:wrap;gap:.35rem;list-style:none;padding:0;margin:.6rem 0 0}
+.audit .ladder li{font-size:.78rem;padding:.15rem .5rem;border:1px solid #cfd6e4;border-radius:999px;background:#f5f7fb}
+.audit .ladder li span{font-weight:600}
+.audit .filters{display:flex;flex-wrap:wrap;gap:.8rem;align-items:end;margin:.6rem 0}
+.audit .filters label{display:flex;flex-direction:column;font-size:.85rem;gap:.2rem}
+.audit .refs li{margin:.6rem 0}
+.audit caption{text-align:left;font-size:.85rem;padding:.3rem 0}
+@media (prefers-color-scheme:dark){.audit .note{background:#2a2410}.audit .case{background:#141a26;border-color:#2c3650}.audit .ladder li{background:#1b2232;border-color:#2c3650}}

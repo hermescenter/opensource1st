@@ -23,10 +23,13 @@ Legend: **Done** is in the repository and on the site. **In progress** has an op
 - **16/12 — Austria re-check** ([#19](https://github.com/hermescenter/opensource1st/issues/19)): BVergG re-read, market consultation, progress report on digital sovereignty, Vienna's strategy.
 - **21/12 — This roadmap and the plug-in-your-LLM contribution guide** ([#20](https://github.com/hermescenter/opensource1st/issues/20)): `/en/roadmap/`, `/en/agents/`.
 
+- **22/12 — European public audit observatory** ([#21](https://github.com/hermescenter/opensource1st/issues/21)): which audit body can check overspending on proprietary software or IT services, in 32 jurisdictions; imported knowledge base normalized without loss, `/en/audit/`.
+
 ## In progress
 
 | Item | Issue | Where it stands |
 |---|---|---|
+| European public audit observatory: review of the imported research, primary-source verification, English translation | [#21](https://github.com/hermescenter/opensource1st/issues/21) | Imported and normalized without loss; `/en/audit/` built; 10 leads and the source queue in `audit/BACKLOG.md`; one pre-market conflict (LU) in `audit/CONFLICTS.md`. |
 | Human legal review of the 28 agent-drafted analyses | queue `L-XX-review` | 28 review tasks open; matrix proposals waiting in `research/REVIEW-QUEUE.md`. Needs lawyers per jurisdiction. |
 | Deepen the ten low-confidence analyses (BE CY CZ EE IE LT LU MT RO SI) | queue `L-XX-national` | Open, priority 1. Several official portals block automated reading and need a browser. |
 | Italy corrections (art. 14-bis(2)(f) CAD AgID opinion, guidelines of 9 May 2019, A.G. 476 thresholds) | [#17](https://github.com/hermescenter/opensource1st/issues/17) | Found during fact-checking; to be written into `countries/IT.json` and the A.G. 476 dossier. |

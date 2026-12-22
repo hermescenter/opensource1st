@@ -1,0 +1,149 @@
+[
+  {
+    "title": "Public Audit in the European Union – 2024 edition (online handbook)",
+    "year": 2024,
+    "url": "https://op.europa.eu/webpub/eca/book-state-audit/en/",
+    "summary": "Portale ECA costruito con le SAI nazionali: mandato, status, organizzazione, attività, destinatari dei rapporti, follow-up, giurisdizione e contatti. Copre UE e Stati membri; esplicitamente non censisce gli organismi territoriali separati. È la fonte-base per la matrice istituzionale, non per l'analisi di singoli casi software.",
+    "kind": "Manuale istituzionale comparato"
+  },
+  {
+    "title": "Parliamentary budgetary control: an international overview",
+    "year": 2025,
+    "url": "https://www.europarl.europa.eu/RegData/etudes/STUD/2025/779113/BUDG_STU%282025%29779113_EN.pdf",
+    "summary": "Studio per il Parlamento europeo: modelli giudiziario, Westminster e collegiale, poteri giurisdizionali e relazioni con i parlamenti. Capitolo sulle SAI, pp. 54–55. Non tratta sistematicamente il software.",
+    "kind": "Studio istituzionale comparato"
+  },
+  {
+    "title": "External Financial Auditing of Local And Regional Governments by Regional Audit Institutions in the European Union",
+    "year": 2017,
+    "url": "https://doi.org/10.31297/hkju.17.1.4",
+    "summary": "Rudy Chouvel; Croatian and Comparative Public Administration 17(1), 57–80. Comparazione di quattro modelli di controllo esterno locale e regionale; identifica organismi territoriali in sei Stati secondo il perimetro e l'epoca dello studio. Utile per disegnare la tassonomia territoriale, da aggiornare con normativa vigente.",
+    "kind": "Articolo scientifico"
+  },
+  {
+    "title": "Does organizational design of supreme audit institutions matter? A cross-country assessment",
+    "year": 2011,
+    "url": "https://doi.org/10.1016/j.ejpoleco.2010.07.001",
+    "summary": "Blume e Voigt, European Journal of Political Economy 27(2), 215–229. Analisi empirica fino a 40 paesi; non emerge una relazione robusta generale fra modello, indipendenza, mandato o implementazione e risultati economici. Le associazioni non implicano causalità. Non riguarda l'ICT.",
+    "kind": "Articolo scientifico"
+  },
+  {
+    "title": "Supreme audit institutions in a high-impact context: A comparative analysis of performance audit in four Nordic countries",
+    "year": 2019,
+    "url": "https://doi.org/10.1111/faam.12188",
+    "summary": "Financial Accountability & Management 35(2), 158–181. Survey e regressione comparata di Danimarca, Finlandia, Norvegia e Svezia su effetti degli audit di performance; utile per distinguere raccomandazioni e impatto effettivo.",
+    "kind": "Articolo scientifico"
+  },
+  {
+    "title": "A Comparative Analysis of the Scope and Content of External Audit of Financial Reports Concerned with Spanish Regional Governments",
+    "year": 2022,
+    "url": "https://doi.org/10.4335/20.1.129-159(2022)",
+    "summary": "Vela-Bargues, Dasí-González e Gimeno-Ruíz; studio su differenze delle verifiche regionali spagnole e posizione finanziaria, utile per la granularità territoriale. Non è comparazione ICT.",
+    "kind": "Articolo scientifico"
+  },
+  {
+    "title": "Strengthening the Independence of Supreme Audit Institutions",
+    "year": 2026,
+    "url": "https://www.oecd.org/en/publications/2026/05/strengthening-the-independence-of-supreme-audit-institutions_9b8f56ad/full-report/summary-of-recommendations_a036ffd9.html",
+    "summary": "OCSE/IDI: follow-up strutturato, relazioni con esecutivo e legislature, indipendenza e applicazione ISSAI. Quadro per verificare come un rilievo si traduca in azione, non prova dell'efficacia di un singolo paese.",
+    "kind": "Studio istituzionale comparato"
+  },
+  {
+    "title": "EUROSAI IT Working Group – Activities, cooperative audits and Active IT Audit Manual",
+    "year": 2026,
+    "url": "https://eurosai-it.org/about/activities",
+    "summary": "Rete delle SAI europee; progetti CUBE, ITSA/ITASA, audit cooperativi, manuale IT e formazione. Contatto del segretariato presso Riigikontroll (Estonia). Punto d'ingresso specifico per audit software e infrastrutture, non database esaustivo di esposti.",
+    "kind": "Rete tecnica di audit"
+  },
+  {
+    "title": "Active IT Audit Manual (AITAM)",
+    "year": 2026,
+    "url": "https://eurosai-it.org/about/activities/active-it-audit-manual",
+    "summary": "Guida pratica per pianificare e condurre audit ICT coerenti con gli standard. Utile per elaborare una checklist indipendente di controlli su appalti software e tecnologie, non fonte di obblighi nazionali.",
+    "kind": "Manuale tecnico"
+  },
+  {
+    "title": "EURORAI – European Organisation of Regional External Public Finance Audit Institutions",
+    "year": 2026,
+    "url": "https://eurorai.org/about-eurorai",
+    "summary": "Rete degli organi territoriali di controllo esterno. L'elenco dei membri e le pubblicazioni consentono di approfondire Länder, comunità autonome e altri organismi locali; l'adesione non è un censimento completo.",
+    "kind": "Directory territoriale"
+  },
+  {
+    "title": "INTOSAI-P 10 – Mexico Declaration on SAI Independence",
+    "year": 2019,
+    "url": "https://www.psc-intosai.org/wp-content/uploads/2022/06/80_-Annex-1_2_INTOSAI-P-10.pdf",
+    "summary": "Principio 7: sistemi di follow-up delle raccomandazioni con comunicazione a legislatura, commissioni o organi di governo. Standard internazionale, non legge nazionale.",
+    "kind": "Standard audit"
+  },
+  {
+    "title": "Study about the impact of open source software and hardware on technological independence, competitiveness and innovation in the EU economy",
+    "year": 2021,
+    "url": "https://digital-strategy.ec.europa.eu/en/library/study-about-impact-open-source-software-and-hardware-technological-independence-competitiveness-and",
+    "summary": "Studio commissionato dalla Commissione europea sull'impatto economico e strategico dell'open source. Contestualizza la valutazione economica e l'indipendenza tecnologica; non dimostra l'equivalenza o il TCO di un singolo appalto.",
+    "kind": "Studio settoriale OSS"
+  },
+  {
+    "title": "Special report 28/2023: Public procurement in the EU – Less competition for contracts awarded for works, goods and services in the 10 years up to 2021",
+    "year": 2023,
+    "url": "https://www.eca.europa.eu/en/publications/SR-2023-28",
+    "summary": "Audit trasversale ECA sull'evoluzione della concorrenza negli appalti e sui fattori che la riducono. Mostra perché valutare mercato e barriere è utile, ma non conclude che un fornitore nazionale debba essere preferito per nazionalità né prescrive l'open source.",
+    "kind": "Audit trasversale procurement"
+  },
+  {
+    "title": "Public Procurement of Open Source Software – OSOR",
+    "year": 2026,
+    "url": "https://interoperable-europe.ec.europa.eu/collection/open-source-observatory-osor/public-procurement-open-source-software",
+    "summary": "Hub ufficiale di risorse su acquisizione, riuso, trasparenza e vantaggi del software open source. Fonte di contesto distinta dai rapporti di audit e dalla legge.",
+    "kind": "Risorsa OSS e appalti"
+  },
+  {
+    "title": "Open Source First – Valutazione preliminare all'acquisizione di software",
+    "year": 2026,
+    "url": "https://opensource1st.eu/it/",
+    "summary": "Ricerca Hermes Center, versione 0.2.0 del 5 dicembre 2026: matrice UE-27, norme specifiche, metodologia di comparazione e catalogo di fonti. La presente base dati integra il lato controllo e follow-up; i singoli obblighi vanno verificati nelle fonti normative primarie.",
+    "kind": "Progetto di riferimento"
+  },
+  {
+    "title": "EUROSAI ITWG – Organisation and member SAIs",
+    "year": 2026,
+    "url": "https://eurosai-it.org/about/organisation",
+    "summary": "Elenco nominale 46 membri, presidenza della SAI estone. Il flag di adesione nel dataset riflette questo elenco; per Grecia e Lussemburgo non è stato trovato un riscontro nell'elenco. L'adesione non misura quantità o qualifiche di specialisti interni.",
+    "kind": "Directory tecnica"
+  },
+  {
+    "title": "EUROSAI ITWG – ITSA & ITASA",
+    "year": 2026,
+    "url": "https://eurosai-it.org/about/activities/itsa",
+    "summary": "Workshop di autovalutazione IT governance e maturità della funzione IT audit, supportati da moderatori di altre SAI; l'ITASA è particolarmente pertinente per valutare carenze di capacità tecnica e sviluppare piani di miglioramento.",
+    "kind": "Metodo di maturità tecnica"
+  },
+  {
+    "title": "ISSAI 300 – Fundamental Principles of Performance Auditing",
+    "year": 2013,
+    "url": "https://www.psc-intosai.org/wp-content/uploads/2022/05/2_1_ISSAI-300-Endorsement-version-1.pdf#page=13",
+    "summary": "Par. 30: il team deve avere competenze professionali necessarie e, per conoscenze specialistiche, può ricorrere a esperti esterni. Non prova che ogni SAI abbia tali risorse né che il cittadino possa obbligarla ad acquisirle.",
+    "kind": "Standard audit"
+  },
+  {
+    "title": "ECA – Our activities in 2024, Advanced data science services and IT audit",
+    "year": 2025,
+    "url": "https://www.eca.europa.eu/ECAPublications/AAR-2024/AAR-2024_EN.pdf#page=53",
+    "summary": "Il team Data and Technology for Audit (DATA), data scientist e auditor IT, ha partecipato a tutte le tipologie di audit nel 2024; aggiornamento del metodo IT audit in AWARE e formazione. Prova istituzionale concreta di capacità strutturale, non automatica capacità di confrontare ogni prodotto OSS.",
+    "kind": "Evidenza capacità tecnica"
+  },
+  {
+    "title": "INTOSAI – Working Group on IT Audit (WGITA)",
+    "year": 2026,
+    "url": "https://www.intosai.org/what-we-do/knowledge-sharing/working-groups.html",
+    "summary": "Rete mondiale per directory di audit IT, standard, formazione e individuazione di expertise fra membri. Utile per richieste di supporto metodologico, distinta da un'autorità di supervisione.",
+    "kind": "Rete tecnica di audit"
+  },
+  {
+    "title": "UK National Audit Office – Guidance for audit committees on cloud services",
+    "year": 2024,
+    "url": "https://www.nao.org.uk/wp-content/uploads/2021/04/guidance-for-audit-committees-on-cloud-services-2024.pdf",
+    "summary": "Guida pratica per audit committee: distingue lock-in commerciale e tecnico; raccomanda strategie di uscita, accesso ai dati, proprietà intellettuale e standard aperti. Non è sentenza né rapporto di audit di un singolo appalto.",
+    "kind": "Manuale tecnico"
+  }
+]

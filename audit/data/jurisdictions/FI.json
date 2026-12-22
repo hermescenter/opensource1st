@@ -1,0 +1,129 @@
+{
+ "code": "FI",
+ "name": "Finlandia",
+ "identity": {
+  "code": "FI",
+  "name": "Finlandia",
+  "institution": "National Audit Office of Finland / Valtiontalouden tarkastusvirasto (VTV)",
+  "website": "https://vtv.fi/en/",
+  "scope": "EU27",
+  "country_code": "FI",
+  "as_of": "2026-12-22",
+  "model_label": "Senza funzione giurisdizionale generale",
+  "case_count": 4
+ },
+ "mandate": {
+  "text": "Istituzione indipendente del Parlamento per verifica della finanza statale e dell'osservanza delle regole di gestione; ampio diritto di informazione, audit finanziari e di performance, senza giurisdizione contabile.",
+  "jurisdictional_function": false,
+  "ex_ante_audit": false,
+  "parliamentary_oversight_structure": true,
+  "national_sai_central": true,
+  "national_sai_regional": true,
+  "national_sai_local": true,
+  "national_sai_municipalities": false,
+  "matrix_source": "https://op.europa.eu/webpub/eca/book-state-audit/en/",
+  "territorial_matrix_note": "Flag ECA 2024 sul perimetro del SAI nazionale; false non significa assenza di controllo territoriale. Per ECA riguarda solo fondi UE. Soglie, deroghe e competenze concorrenti sono descritte separatamente nelle schede."
+ },
+ "powers_and_actions": {
+  "text": "Relazioni, raccomandazioni e follow-up, decisione su reclami di legalità, potere di effettuare altri audit; comunicazione al Parlamento. Non annulla in via ordinaria appalti."
+ },
+ "citizen_access": {
+  "contact_url": "https://vtv.fi/en/what-we-do/processing-of-complaints/",
+  "citizen_route": "Chiunque può presentare gratuitamente un reclamo sulla legalità della gestione finanziaria statale. VTV istruisce, può sentire l'autorità, decide e può disporre un audit separato. Per la sola convenienza discrezionale senza problema giuridico il canale formale non è equivalente a un ricorso generale. Orientamento: kirjaamo@vtv.fi, +358 9 432 5895, https://vtv.fi/en/contact-us/guidance/",
+  "directory_url": null
+ },
+ "territorial": {
+  "text": "Uffici a Helsinki e Oulu. Mandato statale ed esteso ai fondi statali erogati a comuni; i wellbeing services counties e i rispettivi organismi controllati ricadono espressamente nel mandato VTV. I comuni hanno un proprio comitato di audit e revisore nominati dal consiglio (Local Government Act): https://finlex.fi/api/media/statute-foreign-language-translation/81545/mainPdf/main.pdf?timestamp=2015-04-10T00%3A00%3A00.000Z#page=76"
+ },
+ "procurement": {
+  "text": "Analisi di costi, benefici e interoperabilità, pianificazione e gestione contratti, condizioni che mantengono concorrenza lungo il ciclo di vita e legittimità delle modifiche.",
+  "premarket_type": "conditional",
+  "premarket_legal": "Legge 519/2026 §65: ricerca mercato o valutazione alternative per acquisti superiori a €10 milioni IVA esclusa; verificare efficacia e transitorio. Sintesi della matrice OpenSource1st, da confermare sui testi primari applicabili al caso concreto."
+ },
+ "technical_capacity": {
+  "declared_and_structure": "VTV descrive circa 150 esperti con diverse formazioni, competenze ICT e sistemi, data analytics e metodi economici; il piano 2022-26 conferma partecipazione EUROSAI IT Working Group. La guida di audit contempla la consultazione di esperti per acquisire conoscenze del caso. Audit dei costi/benefici d'acquisto e legacy documentano capacità di analisi economica e tecnologica del ciclo di vita. Numero e qualifiche di IT auditor dedicati, specialisti OSS e confronto con reali offerte di operatori locali non verificati.",
+  "itwg_member": true,
+  "itwg_note": "Membro nell’elenco EUROSAI ITWG consultato; accesso documentato a una rete di cooperazione e metodologie. Non è prova di personale interno o capacità di confronto TCO.",
+  "observed_activity": "Rapporti rilevanti documentati: Planning and monitoring costs and benefits of information system procurement (2017); Legacy information systems (2023); Interoperability in government ICT contracts (2015). Questi provano almeno l’attività descritta, non presenza di specialisti o capacità uniforme in ogni ente territoriale.",
+  "status": "documented_team_or_specialist",
+  "status_note": "Indicatore descrittivo basato sulle fonti citate; non una misura di maturità né di capacità specifica OSS/TCO. Consultare il testo della scheda; può riferirsi a una struttura, un singolo specialista o esperienza documentata."
+ },
+ "gaps": {
+  "research_priorities": "Audit Valtori previsto nel 2027, non precedente già concluso: https://vtv.fi/en/report/government-ict-centre-valtoris-procurements-and-contract-management/ . Estendere ricerca agli auditor dei comuni e al confronto diretto dei costi tra OSS e Big Tech.",
+  "data_gaps": "Audit Valtori previsto nel 2027, non precedente già concluso: https://vtv.fi/en/report/government-ict-centre-valtoris-procurements-and-contract-management/ . Estendere ricerca agli auditor dei comuni e al confronto diretto dei costi tra OSS e Big Tech."
+ },
+ "os1st": {
+  "source_dataset": {
+   "dataset": "eu-public-audit-kb-2026-12-22",
+   "pointer": "site/data/dataset.json#/countries/8",
+   "original_key_order": [
+    "code",
+    "country",
+    "institution",
+    "website",
+    "contact_url",
+    "citizen_route",
+    "territorial",
+    "mandate",
+    "intervention",
+    "procurement",
+    "gaps",
+    "technical_capabilities",
+    "scope",
+    "country_code",
+    "as_of",
+    "jurisdictional_function",
+    "ex_ante_audit",
+    "parliamentary_oversight_structure",
+    "national_sai_central",
+    "national_sai_regional",
+    "national_sai_local",
+    "national_sai_municipalities",
+    "mandate_matrix_source",
+    "territorial_matrix_note",
+    "model_label",
+    "directory_url",
+    "itwg_member",
+    "itwg_note",
+    "premarket_type",
+    "premarket_legal",
+    "technical_observed",
+    "case_count",
+    "technical_capacity_status",
+    "technical_capacity_status_note",
+    "data_gaps"
+   ]
+  },
+  "legal_analysis": "countries/FI.json",
+  "institutions": [
+   "sai-fi"
+  ],
+  "audit_cases": [
+   "audit-6c7150000b34",
+   "audit-eb4af373201a",
+   "audit-9777a9f88274",
+   "audit-5664208c75b8"
+  ],
+  "sources": [
+   "src-ab9e20ea3824",
+   "src-875fe3312a70",
+   "src-007446e6a8ff",
+   "src-d846dee81565",
+   "src-dfcb349e877d",
+   "src-38a33c825398",
+   "src-864c577d7fd9",
+   "src-b72adb4eceda",
+   "src-f6d94033a856",
+   "src-bf72d7ff77ca",
+   "src-d18f50047353",
+   "src-61b47b30ddfc",
+   "src-e69190c3b0e2",
+   "src-177144d4d398",
+   "src-3009e34304f0",
+   "src-2c775fc46f6c",
+   "src-4f12346f7b43",
+   "src-58adf6ce5840"
+  ],
+  "lang": "it"
+ }
+}

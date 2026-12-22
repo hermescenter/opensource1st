@@ -1,0 +1,125 @@
+{
+ "code": "AT",
+ "name": "Austria",
+ "identity": {
+  "code": "AT",
+  "name": "Austria",
+  "institution": "Rechnungshof Österreich",
+  "website": "https://www.rechnungshof.gv.at/",
+  "scope": "EU27",
+  "country_code": "AT",
+  "as_of": "2026-12-22",
+  "model_label": "Senza funzione giurisdizionale generale",
+  "case_count": 3
+ },
+ "mandate": {
+  "text": "Organo esterno con funzioni di controllo di legalità, economicità, efficienza ed efficacia; nessun potere giurisdizionale di condanna. Relazioni ai parlamenti federale e dei Länder, consigli comunali nei rispettivi ambiti.",
+  "jurisdictional_function": false,
+  "ex_ante_audit": false,
+  "parliamentary_oversight_structure": true,
+  "national_sai_central": true,
+  "national_sai_regional": true,
+  "national_sai_local": true,
+  "national_sai_municipalities": true,
+  "matrix_source": "https://op.europa.eu/webpub/eca/book-state-audit/en/",
+  "territorial_matrix_note": "Flag ECA 2024 sul perimetro del SAI nazionale; false non significa assenza di controllo territoriale. Per ECA riguarda solo fondi UE. Soglie, deroghe e competenze concorrenti sono descritte separatamente nelle schede."
+ },
+ "powers_and_actions": {
+  "text": "Audit, raccomandazioni, risposta dell'ente, follow-up, pubblicazione e scrutinio delle assemblee. Non può annullare direttamente una procedura."
+ },
+ "citizen_access": {
+  "contact_url": "https://www.rechnungshof.gv.at/rh/home/service/Kontakte.html",
+  "citizen_route": "info@rechnungshof.gv.at, +43 1 711 71 0; Dampfschiffstraße 2, 1030 Wien. Iniziativa partecipativa annuale per suggerire temi dell'audit: https://rechnungshof.gv.at/buergerbeteiligung . La selezione del tema spetta al Rechnungshof. L'organigramma 2026 documenta unità PB-4 dedicata anche alle richieste cittadine.",
+  "directory_url": null
+ },
+ "territorial": {
+  "text": "Controllo federale su Bund, Länder, aggregazioni territoriali e comuni con almeno 10.000 abitanti, oltre a casi speciali per comuni più piccoli; società pubbliche partecipate almeno al 50% o controllate. Esistono ulteriori Landesrechnungshöfe in ciascun Land, con competenza locale variabile. FAQ ufficiali: https://rechnungshof.gv.at/rh/home/fragen-medien/fragen-medien_2/FAQ.html Repertorio ufficiale di collegamenti ai Landesrechnungshöfe e agli organi cittadini: https://www.tirol.gv.at/landtag/landesrechnungshof/links-zu-anderen-kontrolleinrichtungen/ . La FAQ precisa per i comuni minori che l'audit federale dipende da richiesta motivata della giunta regionale o mandato del Landtag nel caso di dinamiche anomale di debiti/garanzie, entro limiti annuali."
+ },
+ "procurement": {
+  "text": "La valutazione di economicità e legalità può comprendere IT e scelta del fabbisogno prima della gara; la procedura di ricorso sugli appalti è distinta dal controllo contabile.",
+  "premarket_type": "policy",
+  "premarket_legal": "Nel progetto OpenSource1st: interoperabilità, OSS e TCO come considerazioni di policy; obbligo di comparazione specifico non verificato. Sintesi della matrice OpenSource1st, da confermare sui testi primari applicabili al caso concreto."
+ },
+ "technical_capacity": {
+  "declared_and_structure": "Organigramma ufficiale 1 marzo 2026: divisione audit PI-4 specifica per IT, digitalizzazione e organizzazione; PII-1 costruzioni e procurement; PB-3 analisi dati e nuove tecnologie. Separata unità P-5 digitalizzazione e IT / Kompetenzzentrum für Digitalisierung, con competenze cloud, reti, sicurezza, acquisti e sviluppo software, anche di supporto alle ispezioni gestionali. È una base promettente per il confronto tecnico-economico, confortata dai report Kärnten e Salzburg; non verificato numero di auditor specializzati OSS o comparazione indipendente Big Tech/fornitori locali.",
+  "itwg_member": true,
+  "itwg_note": "Membro nell’elenco EUROSAI ITWG consultato; accesso documentato a una rete di cooperazione e metodologie. Non è prova di personale interno o capacità di confronto TCO.",
+  "observed_activity": "Rapporti rilevanti documentati: Management der IT-Sicherheit im Land Kärnten (2024); Strategische IT-Planung (2018). Questi provano almeno l’attività descritta, non presenza di specialisti o capacità uniforme in ogni ente territoriale.",
+  "status": "documented_team_or_specialist",
+  "status_note": "Indicatore descrittivo basato sulle fonti citate; non una misura di maturità né di capacità specifica OSS/TCO. Consultare il testo della scheda; può riferirsi a una struttura, un singolo specialista o esperienza documentata."
+ },
+ "gaps": {
+  "research_priorities": "Verificare i nove Landesrechnungshöfe e norme comunali; non individuato un confronto indipendente e quantificato con una specifica soluzione Big Tech.",
+  "data_gaps": "Verificare i nove Landesrechnungshöfe e norme comunali; non individuato un confronto indipendente e quantificato con una specifica soluzione Big Tech."
+ },
+ "os1st": {
+  "source_dataset": {
+   "dataset": "eu-public-audit-kb-2026-12-22",
+   "pointer": "site/data/dataset.json#/countries/0",
+   "original_key_order": [
+    "code",
+    "country",
+    "institution",
+    "website",
+    "contact_url",
+    "citizen_route",
+    "territorial",
+    "mandate",
+    "intervention",
+    "procurement",
+    "gaps",
+    "technical_capabilities",
+    "scope",
+    "country_code",
+    "as_of",
+    "jurisdictional_function",
+    "ex_ante_audit",
+    "parliamentary_oversight_structure",
+    "national_sai_central",
+    "national_sai_regional",
+    "national_sai_local",
+    "national_sai_municipalities",
+    "mandate_matrix_source",
+    "territorial_matrix_note",
+    "model_label",
+    "directory_url",
+    "itwg_member",
+    "itwg_note",
+    "premarket_type",
+    "premarket_legal",
+    "technical_observed",
+    "case_count",
+    "technical_capacity_status",
+    "technical_capacity_status_note",
+    "data_gaps"
+   ]
+  },
+  "legal_analysis": "countries/AT.json",
+  "institutions": [
+   "sai-at"
+  ],
+  "audit_cases": [
+   "audit-7bafb3edbbe6",
+   "audit-d1d86479cf73",
+   "audit-5270b51939cf"
+  ],
+  "sources": [
+   "src-548c26eea49f",
+   "src-73c705f0b9df",
+   "src-1b9720a6cad4",
+   "src-0b7346a6b5a1",
+   "src-87e5b1d4bca4",
+   "src-47a79c48f33c",
+   "src-24012997e8a8",
+   "src-ba916179b839",
+   "src-f22c379be3c4",
+   "src-e96a0cc4cf30",
+   "src-409efb8c42c0",
+   "src-24f1f5badc98",
+   "src-ac3b80e64ab7",
+   "src-407701344cbd",
+   "src-240a45c3e699"
+  ],
+  "lang": "it"
+ }
+}

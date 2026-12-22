@@ -1,0 +1,129 @@
+{
+ "code": "BG",
+ "name": "Bulgaria",
+ "identity": {
+  "code": "BG",
+  "name": "Bulgaria",
+  "institution": "Сметна палата — Bulgarian National Audit Office (BNAO)",
+  "website": "https://www.bulnao.government.bg/en/",
+  "jurisdiction_model": "Organo nazionale a direzione collegiale (presidente, due vicepresidenti, due membri secondo legge 2015), non tribunale contabile giurisdizionale.",
+  "scope": "EU27",
+  "country_code": "BG",
+  "as_of": "2026-12-22",
+  "model_label": "Senza funzione giurisdizionale generale",
+  "case_count": 2
+ },
+ "mandate": {
+  "text": "Costituzione art.91 e legge del 2015 aggiornata febbraio 2026. Audit finanziari, di compliance, performance e ad hoc su attivi e risorse pubbliche, inclusi fondi UE. L'emendamento 2026 include compiti di prevenzione della corruzione e conflitti, da non confondere con responsabilità giurisdizionale.",
+  "jurisdictional_function": false,
+  "ex_ante_audit": false,
+  "parliamentary_oversight_structure": false,
+  "national_sai_central": true,
+  "national_sai_regional": false,
+  "national_sai_local": false,
+  "national_sai_municipalities": true,
+  "matrix_source": "https://op.europa.eu/webpub/eca/book-state-audit/en/",
+  "territorial_matrix_note": "Flag ECA 2024 sul perimetro del SAI nazionale; false non significa assenza di controllo territoriale. Per ECA riguarda solo fondi UE. Soglie, deroghe e competenze concorrenti sono descritte separatamente nelle schede."
+ },
+ "powers_and_actions": {
+  "text": "Rapporti all'Assemblea nazionale, raccomandazioni, controllo della loro attuazione, comunicazioni a organismi competenti; specifiche sanzioni amministrative e procedure di rinvio derivanti dalla legge audit vanno distinte da condanna giudiziale."
+ },
+ "citizen_access": {
+  "contact_url": "https://www.bulnao.government.bg/en/contacts/",
+  "contact_details": "president@bulnao.government.bg; contatto pubblico al sito con modulo di feedback, tel 02 980-36-90.",
+  "citizen_route": "Canale pubblico per corrispondenza e feedback. Il formulario è visibile e accetta mittente, email, oggetto e testo; non dimostra l'obbligo di avviare un audit sull'esposto. Verificare procedura speciale per segnalazione esterna di irregolarità e competenza dopo l'ampliamento 2026.",
+  "directory_url": "https://www.bulnao.government.bg/en/about-us/structure/"
+ },
+ "territorial": {
+  "text": "Mandato nazionale su tutti i bilanci dei comuni (265 nella scheda ECA 2024), enti pubblici e imprese con almeno 50% di capitale statale o municipale. Le direzioni audit nazionali sono descritte nell'organigramma; elenco di uffici regionali non verificato.",
+  "directory": "https://www.bulnao.government.bg/en/about-us/structure/"
+ },
+ "procurement": {
+  "text": "Electronic Government Act, art.58a: prescrive caratteristiche open source per specifiche di sviluppo/aggiornamento nei casi coperti; non costituisce un obbligo generale di confronto di ogni prodotto commerciale acquistabile. La BNAO può esaminare la legalità degli appalti e l'economia della spesa; ha annunciato nel 2025 strumenti AI per audit appalti (metodologia, non caso di audit di un prodotto).",
+  "premarket_type": "specification",
+  "premarket_legal": "Legge e-government art. 58a: caratteristiche open source nello sviluppo/aggiornamento ricadente nell’ambito; non obbligo generale di confronto di prodotti disponibili. Sintesi della matrice OpenSource1st, da confermare sui testi primari applicabili al caso concreto."
+ },
+ "technical_capacity": {
+  "declared_and_structure": "Capacità tecnica in consolidamento: accordo bilaterale 2024 con Romania esplicitamente per supporto di esperti nella costruzione del manuale IT, formazione dipendenti e sviluppo di un audit IT pilota BNAO. Esistono audit di performance su registri digitali e interoperabilità. Il caso dell’AI nell’audit appalti dimostra interesse per strumenti interni, non conoscenza specialistica della tecnologia acquistata. Non accertata unità raffinata, certificazioni o TCO OSS comparativo; non presupporre maturità in base alla sola adozione dell’AI.",
+  "itwg_member": true,
+  "itwg_note": "Membro nell’elenco EUROSAI ITWG consultato; accesso documentato a una rete di cooperazione e metodologie. Non è prova di personale interno o capacità di confronto TCO.",
+  "observed_activity": "Sono stati individuati rapporti ICT, ma nessun confronto tecnico-economico specifico codificato in questa versione.",
+  "status": "demonstrated_activity_or_network",
+  "status_note": "Indicatore descrittivo basato sulle fonti citate; non una misura di maturità né di capacità specifica OSS/TCO. Consultare il testo della scheda; può riferirsi a una struttura, un singolo specialista o esperienza documentata."
+ },
+ "gaps": {
+  "research_priorities": "Priorità: reperire audit per appalti ICT specifici e rispetto dell'art.58a, incluse fonti bulgare, elenco territoriale e nuovi canali anticorruzione. Nessuna prova diretta di confronto Big Tech USA vs OSS.",
+  "data_gaps": "Priorità: reperire audit per appalti ICT specifici e rispetto dell'art.58a, incluse fonti bulgare, elenco territoriale e nuovi canali anticorruzione. Nessuna prova diretta di confronto Big Tech USA vs OSS."
+ },
+ "os1st": {
+  "source_dataset": {
+   "dataset": "eu-public-audit-kb-2026-12-22",
+   "pointer": "site/data/dataset.json#/countries/2",
+   "original_key_order": [
+    "code",
+    "country",
+    "institution",
+    "website",
+    "contact_url",
+    "contact_details",
+    "citizen_route",
+    "territorial",
+    "territorial_directory",
+    "jurisdiction_model",
+    "mandate",
+    "intervention",
+    "procurement",
+    "gaps",
+    "technical_capabilities",
+    "scope",
+    "country_code",
+    "as_of",
+    "jurisdictional_function",
+    "ex_ante_audit",
+    "parliamentary_oversight_structure",
+    "national_sai_central",
+    "national_sai_regional",
+    "national_sai_local",
+    "national_sai_municipalities",
+    "mandate_matrix_source",
+    "territorial_matrix_note",
+    "model_label",
+    "directory_url",
+    "itwg_member",
+    "itwg_note",
+    "premarket_type",
+    "premarket_legal",
+    "technical_observed",
+    "case_count",
+    "technical_capacity_status",
+    "technical_capacity_status_note",
+    "data_gaps"
+   ]
+  },
+  "legal_analysis": "countries/BG.json",
+  "institutions": [
+   "sai-bg",
+   "inst-a81e7a7442fd"
+  ],
+  "audit_cases": [
+   "audit-1d4b695333b8",
+   "audit-6d6388416d00"
+  ],
+  "sources": [
+   "src-802b617f04c2",
+   "src-9f2c6191cf96",
+   "src-0fed2e66262a",
+   "src-bd9952002247",
+   "src-92f1be13b2b4",
+   "src-ee14c00aa0d8",
+   "src-a0011b43a350",
+   "src-6ea38c762b25",
+   "src-ab3ed51c00bb",
+   "src-aeea876559c5",
+   "src-6267ffc3f29a",
+   "src-0d2910e737e7",
+   "src-47ea0b91f34b"
+  ],
+  "lang": "it"
+ }
+}

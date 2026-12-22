@@ -1,0 +1,111 @@
+{
+ "code": "NO",
+ "name": "Norvegia",
+ "identity": {
+  "code": "NO",
+  "name": "Norvegia",
+  "institution": "Riksrevisjonen – Office of the Auditor General",
+  "website": "https://www.riksrevisjonen.no/en/",
+  "scope": "benchmark",
+  "country_code": "NO",
+  "as_of": "2026-12-22",
+  "model_label": "Benchmark: consultare il mandato narrativo",
+  "case_count": 0
+ },
+ "mandate": {
+  "text": "Audit e sorveglianza del settore statale per il Parlamento; nessuna giurisdizione contabile propria.",
+  "jurisdictional_function": null,
+  "ex_ante_audit": null,
+  "parliamentary_oversight_structure": null,
+  "national_sai_central": true,
+  "national_sai_regional": null,
+  "national_sai_local": null,
+  "national_sai_municipalities": null,
+  "matrix_source": null,
+  "territorial_matrix_note": "Benchmark extra UE; modello territoriale descritto in forma narrativa."
+ },
+ "powers_and_actions": {
+  "text": "Rapporti e raccomandazioni, controllo parlamentare e follow-up; rinvio alle competenti autorità se necessario."
+ },
+ "citizen_access": {
+  "contact_url": "https://www.riksrevisjonen.no/en/contact/",
+  "citizen_route": "Contatto ufficiale: postmottak@riksrevisjonen.no; +47 22 24 10 00. Il sito indica un canale Tips oss per irregolarità nell'amministrazione statale; verificare condizioni di riservatezza.",
+  "directory_url": null
+ },
+ "territorial": {
+  "text": "Audit delle risorse statali per lo Storting; uffici in Oslo, Bergen, Bodø, Hamar, Kristiansand, Tromsø e Trondheim non equivalgono a SAI regionali. Audit comunali: ordinamento distinto, da censire."
+ },
+ "procurement": {
+  "text": "Audit della gestione statale può coprire digitalizzazione e approvvigionamenti; verificare ciascuna procedura.",
+  "premarket_type": "not_mapped",
+  "premarket_legal": "Fuori dal perimetro della matrice giuridica UE-27; consultare la scheda procurement e approfondire la normativa nazionale."
+ },
+ "technical_capacity": {
+  "itwg_member": true,
+  "itwg_note": "Membro nell’elenco EUROSAI ITWG consultato; accesso documentato a una rete di cooperazione e metodologie. Non è prova di personale interno o capacità di confronto TCO.",
+  "declared_and_structure": "La strategia 2025–27 prevede tecnologia, dati, AI e analisi costi-benefici degli investimenti dell’ufficio. Non verificato organico dedicato di IT audit o capacità di confronto TCO OSS nei soggetti auditati.",
+  "observed_activity": "Nessun caso ICT specifico individuato; la capacità esercitata resta non verificata.",
+  "status": "demonstrated_activity_or_network",
+  "status_note": "Indicatore descrittivo basato sulle fonti citate; non una misura di maturità né di capacità specifica OSS/TCO. Consultare il testo della scheda; può riferirsi a una struttura, un singolo specialista o esperienza documentata."
+ },
+ "gaps": {
+  "research_priorities": "Audit ICT specifici e disciplina comunale non ancora verificati in dettaglio; non significa assenza.",
+  "data_gaps": "Audit ICT specifici e disciplina comunale non ancora verificati in dettaglio; non significa assenza."
+ },
+ "os1st": {
+  "source_dataset": {
+   "dataset": "eu-public-audit-kb-2026-12-22",
+   "pointer": "site/data/dataset.json#/countries/29",
+   "original_key_order": [
+    "code",
+    "country",
+    "institution",
+    "website",
+    "contact_url",
+    "citizen_route",
+    "territorial",
+    "mandate",
+    "intervention",
+    "procurement",
+    "gaps",
+    "scope",
+    "country_code",
+    "as_of",
+    "jurisdictional_function",
+    "ex_ante_audit",
+    "parliamentary_oversight_structure",
+    "national_sai_central",
+    "national_sai_regional",
+    "national_sai_local",
+    "national_sai_municipalities",
+    "mandate_matrix_source",
+    "territorial_matrix_note",
+    "model_label",
+    "directory_url",
+    "itwg_member",
+    "itwg_note",
+    "premarket_type",
+    "premarket_legal",
+    "technical_capabilities",
+    "technical_observed",
+    "case_count",
+    "technical_capacity_status",
+    "technical_capacity_status_note",
+    "data_gaps"
+   ]
+  },
+  "legal_analysis": null,
+  "institutions": [
+   "sai-no"
+  ],
+  "audit_cases": [],
+  "sources": [
+   "src-2a8bc2925273",
+   "src-f0d4797cb8ac",
+   "src-32590b373db5",
+   "src-8c72038fea91",
+   "src-870beb8c7f12"
+  ],
+  "lang": "it"
+ }
+}

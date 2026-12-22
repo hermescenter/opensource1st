@@ -1,0 +1,126 @@
+{
+ "code": "LV",
+ "name": "Lettonia",
+ "identity": {
+  "code": "LV",
+  "name": "Lettonia",
+  "institution": "Latvijas Republikas Valsts kontrole — State Audit Office (SAO)",
+  "website": "https://www.lrvk.gov.lv/en",
+  "jurisdiction_model": "Istituzione suprema collegiale con Auditor General, senza funzione giudicante generale; eccezionale potere legale di recupero delle perdite amministrative.",
+  "scope": "EU27",
+  "country_code": "LV",
+  "as_of": "2026-12-22",
+  "model_label": "Senza funzione giurisdizionale generale",
+  "case_count": 1
+ },
+ "mandate": {
+  "text": "Costituzione, State Audit Office Law 2002: audit finanziario, di conformità e performance su Stato, enti e risorse locali, appalti e beneficiari pubblici.",
+  "jurisdictional_function": false,
+  "ex_ante_audit": false,
+  "parliamentary_oversight_structure": false,
+  "national_sai_central": true,
+  "national_sai_regional": true,
+  "national_sai_local": true,
+  "national_sai_municipalities": true,
+  "matrix_source": "https://op.europa.eu/webpub/eca/book-state-audit/en/",
+  "territorial_matrix_note": "Flag ECA 2024 sul perimetro del SAI nazionale; false non significa assenza di controllo territoriale. Per ECA riguarda solo fondi UE. Soglie, deroghe e competenze concorrenti sono descritte separatamente nelle schede."
+ },
+ "powers_and_actions": {
+  "text": "Raccomandazioni, obbligo di monitorare il seguito, rapporti a Saeima e governo; notifica ad autorità di enforcement per violazioni. Può attivare recupero perdite al bilancio statale o locale individuate da audit causate da malpractice, se responsabile non risarcisce volontariamente e l'ente o suo superiore non provvede: non confondere con giurisdizione contabile ordinaria."
+ },
+ "citizen_access": {
+  "contact_url": "https://lrvk.gov.lv/en/contacts",
+  "contact_details": "pasts@lrvk.gov.lv; Skanstes iela 50, Riga LV-1013; tel +371 2328 2272. Auditor General e membri del consiglio ricevono su appuntamento il lunedì.",
+  "citizen_route": "Contatti diretti tramite email e appuntamento; il Public Cooperation Council coinvolge cittadini nell'individuazione delle tematiche di audit e ne segue l'inclusione; canale whistleblowing distinto, consultabile sul sito. La selezione è basata sui rischi e non è obbligata dal singolo esposto.",
+  "directory_url": "https://www.lrvk.gov.lv/en/about-us/sao-of-latvia/structure"
+ },
+ "territorial": {
+  "text": "Mandato nazionale pieno su bilanci e proprietà statali e municipali, società pubbliche e anche soggetti privati che gestiscono risorse o appalti pubblici; struttura funzionale di dipartimenti a Riga, non corte separata per ogni comune. Il profilo ECA 2024 riporta 36 municipi e 7 major cities, da aggiornare se riformati.",
+  "directory": "https://www.lrvk.gov.lv/en/about-us/sao-of-latvia/structure"
+ },
+ "procurement": {
+  "text": "Public Procurement Office (IUB) fornisce guida su pianificazione e consultazione; riforma 2026 da verificare per entrata in vigore e soglie. Il precedente cloud 2025 esamina proprio calcolo risparmi, scelta di cloud nazionale/privato, criteri per fornitori locali o stranieri, capacità e sicurezza.",
+  "premarket_type": "conditional",
+  "premarket_legal": "Legge appalti §§18 e 41: consultazione preliminare qualificata può incidere sul regime di procedure con unica offerta/concorrente; non obbligo generale software. Sintesi della matrice OpenSource1st, da confermare sui testi primari applicabili al caso concreto."
+ },
+ "technical_capacity": {
+  "declared_and_structure": "Il SAO offre ad altri SAI supporto specialistico per audit dei sistemi informatici e miglioramento delle relative metodologie. Nel caso cloud 2025, confronta ricorso a fornitori esteri, domestici e data centre pubblici, e rileva l’assenza di criteri costi/risparmi: evidenza particolarmente pertinente alla scelta strategica di mercato. Non statistiche on staff/esperti o metodo/caso di TCO completo fra OSS e Big Tech/locali.",
+  "itwg_member": true,
+  "itwg_note": "Membro nell’elenco EUROSAI ITWG consultato; accesso documentato a una rete di cooperazione e metodologie. Non è prova di personale interno o capacità di confronto TCO.",
+  "observed_activity": "Rapporti rilevanti documentati: Implementing cloud computing in state administration requires a clear strategy, coordination and practical support (2025). Questi provano almeno l’attività descritta, non presenza di specialisti o capacità uniforme in ogni ente territoriale.",
+  "status": "documented_team_or_specialist",
+  "status_note": "Indicatore descrittivo basato sulle fonti citate; non una misura di maturità né di capacità specifica OSS/TCO. Consultare il testo della scheda; può riferirsi a una struttura, un singolo specialista o esperienza documentata."
+ },
+ "gaps": {
+  "research_priorities": "Verificare canale esterno di segnalazione, art. e versione consolidata appalti dopo riforma 2026, scaricare integralmente il report cloud in lettone per eventuali marchi nominati. Nessun confronto monetario specifico USA-OSS verificato.",
+  "data_gaps": "Verificare canale esterno di segnalazione, art. e versione consolidata appalti dopo riforma 2026, scaricare integralmente il report cloud in lettone per eventuali marchi nominati. Nessun confronto monetario specifico USA-OSS verificato."
+ },
+ "os1st": {
+  "source_dataset": {
+   "dataset": "eu-public-audit-kb-2026-12-22",
+   "pointer": "site/data/dataset.json#/countries/14",
+   "original_key_order": [
+    "code",
+    "country",
+    "institution",
+    "website",
+    "contact_url",
+    "contact_details",
+    "citizen_route",
+    "territorial",
+    "territorial_directory",
+    "jurisdiction_model",
+    "mandate",
+    "intervention",
+    "procurement",
+    "gaps",
+    "technical_capabilities",
+    "scope",
+    "country_code",
+    "as_of",
+    "jurisdictional_function",
+    "ex_ante_audit",
+    "parliamentary_oversight_structure",
+    "national_sai_central",
+    "national_sai_regional",
+    "national_sai_local",
+    "national_sai_municipalities",
+    "mandate_matrix_source",
+    "territorial_matrix_note",
+    "model_label",
+    "directory_url",
+    "itwg_member",
+    "itwg_note",
+    "premarket_type",
+    "premarket_legal",
+    "technical_observed",
+    "case_count",
+    "technical_capacity_status",
+    "technical_capacity_status_note",
+    "data_gaps"
+   ]
+  },
+  "legal_analysis": "countries/LV.json",
+  "institutions": [
+   "sai-lv",
+   "inst-1c39603c0f6f"
+  ],
+  "audit_cases": [
+   "audit-03e752cb6ffd"
+  ],
+  "sources": [
+   "src-dd88fdd7acf6",
+   "src-83b9a3beeb95",
+   "src-677303b586d8",
+   "src-1b5d15e5aad6",
+   "src-095f7a3a08a0",
+   "src-f7c0dd244f6b",
+   "src-272d56938d4d",
+   "src-52eeddb025bc",
+   "src-1448d1b15630",
+   "src-9e943a3fd843",
+   "src-4aa6d9c2d3be"
+  ],
+  "lang": "it"
+ }
+}

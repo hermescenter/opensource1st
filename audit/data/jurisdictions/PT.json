@@ -1,0 +1,121 @@
+{
+ "code": "PT",
+ "name": "Portogallo",
+ "identity": {
+  "code": "PT",
+  "name": "Portogallo",
+  "institution": "Tribunal de Contas",
+  "website": "https://www.tcontas.pt",
+  "scope": "EU27",
+  "country_code": "PT",
+  "as_of": "2026-12-22",
+  "model_label": "Con funzione giurisdizionale (ECA 2024)",
+  "case_count": 3
+ },
+ "mandate": {
+  "text": "Modello giurisdizionale: giudice finanziario e controllo esterno. Controllo preventivo (fiscalização prévia o visto per i contratti soggetti per legge), concomitante e successivo, audit finanziari e di performance, responsabilità finanziaria.",
+  "jurisdictional_function": true,
+  "ex_ante_audit": true,
+  "parliamentary_oversight_structure": false,
+  "national_sai_central": true,
+  "national_sai_regional": true,
+  "national_sai_local": true,
+  "national_sai_municipalities": true,
+  "matrix_source": "https://op.europa.eu/webpub/eca/book-state-audit/en/",
+  "territorial_matrix_note": "Flag ECA 2024 sul perimetro del SAI nazionale; false non significa assenza di controllo territoriale. Per ECA riguarda solo fondi UE. Soglie, deroghe e competenze concorrenti sono descritte separatamente nelle schede."
+ },
+ "powers_and_actions": {
+  "text": "Possibile rifiuto del visto nei casi di legge; audit e raccomandazioni, accertamenti e procedimenti di responsabilità finanziaria con sanzioni e/o reintegrazione, trasmissione al Ministério Público. Denuncia utile per analisi del rischio, audit programmati o in corso e indagini sui fatti segnalati."
+ },
+ "citizen_access": {
+  "contact_url": "https://econtas.tcontas.pt/denuncias/",
+  "citizen_route": "Canale dedicato Denúncias de infrações financeiras: persone fisiche e giuridiche possono presentare una segnalazione; preferibile identificarsi, segnalazioni anonime possono essere considerate se credibili. Modulo online, posta, email ST@tcontas.pt (centrale), ST.SAM@tcontas.pt (Madeira), SRA@tcontas.pt (Azzorre).",
+  "directory_url": null
+ },
+ "territorial": {
+  "text": "Sede centrale a Lisbona e sezioni regionali delle Azzorre e Madeira; competenza su Stato, regioni autonome, amministrazioni locali e altri soggetti previsti dalla legge."
+ },
+ "procurement": {
+  "text": "La disciplina dei contratti pubblici e delle acquisizioni ICT comprende requisiti di istruttoria e, nel perimetro applicabile, parere preventivo per spese ICT e comparazione delle alternative anche open source (D.L. 107/2012 e successive modifiche; aggiornamento puntuale necessario). Il parametro comprende costo totale e adeguatezza, non un obbligo generalizzato di OSS.",
+  "premarket_type": "conditional_comparative",
+  "premarket_legal": "DL 107/2012 artt. 4–4-B modificato da DL 33/2026: valutazione OSS/TCO e parere preventivo nei casi coperti; DL 177/2026: sperimentazioni ICT. Soglie ed esenzioni rilevanti. Sintesi della matrice OpenSource1st, da confermare sui testi primari applicabili al caso concreto."
+ },
+ "technical_capacity": {
+  "declared_and_structure": "Il regolamento dei servizi (art. 6) consente gruppi interdisciplinari temporanei di progetto/audit. Profilo istituzionale della giudice Vaz Antunes documenta audit con specialisti e impiego di COBIT. Il Departamento de Sistemas e Tecnologias de Informação è invece supporto strumentale interno e non prova di un team di audit IT. Evidenza di analisi dei sistemi informativi, costi Oracle/SAP, procedure e interoperabilità nei rapporti 8/2024 e Azzorre 2025. Non provata capacità di confronto OSS/fornitori nazionali rispetto a Big Tech USA.",
+  "itwg_member": true,
+  "itwg_note": "Membro nell’elenco EUROSAI ITWG consultato; accesso documentato a una rete di cooperazione e metodologie. Non è prova di personale interno o capacità di confronto TCO.",
+  "observed_activity": "Rapporti rilevanti documentati: Relatório 8/2024 — finanziamenti per digitalizzazione e sistemi informativi della finanza pubblica (2024); Relatório 25/2015 — Sistema Nacional de Compras Públicas (2015). Questi provano almeno l’attività descritta, non presenza di specialisti o capacità uniforme in ogni ente territoriale.",
+  "status": "demonstrated_activity_or_network",
+  "status_note": "Indicatore descrittivo basato sulle fonti citate; non una misura di maturità né di capacità specifica OSS/TCO. Consultare il testo della scheda; può riferirsi a una struttura, un singolo specialista o esperienza documentata."
+ },
+ "gaps": {
+  "research_priorities": "Ricercare decisioni di fiscalização prévia su acquisti ICT e pronunce sulla verifica delle soluzioni OSS; verificare testo consolidato dei requisiti ICT e soglie 2026.",
+  "data_gaps": "Ricercare decisioni di fiscalização prévia su acquisti ICT e pronunce sulla verifica delle soluzioni OSS; verificare testo consolidato dei requisiti ICT e soglie 2026."
+ },
+ "os1st": {
+  "source_dataset": {
+   "dataset": "eu-public-audit-kb-2026-12-22",
+   "pointer": "site/data/dataset.json#/countries/20",
+   "original_key_order": [
+    "code",
+    "country",
+    "institution",
+    "website",
+    "contact_url",
+    "citizen_route",
+    "territorial",
+    "mandate",
+    "intervention",
+    "procurement",
+    "gaps",
+    "technical_capabilities",
+    "scope",
+    "country_code",
+    "as_of",
+    "jurisdictional_function",
+    "ex_ante_audit",
+    "parliamentary_oversight_structure",
+    "national_sai_central",
+    "national_sai_regional",
+    "national_sai_local",
+    "national_sai_municipalities",
+    "mandate_matrix_source",
+    "territorial_matrix_note",
+    "model_label",
+    "directory_url",
+    "itwg_member",
+    "itwg_note",
+    "premarket_type",
+    "premarket_legal",
+    "technical_observed",
+    "case_count",
+    "technical_capacity_status",
+    "technical_capacity_status_note",
+    "data_gaps"
+   ]
+  },
+  "legal_analysis": "countries/PT.json",
+  "institutions": [
+   "sai-pt"
+  ],
+  "audit_cases": [
+   "audit-8fe7d8eb4175",
+   "audit-752dc80036f0",
+   "audit-fc1f18fae98e"
+  ],
+  "sources": [
+   "src-474b94ab1116",
+   "src-4147e4a08882",
+   "src-df76a10f10ae",
+   "src-ad9669e8a1cc",
+   "src-c65c372fb511",
+   "src-85bd3dbd3698",
+   "src-a809b9457527",
+   "src-039328bd39ee",
+   "src-2f1e89d48add",
+   "src-08f24aee4b1d",
+   "src-3cb13325a88f"
+  ],
+  "lang": "it"
+ }
+}

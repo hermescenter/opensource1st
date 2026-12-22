@@ -1,0 +1,146 @@
+{
+ "code": "DE",
+ "name": "Germania",
+ "identity": {
+  "code": "DE",
+  "name": "Germania",
+  "institution": "Bundesrechnungshof",
+  "website": "https://bundesrechnungshof.de",
+  "scope": "EU27",
+  "country_code": "DE",
+  "as_of": "2026-12-22",
+  "model_label": "Senza funzione giurisdizionale generale",
+  "case_count": 4
+ },
+ "mandate": {
+  "text": "Controllo esterno indipendente della regolarità ed economicità finanziaria federale (art. 114 Grundgesetz). Membri con indipendenza giudiziaria, ma l'organo non esercita giurisdizione contabile. Verifica anche soggetti esterni al bilancio nei casi di legge.",
+  "jurisdictional_function": false,
+  "ex_ante_audit": false,
+  "parliamentary_oversight_structure": false,
+  "national_sai_central": true,
+  "national_sai_regional": false,
+  "national_sai_local": false,
+  "national_sai_municipalities": false,
+  "matrix_source": "https://op.europa.eu/webpub/eca/book-state-audit/en/",
+  "territorial_matrix_note": "Flag ECA 2024 sul perimetro del SAI nazionale; false non significa assenza di controllo territoriale. Per ECA riguarda solo fondi UE. Soglie, deroghe e competenze concorrenti sono descritte separatamente nelle schede."
+ },
+ "powers_and_actions": {
+  "text": "Relazioni, raccomandazioni, osservazioni e follow-up; comunicazione a Bundestag, Bundesrat, Governo; controllo parlamentare e atti gestionali conseguenti, non annullamento diretto dell'appalto o condanna al risarcimento."
+ },
+ "citizen_access": {
+  "contact_url": "https://bundesrechnungshof.de/ueber-uns/was-wir-tun/pruefungsanregungen",
+  "citizen_route": "Chiunque può trasmettere suggerimenti di audit e informazioni su possibili sprechi (eingaben@brh.bund.de). Nessun diritto all'avvio di un audit. Per le amministrazioni locali occorre rivolgersi all'organo competente del Land.",
+  "directory_url": "https://rechnungshof.baden-wuerttemberg.de/ueber-uns/zusammenarbeit-mit-anderen-rechnungshoefen/links-zu-anderen-rechnungshoefen/"
+ },
+ "territorial": {
+  "text": "Bundesrechnungshof federale e Landesrechnungshöfe autonomi per i 16 Länder; competenze comunali diversificate. In Renania-Palatinato il Rechnungshof verifica direttamente gli enti maggiori, mentre altri enti vengono controllati dai Gemeindeprüfungsämter dei circondari. Indice dei Länder: https://bundesrechnungshof.de/ueber-uns/was-wir-tun/landesrechnungshoefe ; esempio comunale: https://rechnungshof.rlp.de/ueber-den-rechnungshof/aufgaben/kommunalpruefung-und-kommunalbericht"
+ },
+ "procurement": {
+  "text": "§7(2) Bundeshaushaltsordnung: analisi di economicità per le misure finanziariamente rilevanti; anche per l'IT devono essere considerate alternative ed esplicitate esclusioni. §16a EGovG prevede una preferenza qualificata OSS per il procurement federale; non equivale a divieto di software proprietario e non determina automaticamente la legislazione di tutti i Länder.",
+  "premarket_type": "qualified_priority",
+  "premarket_legal": "EGovG §16a: priorità qualificata OSS e standard aperti federali. §7(2) BHO: analisi di economicità. Ordinamenti dei Länder distinti. Sintesi della matrice OpenSource1st, da confermare sui testi primari applicabili al caso concreto."
+ },
+ "technical_capacity": {
+  "declared_and_structure": "Competenze verificate: la pagina carriere del Bundesrechnungshof documenta profili di revisori IT e digitale, anche con formazione STEM, esperienza professionale e sviluppo continuo, e data analyst. Il piano organizzativo pubblicato per gennaio 2027 prevede aree VII 3 (IT centrale, dati, IA e laboratorio dati) e VII 4 (ICT, sicurezza delle informazioni e cyber); è una struttura annunciata, non ancora in vigore al 22 dicembre 2026. Gli audit dei Länder su Microsoft/OSS e Phoenix e l'audit federale sul business case IA dimostrano capacità di scrutinio tecnico-economico. Disponibilità di esperti OSS e benchmark TCO di mercato presso ciascun Land/comune non verificata; non estendere capacità da uno all'altro.",
+  "itwg_member": true,
+  "itwg_note": "Membro nell’elenco EUROSAI ITWG consultato; accesso documentato a una rete di cooperazione e metodologie. Non è prova di personale interno o capacità di confronto TCO.",
+  "observed_activity": "Rapporti rilevanti documentati: Jahresbericht 2001 – Einsatz von Open Source Software (Beitrag 20) (2001); Denkschrift 2022 – Digitale Souveränität stärken (Beitrag 6) (2022); KI-Information der Bundesregierung – Teil 2 (2025); Jahresbericht 2026 – Dataport / Phoenix (2026). Questi provano almeno l’attività descritta, non presenza di specialisti o capacità uniforme in ogni ente territoriale.",
+  "status": "documented_team_or_specialist",
+  "status_note": "Indicatore descrittivo basato sulle fonti citate; non una misura di maturità né di capacità specifica OSS/TCO. Consultare il testo della scheda; può riferirsi a una struttura, un singolo specialista o esperienza documentata."
+ },
+ "gaps": {
+  "research_priorities": "Completare una mappatura delle competenze comunali e norme di procurement per tutti i Länder; aggiornare la comparazione dei costi citata nel 2001.",
+  "data_gaps": "Completare una mappatura delle competenze comunali e norme di procurement per tutti i Länder; aggiornare la comparazione dei costi citata nel 2001."
+ },
+ "os1st": {
+  "source_dataset": {
+   "dataset": "eu-public-audit-kb-2026-12-22",
+   "pointer": "site/data/dataset.json#/countries/10",
+   "original_key_order": [
+    "code",
+    "country",
+    "institution",
+    "website",
+    "contact_url",
+    "citizen_route",
+    "territorial",
+    "mandate",
+    "intervention",
+    "procurement",
+    "gaps",
+    "technical_capabilities",
+    "scope",
+    "country_code",
+    "as_of",
+    "jurisdictional_function",
+    "ex_ante_audit",
+    "parliamentary_oversight_structure",
+    "national_sai_central",
+    "national_sai_regional",
+    "national_sai_local",
+    "national_sai_municipalities",
+    "mandate_matrix_source",
+    "territorial_matrix_note",
+    "model_label",
+    "directory_url",
+    "itwg_member",
+    "itwg_note",
+    "premarket_type",
+    "premarket_legal",
+    "technical_observed",
+    "case_count",
+    "technical_capacity_status",
+    "technical_capacity_status_note",
+    "data_gaps"
+   ]
+  },
+  "legal_analysis": "countries/DE.json",
+  "institutions": [
+   "sai-de",
+   "inst-ce1082e1e565",
+   "inst-ea8f01471410",
+   "inst-8cb3dd44fc2d",
+   "inst-6cf06ceb9b27",
+   "inst-1745e7cebb8e",
+   "inst-8768752972d0",
+   "inst-32fa8462ec8c",
+   "inst-1736c03a8e14",
+   "inst-c10e08931f96",
+   "inst-6186d25e41f1",
+   "inst-47c307f655fc",
+   "inst-b8d460189864",
+   "inst-534570fd35d0",
+   "inst-3663d3e3e78b",
+   "inst-0e729494707e",
+   "inst-5cc50bc92f65",
+   "inst-851996e66ae4"
+  ],
+  "audit_cases": [
+   "audit-262575e3ae32",
+   "audit-4722069518ae",
+   "audit-830193775fd3",
+   "audit-fac049b1a7a5"
+  ],
+  "sources": [
+   "src-e4d31d062bca",
+   "src-1ea15c7fac40",
+   "src-b278dec07a4c",
+   "src-710d56c5d480",
+   "src-405f465b07f4",
+   "src-80d8b25a2174",
+   "src-a26423c5ad29",
+   "src-3e8ab258935b",
+   "src-87f306b00b59",
+   "src-9f83d0cbfa5a",
+   "src-547a62dd0045",
+   "src-a17e399db33d",
+   "src-6f53fffe9fc7",
+   "src-d5daba49ceca",
+   "src-a3eea1545c09",
+   "src-5da9bb113b69",
+   "src-1107b69f9c97",
+   "src-1c54d8b11d05"
+  ],
+  "lang": "it"
+ }
+}

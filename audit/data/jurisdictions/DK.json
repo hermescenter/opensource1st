@@ -1,0 +1,126 @@
+{
+ "code": "DK",
+ "name": "Danimarca",
+ "identity": {
+  "code": "DK",
+  "name": "Danimarca",
+  "institution": "Rigsrevisionen",
+  "website": "https://www.uk.rigsrevisionen.dk/",
+  "scope": "EU27",
+  "country_code": "DK",
+  "as_of": "2026-12-22",
+  "model_label": "Senza funzione giurisdizionale generale",
+  "case_count": 3
+ },
+ "mandate": {
+  "text": "Revisione pubblica finanziaria e di performance indipendente e collegata al Parlamento, senza poteri contenziosi.",
+  "jurisdictional_function": false,
+  "ex_ante_audit": false,
+  "parliamentary_oversight_structure": true,
+  "national_sai_central": true,
+  "national_sai_regional": true,
+  "national_sai_local": false,
+  "national_sai_municipalities": false,
+  "matrix_source": "https://op.europa.eu/webpub/eca/book-state-audit/en/",
+  "territorial_matrix_note": "Flag ECA 2024 sul perimetro del SAI nazionale; false non significa assenza di controllo territoriale. Per ECA riguarda solo fondi UE. Soglie, deroghe e competenze concorrenti sono descritte separatamente nelle schede."
+ },
+ "powers_and_actions": {
+  "text": "Segnalazioni ai Statsrevisorerne, risposta ministeriale e follow-up dei rilievi. Si applicano standard di audit pubblico anche ad audit di altri revisori dei conti pubblici."
+ },
+ "citizen_access": {
+  "contact_url": "https://www.uk.rigsrevisionen.dk/contact",
+  "citizen_route": "Contatto generale tramite ufficio; non verificato canale dedicato per richieste di audit dei cittadini. Le richieste istituzionali di specifici audit possono provenire dai revisori parlamentari (Statsrevisorerne).",
+  "directory_url": null
+ },
+ "territorial": {
+  "text": "SAI statale, organismi finanziati dallo Stato e alcune verifiche regionali di competenza; non revisore ordinario dei comuni. Questi ultimi nominano revisori certificati autonomi (Act on Local Government §42): https://www.elections.im.dk/local-elections/act-on-local-government-web-accessible ."
+ },
+ "procurement": {
+  "text": "Verifica legalità, sana gestione finanziaria, licenze e procedure di consulenze. Distinguere audit e rimedi di contenzioso procurement.",
+  "premarket_type": "governance",
+  "premarket_legal": "Modello statale per progetti IT e valutazione dei rischi per i progetti centrali interessati; non universale per i comuni. Sintesi della matrice OpenSource1st, da confermare sui testi primari applicabili al caso concreto."
+ },
+ "technical_capacity": {
+  "declared_and_structure": "Il sito ufficiale documenta ufficio dedicato all'IT audit; il bilancio 2023 identifica il 16° ufficio di IT audit trasversale. Inserzione della stessa Rigsrevisionen del 2018 descrive personale multidisciplinare (tecnici, auditor IT e scienze sociali), controlli IT generali, sicurezza e sistemi complessi di amministrazione/finanza. Audit licenze Microsoft prova capacità di esaminare rischi pecuniari da licenze. Specifica capacità di stimare TCO OSS o fornitori europei non dimostrata; non confondere verifica tecnica di sicurezza con analisi di mercato.",
+  "itwg_member": true,
+  "itwg_note": "Membro nell’elenco EUROSAI ITWG consultato; accesso documentato a una rete di cooperazione e metodologie. Non è prova di personale interno o capacità di confronto TCO.",
+  "observed_activity": "Rapporti rilevanti documentati: Revisionen af statsregnskabet 2014 – software license management (2015); Statens brug af konsulenter (2014). Questi provano almeno l’attività descritta, non presenza di specialisti o capacità uniforme in ogni ente territoriale.",
+  "status": "documented_team_or_specialist",
+  "status_note": "Indicatore descrittivo basato sulle fonti citate; non una misura di maturità né di capacità specifica OSS/TCO. Consultare il testo della scheda; può riferirsi a una struttura, un singolo specialista o esperienza documentata."
+ },
+ "gaps": {
+  "research_priorities": "Verificare i canali per segnalazioni dei cittadini, directory dei revisori comunali e ulteriori rapporti OSS.",
+  "data_gaps": "Verificare i canali per segnalazioni dei cittadini, directory dei revisori comunali e ulteriori rapporti OSS."
+ },
+ "os1st": {
+  "source_dataset": {
+   "dataset": "eu-public-audit-kb-2026-12-22",
+   "pointer": "site/data/dataset.json#/countries/6",
+   "original_key_order": [
+    "code",
+    "country",
+    "institution",
+    "website",
+    "contact_url",
+    "citizen_route",
+    "territorial",
+    "mandate",
+    "intervention",
+    "procurement",
+    "gaps",
+    "technical_capabilities",
+    "scope",
+    "country_code",
+    "as_of",
+    "jurisdictional_function",
+    "ex_ante_audit",
+    "parliamentary_oversight_structure",
+    "national_sai_central",
+    "national_sai_regional",
+    "national_sai_local",
+    "national_sai_municipalities",
+    "mandate_matrix_source",
+    "territorial_matrix_note",
+    "model_label",
+    "directory_url",
+    "itwg_member",
+    "itwg_note",
+    "premarket_type",
+    "premarket_legal",
+    "technical_observed",
+    "case_count",
+    "technical_capacity_status",
+    "technical_capacity_status_note",
+    "data_gaps"
+   ]
+  },
+  "legal_analysis": "countries/DK.json",
+  "institutions": [
+   "sai-dk"
+  ],
+  "audit_cases": [
+   "audit-403207c2dbfe",
+   "audit-960a9679bbaa",
+   "audit-77d63eed7f20"
+  ],
+  "sources": [
+   "src-77118cbc86f2",
+   "src-0438163f0f7a",
+   "src-dcbd272da7e3",
+   "src-32c25acbccb9",
+   "src-d60aec9cf465",
+   "src-e716979c12af",
+   "src-17e3746fd3f5",
+   "src-a833f37e58ad",
+   "src-20fa9a01da8b",
+   "src-d8b6b5bac38f",
+   "src-e0380dfbdb1b",
+   "src-67afbc46c788",
+   "src-ecc17a7fcfd1",
+   "src-a34187238d4e",
+   "src-763b2e518ec9",
+   "src-a1d61a63c786"
+  ],
+  "lang": "it"
+ }
+}

@@ -1,0 +1,113 @@
+{
+ "code": "IS",
+ "name": "Islanda",
+ "identity": {
+  "code": "IS",
+  "name": "Islanda",
+  "institution": "Ríkisendurskoðun – Icelandic National Audit Office",
+  "website": "https://ren.is/english.html",
+  "scope": "benchmark",
+  "country_code": "IS",
+  "as_of": "2026-12-22",
+  "model_label": "Benchmark: consultare il mandato narrativo",
+  "case_count": 2
+ },
+ "mandate": {
+  "text": "Auditor General con audit finanziario e di performance dello Stato; organismo di controllo, non giurisdizione risarcitoria.",
+  "jurisdictional_function": null,
+  "ex_ante_audit": null,
+  "parliamentary_oversight_structure": null,
+  "national_sai_central": true,
+  "national_sai_regional": null,
+  "national_sai_local": null,
+  "national_sai_municipalities": null,
+  "matrix_source": null,
+  "territorial_matrix_note": "Benchmark extra UE; modello territoriale descritto in forma narrativa."
+ },
+ "powers_and_actions": {
+  "text": "Audit ex officio, rapporti e raccomandazioni indirizzati alle amministrazioni e al Parlamento."
+ },
+ "citizen_access": {
+  "contact_url": "https://ren.is/english.html",
+  "citizen_route": "Domande sui compiti e attività: postur@rikisendurskodun.is, +354 448 8800. Non verificato un diritto individuale a richiedere un audit.",
+  "directory_url": null
+ },
+ "territorial": {
+  "text": "Controllo delle finanze dello Stato, istituzioni e imprese statali su mandato dell'Althingi; livello comunale separato da approfondire."
+ },
+ "procurement": {
+  "text": "L'ufficio ha aperto di propria iniziativa una verifica amministrativa sugli acquisti di ICT ai sensi della legge 46/2016.",
+  "premarket_type": "not_mapped",
+  "premarket_legal": "Fuori dal perimetro della matrice giuridica UE-27; consultare la scheda procurement e approfondire la normativa nazionale."
+ },
+ "technical_capacity": {
+  "itwg_member": true,
+  "itwg_note": "Membro nell’elenco EUROSAI ITWG consultato; accesso documentato a una rete di cooperazione e metodologie. Non è prova di personale interno o capacità di confronto TCO.",
+  "declared_and_structure": "Audit pubblico sugli acquisti IT documentato; organico IT, qualifiche individuali e accesso a specialisti esterni non verificati. Non attribuire confronto OSS sulla base del solo titolo del rapporto Microsoft.",
+  "observed_activity": "Rapporti rilevanti documentati: Innkaup ríkisaðila á upplýsingatækni (hraðúttekt) – Acquisti IT degli enti statali, audit rapido (2025); Samningur ríkisins við Microsoft – Contratto dello Stato con Microsoft (2023). Questi provano almeno l’attività descritta, non presenza di specialisti o capacità uniforme in ogni ente territoriale.",
+  "status": "demonstrated_activity_or_network",
+  "status_note": "Indicatore descrittivo basato sulle fonti citate; non una misura di maturità né di capacità specifica OSS/TCO. Consultare il testo della scheda; può riferirsi a una struttura, un singolo specialista o esperienza documentata."
+ },
+ "gaps": {
+  "research_priorities": "Casi Microsoft e procurement: testo integrale non accessibile mediante ricerca; approfondire risultati e contatto specifico per segnalazioni; audit municipali.",
+  "data_gaps": "Casi Microsoft e procurement: testo integrale non accessibile mediante ricerca; approfondire risultati e contatto specifico per segnalazioni; audit municipali."
+ },
+ "os1st": {
+  "source_dataset": {
+   "dataset": "eu-public-audit-kb-2026-12-22",
+   "pointer": "site/data/dataset.json#/countries/28",
+   "original_key_order": [
+    "code",
+    "country",
+    "institution",
+    "website",
+    "contact_url",
+    "citizen_route",
+    "territorial",
+    "mandate",
+    "intervention",
+    "procurement",
+    "gaps",
+    "scope",
+    "country_code",
+    "as_of",
+    "jurisdictional_function",
+    "ex_ante_audit",
+    "parliamentary_oversight_structure",
+    "national_sai_central",
+    "national_sai_regional",
+    "national_sai_local",
+    "national_sai_municipalities",
+    "mandate_matrix_source",
+    "territorial_matrix_note",
+    "model_label",
+    "directory_url",
+    "itwg_member",
+    "itwg_note",
+    "premarket_type",
+    "premarket_legal",
+    "technical_capabilities",
+    "technical_observed",
+    "case_count",
+    "technical_capacity_status",
+    "technical_capacity_status_note",
+    "data_gaps"
+   ]
+  },
+  "legal_analysis": null,
+  "institutions": [
+   "sai-is"
+  ],
+  "audit_cases": [
+   "audit-ad44466954ca",
+   "audit-2d9f6021034b"
+  ],
+  "sources": [
+   "src-3104ce8a5419",
+   "src-a9c991c96c4a",
+   "src-c32c952fb13e",
+   "src-798b96d7fa7a"
+  ],
+  "lang": "it"
+ }
+}

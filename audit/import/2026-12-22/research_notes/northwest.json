@@ -1,0 +1,970 @@
+[
+  {
+    "code": "DE",
+    "country": "Germania",
+    "institution": "Bundesrechnungshof",
+    "website": "https://bundesrechnungshof.de",
+    "contact_url": "https://bundesrechnungshof.de/ueber-uns/was-wir-tun/pruefungsanregungen",
+    "citizen_route": "Chiunque può trasmettere suggerimenti di audit e informazioni su possibili sprechi (eingaben@brh.bund.de). Nessun diritto all'avvio di un audit. Per le amministrazioni locali occorre rivolgersi all'organo competente del Land.",
+    "territorial": "Bundesrechnungshof federale e Landesrechnungshöfe autonomi per i 16 Länder; competenze comunali diversificate. In Renania-Palatinato il Rechnungshof verifica direttamente gli enti maggiori, mentre altri enti vengono controllati dai Gemeindeprüfungsämter dei circondari. Indice dei Länder: https://bundesrechnungshof.de/ueber-uns/was-wir-tun/landesrechnungshoefe ; esempio comunale: https://rechnungshof.rlp.de/ueber-den-rechnungshof/aufgaben/kommunalpruefung-und-kommunalbericht",
+    "mandate": "Controllo esterno indipendente della regolarità ed economicità finanziaria federale (art. 114 Grundgesetz). Membri con indipendenza giudiziaria, ma l'organo non esercita giurisdizione contabile. Verifica anche soggetti esterni al bilancio nei casi di legge.",
+    "intervention": "Relazioni, raccomandazioni, osservazioni e follow-up; comunicazione a Bundestag, Bundesrat, Governo; controllo parlamentare e atti gestionali conseguenti, non annullamento diretto dell'appalto o condanna al risarcimento.",
+    "procurement": "§7(2) Bundeshaushaltsordnung: analisi di economicità per le misure finanziariamente rilevanti; anche per l'IT devono essere considerate alternative ed esplicitate esclusioni. §16a EGovG prevede una preferenza qualificata OSS per il procurement federale; non equivale a divieto di software proprietario e non determina automaticamente la legislazione di tutti i Länder.",
+    "ict_cases": [
+      {
+        "title": "Jahresbericht 2001 – Einsatz von Open Source Software (Beitrag 20)",
+        "year": 2001,
+        "body": "Bayerischer Oberster Rechnungshof",
+        "url": "https://orh.bayern.de/mam/berichte/jahresberichte/archiv/orh-bericht_2001.pdf#page=63",
+        "summary": "Circa il 90% delle postazioni del Land utilizzava Windows nel 2000. Dopo una variazione del modello di licenze Microsoft, il revisore stimò fino a 35 milioni di marchi tedeschi per l'aggiornamento entro luglio 2002. Individuò nell'OSS e nella riduzione della frequenza degli aggiornamenti possibilità di riduzione dei costi e della dipendenza.",
+        "tags": [
+          "oss",
+          "big-tech",
+          "cost",
+          "lock-in"
+        ],
+        "oss_evidence": "Esplicita valutazione di potenziali risparmi rispetto a software Microsoft; stima storica di scenario, non risparmio realizzato.",
+        "premarket_evidence": "Valutazione delle strategie alternative di approvvigionamento e aggiornamento."
+      },
+      {
+        "title": "Denkschrift 2022 – Digitale Souveränität stärken (Beitrag 6)",
+        "year": 2022,
+        "body": "Rechnungshof Baden-Württemberg",
+        "url": "https://rechnungshof.baden-wuerttemberg.de/fileadmin/Denkschriften/Denkschrift_2022_-_Beitrag_Nr._6.pdf",
+        "summary": "Alla luce della forte dipendenza delle circa 75.000 postazioni da Microsoft, rischi sulla sovranità dei dati e fine del supporto, il revisore raccomanda una strategia e un percorso OSS valutando compatibilità e migrazione.",
+        "tags": [
+          "oss",
+          "big-tech",
+          "lock-in"
+        ],
+        "oss_evidence": "Raccomandazione OSS per la sovranità digitale; non dimostrazione di un risparmio netto.",
+        "premarket_evidence": "Esame strategico delle alternative e dei vincoli della migrazione."
+      },
+      {
+        "title": "KI-Information der Bundesregierung – Teil 2",
+        "year": 2025,
+        "body": "Bundesrechnungshof",
+        "url": "https://bundesrechnungshof.de/fileadmin/import/___Alte_Struktur/Downloads/DE/Berichte/2025/ki-information-bundesregierung-teil2-volltext-ki-information-bundesregierung-teil2-volltext.pdf#page=28",
+        "summary": "Audit di iniziative di intelligenza artificiale della comunicazione governativa: ribadito obbligo §7(2) BHO di indagini economiche anche in presenza di indirizzi politici. Occorre valutare alternative, documentare i motivi di esclusione e comparare offerte concorrenti già in pianificazione. L'amministrazione ha ribadito gli obblighi di documentazione.",
+        "tags": [
+          "pre-market",
+          "cost",
+          "ai"
+        ],
+        "oss_evidence": null,
+        "premarket_evidence": "Esplicito riscontro sull'obbligo di valutazioni economiche preparatorie e confronto fra imprese. Fornitore anonimizzato."
+      },
+      {
+        "title": "Jahresbericht 2026 – Dataport / Phoenix",
+        "year": 2026,
+        "body": "Rechnungshof Hamburg",
+        "url": "https://www.hamburg.de/resource/blob/1136702/fea817cea7e98dd41c12b1573eb18107/jahresbericht-2026-pdf-data.pdf#page=78",
+        "summary": "Programma di postazione OSS avviato nel 2019, con costi superiori a 140 milioni di euro a giugno 2024; perdita Dataport 2024 di 28,9 milioni principalmente per svalutazioni. Il revisore evidenzia criticità di governance e realizzazione contrattuale.",
+        "tags": [
+          "oss",
+          "cost",
+          "project-governance"
+        ],
+        "oss_evidence": "Controesempio alla presunzione di convenienza automatica dell'OSS: costo e governance del progetto, non giudizio negativo generale sull'OSS.",
+        "premarket_evidence": "Rilevanza indiretta per valutazione della sostenibilità e fattibilità del progetto."
+      }
+    ],
+    "sources": [
+      {
+        "title": "ECA State Audit handbook 2025",
+        "url": "https://op.europa.eu/webpub/eca/book-state-audit/it/",
+        "kind": "comparative-official"
+      },
+      {
+        "title": "Grundgesetz Art. 114",
+        "url": "https://www.gesetze-im-internet.de/gg/art_114.html",
+        "kind": "law"
+      },
+      {
+        "title": "Bundeshaushaltsordnung",
+        "url": "https://www.gesetze-im-internet.de/bho/BJNR012840969.html",
+        "kind": "law"
+      },
+      {
+        "title": "EGovG §16a",
+        "url": "https://www.gesetze-im-internet.de/egovg/__16a.html",
+        "kind": "law"
+      },
+      {
+        "title": "Landesrechnungshöfe",
+        "url": "https://bundesrechnungshof.de/ueber-uns/was-wir-tun/landesrechnungshoefe",
+        "kind": "directory"
+      },
+      {
+        "title": "Kommunalprüfung Renania-Palatinato",
+        "url": "https://rechnungshof.rlp.de/ueber-den-rechnungshof/aufgaben/kommunalpruefung-und-kommunalbericht",
+        "kind": "official"
+      },
+      {
+        "title": "Karriere – IT und Digitales",
+        "url": "https://bundesrechnungshof.de/karriere",
+        "kind": "official"
+      },
+      {
+        "title": "Organisationsplan – Stand Januar 2027",
+        "url": "https://bundesrechnungshof.de/fileadmin/import/01_Ueber_uns/01_Wer_wir_sind/Organigramm_Bundesrechnungshof__Stand_Januar_2027_.pdf#page=1",
+        "kind": "official"
+      }
+    ],
+    "gaps": "Completare una mappatura delle competenze comunali e norme di procurement per tutti i Länder; aggiornare la comparazione dei costi citata nel 2001.",
+    "technical_capabilities": "Competenze verificate: la pagina carriere del Bundesrechnungshof documenta profili di revisori IT e digitale, anche con formazione STEM, esperienza professionale e sviluppo continuo, e data analyst. Il piano organizzativo pubblicato per gennaio 2027 prevede aree VII 3 (IT centrale, dati, IA e laboratorio dati) e VII 4 (ICT, sicurezza delle informazioni e cyber); è una struttura annunciata, non ancora in vigore al 22 dicembre 2026. Gli audit dei Länder su Microsoft/OSS e Phoenix e l'audit federale sul business case IA dimostrano capacità di scrutinio tecnico-economico. Disponibilità di esperti OSS e benchmark TCO di mercato presso ciascun Land/comune non verificata; non estendere capacità da uno all'altro."
+  },
+  {
+    "code": "AT",
+    "country": "Austria",
+    "institution": "Rechnungshof Österreich",
+    "website": "https://www.rechnungshof.gv.at/",
+    "contact_url": "https://www.rechnungshof.gv.at/rh/home/service/Kontakte.html",
+    "citizen_route": "info@rechnungshof.gv.at, +43 1 711 71 0; Dampfschiffstraße 2, 1030 Wien. Iniziativa partecipativa annuale per suggerire temi dell'audit: https://rechnungshof.gv.at/buergerbeteiligung . La selezione del tema spetta al Rechnungshof. L'organigramma 2026 documenta unità PB-4 dedicata anche alle richieste cittadine.",
+    "territorial": "Controllo federale su Bund, Länder, aggregazioni territoriali e comuni con almeno 10.000 abitanti, oltre a casi speciali per comuni più piccoli; società pubbliche partecipate almeno al 50% o controllate. Esistono ulteriori Landesrechnungshöfe in ciascun Land, con competenza locale variabile. FAQ ufficiali: https://rechnungshof.gv.at/rh/home/fragen-medien/fragen-medien_2/FAQ.html Repertorio ufficiale di collegamenti ai Landesrechnungshöfe e agli organi cittadini: https://www.tirol.gv.at/landtag/landesrechnungshof/links-zu-anderen-kontrolleinrichtungen/ . La FAQ precisa per i comuni minori che l'audit federale dipende da richiesta motivata della giunta regionale o mandato del Landtag nel caso di dinamiche anomale di debiti/garanzie, entro limiti annuali.",
+    "mandate": "Organo esterno con funzioni di controllo di legalità, economicità, efficienza ed efficacia; nessun potere giurisdizionale di condanna. Relazioni ai parlamenti federale e dei Länder, consigli comunali nei rispettivi ambiti.",
+    "intervention": "Audit, raccomandazioni, risposta dell'ente, follow-up, pubblicazione e scrutinio delle assemblee. Non può annullare direttamente una procedura.",
+    "procurement": "La valutazione di economicità e legalità può comprendere IT e scelta del fabbisogno prima della gara; la procedura di ricorso sugli appalti è distinta dal controllo contabile.",
+    "ict_cases": [
+      {
+        "title": "Management der IT-Sicherheit im Land Kärnten",
+        "year": 2024,
+        "body": "Rechnungshof Österreich",
+        "url": "https://www.rechnungshof.gv.at/rh/home/home/2024_2_Kaernten_Management_IT_Kaernten.pdf#page=73",
+        "summary": "Nel quadro della sicurezza IT del Land il revisore raccomanda esplicitamente di verificare necessità e idoneità dei software prima del loro acquisto.",
+        "tags": [
+          "pre-market",
+          "security",
+          "software"
+        ],
+        "oss_evidence": null,
+        "premarket_evidence": "Raccomandazione testuale di verifica di necessità/idoneità prima dell'acquisto."
+      },
+      {
+        "title": "Strategische IT-Planung",
+        "year": 2018,
+        "body": "Salzburger Landesrechnungshof",
+        "url": "https://www.salzburg.gv.at/fileadmin/Dateien/Landesrechnungshof/Berichte/2018_lrhbericht_it_strategie.pdf#page=24",
+        "summary": "Audit della pianificazione IT del Land; documenta scelta di software standard rispetto allo sviluppo interno e priorità OSS per la postazione in relazione ai costi complessivi.",
+        "tags": [
+          "oss",
+          "cost",
+          "pre-market"
+        ],
+        "oss_evidence": "Strategia del soggetto auditato, documentata dal revisore; non risparmio indipendentemente dimostrato.",
+        "premarket_evidence": "Esame della strategia di selezione del software."
+      },
+      {
+        "title": "E-ID",
+        "year": 2023,
+        "body": "Rechnungshof Österreich",
+        "url": "https://www.rechnungshof.gv.at/rh/home/home/2023_7_E-ID.pdf#page=56",
+        "summary": "Esamina giustificazioni di affidamenti senza competizione da parte del fornitore centrale di servizi informatici e insufficiente documentazione; l'audit descrive modifiche della prassi di acquisto nel 2020.",
+        "tags": [
+          "procurement",
+          "competition",
+          "software"
+        ],
+        "oss_evidence": null,
+        "premarket_evidence": "Documentazione delle ragioni per non ricorrere alla concorrenza."
+      }
+    ],
+    "sources": [
+      {
+        "title": "ECA State Audit handbook 2025",
+        "url": "https://op.europa.eu/webpub/eca/book-state-audit/it/",
+        "kind": "comparative-official"
+      },
+      {
+        "title": "Prüfen und Empfehlen",
+        "url": "https://www.rechnungshof.gv.at/rh/home/was-wir-tun/was-wir-tun/Pruefen_und_Empfehlen.html",
+        "kind": "official"
+      },
+      {
+        "title": "FAQ Rechnungshof",
+        "url": "https://rechnungshof.gv.at/rh/home/fragen-medien/fragen-medien_2/FAQ.html",
+        "kind": "official"
+      },
+      {
+        "title": "Bürgerbeteiligung",
+        "url": "https://rechnungshof.gv.at/buergerbeteiligung",
+        "kind": "contact"
+      },
+      {
+        "title": "Organigramma 2026",
+        "url": "https://www.rechnungshof.gv.at/rh/home/wer-wir-sind/RechnungshofOesterreich/RechnungshofOesterreich_1/Organigramm_Rechnungshof_ACA_2026_EN.pdf#page=1",
+        "kind": "official"
+      },
+      {
+        "title": "Geschäftsverteilung – Kompetenzzentrum",
+        "url": "https://rechnungshof.gv.at/rh/home/home_1/home_6/Geschaeftsverteilung_des_Rechnungshofes.pdf#page=10",
+        "kind": "official"
+      },
+      {
+        "title": "Directory Landesrechnungshöfe e organi di controllo cittadini",
+        "url": "https://www.tirol.gv.at/landtag/landesrechnungshof/links-zu-anderen-kontrolleinrichtungen/",
+        "kind": "directory"
+      }
+    ],
+    "gaps": "Verificare i nove Landesrechnungshöfe e norme comunali; non individuato un confronto indipendente e quantificato con una specifica soluzione Big Tech.",
+    "technical_capabilities": "Organigramma ufficiale 1 marzo 2026: divisione audit PI-4 specifica per IT, digitalizzazione e organizzazione; PII-1 costruzioni e procurement; PB-3 analisi dati e nuove tecnologie. Separata unità P-5 digitalizzazione e IT / Kompetenzzentrum für Digitalisierung, con competenze cloud, reti, sicurezza, acquisti e sviluppo software, anche di supporto alle ispezioni gestionali. È una base promettente per il confronto tecnico-economico, confortata dai report Kärnten e Salzburg; non verificato numero di auditor specializzati OSS o comparazione indipendente Big Tech/fornitori locali."
+  },
+  {
+    "code": "NL",
+    "country": "Paesi Bassi",
+    "institution": "Algemene Rekenkamer",
+    "website": "https://www.rekenkamer.nl/",
+    "contact_url": "https://www.rekenkamer.nl/service/contact",
+    "citizen_route": "Il cittadino può suggerire un tema di audit; canale dedicato https://www.rekenkamer.nl/service/contact/hoe-kan-ik-een-suggestie-doen-voor-een-onderzoek-voor-de-algemene-rekenkamer ; tips@rekenkamer.nl. Non è un rimedio per controversie individuali e non impone un audit.",
+    "territorial": "Organo nazionale per amministrazioni centrali e organismi collegati. Ogni comune, provincia e autorità delle acque ha la propria rekenkamer indipendente (possibilità di organi condivisi); suggerimenti e controllo locale, conclusioni al consiglio. Rete e spiegazione dei revisori territoriali: https://www.rekenkamers.nl/wat-zijn-rekenkamers/",
+    "mandate": "Controllo finanziario e di performance dell'amministrazione centrale; collegiale, senza giurisdizione contabile.",
+    "intervention": "Relazioni, raccomandazioni, confronto con ministri e Parlamento; seguimiento pubblico e controllo locale da parte delle assemblee.",
+    "procurement": "Controllo legale e sull'efficienza. Standard aperti del settore pubblico centrale soggetti a politica apply-or-explain nel relativo campo; non implica obbligo generale di OSS. Audit TCO, alternative e rischi dei contratti cloud.",
+    "ict_cases": [
+      {
+        "title": "Dutch central government in the cloud (Dark clouds looming)",
+        "year": 2025,
+        "body": "Algemene Rekenkamer",
+        "url": "https://english.rekenkamer.nl/documents/2025/01/15/dutch-central-government-in-the-cloud",
+        "summary": "1.588 servizi cloud; per il 26% tipo non noto. Per 84 su 126 servizi cloud pubblici rilevanti (67%) mancava la valutazione dei rischi prescritta; oltre metà dei servizi pubblici rilevanti proveniva da Amazon, Microsoft e Google. Esame di tre contratti, incluso Microsoft 365; raccomandazioni su acquisto coordinato, opportunità, rischi e alternative.",
+        "tags": [
+          "big-tech",
+          "cloud",
+          "pre-market",
+          "lock-in"
+        ],
+        "oss_evidence": "Nessun confronto di prezzo OSS dimostrato; forte precedente su dipendenza da tre fornitori USA.",
+        "premarket_evidence": "Mancanza delle valutazioni obbligatorie del rischio e insufficiente ponderazione delle alternative."
+      },
+      {
+        "title": "Open standaarden en opensourcesoftware bij de rijksoverheid",
+        "year": 2011,
+        "body": "Algemene Rekenkamer",
+        "url": "https://www.rekenkamer.nl/binaries/rekenkamer/documenten/rapporten/2011/03/15/open-standaarden-en-opensourcesoftware-bij-de-rijksoverheid/Open%2Bstandaarden%2Ben%2Bopensourcesoftware%2Bbij%2Bde%2Brijksoverheid.pdf#page=13",
+        "summary": "Su richiesta parlamentare, analisi di standard aperti e OSS a livello statale. I casi studiati mostrano risparmi talora significativi, talora piccoli o costi maggiori; evidenza troppo eterogenea per generalizzare. Importanza di valutare l'intero costo di possesso, distinguendo standard aperti e OSS; p. 52 del PDF per i confronti dei casi.",
+        "tags": [
+          "oss",
+          "cost",
+          "pre-market",
+          "open-standards"
+        ],
+        "oss_evidence": "Audit comparato diretto su OSS e costi, esito non univoco. Non estendere i risultati a tutti gli enti locali.",
+        "premarket_evidence": "Fondamentale per confronto TCO tra modelli e alternative."
+      },
+      {
+        "title": "Lessons learned from government ICT projects 2012",
+        "year": 2013,
+        "body": "Algemene Rekenkamer",
+        "url": "https://english.rekenkamer.nl/documents/2013/03/28/lessons-learned-from-government-ict-projects-2012",
+        "summary": "49 progetti ICT statali grandi e ad alto rischio, costi stimati di 2,4 miliardi di euro; problemi ricorrenti su costi, tempi e risultati.",
+        "tags": [
+          "cost",
+          "project-governance"
+        ],
+        "oss_evidence": null,
+        "premarket_evidence": "Indiretto: pianificazione e controllo dei progetti."
+      }
+    ],
+    "sources": [
+      {
+        "title": "ECA State Audit handbook 2025",
+        "url": "https://op.europa.eu/webpub/eca/book-state-audit/it/",
+        "kind": "comparative-official"
+      },
+      {
+        "title": "Performance audit",
+        "url": "https://english.rekenkamer.nl/about-the-netherlands-court-of-audit/what-we-do/performance-audit",
+        "kind": "official"
+      },
+      {
+        "title": "Wat zijn rekenkamers",
+        "url": "https://www.rekenkamers.nl/wat-zijn-rekenkamers/",
+        "kind": "directory"
+      },
+      {
+        "title": "Contatto – tips",
+        "url": "https://www.rekenkamer.nl/actueel/nieuws/2025/05/28/webapp-ons-geld-ontcijferd-vernieuwd",
+        "kind": "contact"
+      },
+      {
+        "title": "Zinnig, zuinig en zorgvuldig – profili auditor",
+        "url": "https://www.rekenkamer.nl/organisatie-algemene-rekenkamer/werken-bij/collegas-aan-het-woord/zinnig-zuinig-en-zorgvuldig",
+        "kind": "official"
+      },
+      {
+        "title": "Hoge Colleges van Staat – organizzazione ICT e analytics",
+        "url": "https://www.tenderned.nl/papi/tenderned-rs-tns/v2/publicaties/448614/documenten/15255080/content#page=2",
+        "kind": "official"
+      }
+    ],
+    "gaps": "Estendere ricerca agli audit comunali, provinciali e water boards; verificare i casi post-2011 sulle comparazioni OSS, e le norme sugli standard aperti con esatte soglie e ambito.",
+    "technical_capabilities": "La Rekenkamer documenta collaborazione tra revisori finanziari, IT e operativi in team multidisciplinari; una direzione di financial audit di circa 30 auditor ricerca anche competenze IT audit e data analytics. Un documento ufficiale di gara 2026 identifica Analytics sotto la direzione Audit en Data e un programma di digitalizzazione presso la direzione Openbaarbestuur en Digitalisering. L'analisi comparativa OSS 2011 e quella cloud 2025 dimostrano capacità effettiva di audit di TCO, mercato e lock-in. Staff OSS specialistico e capacità paragonabili in ogni rekenkamer locale non quantificati."
+  },
+  {
+    "code": "BE",
+    "country": "Belgio",
+    "institution": "Cour des comptes / Rekenhof / Rechnungshof",
+    "website": "https://www.ccrek.be/fr",
+    "contact_url": "https://www.eurosai.org/en/who-we-are/members/Belgium/",
+    "citizen_route": "Corrispondenza generale con il Premier Président, Rue de la Régence 2, 1000 Bruxelles; telefono centrale +32 2 551 81 11 (EUROSAI). L'email international@ccrek.be è per rapporti internazionali, non canale cittadino dedicato. Non verificato un diritto del cittadino di ottenere audit. Dichiarazione sui contatti: https://www.ccrek.be/sites/default/files/PDF/D%C3%A9clarationViePriv%C3%A9e_Visiteurs.pdf#page=2",
+    "territorial": "La stessa Cour des comptes, con due camere linguistiche e 12 membri, controlla Stato federale, Comunità, Regioni, istituzioni pubbliche e Province. Le amministrazioni comunali non rientrano normalmente nel mandato ordinario; vigilanza differenziata per Regione.",
+    "mandate": "Controllo di legalità, regolarità e performance; poteri giurisdizionali limitati ai conti e alla responsabilità dei contabili pubblici, non un generale giudizio sul danno erariale per il dirigente che acquista IT. Possibile ricorso in Cassazione.",
+    "intervention": "Relazioni e osservazioni alle assemblee competenti, audit sulle gestioni, procedimenti contabili nei limiti del mandato. Il rimedio di annullamento dell'appalto è distinto.",
+    "procurement": "Le analisi di legalità e performance riguardano gare, motivazione, eccezioni alla competizione, gestione contrattuale e razionalizzazione del fabbisogno.",
+    "ict_cases": [
+      {
+        "title": "Marchés publics fédéraux – Ypto",
+        "year": 2025,
+        "body": "Cour des comptes",
+        "url": "https://www.ccrek.be/sites/default/files/Docs/2025_03_MarPubAdmFed.pdf#page=58",
+        "summary": "Audit 2024 del braccio IT della SNCB, campione di 20 ordini IT da 2,9 milioni di euro IVA esclusa su totale di 35,7 milioni nei primi nove mesi 2023, oltre ad altri ordini. Riscontri su affidamenti diretti, competizione insufficiente e ripetute estensioni; raccomandazioni di conformità, pp. 61–64.",
+        "tags": [
+          "procurement",
+          "competition",
+          "software"
+        ],
+        "oss_evidence": null,
+        "premarket_evidence": "Esame della corretta apertura alla concorrenza e delle giustificazioni di procedura."
+      },
+      {
+        "title": "Gestion par l’État fédéral de ses besoins en personnel informatique",
+        "year": 2016,
+        "body": "Cour des comptes",
+        "url": "https://www.ccrek.be/sites/default/files/Docs/2016_11_Fedict_GestionBesoinsPersonnelInformatique.pdf#page=2",
+        "summary": "Raccomanda inventario e programmazione centralizzati; giustificare la gara mediante fabbisogno definito e beneficio rispetto alle risorse interne, considerando le opzioni condivise.",
+        "tags": [
+          "pre-market",
+          "cost",
+          "it-services"
+        ],
+        "oss_evidence": null,
+        "premarket_evidence": "Esplicita raccomandazione di analizzare fabbisogni e convenienza delle alternative prima della gara."
+      },
+      {
+        "title": "Collaborations avec l'asbl Smals",
+        "year": 2009,
+        "body": "Cour des comptes",
+        "url": "https://www.ccrek.be/sites/default/files/Docs/2009_13_EntreprisesInformatiquesPouvoirsPublics.pdf#page=9",
+        "summary": "Valutazione di affidamenti diretti a società informatiche del settore pubblico al di fuori della disciplina degli appalti, base legale, controllo e condivisione delle risorse.",
+        "tags": [
+          "procurement",
+          "in-house",
+          "it-services"
+        ],
+        "oss_evidence": null,
+        "premarket_evidence": "Rilevanza per l'alternativa in-house e aggregazione; economie non quantificate come esito dell'audit."
+      }
+    ],
+    "sources": [
+      {
+        "title": "ECA State Audit handbook 2025",
+        "url": "https://op.europa.eu/webpub/eca/book-state-audit/it/",
+        "kind": "comparative-official"
+      },
+      {
+        "title": "EUROSAI Belgium",
+        "url": "https://www.eurosai.org/en/who-we-are/members/Belgium/",
+        "kind": "official"
+      },
+      {
+        "title": "Camera dei deputati – Court of Audit",
+        "url": "https://www.dekamer.be/kvvcr/pdf_sections/pri/fiche/en_31_00.pdf#page=2",
+        "kind": "official"
+      },
+      {
+        "title": "Activiteitenverslag 2020 – DataLab",
+        "url": "https://www.ccrek.be/sites/default/files/Docs/2021_20_Activiteitenverslag_2020.pdf#page=42",
+        "kind": "official"
+      },
+      {
+        "title": "Examenreglement 2024 – organizzazione e profili",
+        "url": "https://www.ccrek.be/sites/default/files/job/attachments/2024VER_Redacteur_Examenreglement.pdf#page=2",
+        "kind": "official"
+      }
+    ],
+    "gaps": "Canale dedicato per cittadini, indici delle autorità regionali di controllo comunale e ricerca di audit comparativi sui costi OSS ancora da approfondire.",
+    "technical_capabilities": "Il rapporto annuale 2020 documenta DataLab, gruppo di specialisti di analisi dati attivo dal 2018 anche a supporto degli altri team di audit. La documentazione di reclutamento 2024 distingue informatici, tecnici, programmatori e revisori nei livelli del personale; 8 direzioni operative divise tra audit finanziario e tematico. Gli audit Ypto e Fedict provano capacità di analizzare appalti ICT e opzioni di sourcing. Non verificata unità dedicata all'audit tecnico di architetture software né competenze documentate di comparazione TCO OSS/Big Tech; l'esistenza di DataLab non dimostra tale capacità."
+  },
+  {
+    "code": "FR",
+    "country": "Francia",
+    "institution": "Cour des comptes e Chambres régionales et territoriales des comptes (CRTC)",
+    "website": "https://www.ccomptes.fr",
+    "contact_url": "https://signalement.ccomptes.fr/",
+    "citizen_route": "Due canali distinti: segnalazioni documentate di irregolarità, anche in anonimato, sul portale sicuro https://signalement.ccomptes.fr/ (ricezione da parte del ministère public); proposta di temi di controllo nelle campagne annuali https://participationcitoyenne.ccomptes.fr/ . Il secondo canale ha effettivamente originato l'audit di ottobre 2026 sugli strumenti collaborativi statali.",
+    "territorial": "Cour centrale + Chambres régionales et territoriales des comptes, competenti per collettività territoriali (comuni, dipartimenti, regioni, enti collegati). Indice e ruoli: https://www.ccomptes.fr/fr/chambres-regionales-et-territoriales/role-et-activites",
+    "mandate": "Controllo finanziario, regolarità, gestione, valutazione delle politiche. Dal 2023 una Chambre du contentieux nazionale giudica determinate infrazioni della gestione finanziaria pubblica; il ministère public promuove l'azione; non ogni osservazione economica costituisce illecito sanzionabile.",
+    "intervention": "Raccomandazioni, relazioni, follow-up; il ministère public valuta eventuale azione contenziosa o trasmissione alle autorità competenti. Sanzioni giurisdizionali in specifiche fattispecie. Il cittadino non può imporre il procedimento.",
+    "procurement": "Il controllo di gestione può appurare efficienza e correttezza degli acquisti; il giudizio sull'infrazione presuppone elementi ulteriori rispetto al mero prezzo elevato. Il tema può essere proposto anche preventivamente in una campagna.",
+    "ict_cases": [
+      {
+        "title": "Les outils bureautiques et collaboratifs au sein de l'État",
+        "year": 2026,
+        "body": "Cour des comptes",
+        "url": "https://ccomptes.fr/fr/publications/les-outils-bureautiques-et-collaboratifs-au-sein-de-letat",
+        "summary": "Rapporto 22 ottobre 2026, scelto in seguito alla consultazione cittadina del 2024; 860.000 postazioni dello Stato centrale e servizi deconcentrati, non enti locali/ospedali. Spesa 2025 circa 100 milioni di euro: 61 milioni licenze (quattro quinti Microsoft, Windows escluso), 26 milioni servizi, 13 milioni personale dedicato. Il costo medio quinquennale annuo per utente è circa 87 euro; alcun ministeri presentano costi inferiori, fra cui Interno (~20 euro/utente, 290.000 postazioni, con Gendarmerie OSS e Microsoft limitato). Anche DGFiP ha scelto OSS. Il rapporto evidenzia insufficiente contabilità analitica e raccomanda maggiore ambizione sull'OSS per risparmi e sovranità.",
+        "tags": [
+          "oss",
+          "big-tech",
+          "cost",
+          "lock-in",
+          "citizen-participation"
+        ],
+        "oss_evidence": "Confronto reale tra ministeri e soluzioni; differenze molto significative, ma non stima causale universale. Il costo di una licenza Microsoft Office specifica (150–200 euro/anno in alcuni ministeri) non è direttamente comparabile con TCO complessivo di alternative.",
+        "premarket_evidence": "Argomentazione per valutazione comparativa delle alternative; non audit su una singola procedura in corso."
+      },
+      {
+        "title": "Commune d'Évry-Courcouronnes",
+        "year": 2024,
+        "body": "Chambre régionale des comptes Île-de-France",
+        "url": "https://www.ccomptes.fr/sites/default/files/2024-04/IDR2024-03.pdf#page=35",
+        "summary": "Audit locale dopo fusione di due comuni: Évry usava prodotti proprietari e Courcouronnes OSS. Considerati dossier tecnico, finanziario e opinioni degli utenti; tradeoff fra supporto proprietario e capacità interna.",
+        "tags": [
+          "oss",
+          "municipal",
+          "pre-market"
+        ],
+        "oss_evidence": "Confronto operativo locale descritto, non risparmio quantificato.",
+        "premarket_evidence": "Esempio di criteri tecnici, finanziari e d'uso nella selezione."
+      }
+    ],
+    "sources": [
+      {
+        "title": "ECA State Audit handbook 2025",
+        "url": "https://op.europa.eu/webpub/eca/book-state-audit/it/",
+        "kind": "comparative-official"
+      },
+      {
+        "title": "Chambre du contentieux",
+        "url": "https://www.ccomptes.fr/fr/contentieux/chambre-du-contentieux",
+        "kind": "official"
+      },
+      {
+        "title": "Le ministère public",
+        "url": "https://www.ccomptes.fr/fr/le-ministere-public",
+        "kind": "official"
+      },
+      {
+        "title": "Rôle et activités CRTC",
+        "url": "https://www.ccomptes.fr/fr/chambres-regionales-et-territoriales/role-et-activites",
+        "kind": "directory"
+      },
+      {
+        "title": "Suivi des recommandations",
+        "url": "https://www.ccomptes.fr/sites/default/files/2025-09/20250919-suivi-recommandations-JF.pdf#page=102",
+        "kind": "audit"
+      },
+      {
+        "title": "Outils bureautiques 2026 – rapport",
+        "url": "https://www.ccomptes.fr/sites/default/files/2026-10/20261022_Outils-bureautiques-et-collaboratifs-des-minist%C3%A8res.pdf",
+        "kind": "audit"
+      },
+      {
+        "title": "Outils bureautiques 2026 – synthèse",
+        "url": "https://www.ccomptes.fr/sites/default/files/2026-10/20261022-synthese-Outils-bureautiques-et-collaboratifs-des-minist%C3%A8res.pdf#page=12",
+        "kind": "audit"
+      },
+      {
+        "title": "Livret-bilan JF2025, p. 34",
+        "url": "https://www.ccomptes.fr/sites/default/files/2025-12/202511-Livret-bilan-JF2025.pdf#page=34",
+        "kind": "official"
+      },
+      {
+        "title": "Audit DVNI – composizione équipe",
+        "url": "https://www.ccomptes.fr/sites/default/files/2025-12/20251216-S2025-1695-Direction-des-verifications-nationales-et-internationales-DVNI.pdf#page=6",
+        "kind": "audit"
+      }
+    ],
+    "gaps": "Estendere ricerca a ciascuna CRTC, in particolare audit sui comuni che hanno adottato soluzioni OSS; distinguere controlli di gestione e decisioni della Chambre du contentieux.",
+    "technical_capabilities": "Il bilancio ufficiale JF2025 documenta Direction du numérique et des données (Dnum) creata nel 2022, circa 70 agenti di profili diversi (ingegneri sistemi, sicurezza, sviluppatori, data scientist e responsabili progetti); dal 2021 circa 600 iniziative formative sul digitale con circa 5.000 partecipazioni, incluse cybersicurezza e audit dei sistemi informativi. Un rapporto del 2025 sulla DVNI attesta una revisora specializzata in sistemi informativi nel gruppo istruttorio. L'audit sulle suite 2026 costituisce prova concreta di confronto costi e alternative OSS/Microsoft. Non tutti i 70 agenti sono auditor e la distribuzione di competenze specifiche nelle CRTC non è quantificata."
+  },
+  {
+    "code": "LU",
+    "country": "Lussemburgo",
+    "institution": "Cour des comptes",
+    "website": "https://cour-des-comptes.public.lu/fr.html",
+    "contact_url": "https://www.eurosai.org/en/who-we-are/members/Luxembourg/",
+    "citizen_route": "Contatto generale verificato: cour-des-comptes@cc.etat.lu, +352 47 44 56 1; corrispondenza 2 avenue Monterey, L-2163 Luxembourg; non verificato un percorso specifico di segnalazione pubblica per audit di economicità.",
+    "territorial": "Controllo centrale; i comuni sono normalmente esclusi dalla competenza della Cour salvo l'utilizzo di finanziamenti statali soggetti a finalità specifiche. Vigilanza amministrativa e finanziaria locale del Ministero dell'Interno: https://maint.gouvernement.lu/fr/le-ministere/dgac/dac.html",
+    "mandate": "Costituzione art. 119 e legge 8 giugno 1999. Organo collegiale senza giurisdizione contabile, controllo di entrate/spese statali, enti non assoggettati a un diverso regime di legge e beneficiari di sovvenzioni secondo le disposizioni applicabili.",
+    "intervention": "Relazioni generali e speciali alla Chambre des députés, raccomandazioni e risposte degli enti. Verifiche di legalità ed economicità senza annullare contratti o condannare direttamente per danno.",
+    "procurement": "Audit dei mercati pubblici, motivazione di eccezioni alla concorrenza e clausole contrattuali; i ricorsi sono distinti.",
+    "ict_cases": [
+      {
+        "title": "Marchés d'experts et d'études – rapport de commission parlementaire",
+        "year": 2005,
+        "body": "Chambre des députés (documenta un audit della Cour des comptes)",
+        "url": "https://wdocs-pub.chd.lu/docs/Dossiers_parlementaires/5350/20250515_RapportCommission.pdf#page=5",
+        "summary": "Campione di 116 contratti di studi e prestazioni (fra cui pre-progettazione, progettazione e installazione software): 51 non contenevano scadenze previste e una sola penale. Raccomandazioni su scadenze e penali vincolanti.",
+        "tags": [
+          "it-services",
+          "procurement",
+          "contract-management"
+        ],
+        "oss_evidence": null,
+        "premarket_evidence": null
+      },
+      {
+        "title": "Compte général de l'exercice 2000 – rapport de commission",
+        "year": 2004,
+        "body": "Chambre des députés (documenta un audit della Cour des comptes)",
+        "url": "https://wdocs-pub.chd.lu/docs/Dossiers_parlementaires/4938/20250513_RapportCommission.pdf#page=3",
+        "summary": "Affidamenti diretti ICT nel settore istruzione: autorizzazione complessiva 99,5 milioni di franchi lussemburghesi; la Cour respinse motivazioni di urgenza e omogeneità, raccomandando il ricorso alla competizione.",
+        "tags": [
+          "software",
+          "competition",
+          "procurement"
+        ],
+        "oss_evidence": null,
+        "premarket_evidence": "Motivazioni per sottrarsi alla gara contestate; fonte parlamentare che sintetizza il controllo."
+      },
+      {
+        "title": "Rapport spécial – Lycée Michel Rodange",
+        "year": 2004,
+        "body": "Cour des comptes",
+        "url": "https://cour-des-comptes.public.lu/dam-assets/fr/rapports/rapports-speciaux/2004/michelrodange.pdf#page=18",
+        "summary": "Audit di un liceo, rilievi sulla razionale utilizzazione di una ventina di portatili; nessun rilievo significativo di legalità del relativo acquisto.",
+        "tags": [
+          "hardware",
+          "cost"
+        ],
+        "oss_evidence": null,
+        "premarket_evidence": null
+      }
+    ],
+    "sources": [
+      {
+        "title": "ECA State Audit handbook 2025",
+        "url": "https://op.europa.eu/webpub/eca/book-state-audit/it/",
+        "kind": "comparative-official"
+      },
+      {
+        "title": "Direction des affaires communales",
+        "url": "https://maint.gouvernement.lu/fr/le-ministere/dgac/dac.html",
+        "kind": "official"
+      },
+      {
+        "title": "Rapport spécial 2010 – SERVIOR (estratto mandato)",
+        "url": "https://www.cour-des-comptes.lu/dam-assets/fr/rapports/rapports-speciaux/2010/servior.pdf#page=50",
+        "kind": "official"
+      },
+      {
+        "title": "Loi modifiée du 8 juin 1999 – droit d'accès",
+        "url": "https://cour-des-comptes.public.lu/dam-assets/fr/legislation/loi-cdc.pdf#page=1",
+        "kind": "law"
+      },
+      {
+        "title": "Agents",
+        "url": "https://cour-des-comptes.public.lu/fr/cour/agents.html",
+        "kind": "official"
+      },
+      {
+        "title": "Rapport d’activité 2024 – contatti istituzionali",
+        "url": "https://cour-des-comptes.public.lu/dam-assets/fr/rapports/rapport-activites/rapport-dactivit-2024-vf.pdf#page=17",
+        "kind": "contact"
+      }
+    ],
+    "gaps": "Verificare contatto web diretto e repertorio locale, reperire audit ICT recenti e confronti indipendenti OSS/Big Tech. Due riscontri storici provengono da relazioni di commissione, non dai PDF originari dell'audit.",
+    "technical_capabilities": "La legge organizzativa della Cour (art. 4) prevede espressamente accesso a tutti i dati e programmi informatici dei soggetti auditati, e possibilità di esigere elaborazioni appropriate. L'elenco pubblico dei dipendenti include un informatico oltre agli auditor, ma non è specificato se la sua funzione sia audit tecnico o supporto interno. I casi storici mostrano scrutinio finanziario di acquisti ICT, non valutazione indipendente delle alternative OSS o TCO. Unità IT audit dedicata, accesso a specialisti esterni e know-how comparativo non verificati."
+  },
+  {
+    "code": "IE",
+    "country": "Irlanda",
+    "institution": "Comptroller and Auditor General (C&AG)",
+    "website": "https://www.audit.gov.ie/",
+    "contact_url": "https://www.audit.gov.ie/en/contact/issues-of-concern-about-a-body-we-audit/",
+    "citizen_route": "Canale per segnalare anche anonimamente dubbi su enti auditati, compresi impiego di fondi e value for money. Non garantisce un'indagine: considera rilevanza ed evidenza. Contatto generale privatesecretary@audit.gov.ie, +353 1 863 8600. Canale separato per protected disclosures dei lavoratori: https://www.audit.gov.ie/en/disclosures/",
+    "territorial": "C&AG centrale, enti statali e fondi rientranti nel mandato; Local Government Audit Service (LGAS) distinto per i consigli territoriali (Local Government Act 2001 §116): https://revisedacts.lawreform.ie/eli/2001/act/37/section/116/revised/en/html Il C&AG dettaglia due organi di vigilanza sui comuni: LGAS con controlli finanziari e value for money e NOAC con scrutinio di performance, rapporti tematici e follow-up: https://www.audit.gov.ie/media/hsebfq2s/report-on-the-accounts-of-the-public-services-2017__.pdf#page=42",
+    "mandate": "Istituzione suprema di revisione indipendente per conti e value for money dell'amministrazione statale; auditor general senza poteri giurisdizionali.",
+    "intervention": "Audit e reporting, esame in Public Accounts Committee; hearing e risposte degli accounting officers, azioni degli organi gestionali, nessuna sanzione giurisdizionale diretta del C&AG.",
+    "procurement": "I rilievi su acquisti ICT compaiono anche nelle dichiarazioni di non conformità degli accounting officers incluse nei conti revisionati. Distinguere tali autodichiarazioni dalle conclusioni di special report del C&AG.",
+    "ict_cases": [
+      {
+        "title": "Appropriation account 2023 – Vote 9 Office of the Revenue Commissioners",
+        "year": 2024,
+        "body": "C&AG (conto revisionato, comunicazione dell'accounting officer)",
+        "url": "https://www.audit.gov.ie/en/find-report/publications/2024/vote-9-office-of-the-revenue-commissioners.pdf#page=4",
+        "summary": "Dichiarato acquisto non competitivo di licenze software da 37.507 euro; per il futuro rinnovo era previsto nel 2024 un processo formale di procurement.",
+        "tags": [
+          "software",
+          "procurement",
+          "competition"
+        ],
+        "oss_evidence": null,
+        "premarket_evidence": "Affidamento senza concorrenza dichiarato dal responsabile del bilancio, non sentenza del C&AG."
+      },
+      {
+        "title": "Central Government Termination of Major ICT Projects",
+        "year": 2008,
+        "body": "C&AG",
+        "url": "https://audit.gov.ie/en/find-report/?pageNumber=1&q=&sectors=Cross-government+and+Public+Administration&topics=Project+Management&years=",
+        "summary": "Valuta cancellazioni di grandi progetti ICT centrali, perdite, recupero di valore e benefici residui. Fonte: repertorio ufficiale dei report; reperire il PDF diretto.",
+        "tags": [
+          "cost",
+          "project-governance"
+        ],
+        "oss_evidence": null,
+        "premarket_evidence": "Rilevanza indiretta per business case e pianificazione."
+      },
+      {
+        "title": "eGovernment – Special Report 58",
+        "year": 2007,
+        "body": "C&AG",
+        "url": "https://www.audit.gov.ie/media/qfwpvl1j/58_egovernment.pdf#page=22",
+        "summary": "Individua nel calcolo insufficiente dei costi lungo il ciclo di vita dell'investimento IT un elemento significativo da considerare.",
+        "tags": [
+          "cost",
+          "pre-market",
+          "tco"
+        ],
+        "oss_evidence": null,
+        "premarket_evidence": "Esame delle stime di costo sull'intero ciclo di vita."
+      },
+      {
+        "title": "Appropriation accounts 2016 – Revenue Commissioners",
+        "year": 2017,
+        "body": "C&AG (conto revisionato, comunicazione dell'accounting officer)",
+        "url": "https://audit.gov.ie/media/v31hj5hs/cagdocslaid290917a_103232_.pdf#page=145",
+        "summary": "Dichiarati 37 contratti senza gara, per 12,121 milioni di euro, con fornitori proprietari per supporto, manutenzione, licenze di sistemi ICT e altri sistemi già in uso.",
+        "tags": [
+          "lock-in",
+          "cost",
+          "competition"
+        ],
+        "oss_evidence": "Evidenza dichiarata del valore degli affidamenti non competitivi correlati a sistemi proprietari; non comparazione OSS né giudizio sostanziale sull'economicità.",
+        "premarket_evidence": "Rilevanza per future decisioni di acquisto considerando vincoli di rinnovo."
+      }
+    ],
+    "sources": [
+      {
+        "title": "ECA State Audit handbook 2025",
+        "url": "https://op.europa.eu/webpub/eca/book-state-audit/it/",
+        "kind": "comparative-official"
+      },
+      {
+        "title": "C&AG contact",
+        "url": "https://www.audit.gov.ie/en/contact/",
+        "kind": "contact"
+      },
+      {
+        "title": "Frequently asked questions",
+        "url": "https://www.audit.gov.ie/en/about-us/frequently-asked-questions/",
+        "kind": "official"
+      },
+      {
+        "title": "Freedom of information guide 2025",
+        "url": "https://www.audit.gov.ie/media/ycyjcq1y/freedom-of-information-guide-2025.pdf#page=5",
+        "kind": "official"
+      },
+      {
+        "title": "Local Government Act §116",
+        "url": "https://revisedacts.lawreform.ie/eli/2001/act/37/section/116/revised/en/html",
+        "kind": "law"
+      },
+      {
+        "title": "C&AG leadership – IT Audit and IT Projects Team",
+        "url": "https://www.audit.gov.ie/en/about-us/about-the-office/seamus-mccarthy/colette-drinan/leonard-mckeown/",
+        "kind": "official"
+      },
+      {
+        "title": "Report on Accounts 2017 – local authorities oversight",
+        "url": "https://www.audit.gov.ie/media/hsebfq2s/report-on-the-accounts-of-the-public-services-2017__.pdf#page=42",
+        "kind": "audit"
+      }
+    ],
+    "gaps": "Reperire il repertorio LGAS, contatti e special report recenti sul costo delle licenze Big Tech, OSS e fornitori locali.",
+    "technical_capabilities": "Il sito C&AG documenta un Data Analytics, IT Audit and IT Projects Team, sotto responsabilità di un Deputy Director of Audit con qualifica CISA e incarico di cybersecurity officer. Capacità di eseguire audit IT formalmente documentata; report ICT ed eGovernment dimostrano attenzione a costi di ciclo di vita, ma le autodichiarazioni sui contratti proprietari non sono una prova di confronto indipendente OSS/Big Tech. Composizione del team, expertise specifica OSS e risorse tecniche LGAS non verificate."
+  },
+  {
+    "code": "DK",
+    "country": "Danimarca",
+    "institution": "Rigsrevisionen",
+    "website": "https://www.uk.rigsrevisionen.dk/",
+    "contact_url": "https://www.uk.rigsrevisionen.dk/contact",
+    "citizen_route": "Contatto generale tramite ufficio; non verificato canale dedicato per richieste di audit dei cittadini. Le richieste istituzionali di specifici audit possono provenire dai revisori parlamentari (Statsrevisorerne).",
+    "territorial": "SAI statale, organismi finanziati dallo Stato e alcune verifiche regionali di competenza; non revisore ordinario dei comuni. Questi ultimi nominano revisori certificati autonomi (Act on Local Government §42): https://www.elections.im.dk/local-elections/act-on-local-government-web-accessible .",
+    "mandate": "Revisione pubblica finanziaria e di performance indipendente e collegata al Parlamento, senza poteri contenziosi.",
+    "intervention": "Segnalazioni ai Statsrevisorerne, risposta ministeriale e follow-up dei rilievi. Si applicano standard di audit pubblico anche ad audit di altri revisori dei conti pubblici.",
+    "procurement": "Verifica legalità, sana gestione finanziaria, licenze e procedure di consulenze. Distinguere audit e rimedi di contenzioso procurement.",
+    "ict_cases": [
+      {
+        "title": "Revisionen af statsregnskabet 2014 – software license management",
+        "year": 2015,
+        "body": "Rigsrevisionen",
+        "url": "https://www.rigsrevisionen.dk/Media/5/A/rs-2014.pdf#page=20",
+        "summary": "Audit della gestione delle licenze software in sette organismi; sei necessitavano di maggiore monitoraggio. Un audit Microsoft nel 2010 presso Statens IT aveva originato acquisti aggiuntivi per 26 milioni di corone danesi. Rischi economici da sovra/sotto-licenza; follow-up separato del 2015.",
+        "tags": [
+          "big-tech",
+          "cost",
+          "software",
+          "license-management"
+        ],
+        "oss_evidence": "Costo reale per licenze Microsoft, ma nessuna comparazione con OSS.",
+        "premarket_evidence": "Indiretta: rilevanza per costi di ciclo di vita, inventario licenze e calcolo fabbisogni."
+      },
+      {
+        "title": "Statens brug af konsulenter",
+        "year": 2014,
+        "body": "Rigsrevisionen",
+        "url": "https://www.rigsrevisionen.dk/Media/3/4/statens-brug-af-konsulenter.pdf#page=29",
+        "summary": "Per il 2013, 498 milioni di DKK di software/licenze incluse consulenze; impossibilità di separare software standard e sviluppo personalizzato nelle informazioni rilevate.",
+        "tags": [
+          "cost",
+          "it-services",
+          "transparency"
+        ],
+        "oss_evidence": null,
+        "premarket_evidence": "Rilevanza indiretta: costo disaggregato necessario per il confronto."
+      },
+      {
+        "title": "Notat til Statsrevisorerne – follow-up su acquisti e consulenze IT",
+        "year": 2026,
+        "body": "Rigsrevisionen",
+        "url": "https://www.rigsrevisionen.dk/nyheder/2026/nov/notat-til-statsrevisorerne-3",
+        "summary": "Follow-up del 24 novembre 2026 sulle regole di procurement di consulenze informatiche, coinvolgente i ministeri della cultura e della giustizia.",
+        "tags": [
+          "it-services",
+          "procurement",
+          "follow-up"
+        ],
+        "oss_evidence": null,
+        "premarket_evidence": null
+      }
+    ],
+    "sources": [
+      {
+        "title": "ECA State Audit handbook 2025",
+        "url": "https://op.europa.eu/webpub/eca/book-state-audit/it/",
+        "kind": "comparative-official"
+      },
+      {
+        "title": "Act on Local Government",
+        "url": "https://www.elections.im.dk/local-elections/act-on-local-government-web-accessible",
+        "kind": "law"
+      },
+      {
+        "title": "Public sector audit standards",
+        "url": "https://www.uk.rigsrevisionen.dk/our-work/standards-on-public-sector-auditing-and-the-issais",
+        "kind": "official"
+      },
+      {
+        "title": "Follow-up on audits",
+        "url": "https://www.uk.rigsrevisionen.dk/our-work/follow-up-on-audits",
+        "kind": "official"
+      },
+      {
+        "title": "Follow-up software license management 2015",
+        "url": "https://cdn.rigsrevisionen.dk/rigsrevisionen/Media/8/9/902-15.pdf#page=4",
+        "kind": "audit"
+      },
+      {
+        "title": "Om Rigsrevisionen",
+        "url": "https://www.rigsrevisionen.dk/om-os",
+        "kind": "official"
+      },
+      {
+        "title": "Årsrapport 2023 – 16. kontor",
+        "url": "https://cdn2.gopublic.dk/rigsrevisionen/Media/638487674908320419/Aarsrapport-2023.pdf#page=22",
+        "kind": "official"
+      },
+      {
+        "title": "Annuncio Rigsrevisionen 2018 (FSR)",
+        "url": "https://www.fsr.dk/Files/Files/Dokumenter/V%C3%A6rkt%C3%B8jer/SIGNATUR/Magasiner/SIGNATUR_%20nummer%203_%202018.pdf#page=9",
+        "kind": "recruitment"
+      }
+    ],
+    "gaps": "Verificare i canali per segnalazioni dei cittadini, directory dei revisori comunali e ulteriori rapporti OSS.",
+    "technical_capabilities": "Il sito ufficiale documenta ufficio dedicato all'IT audit; il bilancio 2023 identifica il 16° ufficio di IT audit trasversale. Inserzione della stessa Rigsrevisionen del 2018 descrive personale multidisciplinare (tecnici, auditor IT e scienze sociali), controlli IT generali, sicurezza e sistemi complessi di amministrazione/finanza. Audit licenze Microsoft prova capacità di esaminare rischi pecuniari da licenze. Specifica capacità di stimare TCO OSS o fornitori europei non dimostrata; non confondere verifica tecnica di sicurezza con analisi di mercato."
+  },
+  {
+    "code": "SE",
+    "country": "Svezia",
+    "institution": "Riksrevisionen",
+    "website": "https://www.riksrevisionen.se/en/",
+    "contact_url": "https://www.riksrevisionen.se/en/contact-us.html",
+    "citizen_route": "registrator@riksrevisionen.se, +46 8 5171 4000; il sito chiarisce che l'istituzione non effettua indagini su richiesta del singolo; informazioni e suggerimenti possono contribuire alla conoscenza dei rischi. https://www.riksrevisionen.se/kontakta-oss.html",
+    "territorial": "Istituzione statale; non controlla ordinariamente comuni e regioni, che hanno revisori eletti, assistiti da esperti indipendenti; assemblee locali deliberano sulla responsabilità della gestione. Standard locali: https://skr.se/download/18.40c889381840e60521a3d864/1667222202904/SKR-God-revisionssed-2022.pdf#page=18",
+    "mandate": "Istituzione indipendente a base costituzionale, sotto il Parlamento, per audit finanziari e di performance. Nessuna giurisdizione contabile.",
+    "intervention": "Il Parlamento trasmette le relazioni al Governo che risponde per iscritto; follow-up anche nella commissione parlamentare finanze. Nessuna facoltà generale di annullamento degli appalti.",
+    "procurement": "Verifica del rispetto delle regole sugli appalti come condizione di economicità, qualità e competitività della selezione, clausole e dipendenza da fornitori; specifici ricorsi amministrativi restano distinti.",
+    "ict_cases": [
+      {
+        "title": "It-system i staten – inköp, utveckling och förvaltning (RiR 2026:29)",
+        "year": 2026,
+        "body": "Riksrevisionen",
+        "url": "https://www.riksrevisionen.se/granskningar/granskningsrapporter/2026/it-system-i-staten---inkop-utveckling-och-forvaltning.html",
+        "summary": "Rapporto del 24 novembre 2026: in particolare le amministrazioni minori carenti di competenze specialistiche per gli acquisti; problematiche dei requisiti, offerte basse, competizione, lock-in e procedure non adeguate a garantire economicità.",
+        "tags": [
+          "software",
+          "pre-market",
+          "lock-in",
+          "competition"
+        ],
+        "oss_evidence": null,
+        "premarket_evidence": "Debolezze della fase preparatoria e delle competenze nella definizione di requisiti e scelta di mercato; nessuna prova specifica su prezzi Microsoft o OSS."
+      },
+      {
+        "title": "Stora kostnadsökningar och förseningar i statliga it-projekt",
+        "year": 2025,
+        "body": "Riksrevisionen",
+        "url": "https://www.riksrevisionen.se/nyhetsarkiv/nyhetsarkiv/2025-04-29-stora-kostnadsokningar-och-forseningar-i-statliga-it-projekt.html",
+        "summary": "Analisi di 1.094 progetti informatici presso 136 amministrazioni statali nel periodo 2013–2024, budget complessivo di 40 miliardi SEK; ripetuti aumenti dei costi e ritardi.",
+        "tags": [
+          "cost",
+          "project-governance"
+        ],
+        "oss_evidence": null,
+        "premarket_evidence": "Rilevanza indiretta per stime, business case e gestione dei rischi."
+      }
+    ],
+    "sources": [
+      {
+        "title": "ECA State Audit handbook 2025",
+        "url": "https://op.europa.eu/webpub/eca/book-state-audit/it/",
+        "kind": "comparative-official"
+      },
+      {
+        "title": "Kontakta oss",
+        "url": "https://www.riksrevisionen.se/kontakta-oss.html",
+        "kind": "contact"
+      },
+      {
+        "title": "God revisionssed 2022 (audit locale)",
+        "url": "https://skr.se/download/18.40c889381840e60521a3d864/1667222202904/SKR-God-revisionssed-2022.pdf#page=18",
+        "kind": "official"
+      },
+      {
+        "title": "RiR 2026:29 rapporto integrale",
+        "url": "https://www.riksrevisionen.se/download/18.4de678441a1f891d2363fc/1795181599107/RiR-2026-29-rapport.pdf?trk=public_post_comment-text#page=57",
+        "kind": "audit"
+      },
+      {
+        "title": "Annuncio It-revisor – 2026/1024",
+        "url": "https://www.riksrevisionen.se/annons/1457843",
+        "kind": "recruitment"
+      }
+    ],
+    "gaps": "Ricercare le relazioni degli auditor comunali e regionali; nessun confronto indipendente OSS/Big Tech quantificato reperito nel campione.",
+    "technical_capabilities": "Annuncio ufficiale novembre 2026 per un it-revisor a tempo indeterminato per revisioni di impiego, rendicontazione e gestione dei fondi presso enti statali ad alta dipendenza IT. L'audit RiR 2026:29 dimostra capacità di analizzare acquisizione, sviluppo, gestione, requisiti e lock-in, mentre il lavoro 2025 confronta costi di grandi serie di progetti IT. Unità specializzata separata, dimensione del personale IT, accesso a esperti e specifica competenza OSS/TCO di offerte equivalenti non verificati; a livello locale gli esperti professionali assistono i revisori eletti, ma skill IT specifiche non mappate."
+  },
+  {
+    "code": "FI",
+    "country": "Finlandia",
+    "institution": "National Audit Office of Finland / Valtiontalouden tarkastusvirasto (VTV)",
+    "website": "https://vtv.fi/en/",
+    "contact_url": "https://vtv.fi/en/what-we-do/processing-of-complaints/",
+    "citizen_route": "Chiunque può presentare gratuitamente un reclamo sulla legalità della gestione finanziaria statale. VTV istruisce, può sentire l'autorità, decide e può disporre un audit separato. Per la sola convenienza discrezionale senza problema giuridico il canale formale non è equivalente a un ricorso generale. Orientamento: kirjaamo@vtv.fi, +358 9 432 5895, https://vtv.fi/en/contact-us/guidance/",
+    "territorial": "Uffici a Helsinki e Oulu. Mandato statale ed esteso ai fondi statali erogati a comuni; i wellbeing services counties e i rispettivi organismi controllati ricadono espressamente nel mandato VTV. I comuni hanno un proprio comitato di audit e revisore nominati dal consiglio (Local Government Act): https://finlex.fi/api/media/statute-foreign-language-translation/81545/mainPdf/main.pdf?timestamp=2015-04-10T00%3A00%3A00.000Z#page=76",
+    "mandate": "Istituzione indipendente del Parlamento per verifica della finanza statale e dell'osservanza delle regole di gestione; ampio diritto di informazione, audit finanziari e di performance, senza giurisdizione contabile.",
+    "intervention": "Relazioni, raccomandazioni e follow-up, decisione su reclami di legalità, potere di effettuare altri audit; comunicazione al Parlamento. Non annulla in via ordinaria appalti.",
+    "procurement": "Analisi di costi, benefici e interoperabilità, pianificazione e gestione contratti, condizioni che mantengono concorrenza lungo il ciclo di vita e legittimità delle modifiche.",
+    "ict_cases": [
+      {
+        "title": "Planning and monitoring costs and benefits of information system procurement",
+        "year": 2017,
+        "body": "NAOF / VTV",
+        "url": "https://vtv.fi/en/report/planning-and-monitoring-costs-and-benefits-of-information-system-procurement/",
+        "summary": "Audit diretto della previsione dei costi e benefici degli approvvigionamenti di sistemi informativi: stime iniziali spesso imprecise, monitoraggio dei costi generalmente funzionante.",
+        "tags": [
+          "pre-market",
+          "cost",
+          "software"
+        ],
+        "oss_evidence": null,
+        "premarket_evidence": "Oggetto esplicito: stima originaria dei costi e benefici prima dell'approvvigionamento e monitoraggio."
+      },
+      {
+        "title": "Legacy information systems",
+        "year": 2023,
+        "body": "NAOF / VTV",
+        "url": "https://vtv.fi/en/report/legacy-information-systems/",
+        "summary": "Prospettiva di ciclo di vita e procurement nota ma insufficientemente attuata; metriche inadeguate, dipendenza e difficoltà di uscita da fornitori e soluzioni commerciali chiuse. Importanza di contratti con diritti di proprietà intellettuale adeguati.",
+        "tags": [
+          "lock-in",
+          "software",
+          "pre-market",
+          "tco"
+        ],
+        "oss_evidence": "Non dimostra un prezzo inferiore dell'OSS; documenta limiti di uscita e gestione dei diritti.",
+        "premarket_evidence": "Esame del ciclo di vita e delle strategie di uscita nella preparazione dei contratti."
+      },
+      {
+        "title": "Central government's long-term service procurements",
+        "year": 2023,
+        "body": "NAOF / VTV",
+        "url": "https://vtv.fi/wp-content/uploads/2025/08/NAOF-recommendations-12-2023-Central-governments-long-term-service-procurements.pdf#page=1",
+        "summary": "Esaminati 14 contratti a lungo termine, 9 ICT. Per il sistema UMA del Servizio Immigrazione, gara 2006 e modifiche sostanziali 2011 che avrebbero richiesto una nuova gara.",
+        "tags": [
+          "procurement",
+          "competition",
+          "lock-in"
+        ],
+        "oss_evidence": null,
+        "premarket_evidence": "Esame della necessità di nuova competizione quando si modifica sostanzialmente un contratto."
+      },
+      {
+        "title": "Interoperability in government ICT contracts",
+        "year": 2015,
+        "body": "NAOF / VTV",
+        "url": "https://vtv.fi/wp-content/uploads/2025/08/interoperability-in-government-ict-contracts.pdf#page=1",
+        "summary": "Audit della governance dell'interoperabilità e del ciclo di vita dei contratti ICT statali.",
+        "tags": [
+          "interoperability",
+          "pre-market",
+          "lock-in"
+        ],
+        "oss_evidence": null,
+        "premarket_evidence": "Diretto esame delle condizioni per interoperabilità nella procurement strategy."
+      }
+    ],
+    "sources": [
+      {
+        "title": "ECA State Audit handbook 2025",
+        "url": "https://op.europa.eu/webpub/eca/book-state-audit/it/",
+        "kind": "comparative-official"
+      },
+      {
+        "title": "About NAOF",
+        "url": "https://vtv.fi/en/about-naof/about-naof/",
+        "kind": "official"
+      },
+      {
+        "title": "Contact",
+        "url": "https://vtv.fi/en/contact-us/",
+        "kind": "contact"
+      },
+      {
+        "title": "Local Government Act",
+        "url": "https://finlex.fi/api/media/statute-foreign-language-translation/81545/mainPdf/main.pdf?timestamp=2015-04-10T00%3A00%3A00.000Z#page=76",
+        "kind": "law"
+      },
+      {
+        "title": "Annual report to Parliament 2023",
+        "url": "https://vtv.fi/wp-content/uploads/2025/08/naof-annual-report-to-parliament-2023-r192023vp.pdf#page=48",
+        "kind": "audit"
+      },
+      {
+        "title": "Tule meille töihin – competenze ICT",
+        "url": "https://vtv.fi/tietoa-vtvsta/tule-meille-toihin/",
+        "kind": "official"
+      },
+      {
+        "title": "Audit plan 2022–2026",
+        "url": "https://vtv.fi/wp-content/uploads/2025/11/naof-audit-plan-2022-2026.pdf#page=23",
+        "kind": "official"
+      },
+      {
+        "title": "Tarkastusohjeiden yhteinen osa – consultazione esperti",
+        "url": "https://vtv.fi/wp-content/uploads/2025/09/Tarkastusohjeiden-yhteinen-osa.pdf#page=13",
+        "kind": "official"
+      },
+      {
+        "title": "VTV – tarkastuskohteet, ambito di audit",
+        "url": "https://vtv.fi/mita-teemme/tarkastus/",
+        "kind": "official"
+      }
+    ],
+    "gaps": "Audit Valtori previsto nel 2027, non precedente già concluso: https://vtv.fi/en/report/government-ict-centre-valtoris-procurements-and-contract-management/ . Estendere ricerca agli auditor dei comuni e al confronto diretto dei costi tra OSS e Big Tech.",
+    "technical_capabilities": "VTV descrive circa 150 esperti con diverse formazioni, competenze ICT e sistemi, data analytics e metodi economici; il piano 2022-26 conferma partecipazione EUROSAI IT Working Group. La guida di audit contempla la consultazione di esperti per acquisire conoscenze del caso. Audit dei costi/benefici d'acquisto e legacy documentano capacità di analisi economica e tecnologica del ciclo di vita. Numero e qualifiche di IT auditor dedicati, specialisti OSS e confronto con reali offerte di operatori locali non verificati."
+  }
+]

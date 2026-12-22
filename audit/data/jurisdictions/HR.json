@@ -1,0 +1,116 @@
+{
+ "code": "HR",
+ "name": "Croazia",
+ "identity": {
+  "code": "HR",
+  "name": "Croazia",
+  "institution": "Državni ured za reviziju — State Audit Office",
+  "website": "https://www.revizija.hr/en",
+  "scope": "EU27",
+  "country_code": "HR",
+  "as_of": "2026-12-22",
+  "model_label": "Senza funzione giurisdizionale generale",
+  "case_count": 1
+ },
+ "mandate": {
+  "text": "Modello non giurisdizionale, audit finanziario, compliance e performance. Rapporti e raccomandazioni, comunicazione ai competenti organi istituzionali.",
+  "jurisdictional_function": false,
+  "ex_ante_audit": false,
+  "parliamentary_oversight_structure": false,
+  "national_sai_central": true,
+  "national_sai_regional": true,
+  "national_sai_local": true,
+  "national_sai_municipalities": true,
+  "matrix_source": "https://op.europa.eu/webpub/eca/book-state-audit/en/",
+  "territorial_matrix_note": "Flag ECA 2024 sul perimetro del SAI nazionale; false non significa assenza di controllo territoriale. Per ECA riguarda solo fondi UE. Soglie, deroghe e competenze concorrenti sono descritte separatamente nelle schede."
+ },
+ "powers_and_actions": {
+  "text": "Rilievi su procedure, costi e gestione, raccomandazioni e controllo dell'attuazione, segnalazioni ad altri organi in presenza di irregolarità rilevanti. Non può pronunciarsi come giudice della responsabilità finanziaria."
+ },
+ "citizen_access": {
+  "contact_url": "https://www.revizija.hr/root/en/pages/contacts/679",
+  "citizen_route": "Contatto centrale revizija@revizija.hr, protocollo pisarnica.dur@revizija.hr; directory dei recapiti dei corrispondenti uffici regionali. Non accertato un canale distinto né un diritto del cittadino di ottenere l'avvio di un audit.",
+  "directory_url": null
+ },
+ "territorial": {
+  "text": "Sede centrale di Zagabria e 20 uffici regionali con competenze territoriali; directory organizzativa https://www.revizija.hr/root/en/pages/about-us/organisation/684. Audit su amministrazioni centrali e locali e soggetti pubblici previsti dalla legge."
+ },
+ "procurement": {
+  "text": "Il quadro nazionale delle consultazioni preliminari, fra cui art. 198 della legge sugli appalti, contempla obblighi e/o condizioni da verificare sulla versione vigente. L'audit può verificare il sostegno documentale della scelta del contraente e del prezzo, anche quando il sistema è proprietario.",
+  "premarket_type": "conditional",
+  "premarket_legal": "Art. 198 legge appalti come modificato da NN 48/2026: analisi preliminare di mercato e consultazione per certi appalti di valore elevato. Soglie e deroghe da verificare. Sintesi della matrice OpenSource1st, da confermare sui testi primari applicabili al caso concreto."
+ },
+ "technical_capacity": {
+  "declared_and_structure": "Figura dirigenziale specialistica espressa dall’organigramma: Assistant Auditor General for Information and Communication Technology Affairs and Audit of Information and Communication Systems, Dražen Brozinić, M.Sc., Drazen.Brozinic@revizija.hr (recapito istituzionale). Evidenza tecnica: il rapporto FEASR esamina incompatibilità tecnologica, competenze informatiche, dipendenza dal fornitore, accesso al confronto dei prezzi e fatturazione delle ore. Non accertata esperienza di comparazione TCO OSS/Big Tech; capacità di rilevare lock-in esercitata.",
+  "itwg_member": true,
+  "itwg_note": "Membro nell’elenco EUROSAI ITWG consultato; accesso documentato a una rete di cooperazione e metodologie. Non è prova di personale interno o capacità di confronto TCO.",
+  "observed_activity": "Sono stati individuati rapporti ICT, ma nessun confronto tecnico-economico specifico codificato in questa versione.",
+  "status": "documented_team_or_specialist",
+  "status_note": "Indicatore descrittivo basato sulle fonti citate; non una misura di maturità né di capacità specifica OSS/TCO. Consultare il testo della scheda; può riferirsi a una struttura, un singolo specialista o esperienza documentata."
+ },
+ "gaps": {
+  "research_priorities": "Ampliare ricerca nell'archivio in croato per software, informacijski sustav, tržišno savjetovanje, otvoreni kod, Microsoft. Precisare data finale del rapporto FEASR.",
+  "data_gaps": "Ampliare ricerca nell'archivio in croato per software, informacijski sustav, tržišno savjetovanje, otvoreni kod, Microsoft. Precisare data finale del rapporto FEASR."
+ },
+ "os1st": {
+  "source_dataset": {
+   "dataset": "eu-public-audit-kb-2026-12-22",
+   "pointer": "site/data/dataset.json#/countries/5",
+   "original_key_order": [
+    "code",
+    "country",
+    "institution",
+    "website",
+    "contact_url",
+    "citizen_route",
+    "territorial",
+    "mandate",
+    "intervention",
+    "procurement",
+    "gaps",
+    "technical_capabilities",
+    "scope",
+    "country_code",
+    "as_of",
+    "jurisdictional_function",
+    "ex_ante_audit",
+    "parliamentary_oversight_structure",
+    "national_sai_central",
+    "national_sai_regional",
+    "national_sai_local",
+    "national_sai_municipalities",
+    "mandate_matrix_source",
+    "territorial_matrix_note",
+    "model_label",
+    "directory_url",
+    "itwg_member",
+    "itwg_note",
+    "premarket_type",
+    "premarket_legal",
+    "technical_observed",
+    "case_count",
+    "technical_capacity_status",
+    "technical_capacity_status_note",
+    "data_gaps"
+   ]
+  },
+  "legal_analysis": "countries/HR.json",
+  "institutions": [
+   "sai-hr"
+  ],
+  "audit_cases": [
+   "audit-79f79e60389e"
+  ],
+  "sources": [
+   "src-1c58f3f8eb70",
+   "src-4c04849652dd",
+   "src-d466ae503505",
+   "src-a9b708d3a89b",
+   "src-6ff83da8fa7a",
+   "src-8dcfc2b1b0d3",
+   "src-21d2f5cee56f",
+   "src-371f0fc60fa8"
+  ],
+  "lang": "it"
+ }
+}

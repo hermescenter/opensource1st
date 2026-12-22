@@ -1,0 +1,126 @@
+{
+ "code": "NL",
+ "name": "Paesi Bassi",
+ "identity": {
+  "code": "NL",
+  "name": "Paesi Bassi",
+  "institution": "Algemene Rekenkamer",
+  "website": "https://www.rekenkamer.nl/",
+  "scope": "EU27",
+  "country_code": "NL",
+  "as_of": "2026-12-22",
+  "model_label": "Senza funzione giurisdizionale generale",
+  "case_count": 3
+ },
+ "mandate": {
+  "text": "Controllo finanziario e di performance dell'amministrazione centrale; collegiale, senza giurisdizione contabile.",
+  "jurisdictional_function": false,
+  "ex_ante_audit": false,
+  "parliamentary_oversight_structure": false,
+  "national_sai_central": true,
+  "national_sai_regional": false,
+  "national_sai_local": false,
+  "national_sai_municipalities": false,
+  "matrix_source": "https://op.europa.eu/webpub/eca/book-state-audit/en/",
+  "territorial_matrix_note": "Flag ECA 2024 sul perimetro del SAI nazionale; false non significa assenza di controllo territoriale. Per ECA riguarda solo fondi UE. Soglie, deroghe e competenze concorrenti sono descritte separatamente nelle schede."
+ },
+ "powers_and_actions": {
+  "text": "Relazioni, raccomandazioni, confronto con ministri e Parlamento; seguimiento pubblico e controllo locale da parte delle assemblee."
+ },
+ "citizen_access": {
+  "contact_url": "https://www.rekenkamer.nl/service/contact",
+  "citizen_route": "Il cittadino può suggerire un tema di audit; canale dedicato https://www.rekenkamer.nl/service/contact/hoe-kan-ik-een-suggestie-doen-voor-een-onderzoek-voor-de-algemene-rekenkamer ; tips@rekenkamer.nl. Non è un rimedio per controversie individuali e non impone un audit.",
+  "directory_url": "https://www.rekenkamers.nl/leden/"
+ },
+ "territorial": {
+  "text": "Organo nazionale per amministrazioni centrali e organismi collegati. Ogni comune, provincia e autorità delle acque ha la propria rekenkamer indipendente (possibilità di organi condivisi); suggerimenti e controllo locale, conclusioni al consiglio. Rete e spiegazione dei revisori territoriali: https://www.rekenkamers.nl/wat-zijn-rekenkamers/"
+ },
+ "procurement": {
+  "text": "Controllo legale e sull'efficienza. Standard aperti del settore pubblico centrale soggetti a politica apply-or-explain nel relativo campo; non implica obbligo generale di OSS. Audit TCO, alternative e rischi dei contratti cloud.",
+  "premarket_type": "comply_explain",
+  "premarket_legal": "Politica governativa sugli standard aperti: usa o motiva sopra le soglie/ambito; distinta da obbligo di valutazione OSS. Sintesi della matrice OpenSource1st, da confermare sui testi primari applicabili al caso concreto."
+ },
+ "technical_capacity": {
+  "declared_and_structure": "La Rekenkamer documenta collaborazione tra revisori finanziari, IT e operativi in team multidisciplinari; una direzione di financial audit di circa 30 auditor ricerca anche competenze IT audit e data analytics. Un documento ufficiale di gara 2026 identifica Analytics sotto la direzione Audit en Data e un programma di digitalizzazione presso la direzione Openbaarbestuur en Digitalisering. L'analisi comparativa OSS 2011 e quella cloud 2025 dimostrano capacità effettiva di audit di TCO, mercato e lock-in. Staff OSS specialistico e capacità paragonabili in ogni rekenkamer locale non quantificati.",
+  "itwg_member": true,
+  "itwg_note": "Membro nell’elenco EUROSAI ITWG consultato; accesso documentato a una rete di cooperazione e metodologie. Non è prova di personale interno o capacità di confronto TCO.",
+  "observed_activity": "Rapporti rilevanti documentati: Dutch central government in the cloud (Dark clouds looming) (2025); Open standaarden en opensourcesoftware bij de rijksoverheid (2011); Lessons learned from government ICT projects 2012 (2013). Questi provano almeno l’attività descritta, non presenza di specialisti o capacità uniforme in ogni ente territoriale.",
+  "status": "documented_team_or_specialist",
+  "status_note": "Indicatore descrittivo basato sulle fonti citate; non una misura di maturità né di capacità specifica OSS/TCO. Consultare il testo della scheda; può riferirsi a una struttura, un singolo specialista o esperienza documentata."
+ },
+ "gaps": {
+  "research_priorities": "Estendere ricerca agli audit comunali, provinciali e water boards; verificare i casi post-2011 sulle comparazioni OSS, e le norme sugli standard aperti con esatte soglie e ambito.",
+  "data_gaps": "Estendere ricerca agli audit comunali, provinciali e water boards; verificare i casi post-2011 sulle comparazioni OSS, e le norme sugli standard aperti con esatte soglie e ambito."
+ },
+ "os1st": {
+  "source_dataset": {
+   "dataset": "eu-public-audit-kb-2026-12-22",
+   "pointer": "site/data/dataset.json#/countries/18",
+   "original_key_order": [
+    "code",
+    "country",
+    "institution",
+    "website",
+    "contact_url",
+    "citizen_route",
+    "territorial",
+    "mandate",
+    "intervention",
+    "procurement",
+    "gaps",
+    "technical_capabilities",
+    "scope",
+    "country_code",
+    "as_of",
+    "jurisdictional_function",
+    "ex_ante_audit",
+    "parliamentary_oversight_structure",
+    "national_sai_central",
+    "national_sai_regional",
+    "national_sai_local",
+    "national_sai_municipalities",
+    "mandate_matrix_source",
+    "territorial_matrix_note",
+    "model_label",
+    "directory_url",
+    "itwg_member",
+    "itwg_note",
+    "premarket_type",
+    "premarket_legal",
+    "technical_observed",
+    "case_count",
+    "technical_capacity_status",
+    "technical_capacity_status_note",
+    "data_gaps"
+   ]
+  },
+  "legal_analysis": "countries/NL.json",
+  "institutions": [
+   "sai-nl",
+   "inst-b4512b8df8d3"
+  ],
+  "audit_cases": [
+   "audit-805e9eb75234",
+   "audit-120f76b6b49e",
+   "audit-4d6129fd8eb0"
+  ],
+  "sources": [
+   "src-0f9a8557382b",
+   "src-2fb5f02c8eb8",
+   "src-307a2bb0ae5e",
+   "src-2ac0c0e8d636",
+   "src-2cf63ae628fe",
+   "src-440eb530db24",
+   "src-4e70fc274b85",
+   "src-0aa43ae27383",
+   "src-a14c09a12302",
+   "src-7f9364f7452c",
+   "src-7f5601f9e868",
+   "src-3a63406a72d0",
+   "src-c0894dd5d58e",
+   "src-87e580644b0b",
+   "src-daa159910396"
+  ],
+  "lang": "it"
+ }
+}

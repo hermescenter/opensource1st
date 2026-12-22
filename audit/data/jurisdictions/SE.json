@@ -1,0 +1,121 @@
+{
+ "code": "SE",
+ "name": "Svezia",
+ "identity": {
+  "code": "SE",
+  "name": "Svezia",
+  "institution": "Riksrevisionen",
+  "website": "https://www.riksrevisionen.se/en/",
+  "scope": "EU27",
+  "country_code": "SE",
+  "as_of": "2026-12-22",
+  "model_label": "Senza funzione giurisdizionale generale",
+  "case_count": 2
+ },
+ "mandate": {
+  "text": "Istituzione indipendente a base costituzionale, sotto il Parlamento, per audit finanziari e di performance. Nessuna giurisdizione contabile.",
+  "jurisdictional_function": false,
+  "ex_ante_audit": false,
+  "parliamentary_oversight_structure": true,
+  "national_sai_central": true,
+  "national_sai_regional": false,
+  "national_sai_local": false,
+  "national_sai_municipalities": false,
+  "matrix_source": "https://op.europa.eu/webpub/eca/book-state-audit/en/",
+  "territorial_matrix_note": "Flag ECA 2024 sul perimetro del SAI nazionale; false non significa assenza di controllo territoriale. Per ECA riguarda solo fondi UE. Soglie, deroghe e competenze concorrenti sono descritte separatamente nelle schede."
+ },
+ "powers_and_actions": {
+  "text": "Il Parlamento trasmette le relazioni al Governo che risponde per iscritto; follow-up anche nella commissione parlamentare finanze. Nessuna facoltà generale di annullamento degli appalti."
+ },
+ "citizen_access": {
+  "contact_url": "https://www.riksrevisionen.se/en/contact-us.html",
+  "citizen_route": "registrator@riksrevisionen.se, +46 8 5171 4000; il sito chiarisce che l'istituzione non effettua indagini su richiesta del singolo; informazioni e suggerimenti possono contribuire alla conoscenza dei rischi. https://www.riksrevisionen.se/kontakta-oss.html",
+  "directory_url": null
+ },
+ "territorial": {
+  "text": "Istituzione statale; non controlla ordinariamente comuni e regioni, che hanno revisori eletti, assistiti da esperti indipendenti; assemblee locali deliberano sulla responsabilità della gestione. Standard locali: https://skr.se/download/18.40c889381840e60521a3d864/1667222202904/SKR-God-revisionssed-2022.pdf#page=18"
+ },
+ "procurement": {
+  "text": "Verifica del rispetto delle regole sugli appalti come condizione di economicità, qualità e competitività della selezione, clausole e dipendenza da fornitori; specifici ricorsi amministrativi restano distinti.",
+  "premarket_type": "open_question",
+  "premarket_legal": "Legge appalti 2016:1145; non verificato un obbligo analogo alla comparazione italiana. Sintesi della matrice OpenSource1st, da confermare sui testi primari applicabili al caso concreto."
+ },
+ "technical_capacity": {
+  "declared_and_structure": "Annuncio ufficiale novembre 2026 per un it-revisor a tempo indeterminato per revisioni di impiego, rendicontazione e gestione dei fondi presso enti statali ad alta dipendenza IT. L'audit RiR 2026:29 dimostra capacità di analizzare acquisizione, sviluppo, gestione, requisiti e lock-in, mentre il lavoro 2025 confronta costi di grandi serie di progetti IT. Unità specializzata separata, dimensione del personale IT, accesso a esperti e specifica competenza OSS/TCO di offerte equivalenti non verificati; a livello locale gli esperti professionali assistono i revisori eletti, ma skill IT specifiche non mappate.",
+  "itwg_member": true,
+  "itwg_note": "Membro nell’elenco EUROSAI ITWG consultato; accesso documentato a una rete di cooperazione e metodologie. Non è prova di personale interno o capacità di confronto TCO.",
+  "observed_activity": "Rapporti rilevanti documentati: It-system i staten – inköp, utveckling och förvaltning (RiR 2026:29) (2026); Stora kostnadsökningar och förseningar i statliga it-projekt (2025). Questi provano almeno l’attività descritta, non presenza di specialisti o capacità uniforme in ogni ente territoriale.",
+  "status": "documented_team_or_specialist",
+  "status_note": "Indicatore descrittivo basato sulle fonti citate; non una misura di maturità né di capacità specifica OSS/TCO. Consultare il testo della scheda; può riferirsi a una struttura, un singolo specialista o esperienza documentata."
+ },
+ "gaps": {
+  "research_priorities": "Ricercare le relazioni degli auditor comunali e regionali; nessun confronto indipendente OSS/Big Tech quantificato reperito nel campione.",
+  "data_gaps": "Ricercare le relazioni degli auditor comunali e regionali; nessun confronto indipendente OSS/Big Tech quantificato reperito nel campione."
+ },
+ "os1st": {
+  "source_dataset": {
+   "dataset": "eu-public-audit-kb-2026-12-22",
+   "pointer": "site/data/dataset.json#/countries/25",
+   "original_key_order": [
+    "code",
+    "country",
+    "institution",
+    "website",
+    "contact_url",
+    "citizen_route",
+    "territorial",
+    "mandate",
+    "intervention",
+    "procurement",
+    "gaps",
+    "technical_capabilities",
+    "scope",
+    "country_code",
+    "as_of",
+    "jurisdictional_function",
+    "ex_ante_audit",
+    "parliamentary_oversight_structure",
+    "national_sai_central",
+    "national_sai_regional",
+    "national_sai_local",
+    "national_sai_municipalities",
+    "mandate_matrix_source",
+    "territorial_matrix_note",
+    "model_label",
+    "directory_url",
+    "itwg_member",
+    "itwg_note",
+    "premarket_type",
+    "premarket_legal",
+    "technical_observed",
+    "case_count",
+    "technical_capacity_status",
+    "technical_capacity_status_note",
+    "data_gaps"
+   ]
+  },
+  "legal_analysis": "countries/SE.json",
+  "institutions": [
+   "sai-se"
+  ],
+  "audit_cases": [
+   "audit-d0176a1bb0a8",
+   "audit-b59cddf62c56"
+  ],
+  "sources": [
+   "src-a10ccab9c952",
+   "src-db4640aec947",
+   "src-567182db873c",
+   "src-9a6fb11db189",
+   "src-ad5e1d9db54f",
+   "src-1da83e15fb98",
+   "src-e8ac34b75f2d",
+   "src-86bdd472944b",
+   "src-c836551c12a7",
+   "src-e9c668535a5a",
+   "src-18121a717005",
+   "src-b4838480ab2d"
+  ],
+  "lang": "it"
+ }
+}

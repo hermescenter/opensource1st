@@ -1,0 +1,130 @@
+{
+ "code": "RO",
+ "name": "Romania",
+ "identity": {
+  "code": "RO",
+  "name": "Romania",
+  "institution": "Curtea de Conturi a României — Romanian Court of Accounts",
+  "website": "https://www.curteadeconturi.ro/",
+  "jurisdiction_model": "Corte di controllo indipendente con plenaria collegiale, senza funzione giurisdizionale; controversie nei giudici ordinari.",
+  "scope": "EU27",
+  "country_code": "RO",
+  "as_of": "2026-12-22",
+  "model_label": "Senza funzione giurisdizionale generale",
+  "case_count": 2
+ },
+ "mandate": {
+  "text": "Costituzione art. 140, legge 94/1992. Audit finanziario, di conformità e di performance sull'uso di risorse pubbliche nazionali, locali e delle imprese a maggioranza pubblica.",
+  "jurisdictional_function": false,
+  "ex_ante_audit": false,
+  "parliamentary_oversight_structure": false,
+  "national_sai_central": true,
+  "national_sai_regional": false,
+  "national_sai_local": true,
+  "national_sai_municipalities": true,
+  "matrix_source": "https://op.europa.eu/webpub/eca/book-state-audit/en/",
+  "territorial_matrix_note": "Flag ECA 2024 sul perimetro del SAI nazionale; false non significa assenza di controllo territoriale. Per ECA riguarda solo fondi UE. Soglie, deroghe e competenze concorrenti sono descritte separatamente nelle schede."
+ },
+ "powers_and_actions": {
+  "text": "Rapporti pubblici, raccomandazioni e misure correttive con follow-up; relazioni a Parlamento e autorità locali deliberative, audit ad-hoc di competenza; trasmissione all'autorità competente se emergono irregolarità rilevanti. Il contenzioso derivante dall'audit è deciso da giudici."
+ },
+ "citizen_access": {
+  "contact_url": "https://www.curteadeconturi.ro/contact/",
+  "contact_details": "Str. Lev Nicolaevich Tolstoy 22–24, Sector 1, Bucharest; tel 021 307 87 31; modulo petizione e accesso a informazioni sul sito.",
+  "citizen_route": "Formulario ufficiale per petiții/sesizări e accesso alle informazioni; la Corte riceve e gestisce petizioni secondo OG 27/2002 e ha svolto audit di conformità ad-hoc conseguenti a segnalazioni di cittadini: relazione 2025 delle strutture territoriali riporta 518 missioni su questioni comunali/territoriali. L'attivazione dipende da competenza e contenuto.",
+  "directory_url": "https://www.curteadeconturi.ro/contact/"
+ },
+ "territorial": {
+  "text": "Dipartimenti centrali fra cui audit di performance e direzione controllo appalti; rete di Camere de Conturi a livello județelor e Bucarest. Il rapporto 2023 conferma il livello territoriale per contea; ECA 2024 descrive 42 camere territoriali e quella della capitale (conteggio testuale, da verificare). Audit di consigli di contea, città, comuni, enti e società pubbliche; autorità di audit fondi UE operativamente autonoma.",
+  "directory": "https://www.curteadeconturi.ro/contact/"
+ },
+ "procurement": {
+  "text": "Legge 98/2016, art.139: consultazione preliminare di mercato ammessa ma non generalmente obbligatoria. La Corte ha una struttura di controllo appalti e un manuale IT specifico. Un caso sanitario dimostra la verifica concreta di necessità, stime, motivazioni di valore e titolarità del codice sorgente.",
+  "premarket_type": "conditional_governance",
+  "premarket_legal": "Decisione 941/2013 modificata dalla 824/2023: esame tecnico-economico IT; legge 242/2022 interoperabilità. Sintesi della matrice OpenSource1st, da confermare sui testi primari applicabili al caso concreto."
+ },
+ "technical_capacity": {
+  "declared_and_structure": "Capacità organizzativa specifica: report attività 2023 menziona audit dei sistemi IT coordinato dalla presidenza; bando di reclutamento per auditor pubblico esterno specializzato nell’audit dei sistemi informatici con compito di assistere anche gli altri team. Manuale 2012 prescriveva valutazioni e checklist per i sistemi IT finanziario-contabili; cooperazione 2024 con BNAO per formazione, manuale e pilot. Audit pratico su disponibilità codice sorgente e prestazioni esterne. Non verificato numero attuale di specialisti o TCO comparativo OSS/Big Tech/locale.",
+  "itwg_member": true,
+  "itwg_note": "Membro nell’elenco EUROSAI ITWG consultato; accesso documentato a una rete di cooperazione e metodologie. Non è prova di personale interno o capacità di confronto TCO.",
+  "observed_activity": "Rapporti rilevanti documentati: Follow-up — Spitalul Clinic de Urgență pentru Copii M.S. Curie (2024); Follow-up TVR Târgu-Mureș, n. 86382/17.12.2025 (2025). Questi provano almeno l’attività descritta, non presenza di specialisti o capacità uniforme in ogni ente territoriale.",
+  "status": "documented_team_or_specialist",
+  "status_note": "Indicatore descrittivo basato sulle fonti citate; non una misura di maturità né di capacità specifica OSS/TCO. Consultare il testo della scheda; può riferirsi a una struttura, un singolo specialista o esperienza documentata."
+ },
+ "gaps": {
+  "research_priorities": "Verificare elenco completo e numero aggiornato delle Camere de Conturi; reperire audit di performance nazionali su digitalizzazione, sul costo di licenze e sul nuovo quadro di pareri ICT preventivi. Nessun confronto Big Tech USA vs OSS verificato.",
+  "data_gaps": "Verificare elenco completo e numero aggiornato delle Camere de Conturi; reperire audit di performance nazionali su digitalizzazione, sul costo di licenze e sul nuovo quadro di pareri ICT preventivi. Nessun confronto Big Tech USA vs OSS verificato."
+ },
+ "os1st": {
+  "source_dataset": {
+   "dataset": "eu-public-audit-kb-2026-12-22",
+   "pointer": "site/data/dataset.json#/countries/21",
+   "original_key_order": [
+    "code",
+    "country",
+    "institution",
+    "website",
+    "contact_url",
+    "contact_details",
+    "citizen_route",
+    "territorial",
+    "territorial_directory",
+    "jurisdiction_model",
+    "mandate",
+    "intervention",
+    "procurement",
+    "gaps",
+    "technical_capabilities",
+    "scope",
+    "country_code",
+    "as_of",
+    "jurisdictional_function",
+    "ex_ante_audit",
+    "parliamentary_oversight_structure",
+    "national_sai_central",
+    "national_sai_regional",
+    "national_sai_local",
+    "national_sai_municipalities",
+    "mandate_matrix_source",
+    "territorial_matrix_note",
+    "model_label",
+    "directory_url",
+    "itwg_member",
+    "itwg_note",
+    "premarket_type",
+    "premarket_legal",
+    "technical_observed",
+    "case_count",
+    "technical_capacity_status",
+    "technical_capacity_status_note",
+    "data_gaps"
+   ]
+  },
+  "legal_analysis": "countries/RO.json",
+  "institutions": [
+   "sai-ro",
+   "inst-ef1a5372b461"
+  ],
+  "audit_cases": [
+   "audit-ff191b416561",
+   "audit-7c46dfff7f9a"
+  ],
+  "sources": [
+   "src-e983a9d47588",
+   "src-7498136e98f3",
+   "src-bc33ef2079dd",
+   "src-75be86c8957f",
+   "src-8015fd1f52b6",
+   "src-9f6a538bf98d",
+   "src-bc1ab08118ba",
+   "src-f9391f53e833",
+   "src-0c09b71a4900",
+   "src-2a70ac9fd471",
+   "src-a08c26c255b1",
+   "src-0a9f09c39235",
+   "src-679a385d613d",
+   "src-8ad317853f5e"
+  ],
+  "lang": "it"
+ }
+}

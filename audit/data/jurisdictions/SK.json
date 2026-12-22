@@ -1,0 +1,129 @@
+{
+ "code": "SK",
+ "name": "Slovacchia",
+ "identity": {
+  "code": "SK",
+  "name": "Slovacchia",
+  "institution": "Najvyšší kontrolný úrad Slovenskej republiky (NKÚ SR) — Supreme Audit Office",
+  "website": "https://www.nku.gov.sk/en/web/nku-en",
+  "jurisdiction_model": "Westminster/monocratico costituzionale, senza giurisdizione propria.",
+  "scope": "EU27",
+  "country_code": "SK",
+  "as_of": "2026-12-22",
+  "model_label": "Senza funzione giurisdizionale generale",
+  "case_count": 2
+ },
+ "mandate": {
+  "text": "Costituzione articoli 60–63, legge 39/1993: controllo fondi e proprietà pubblici, anche municipali, economicità, efficienza, efficacia e legalità, accesso a documenti e luoghi.",
+  "jurisdictional_function": false,
+  "ex_ante_audit": false,
+  "parliamentary_oversight_structure": false,
+  "national_sai_central": true,
+  "national_sai_regional": false,
+  "national_sai_local": true,
+  "national_sai_municipalities": true,
+  "matrix_source": "https://op.europa.eu/webpub/eca/book-state-audit/en/",
+  "territorial_matrix_note": "Flag ECA 2024 sul perimetro del SAI nazionale; false non significa assenza di controllo territoriale. Per ECA riguarda solo fondi UE. Soglie, deroghe e competenze concorrenti sono descritte separatamente nelle schede."
+ },
+ "powers_and_actions": {
+  "text": "Rapporti e misure correttive, verifica del seguito, relazione annuale al Parlamento, commissioni competenti e governo; audit vincolante se ordinato dal Parlamento entro competenza. L'autorità di supervisione e ricorso degli appalti è distinta (ÚVO), come chiarisce NKÚ sul proprio sito."
+ },
+ "citizen_access": {
+  "contact_url": "https://www.nku.gov.sk/sk/podavanie-staznosti-podnetov-a-inych-podani",
+  "contact_details": "info@nku.gov.sk; Priemyselná 2, 824 73 Bratislava; tel +421 2 501 14 403",
+  "citizen_route": "Chiunque può presentare podnety/sťažnosti tramite posta, sportello, formulario web o portale slovensko.sk; l'ufficio valuta competenza e analisi dei rischi, include talora segnalazioni nel piano. Non sostituisce le autorità che decidono ricorsi amministrativi.",
+  "directory_url": "https://www.nku.gov.sk/kontakt-pre-verejnos%C5%A5"
+ },
+ "territorial": {
+  "text": "Sede di Bratislava più 7 uffici regionali (Banská Bystrica, Košice, Nitra, Prešov, Trenčín, Trnava, Žilina). Il mandato copre Stato, enti locali e unità territoriali superiori e fondi UE; pagina con contatti territoriali: https://www.nku.gov.sk/kontakt-pre-verejnos%C5%A5.",
+  "directory": "https://www.nku.gov.sk/kontakt-pre-verejnos%C5%A5"
+ },
+ "procurement": {
+  "text": "Legge 95/2019 §15 sulle tecnologie informatiche nella PA: analisi e motivazione della soluzione e delle alternative nei grandi progetti soggetti, anche profili economici; verificare portata e testo applicabile. Legge appalti separata e vigilanza ÚVO. Audit sulla creazione di Slovensko IT mostra l'esame della motivazione economica prima di un investimento, non un caso di sanzione ai sensi del §15.",
+  "premarket_type": "conditional",
+  "premarket_legal": "Legge 95/2019 §15: per grandi progetti IT coperti, motivazione pubblica della soluzione rispetto ad alternative, acquisizione e value for money. Sintesi della matrice OpenSource1st, da confermare sui testi primari applicabili al caso concreto."
+ },
+ "technical_capacity": {
+  "declared_and_structure": "Adesione verificata alle reti di audit IT INTOSAI e EUROSAI, con esperienza documentata su progetti informatici e premesse economiche degli investimenti. Non individuata un’unità tecnica dedicata o evidenza sull’accesso a specialisti esterni: l’adesione alla rete non dimostra da sola capacità operativa specifica di TCO OSS versus Big Tech/locali.",
+  "itwg_member": true,
+  "itwg_note": "Membro nell’elenco EUROSAI ITWG consultato; accesso documentato a una rete di cooperazione e metodologie. Non è prova di personale interno o capacità di confronto TCO.",
+  "observed_activity": "Rapporti rilevanti documentati: Spoločnosť Slovensko IT nenaplnila ambiciózne ciele (2024); Elektronické služby katastra nehnuteľností — cattiva gestione del progetto IT catastale (2019). Questi provano almeno l’attività descritta, non presenza di specialisti o capacità uniforme in ogni ente territoriale.",
+  "status": "demonstrated_activity_or_network",
+  "status_note": "Indicatore descrittivo basato sulle fonti citate; non una misura di maturità né di capacità specifica OSS/TCO. Consultare il testo della scheda; può riferirsi a una struttura, un singolo specialista o esperienza documentata."
+ },
+ "gaps": {
+  "research_priorities": "Identificare decisioni su singole licenze Big Tech, recuperare testi integrali del caso catastale, verificare edizioni legislative e applicazione del §15 ai singoli casi.",
+  "data_gaps": "Identificare decisioni su singole licenze Big Tech, recuperare testi integrali del caso catastale, verificare edizioni legislative e applicazione del §15 ai singoli casi."
+ },
+ "os1st": {
+  "source_dataset": {
+   "dataset": "eu-public-audit-kb-2026-12-22",
+   "pointer": "site/data/dataset.json#/countries/22",
+   "original_key_order": [
+    "code",
+    "country",
+    "institution",
+    "website",
+    "contact_url",
+    "contact_details",
+    "citizen_route",
+    "territorial",
+    "territorial_directory",
+    "jurisdiction_model",
+    "mandate",
+    "intervention",
+    "procurement",
+    "gaps",
+    "technical_capabilities",
+    "scope",
+    "country_code",
+    "as_of",
+    "jurisdictional_function",
+    "ex_ante_audit",
+    "parliamentary_oversight_structure",
+    "national_sai_central",
+    "national_sai_regional",
+    "national_sai_local",
+    "national_sai_municipalities",
+    "mandate_matrix_source",
+    "territorial_matrix_note",
+    "model_label",
+    "directory_url",
+    "itwg_member",
+    "itwg_note",
+    "premarket_type",
+    "premarket_legal",
+    "technical_observed",
+    "case_count",
+    "technical_capacity_status",
+    "technical_capacity_status_note",
+    "data_gaps"
+   ]
+  },
+  "legal_analysis": "countries/SK.json",
+  "institutions": [
+   "sai-sk",
+   "inst-78de7aadc57f"
+  ],
+  "audit_cases": [
+   "audit-465f2e9665ef",
+   "audit-0494f6639ad8"
+  ],
+  "sources": [
+   "src-2a2cd35ec8cd",
+   "src-222281bd8e82",
+   "src-a247b154b3e4",
+   "src-80997df6059a",
+   "src-b1da354e3e7e",
+   "src-4fe912b8e7e2",
+   "src-f87f2356c76b",
+   "src-7226d490fd38",
+   "src-df03d8c1ccd3",
+   "src-ed79a1bb2067",
+   "src-d26884c9d295",
+   "src-8094c96c50ea",
+   "src-cfbe2bdb61ad"
+  ],
+  "lang": "it"
+ }
+}

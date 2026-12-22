@@ -1,0 +1,129 @@
+{
+ "code": "CZ",
+ "name": "Cechia",
+ "identity": {
+  "code": "CZ",
+  "name": "Cechia",
+  "institution": "Nejvyšší kontrolní úřad (NKÚ) — Supreme Audit Office",
+  "website": "https://www.nku.cz/en/",
+  "jurisdiction_model": "Collegiale costituzionale indipendente, non giurisdizionale, senza poteri esecutivi.",
+  "scope": "EU27",
+  "country_code": "CZ",
+  "as_of": "2026-12-22",
+  "model_label": "Senza funzione giurisdizionale generale",
+  "case_count": 2
+ },
+ "mandate": {
+  "text": "Costituzione e legge 166/1993: audit di beni statali, bilancio dello Stato, fondi raccolti ex lege ed esteri/UE. Valuta legalità, accuratezza formale e sostanziale, economicità, efficacia, efficienza.",
+  "jurisdictional_function": false,
+  "ex_ante_audit": false,
+  "parliamentary_oversight_structure": false,
+  "national_sai_central": true,
+  "national_sai_regional": false,
+  "national_sai_local": false,
+  "national_sai_municipalities": false,
+  "matrix_source": "https://op.europa.eu/webpub/eca/book-state-audit/en/",
+  "territorial_matrix_note": "Flag ECA 2024 sul perimetro del SAI nazionale; false non significa assenza di controllo territoriale. Per ECA riguarda solo fondi UE. Soglie, deroghe e competenze concorrenti sono descritte separatamente nelle schede."
+ },
+ "powers_and_actions": {
+  "text": "Conclusioni trasmesse al governo, Camera, Senato e pubblicate; il governo discute gli audit alla presenza del presidente NKÚ e normalmente adotta una risoluzione con misure correttive. Commissione parlamentare bilancio e follow-up. Non annulla direttamente contratti, né giudica risarcimenti."
+ },
+ "citizen_access": {
+  "contact_url": "https://www.nku.cz/en/contacts/",
+  "contact_details": "Komunardů 1634/44, 170 00 Praha 7; contatti ufficiali e ufficio internazionale indicati sul sito; modalità e requisiti individuali su https://www.nku.cz/cz/otevreny-urad/poskytovani-informaci/poskytnute-informace-dle-zak-106/nalezitosti-individualniho-podnetu-ke-kontrole-id8208/",
+  "citizen_route": "Segnalazioni del pubblico sono input alla selezione e analisi dei rischi; il collegio approva il piano annuale e può aggiungere audit. Un esposto non impone un audit. Per una spesa puramente comunale rivolgersi al competente krajský úřad o al canale di audit locale.",
+  "directory_url": "https://www.nku.cz/cz/o-nas/organizacni-struktura/sekce-kontrolni/uzemni-odbory-id13422/"
+ },
+ "territorial": {
+  "text": "SAO centrale con uffici territoriali che eseguono audit di competenza statale; directory: https://www.nku.cz/cz/o-nas/organizacni-struktura/sekce-kontrolni/uzemni-odbory-id13422/. Il mandato nazionale non comprende le finanze proprie di comuni, città e regioni; il controllo dei bilanci locali è disciplinato dalla legge 420/2004, con ruolo delle autorità regionali e revisori abilitati. Non confondere gli uffici territoriali NKÚ con un mandato comunale generale.",
+  "directory": "https://www.nku.cz/cz/o-nas/organizacni-struktura/sekce-kontrolni/uzemni-odbory-id13422/"
+ },
+ "procurement": {
+  "text": "Legge 134/2016, §33: consultazione preliminare di mercato facoltativa (attenzione a concorrenza e non discriminazione). La legge 365/2000 disciplina concetto e pianificazione dei sistemi informativi della PA; l'audit 20/07 verifica anche requisiti discriminatori, frammentazione illegittima e mancato concetto ICT.",
+  "premarket_type": "conditional_governance",
+  "premarket_legal": "DIA/OHA: parere/valutazione architetturale per sistemi e progetti pubblici IT ricadenti nell’ambito. Sintesi della matrice OpenSource1st, da confermare sui testi primari applicabili al caso concreto."
+ },
+ "technical_capacity": {
+  "declared_and_structure": "L’organigramma documenta un Department of System Support of Audits nell’area audit che presta assistenza agli audit IT, gestisce metodi e collabora nell’elaborazione dati. La pratica conferma analisi di manutenzione, licenze SAP, lock-in e prezzi unitari. Non è documentata una metodologia di TCO comparativo OSS contro Big Tech o fornitori locali né quantità di specialisti o affidamento sistematico a esperti esterni.",
+  "itwg_member": true,
+  "itwg_note": "Membro nell’elenco EUROSAI ITWG consultato; accesso documentato a una rete di cooperazione e metodologie. Non è prova di personale interno o capacità di confronto TCO.",
+  "observed_activity": "Rapporti rilevanti documentati: Audit 20/07 — Funds spent on information and communication technologies at the Ministry of Agriculture (2021); Audit 21/05 — State Treasury Integrated Information System: 5,900 licences, one third unused (2022). Questi provano almeno l’attività descritta, non presenza di specialisti o capacità uniforme in ogni ente territoriale.",
+  "status": "documented_team_or_specialist",
+  "status_note": "Indicatore descrittivo basato sulle fonti citate; non una misura di maturità né di capacità specifica OSS/TCO. Consultare il testo della scheda; può riferirsi a una struttura, un singolo specialista o esperienza documentata."
+ },
+ "gaps": {
+  "research_priorities": "Mappare i singoli audit territoriali dei kraj e revisori comunali. Mancano precedenti verificati di sostituzione di Big Tech USA con OSS.",
+  "data_gaps": "Mappare i singoli audit territoriali dei kraj e revisori comunali. Mancano precedenti verificati di sostituzione di Big Tech USA con OSS."
+ },
+ "os1st": {
+  "source_dataset": {
+   "dataset": "eu-public-audit-kb-2026-12-22",
+   "pointer": "site/data/dataset.json#/countries/3",
+   "original_key_order": [
+    "code",
+    "country",
+    "institution",
+    "website",
+    "contact_url",
+    "contact_details",
+    "citizen_route",
+    "territorial",
+    "territorial_directory",
+    "jurisdiction_model",
+    "mandate",
+    "intervention",
+    "procurement",
+    "gaps",
+    "technical_capabilities",
+    "scope",
+    "country_code",
+    "as_of",
+    "jurisdictional_function",
+    "ex_ante_audit",
+    "parliamentary_oversight_structure",
+    "national_sai_central",
+    "national_sai_regional",
+    "national_sai_local",
+    "national_sai_municipalities",
+    "mandate_matrix_source",
+    "territorial_matrix_note",
+    "model_label",
+    "directory_url",
+    "itwg_member",
+    "itwg_note",
+    "premarket_type",
+    "premarket_legal",
+    "technical_observed",
+    "case_count",
+    "technical_capacity_status",
+    "technical_capacity_status_note",
+    "data_gaps"
+   ]
+  },
+  "legal_analysis": "countries/CZ.json",
+  "institutions": [
+   "sai-cz",
+   "inst-5450e19be61f"
+  ],
+  "audit_cases": [
+   "audit-3feec0f66b1b",
+   "audit-e23360bac494"
+  ],
+  "sources": [
+   "src-96753099f047",
+   "src-443764478dd0",
+   "src-da4ee6aeb0c7",
+   "src-291154e2c5a8",
+   "src-6e480e685c08",
+   "src-8d7ae2038bdf",
+   "src-7a8a123b587f",
+   "src-aaa60579f3e7",
+   "src-118003953905",
+   "src-ca88744ca37d",
+   "src-37e3aea4942f",
+   "src-4d023d17cc01",
+   "src-2b109ca24e3c"
+  ],
+  "lang": "it"
+ }
+}

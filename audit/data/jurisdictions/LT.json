@@ -1,0 +1,130 @@
+{
+ "code": "LT",
+ "name": "Lituania",
+ "identity": {
+  "code": "LT",
+  "name": "Lituania",
+  "institution": "Valstybės Kontrolė — National Audit Office of Lithuania",
+  "website": "https://www.valstybeskontrole.lt/EN/national-audit",
+  "jurisdiction_model": "Auditor General monocratico indipendente, responsabile verso il Seimas, non giurisdizionale.",
+  "scope": "EU27",
+  "country_code": "LT",
+  "as_of": "2026-12-22",
+  "model_label": "Senza funzione giurisdizionale generale",
+  "case_count": 2
+ },
+ "mandate": {
+  "text": "Costituzione e legge 1995 (riformulata 2021), legalità ed efficienza delle risorse e beni statali, audit finanziari, performance e compliance, monitoraggio della politica di bilancio e coordinamento/verifiche esterne della qualità dei servizi di audit comunali.",
+  "jurisdictional_function": false,
+  "ex_ante_audit": false,
+  "parliamentary_oversight_structure": true,
+  "national_sai_central": true,
+  "national_sai_regional": false,
+  "national_sai_local": true,
+  "national_sai_municipalities": true,
+  "matrix_source": "https://op.europa.eu/webpub/eca/book-state-audit/en/",
+  "territorial_matrix_note": "Flag ECA 2024 sul perimetro del SAI nazionale; false non significa assenza di controllo territoriale. Per ECA riguarda solo fondi UE. Soglie, deroghe e competenze concorrenti sono descritte separatamente nelle schede."
+ },
+ "powers_and_actions": {
+  "text": "Raccomandazioni e verifica attuazione, anche tramite database; commissione parlamentare Audit contribuisce con proprie decisioni. Per audit comunali l'ente locale e il suo servizio di audit sono referenti diretti; eventuali azioni sanzionatorie competono all'autorità abilitata."
+ },
+ "citizen_access": {
+  "contact_url": "https://www.valstybeskontrole.lt/EN/post/17131/contacts",
+  "contact_details": "nao@valstybeskontrole.lt; Vinco Kudirkos St 15, LT-01114 Vilnius; +370 608 92 636.",
+  "citizen_route": "La NAO invita i residenti a suggerire temi di audit e valutazione durante tutto l'anno tramite la sezione Suggest topics for audits and assessments. Non risolve controversie individuali sul servizio, cerca problemi sistemici. In comunicazione dell'8/12/2026 riferisce 196 segnalazioni dal 2023 al 2026 e incoraggia proposte per il piano 2027.",
+  "directory_url": "https://www.valstybeskontrole.lt/EN/Questions/List"
+ },
+ "territorial": {
+  "text": "NAO nazionale e servizi di controllo e audit municipali (SKAT), enti istituiti dai consigli comunali che fanno audit esterni finanziari, di conformità e performance su bilancio, proprietà e imprese comunali. La NAO controlla il trasferimento delle risorse statali ai comuni e verifica la qualità degli audit locali; le competenze sono complementari. Per i contatti SKAT usare il sito del singolo comune.",
+  "directory": "https://www.valstybeskontrole.lt/EN/Questions/List"
+ },
+ "procurement": {
+  "text": "Legge appalti, art.27 sulla consultazione di mercato in ipotesi normativamente definite; fonte e versione consolidata da verificare per i presupposti. La Public Procurement Office (VPT) è distinta e vigila sugli appalti. Il rapporto Microsoft dimostra un controllo che porta a raccomandazione concreta di analisi delle licenze prima del prossimo acquisto.",
+  "premarket_type": "conditional",
+  "premarket_legal": "Legge appalti art. 27: consultazione quando ricorrono presupposti specifici di acquisto ripetuto e insufficiente concorrenza. Sintesi della matrice OpenSource1st, da confermare sui testi primari applicabili al caso concreto."
+ },
+ "technical_capacity": {
+  "declared_and_structure": "La National Audit Office ha un manuale IT audit conforme a principi INTOSAI e standard/linee guida ISACA. Le comunicazioni 2022–2023 confermano esistenza di un Information Technology Audit Department (denominazione/assetto 2026 da riconfermare). L’audit Microsoft 365 documenta capacità di stimare licenze non utilizzate in base ai dati delle scuole e rivedere quantità; non verifica equivalenza funzionale e TCO OSS/locali versus Big Tech. Disponibilità di esperti esterni e loro certificazioni non verificate.",
+  "itwg_member": true,
+  "itwg_note": "Membro nell’elenco EUROSAI ITWG consultato; accesso documentato a una rete di cooperazione e metodologie. Non è prova di personale interno o capacità di confronto TCO.",
+  "observed_activity": "Rapporti rilevanti documentati: Digital Transformation of Education in Schools — Microsoft Office 365 A3 (2025). Questi provano almeno l’attività descritta, non presenza di specialisti o capacità uniforme in ogni ente territoriale.",
+  "status": "documented_team_or_specialist",
+  "status_note": "Indicatore descrittivo basato sulle fonti citate; non una misura di maturità né di capacità specifica OSS/TCO. Consultare il testo della scheda; può riferirsi a una struttura, un singolo specialista o esperienza documentata."
+ },
+ "gaps": {
+  "research_priorities": "Reperire directory completa SKAT dei comuni e link persistente al formulario suggerimenti; verificare testo art.27 e precedenti su sostituzione suite Big Tech con software OSS.",
+  "data_gaps": "Reperire directory completa SKAT dei comuni e link persistente al formulario suggerimenti; verificare testo art.27 e precedenti su sostituzione suite Big Tech con software OSS."
+ },
+ "os1st": {
+  "source_dataset": {
+   "dataset": "eu-public-audit-kb-2026-12-22",
+   "pointer": "site/data/dataset.json#/countries/15",
+   "original_key_order": [
+    "code",
+    "country",
+    "institution",
+    "website",
+    "contact_url",
+    "contact_details",
+    "citizen_route",
+    "territorial",
+    "territorial_directory",
+    "jurisdiction_model",
+    "mandate",
+    "intervention",
+    "procurement",
+    "gaps",
+    "technical_capabilities",
+    "scope",
+    "country_code",
+    "as_of",
+    "jurisdictional_function",
+    "ex_ante_audit",
+    "parliamentary_oversight_structure",
+    "national_sai_central",
+    "national_sai_regional",
+    "national_sai_local",
+    "national_sai_municipalities",
+    "mandate_matrix_source",
+    "territorial_matrix_note",
+    "model_label",
+    "directory_url",
+    "itwg_member",
+    "itwg_note",
+    "premarket_type",
+    "premarket_legal",
+    "technical_observed",
+    "case_count",
+    "technical_capacity_status",
+    "technical_capacity_status_note",
+    "data_gaps"
+   ]
+  },
+  "legal_analysis": "countries/LT.json",
+  "institutions": [
+   "sai-lt",
+   "inst-5a9ce513b936"
+  ],
+  "audit_cases": [
+   "audit-535ef82971b9",
+   "audit-3ac45f63b6b6"
+  ],
+  "sources": [
+   "src-c2cefb30478e",
+   "src-1606c349f410",
+   "src-9118040c80a3",
+   "src-6b933dfb3b4e",
+   "src-2bbb73769e1f",
+   "src-1926011bfda0",
+   "src-d390f3cb8abb",
+   "src-2c8cdac568e0",
+   "src-33c222563988",
+   "src-3a7774f1fe9e",
+   "src-cdf8fb605fb7",
+   "src-fcfe29c84b19",
+   "src-386d8c66fa58",
+   "src-d24efd0cdc9d"
+  ],
+  "lang": "it"
+ }
+}

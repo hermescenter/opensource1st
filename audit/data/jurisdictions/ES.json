@@ -1,0 +1,138 @@
+{
+ "code": "ES",
+ "name": "Spagna",
+ "identity": {
+  "code": "ES",
+  "name": "Spagna",
+  "institution": "Tribunal de Cuentas (TCu)",
+  "website": "https://www.tcu.es/es/institucion/sobre-nosotros/",
+  "scope": "EU27",
+  "country_code": "ES",
+  "as_of": "2026-12-22",
+  "model_label": "Con funzione giurisdizionale (ECA 2024)",
+  "case_count": 3
+ },
+ "mandate": {
+  "text": "Modello giurisdizionale: funzione di fiscalización (audit di legittimità, economia, efficienza, efficacia), relazioni alle assemblee parlamentari, esclusiva giurisdizione sulla responsabilità contabile e reintegro di danni nei presupposti di legge.",
+  "jurisdictional_function": true,
+  "ex_ante_audit": false,
+  "parliamentary_oversight_structure": true,
+  "national_sai_central": true,
+  "national_sai_regional": true,
+  "national_sai_local": true,
+  "national_sai_municipalities": true,
+  "matrix_source": "https://op.europa.eu/webpub/eca/book-state-audit/en/",
+  "territorial_matrix_note": "Flag ECA 2024 sul perimetro del SAI nazionale; false non significa assenza di controllo territoriale. Per ECA riguarda solo fondi UE. Soglie, deroghe e competenze concorrenti sono descritte separatamente nelle schede."
+ },
+ "powers_and_actions": {
+  "text": "Report, raccomandazioni, risoluzioni parlamentari, monitoraggio, rinvio a procedimento di responsabilità contabile; gli OCEX possono riportare rilievi al TCu. Segnalazioni sono input per l'audit, non un diritto all'annullamento della gara."
+ },
+ "citizen_access": {
+  "contact_url": "https://sede.tcu.es/es/utilidades/Contacto/",
+  "citizen_route": "Presentazione di denuncia o segnalazione circostanziata tramite registro elettronico della sede (con identificazione elettronica ove richiesta) o registro fisico. Contatto del registro generale: registro.general@tcu.es; tel. +34 91 447 87 01. Per territori con OCEX, segnalare anche all'organo regionale competente; verificarne regolamento e canali specifici.",
+  "directory_url": "https://asocex.es/ocex/"
+ },
+ "territorial": {
+  "text": "TCu competente per settore pubblico statale, autonomico e locale; organi di controllo esterno autonomici (OCEX) in 13 delle 17 comunità autonome secondo rapporto annuale 2024. Coordinamento TCu–OCEX; elenco ufficiale: https://tcu.es/ca/Relacions-Externes/Nacionals/ocex/. La giurisdizione contabile è prerogativa del TCu, non degli OCEX."
+ },
+ "procurement": {
+  "text": "Ley 40/2015 art. 157: disposizioni sul riuso delle applicazioni delle amministrazioni e sulla consultazione dei cataloghi di riuso prima di sviluppo, acquisizione o manutenzione; verificare l'applicabilità concreta e la motivazione richiesta. Distinguere dalla disciplina generale delle consultazioni preliminari di mercato della Ley 9/2017.",
+  "premarket_type": "mandatory_reuse",
+  "premarket_legal": "Ley 40/2015 art. 157 e RD 203/2021: ricerca di riuso nel catalogo pubblico e motivazione dell’eventuale mancato riuso, nei presupposti di legge. Distinguere dalla comparazione OSS commerciale generale. Sintesi della matrice OpenSource1st, da confermare sui testi primari applicabili al caso concreto."
+ },
+ "technical_capacity": {
+  "declared_and_structure": "Il Manuale di regolarità TCu, p. 67, richiama la conoscenza delle tecniche informatiche da parte del team, che valuta la necessità di farsi assistere da auditor informatici specialisti in rapporto alla complessità del sistema. Evidenza sostanziale forte: rapporti 664 e 694 affrontano direttamente comparazione tecnica ed economica GNU/Linux e proprietario, fattibilità, interoperabilità, costo di licenze e decisioni progettuali. Il rapporto 1502 mostra audit e-government a livello municipale. Non verificati numerosità, unità permanente OSS/cloud o capacità omogenea dei 13 OCEX.",
+  "itwg_member": true,
+  "itwg_note": "Membro nell’elenco EUROSAI ITWG consultato; accesso documentato a una rete di cooperazione e metodologie. Non è prova di personale interno o capacità di confronto TCO.",
+  "observed_activity": "Rapporti rilevanti documentati: Rapporto 664 – Progetto RHODAS: migrazione Windows NT verso GNU/Linux (2005); Rapporto 694 – Contratti della Seguridad Social in materia di amministrazione elettronica (s.d.); Rapporto 1502 – Amministrazione elettronica degli enti locali (2022). Questi provano almeno l’attività descritta, non presenza di specialisti o capacità uniforme in ogni ente territoriale.",
+  "status": "demonstrated_activity_or_network",
+  "status_note": "Indicatore descrittivo basato sulle fonti citate; non una misura di maturità né di capacità specifica OSS/TCO. Consultare il testo della scheda; può riferirsi a una struttura, un singolo specialista o esperienza documentata."
+ },
+ "gaps": {
+  "research_priorities": "Ricercare rapporti dei singoli OCEX delle comunità autonome, soprattutto sul procurement ICT di enti locali, e casi Microsoft recenti. I rapporti 664 e 694 costituiscono precedenti espliciti direttamente rilevanti ma storici e privi di stima ex post del risparmio realizzato.",
+  "data_gaps": "Ricercare rapporti dei singoli OCEX delle comunità autonome, soprattutto sul procurement ICT di enti locali, e casi Microsoft recenti. I rapporti 664 e 694 costituiscono precedenti espliciti direttamente rilevanti ma storici e privi di stima ex post del risparmio realizzato."
+ },
+ "os1st": {
+  "source_dataset": {
+   "dataset": "eu-public-audit-kb-2026-12-22",
+   "pointer": "site/data/dataset.json#/countries/24",
+   "original_key_order": [
+    "code",
+    "country",
+    "institution",
+    "website",
+    "contact_url",
+    "citizen_route",
+    "territorial",
+    "mandate",
+    "intervention",
+    "procurement",
+    "gaps",
+    "technical_capabilities",
+    "scope",
+    "country_code",
+    "as_of",
+    "jurisdictional_function",
+    "ex_ante_audit",
+    "parliamentary_oversight_structure",
+    "national_sai_central",
+    "national_sai_regional",
+    "national_sai_local",
+    "national_sai_municipalities",
+    "mandate_matrix_source",
+    "territorial_matrix_note",
+    "model_label",
+    "directory_url",
+    "itwg_member",
+    "itwg_note",
+    "premarket_type",
+    "premarket_legal",
+    "technical_observed",
+    "case_count",
+    "technical_capacity_status",
+    "technical_capacity_status_note",
+    "data_gaps"
+   ]
+  },
+  "legal_analysis": "countries/ES.json",
+  "institutions": [
+   "sai-es",
+   "inst-2ad3b8c83993",
+   "inst-a2bf2c3b7ad0",
+   "inst-08b4c95defb6",
+   "inst-2444d2dfb1b9",
+   "inst-a70018a2f1d1",
+   "inst-6a6b547a03e6",
+   "inst-03af09693e6e",
+   "inst-058c4fa9edbc",
+   "inst-e24d549abb1c",
+   "inst-e9ea9a3ba5af",
+   "inst-18f4bdf4b87e",
+   "inst-b1d7c4dd18ec",
+   "inst-ec24d735f6a0",
+   "inst-2d0f0d4ee296"
+  ],
+  "audit_cases": [
+   "audit-57c340b68225",
+   "audit-b55ab2721b5a",
+   "audit-a4117f5149fe"
+  ],
+  "sources": [
+   "src-a312863cda8f",
+   "src-ed26d96065f6",
+   "src-ce7bfe68f159",
+   "src-297f8b98feb1",
+   "src-f302e4bc5550",
+   "src-9beaae66fa1e",
+   "src-fb3dfdc67ab0",
+   "src-8fc6e7e86f54",
+   "src-bac1d24ddcb8",
+   "src-f63c32c96b05",
+   "src-b3fc20a9f988",
+   "src-cde0f4fb726b",
+   "src-d851aafe1a2d",
+   "src-f2f8b6803e51"
+  ],
+  "lang": "it"
+ }
+}
