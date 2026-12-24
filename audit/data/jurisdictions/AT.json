@@ -127,7 +127,7 @@
     "code": "AT",
     "gap": "Verificare i nove Landesrechnungshöfe e norme comunali; non individuato un confronto indipendente e quantificato",
     "status": "narrowed",
-    "finding_en": "The Landesrechnungshof Tirol publishes a directory of Austrian control bodies (Rechnungshof Österreich, the Landesrechnungshöfe of the Länder, municipal control bodies and EURORAI), and the Rechnungshof Österreich states it audits about 5,800 entities at federal, Land and municipal level and coordinates with the Landesrechnungshöfe and the Vienna city court of audit. The two verified Austrian cases (Carinthia IT security 2024, E-ID 2023) and Salzburg's IT strategy audit (2018) contain no independent, quantified OSS-vs-proprietary comparison; Salzburg records the auditee's own rule preferring OSS for workplaces on total-cost grounds. A systematic search of each Landesrechnungshof's reports was not done.",
+    "finding_en": "The Landesrechnungshof Tirol publishes a directory of Austrian control bodies (Rechnungshof Österreich, the Landesrechnungshöfe of the Länder, municipal control bodies and EURORAI), and the Rechnungshof Österreich states it audits about 5,800 entities at federal, Land and municipal level and coordinates with the Landesrechnungshöfe and the Vienna city court of audit. The two verified Austrian cases (Carinthia IT security 2024, E-ID 2023) and Salzburg's IT strategy audit (2018) contain no independent, quantified OSS-vs-proprietary comparison; Salzburg records the auditee's own rule preferring OSS for workplaces on total-cost grounds. A systematic search of each Landesrechnungshof's reports was not done. Round 2: not reached within the run budget, no new evidence. Still open: a report-by-report search of the nine Landesrechnungshöfe and the Vienna Stadtrechnungshof for OSS/Microsoft/licence audits.",
     "evidence": [
      {
       "url": "https://www.tirol.gv.at/landtag/landesrechnungshof/links-zu-anderen-kontrolleinrichtungen/",
@@ -152,7 +152,14 @@
      }
     ],
     "new_case_candidate": null,
-    "reviewed_by": "agent verification run 2026-12-22 (Claude Opus 5.5 subagent, region north); not yet reviewed by a person"
+    "reviewed_by": "agent verification run 2026-12-24 (Claude Opus 5.5 subagent, region north, round 2); not yet reviewed by a person",
+    "history": [
+     {
+      "status": "narrowed",
+      "finding_en": "The Landesrechnungshof Tirol publishes a directory of Austrian control bodies (Rechnungshof Österreich, the Landesrechnungshöfe of the Länder, municipal control bodies and EURORAI), and the Rechnungshof Österreich states it audits about 5,800 entities at federal, Land and municipal level and coordinates with the Landesrechnungshöfe and the Vienna city court of audit. The two verified Austrian cases (Carinthia IT security 2024, E-ID 2023) and Salzburg's IT strategy audit (2018) contain no independent, quantified OSS-vs-proprietary comparison; Salzburg records the auditee's own rule preferring OSS for workplaces on total-cost grounds. A systematic search of each Landesrechnungshof's reports was not done.",
+      "reviewed_by": "agent verification run 2026-12-22 (Claude Opus 5.5 subagent, region north); not yet reviewed by a person"
+     }
+    ]
    },
    {
     "code": "AT",

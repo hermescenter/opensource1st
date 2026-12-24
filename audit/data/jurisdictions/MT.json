@@ -124,22 +124,65 @@
    {
     "code": "MT",
     "gap": "Ricercare specifici casi con comparazione produttori, licenze Microsoft e alternative aperte e canali formali per citizen reporting",
-    "status": "still_open",
-    "finding_en": "nao.gov.mt and parlament.mt return Cloudflare blocks on both routes, so no NAO report could be opened except the 2018 follow-up volume via a WGEA-hosted copy (ITS chapter: software project life cycle not implemented, licence inventory complete). Citizen reporting channel (nao.gov.mt/contact-us) not verified. All Malta leads need re-checking from an unblocked browser.",
+    "status": "narrowed",
+    "finding_en": "nao.gov.mt is reachable from the residential route (round 2). Title search of the NAO catalogue (\"software\" 10 hits, \"licence\" 5, \"MITA\" 18, \"IT Audit\") found no report comparing vendors or open alternatives. New primary case: IT Audit \"ICT across Local Councils\" (2020, §2.6 printed pp.20-21): software bought without requirements analysis, home-use licences on council PCs, stand-alone supplier-built permit systems, a 1998-mandated accounting package in three versions; recommends centralised procurement of software licences, a licence inventory and a structured software life cycle. Its follow-up (Dec 2023, §2.6, pp.19-20) rates this partially implemented and reports that most councils now use Microsoft licences provided by MITA under the government contract (Microsoft 365, OneDrive), with no comparison of alternatives. Already in the dataset: IT asset management across ministries (2021), Planning Authority follow-up, Malta Industrial Parks, ITS. Citizen reporting: the NAO contact page offers only a general feedback channel by e-mail or phone with confidentiality of the sender's details; no dedicated complaints or whistleblowing form found. Still open: no Microsoft-licence or vendor-comparison case; ministry-level licence agreement with MITA not audited as such in the texts read.",
     "evidence": [
      {
-      "url": "https://wgea.org/wp-content/uploads/formidable/2/followupoct2018.pdf",
-      "title": "Follow-up Reports by the National Audit Office 2018 (copy hosted by WGEA)",
-      "date": "2018-10",
-      "locator": "PDF pp.85-99",
-      "evidence_type": "secondary"
+      "url": "https://nao.gov.mt/wp-content/uploads/2022/07/ITLC2020.pdf",
+      "title": "Information Technology Audit: ICT across Local Councils",
+      "date": "2020-02",
+      "locator": "§2.6 printed pp.20-21 (PDF p.22); Sage accounting licences PDF p.27",
+      "evidence_type": "official_report"
+     },
+     {
+      "url": "https://nao.gov.mt/wp-content/uploads/2024/02/ITLCfollowupDec2023.pdf",
+      "title": "Information Technology Audit: A Follow-Up on the 2020 IT Audit - ICT across Local Councils",
+      "date": "2023-12",
+      "locator": "executive summary printed pp.12-13 (PDF p.14, MITA contract incl. Microsoft 365); §2.6.1-2.6.3 printed pp.19-20 (PDF p.21)",
+      "evidence_type": "official_report"
+     },
+     {
+      "url": "https://nao.gov.mt/contact-us/",
+      "title": "Contact Us - NAO Malta",
+      "date": "2026-12-24",
+      "locator": "page text (general feedback channel)",
+      "evidence_type": "official_page"
+     },
+     {
+      "url": "https://nao.gov.mt/?s=software",
+      "title": "NAO publications search \"software\"",
+      "date": "2026-12-24",
+      "locator": "10 results listed",
+      "evidence_type": "official_page"
      }
     ],
-    "new_case_candidate": null,
-    "reviewed_by": "agent verification run 2026-12-22 (Claude Opus 5.5 subagent, region south); not yet reviewed by a person"
+    "new_case_candidate": "cand-e297693ac92e",
+    "reviewed_by": "agent verification run 2026-12-24 (Claude Opus 5.5 subagent, region south, round 2); not yet reviewed by a person",
+    "history": [
+     {
+      "status": "still_open",
+      "finding_en": "nao.gov.mt and parlament.mt return Cloudflare blocks on both routes, so no NAO report could be opened except the 2018 follow-up volume via a WGEA-hosted copy (ITS chapter: software project life cycle not implemented, licence inventory complete). Citizen reporting channel (nao.gov.mt/contact-us) not verified. All Malta leads need re-checking from an unblocked browser.",
+      "reviewed_by": "agent verification run 2026-12-22 (Claude Opus 5.5 subagent, region south); not yet reviewed by a person"
+     }
+    ]
    }
   ],
-  "new_case_candidates": [],
+  "new_case_candidates": [
+   {
+    "id": "cand-e297693ac92e",
+    "country_code": "MT",
+    "title": "Information Technology Audit: ICT across Local Councils (2020) and its follow-up (Dec 2023)",
+    "year": 2020,
+    "body": "National Audit Office Malta",
+    "url": "https://nao.gov.mt/wp-content/uploads/2022/07/ITLC2020.pdf",
+    "summary_en": "IT audit of the 68 local and five regional councils. §2.6 Procurement of Software (printed pp.20-21): councils mostly bought accounting software; most executive secretaries did not know that pre-installed software on their PCs was licensed for home rather than business use; three councils procured tailor-made permit software by discussing specifications directly with the supplier without a formal requirements analysis, and another was having a similar system built from scratch by another supplier, so stand-alone systems did not share data. Recommendations: ensure organisational licences, consider centralised procurement of software licences for councils with an inventory, and follow a structured software life cycle for new applications. The Sage accounting package mandated in 1998 runs in three versions with licences paid by each council. The 2023 follow-up (ITLCfollowupDec2023.pdf, §2.6.1-2.6.3, printed pp.19-20; executive summary pp.12-13) rates the software recommendation \"partially implemented\": the Local Government Division commissioned a common permits application and was looking at common accounting/payroll systems; the majority of councils now use the Microsoft licences provided by MITA under the government contract (operating systems, Microsoft 365, OneDrive). No comparison with open alternatives in either text.",
+    "oss_comparison_in_text": "none",
+    "amounts": [],
+    "status": "candidate, not in the imported dataset",
+    "found_for_gap": "Ricercare specifici casi con comparazione produttori, licenze Microsoft e alternative aperte e canali formali per citizen reporting",
+    "reviewed_by": "agent verification run 2026-12-24 (Claude Opus 5.5 subagent, region south, round 2); not yet reviewed by a person"
+   }
+  ],
   "resolutions": []
  }
 }

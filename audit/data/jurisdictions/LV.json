@@ -127,9 +127,30 @@
    {
     "code": "LV",
     "gap": "scaricare integralmente il report cloud in lettone per eventuali marchi nominati",
-    "status": "still_open",
-    "finding_en": "The State Audit Office site (lrvk.gov.lv) timed out on both routes, so neither the full cloud report nor the external reporting channel could be read. The SAO press release (2 Oct 2025) was read as republished on LV portāls: it reports 44% of institutions using foreign and 11% Latvian private cloud services, no clear criteria for when foreign or local providers may be used (framed as security and transparency risk), no savings calculations, and four recommendations to VARAM. It does not claim local providers are cheaper. Named brands remain unverified.",
+    "status": "closed",
+    "finding_en": "The full Latvian audit report 'Vai mākoņdatošanas pakalpojumu ieviešana valsts pārvaldē ir mērķtiecīga?' was read: performance audit, report dated 12 Sept 2025, 92 pages, public version without restricted information. lrvk.gov.lv still times out on both datacenter and residential routes, so the report and audit page were read from Wayback captures of the official URLs. Named brands: the report says institutions most often use state cloud services and services from international companies ('MsOffice365, Azure'), and local private providers least. Institutions use local private cloud services four times less than foreign global ones, 'most often Microsoft Office 365 and Microsoft Azure' (section 3.3, PDF pp. 52-53). Among institutions' planned activities, the survey lists both 'MS O365 and SharePoint development' and 'dropping old licences and servers in favour of open-source solutions and containerisation' (figure 11, PDF p. 54). Survey annex answers mention Microsoft, Amazon and Google. On pre-purchase evaluation: only 26% of institutions did a cost-benefit analysis before choosing a cloud service, 40% did one in part and a third did none. Some gave no alternatives as the reason, because only one state data centre offers what they need, or said the decision had already been taken (PDF pp. 56-57, figure 15). Of 10 cloud contracts reviewed (out of 69, from four providers), about 61% of good-practice criteria were not met. Missing were migration to another provider, data handling at contract end, and similar points, which the methodology links to single-provider dependence (PDF pp. 42-43). The audit does not compare OSS and proprietary costs and does not claim local providers are cheaper. Four recommendations go to VARAM. Still open: nothing for this gap. The report is an explicit lock-in and cost-benefit precedent but not an OSS cost comparison.",
     "evidence": [
+     {
+      "url": "https://web.archive.org/web/20260116070339id_/https://www.lrvk.gov.lv/lv/getrevisionfile/29782-hgGJxM55sOUFLDMtmty8TdiV8uB70XKV.pdf",
+      "title": "Vai mākoņdatošanas pakalpojumu ieviešana valsts pārvaldē ir mērķtiecīga? Revīzijas ziņojums (Valsts kontrole)",
+      "date": "2025-09-12",
+      "locator": "3.3 PDF pp. 52-54 (figures 9 and 11); PDF pp. 56-57 (figure 15, cost-benefit analysis); PDF pp. 42-43 (contract review, single-provider dependence); read from Wayback capture 20260116070339 of the official file https://www.lrvk.gov.lv/lv/getrevisionfile/29782-hgGJxM55sOUFLDMtmty8TdiV8uB70XKV.pdf",
+      "evidence_type": "official_report"
+     },
+     {
+      "url": "https://web.archive.org/web/20251002063528id_/https://www.lrvk.gov.lv/lv/revizijas/revizijas/noslegtas-revizijas/vai-makondatosanas-pakalpojumu-ieviesana-valsts-parvalde-ir-merktieciga",
+      "title": "Vai mākoņdatošanas pakalpojumu ieviešana valsts pārvaldē ir mērķtiecīga? (audit page, documents list)",
+      "date": "2025-10-02",
+      "locator": "'Dokumenti': report, department decision, recommendation schedule, VARAM opinion, infographic; Wayback capture 20251002063528",
+      "evidence_type": "official_page"
+     },
+     {
+      "url": "https://web.archive.org/web/20260116062537id_/https://www.lrvk.gov.lv/en/news/implementing-cloud-computing-in-state-administration-requires-a-clear-strategy-coordination-and-practical-support",
+      "title": "Implementing cloud computing in state administration requires a clear strategy, coordination and practical support",
+      "date": "2025-10-02",
+      "locator": "'Slow infrastructure development and uncertainty about private services'; Wayback capture 20260116062537 of the official English release",
+      "evidence_type": "official_page"
+     },
      {
       "url": "https://lvportals.lv/dienaskartiba/381140-makondatosanas-ieviesana-valsts-parvalde-prasa-skaidru-strategiju-koordinaciju-un-praktisku-atbalstu-iestadem-2025",
       "title": "Mākoņdatošanas ieviešana valsts pārvaldē prasa skaidru stratēģiju, koordināciju un praktisku atbalstu iestādēm (SAO press release republished)",
@@ -139,14 +160,28 @@
      }
     ],
     "new_case_candidate": null,
-    "reviewed_by": "agent verification run 2026-12-22 (Claude Opus 5.5 subagent, region north); not yet reviewed by a person"
+    "reviewed_by": "agent verification run 2026-12-24 (Claude Opus 5.5 subagent, region north, round 2); not yet reviewed by a person",
+    "history": [
+     {
+      "status": "still_open",
+      "finding_en": "The State Audit Office site (lrvk.gov.lv) timed out on both routes, so neither the full cloud report nor the external reporting channel could be read. The SAO press release (2 Oct 2025) was read as republished on LV portāls: it reports 44% of institutions using foreign and 11% Latvian private cloud services, no clear criteria for when foreign or local providers may be used (framed as security and transparency risk), no savings calculations, and four recommendations to VARAM. It does not claim local providers are cheaper. Named brands remain unverified.",
+      "reviewed_by": "agent verification run 2026-12-22 (Claude Opus 5.5 subagent, region north); not yet reviewed by a person"
+     }
+    ]
    },
    {
     "code": "LV",
     "gap": "art. e versione consolidata appalti dopo riforma 2026",
-    "status": "still_open",
-    "finding_en": "The Saeima news URL on the 2026 procurement reform now redirects to the Saeima welcome page; the IUB supplier guide (published 10.09.2026, machine-translated) lists the applicable procurement laws but the consolidated post-reform articles were not checked.",
+    "status": "closed",
+    "finding_en": "The consolidated Public Procurement Law (Publisko iepirkumu likums) was read on the official likumi.lv portal in the version valid 09.06.2026-31.12.2026. The portal also lists a version from 01.01.2027 and amendments taking effect on 01.01.2028. The 2026 reform appears as the law of 14.05.2026, in force 09.06.2026 (for example, it deleted Art. 19 on green procurement). The pre-market provision is Art. 18, last amended by the laws of 26.04.2018, 24.03.2022 and 05.10.2023, so the 2026 reform did not change it. Art. 18(2) lets a contracting authority hold a consultation with suppliers before a procurement, announced on its website. Art. 18(2¹) ties a procedural exception (Art. 41(12)(1)) to a prior consultation published no more than 12 months before, with draft qualification requirements and technical specifications open for at least 10 working days of comment and a consultation report on competition. Art. 18(3) allows advice from independent experts, authorities or suppliers. Art. 19¹ now provides for procurement competence centres. Still open: the gap names no specific article, so this was read as the pre-market consultation article. The 01.01.2027 version was not compared.",
     "evidence": [
+     {
+      "url": "https://likumi.lv/ta/id/287760-publisko-iepirkumu-likums",
+      "title": "Publisko iepirkumu likums (consolidated)",
+      "date": "2026-06-09",
+      "locator": "Art. 18 (with amendment note 26.04.2018, 24.03.2022, 05.10.2023); Art. 19 (deleted by law of 14.05.2026, in force 09.06.2026); Art. 19.1; version selector 09.06.2026-31.12.2026",
+      "evidence_type": "law"
+     },
      {
       "url": "https://www.iub.gov.lv/en/supplier-guide",
       "title": "Supplier Guide to Public Procurement | IUB",
@@ -156,7 +191,14 @@
      }
     ],
     "new_case_candidate": null,
-    "reviewed_by": "agent verification run 2026-12-22 (Claude Opus 5.5 subagent, region north); not yet reviewed by a person"
+    "reviewed_by": "agent verification run 2026-12-24 (Claude Opus 5.5 subagent, region north, round 2); not yet reviewed by a person",
+    "history": [
+     {
+      "status": "still_open",
+      "finding_en": "The Saeima news URL on the 2026 procurement reform now redirects to the Saeima welcome page; the IUB supplier guide (published 10.09.2026, machine-translated) lists the applicable procurement laws but the consolidated post-reform articles were not checked.",
+      "reviewed_by": "agent verification run 2026-12-22 (Claude Opus 5.5 subagent, region north); not yet reviewed by a person"
+     }
+    ]
    }
   ],
   "new_case_candidates": [],

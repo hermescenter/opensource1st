@@ -140,7 +140,7 @@
     "code": "ES",
     "gap": "Ricercare rapporti dei singoli OCEX delle comunità autonome, soprattutto sul procurement ICT",
     "status": "narrowed",
-    "finding_en": "Cámara de Comptos de Navarra report 2016/21 on IT contracting and management in the Foral Administration (2011-2015): 2015 IT spend 43m EUR; awards found compliant; but knowledge of most IT products lies with private contractors and public instrumental companies, creating dependence and loss of in-house technical knowledge. A Microsoft licence audit showed 6,200 contracted vs 12,035 deployed products (regularisation valued at 2m EUR); the government exercised a buy-out clause buying licences for ~4.69m EUR (extraordinary credit 3.9m EUR approved May 2016). Recommendations: secure control of contracts/assignments and assess IT staffing; publish the staff plan.",
+    "finding_en": "Cámara de Comptos de Navarra report 2016/21 on IT contracting and management in the Foral Administration (2011-2015): 2015 IT spend 43m EUR; awards found compliant; but knowledge of most IT products lies with private contractors and public instrumental companies, creating dependence and loss of in-house technical knowledge. A Microsoft licence audit showed 6,200 contracted vs 12,035 deployed products (regularisation valued at 2m EUR); the government exercised a buy-out clause buying licences for ~4.69m EUR (extraordinary credit 3.9m EUR approved May 2016). Recommendations: secure control of contracts/assignments and assess IT staffing; publish the staff plan. Round 2: Cámara de Cuentas de Andalucía compliance audit of the Agencia Digital de Andalucía, 2023 (approved 25 Feb 2026, BOJA 108, 8 Jun 2026): in 9 of 14 assignments to the in-house ICT company SANDETEL the efficiency ground was invoked without any comparative study (29 assignments in force in 2023, 126,088,211 EUR; 14 new, 61,244,263 EUR); the Chamber states that efficiency requires an objective comparison between concrete alternatives, and recommends homogeneous criteria for assignments; the auditee's allegations list a Microsoft products framework agreement (estimated value 44,087,560.74 EUR). Access: hkee-tvcp.eus (Basque TVCP) now opens via residential; sindicom.gva.es (Valencia) and ccontasgalicia.es (Galicia) refuse connections on both routes (Wayback captures exist); Galician reports are also hosted on parlamentodegalicia.es; no ICT-procurement report from Valencia, Galicia, Catalonia or the Basque Country was located by web search. Still open: Valencian Sindicatura IT/contracting reports (e.g. on its ICT controls work), Catalonia (CTTI), Basque, Madrid and Canary Islands OCEX.",
     "evidence": [
      {
       "url": "https://camaradecomptos.navarra.es/sites/default/files/assets/files/informes/2016/InformeComptos1621_firmado.pdf",
@@ -148,10 +148,24 @@
       "date": "2016-06-28",
       "locator": "printed pp.20-21 (§IV.2 subsequent events; §IV.3 conclusion and recommendations); Microsoft rental contract 2013 3,456,823 EUR in sample table",
       "evidence_type": "official_report"
+     },
+     {
+      "url": "https://www.juntadeandalucia.es/boja/2026/108/BOJA26-108-00052-7460-01_00338695.pdf",
+      "title": "Fiscalización de cumplimiento de la contratación pública y de la gestión de personal de la Agencia Digital de Andalucía. Ejercicio 2023 (Cámara de Cuentas de Andalucía)",
+      "date": "2026-06-08",
+      "locator": "para 55; rec. 68; annex A.11 tables 15-16 (p. 7460/20); allegation 13 treatment (p. 7460/45); allegations p. 7460/48",
+      "evidence_type": "official_report"
      }
     ],
     "new_case_candidate": "cand-a2f855594b9b",
-    "reviewed_by": "agent verification run 2026-12-22 (Claude Opus 5.5 subagent, region south); not yet reviewed by a person"
+    "reviewed_by": "agent verification run 2026-12-24 (Claude Opus 5.5 subagent, region south, round 2); not yet reviewed by a person",
+    "history": [
+     {
+      "status": "narrowed",
+      "finding_en": "Cámara de Comptos de Navarra report 2016/21 on IT contracting and management in the Foral Administration (2011-2015): 2015 IT spend 43m EUR; awards found compliant; but knowledge of most IT products lies with private contractors and public instrumental companies, creating dependence and loss of in-house technical knowledge. A Microsoft licence audit showed 6,200 contracted vs 12,035 deployed products (regularisation valued at 2m EUR); the government exercised a buy-out clause buying licences for ~4.69m EUR (extraordinary credit 3.9m EUR approved May 2016). Recommendations: secure control of contracts/assignments and assess IT staffing; publish the staff plan.",
+      "reviewed_by": "agent verification run 2026-12-22 (Claude Opus 5.5 subagent, region south); not yet reviewed by a person"
+     }
+    ]
    },
    {
     "code": "ES",
@@ -262,6 +276,42 @@
     "status": "candidate, not in the imported dataset",
     "found_for_gap": "Ricercare rapporti dei singoli OCEX delle comunità autonome, soprattutto sul procurement ICT",
     "reviewed_by": "agent verification run 2026-12-22 (Claude Opus 5.5 subagent, region south); not yet reviewed by a person"
+   },
+   {
+    "id": "cand-f3c9e52e444f",
+    "country_code": "ES",
+    "title": "Fiscalización de cumplimiento de la contratación pública y de la gestión de personal de la Agencia Digital de Andalucía, ejercicio 2023",
+    "year": 2026,
+    "body": "Cámara de Cuentas de Andalucía",
+    "url": "https://www.juntadeandalucia.es/boja/2026/108/BOJA26-108-00052-7460-01_00338695.pdf",
+    "summary_en": "Compliance audit of the regional digital agency (ADA), approved 25 Feb 2026 and published in BOJA no. 108 of 8 Jun 2026. Qualified opinion on procurement. Key ICT finding: in 9 of the 14 2023 assignments (encargos) to the in-house ICT company SANDETEL the agency invoked economic efficiency (Law 40/2015 art. 86) without attaching any comparative study, profitability analysis or other evidence, and invoked generic, repetitive public-security reasons (\"technological neutrality, data protection, sensitive data\") (para 55; annex A.11, tables 15-16). The Chamber states that the efficiency requirement implies an objective comparison between concrete alternatives, i.e. specific economic proposals for a given project, not legal forms in the abstract (treatment of allegation 13, p. 7460/45). Recommendation 68 (high priority): homogeneous criteria for assignments to the in-house company. In its allegations the agency lists framework agreements including one for Microsoft products and services (estimated value 44,087,560.74 EUR) and one for commercial software licences (6,492,338.91 EUR); these are the auditee's statements, not audit findings. No OSS comparison.",
+    "oss_comparison_in_text": "none",
+    "amounts": [
+     {
+      "value": 126088211,
+      "currency": "EUR",
+      "kind": "other",
+      "what": "29 assignments to the in-house ICT company in force in 2023 (amount)",
+      "locator": "Annex A.11, table 15, p. 7460/20"
+     },
+     {
+      "value": 61244263,
+      "currency": "EUR",
+      "kind": "other",
+      "what": "14 assignments to the in-house ICT company awarded in 2023 (amount)",
+      "locator": "Annex A.11, table 15, p. 7460/20"
+     },
+     {
+      "value": 44087560.74,
+      "currency": "EUR",
+      "kind": "prospective_ceiling",
+      "what": "estimated value of the Microsoft products and services framework agreement CONTR 2025 312274, as stated by the auditee in its allegations",
+      "locator": "Allegations section, p. 7460/48"
+     }
+    ],
+    "status": "candidate, not in the imported dataset",
+    "found_for_gap": "Ricercare rapporti dei singoli OCEX delle comunità autonome, soprattutto sul procurement ICT",
+    "reviewed_by": "agent verification run 2026-12-24 (Claude Opus 5.5 subagent, region south, round 2); not yet reviewed by a person"
    }
   ],
   "resolutions": []

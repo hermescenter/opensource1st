@@ -145,7 +145,7 @@
     "code": "DK",
     "gap": "directory dei revisori comunali e ulteriori rapporti OSS",
     "status": "narrowed",
-    "finding_en": "Municipal accounts in Denmark are audited by state-authorised or registered public accountants appointed by the local council and approved by Ankestyrelsen, who also assess whether administration is financially appropriate (s. 42 Consolidated Act on Local Government, English translation of Act No. 47 of 2019; current Danish text not checked). No Rigsrevisionen report with an OSS comparison was found; a relevant lock-in report was verified: beretning 8/2016 on tendering of IT operation and maintenance.",
+    "finding_en": "Municipal accounts in Denmark are audited by state-authorised or registered public accountants appointed by the local council and approved by Ankestyrelsen, who also assess whether administration is financially appropriate (s. 42 Consolidated Act on Local Government, English translation of Act No. 47 of 2019; current Danish text not checked). No Rigsrevisionen report with an OSS comparison was found; a relevant lock-in report was verified: beretning 8/2016 on tendering of IT operation and maintenance. Round 2 checked IT audit capacity, not the directory. A 2018 Rigsrevisionen recruitment notice in FSR's member magazine SIGNATUR No. 3/2018, p. 9 (read from a Wayback copy of the FSR file because the live URL returns 404; page is an image, read by OCR) says its 16th office had 12 staff auditing IT security across central government, including general IT controls and complex administrative and financial systems. Still open: a directory of the audit firms approved for each municipality, the current Danish text of the Local Government Act s. 42, and further Rigsrevisionen or municipal reports that compare OSS options.",
     "evidence": [
      {
       "url": "https://www.elections.im.dk/local-elections/act-on-local-government-web-accessible",
@@ -160,10 +160,24 @@
       "date": "2016-12",
       "locator": "Statsrevisorernes bemærkning; chapter 1 summary",
       "evidence_type": "official_report"
+     },
+     {
+      "url": "https://web.archive.org/web/20240520223059id_/https://www.fsr.dk/Files/Files/Dokumenter/V%C3%A6rkt%C3%B8jer/SIGNATUR/Magasiner/SIGNATUR_%20nummer%203_%202018.pdf",
+      "title": "SIGNATUR nummer 3, 2018 (FSR - danske revisorer), Rigsrevisionen advertisement 'It-revisor til Rigsrevisionen'",
+      "date": "2018-09",
+      "locator": "PDF p. 9 (Wayback capture 20240520223059 of the official FSR URL; text by OCR)",
+      "evidence_type": "secondary"
      }
     ],
-    "new_case_candidate": "cand-d18568e4ee15",
-    "reviewed_by": "agent verification run 2026-12-22 (Claude Opus 5.5 subagent, region north); not yet reviewed by a person"
+    "new_case_candidate": null,
+    "reviewed_by": "agent verification run 2026-12-24 (Claude Opus 5.5 subagent, region north, round 2); not yet reviewed by a person",
+    "history": [
+     {
+      "status": "narrowed",
+      "finding_en": "Municipal accounts in Denmark are audited by state-authorised or registered public accountants appointed by the local council and approved by Ankestyrelsen, who also assess whether administration is financially appropriate (s. 42 Consolidated Act on Local Government, English translation of Act No. 47 of 2019; current Danish text not checked). No Rigsrevisionen report with an OSS comparison was found; a relevant lock-in report was verified: beretning 8/2016 on tendering of IT operation and maintenance.",
+      "reviewed_by": "agent verification run 2026-12-22 (Claude Opus 5.5 subagent, region north); not yet reviewed by a person"
+     }
+    ]
    }
   ],
   "new_case_candidates": [

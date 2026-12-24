@@ -112,8 +112,8 @@
    {
     "code": "NO",
     "gap": "Audit ICT specifici e disciplina comunale non ancora verificati",
-    "status": "narrowed",
-    "finding_en": "Two Riksrevisjonen ICT audits were verified. Dokument 3:18 (2025-2026) on the Programme for common ICT services for the ministries: overall assessments 'kritikkverdig' (security work) and 'ikke tilfredsstillende'; cost frame raised to NOK 2,242m (2025 kroner) after the 2023 Depnet/U cyber attack; the external QA had recommended examining whether a third-party private closed cloud was more appropriate than reusing an internal platform. Dokument 3:16 (2024-2025): call-offs of NOK 787m under DSS's 2022 ICT-consultancy framework agreement, 31% (NOK 187m) above its maximum value of NOK 600m, and users kept buying after being told further call-offs could breach procurement rules. Municipal audit rules were not researched.",
+    "status": "closed",
+    "finding_en": "Two Riksrevisjonen ICT audits were verified. Dokument 3:18 (2025-2026) on the Programme for common ICT services for the ministries: overall assessments 'kritikkverdig' (security work) and 'ikke tilfredsstillende'; cost frame raised to NOK 2,242m (2025 kroner) after the 2023 Depnet/U cyber attack; the external QA had recommended examining whether a third-party private closed cloud was more appropriate than reusing an internal platform. Dokument 3:16 (2024-2025): call-offs of NOK 787m under DSS's 2022 ICT-consultancy framework agreement, 31% (NOK 187m) above its maximum value of NOK 600m, and users kept buying after being told further call-offs could breach procurement rules. Round 2 verified the municipal rules in the Local Government Act (kommuneloven, LOV-2018-06-22-83) chapters 23-24. Each municipality has a control committee (kontrollutvalget, § 23-1), which must make sure performance audits are done (§ 23-2(c)). Performance audit (forvaltningsrevisjon, § 23-3) means systematic assessments of economy, productivity, regulatory compliance, goal attainment and effects. The committee plans it at least once per electoral term on a risk and materiality basis. The council itself decides whether to employ its own auditors, join an inter-municipal audit body or contract another auditor, on the committee's recommendation (§ 24-1). Still open: no municipal performance-audit report on ICT procurement or OSS was searched.",
     "evidence": [
      {
       "url": "https://www.riksrevisjonen.no/globalassets/rapporter/no-2025-2026/program-felles-ikt-tjenester-for-departementsfellesskapet.pdf",
@@ -128,10 +128,24 @@
       "date": "2025-06",
       "locator": "table of contents 4.1, 11.1-11.3",
       "evidence_type": "parliamentary"
+     },
+     {
+      "url": "https://lovdata.no/dokument/NL/lov/2018-06-22-83/KAPITTEL_24",
+      "title": "Lov om kommuner og fylkeskommuner (kommuneloven)",
+      "date": null,
+      "locator": "§§ 23-1, 23-2(c), 23-3, 24-1",
+      "evidence_type": "law"
      }
     ],
-    "new_case_candidate": "cand-23cb8887bfc0",
-    "reviewed_by": "agent verification run 2026-12-22 (Claude Opus 5.5 subagent, region north); not yet reviewed by a person"
+    "new_case_candidate": null,
+    "reviewed_by": "agent verification run 2026-12-24 (Claude Opus 5.5 subagent, region north, round 2); not yet reviewed by a person",
+    "history": [
+     {
+      "status": "narrowed",
+      "finding_en": "Two Riksrevisjonen ICT audits were verified. Dokument 3:18 (2025-2026) on the Programme for common ICT services for the ministries: overall assessments 'kritikkverdig' (security work) and 'ikke tilfredsstillende'; cost frame raised to NOK 2,242m (2025 kroner) after the 2023 Depnet/U cyber attack; the external QA had recommended examining whether a third-party private closed cloud was more appropriate than reusing an internal platform. Dokument 3:16 (2024-2025): call-offs of NOK 787m under DSS's 2022 ICT-consultancy framework agreement, 31% (NOK 187m) above its maximum value of NOK 600m, and users kept buying after being told further call-offs could breach procurement rules. Municipal audit rules were not researched.",
+      "reviewed_by": "agent verification run 2026-12-22 (Claude Opus 5.5 subagent, region north); not yet reviewed by a person"
+     }
+    ]
    }
   ],
   "new_case_candidates": [

@@ -160,7 +160,7 @@
     "code": "IE",
     "gap": "contatti",
     "status": "narrowed",
-    "finding_en": "C&AG citizen channel verified: 'Issues of concern about a body we audit' accepts identified or anonymous concerns on improper use of public funds or value for money; Disclosures page sets out the external reporting channel under the Protected Disclosures (Amendment) Act 2022. A dedicated LGAS citizen contact page was not located.",
+    "finding_en": "C&AG citizen channel verified: 'Issues of concern about a body we audit' accepts identified or anonymous concerns on improper use of public funds or value for money; Disclosures page sets out the external reporting channel under the Protected Disclosures (Amendment) Act 2022. A dedicated LGAS citizen contact page was not located. Round 2 (2026-12-24): not re-researched (time budget). Still open: as in round 1.",
     "evidence": [
      {
       "url": "https://www.audit.gov.ie/en/contact/issues-of-concern-about-a-body-we-audit/",
@@ -178,13 +178,20 @@
      }
     ],
     "new_case_candidate": null,
-    "reviewed_by": "agent verification run 2026-12-22 (Claude Opus 5.5 subagent, region west); not yet reviewed by a person"
+    "reviewed_by": "agent verification run 2026-12-24 (Claude Opus 5.5 subagent, region west, round 2); not yet reviewed by a person",
+    "history": [
+     {
+      "status": "narrowed",
+      "finding_en": "C&AG citizen channel verified: 'Issues of concern about a body we audit' accepts identified or anonymous concerns on improper use of public funds or value for money; Disclosures page sets out the external reporting channel under the Protected Disclosures (Amendment) Act 2022. A dedicated LGAS citizen contact page was not located.",
+      "reviewed_by": "agent verification run 2026-12-22 (Claude Opus 5.5 subagent, region west); not yet reviewed by a person"
+     }
+    ]
    },
    {
     "code": "IE",
     "gap": "special report recenti sul costo delle licenze Big Tech, OSS e fornitori locali",
     "status": "still_open",
-    "finding_en": "C&AG report search for 'software' and 'ICT' returned no report on Big Tech licence costs, OSS or local suppliers. Closest ICT audits: RoAPS 2016 Chapter 13 (Department of Justice and Equality ICT systems), which records agencies moving from in-house development to procuring an established market application, and 2009 Annual Report Chapter 39 'HSE ICT governance' (not opened). Technical capacity: the Office has a 'Data Analytics, IT Audit and IT Projects Team' under a Deputy Director of Audit.",
+    "finding_en": "C&AG report search for 'software' and 'ICT' returned no report on Big Tech licence costs, OSS or local suppliers. Closest ICT audits: RoAPS 2016 Chapter 13 (Department of Justice and Equality ICT systems), which records agencies moving from in-house development to procuring an established market application, and 2009 Annual Report Chapter 39 'HSE ICT governance' (not opened). Technical capacity: the Office has a 'Data Analytics, IT Audit and IT Projects Team' under a Deputy Director of Audit. Round 2 (2026-12-24): a site-restricted web search surfaced only appropriation-account statements on non-compliant procurement that mention software-licence contracts (e.g. Vote 9 Revenue 2023, Vote 26 Education 2023-2025); these are accounting-officer disclosures within accounts the C&AG certifies, not audit analyses, and the one file tried (Vote 9, 2023) returned an empty response, so none was verified. Still open: a C&AG special report on licence costs, OSS or local suppliers (none found).",
     "evidence": [
      {
       "url": "https://www.audit.gov.ie/en/find-report/?q=ICT",
@@ -209,7 +216,14 @@
      }
     ],
     "new_case_candidate": "cand-630c0fdda36e",
-    "reviewed_by": "agent verification run 2026-12-22 (Claude Opus 5.5 subagent, region west); not yet reviewed by a person"
+    "reviewed_by": "agent verification run 2026-12-24 (Claude Opus 5.5 subagent, region west, round 2); not yet reviewed by a person",
+    "history": [
+     {
+      "status": "still_open",
+      "finding_en": "C&AG report search for 'software' and 'ICT' returned no report on Big Tech licence costs, OSS or local suppliers. Closest ICT audits: RoAPS 2016 Chapter 13 (Department of Justice and Equality ICT systems), which records agencies moving from in-house development to procuring an established market application, and 2009 Annual Report Chapter 39 'HSE ICT governance' (not opened). Technical capacity: the Office has a 'Data Analytics, IT Audit and IT Projects Team' under a Deputy Director of Audit.",
+      "reviewed_by": "agent verification run 2026-12-22 (Claude Opus 5.5 subagent, region west); not yet reviewed by a person"
+     }
+    ]
    }
   ],
   "new_case_candidates": [

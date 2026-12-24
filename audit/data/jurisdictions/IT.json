@@ -130,7 +130,7 @@
     "code": "IT",
     "gap": "acquisire sentenze originali e verificare gli appelli",
     "status": "still_open",
-    "finding_en": "Neither Basilicata sent. 34/2024 nor Puglia sent. 487/2019 (22 July 2019) could be opened: the Corte dei conti banca dati is a JavaScript application whose search API requires embedded service credentials (not used), and web searches did not surface the texts. A second, academic commentary (Amministrativ@mente 4/2025, fn. 74) independently confirms the Basilicata acquittal and its reasoning. For Parco Adamello Brenta, local press reports two December 2019 acquittals on the software purchase. Appeals: unknown.",
+    "finding_en": "Neither Basilicata sent. 34/2024 nor Puglia sent. 487/2019 (22 July 2019) could be opened on an official site: the Corte dei conti banca dati requires credentials (not used) and web searches (number, section, subject) surfaced no public full text. A legal-publisher page (codiceappalti.it, paywalled, secondary) summarises a 2024 Corte dei conti judgment on abuse of extensions of a municipal software maintenance and assistance contract in favour of the original supplier: the claim was rejected because the prosecutor gave insufficient proof of loss; harm to competition is not presumed (not \"in re ipsa\"), the omitted tender is only an indication, and proof could come from comparison with prices or discounts obtained in comparable tenders; the page gives no number or section, so it cannot be tied with certainty to 34/2024. An academic commentary (Amministrativ@mente 4/2025, fn. 74) independently confirms the Basilicata acquittal. Parco Adamello Brenta: local press reports two December 2019 acquittals. Still open: official texts and any appeals.",
     "evidence": [
      {
       "url": "https://amministrativamente.com/index.php/formez/article/download/13773/12537#page=22",
@@ -145,16 +145,30 @@
       "date": "2026-12-22",
       "locator": "JS app; not queryable without credentials",
       "evidence_type": "official_page"
+     },
+     {
+      "url": "https://www.codiceappalti.it/giurisprudenza/sentenza/affidamenti-diretti/proroghe-e-affidamenti-diretti-in-violazione-della-rotazione-non-elementi-sufficienti-per-contestare-danno-erariale/44893",
+      "title": "Proroghe e affidamenti diretti in violazione della rotazione: non elementi sufficienti per contestare danno erariale (legal publisher excerpt)",
+      "date": "2024",
+      "locator": "excerpt (full text paywalled)",
+      "evidence_type": "secondary"
      }
     ],
     "new_case_candidate": null,
-    "reviewed_by": "agent verification run 2026-12-22 (Claude Opus 5.5 subagent, region south); not yet reviewed by a person"
+    "reviewed_by": "agent verification run 2026-12-24 (Claude Opus 5.5 subagent, region south, round 2); not yet reviewed by a person",
+    "history": [
+     {
+      "status": "still_open",
+      "finding_en": "Neither Basilicata sent. 34/2024 nor Puglia sent. 487/2019 (22 July 2019) could be opened: the Corte dei conti banca dati is a JavaScript application whose search API requires embedded service credentials (not used), and web searches did not surface the texts. A second, academic commentary (Amministrativ@mente 4/2025, fn. 74) independently confirms the Basilicata acquittal and its reasoning. For Parco Adamello Brenta, local press reports two December 2019 acquittals on the software purchase. Appeals: unknown.",
+      "reviewed_by": "agent verification run 2026-12-22 (Claude Opus 5.5 subagent, region south); not yet reviewed by a person"
+     }
+    ]
    },
    {
     "code": "IT",
     "gap": "CAD arts. 68–69, AgID guidelines and link between prior comparative assessment and spending control",
     "status": "narrowed",
-    "finding_en": "Art. 68 CAD requires, before acquisition, a technical-economic comparative assessment (TCO, open formats/interfaces, supplier guarantees) among in-house, reuse, OSS, cloud, proprietary and mixed solutions; proprietary licences are allowed only if the assessment shows with reasons that reuse/OSS is not possible, following AgID criteria (comma 1-ter). AgID's 2019 guidelines define TCO including migration cost and exclusions (mandatory framework contracts, completion of already-assessed projects, full IT outsourcing) and stress the decision remains under the administration's responsibility. Art. 14-bis(2)(f) CAD: AgID gives mandatory but non-binding technical opinions on technical-economic congruity of central administrations' ICT contracts above 1m EUR (negotiated) / 2m EUR (open/restricted), within 45 days. No official text found that ties a missing art. 68 assessment directly to Corte dei conti spending control; the 2019 Referto cites the AgID art. 68 guidelines only descriptively, and the Basilicata commentary shows that liability requires proof of actual loss, not an abstract cheaper alternative.",
+    "finding_en": "Art. 68 CAD requires, before acquisition, a technical-economic comparative assessment (TCO, open formats/interfaces, supplier guarantees) among in-house, reuse, OSS, cloud, proprietary and mixed solutions; proprietary licences are allowed only if the assessment shows with reasons that reuse/OSS is not possible, following AgID criteria (comma 1-ter). AgID's 2019 guidelines define TCO including migration cost and exclusions (mandatory framework contracts, completion of already-assessed projects, full IT outsourcing) and stress the decision remains under the administration's responsibility. Art. 14-bis(2)(f) CAD: AgID gives mandatory but non-binding technical opinions on technical-economic congruity of central administrations' ICT contracts above 1m EUR (negotiated) / 2m EUR (open/restricted), within 45 days. Round 2 found an enforcement route that has been used for missing art. 68 assessments: AgID Determinazione 260/2020 (Ufficio del Difensore civico per il digitale, art. 17(1-quater) CAD) on reports 9/2020 and 230/2021 against the Autonomous Province of Bolzano (switch of school computers from the FUSS free-software project to Windows, and a 2021-2023 Microsoft EES licence contract, CIG 8504117B58, with no trace of a comparative assessment in the access-to-documents reply; the Province replied that it had complied, citing a cost-benefit analysis based mainly on peripheral compatibility, market share and teaching-material compatibility). AgID's Reuse and Open Source competence centre held that arts. 68-69 apply to schools and to teaching software alike and that the administration must first check reuse, then open-source solutions, and only if none fits analyse proprietary offers; AgID found the reports well-founded and invited the Province to remedy within 30 days, warning that non-compliance counts as a report to the disciplinary office and engages managerial and disciplinary liability (arts. 21 and 55 d.lgs. 165/2001). This is an administrative, not audit-court, route. No official text found that ties a missing art. 68 assessment directly to Corte dei conti spending control; the 2019 Referto cites the AgID art. 68 guidelines only descriptively, and the Basilicata commentary shows that liability requires proof of actual loss, not an abstract cheaper alternative. Still open: no Corte dei conti text that treats a missing art. 68 assessment as a ground for spending-control or liability findings; outcome of the Bolzano invitation not verified.",
     "evidence": [
      {
       "url": "https://docs.italia.it/italia/piano-triennale-ict/codice-amministrazione-digitale-docs/it/stabile/_rst/capo_VI-articolo_68.html",
@@ -183,16 +197,30 @@
       "date": "2019-10-03",
       "locator": "PDF p.77 (AgID art. 68 guidelines cited)",
       "evidence_type": "official_report"
+     },
+     {
+      "url": "https://trasparenza.agid.gov.it/download/5343.html",
+      "title": "AgID Determinazione n. 260/2020 - Segnalazioni al Difensore civico per il digitale n. 9/2020 e n. 230/2021 (Provincia Autonoma di Bolzano)",
+      "date": "2021 (numbered 260/2020; treats a report of 31.01.2021)",
+      "locator": "pp.6-9 (AgID competence-centre opinion), pp.28-29 (invitation and consequences)",
+      "evidence_type": "official_page"
      }
     ],
     "new_case_candidate": null,
-    "reviewed_by": "agent verification run 2026-12-22 (Claude Opus 5.5 subagent, region south); not yet reviewed by a person"
+    "reviewed_by": "agent verification run 2026-12-24 (Claude Opus 5.5 subagent, region south, round 2); not yet reviewed by a person",
+    "history": [
+     {
+      "status": "narrowed",
+      "finding_en": "Art. 68 CAD requires, before acquisition, a technical-economic comparative assessment (TCO, open formats/interfaces, supplier guarantees) among in-house, reuse, OSS, cloud, proprietary and mixed solutions; proprietary licences are allowed only if the assessment shows with reasons that reuse/OSS is not possible, following AgID criteria (comma 1-ter). AgID's 2019 guidelines define TCO including migration cost and exclusions (mandatory framework contracts, completion of already-assessed projects, full IT outsourcing) and stress the decision remains under the administration's responsibility. Art. 14-bis(2)(f) CAD: AgID gives mandatory but non-binding technical opinions on technical-economic congruity of central administrations' ICT contracts above 1m EUR (negotiated) / 2m EUR (open/restricted), within 45 days. No official text found that ties a missing art. 68 assessment directly to Corte dei conti spending control; the 2019 Referto cites the AgID art. 68 guidelines only descriptively, and the Basilicata commentary shows that liability requires proof of actual loss, not an abstract cheaper alternative.",
+      "reviewed_by": "agent verification run 2026-12-22 (Claude Opus 5.5 subagent, region south); not yet reviewed by a person"
+     }
+    ]
    },
    {
     "code": "IT",
     "gap": "ricercare di più nelle sezioni regionali di controllo",
     "status": "still_open",
-    "finding_en": "Not searched systematically within the time box (banca dati not machine-accessible). The 2019 Referto (Sezioni riunite) remains the main primary control-side document: it warns that negotiated procedures without prior call 'may hide unjustified lock-in' and that governance is hard when technical skills are wholly outsourced (>400 in-house ICT companies, ~10,000 staff), and reports a SOGEI mainframe-vs-open TCO study finding open cheaper but by a negligible margin.",
+    "finding_en": "Systematic search of the regional control sections was not possible (banca dati requires credentials). Web searches for regional control deliberations on software acquisition, lock-in, reuse or art. 68 CAD found none. One lead not verified on an official site: the Lombardy regional control section's 2021 report on the regional in-house company ARIA S.p.A. (inquiry under delib. 126/2020/INPR), whose copy circulates only on a press site and which press reports describe as finding the company's information system inadequate for its strategic objectives (not a software-choice finding). The 2019 Referto (Sezioni riunite) remains the main primary control-side document: negotiated procedures without prior call \"may hide unjustified lock-in\", governance is hard when technical skills are wholly outsourced, and a SOGEI mainframe-vs-open TCO study found open cheaper by a negligible margin. Still open: regional control sections' ICT/software deliberations.",
     "evidence": [
      {
       "url": "https://www.corteconti.it/Download?id=64ba98bf-b6b5-4a67-b132-2cb87010ed36",
@@ -203,7 +231,14 @@
      }
     ],
     "new_case_candidate": null,
-    "reviewed_by": "agent verification run 2026-12-22 (Claude Opus 5.5 subagent, region south); not yet reviewed by a person"
+    "reviewed_by": "agent verification run 2026-12-24 (Claude Opus 5.5 subagent, region south, round 2); not yet reviewed by a person",
+    "history": [
+     {
+      "status": "still_open",
+      "finding_en": "Not searched systematically within the time box (banca dati not machine-accessible). The 2019 Referto (Sezioni riunite) remains the main primary control-side document: it warns that negotiated procedures without prior call 'may hide unjustified lock-in' and that governance is hard when technical skills are wholly outsourced (>400 in-house ICT companies, ~10,000 staff), and reports a SOGEI mainframe-vs-open TCO study finding open cheaper but by a negligible margin.",
+      "reviewed_by": "agent verification run 2026-12-22 (Claude Opus 5.5 subagent, region south); not yet reviewed by a person"
+     }
+    ]
    },
    {
     "code": "IT",

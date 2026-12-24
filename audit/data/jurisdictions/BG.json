@@ -131,7 +131,7 @@
     "code": "BG",
     "gap": "reperire audit per appalti ICT specifici e rispetto dell'art.58a",
     "status": "narrowed",
-    "finding_en": "BNAO IT audit report No 0300201421 on the EU-funds Information System for Management and Monitoring (ISUN), period 2016-2021, adopted by Decision No 534 of 7 Dec 2023, finds (p.22-23) that the decision to upgrade ISUN 2020 for the Recovery and Resilience Facility (financing up to BGN 1,644,000 incl. VAT) was assigned to the contractor of the existing development/maintenance contract; none of the decision processes was documented, there is no evidence that other options were proposed, examined and analysed or that the effectiveness of each was assessed, so it cannot be judged whether the decisions were the most economical, efficient and effective. The audit uses ISO/IEC 38500, COBIT 5 and the IDI IT-audit handbook as criteria (fn.71), showing IT-audit methodology. No assessment of compliance with art. 58a ZEU (open-source requirement) was found in this report or in the registers audit (which only cites arts 58a-58b as the basis of internal specification rules). A 2025 follow-up of the ISUN audit exists (search lead PK_ISUN-112025.pdf, not opened).",
+    "finding_en": "BNAO IT audit report No 0300201421 on the EU-funds Information System for Management and Monitoring (ISUN), period 2016-2021, adopted by Decision No 534 of 7 Dec 2023, finds (p.22-23) that the decision to upgrade ISUN 2020 for the Recovery and Resilience Facility (financing up to BGN 1,644,000 incl. VAT) was assigned to the contractor of the existing development/maintenance contract; none of the decision processes was documented, there is no evidence that other options were proposed, examined and analysed or that the effectiveness of each was assessed, so it cannot be judged whether the decisions were the most economical, efficient and effective. The audit uses ISO/IEC 38500, COBIT 5 and the IDI IT-audit handbook as criteria (fn.71), showing IT-audit methodology. No assessment of compliance with art. 58a ZEU (open-source requirement) was found in this report or in the registers audit (which only cites arts 58a-58b as the basis of internal specification rules). Round 2: the BNAO follow-up report on the ISUN audit, adopted by Decision No 371 of 15 Oct 2025, found that of the 24 recommendations 2 were implemented, 2 partially implemented, 11 in progress, 8 not implemented and 1 not applicable (Conclusion, PDF p.32). Recommendation 2, which asked for rules and procedures to analyse current and future IT use and to judge whether a new system should be developed or the existing one upgraded, was not implemented: the contract the Council of Ministers cited (an information-security policy update) does not explicitly cover these procedures (PDF p.4). A web search for BNAO texts citing art. 58a of the e-Government Act or open source found none; the 2017 BNAO e-health performance audit contains no such reference. Still open: no BNAO text assessing compliance with art. 58a ZEU (open-source requirement).",
     "evidence": [
      {
       "url": "https://www.bulnao.government.bg/media/documents/OD_ISUN_OI_1223.pdf",
@@ -146,16 +146,37 @@
       "date": "2024-01-31",
       "locator": "p.24 fn.119",
       "evidence_type": "official_report"
+     },
+     {
+      "url": "https://www.bulnao.government.bg/media/documents/PK_ISUN-112025.pdf",
+      "title": "Доклад за резултатите от осъществения последващ контрол за изпълнение на препоръките от одитен доклад № 0300201421 (ИСУН)",
+      "date": "2025-10-15",
+      "locator": "p.1 (adoption, Decision 371); PDF p.4 (recommendation 2 not implemented); PDF p.32 (conclusion: 2/2/11/8/1)",
+      "evidence_type": "official_report"
+     },
+     {
+      "url": "https://www.bulnao.government.bg/media/documents/od-e-health-260717-161121.pdf",
+      "title": "Одитен доклад № 0300100816 - Електронно здравеопазване (2012-2016)",
+      "date": "2017",
+      "locator": "full-text search: no art. 58a or open-source mention",
+      "evidence_type": "official_report"
      }
     ],
     "new_case_candidate": "cand-3c9606b2f6d5",
-    "reviewed_by": "agent verification run 2026-12-22 (Claude Opus 5.5 subagent, region east); not yet reviewed by a person"
+    "reviewed_by": "agent verification run 2026-12-24 (Claude Opus 5.5 subagent, region east, round 2); not yet reviewed by a person",
+    "history": [
+     {
+      "status": "narrowed",
+      "finding_en": "BNAO IT audit report No 0300201421 on the EU-funds Information System for Management and Monitoring (ISUN), period 2016-2021, adopted by Decision No 534 of 7 Dec 2023, finds (p.22-23) that the decision to upgrade ISUN 2020 for the Recovery and Resilience Facility (financing up to BGN 1,644,000 incl. VAT) was assigned to the contractor of the existing development/maintenance contract; none of the decision processes was documented, there is no evidence that other options were proposed, examined and analysed or that the effectiveness of each was assessed, so it cannot be judged whether the decisions were the most economical, efficient and effective. The audit uses ISO/IEC 38500, COBIT 5 and the IDI IT-audit handbook as criteria (fn.71), showing IT-audit methodology. No assessment of compliance with art. 58a ZEU (open-source requirement) was found in this report or in the registers audit (which only cites arts 58a-58b as the basis of internal specification rules). A 2025 follow-up of the ISUN audit exists (search lead PK_ISUN-112025.pdf, not opened).",
+      "reviewed_by": "agent verification run 2026-12-22 (Claude Opus 5.5 subagent, region east); not yet reviewed by a person"
+     }
+    ]
    },
    {
     "code": "BG",
     "gap": "elenco territoriale e nuovi canali anticorruzione ... Nessuna prova diretta di confronto Big Tech USA vs OSS",
     "status": "narrowed",
-    "finding_en": "BNAO technical capacity: since November 2025 BNAO pilots an AI assistant (ODIS), developed by a Sofia University AI institute, for public procurement audits; it signed an IT-audit cooperation agreement with the Romanian Court of Accounts on 10 May 2024. The National Audit Office Act (English text, amended to SG 16/2026) requires that audit-report parts on procurement violations be sent to the Public Procurement Agency (Art. 51). BNAO's English contacts page lists organisation-level channels (registry e-mail, topic phone lines). No territorial office list or dedicated anticorruption channel was confirmed, and no BNAO text comparing US big-tech and open-source software was found (the ISUN and registers audits make no such comparison).",
+    "finding_en": "BNAO technical capacity: since November 2025 BNAO pilots an AI assistant (ODIS), developed by a Sofia University AI institute, for public procurement audits; it signed an IT-audit cooperation agreement with the Romanian Court of Accounts on 10 May 2024. The National Audit Office Act (English text, amended to SG 16/2026) requires that audit-report parts on procurement violations be sent to the Public Procurement Agency (Art. 51). BNAO's English contacts page lists organisation-level channels (registry e-mail, topic phone lines). No territorial office list or dedicated anticorruption channel was confirmed, and no BNAO text comparing US big-tech and open-source software was found (the ISUN and registers audits make no such comparison). Not reached in round 2 beyond the ISUN follow-up (see the art. 58a gap). Still open: territorial office list, dedicated anticorruption channel, any US big-tech vs open-source comparison.",
     "evidence": [
      {
       "url": "https://www.bulnao.government.bg/en/news/press-releases/the-bnao-introduces-artificial-intelligence-in-public-procurement-audits/",
@@ -180,7 +201,14 @@
      }
     ],
     "new_case_candidate": null,
-    "reviewed_by": "agent verification run 2026-12-22 (Claude Opus 5.5 subagent, region east); not yet reviewed by a person"
+    "reviewed_by": "agent verification run 2026-12-24 (Claude Opus 5.5 subagent, region east, round 2); not yet reviewed by a person",
+    "history": [
+     {
+      "status": "narrowed",
+      "finding_en": "BNAO technical capacity: since November 2025 BNAO pilots an AI assistant (ODIS), developed by a Sofia University AI institute, for public procurement audits; it signed an IT-audit cooperation agreement with the Romanian Court of Accounts on 10 May 2024. The National Audit Office Act (English text, amended to SG 16/2026) requires that audit-report parts on procurement violations be sent to the Public Procurement Agency (Art. 51). BNAO's English contacts page lists organisation-level channels (registry e-mail, topic phone lines). No territorial office list or dedicated anticorruption channel was confirmed, and no BNAO text comparing US big-tech and open-source software was found (the ISUN and registers audits make no such comparison).",
+      "reviewed_by": "agent verification run 2026-12-22 (Claude Opus 5.5 subagent, region east); not yet reviewed by a person"
+     }
+    ]
    }
   ],
   "new_case_candidates": [

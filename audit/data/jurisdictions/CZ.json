@@ -131,7 +131,7 @@
     "code": "CZ",
     "gap": "Mancano precedenti verificati di sostituzione di Big Tech USA con OSS",
     "status": "still_open",
-    "finding_en": "No NKÚ report documenting a replacement of US big-tech software with open source was found. A new relevant lock-in case was found instead: NKÚ audit 24/26 (approved by the NKÚ Board on 10 Nov 2025, Resolution 10/XVII/2025; period 2016-31 Jan 2025; Ministry of Foreign Affairs and Ministry of the Interior) on IT for visa and consular services. For the passports system (IS ePasy) the supplier is the exclusive owner of the source code, so the Ministry is in 'vendor lock-in'; after a new support contract with the same supplier on 29 July 2022 the average annual support price rose from CZK 1,156,716 to CZK 15,347,458, which NKÚ attributes to the lock-in (point 4.14). The Ministry extended the contract by an amendment of 31 Oct 2024 with an untrue justification, contrary to the Public Procurement Act (point 4.15). This is about source-code ownership of custom software, not open source vs proprietary products.",
+    "finding_en": "No NKÚ report documenting a replacement of US big-tech software with open source was found. A new relevant lock-in case was found instead: NKÚ audit 24/26 (approved by the NKÚ Board on 10 Nov 2025, Resolution 10/XVII/2025; period 2016-31 Jan 2025; Ministry of Foreign Affairs and Ministry of the Interior) on IT for visa and consular services. For the passports system (IS ePasy) the supplier is the exclusive owner of the source code, so the Ministry is in 'vendor lock-in'; after a new support contract with the same supplier on 29 July 2022 the average annual support price rose from CZK 1,156,716 to CZK 15,347,458, which NKÚ attributes to the lock-in (point 4.14). The Ministry extended the contract by an amendment of 31 Oct 2024 with an untrue justification, contrary to the Public Procurement Act (point 4.15). This is about source-code ownership of custom software, not open source vs proprietary products. Round 2: a further web search for NKÚ audit conclusions on Microsoft licences and open-source replacement found none; results were NKÚ's own published contracts, Ministry of Interior pages on central Microsoft purchasing and a competition-office (ÚOHS) decision on a Microsoft licence tender, none of them audit findings. Still open: no verified NKÚ precedent of replacing US big-tech software with open source.",
     "evidence": [
      {
       "url": "https://www.nku.cz/assets/kon-zavery/k24026.pdf",
@@ -142,13 +142,20 @@
      }
     ],
     "new_case_candidate": "cand-fc5291e2d791",
-    "reviewed_by": "agent verification run 2026-12-22 (Claude Opus 5.5 subagent, region east); not yet reviewed by a person"
+    "reviewed_by": "agent verification run 2026-12-24 (Claude Opus 5.5 subagent, region east, round 2); not yet reviewed by a person",
+    "history": [
+     {
+      "status": "still_open",
+      "finding_en": "No NKÚ report documenting a replacement of US big-tech software with open source was found. A new relevant lock-in case was found instead: NKÚ audit 24/26 (approved by the NKÚ Board on 10 Nov 2025, Resolution 10/XVII/2025; period 2016-31 Jan 2025; Ministry of Foreign Affairs and Ministry of the Interior) on IT for visa and consular services. For the passports system (IS ePasy) the supplier is the exclusive owner of the source code, so the Ministry is in 'vendor lock-in'; after a new support contract with the same supplier on 29 July 2022 the average annual support price rose from CZK 1,156,716 to CZK 15,347,458, which NKÚ attributes to the lock-in (point 4.14). The Ministry extended the contract by an amendment of 31 Oct 2024 with an untrue justification, contrary to the Public Procurement Act (point 4.15). This is about source-code ownership of custom software, not open source vs proprietary products.",
+      "reviewed_by": "agent verification run 2026-12-22 (Claude Opus 5.5 subagent, region east); not yet reviewed by a person"
+     }
+    ]
    },
    {
     "code": "CZ",
     "gap": "Mappare i singoli audit territoriali dei kraj e revisori comunali",
     "status": "narrowed",
-    "finding_en": "Official NKÚ pages confirm seven territorial departments (besides Prague) that take part in NKÚ audits in their regions, and that audits start from internal or external suggestions (Government, Chamber of Deputies, Senate) with individual citizen suggestions possible (formal requirements published). These are NKÚ branches, not regional (kraj) audit bodies; no mapping of kraj-level or municipal auditors was done in this pass.",
+    "finding_en": "Official NKÚ pages confirm seven territorial departments (besides Prague) that take part in NKÚ audits in their regions, and that audits start from internal or external suggestions (Government, Chamber of Deputies, Senate) with individual citizen suggestions possible (formal requirements published). These are NKÚ branches, not regional (kraj) audit bodies; no mapping of kraj-level or municipal auditors was done in this pass. Not reached in round 2 (budget given to gaps where a primary document was within reach). Still open: mapping of kraj-level and municipal audit/review bodies.",
     "evidence": [
      {
       "url": "https://www.nku.cz/cz/o-nas/organizacni-struktura/sekce-kontrolni/uzemni-odbory-id13422/",
@@ -173,7 +180,14 @@
      }
     ],
     "new_case_candidate": null,
-    "reviewed_by": "agent verification run 2026-12-22 (Claude Opus 5.5 subagent, region east); not yet reviewed by a person"
+    "reviewed_by": "agent verification run 2026-12-24 (Claude Opus 5.5 subagent, region east, round 2); not yet reviewed by a person",
+    "history": [
+     {
+      "status": "narrowed",
+      "finding_en": "Official NKÚ pages confirm seven territorial departments (besides Prague) that take part in NKÚ audits in their regions, and that audits start from internal or external suggestions (Government, Chamber of Deputies, Senate) with individual citizen suggestions possible (formal requirements published). These are NKÚ branches, not regional (kraj) audit bodies; no mapping of kraj-level or municipal auditors was done in this pass.",
+      "reviewed_by": "agent verification run 2026-12-22 (Claude Opus 5.5 subagent, region east); not yet reviewed by a person"
+     }
+    ]
    }
   ],
   "new_case_candidates": [

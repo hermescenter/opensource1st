@@ -124,14 +124,21 @@
     "code": "SI",
     "gap": "Ricercare ulteriori casi sulle suite d'ufficio e infrastruttura cloud",
     "status": "narrowed",
-    "finding_en": "Lead, not verified on the official site: press coverage (late 2021) reports a Court of Audit performance audit 'Učinkovitost in uspešnost vzpostavitve in delovanja državnega računalniškega oblaka' (state computing cloud, Ministry of Public Administration, 1.1.2014-30.6.2020) finding the ministry neither efficient nor effective, equipment purchases sized to approved funds rather than planned workload, no estimate of net savings and no analysis of hardware options; a response report was required. The official report was not located on rs-rs.si in this pass (site search is a form and was not used). No Court of Audit report on office suites or open-source alternatives was found. The Oncology Institute audit (2025) only lists a Microsoft licence lease among contracts reported to the council (p.49 fn.120), without assessment; the UKC Ljubljana audit (2016) mentions an open-source web portal used at one clinic (adoption only).",
+    "finding_en": "The state computing cloud audit is now verified on an official source. The Court of Audit's Annual Report 2021 (section 7.13.4, printed p.213-216) summarises its performance audit 'Učinkovitost in uspešnost vzpostavitve in delovanja državnega računalniškega oblaka' (Ministry of Public Administration, 1 Jan 2014 - 30 Jun 2020): the ministry was neither efficient nor effective; it had decided in advance what to do and prepared investment documents only for formal reasons; equipment purchases were sized to approved funds, not planned workload; 34 of 130 server blades (26%) were never put into the virtualised pool; for additional Microsoft licences it used a procedure that did not comply with the Public Procurement Act (ZJN-2); processors of a specific type were required without justification; the security-tool purchase led to duplicated SIEM systems and double licence maintenance until August 2018; savings estimates ranged from about EUR 8.6 million to EUR 20 million without a net figure after set-up costs, and no results-monitoring report was produced; the ministry lacked technical staff and had no IT development strategy; claims of an open-standards policy were not backed by evidence. The full report PDF was not located (no matching archive page; site search returned other reports). The 2023 Court of Audit report on the ministry's arrangements with customers of IT services mentions the ministry's Microsoft Exchange e-mail service and cloud hosting (fn.80, PDF section 2), without assessing product choice. No Court of Audit report on office suites or open-source alternatives was found. The Oncology Institute audit (2025) only lists a Microsoft licence lease among contracts reported to the council (p.49 fn.120); the UKC Ljubljana audit (2016) mentions an open-source web portal at one clinic (adoption only). Still open: full text of the state-cloud audit; any office-suite/OSS case.",
     "evidence": [
      {
-      "url": "https://www.zurnal24.si/slovenija/kdo-je-na-ministrstvu-kradel-racunalnike-378931",
-      "title": "Press article on the Court of Audit state-cloud audit (secondary; not opened, search snippet only)",
-      "date": "2021",
-      "locator": "search snippet",
-      "evidence_type": "secondary"
+      "url": "https://www.rs-rs.si/fileadmin/user_upload/Datoteke/Letna_porocila/Porocilo_o_delu_2021-Racunsko_sodisce_RS.pdf",
+      "title": "Poročilo o delu 2021 - Računsko sodišče Republike Slovenije",
+      "date": "2022",
+      "locator": "section 7.13.4, printed p.213-216 (PDF p.213-217)",
+      "evidence_type": "official_report"
+     },
+     {
+      "url": "https://www.rs-rs.si/fileadmin/user_upload/Datoteke/Revizije/2023/IS-MJU-SLA/IS_MJU_SLA_RSP_Revizijsko_P.pdf",
+      "title": "Revizijsko poročilo - Učinkovitost Ministrstva za javno upravo pri ureditvi sodelovanja s strankami informacijskih storitev",
+      "date": "2023",
+      "locator": "fn.80 (Microsoft Exchange); cloud-service passages",
+      "evidence_type": "official_report"
      },
      {
       "url": "https://www.rs-rs.si/fileadmin/user_upload/Datoteke/Revizije/2025/IS-OnkInst/ISOI-RSP-revizijsko-porocilo.pdf",
@@ -146,16 +153,30 @@
       "date": "2016-06-07",
       "locator": "p.18-19 fn.44",
       "evidence_type": "official_report"
+     },
+     {
+      "url": "https://www.zurnal24.si/slovenija/kdo-je-na-ministrstvu-kradel-racunalnike-378931",
+      "title": "Press article on the Court of Audit state-cloud audit (secondary; not opened, search snippet only)",
+      "date": "2021",
+      "locator": "search snippet; superseded by the official annual report 2021",
+      "evidence_type": "secondary"
      }
     ],
-    "new_case_candidate": null,
-    "reviewed_by": "agent verification run 2026-12-22 (Claude Opus 5.5 subagent, region east); not yet reviewed by a person"
+    "new_case_candidate": "cand-59ca4d4dadf8",
+    "reviewed_by": "agent verification run 2026-12-24 (Claude Opus 5.5 subagent, region east, round 2); not yet reviewed by a person",
+    "history": [
+     {
+      "status": "narrowed",
+      "finding_en": "Lead, not verified on the official site: press coverage (late 2021) reports a Court of Audit performance audit 'Učinkovitost in uspešnost vzpostavitve in delovanja državnega računalniškega oblaka' (state computing cloud, Ministry of Public Administration, 1.1.2014-30.6.2020) finding the ministry neither efficient nor effective, equipment purchases sized to approved funds rather than planned workload, no estimate of net savings and no analysis of hardware options; a response report was required. The official report was not located on rs-rs.si in this pass (site search is a form and was not used). No Court of Audit report on office suites or open-source alternatives was found. The Oncology Institute audit (2025) only lists a Microsoft licence lease among contracts reported to the council (p.49 fn.120), without assessment; the UKC Ljubljana audit (2016) mentions an open-source web portal used at one clinic (adoption only).",
+      "reviewed_by": "agent verification run 2026-12-22 (Claude Opus 5.5 subagent, region east); not yet reviewed by a person"
+     }
+    ]
    },
    {
     "code": "SI",
     "gap": "approfondire numerosità e qualifiche del team B5",
-    "status": "still_open",
-    "finding_en": "The Court of Audit 'Fields of work' page describes audit departments headed by Supreme State Auditors that also carry out development tasks, but the retrieved English text does not name a department B5 or an IT-audit unit, and gives no staff numbers or qualifications. The IT audits read (Oncology Institute 2025, UKC 2016, customs IT 2014) show the Court uses IT-governance criteria, but say nothing about team size. Annual reports (not opened) are the next source.",
+    "status": "narrowed",
+    "finding_en": "The Court of Audit 'Fields of work' page describes audit departments headed by Supreme State Auditors that also carry out development tasks, but the retrieved English text does not name a department B5 or an IT-audit unit, and gives no staff numbers or qualifications. The IT audits read (Oncology Institute 2025, UKC 2016, customs IT 2014) show the Court uses IT-governance criteria, but say nothing about team size. Round 2: the Annual Report 2021 (chapter 5, printed p.90, PDF p.91) gives 133 public servants and officials at 31 Dec 2021: 10 in management (3 members, 6 Supreme State Auditors heading the audit departments, 1 secretary) and 90 in audit work (15 advisers, 12 deputy and 41 assistant Supreme State Auditors, 18 senior and 3 audit associates, 1 trainee), without a breakdown by department or IT specialisation; the 2022 report says 17 staff moved to another post or audit department in 2022. Still open: no official source names a department 'B5' or gives the size and qualifications of an IT-audit team.",
     "evidence": [
      {
       "url": "https://www.rs-rs.si/en/about-the-court-of-audit/institution/fields-of-work/",
@@ -163,13 +184,50 @@
       "date": null,
       "locator": "'Audit Departments' paragraph",
       "evidence_type": "official_page"
+     },
+     {
+      "url": "https://www.rs-rs.si/fileadmin/user_upload/Datoteke/Letna_porocila/Porocilo_o_delu_2021-Racunsko_sodisce_RS.pdf",
+      "title": "Poročilo o delu 2021 - Računsko sodišče Republike Slovenije",
+      "date": "2022",
+      "locator": "chapter 5 'Zaposleni', Table 2, printed p.90 (PDF p.91)",
+      "evidence_type": "official_report"
      }
     ],
     "new_case_candidate": null,
-    "reviewed_by": "agent verification run 2026-12-22 (Claude Opus 5.5 subagent, region east); not yet reviewed by a person"
+    "reviewed_by": "agent verification run 2026-12-24 (Claude Opus 5.5 subagent, region east, round 2); not yet reviewed by a person",
+    "history": [
+     {
+      "status": "still_open",
+      "finding_en": "The Court of Audit 'Fields of work' page describes audit departments headed by Supreme State Auditors that also carry out development tasks, but the retrieved English text does not name a department B5 or an IT-audit unit, and gives no staff numbers or qualifications. The IT audits read (Oncology Institute 2025, UKC 2016, customs IT 2014) show the Court uses IT-governance criteria, but say nothing about team size. Annual reports (not opened) are the next source.",
+      "reviewed_by": "agent verification run 2026-12-22 (Claude Opus 5.5 subagent, region east); not yet reviewed by a person"
+     }
+    ]
    }
   ],
-  "new_case_candidates": [],
+  "new_case_candidates": [
+   {
+    "id": "cand-59ca4d4dadf8",
+    "country_code": "SI",
+    "title": "Učinkovitost in uspešnost vzpostavitve in delovanja državnega računalniškega oblaka",
+    "year": 2021,
+    "body": "Računsko sodišče Republike Slovenije",
+    "url": "https://www.rs-rs.si/fileadmin/user_upload/Datoteke/Letna_porocila/Porocilo_o_delu_2021-Racunsko_sodisce_RS.pdf#page=213",
+    "summary_en": "Performance audit of the state computing cloud set up by the Ministry of Public Administration (2014 - June 2020), read from the Court's official 2021 annual report summary. The ministry was neither efficient nor effective: decisions taken in advance with investment documents prepared only formally; equipment sized to funds rather than workload, with 26% of server blades unused; additional Microsoft licences bought through a procedure not compliant with the Public Procurement Act; unjustified processor specifications; duplicated SIEM systems with double licence maintenance; savings estimates between about EUR 8.6 and 20 million without a net figure; no IT strategy and insufficient technical staff. No open-source comparison; an open-standards claim was not evidenced. Full report PDF not located.",
+    "oss_comparison_in_text": "none",
+    "amounts": [
+     {
+      "value": "about 8.6 million to 20 million",
+      "currency": "EUR",
+      "kind": "other",
+      "what": "Ministry's own estimates of savings from the state cloud, varying across documents, without a net figure after set-up costs",
+      "locator": "Annual report 2021, printed p.215"
+     }
+    ],
+    "status": "candidate, not in the imported dataset",
+    "found_for_gap": "Ricercare ulteriori casi sulle suite d'ufficio e infrastruttura cloud",
+    "reviewed_by": "agent verification run 2026-12-24 (Claude Opus 5.5 subagent, region east, round 2); not yet reviewed by a person"
+   }
+  ],
   "resolutions": []
  }
 }

@@ -123,8 +123,8 @@
    {
     "code": "BE",
     "gap": "Canale dedicato per cittadini",
-    "status": "still_open",
-    "finding_en": "Could not verify whether the Belgian Court of Audit offers a dedicated citizen/whistleblower channel: ccrek.be serves a CAPTCHA challenge on both routes and recent Wayback captures store the same challenge. A June 2023 capture of the homepage shows only a general 'Contact' page in the menu. A search lead (House of Representatives document 56K1471001 on transposing the EU whistleblower directive for the Court of Audit) was not opened.",
+    "status": "closed",
+    "finding_en": "The Belgian Court of Audit has no dedicated citizen or whistleblower channel on its website. Read on the live official site through the residential route on 2026-12-24 (the bot challenge passed automatically): the Contact page offers only a general contact form and states that the Court communicates only through its publications, 'ne traite pas de cas particuliers et ne répond à aucune demande visant à réaliser un audit, sauf si elle émane d'une assemblée parlementaire'. The FAQ covers missions, programme, publications, jobs and visits, with no reporting procedure. Citizens can therefore only reach the Court indirectly, through a parliamentary assembly. Still open: whether the Court is designated as an external whistleblowing channel under the federal transposition of the EU whistleblower directive (House document 56K1471001, not opened).",
     "evidence": [
      {
       "url": "https://web.archive.org/web/20230606053337/https://www.ccrek.be/fr",
@@ -132,16 +132,37 @@
       "date": "2023-06-06",
       "locator": "site menu: Présentation, Publications, Arrêts, Contact",
       "evidence_type": "official_page"
+     },
+     {
+      "url": "https://www.ccrek.be/fr/contact",
+      "title": "Contact | Cour des comptes",
+      "date": null,
+      "locator": "paragraph after the contact form ('La Cour ne traite pas de cas particuliers...')",
+      "evidence_type": "official_page"
+     },
+     {
+      "url": "https://www.ccrek.be/fr/questions-frequemment-posees-faq",
+      "title": "Questions fréquemment posées (FAQ) | Cour des comptes",
+      "date": null,
+      "locator": "question list",
+      "evidence_type": "official_page"
      }
     ],
     "new_case_candidate": null,
-    "reviewed_by": "agent verification run 2026-12-22 (Claude Opus 5.5 subagent, region west); not yet reviewed by a person"
+    "reviewed_by": "agent verification run 2026-12-24 (Claude Opus 5.5 subagent, region west, round 2); not yet reviewed by a person",
+    "history": [
+     {
+      "status": "still_open",
+      "finding_en": "Could not verify whether the Belgian Court of Audit offers a dedicated citizen/whistleblower channel: ccrek.be serves a CAPTCHA challenge on both routes and recent Wayback captures store the same challenge. A June 2023 capture of the homepage shows only a general 'Contact' page in the menu. A search lead (House of Representatives document 56K1471001 on transposing the EU whistleblower directive for the Court of Audit) was not opened.",
+      "reviewed_by": "agent verification run 2026-12-22 (Claude Opus 5.5 subagent, region west); not yet reviewed by a person"
+     }
+    ]
    },
    {
     "code": "BE",
     "gap": "indici delle autorità regionali di controllo comunale",
     "status": "narrowed",
-    "finding_en": "For Flanders, Audit Vlaanderen (with the Agency for Domestic Governance) audits local authorities' ICT: an official publication page lists the global report 'Cyberveilige gemeenten. ICT-veiligheidsaudits met cofinanciering' covering 2023-2025 (technical vulnerabilities and ICT business continuity plans), dated October 2026. Search results also point to Audit Vlaanderen thematic audits on ICT risk management (144 local authorities, 2021-22) and information security, not opened. Wallonia and Brussels oversight bodies not researched.",
+    "finding_en": "For Flanders, Audit Vlaanderen (with the Agency for Domestic Governance) audits local authorities' ICT: an official publication page lists the global report 'Cyberveilige gemeenten. ICT-veiligheidsaudits met cofinanciering' covering 2023-2025 (technical vulnerabilities and ICT business continuity plans), dated October 2026. Search results also point to Audit Vlaanderen thematic audits on ICT risk management (144 local authorities, 2021-22) and information security, not opened. Wallonia and Brussels oversight bodies not researched. Round 2 (2026-12-24): the Audit Vlaanderen global report file (https://publicaties.vlaanderen.be/view-file/88243) was downloaded (20-page PDF) but has no text layer (scanned/image), so its content was not read; OCR was not run. Wallonia and Brussels oversight bodies still not researched. Still open: read the Flemish report (OCR), index Walloon/Brussels local-authority controls.",
     "evidence": [
      {
       "url": "https://www.vlaanderen.be/publicaties/cyberveilige-gemeenten-ict-veiligheidsaudits-met-cofinanciering-globaal-rapport-2020-2022",
@@ -152,13 +173,20 @@
      }
     ],
     "new_case_candidate": null,
-    "reviewed_by": "agent verification run 2026-12-22 (Claude Opus 5.5 subagent, region west); not yet reviewed by a person"
+    "reviewed_by": "agent verification run 2026-12-24 (Claude Opus 5.5 subagent, region west, round 2); not yet reviewed by a person",
+    "history": [
+     {
+      "status": "narrowed",
+      "finding_en": "For Flanders, Audit Vlaanderen (with the Agency for Domestic Governance) audits local authorities' ICT: an official publication page lists the global report 'Cyberveilige gemeenten. ICT-veiligheidsaudits met cofinanciering' covering 2023-2025 (technical vulnerabilities and ICT business continuity plans), dated October 2026. Search results also point to Audit Vlaanderen thematic audits on ICT risk management (144 local authorities, 2021-22) and information security, not opened. Wallonia and Brussels oversight bodies not researched.",
+      "reviewed_by": "agent verification run 2026-12-22 (Claude Opus 5.5 subagent, region west); not yet reviewed by a person"
+     }
+    ]
    },
    {
     "code": "BE",
     "gap": "ricerca di audit comparativi sui costi OSS",
     "status": "narrowed",
-    "finding_en": "No Belgian Court of Audit report comparing OSS and proprietary costs was found. The 2009 (Smals) and 2016 (IT staffing) reports compare in-house/public-sector IT provision with market contracting, not software models. A recent lead is the Court's report on the federal police i-Police programme (Oct 2026), which according to press coverage found that about 70% of EUR 30 million of purchased software licences is unusable after the project stopped; the official PDF (ccrek.be) and its Wayback capture both return a CAPTCHA challenge, so the figures remain unverified.",
+    "finding_en": "No Belgian Court of Audit report comparing OSS and proprietary costs was found. The Court's site search (residential route) for 'opensource' returns only two reports that mention open-source software incidentally: the French Community's digital strategy for compulsory education (June 2024; diffusion of open educational resources and open-source software as a measure) and the cybersecurity policy report (Sept 2026; Monarc open-source risk tool). The i-Police lead is now verified on the official PDF (report approved 28 October 2026): the Court sets out the choice between COTS ('standaardsoftware') and custom development - known licence price, speed and vendor maintenance versus dependence on a provider that may change its tariffs or refuse adaptations (§2.2.1, PDF p. 22) - but does not consider open-source options. Licences: 37.3 M€ committed 2021-2025, 30.8 M€ paid; according to the federal police, 21.6 M€ (70% of purchased licences) has no further use (7.3 M€ never used, 14.2 M€ unusable after the programme stopped), an amount claimed back from the provider; about 9.2 M€ still usable (§3.7.3-3.7.4, PDF pp. 50-51). The 2009 (Smals) and 2016 (IT staffing) reports compare in-house and market provision, not software models. Still open: an explicit OSS vs proprietary cost audit in Belgium (none found).",
     "evidence": [
      {
       "url": "https://www.vrt.be/vrtnws/nl/2026/10/28/audit-rekenhof-i-police/",
@@ -166,10 +194,38 @@
       "date": "2026-10-29",
       "locator": "article body; links https://www.ccrek.be/sites/default/files/Docs/2026_46_IPoliceProgramma.pdf",
       "evidence_type": "secondary"
+     },
+     {
+      "url": "https://www.ccrek.be/sites/default/files/Docs/2026_46_IPoliceProgramma.pdf#page=22",
+      "title": "Audit van het beheer van het i-Police-programma (Rekenhof)",
+      "date": "2026-10-28",
+      "locator": "§2.2.1 PDF p. 22; key figures PDF p. 3; §3.7.3-3.7.4 PDF pp. 50-51 (Tabel 7)",
+      "evidence_type": "official_report"
+     },
+     {
+      "url": "https://www.ccrek.be/sites/default/files/Docs/2024_29_StrategieNumerique.pdf",
+      "title": "Stratégie numérique de la Communauté française dans l'enseignement obligatoire",
+      "date": "2024-06-18",
+      "locator": "list of measures ('logiciels en open-source')",
+      "evidence_type": "official_report"
+     },
+     {
+      "url": "https://www.ccrek.be/nl/search?keyword=opensource",
+      "title": "Rekenhof site search 'opensource'",
+      "date": "2026-12-24",
+      "locator": "result list (4 items, 2 reports)",
+      "evidence_type": "official_page"
      }
     ],
     "new_case_candidate": "cand-e83764012e09",
-    "reviewed_by": "agent verification run 2026-12-22 (Claude Opus 5.5 subagent, region west); not yet reviewed by a person"
+    "reviewed_by": "agent verification run 2026-12-24 (Claude Opus 5.5 subagent, region west, round 2); not yet reviewed by a person",
+    "history": [
+     {
+      "status": "narrowed",
+      "finding_en": "No Belgian Court of Audit report comparing OSS and proprietary costs was found. The 2009 (Smals) and 2016 (IT staffing) reports compare in-house/public-sector IT provision with market contracting, not software models. A recent lead is the Court's report on the federal police i-Police programme (Oct 2026), which according to press coverage found that about 70% of EUR 30 million of purchased software licences is unusable after the project stopped; the official PDF (ccrek.be) and its Wayback capture both return a CAPTCHA challenge, so the figures remain unverified.",
+      "reviewed_by": "agent verification run 2026-12-22 (Claude Opus 5.5 subagent, region west); not yet reviewed by a person"
+     }
+    ]
    },
    {
     "code": "BE",

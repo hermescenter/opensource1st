@@ -125,7 +125,7 @@
     "code": "EU",
     "gap": "Ricercare audit con comparazione esplicita di alternative software open source e produttori UE/USA",
     "status": "narrowed",
-    "finding_en": "No ECA audit with an explicit comparison of open-source and proprietary software, or of EU and US vendors, was found in the reports opened or by targeted web searches restricted to eca.europa.eu. The closest audit finding is pre-market. In its annual report on EU agencies for 2020 (Box 2.1 and 'Actions to be taken 1'), the ECA found missing ex-ante controls on the Commission's 2018 framework contract (for more than 60 EU bodies) for software licences and IT services, under which an intermediary adds a mark-up to supplier prices and there is no price list. The ECA said agencies should systematically carry out market research before signing order forms, including a detailed assessment of needs, an analysis of the solutions available on the market and a price estimate. The same intermediary-contract issue recurs in the 2018 report (EMSA para. 3.10.8; EIT para. 3.9.10: 'the framework contract itself may restrict competition').",
+    "finding_en": "No ECA audit with an explicit comparison of open-source and proprietary software, or of EU and US vendors, was found in the reports opened or by targeted web searches restricted to eca.europa.eu. The closest audit finding is pre-market. In its annual report on EU agencies for 2020 (Box 2.1 and 'Actions to be taken 1'), the ECA found missing ex-ante controls on the Commission's 2018 framework contract (for more than 60 EU bodies) for software licences and IT services, under which an intermediary adds a mark-up to supplier prices and there is no price list. The ECA said agencies should systematically carry out market research before signing order forms, including a detailed assessment of needs, an analysis of the solutions available on the market and a price estimate. The same intermediary-contract issue recurs in the 2018 report (EMSA para. 3.10.8; EIT para. 3.9.10: 'the framework contract itself may restrict competition'). Round 2 (2026-12-24): a further web search for 2025-2026 ECA special reports on open source, Commission software licences or vendor dependency found none. Still open: an ECA audit with explicit OSS or EU/US vendor comparison.",
     "evidence": [
      {
       "url": "https://www.eca.europa.eu/Lists/ECADocuments/AGENCIES_2020/AGENCIES_2020_EN.pdf#page=42",
@@ -143,7 +143,14 @@
      }
     ],
     "new_case_candidate": "cand-7e933753a243",
-    "reviewed_by": "agent verification run 2026-12-22 (Claude Opus 5.5 subagent, region west); not yet reviewed by a person"
+    "reviewed_by": "agent verification run 2026-12-24 (Claude Opus 5.5 subagent, region west, round 2); not yet reviewed by a person",
+    "history": [
+     {
+      "status": "narrowed",
+      "finding_en": "No ECA audit with an explicit comparison of open-source and proprietary software, or of EU and US vendors, was found in the reports opened or by targeted web searches restricted to eca.europa.eu. The closest audit finding is pre-market. In its annual report on EU agencies for 2020 (Box 2.1 and 'Actions to be taken 1'), the ECA found missing ex-ante controls on the Commission's 2018 framework contract (for more than 60 EU bodies) for software licences and IT services, under which an intermediary adds a mark-up to supplier prices and there is no price list. The ECA said agencies should systematically carry out market research before signing order forms, including a detailed assessment of needs, an analysis of the solutions available on the market and a price estimate. The same intermediary-contract issue recurs in the 2018 report (EMSA para. 3.10.8; EIT para. 3.9.10: 'the framework contract itself may restrict competition').",
+      "reviewed_by": "agent verification run 2026-12-22 (Claude Opus 5.5 subagent, region west); not yet reviewed by a person"
+     }
+    ]
    },
    {
     "code": "EU",
@@ -203,8 +210,8 @@
    {
     "code": "EU",
     "gap": "evidenze su licenze Microsoft/OSS come uso interno dell'ECA",
-    "status": "still_open",
-    "finding_en": "The imported claim that the EP discharge resolution (EUR-Lex eli/res/2023/1830, p. 9) records ECA-internal use of Linux, Nextcloud, Nagios and Belenios could not be verified: EUR-Lex returned an anti-bot challenge on every route. The ECA's own 2024 activity report shows internal pilots of Microsoft Copilot and M365 Forms (printed p. 53). This is internal IT use, not an audit finding, and implies nothing about cost or efficiency.",
+    "status": "closed",
+    "finding_en": "Verified on EUR-Lex (residential route). Resolution (EU) 2023/1830 of the European Parliament of 10 May 2023 (discharge 2021, Section V - Court of Auditors; OJ L 242, 29.9.2023, pp. 111-122), heading 'Digitalisation, cybersecurity and data protection', para. 65: Parliament 'welcomes the decision to implement free open-source software as key components of the Court', such as Linux on several IT infrastructure servers, Belenios for secret-ballot voting and Nagios for IT operations, and notes the Court uses NextCloud to exchange documents with auditees in ECAFiles; para. 61 mentions a cloud-based translation management system; another paragraph encourages use of EU Voice/EU Video and Mastodon. The latest discharge resolution (29 April 2026, P10_TA(2026)0129, discharge 2024) records the Court's total IT budget committed falling 12.1% from about EUR 10.8 m (2023) to about EUR 9.5 m (2024) (para. 50), testing and preparing the rollout of Microsoft Copilot and GPT@EC (para. 52) and passwordless authentication through Windows Hello for Business (para. 53). The ECA's 2024 activity report shows pilots of Microsoft Copilot and M365 Forms (printed p. 53). This is internal IT use recorded by the discharge authority, not an audit finding, and implies nothing about cost or efficiency.",
     "evidence": [
      {
       "url": "https://www.eca.europa.eu/ECAPublications/AAR-2024/AAR-2024_EN.pdf#page=54",
@@ -212,10 +219,31 @@
       "date": "2025",
       "locator": "'Innovation', printed p. 53",
       "evidence_type": "official_report"
+     },
+     {
+      "url": "https://eur-lex.europa.eu/eli/res/2023/1830/oj/eng",
+      "title": "Resolution (EU) 2023/1830 of the European Parliament of 10 May 2023 ... discharge ... financial year 2021, Section V - Court of Auditors",
+      "date": "2023-05-10",
+      "locator": "heading 'Digitalisation, cybersecurity and data protection', paras 61 and 65",
+      "evidence_type": "official_report"
+     },
+     {
+      "url": "https://data.europarl.europa.eu/distribution/doc/TA-10-2026-0129_en.pdf#page=15",
+      "title": "P10_TA(2026)0129 Discharge 2024: EU general budget - Court of Auditors",
+      "date": "2026-04-29",
+      "locator": "paras 50 (PDF p. 15), 52-53 (PDF p. 16)",
+      "evidence_type": "official_report"
      }
     ],
     "new_case_candidate": null,
-    "reviewed_by": "agent verification run 2026-12-22 (Claude Opus 5.5 subagent, region west); not yet reviewed by a person"
+    "reviewed_by": "agent verification run 2026-12-24 (Claude Opus 5.5 subagent, region west, round 2); not yet reviewed by a person",
+    "history": [
+     {
+      "status": "still_open",
+      "finding_en": "The imported claim that the EP discharge resolution (EUR-Lex eli/res/2023/1830, p. 9) records ECA-internal use of Linux, Nextcloud, Nagios and Belenios could not be verified: EUR-Lex returned an anti-bot challenge on every route. The ECA's own 2024 activity report shows internal pilots of Microsoft Copilot and M365 Forms (printed p. 53). This is internal IT use, not an audit finding, and implies nothing about cost or efficiency.",
+      "reviewed_by": "agent verification run 2026-12-22 (Claude Opus 5.5 subagent, region west); not yet reviewed by a person"
+     }
+    ]
    }
   ],
   "new_case_candidates": [

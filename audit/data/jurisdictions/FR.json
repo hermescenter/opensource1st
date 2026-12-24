@@ -129,7 +129,7 @@
     "code": "FR",
     "gap": "Estendere ricerca a ciascuna CRTC, in particolare audit sui comuni che hanno adottato soluzioni OSS",
     "status": "narrowed",
-    "finding_en": "Beyond Évry-Courcouronnes, a second CRC report with an explicit free-software finding was found and opened: CRC Auvergne-Rhône-Alpes on the Département de la Drôme (deliberated 28 March 2024). It credits heavy use of free software (LibreOffice, Zimbra, Xivo telephony), in-house skills and low external services with containing IS spending, and criticises the planned 2024 switch to Microsoft's online offer as decided without opportunity analysis, with 2.4 M€ operating costs 2023-2027 in the most favourable scenario; the chamber invites a formal opportunity note. A systematic sweep of all 23 CRTC was not possible: the ccomptes.fr site search does not filter server-side (results not keyword-restricted when fetched), and web searches surfaced no further primary CRC report on a commune's OSS migration. Still open: per-CRTC sweep.",
+    "finding_en": "Four CRC reports with a free-software finding are now identified on primary sources. (1) CRC Auvergne-Rhône-Alpes, Département de la Drôme (deliberated 28 March 2024): heavy use of free software (LibreOffice, Zimbra, Xivo) credited with containing IS spending; the planned 2024 switch to Microsoft's online offer criticised as decided without opportunity analysis, 2.4 M€ operating costs 2023-2027 in the most favourable scenario (round 1). (2) Évry-Courcouronnes (round 1, IDR2024-03). (3) New: CRC Occitanie, Agence d'urbanisme et d'aménagement Toulouse aire métropolitaine (AUAT), final observations adopted 17 May 2023, §2.3.2 'Le recours aux logiciels libres': mixed open-source/proprietary environment; free solutions serve the law's aims of control, durability and independence but need more expertise and are less ergonomic; a migration of the proprietary office suite to a free one was tested and not retained; for a GPL time-management application in use since 2003 the chamber notes that freedom from licence barriers favours competition, yet no competitive tendering took place in 2003 or for later versions, and the maintenance contract (11,550 € HT in 2022, about 59,000 € HT over the period) renews tacitly without end; the chamber asks the agency to respect procurement law when applying its free-software orientation. (4) New: CRC Île-de-France, commune of Montigny-lès-Cormeilles, final observations sent 6 April 2010 'au titre de l'enquête sur les dépenses informatiques' (2003-2007): the report has a standard section 8 'Le développement interne et le recours à des logiciels libres', stating the commune does neither. This shows that a joint financial-courts survey of local IT spending around 2009-2010 asked each audited body about free software; the national synthesis of that survey was not found. A per-CRTC sweep remains impossible with the ccomptes.fr search (no server-side keyword filtering); web searches restricted to ccomptes.fr found no other CRC report on a commune's OSS migration. Still open: per-CRTC systematic sweep; locating the 2009-2010 joint survey on local IT spending and its synthesis.",
     "evidence": [
      {
       "url": "https://www.ccomptes.fr/sites/default/files/2024-06/ARA202429.pdf#page=32",
@@ -144,10 +144,31 @@
       "date": "2023-11-14",
       "locator": "Section 4.2.3, PDF p. 35",
       "evidence_type": "official_report"
+     },
+     {
+      "url": "https://www.ccomptes.fr/sites/default/files/2023-10/OCR2023-67.pdf#page=59",
+      "title": "Rapport d'observations définitives - Agence d'urbanisme et d'aménagement Toulouse aire métropolitaine (AUAT), exercices 2017 à 2022 (CRC Occitanie)",
+      "date": "2023-05-17",
+      "locator": "§2.3.2 'Le recours aux logiciels libres', PDF pp. 59-60; adoption date in introduction (séance du 17 mai 2023)",
+      "evidence_type": "official_report"
+     },
+     {
+      "url": "https://www.ccomptes.fr/sites/default/files/EzPublish/IFR201006.pdf#page=12",
+      "title": "Rapport d'observations définitives - commune de Montigny-lès-Cormeilles, enquête sur les dépenses informatiques (CRC Île-de-France, n° 09-0423 R)",
+      "date": "2010-04-06",
+      "locator": "cover letter PDF p. 1; section 8 'Le développement interne et le recours à des logiciels libres', PDF p. 12",
+      "evidence_type": "official_report"
      }
     ],
-    "new_case_candidate": "cand-9009b19d48bc",
-    "reviewed_by": "agent verification run 2026-12-22 (Claude Opus 5.5 subagent, region west); not yet reviewed by a person"
+    "new_case_candidate": "cand-e11a64dc3af4",
+    "reviewed_by": "agent verification run 2026-12-24 (Claude Opus 5.5 subagent, region west, round 2); not yet reviewed by a person",
+    "history": [
+     {
+      "status": "narrowed",
+      "finding_en": "Beyond Évry-Courcouronnes, a second CRC report with an explicit free-software finding was found and opened: CRC Auvergne-Rhône-Alpes on the Département de la Drôme (deliberated 28 March 2024). It credits heavy use of free software (LibreOffice, Zimbra, Xivo telephony), in-house skills and low external services with containing IS spending, and criticises the planned 2024 switch to Microsoft's online offer as decided without opportunity analysis, with 2.4 M€ operating costs 2023-2027 in the most favourable scenario; the chamber invites a formal opportunity note. A systematic sweep of all 23 CRTC was not possible: the ccomptes.fr site search does not filter server-side (results not keyword-restricted when fetched), and web searches surfaced no further primary CRC report on a commune's OSS migration. Still open: per-CRTC sweep.",
+      "reviewed_by": "agent verification run 2026-12-22 (Claude Opus 5.5 subagent, region west); not yet reviewed by a person"
+     }
+    ]
    },
    {
     "code": "FR",
@@ -207,26 +228,33 @@
    {
     "code": "FR",
     "gap": "audit su licenze software, lock-in, OSS a livello Stato (oltre al rapporto 2026)",
-    "status": "narrowed",
-    "finding_en": "Two earlier Cour des comptes reports frame the 2026 office-tools report. (1) July 2024 'Le pilotage de la transformation numérique de l'État par la DINUM': promotion of free software 'semble encore balbutiante' eleven years after the 2012 circular; savings from free software are not calculated for all administrations; DINUM should rationalise catalogues on a cost-benefit basis (PDF pp. 46-47). (2) October 2025 'Les enjeux de souveraineté des systèmes d'information civils de l'État': off-the-shelf software creates de facto vendor dependency with exposure to vendors' shifts to cloud and price increases; reversibility clauses do not prevent long and costly migrations, citing Microsoft Office; notes the education ministry replacing Office with free-licence applications and DINUM developing its own suite (PDF p. 8; five recommendations). No quantified OSS-vs-proprietary comparison in these two texts beyond those statements (not fully read).",
+    "status": "closed",
+    "finding_en": "State-level audits on licences, lock-in and OSS beyond the 2026 office-tools report exist and were read on the relevant sections. (1) Cour des comptes, July 2024, 'Le pilotage de la transformation numérique de l'État par la DINUM', §2.1.1.2 (PDF pp. 46-47): instability of free-software promotion (SILL, GouvTech catalogue created and stopped, code.gouv.fr ~19,000 repositories by Dec 2023); promotion 'semble encore balbutiante' eleven years after the 2012 circular; budget savings from free software are not calculated for all administrations; DINUM should rationalise catalogues on a cost-benefit basis; footnote 86 cites the government information service's own estimate that the open-source brick of the State design system saves 3.1-4.9 M€ a year (up to 33 M€ by 2026) - an administration estimate quoted by the Court, not an audit-measured saving. (2) Cour des comptes, October 2025, 'Les enjeux de souveraineté des systèmes d'information civils de l'État': de facto vendor dependency for off-the-shelf software; reversibility clauses do not prevent long, costly migrations, citing Microsoft Office (PDF p. 8); §2.3.1.1 (PDF pp. 50-52): Linux widespread on servers for stability, performance and lower licence costs; Gendarmerie migrated about 90,000 workstations to a free OS in 2007-2014 with licence savings estimated at about 50 M€ (estimate reported by the Court); Microsoft announced price rises of about 30% in early 2025 with AI features; the education ministry chose Collabora Online after comparative studies, with SecNumCloud hosting estimated at 2.9 M€/year against a 3.4 M€ hardware investment over eight years for data-centre hosting, while still buying Microsoft products (2025 award notice: frameworks of about 2 M€ for central services within a 75 M€ total). Both reports contain explicit OSS/proprietary statements; neither carries out a full audited TCO comparison. Still open: whether any report of the Cour audits the Microsoft frameworks (e.g. defence or education) in their own right.",
     "evidence": [
      {
       "url": "https://www.ccomptes.fr/sites/default/files/2024-07/20240710-S-2024-0754-Pilotage-transformation-numerique-Etat-par-direction-interministerielle-du-numerique.pdf#page=46",
       "title": "Observations définitives - Le pilotage de la transformation numérique de l'État par la direction interministérielle du numérique",
       "date": "2024-07-10",
-      "locator": "PDF pp. 46-47",
+      "locator": "§2.1.1.2, PDF pp. 46-47, footnote 86",
       "evidence_type": "official_report"
      },
      {
-      "url": "https://www.ccomptes.fr/sites/default/files/2025-10/20251031-S2025-1479-Enjeux-souverainete-des-SI-civils-de-l-Etat.pdf#page=8",
-      "title": "Observations définitives - Les enjeux de souveraineté des systèmes d'information civils de l'État",
+      "url": "https://www.ccomptes.fr/sites/default/files/2025-10/20251031-S2025-1479-Enjeux-souverainete-des-SI-civils-de-l-Etat.pdf#page=50",
+      "title": "Les enjeux de souveraineté des systèmes d'information civils de l'État",
       "date": "2025-10-31",
-      "locator": "Synthèse, PDF p. 8",
+      "locator": "§2.3.1.1, PDF pp. 50-52 (Gendarmerie box p. 50; Microsoft 365 pricing p. 51; MEN Collabora and footnote 58 p. 52)",
       "evidence_type": "official_report"
      }
     ],
-    "new_case_candidate": "cand-a99ec9b883e6",
-    "reviewed_by": "agent verification run 2026-12-22 (Claude Opus 5.5 subagent, region west); not yet reviewed by a person"
+    "new_case_candidate": "cand-18d690566213",
+    "reviewed_by": "agent verification run 2026-12-24 (Claude Opus 5.5 subagent, region west, round 2); not yet reviewed by a person",
+    "history": [
+     {
+      "status": "narrowed",
+      "finding_en": "Two earlier Cour des comptes reports frame the 2026 office-tools report. (1) July 2024 'Le pilotage de la transformation numérique de l'État par la DINUM': promotion of free software 'semble encore balbutiante' eleven years after the 2012 circular; savings from free software are not calculated for all administrations; DINUM should rationalise catalogues on a cost-benefit basis (PDF pp. 46-47). (2) October 2025 'Les enjeux de souveraineté des systèmes d'information civils de l'État': off-the-shelf software creates de facto vendor dependency with exposure to vendors' shifts to cloud and price increases; reversibility clauses do not prevent long and costly migrations, citing Microsoft Office; notes the education ministry replacing Office with free-licence applications and DINUM developing its own suite (PDF p. 8; five recommendations). No quantified OSS-vs-proprietary comparison in these two texts beyond those statements (not fully read).",
+      "reviewed_by": "agent verification run 2026-12-22 (Claude Opus 5.5 subagent, region west); not yet reviewed by a person"
+     }
+    ]
    }
   ],
   "new_case_candidates": [
@@ -265,6 +293,78 @@
     "status": "candidate, not in the imported dataset",
     "found_for_gap": "audit su licenze software, lock-in, OSS a livello Stato (oltre al rapporto 2026)",
     "reviewed_by": "agent verification run 2026-12-22 (Claude Opus 5.5 subagent, region west); not yet reviewed by a person"
+   },
+   {
+    "id": "cand-e11a64dc3af4",
+    "country_code": "FR",
+    "title": "Rapport d'observations définitives - Agence d'urbanisme et d'aménagement Toulouse aire métropolitaine (AUAT), exercices 2017 à 2022",
+    "year": 2023,
+    "body": "Chambre régionale des comptes Occitanie",
+    "url": "https://www.ccomptes.fr/sites/default/files/2023-10/OCR2023-67.pdf",
+    "summary_en": "§2.3.2 'Le recours aux logiciels libres' (PDF pp. 59-60): mixed open-source/proprietary environment; free solutions serve control, durability and independence but require more expertise and are less ergonomic; migration of the office suite to a free one tested and not retained. For a GPL-licensed time-management application used since 2003, the chamber notes that the absence of licence barriers favours competition, but no competitive procedure took place initially or for later versions, and the maintenance contract renews tacitly without end; it asks the agency to respect procurement law when applying its free-software orientation. Final observations adopted 17 May 2023.",
+    "oss_comparison_in_text": "explicit",
+    "amounts": [
+     {
+      "value": 11550,
+      "currency": "EUR",
+      "kind": "gross_spend",
+      "what": "annual maintenance incl. user licence, HT, 2022",
+      "locator": "§2.3.2.2, PDF p. 60"
+     },
+     {
+      "value": 59000,
+      "currency": "EUR",
+      "kind": "gross_spend",
+      "what": "maintenance over the audited period, HT ('près de')",
+      "locator": "§2.3.2.2, PDF p. 60"
+     }
+    ],
+    "status": "candidate, not in the imported dataset",
+    "found_for_gap": "Estendere ricerca a ciascuna CRTC, in particolare audit sui comuni che hanno adottato soluzioni OSS",
+    "reviewed_by": "agent verification run 2026-12-24 (Claude Opus 5.5 subagent, region west, round 2); not yet reviewed by a person"
+   },
+   {
+    "id": "cand-e8e91b4aac0e",
+    "country_code": "FR",
+    "title": "Rapport d'observations définitives - commune de Montigny-lès-Cormeilles (enquête sur les dépenses informatiques)",
+    "year": 2010,
+    "body": "Chambre régionale des comptes d'Île-de-France",
+    "url": "https://www.ccomptes.fr/sites/default/files/EzPublish/IFR201006.pdf",
+    "summary_en": "Report sent 6 April 2010 under the financial courts' survey of IT spending (2003-2007). Standard section 8 'Le développement interne et le recours à des logiciels libres' (PDF p. 12): the commune neither develops software in-house nor uses free software. Evidence that the 2009-2010 joint survey asked audited local bodies about free software; no comparison of costs.",
+    "oss_comparison_in_text": "adoption_only",
+    "amounts": [],
+    "status": "candidate, not in the imported dataset",
+    "found_for_gap": "Estendere ricerca a ciascuna CRTC, in particolare audit sui comuni che hanno adottato soluzioni OSS",
+    "reviewed_by": "agent verification run 2026-12-24 (Claude Opus 5.5 subagent, region west, round 2); not yet reviewed by a person"
+   },
+   {
+    "id": "cand-18d690566213",
+    "country_code": "FR",
+    "title": "Le pilotage de la transformation numérique de l'État par la direction interministérielle du numérique",
+    "year": 2024,
+    "body": "Cour des comptes",
+    "url": "https://www.ccomptes.fr/sites/default/files/2024-07/20240710-S-2024-0754-Pilotage-transformation-numerique-Etat-par-direction-interministerielle-du-numerique.pdf",
+    "summary_en": "§2.1.1.2 (PDF pp. 46-47): free-software promotion 'semble encore balbutiante' eleven years after the 2012 circular; overlapping catalogues (SILL, GouvTech, code.gouv.fr); budget savings from free software are not calculated for all administrations; DINUM should rationalise its catalogues on a cost-benefit basis to prioritise the most useful free software. Footnote 86 quotes an administration estimate of savings from the open-source State design system.",
+    "oss_comparison_in_text": "adoption_only",
+    "amounts": [
+     {
+      "value": "3.1-4.9 million per year",
+      "currency": "EUR",
+      "kind": "other",
+      "what": "annual savings estimated by the government information service (SIG) for the open-source DSFR brick, quoted by the Court (estimated saving, not audited)",
+      "locator": "footnote 86, PDF p. 47"
+     },
+     {
+      "value": "33 million",
+      "currency": "EUR",
+      "kind": "other",
+      "what": "possible saving by 2026 per the SIG's FTAP file, quoted by the Court",
+      "locator": "footnote 86, PDF p. 47"
+     }
+    ],
+    "status": "candidate, not in the imported dataset",
+    "found_for_gap": "audit su licenze software, lock-in, OSS a livello Stato (oltre al rapporto 2026)",
+    "reviewed_by": "agent verification run 2026-12-24 (Claude Opus 5.5 subagent, region west, round 2); not yet reviewed by a person"
    }
   ],
   "resolutions": []

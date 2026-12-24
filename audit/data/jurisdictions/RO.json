@@ -131,9 +131,44 @@
    {
     "code": "RO",
     "gap": "Verificare elenco completo e numero aggiornato delle Camere de Conturi; reperire audit di performance nazionali su digitalizzazione, sul costo di licenze e sul nuovo quadro di pareri ICT preventivi",
-    "status": "still_open",
-    "finding_en": "Every curteadeconturi.ro URL tried (homepage, contact, regulatory framework, audit-report downloads, activity report, IT audit guide, recruitment notice) returned a Cloudflare JavaScript challenge (HTTP 403) on both the datacenter and residential routes, and WebFetch was also refused; the challenge was not solved. Nothing could be verified from the Court of Accounts itself. The only official confirmation obtained is indirect: the Bulgarian National Audit Office reports that it and the Romanian Court of Accounts signed a cooperation agreement on IT audit on 10 May 2024. Search snippets mention Court performance audits on the Ministry of Finance Forexebug system and the CNAS health-insurance IT platform, known only from press (not recorded as facts).",
+    "status": "narrowed",
+    "finding_en": "curteadeconturi.ro opened in the residential browser on 2026-12-24 (the Cloudflare check passed automatically). Territorial network: the official organigram (file dated 05.01.2024) shows 42 county audit chambers ('Camere de conturi județene': the 41 counties plus Bucharest) and states 1,984 approved posts of which 1,645 filled; the Activity Report 2023 (printed p.15, PDF p.14) confirms that the 42 chambers each work under a director and a deputy director and audit local public administration, that a department dedicated to performance audit was created in October 2023, and that the President coordinates IT-systems audit. The Rules of Organisation (art. 7) define the chambers as the Court's territorial structure. IT-audit capacity: the organigram shows a 'Serviciul pentru auditul sistemelor IT' under the President; a 'Metodologia de audit al sistemelor informatice' entered into force with the new audit rules (Activity Report 2023, printed p.20); a 2025 recruitment notice offers 2 external-auditor posts in the IT-systems audit service requiring IT-audit/security/COBIT/ITIL/ISO 27000 certification (PDF p.3, profile PDF p.11). National performance audit on ICT: 'Performanța Platformei Informatice a Asigurărilor de Sănătate și a resurselor alocate în vederea implementării acesteia' (CNAS, report dated October 2025, published 13-10-2025): the platform cost over RON 1.1 billion in 2000-2024 (over RON 920 million design/build; over RON 191.9 million maintenance, licences, data services and support, including RON 50,538,229 Oracle licence maintenance); support licences had expired since 2017, a 2009 amendment removed operating-system and software updates for the 13-year operate phase, and the database was at 2011 level; lack of IT staff led to outsourcing that created additional costs and dependence on the service provider; components were contracted without impact analysis on the existing system (scanned PDF, read by OCR: printed p.26, 36, 58). The keyword search of the performance-audit listing returned only this report for 'informatic' and nothing for 'digitaliz', 'licen', 'software' or 'tehnologia informa'. Still open: no Court audit found on the cost of software licences across government or on the new framework of preventive ICT opinions; the 2012 IT audit guide URL is dead and its current version was not located.",
     "evidence": [
+     {
+      "url": "https://www.curteadeconturi.ro/wp-content/uploads/2025/11/organigrama_05012024.png",
+      "title": "Structura organizatorică a Curții de Conturi a României (organigram)",
+      "date": "2024-01-05",
+      "locator": "county chambers block (42 entries); IT-systems audit service; posts note",
+      "evidence_type": "official_page"
+     },
+     {
+      "url": "https://www.curteadeconturi.ro/wp-content/uploads/2025/11/Raportul%20de%20activitate%20pe%20anul%202023.pdf",
+      "title": "Raportul de activitate pe anul 2023",
+      "date": "2024",
+      "locator": "printed p.15 (PDF p.14) '42 de camere de conturi'; printed p.20 (methodologies incl. IT-systems audit)",
+      "evidence_type": "official_report"
+     },
+     {
+      "url": "https://www.curteadeconturi.ro/wp-content/uploads/2025/11/Regulamentul-de-organizare-si-functionare-a-Curtii-de-Conturi-a-Romaniei.pdf",
+      "title": "Regulamentul de organizare și funcționare a Curții de Conturi a României",
+      "date": "2023-06-29",
+      "locator": "art. 6(2), art. 7; chambers' tasks",
+      "evidence_type": "law"
+     },
+     {
+      "url": "https://www.curteadeconturi.ro/wp-content/uploads/2025/12/Anunt_concurs_Curtea_de_Conturi.pdf",
+      "title": "Anunț privind scoaterea la concurs a posturilor vacante de specialitate de execuție - auditor public extern",
+      "date": "2024-11-11",
+      "locator": "PDF p.3 (2 posts, IT-systems audit service); PDF p.11 (post profile)",
+      "evidence_type": "official_page"
+     },
+     {
+      "url": "https://www.curteadeconturi.ro/wp-content/uploads/2025/12/Performanta_Platformei_Informatice_a_Asigurarilor_de_Sanatate_si_a__resurselor_alocate_in_vederea_implementarii_acesteia_D7__23907586.pdf",
+      "title": "Performanța Platformei Informatice a Asigurărilor de Sănătate și a resurselor alocate în vederea implementării acesteia",
+      "date": "2025-10",
+      "locator": "printed p.26 (costs), p.36 (expired support licences), p.58 (dependence on provider); scanned, read by OCR; report page https://www.curteadeconturi.ro/rapoarte-audit/performanta-platformei-informatice-a-asigurarilor-de-sanatate-si-a-resurselor-alocate-in-vederea-implementarii-acesteia/",
+      "evidence_type": "official_report"
+     },
      {
       "url": "https://www.bulnao.government.bg/en/news/press-releases/the-sais-of-bulgaria-and-romania-will-cooperate-in-the-field-of-it-audit/",
       "title": "The SAIs of Bulgaria and Romania will cooperate in the field of IT audit",
@@ -142,11 +177,62 @@
       "evidence_type": "official_page"
      }
     ],
-    "new_case_candidate": null,
-    "reviewed_by": "agent verification run 2026-12-22 (Claude Opus 5.5 subagent, region east); not yet reviewed by a person"
+    "new_case_candidate": "cand-56b39edf5eed",
+    "reviewed_by": "agent verification run 2026-12-24 (Claude Opus 5.5 subagent, region east, round 2); not yet reviewed by a person",
+    "history": [
+     {
+      "status": "still_open",
+      "finding_en": "Every curteadeconturi.ro URL tried (homepage, contact, regulatory framework, audit-report downloads, activity report, IT audit guide, recruitment notice) returned a Cloudflare JavaScript challenge (HTTP 403) on both the datacenter and residential routes, and WebFetch was also refused; the challenge was not solved. Nothing could be verified from the Court of Accounts itself. The only official confirmation obtained is indirect: the Bulgarian National Audit Office reports that it and the Romanian Court of Accounts signed a cooperation agreement on IT audit on 10 May 2024. Search snippets mention Court performance audits on the Ministry of Finance Forexebug system and the CNAS health-insurance IT platform, known only from press (not recorded as facts).",
+      "reviewed_by": "agent verification run 2026-12-22 (Claude Opus 5.5 subagent, region east); not yet reviewed by a person"
+     }
+    ]
    }
   ],
-  "new_case_candidates": [],
+  "new_case_candidates": [
+   {
+    "id": "cand-56b39edf5eed",
+    "country_code": "RO",
+    "title": "Performanța Platformei Informatice a Asigurărilor de Sănătate și a resurselor alocate în vederea implementării acesteia",
+    "year": 2025,
+    "body": "Curtea de Conturi a României (Departamentul privind auditul performanței)",
+    "url": "https://www.curteadeconturi.ro/wp-content/uploads/2025/12/Performanta_Platformei_Informatice_a_Asigurarilor_de_Sanatate_si_a__resurselor_alocate_in_vederea_implementarii_acesteia_D7__23907586.pdf",
+    "summary_en": "Performance audit of the National Health Insurance House's IT platform (PIAS). Over RON 1.1 billion was spent in 2000-2024; a 2009 contract amendment removed operating-system and software updates for the 13-year operate phase, support licences expired from 2017 and the database stayed at 2011 level; lack of qualified IT staff led to outsourcing that created extra costs and dependence on the service provider; components were contracted without impact analysis on the existing system. Recommendations on IT governance, staffing and updates. No comparison of open-source or alternative products. Scanned PDF read by OCR.",
+    "oss_comparison_in_text": "none",
+    "amounts": [
+     {
+      "value": "over 1.1 billion",
+      "currency": "RON",
+      "kind": "gross_spend",
+      "what": "Total resources used to design, build and operate PIAS, 2000-2024",
+      "locator": "printed p.26"
+     },
+     {
+      "value": "over 920 million",
+      "currency": "RON",
+      "kind": "gross_spend",
+      "what": "Design and construction of PIAS",
+      "locator": "printed p.26"
+     },
+     {
+      "value": "191,922,278",
+      "currency": "RON",
+      "kind": "gross_spend",
+      "what": "Maintenance, support centres, licences, data transmission and spare parts to 31.12.2024",
+      "locator": "printed p.26, fig. 20"
+     },
+     {
+      "value": "50,538,229",
+      "currency": "RON",
+      "kind": "gross_spend",
+      "what": "Oracle licence maintenance (part of the previous amount)",
+      "locator": "printed p.26, fig. 20"
+     }
+    ],
+    "status": "candidate, not in the imported dataset",
+    "found_for_gap": "Verificare elenco completo e numero aggiornato delle Camere de Conturi; reperire audit di performance nazionali su digitalizzazione, sul costo di licenze e sul nuovo quadro di pareri ICT preventivi",
+    "reviewed_by": "agent verification run 2026-12-24 (Claude Opus 5.5 subagent, region east, round 2); not yet reviewed by a person"
+   }
+  ],
   "resolutions": []
  }
 }
