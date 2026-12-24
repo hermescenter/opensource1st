@@ -282,9 +282,14 @@
       "locator": "answer to question 24, p.10"
      }
     ],
-    "status": "candidate, not in the imported dataset",
+    "status": "accepted: added by Open Source First, not in the imported dataset",
     "found_for_gap": "verificare i casi post-2011 sulle comparazioni OSS",
-    "reviewed_by": "agent verification run 2026-12-22 (Claude Opus 5.5 subagent, region west); not yet reviewed by a person"
+    "reviewed_by": "agent verification run 2026-12-22 (Claude Opus 5.5 subagent, region west); not yet reviewed by a person",
+    "accepted": {
+     "date": "2026-12-24",
+     "by": "project maintainer",
+     "basis": "accepted on the strength of the agent verification on the primary text (reviewed_by); not individually re-read by a person"
+    }
    },
    {
     "id": "cand-f98077c13bed",
@@ -296,9 +301,14 @@
     "summary_en": "Municipal audit office report on Lelystad's ICT policy, including whether the municipality uses open source sufficiently as asked by the council (~2006): no policy elaboration for OSS, some OSS applications in use, open standards adopted to reduce supplier dependence; follow-up of the council's ICT motion judged inadequate.",
     "oss_comparison_in_text": "adoption_only",
     "amounts": [],
-    "status": "candidate, not in the imported dataset",
+    "status": "accepted: added by Open Source First, not in the imported dataset",
     "found_for_gap": "Estendere ricerca agli audit comunali, provinciali e water boards",
-    "reviewed_by": "agent verification run 2026-12-22 (Claude Opus 5.5 subagent, region west); not yet reviewed by a person"
+    "reviewed_by": "agent verification run 2026-12-22 (Claude Opus 5.5 subagent, region west); not yet reviewed by a person",
+    "accepted": {
+     "date": "2026-12-24",
+     "by": "project maintainer",
+     "basis": "accepted on the strength of the agent verification on the primary text (reviewed_by); not individually re-read by a person"
+    }
    },
    {
     "id": "cand-dbf0a98b6d2c",
@@ -310,9 +320,14 @@
     "summary_en": "Audit of central government cloud use: almost all of central government uses Microsoft 365, procured centrally through SSC-ICT; risk assessments and contractual safeguards often missing; the ADR warned of excessive dependence on cloud providers. Main recommendation: weigh opportunities, risks and alternatives before and during cloud use; to all ministers: buy jointly, negotiate conditions, have audits done, and consider realistic EU alternatives with a workable exit strategy.",
     "oss_comparison_in_text": "none",
     "amounts": [],
-    "status": "candidate, not in the imported dataset",
+    "status": "accepted: added by Open Source First, not in the imported dataset",
     "found_for_gap": "verificare i casi post-2011 sulle comparazioni OSS",
-    "reviewed_by": "agent verification run 2026-12-24 (Claude Opus 5.5 subagent, region west, round 2); not yet reviewed by a person"
+    "reviewed_by": "agent verification run 2026-12-24 (Claude Opus 5.5 subagent, region west, round 2); not yet reviewed by a person",
+    "accepted": {
+     "date": "2026-12-24",
+     "by": "project maintainer",
+     "basis": "accepted on the strength of the agent verification on the primary text (reviewed_by); not individually re-read by a person"
+    }
    },
    {
     "id": "cand-d16e7e8c7e95",
@@ -324,9 +339,14 @@
     "summary_en": "Resilience audit of 23 government registers: none of the providers controls supplier-dependence risks; only 4 registers had an ex-ante supplier-risk assessment and an exit strategy; no provider monitors those risks adequately during the contract; open standards make switching suppliers easier; the revised 2026 central cloud policy aims to reduce dependence on US big tech and requires an exit plan (PDF pp. 6, 30-32).",
     "oss_comparison_in_text": "none",
     "amounts": [],
-    "status": "candidate, not in the imported dataset",
+    "status": "accepted: added by Open Source First, not in the imported dataset",
     "found_for_gap": "verificare i casi post-2011 sulle comparazioni OSS",
-    "reviewed_by": "agent verification run 2026-12-24 (Claude Opus 5.5 subagent, region west, round 2); not yet reviewed by a person"
+    "reviewed_by": "agent verification run 2026-12-24 (Claude Opus 5.5 subagent, region west, round 2); not yet reviewed by a person",
+    "accepted": {
+     "date": "2026-12-24",
+     "by": "project maintainer",
+     "basis": "accepted on the strength of the agent verification on the primary text (reviewed_by); not individually re-read by a person"
+    }
    }
   ],
   "resolutions": []

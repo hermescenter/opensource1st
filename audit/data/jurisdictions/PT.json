@@ -222,9 +222,14 @@
       "locator": "Acórdão 4/2015 paras 1 and 4; Acórdão 15/2015 facts 5(c)"
      }
     ],
-    "status": "candidate, not in the imported dataset",
+    "status": "accepted: added by Open Source First, not in the imported dataset",
     "found_for_gap": "Ricercare decisioni di fiscalização prévia su acquisti ICT",
-    "reviewed_by": "agent verification run 2026-12-24 (Claude Opus 5.5 subagent, region south, round 2); not yet reviewed by a person"
+    "reviewed_by": "agent verification run 2026-12-24 (Claude Opus 5.5 subagent, region south, round 2); not yet reviewed by a person",
+    "accepted": {
+     "date": "2026-12-24",
+     "by": "project maintainer",
+     "basis": "accepted on the strength of the agent verification on the primary text (reviewed_by); not individually re-read by a person"
+    }
    }
   ],
   "resolutions": []

@@ -276,9 +276,14 @@
       "locator": "PDF p. 32"
      }
     ],
-    "status": "candidate, not in the imported dataset",
+    "status": "accepted: added by Open Source First, not in the imported dataset",
     "found_for_gap": "Estendere ricerca a ciascuna CRTC, in particolare audit sui comuni che hanno adottato soluzioni OSS",
-    "reviewed_by": "agent verification run 2026-12-22 (Claude Opus 5.5 subagent, region west); not yet reviewed by a person"
+    "reviewed_by": "agent verification run 2026-12-22 (Claude Opus 5.5 subagent, region west); not yet reviewed by a person",
+    "accepted": {
+     "date": "2026-12-24",
+     "by": "project maintainer",
+     "basis": "accepted on the strength of the agent verification on the primary text (reviewed_by); not individually re-read by a person"
+    }
    },
    {
     "id": "cand-a99ec9b883e6",
@@ -290,9 +295,14 @@
     "summary_en": "Court audit of the sovereignty of civil State information systems: dependency on hardware components, the interministerial network, US extraterritorial laws, and de facto dependency on software vendors when buying off-the-shelf software, with risk of price increases on cloud migration; reversibility clauses do not avoid costly migrations (Microsoft Office example). Notes two coexisting approaches: education ministry replacing Office with free software, DINUM building its own suite. Five recommendations.",
     "oss_comparison_in_text": "adoption_only",
     "amounts": [],
-    "status": "candidate, not in the imported dataset",
+    "status": "accepted: added by Open Source First, not in the imported dataset",
     "found_for_gap": "audit su licenze software, lock-in, OSS a livello Stato (oltre al rapporto 2026)",
-    "reviewed_by": "agent verification run 2026-12-22 (Claude Opus 5.5 subagent, region west); not yet reviewed by a person"
+    "reviewed_by": "agent verification run 2026-12-22 (Claude Opus 5.5 subagent, region west); not yet reviewed by a person",
+    "accepted": {
+     "date": "2026-12-24",
+     "by": "project maintainer",
+     "basis": "accepted on the strength of the agent verification on the primary text (reviewed_by); not individually re-read by a person"
+    }
    },
    {
     "id": "cand-e11a64dc3af4",
@@ -319,9 +329,14 @@
       "locator": "§2.3.2.2, PDF p. 60"
      }
     ],
-    "status": "candidate, not in the imported dataset",
+    "status": "accepted: added by Open Source First, not in the imported dataset",
     "found_for_gap": "Estendere ricerca a ciascuna CRTC, in particolare audit sui comuni che hanno adottato soluzioni OSS",
-    "reviewed_by": "agent verification run 2026-12-24 (Claude Opus 5.5 subagent, region west, round 2); not yet reviewed by a person"
+    "reviewed_by": "agent verification run 2026-12-24 (Claude Opus 5.5 subagent, region west, round 2); not yet reviewed by a person",
+    "accepted": {
+     "date": "2026-12-24",
+     "by": "project maintainer",
+     "basis": "accepted on the strength of the agent verification on the primary text (reviewed_by); not individually re-read by a person"
+    }
    },
    {
     "id": "cand-e8e91b4aac0e",
@@ -333,9 +348,14 @@
     "summary_en": "Report sent 6 April 2010 under the financial courts' survey of IT spending (2003-2007). Standard section 8 'Le développement interne et le recours à des logiciels libres' (PDF p. 12): the commune neither develops software in-house nor uses free software. Evidence that the 2009-2010 joint survey asked audited local bodies about free software; no comparison of costs.",
     "oss_comparison_in_text": "adoption_only",
     "amounts": [],
-    "status": "candidate, not in the imported dataset",
+    "status": "accepted: added by Open Source First, not in the imported dataset",
     "found_for_gap": "Estendere ricerca a ciascuna CRTC, in particolare audit sui comuni che hanno adottato soluzioni OSS",
-    "reviewed_by": "agent verification run 2026-12-24 (Claude Opus 5.5 subagent, region west, round 2); not yet reviewed by a person"
+    "reviewed_by": "agent verification run 2026-12-24 (Claude Opus 5.5 subagent, region west, round 2); not yet reviewed by a person",
+    "accepted": {
+     "date": "2026-12-24",
+     "by": "project maintainer",
+     "basis": "accepted on the strength of the agent verification on the primary text (reviewed_by); not individually re-read by a person"
+    }
    },
    {
     "id": "cand-18d690566213",
@@ -362,9 +382,14 @@
       "locator": "footnote 86, PDF p. 47"
      }
     ],
-    "status": "candidate, not in the imported dataset",
+    "status": "accepted: added by Open Source First, not in the imported dataset",
     "found_for_gap": "audit su licenze software, lock-in, OSS a livello Stato (oltre al rapporto 2026)",
-    "reviewed_by": "agent verification run 2026-12-24 (Claude Opus 5.5 subagent, region west, round 2); not yet reviewed by a person"
+    "reviewed_by": "agent verification run 2026-12-24 (Claude Opus 5.5 subagent, region west, round 2); not yet reviewed by a person",
+    "accepted": {
+     "date": "2026-12-24",
+     "by": "project maintainer",
+     "basis": "accepted on the strength of the agent verification on the primary text (reviewed_by); not individually re-read by a person"
+    }
    }
   ],
   "resolutions": []

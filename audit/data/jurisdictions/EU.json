@@ -257,9 +257,14 @@
     "summary_en": "The ECA found weak ex-ante controls on purchases under the Commission's 2018 inter-institutional framework contract for software licences and IT services, where an intermediary adds a mark-up and there is no price list. It said agencies should systematically do market research before signing order forms: a detailed assessment of the products and services needed, an analysis of the solutions available on the market and a price estimate.",
     "oss_comparison_in_text": "none",
     "amounts": [],
-    "status": "candidate, not in the imported dataset",
+    "status": "accepted: added by Open Source First, not in the imported dataset",
     "found_for_gap": "Ricercare audit con comparazione esplicita di alternative software open source e produttori UE/USA",
-    "reviewed_by": "agent verification run 2026-12-22 (Claude Opus 5.5 subagent, region west); not yet reviewed by a person"
+    "reviewed_by": "agent verification run 2026-12-22 (Claude Opus 5.5 subagent, region west); not yet reviewed by a person",
+    "accepted": {
+     "date": "2026-12-24",
+     "by": "project maintainer",
+     "basis": "accepted on the strength of the agent verification on the primary text (reviewed_by); not individually re-read by a person"
+    }
    }
   ],
   "resolutions": []

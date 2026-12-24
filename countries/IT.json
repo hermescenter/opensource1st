@@ -2,7 +2,7 @@
   "code": "IT",
   "name": "Italy",
   "status": "agent-draft",
-  "last_verified": "2026-12-05",
+  "last_verified": "2026-12-24",
   "categories": [
     "A"
   ],
@@ -64,6 +64,19 @@
       "official_language": "it",
       "consulted": "2026-12-05",
       "provision": "Listed in data.json as IT4; summary table of the elements needed for the decision path. Not read in detail in this pass."
+    },
+    {
+      "id": "IT-AGID-DCD-260-2020",
+      "title": "AgID Determinazione n. 260/2020 - Ufficio del Difensore civico per il digitale, segnalazioni n. 9/2020 e n. 230/2021 (Provincia Autonoma di Bolzano)",
+      "citation": "AgID, Determinazione del Direttore generale n. 260/2020, under Art. 17(1-quater) CAD",
+      "type": "other",
+      "binding": "binding",
+      "status": "in-force",
+      "in_force_from": null,
+      "url": "https://trasparenza.agid.gov.it/download/5343.html",
+      "official_language": "it",
+      "consulted": "2026-12-24",
+      "provision": "Individual decision of AgID's *difensore civico per il digitale* addressed to the Autonomous Province of Bolzano, not a general rule. Two reports alleged a breach of Art. 68 CAD: the switch of school computers from the FUSS free-software project (GNU/Linux, since 2005) to Windows, announced on 29 November 2019, and the 2021-2023 Microsoft EES licence contract (CIG 8504117B58, awarded 14 December 2020), with no comparative assessment in the access-to-documents replies. The Province had stated that the Art. 68 comparison does not apply to teaching software. AgID's *Centro di Competenza Riuso e Open Source* held that the Province was required to carry out the technical-economic comparative assessment, that the guidelines require the reasons for the impossibility of a reuse or open-source solution to be kept on file, and that school autonomy and the provincial law on schools do not displace Art. 68. AgID found both reports well-founded and invited the Province to remedy *tempestivamente e comunque non oltre trenta giorni*; failing a reply, the invitation counts as a report to the disciplinary office and engages managerial and disciplinary liability under Arts. 21 and 55 D.Lgs. 165/2001 (pp. 25-30 of the published file). Whether and how the Province complied was not found."
     }
   ],
   "analysis": {
@@ -71,17 +84,18 @@
     "core_obligation": "Before buying software or parts of it, the administration performs a technical-economic comparison among six solution types on the three Art. 68(1-bis) criteria. Under the AgID process it searches public-sector reuse solutions on Developers Italia first, then open-source solutions, and only if none is adequate, with documented reasons, may it acquire proprietary licensed software (Art. 68(1-ter)). Custom development is also one of the options compared. For software it commissions, the administration should secure the full rights and publish the source under an open licence (Art. 69).",
     "binding_force": "Arts. 68-69 are binding statute (a hard preference for reuse/OSS before proprietary licences, enforced through the justification requirement), not a mere recommendation. The AgID guidelines specify method and criteria (Art. 68(1-ter) delegates this to AgID); their legal weight was not verified in this pass. The CAD contains a provision on violations of digital-transition obligations (Art. 18-bis); its sanctions and whether it reaches Art. 68 were not read.",
     "justification_and_exceptions": "The central justification is the reasoned finding under Art. 68(1-ter) that no adequate public-sector or free/open-source solution is available. The AgID process documents it (reuse search, open-source search, impossibility assessment). Exceptions found: public order and security, national defence, elections (Art. 69(1)); excessively burdensome rights acquisition (Art. 69(2)). Exemptions for defence/security procurement under general procurement law were not examined.",
-    "oversight_and_enforcement": "AgID (Agenzia per l'Italia Digitale) issues method and guidelines and runs Developers Italia; each administration's *Responsabile per la transizione digitale* (Art. 17 CAD) is the internal digital-transition owner. No ex-ante approval by a central body for software purchases was identified (unlike Portugal or, in part, Spain). No court decisions, Corte dei conti audits or ANAC/AgID published findings on Art. 68 compliance were found in this pass; this is a research gap.",
+    "oversight_and_enforcement": "AgID (Agenzia per l'Italia Digitale) issues method and guidelines and runs Developers Italia; each administration's *Responsabile per la transizione digitale* (Art. 17 CAD) is the internal digital-transition owner. No ex-ante approval by a central body for software purchases was identified (unlike Portugal or, in part, Spain). Art. 68 can be enforced through AgID's *difensore civico per il digitale* (Art. 17(1-quater) CAD): in Determinazione n. 260/2020 it found well-founded two reports against the Autonomous Province of Bolzano for moving school computers from free software to proprietary licences without the comparative assessment, and invited it to remedy within thirty days under threat of disciplinary and managerial liability (IT-AGID-DCD-260-2020). This is an administrative route, not a court or audit decision. No court decisions, Corte dei conti audits or ANAC findings applying Art. 68 were found; this is a research gap. The public-audit knowledge base (audit/, #21) lists the related audit-side evidence.",
     "interplay_with_procurement_law": "Art. 68(1-bis) refers to the procurement code (still citing D.Lgs. 50/2016 in the consolidated text, now replaced by D.Lgs. 36/2023). Preliminary market consultation (Directive 2014/24/EU Art. 40) and technical-specification rules (Arts. 42, 67-68) in D.Lgs. 36/2023 were not read, so articles are not cited here. The Art. 68 comparison is a pre-tender internal assessment that conditions the choice of what to tender (e.g. permitting proprietary licence only after the assessment).",
     "regional_and_local_level": "The CAD applies to regions and local authorities within the constitutional allocation of competences (Art. 117 Cost.), as noted in the AgID guidelines. Regional laws on open source (several regions have adopted them) were not examined in this pass.",
-    "practice_and_evidence": "Developers Italia is the operating catalogue of reusable software and the guidelines supply a decision-path table (Annex E). No systematic data on how many administrations document the Art. 68 comparison, and no published sample assessments, were located; absence of evidence here reflects the limits of this pass, not a finding of non-compliance."
+    "practice_and_evidence": "Developers Italia is the operating catalogue of reusable software and the guidelines supply a decision-path table (Annex E). No systematic data on how many administrations document the Art. 68 comparison, and no published sample assessments, were located; absence of evidence here reflects the limits of this pass, not a finding of non-compliance. One published enforcement case is known: AgID Determinazione n. 260/2020 (Bolzano schools, FUSS to Windows), where the access-to-documents replies contained no trace of an Art. 68 comparison."
   },
   "open_questions": [
     "Confirm the AgID adoption act (determination number, date, Gazzetta Ufficiale notice) and the legal effect of the guidelines under Art. 71 CAD.",
     "Read D.Lgs. 36/2023 provisions on preliminary market consultation, technical specifications and the transitional reference in Art. 68(1-bis); check whether the CAD cross-reference was updated.",
     "Read Art. 18-bis CAD (violations of digital-transition obligations) and AgID's enforcement practice; search for Corte dei conti, ANAC or administrative-court decisions applying Art. 68.",
     "Survey regional open-source/reuse laws and published Art. 68 comparative assessments by administrations.",
-    "Verify Art. 69 on the official Normattiva text (read here via docs.italia.it copy)."
+    "Verify Art. 69 on the official Normattiva text (read here via docs.italia.it copy).",
+    "Find whether the Autonomous Province of Bolzano remedied after AgID Determinazione n. 260/2020, and whether the *difensore civico per il digitale* has issued other decisions on Art. 68."
   ],
   "confidence": "medium",
   "sources": [
@@ -104,6 +118,13 @@
       "title": "CAD (D.Lgs. 82/2005), Art. 69 - Docs Italia consolidated copy",
       "url": "https://docs.italia.it/italia/piano-triennale-ict/codice-amministrazione-digitale-docs/it/stabile/_rst/capo_VI-articolo_69.html",
       "consulted": "2026-12-05"
+    },
+    {
+      "id": "IT7",
+      "type": "Decision",
+      "title": "AgID Determinazione n. 260/2020 (Difensore civico per il digitale, Provincia Autonoma di Bolzano, Art. 68 CAD)",
+      "url": "https://trasparenza.agid.gov.it/download/5343.html",
+      "consulted": "2026-12-24"
     }
   ]
 }

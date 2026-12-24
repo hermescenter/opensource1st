@@ -178,9 +178,14 @@
     "summary_en": "IT audit of the 68 local and five regional councils. §2.6 Procurement of Software (printed pp.20-21): councils mostly bought accounting software; most executive secretaries did not know that pre-installed software on their PCs was licensed for home rather than business use; three councils procured tailor-made permit software by discussing specifications directly with the supplier without a formal requirements analysis, and another was having a similar system built from scratch by another supplier, so stand-alone systems did not share data. Recommendations: ensure organisational licences, consider centralised procurement of software licences for councils with an inventory, and follow a structured software life cycle for new applications. The Sage accounting package mandated in 1998 runs in three versions with licences paid by each council. The 2023 follow-up (ITLCfollowupDec2023.pdf, §2.6.1-2.6.3, printed pp.19-20; executive summary pp.12-13) rates the software recommendation \"partially implemented\": the Local Government Division commissioned a common permits application and was looking at common accounting/payroll systems; the majority of councils now use the Microsoft licences provided by MITA under the government contract (operating systems, Microsoft 365, OneDrive). No comparison with open alternatives in either text.",
     "oss_comparison_in_text": "none",
     "amounts": [],
-    "status": "candidate, not in the imported dataset",
+    "status": "accepted: added by Open Source First, not in the imported dataset",
     "found_for_gap": "Ricercare specifici casi con comparazione produttori, licenze Microsoft e alternative aperte e canali formali per citizen reporting",
-    "reviewed_by": "agent verification run 2026-12-24 (Claude Opus 5.5 subagent, region south, round 2); not yet reviewed by a person"
+    "reviewed_by": "agent verification run 2026-12-24 (Claude Opus 5.5 subagent, region south, round 2); not yet reviewed by a person",
+    "accepted": {
+     "date": "2026-12-24",
+     "by": "project maintainer",
+     "basis": "accepted on the strength of the agent verification on the primary text (reviewed_by); not individually re-read by a person"
+    }
    }
   ],
   "resolutions": []
