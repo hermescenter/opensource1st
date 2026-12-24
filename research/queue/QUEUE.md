@@ -48,7 +48,7 @@ Tasks: 66 · open: 66
 | `L-ES-review` | 2 | ES: human legal review of the agent-drafted analysis (see REVIEW-QUEUE.md) | matrix entry check: confirmed; 5 open questions | [REVIEW-QUEUE.md](../../research/REVIEW-QUEUE.md) |
 | `L-FR-review` | 2 | FR: human legal review of the agent-drafted analysis (see REVIEW-QUEUE.md) | matrix entry check: confirmed; 5 open questions | [REVIEW-QUEUE.md](../../research/REVIEW-QUEUE.md) |
 | `L-IE-review` | 2 | IE: human legal review of the agent-drafted analysis (see REVIEW-QUEUE.md) | matrix entry check: confirmed; 5 open questions | [REVIEW-QUEUE.md](../../research/REVIEW-QUEUE.md) |
-| `L-IT-review` | 2 | IT: human legal review of the agent-drafted analysis (see REVIEW-QUEUE.md) | matrix entry check: confirmed; 5 open questions | [REVIEW-QUEUE.md](../../research/REVIEW-QUEUE.md) |
+| `L-IT-review` | 2 | IT: human legal review of the agent-drafted analysis (see REVIEW-QUEUE.md) | matrix entry check: confirmed; 6 open questions | [REVIEW-QUEUE.md](../../research/REVIEW-QUEUE.md) |
 | `L-MT-review` | 2 | MT: human legal review of the agent-drafted analysis (see REVIEW-QUEUE.md) | matrix entry check: uncertain; 4 open questions | [REVIEW-QUEUE.md](../../research/REVIEW-QUEUE.md) |
 | `L-NL-review` | 2 | NL: human legal review of the agent-drafted analysis (see REVIEW-QUEUE.md) | matrix entry check: confirmed; 5 open questions | [REVIEW-QUEUE.md](../../research/REVIEW-QUEUE.md) |
 | `L-PT-review` | 2 | PT: human legal review of the agent-drafted analysis (see REVIEW-QUEUE.md) | matrix entry check: confirmed; 6 open questions | [REVIEW-QUEUE.md](../../research/REVIEW-QUEUE.md) |
