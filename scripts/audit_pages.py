@@ -197,9 +197,15 @@ def candidates_html(j: dict) -> str:
     cs = j["os1st"].get("new_case_candidates") or []
     if not cs:
         return ""
-    li = "".join(f'<li>{link(c.get("url"), c.get("title"))} <span class="meta">{e(c.get("body") or "")} · {e(c.get("year") or "")} · candidate found 2026-12-22, '
-                 f'not in the imported dataset</span><p>{em(c.get("summary_en") or "")}</p></li>' for c in cs)
-    return f'<h3>New precedents found after the import ({len(cs)})</h3><ul class="refs">{li}</ul>'
+    return f'<h3>Precedents added by this project\'s review ({len(cs)})</h3>{added_list(cs)}'
+
+
+def added_list(cs: list[dict]) -> str:
+    """Precedents found after the import and accepted into the observatory (audit/review/new_case_candidates.jsonl)."""
+    li = "".join(f'<li>{link(c.get("url"), c.get("title"))} <span class="meta">{e(c.get("country_code") or "")} · {e(c.get("body") or "")} · {e(c.get("year") or "")} · '
+                 f'open-source comparison in the text: {e(c.get("oss_comparison_in_text") or "not assessed")} · added {e((c.get("accepted") or {}).get("date") or "")}, not in the imported dataset</span>'
+                 f'<p>{em(c.get("summary_en") or "")}</p></li>' for c in cs)
+    return f'<ul class="refs">{li}</ul>'
 
 
 def gap_findings_html(j: dict) -> str:
@@ -258,6 +264,7 @@ def audit_pages(out: Path, en: dict, avail: list[str], modified: str) -> list[di
         f'<td>{len(j["os1st"]["audit_cases"])}</td><td>{e(j["technical_capacity"]["status"].replace("_", " "))}</td>'
         f'<td>{"<a href=\"../country/" + j["code"].lower() + "/\">legal analysis</a>" if j["os1st"]["legal_analysis"] else "—"}</td></tr>'
         for j in juris)
+    added = sorted((c for j in juris for c in j["os1st"].get("new_case_candidates") or []), key=lambda c: (c["country_code"], -(c.get("year") or 0)))
     counts = {k: Counter(a["os1st"]["evidence_ladder"][k]["value"] for a in cases) for k, _, _ in LADDER}
     legend = "".join(f'<tr><th scope="row">{e(lbl)}</th><td>{e(why)}</td><td>' + ", ".join(f"{e(VALUE_LABEL.get(v, v))}: {n}" for v, n in counts[k].most_common())
                      + "</td></tr>" for k, lbl, why in LADDER)
@@ -278,7 +285,7 @@ def audit_pages(out: Path, en: dict, avail: list[str], modified: str) -> list[di
             f'<article class="doc audit"><h1>Public audit of digital spending in Europe</h1>'
             f'<p class="lead">Which independent body can check whether a public administration spent more than necessary on proprietary products or IT services, '
             f'and recommend or order a correction? {len(juris)} jurisdictions (EU-27, the EU institutions and four benchmarks: UK, Switzerland, Norway, Iceland), '
-            f'{len(insts)} audit institutions and territorial bodies, {len(cases)} ICT audit precedents and leads, {len(reg)} registered sources. Snapshot {e(asof)}.</p>'
+            f'{len(insts)} audit institutions and territorial bodies, {len(cases)} ICT audit precedents and leads from the imported research plus {len(added)} added by this project\'s review, {len(reg)} registered sources. Snapshot {e(asof)}.</p>'
             f'{notice()}'
             f'<h2 id="jurisdictions">Audit institutions by jurisdiction</h2><p>Ex-ante audit and the jurisdictional model follow the ECA 2024 comparison of state audit; '
             f'“not verified” means unknown, not “no”. The legal analysis link opens the pre-purchase evaluation rules of the same country.</p>'
@@ -293,6 +300,8 @@ def audit_pages(out: Path, en: dict, avail: list[str], modified: str) -> list[di
             f'<label>Evidence step <select id="f-step"><option value="">any</option>{opts_s}</select></label>'
             f'<label>Value <select id="f-value"><option value="">any</option></select></label> <output id="f-n" aria-live="polite"></output></form>'
             f'<div id="cases-list">{"".join(case_html(a) for a in featured)}</div>'
+            f'<h2 id="added">Precedents added by this project\'s review ({len(added)})</h2><p>Found by the review of December 2026 on the primary text and accepted into the observatory; '
+            f'they are not part of the imported dataset and have no evidence ladder yet.</p>{added_list(added)}'
             f'<h2 id="rechecks">Official pages re-read</h2><ul class="refs">{rc}</ul>'
             f'<h2 id="research">Studies, standards and networks</h2><ul class="refs">{res}</ul>'
             f'<h2 id="method">Method</h2>{meth}'

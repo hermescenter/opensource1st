@@ -8,7 +8,7 @@ What this project checked after importing the knowledge base (#21). The imported
 | `case_reviews.jsonl` | 79 cases read on the primary source: verdict, locator, period, sample, comparison criterion, typed amounts, action, administration's response, follow-up, corrections to the notes |
 | `source_checks.jsonl` | 391 registered URLs: access, route, current address, actual title, date, issuer, relevance |
 | `gap_findings.jsonl` | 72 findings against the gaps of the 32 jurisdictions (closed, narrowed, still open), with evidence |
-| `new_case_candidates.jsonl` | 17 precedents found after the import, not part of the imported dataset |
+| `new_case_candidates.jsonl` | 32 precedents found after the import, accepted into the observatory on 2026-12-24; not part of the imported dataset |
 | `reports/` | The regional run reports: round 1 (`west.md` …) and round 2 (`west-round2.md` …) |
 
 ## How it was done
@@ -26,7 +26,7 @@ After round 2 (2026-12-24):
 - Cases: 52 confirmed, 24 partially confirmed, 3 not accessible, **none contradicted**. The three left are the two Italian rulings known only from the press (no public full text; the Corte dei conti database needs credentials, not used) and the Cyprus e-Justice letter (not in the 550 Audit Office publications; press only). Round 1: 44 / 24 / 11.
 - Open source in the primary texts: explicit comparison in 8 cases, adoption only in 9, not mentioned in 61. No audit text found compares the costs of US big-tech products with open-source alternatives on concrete cases; the closest are government value-for-money reviews in Slovakia (not an audit institution) and the Drôme and Toulouse regional-chamber reports in France.
 - Sources: 343 reachable, 16 moved (current address recorded), 13 not found, 7 behind a CAPTCHA, 6 blocked, 6 timed out. Round 1: 301 reachable.
-- Gaps: 28 closed, 38 narrowed, 6 still open (round 1: 19 / 35 / 18). New precedents: 32 candidates (17 + 15), not part of the imported dataset until a person accepts them.
+- Gaps: 28 closed, 38 narrowed, 6 still open (round 1: 19 / 35 / 18). New precedents: 32 (17 + 15), accepted by the project maintainer on 2026-12-24 on the strength of the agent verification (field `accepted`); they are shown as added precedents, not part of the imported dataset.
 
 ## Findings that matter most for pre-purchase evaluation
 
@@ -54,3 +54,9 @@ Round 1:
 - Cyprus, Audit Office ΤΥΠ/01/2020: initial contracts ≈34 % of lifetime cost, ≈78 % of follow-on contracts to the incumbent.
 - France, Cour des comptes (2026): ≈ EUR 100m office tools in 2025, EUR 30–65m a year as a prospective ceiling, not a saving; regional chamber on the Drôme département (2024): move from free software to Microsoft online decided without an opportunity analysis.
 - Netherlands, Algemene Rekenkamer (2011): the savings figures were the organisations' own business cases, not checked by the Court — the imported notes overstated them.
+
+## Maintainer decisions (2026-12-24)
+
+- The 32 new precedents are accepted into the observatory. Each record keeps `reviewed_by` (the agent run) and adds `accepted`; they were not individually re-read by a person.
+- OCR readings re-checked against the page images: Romanian CNAS/PIAS report, printed p. 26 (RON 1.1 billion 2000-2024; 920,296,003 design and construction; 191,922,278 maintenance and licences, of which 50,538,229 Oracle licence maintenance) and NIK P/26/001, part 49 (PDF p. 6, Windows Server 2025 Datacenter licence after a cybersecurity incident; PDF p. 9, Microsoft subscriptions PLN 572 thousand). Both match.
+- AgID Determinazione n. 260/2020 (Bolzano schools, FUSS to Windows, Art. 68 CAD) is added to the Italian legal analysis (`countries/IT.json`, instrument `IT-AGID-DCD-260-2020`, source IT7) as an administrative enforcement case; AgID is not an audit institution.

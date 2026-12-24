@@ -253,9 +253,14 @@
     "summary_en": "The Land court of audit found that the tax administration's data centre (LZfD) modernised about 20,500 tax workplaces with thin clients, consistent standardisation and mainly open-source products, including an open-source operating system, reaching a high degree of digital sovereignty. It notes the state is examining alternatives besides proprietary software for the 'workplace of the future' but that integrated proprietary specialist applications hamper OSS use, and recommends that the Interior Ministry and BITBW use the tax administration's experience. No cost comparison is given. Footnote cites the 2022 Denkschrift as Drucksache 17/3306, while the 2022 PDF itself shows 17/3006 - to be checked.",
     "oss_comparison_in_text": "adoption_only",
     "amounts": [],
-    "status": "candidate, not in the imported dataset",
+    "status": "accepted: added by Open Source First, not in the imported dataset",
     "found_for_gap": "aggiornare la comparazione dei costi citata nel 2001",
-    "reviewed_by": "agent verification run 2026-12-22 (Claude Opus 5.5 subagent, region north); not yet reviewed by a person"
+    "reviewed_by": "agent verification run 2026-12-22 (Claude Opus 5.5 subagent, region north); not yet reviewed by a person",
+    "accepted": {
+     "date": "2026-12-24",
+     "by": "project maintainer",
+     "basis": "accepted on the strength of the agent verification on the primary text (reviewed_by); not individually re-read by a person"
+    }
    },
    {
     "id": "cand-29aca20c6e0b",
@@ -289,9 +294,14 @@
       "locator": "10.3, printed p. 102"
      }
     ],
-    "status": "candidate, not in the imported dataset",
+    "status": "accepted: added by Open Source First, not in the imported dataset",
     "found_for_gap": "aggiornare la comparazione dei costi citata nel 2001",
-    "reviewed_by": "agent verification run 2026-12-24 (Claude Opus 5.5 subagent, region north, round 2); not yet reviewed by a person"
+    "reviewed_by": "agent verification run 2026-12-24 (Claude Opus 5.5 subagent, region north, round 2); not yet reviewed by a person",
+    "accepted": {
+     "date": "2026-12-24",
+     "by": "project maintainer",
+     "basis": "accepted on the strength of the agent verification on the primary text (reviewed_by); not individually re-read by a person"
+    }
    }
   ],
   "resolutions": []
