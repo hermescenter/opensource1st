@@ -121,7 +121,7 @@
     "code": "UK",
     "gap": "approfondire le tre nazioni devolute, i poteri e contatti locali",
     "status": "narrowed",
-    "finding_en": "Citizen/whistleblower channels verified for the devolved audit bodies: Audit Scotland, the Accounts Commission, the Auditor General for Scotland and appointed firms are prescribed persons under the Public Interest Disclosure (Prescribed Persons) Order 2014 (disclosures by employees about public bodies they audit); Audit Wales accepts disclosures to the Auditor General under PIDA 1998 on value for money, fraud and corruption; NIAO published (20 March 2026) a report on Raising Concerns in the NI public sector. The NAO does not handle local-authority concerns (refers to the local external auditor). England local audit: LAAA 2014 Sch.7 public interest reports and written recommendations. Powers of the devolved bodies over local government were not read in statute.",
+    "finding_en": "Citizen/whistleblower channels verified for the devolved audit bodies: Audit Scotland, the Accounts Commission, the Auditor General for Scotland and appointed firms are prescribed persons under the Public Interest Disclosure (Prescribed Persons) Order 2014 (disclosures by employees about public bodies they audit); Audit Wales accepts disclosures to the Auditor General under PIDA 1998 on value for money, fraud and corruption; NIAO published (20 March 2026) a report on Raising Concerns in the NI public sector. The NAO does not handle local-authority concerns (refers to the local external auditor). England local audit: LAAA 2014 Sch.7 public interest reports and written recommendations. Powers of the devolved bodies over local government were not read in statute. Round 2 (2026-12-24): not re-researched (time budget). Still open: as in round 1.",
     "evidence": [
      {
       "url": "https://audit.scot/contact-us/whistleblowing",
@@ -160,13 +160,20 @@
      }
     ],
     "new_case_candidate": null,
-    "reviewed_by": "agent verification run 2026-12-22 (Claude Opus 5.5 subagent, region west); not yet reviewed by a person"
+    "reviewed_by": "agent verification run 2026-12-24 (Claude Opus 5.5 subagent, region west, round 2); not yet reviewed by a person",
+    "history": [
+     {
+      "status": "narrowed",
+      "finding_en": "Citizen/whistleblower channels verified for the devolved audit bodies: Audit Scotland, the Accounts Commission, the Auditor General for Scotland and appointed firms are prescribed persons under the Public Interest Disclosure (Prescribed Persons) Order 2014 (disclosures by employees about public bodies they audit); Audit Wales accepts disclosures to the Auditor General under PIDA 1998 on value for money, fraud and corruption; NIAO published (20 March 2026) a report on Raising Concerns in the NI public sector. The NAO does not handle local-authority concerns (refers to the local external auditor). England local audit: LAAA 2014 Sch.7 public interest reports and written recommendations. Powers of the devolved bodies over local government were not read in statute.",
+      "reviewed_by": "agent verification run 2026-12-22 (Claude Opus 5.5 subagent, region west); not yet reviewed by a person"
+     }
+    ]
    },
    {
     "code": "UK",
     "gap": "audit che confrontino costi OSS e vendor proprietari su casi concreti",
     "status": "still_open",
-    "finding_en": "No UK audit comparing OSS and proprietary costs on concrete cases was found. The NAO 2003 software licences report (95% Microsoft, TCO recommendation) and the 2025 technology suppliers report do not compare OSS. A relevant new ICT audit is NIAO 'Major IT projects in Northern Ireland' (4 July 2025): 29 major IT projects (GBP 5.2bn whole-life cost), legacy contracts extended on average almost eight years, extensions on five examined projects worth over GBP 573m, no consistent IT system cost data. Technical capacity: NAO Digital Insights and Analysis Insights teams; NAO cloud guidance (Sept 2024) covers lock-in and exit.",
+    "finding_en": "No UK audit comparing OSS and proprietary costs on concrete cases was found. The NAO 2003 software licences report (95% Microsoft, TCO recommendation) and the 2025 technology suppliers report do not compare OSS. A relevant new ICT audit is NIAO 'Major IT projects in Northern Ireland' (4 July 2025): 29 major IT projects (GBP 5.2bn whole-life cost), legacy contracts extended on average almost eight years, extensions on five examined projects worth over GBP 573m, no consistent IT system cost data. Technical capacity: NAO Digital Insights and Analysis Insights teams; NAO cloud guidance (Sept 2024) covers lock-in and exit. Round 2 (2026-12-24): a further web search found no NAO, Audit Scotland, Audit Wales or NIAO report after 2003 comparing OSS and proprietary costs; hits were council internal-audit licence reviews and press/think-tank items (not SAI work, not opened). Still open: concrete OSS vs proprietary audit in the UK.",
     "evidence": [
      {
       "url": "https://www.niauditoffice.gov.uk/files/niauditoffice/documents/2025-07/NI%20Audit%20Office%20Report%20-%20Major%20IT%20Projects%20in%20NI_0.pdf",
@@ -191,7 +198,14 @@
      }
     ],
     "new_case_candidate": "cand-1d40da374c9e",
-    "reviewed_by": "agent verification run 2026-12-22 (Claude Opus 5.5 subagent, region west); not yet reviewed by a person"
+    "reviewed_by": "agent verification run 2026-12-24 (Claude Opus 5.5 subagent, region west, round 2); not yet reviewed by a person",
+    "history": [
+     {
+      "status": "still_open",
+      "finding_en": "No UK audit comparing OSS and proprietary costs on concrete cases was found. The NAO 2003 software licences report (95% Microsoft, TCO recommendation) and the 2025 technology suppliers report do not compare OSS. A relevant new ICT audit is NIAO 'Major IT projects in Northern Ireland' (4 July 2025): 29 major IT projects (GBP 5.2bn whole-life cost), legacy contracts extended on average almost eight years, extensions on five examined projects worth over GBP 573m, no consistent IT system cost data. Technical capacity: NAO Digital Insights and Analysis Insights teams; NAO cloud guidance (Sept 2024) covers lock-in and exit.",
+      "reviewed_by": "agent verification run 2026-12-22 (Claude Opus 5.5 subagent, region west); not yet reviewed by a person"
+     }
+    ]
    }
   ],
   "new_case_candidates": [

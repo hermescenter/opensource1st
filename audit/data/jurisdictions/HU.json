@@ -130,7 +130,7 @@
     "code": "HU",
     "gap": "cercare gli eventuali audit che esaminino alternative di virtualizzazione Open Source o spese Microsoft",
     "status": "narrowed",
-    "finding_en": "ÁSZ report 26039 (2026) audited a net HUF 60.5 million, 12-month purchase of office-application and operating-system licences at the National Centre of Expert and Research Services (NSZKK); its 2024 inventory of 6,571 software items was dominated by Microsoft operating systems and groupware (perpetual) and Microsoft office applications (57.6% of 1,744 subscription licences). ÁSZ found the purchase well prepared, regular and expedient (mini-competition under the central framework, contract with the lowest-price supplier) and the licences effectively used; the only shortcoming was an inadequate licence register. No open-source or alternative-product comparison appears in the summary. Report 26023 (KAV Nonprofit Kft., net HUF 200.35 million IT purchases in 2023) notes the free, limited-function device-management software preinstalled on tablets did not meet security needs, so a full licence was justified - a free-vs-paid vendor tier, not open source. No ÁSZ report examining open-source virtualisation alternatives was found.",
+    "finding_en": "ÁSZ report 26039 (2026) audited a net HUF 60.5 million, 12-month purchase of office-application and operating-system licences at the National Centre of Expert and Research Services (NSZKK); its 2024 inventory of 6,571 software items was dominated by Microsoft operating systems and groupware (perpetual) and Microsoft office applications (57.6% of 1,744 subscription licences). ÁSZ found the purchase well prepared, regular and expedient (mini-competition under the central framework, contract with the lowest-price supplier) and the licences effectively used; the only shortcoming was an inadequate licence register. No open-source or alternative-product comparison appears in the summary. Report 26023 (KAV Nonprofit Kft., net HUF 200.35 million IT purchases in 2023) notes the free, limited-function device-management software preinstalled on tablets did not meet security needs, so a full licence was justified - a free-vs-paid vendor tier, not open source. Round 2: ÁSZ report 25052 (2025, file EL-4063-003/2025), the original audit behind the 26040 follow-up already in the dataset, examined the Szerencsejáték Zrt. purchase of advanced virtualisation (VMware) licences needed to extend its AEGIS system, filed as an extraordinary request to the central procurement body (DKÜ) at the end of 2021; ÁSZ found that the estimated value (net HUF 145,060,850, set from the manufacturer's quotation as 'market research') was not documented in writing (PDF p.13-14, p.23-24). The audit treats the product as given and contains no reference to open-source or alternative virtualisation. A full-text search of 13 further ÁSZ 2024-2026 IT-procurement reports (24017, 24018, 24048, 25051, 25052, 25061, 25062, 25068, 25095, 26014, 26063, 26064, 26088) found no mention of open source, Linux or LibreOffice; Microsoft appears only as the name of a central framework agreement in 26014. The asz.hu site search (opened in the residential browser) returned no results for 'Microsoft', 'nyílt forráskódú', 'virtualizáció' or 'szoftverlicenc'. Still open: no ÁSZ report examines open-source virtualisation alternatives or Microsoft spending against alternatives; the series reviews procedure, estimate and licence registers, not product choice.",
     "evidence": [
      {
       "url": "https://www.asz.hu/dokumentumok/26039.pdf",
@@ -145,27 +145,55 @@
       "date": "2026",
       "locator": "Összefoglalás p.5 (PDF p.6); results printed p.7 (PDF p.8), sample item 4",
       "evidence_type": "official_report"
+     },
+     {
+      "url": "https://www.asz.hu/dokumentumok/25052.pdf",
+      "title": "Jelentés - A többségi állami tulajdonban álló gazdasági társaságok informatikai célú beszerzéseinek ellenőrzése - Szerencsejáték Zrt. (25052)",
+      "date": "2025",
+      "locator": "Cover (EL-4063-003/2025); PDF p.13-14 (virtualisation licences, estimated value); PDF p.23-24 (comments and ÁSZ reply)",
+      "evidence_type": "official_report"
      }
     ],
     "new_case_candidate": "cand-3eed004e4661",
-    "reviewed_by": "agent verification run 2026-12-22 (Claude Opus 5.5 subagent, region east); not yet reviewed by a person"
+    "reviewed_by": "agent verification run 2026-12-24 (Claude Opus 5.5 subagent, region east, round 2); not yet reviewed by a person",
+    "history": [
+     {
+      "status": "narrowed",
+      "finding_en": "ÁSZ report 26039 (2026) audited a net HUF 60.5 million, 12-month purchase of office-application and operating-system licences at the National Centre of Expert and Research Services (NSZKK); its 2024 inventory of 6,571 software items was dominated by Microsoft operating systems and groupware (perpetual) and Microsoft office applications (57.6% of 1,744 subscription licences). ÁSZ found the purchase well prepared, regular and expedient (mini-competition under the central framework, contract with the lowest-price supplier) and the licences effectively used; the only shortcoming was an inadequate licence register. No open-source or alternative-product comparison appears in the summary. Report 26023 (KAV Nonprofit Kft., net HUF 200.35 million IT purchases in 2023) notes the free, limited-function device-management software preinstalled on tablets did not meet security needs, so a full licence was justified - a free-vs-paid vendor tier, not open source. No ÁSZ report examining open-source virtualisation alternatives was found.",
+      "reviewed_by": "agent verification run 2026-12-22 (Claude Opus 5.5 subagent, region east); not yet reviewed by a person"
+     }
+    ]
    },
    {
     "code": "HU",
     "gap": "Verificare il canale formale più recente di whistleblowing",
-    "status": "narrowed",
-    "finding_en": "ÁSZ's published rules on complaints and public-interest disclosures (PDF created 21 Nov 2023, applying Act XXV of 2023 on complaints, public-interest disclosures and whistleblowing) state that anyone may file a complaint or public-interest disclosure, which ÁSZ examines on the merits where it is competent. Channels: in person at headquarters or audit offices, by post, by phone via the central call centre, by e-mail, via the government e-gateway, via an online form on the ÁSZ website, or through the protected electronic system of the Commissioner for Fundamental Rights (ajbh.hu), with confidentiality rules for the latter. Whether a newer version exists could not be checked because asz.hu HTML pages return a Cloudflare challenge.",
+    "status": "closed",
+    "finding_en": "Current channel verified on 2026-12-24 (asz.hu opened in the residential browser). ÁSZ's 'Közérdekű bejelentés' page (updated 2026-04-22) hosts an online form for complaints and public-interest disclosures (data about the reported body, period, subject, financial impact, type such as wasteful management or unauthorised payment, attachments up to 5 PDF/JPG files), and links a general information note, a handling-rules page and an FAQ. The general information note (PDF created 22 Apr 2026) applies Act XXV of 2023 on complaints, public-interest disclosures and whistleblowing, Act LXVI of 2011 on ÁSZ and ÁSZ's internal complaint-handling rules: anyone may file, and ÁSZ examines the merits where it is competent. Channels: in person at headquarters or ÁSZ audit offices, by post, by phone through the central call centre (recorded and confirmed by minutes), by e-mail, via the government e-gateway (KRID identifier given), via the online form, or via the protected electronic system of the Commissioner for Fundamental Rights (ajbh.hu), with special confidentiality rules when the reporter asked that their data be seen only by the Commissioner. The 2023 rules PDF found in round 1 is consistent with the 2026 version.",
     "evidence": [
      {
-      "url": "https://www.asz.hu/files/A-bejelentesek-kezelese_2.pdf",
-      "title": "A panaszok és a közérdekű bejelentések kezdeményezése, azok kezelése, a bejelentő és a személyes adatok védelme",
-      "date": "2023-11-21",
-      "locator": "section 1",
+      "url": "https://www.asz.hu/kozerdeku-bejelentes",
+      "title": "Közérdekű bejelentés - Állami Számvevőszék",
+      "date": "2026-04-22",
+      "locator": "page text ('Frissítés dátuma: 2026.04.22.'), online form",
+      "evidence_type": "official_page"
+     },
+     {
+      "url": "https://www.asz.hu/files/1_melleklet_Altalanos_tajekoztato_bejelentesek_1.pdf",
+      "title": "Általános tájékoztatás, a panaszok és a közérdekű bejelentések kezdeményezése",
+      "date": "2026-04-22",
+      "locator": "p.1 (list of channels); p.1-2 (ajbh.hu protected system)",
       "evidence_type": "official_page"
      }
     ],
     "new_case_candidate": null,
-    "reviewed_by": "agent verification run 2026-12-22 (Claude Opus 5.5 subagent, region east); not yet reviewed by a person"
+    "reviewed_by": "agent verification run 2026-12-24 (Claude Opus 5.5 subagent, region east, round 2); not yet reviewed by a person",
+    "history": [
+     {
+      "status": "narrowed",
+      "finding_en": "ÁSZ's published rules on complaints and public-interest disclosures (PDF created 21 Nov 2023, applying Act XXV of 2023 on complaints, public-interest disclosures and whistleblowing) state that anyone may file a complaint or public-interest disclosure, which ÁSZ examines on the merits where it is competent. Channels: in person at headquarters or audit offices, by post, by phone via the central call centre, by e-mail, via the government e-gateway, via an online form on the ÁSZ website, or through the protected electronic system of the Commissioner for Fundamental Rights (ajbh.hu), with confidentiality rules for the latter. Whether a newer version exists could not be checked because asz.hu HTML pages return a Cloudflare challenge.",
+      "reviewed_by": "agent verification run 2026-12-22 (Claude Opus 5.5 subagent, region east); not yet reviewed by a person"
+     }
+    ]
    }
   ],
   "new_case_candidates": [

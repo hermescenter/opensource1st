@@ -148,7 +148,7 @@
     "code": "DE",
     "gap": "aggiornare la comparazione dei costi citata nel 2001",
     "status": "narrowed",
-    "finding_en": "No newer Länder or federal audit report with a quantified OSS-vs-proprietary cost comparison was found. Two later Land audit texts were verified instead: Baden-Württemberg's Denkschrift 2022 No. 6 (Office 2021 option estimated at EUR 32m and probably uneconomic; recommends a sovereignty-oriented target workplace including OSS options, no OSS costing) and its Jahresbericht 2025 No. 10, which finds the tax administration's ~20,500 thin-client workplaces mainly OSS-based with 'a high degree of digital sovereignty' and recommends feeding that experience into the state's future workplace, again without a cost comparison. Hamburg's Jahresbericht 2026 shows the counter-case of a failed OSS project (Dataport Phoenix, ~EUR 140m) on governance grounds.",
+    "finding_en": "No newer Länder or federal audit report with a quantified OSS-vs-proprietary cost comparison was found. Two later Land audit texts were verified instead: Baden-Württemberg's Denkschrift 2022 No. 6 (Office 2021 option estimated at EUR 32m and probably uneconomic; recommends a sovereignty-oriented target workplace including OSS options, no OSS costing) and its Jahresbericht 2025 No. 10, which finds the tax administration's ~20,500 thin-client workplaces mainly OSS-based with 'a high degree of digital sovereignty' and recommends feeding that experience into the state's future workplace, again without a cost comparison. Hamburg's Jahresbericht 2026 shows the counter-case of a failed OSS project (Dataport Phoenix, ~EUR 140m) on governance grounds. Round 2 added Schleswig-Holstein (its audit court now lives at landesrechnungshof-sh.de). Bemerkungen 2026 No. 10 on the 'Digitalisierungsbooster' programme, section 10.4.2, covers the 'Landesprogramm Offene Innovation': open-source development grants for 14 projects, EUR 3.1m in total. The Landesrechnungshof (LRH) found that innovation level played no part in scoring and that for most projects comparable proprietary software already existed on the market, often with existing open-source alternatives too. It therefore doubted the 'substantial state interest' that grants require. The State Chancellery replied by citing its Open Innovation and Open Source Strategy (Nov 2024) and the aim of keeping state money out of hyperscaler licence fees. The LRH reserves a follow-up audit of how the funded software was actually used. Section 10.3 records about EUR 1m spent on an external project lead without a Wirtschaftlichkeitsuntersuchung. Still open: there is still no recent Land or federal audit with a quantified OSS-vs-proprietary cost comparison. Schleswig-Holstein's office migration to LibreOffice (savings claimed by the government) has no LRH audit finding in the Bemerkungen 2020-2026 titles reviewed. Bayern, NRW and the other Landesrechnungshöfe were not searched in round 2.",
     "evidence": [
      {
       "url": "https://rechnungshof.baden-wuerttemberg.de/fileadmin/Denkschriften/Jahresbericht_2025/Jahresbericht_2025_-_Beitrag_Nr._10.pdf",
@@ -163,16 +163,37 @@
       "date": "2022",
       "locator": "pp. 89-92",
       "evidence_type": "official_report"
+     },
+     {
+      "url": "https://landesrechnungshof-sh.de/file/bm2026_tz10.pdf",
+      "title": "Bemerkungen 2026, Nr. 10: Programm Digitalisierungsbooster: Millionen für IT-Projekte mit begrenztem Erfolg",
+      "date": "2026-06",
+      "locator": "10.4.2 \"Landesprogramm Offene Innovation\", printed pp. 104-105; 10.3, printed p. 102",
+      "evidence_type": "official_report"
+     },
+     {
+      "url": "https://landesrechnungshof-sh.de/de/bemerkungen2026",
+      "title": "Landesrechnungshof Schleswig-Holstein - Bemerkungen 2026 (index)",
+      "date": "2026-06-12",
+      "locator": "list of contributions (Nos. 9 and 10 are IT topics)",
+      "evidence_type": "official_page"
      }
     ],
-    "new_case_candidate": "cand-800281f979fe",
-    "reviewed_by": "agent verification run 2026-12-22 (Claude Opus 5.5 subagent, region north); not yet reviewed by a person"
+    "new_case_candidate": "cand-29aca20c6e0b",
+    "reviewed_by": "agent verification run 2026-12-24 (Claude Opus 5.5 subagent, region north, round 2); not yet reviewed by a person",
+    "history": [
+     {
+      "status": "narrowed",
+      "finding_en": "No newer Länder or federal audit report with a quantified OSS-vs-proprietary cost comparison was found. Two later Land audit texts were verified instead: Baden-Württemberg's Denkschrift 2022 No. 6 (Office 2021 option estimated at EUR 32m and probably uneconomic; recommends a sovereignty-oriented target workplace including OSS options, no OSS costing) and its Jahresbericht 2025 No. 10, which finds the tax administration's ~20,500 thin-client workplaces mainly OSS-based with 'a high degree of digital sovereignty' and recommends feeding that experience into the state's future workplace, again without a cost comparison. Hamburg's Jahresbericht 2026 shows the counter-case of a failed OSS project (Dataport Phoenix, ~EUR 140m) on governance grounds.",
+      "reviewed_by": "agent verification run 2026-12-22 (Claude Opus 5.5 subagent, region north); not yet reviewed by a person"
+     }
+    ]
    },
    {
     "code": "DE",
     "gap": "Completare una mappatura delle competenze comunali e norme di procurement per tutti i Länder",
     "status": "narrowed",
-    "finding_en": "Federal and Länder competences are separate: the Bundesrechnungshof states that, consistent with budget autonomy under the Basic Law, Bund and Länder have independent audit institutions, none can instruct another, and they exchange findings and coordinate on principles (Art. 114 GG covers only the federal court). Municipal audit is a Länder matter: e.g. the Rechnungshof Rheinland-Pfalz carries out the supra-local audit (überörtliche Prüfung) of municipalities and publishes a Kommunalbericht. Websites of 15 of 16 Landesrechnungshöfe were reachable (Schleswig-Holstein failed with a TLS/SNI error). A full Land-by-Land map of municipal audit bodies and Länder procurement rules was not completed.",
+    "finding_en": "Federal and Länder competences are separate: the Bundesrechnungshof states that, consistent with budget autonomy under the Basic Law, Bund and Länder have independent audit institutions, none can instruct another, and they exchange findings and coordinate on principles (Art. 114 GG covers only the federal court). Municipal audit is a Länder matter: e.g. the Rechnungshof Rheinland-Pfalz carries out the supra-local audit (überörtliche Prüfung) of municipalities and publishes a Kommunalbericht. Websites of 15 of 16 Landesrechnungshöfe were reachable (Schleswig-Holstein failed with a TLS/SNI error). A full Land-by-Land map of municipal audit bodies and Länder procurement rules was not completed. Round 2: all 16 Landesrechnungshof websites are now reachable. Schleswig-Holstein's old host www.lrh.schleswig-holstein.de still fails the TLS handshake (SNI), but the office is at https://landesrechnungshof-sh.de/, which publishes Bemerkungen (1999-2026), Ergebnisberichte, Sonderberichte and Kommunalberichte. Its Bemerkungen 2021 No. 17 ('Zentrale IT-Beschaffung verbesserungsbedürftig', 17.7) found that the central IT management bought IT bypassing the central purchasing bodies (Dataport, GMSH), and that award records were often missing or incomplete, including the results of market surveys (Markterkundungen). Still open: a Land-by-Land map of municipal audit bodies and Länder procurement rules.",
     "evidence": [
      {
       "url": "https://bundesrechnungshof.de/ueber-uns/was-wir-tun/landesrechnungshoefe",
@@ -194,10 +215,31 @@
       "date": null,
       "locator": "Art. 114(2)",
       "evidence_type": "law"
+     },
+     {
+      "url": "https://landesrechnungshof-sh.de/de/bemerkungen",
+      "title": "Landesrechnungshof Schleswig-Holstein - Bemerkungen",
+      "date": null,
+      "locator": "index of annual reports 1999-2026; menu: Kommunalberichte, Sonderberichte, Ergebnisberichte",
+      "evidence_type": "official_page"
+     },
+     {
+      "url": "https://landesrechnungshof-sh.de/file/bm2021_tz17.pdf",
+      "title": "Bemerkungen 2021, Nr. 17: Zentrale IT-Beschaffung verbesserungsbedürftig",
+      "date": "2021",
+      "locator": "17.7, printed pp. 125-126",
+      "evidence_type": "official_report"
      }
     ],
     "new_case_candidate": null,
-    "reviewed_by": "agent verification run 2026-12-22 (Claude Opus 5.5 subagent, region north); not yet reviewed by a person"
+    "reviewed_by": "agent verification run 2026-12-24 (Claude Opus 5.5 subagent, region north, round 2); not yet reviewed by a person",
+    "history": [
+     {
+      "status": "narrowed",
+      "finding_en": "Federal and Länder competences are separate: the Bundesrechnungshof states that, consistent with budget autonomy under the Basic Law, Bund and Länder have independent audit institutions, none can instruct another, and they exchange findings and coordinate on principles (Art. 114 GG covers only the federal court). Municipal audit is a Länder matter: e.g. the Rechnungshof Rheinland-Pfalz carries out the supra-local audit (überörtliche Prüfung) of municipalities and publishes a Kommunalbericht. Websites of 15 of 16 Landesrechnungshöfe were reachable (Schleswig-Holstein failed with a TLS/SNI error). A full Land-by-Land map of municipal audit bodies and Länder procurement rules was not completed.",
+      "reviewed_by": "agent verification run 2026-12-22 (Claude Opus 5.5 subagent, region north); not yet reviewed by a person"
+     }
+    ]
    }
   ],
   "new_case_candidates": [
@@ -214,6 +256,42 @@
     "status": "candidate, not in the imported dataset",
     "found_for_gap": "aggiornare la comparazione dei costi citata nel 2001",
     "reviewed_by": "agent verification run 2026-12-22 (Claude Opus 5.5 subagent, region north); not yet reviewed by a person"
+   },
+   {
+    "id": "cand-29aca20c6e0b",
+    "country_code": "DE",
+    "title": "Programm Digitalisierungsbooster - Landesprogramm Offene Innovation (Bemerkungen 2026, Nr. 10)",
+    "year": 2026,
+    "body": "Landesrechnungshof Schleswig-Holstein",
+    "url": "https://landesrechnungshof-sh.de/file/bm2026_tz10.pdf",
+    "summary_en": "The Land audit court reviewed the State Chancellery's EUR 30m 'Digitalisierungsbooster' programme (2021-2024, EUR 17.3m spent). In 10.4.2 it covers the 'Landesprogramm Offene Innovation', an idea competition funding open-source software built by public or non-profit bodies with an IT company: 14 projects, EUR 3.1m. The court found that innovation level played no part in scoring and that comparable proprietary software, and in many cases open-source software, already existed for most projects. It therefore doubted the 'substantial state interest' that grants require, and it also found grant-law defects (cooperation contracts instead of grant notices). The State Chancellery cited the Land's Open Innovation and Open Source Strategy (Nov 2024): whether existing open solutions fit, or new development is more economical, is to be settled project by project, and the aim is for state money to reach the regional digital economy rather than hyperscaler licence fees. The court reserves a follow-up on actual use of the funded software. Elsewhere (10.3) it notes about EUR 1m for an external project lead without an economic-efficiency study (Wirtschaftlichkeitsuntersuchung). (10.4.5) It also notes a radio standard (LoRaWAN) chosen before alternatives such as NB-IoT were assessed.",
+    "oss_comparison_in_text": "explicit",
+    "amounts": [
+     {
+      "value": "3.1 Mio. €",
+      "currency": "EUR",
+      "kind": "gross_spend",
+      "what": "Funds provided for 14 open-source projects under the Landesprogramm Offene Innovation",
+      "locator": "10.4.2, printed p. 104"
+     },
+     {
+      "value": "17.3 Mio. €",
+      "currency": "EUR",
+      "kind": "gross_spend",
+      "what": "Programme funds spent 2021-2024 (whole Digitalisierungsbooster)",
+      "locator": "10.1, printed p. 100"
+     },
+     {
+      "value": "rund 1 Mio. €",
+      "currency": "EUR",
+      "kind": "gross_spend",
+      "what": "Total spend on an external project lead, no Wirtschaftlichkeitsuntersuchung",
+      "locator": "10.3, printed p. 102"
+     }
+    ],
+    "status": "candidate, not in the imported dataset",
+    "found_for_gap": "aggiornare la comparazione dei costi citata nel 2001",
+    "reviewed_by": "agent verification run 2026-12-24 (Claude Opus 5.5 subagent, region north, round 2); not yet reviewed by a person"
    }
   ],
   "resolutions": []

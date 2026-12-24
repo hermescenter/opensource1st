@@ -132,7 +132,7 @@
     "code": "PL",
     "gap": "verificare se casi su licenze Microsoft nominino effettivamente una soluzione OSS scartata",
     "status": "narrowed",
-    "finding_en": "In the two NIK cases checked, no Microsoft-licence case naming a rejected open-source solution was found. The NIK software-management audit (LPO.430.001.2023, 17 bodies) contains no mention of open-source software in its full text; it addresses licence counts, legality, lock-in to integrated-system authors and SaaS. The HERMES post-audit statement (I/24/002, 6 Feb 2025) is the only NIK text found that mentions open source in a comparison: it quotes an internal note of 23 March 2020 stating that part of the purchased system's functions could be achieved with open-source (free) tools, which however require advanced Linux skills; the costed alternatives were two commercial OSINT systems. A 2025 NIK document mentioning a Windows Server 2025 Datacenter licence purchase surfaced in search but was not identified or opened.",
+    "finding_en": "In the two NIK cases checked, no Microsoft-licence case naming a rejected open-source solution was found. The NIK software-management audit (LPO.430.001.2023, 17 bodies) contains no mention of open-source software in its full text; it addresses licence counts, legality, lock-in to integrated-system authors and SaaS. The HERMES post-audit statement (I/24/002, 6 Feb 2025) is the only NIK text found that mentions open source in a comparison: it quotes an internal note of 23 March 2020 stating that part of the purchased system's functions could be achieved with open-source (free) tools, which however require advanced Linux skills; the costed alternatives were two commercial OSINT systems. Round 2: the round-1 lead is identified: NIK post-audit statement P/26/001 on the 2025 state budget, part 49 (Public Procurement Office, UZP), dated 14 Apr 2026. NIK selected for detailed review a contract 'Dostawa subskrypcji dla oprogramowania Microsoft' awarded in the basic procedure without negotiation (art. 275 point 1 of the Public Procurement Law); PLN 572 thousand was spent on it in 2025 and NIK found the expenditure purposeful, economical and compliant with the contract and the law (PDF p.9). After a cybersecurity incident, a Windows Server 2025 Datacenter licence was added to the capital plan in December 2025 for data migration and secure administrative access (PDF p.6). Neither passage mentions alternatives or open source. Still open: no NIK Microsoft-licence case naming a discarded open-source option.",
     "evidence": [
      {
       "url": "https://www.nik.gov.pl/plik/id,29153,vp,31988.pdf",
@@ -147,17 +147,38 @@
       "date": "2025-02-06",
       "locator": "p.27-28",
       "evidence_type": "official_report"
+     },
+     {
+      "url": "https://www.nik.gov.pl/plik/id,32251.pdf",
+      "title": "Wystąpienie pokontrolne P/26/001 Wykonanie budżetu państwa w 2025 r. w części 49 - Urząd Zamówień Publicznych",
+      "date": "2026-04-14",
+      "locator": "PDF p.6 (Windows Server 2025 Datacenter); PDF p.9 (Microsoft subscriptions, PLN 572 thousand); text extracted with OCR because of font encoding",
+      "evidence_type": "official_report"
      }
     ],
     "new_case_candidate": null,
-    "reviewed_by": "agent verification run 2026-12-22 (Claude Opus 5.5 subagent, region east); not yet reviewed by a person"
+    "reviewed_by": "agent verification run 2026-12-24 (Claude Opus 5.5 subagent, region east, round 2); not yet reviewed by a person",
+    "history": [
+     {
+      "status": "narrowed",
+      "finding_en": "In the two NIK cases checked, no Microsoft-licence case naming a rejected open-source solution was found. The NIK software-management audit (LPO.430.001.2023, 17 bodies) contains no mention of open-source software in its full text; it addresses licence counts, legality, lock-in to integrated-system authors and SaaS. The HERMES post-audit statement (I/24/002, 6 Feb 2025) is the only NIK text found that mentions open source in a comparison: it quotes an internal note of 23 March 2020 stating that part of the purchased system's functions could be achieved with open-source (free) tools, which however require advanced Linux skills; the costed alternatives were two commercial OSINT systems. A 2025 NIK document mentioning a Windows Server 2025 Datacenter licence purchase surfaced in search but was not identified or opened.",
+      "reviewed_by": "agent verification run 2026-12-22 (Claude Opus 5.5 subagent, region east); not yet reviewed by a person"
+     }
+    ]
    },
    {
     "code": "PL",
     "gap": "Approfondire le RIO e i report per singolo ministero",
-    "status": "still_open",
-    "finding_en": "Not addressed in depth in this pass. Context verified: NIK has 8 audit departments and 16 regional branches (one per voivodeship) that audit directly; the BIP list of branches is behind an Incapsula bot wall. The software-management audit itself was run by the Poznań branch and covered municipal offices, the Ministry of Finance and a state IT company, and led to four notifications on single-source awards at municipal offices (Poznań x3, Szczecin x1). Regional Accounting Chambers (RIO) were not searched.",
+    "status": "narrowed",
+    "finding_en": "NIK carries out audits through departments and 16 regional delegations; the BIP list (opened in the residential browser on 2026-12-24, last changed 2026-11-20) names all 16 delegations, one per voivodeship seat: Wrocław, Bydgoszcz, Lublin, Zielona Góra, Łódź, Kraków, Warsaw, Opole, Rzeszów, Białystok, Gdańsk, Katowice, Kielce, Olsztyn, Poznań and Szczecin. The software-management audit (information LPO.430.001.2023) is NIK planned audit P/22/082, led by the Poznań delegation, with post-audit statements to individual bodies issued by several delegations (Poznań, Bydgoszcz, Kraków, Szczecin, Rzeszów files on nik.gov.pl, found by search, not opened in this pass); it covered municipal offices, the Ministry of Finance and a state IT company and led to four notifications on single-source awards at municipal offices (Poznań x3, Szczecin x1). Regional Accounting Chambers (RIO) publish post-audit statements on their own BIP sites; one web search for RIO statements on Microsoft licences returned no relevant document. Still open: ministry-by-ministry NIK reports on software, and any RIO finding on software licences.",
     "evidence": [
+     {
+      "url": "https://bip.nik.gov.pl/o-nik/struktura-organizacyjna-nik/delegatury-nik.html",
+      "title": "Delegatury NIK - BIP NIK",
+      "date": "2026-11-20",
+      "locator": "full list (16 delegations); 'Data ostatniej zmiany'",
+      "evidence_type": "official_page"
+     },
      {
       "url": "https://www.nik.gov.pl/en/about-us/organisation/",
       "title": "Organisational structure of the NIK",
@@ -174,7 +195,14 @@
      }
     ],
     "new_case_candidate": null,
-    "reviewed_by": "agent verification run 2026-12-22 (Claude Opus 5.5 subagent, region east); not yet reviewed by a person"
+    "reviewed_by": "agent verification run 2026-12-24 (Claude Opus 5.5 subagent, region east, round 2); not yet reviewed by a person",
+    "history": [
+     {
+      "status": "still_open",
+      "finding_en": "Not addressed in depth in this pass. Context verified: NIK has 8 audit departments and 16 regional branches (one per voivodeship) that audit directly; the BIP list of branches is behind an Incapsula bot wall. The software-management audit itself was run by the Poznań branch and covered municipal offices, the Ministry of Finance and a state IT company, and led to four notifications on single-source awards at municipal offices (Poznań x3, Szczecin x1). Regional Accounting Chambers (RIO) were not searched.",
+      "reviewed_by": "agent verification run 2026-12-22 (Claude Opus 5.5 subagent, region east); not yet reviewed by a person"
+     }
+    ]
    }
   ],
   "new_case_candidates": [],

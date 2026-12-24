@@ -142,8 +142,8 @@
    {
     "code": "GR",
     "gap": "ricercare nel repertorio greco decisioni su acquisto licenze e software",
-    "status": "still_open",
-    "finding_en": "No Court of Audit decision on software licence purchases (e.g. Microsoft) was found by web search; elsyn.gr case-law search not systematically run within the time box. The Court's IT-audit capacity is, however, documented: Organic Law arts 107-110 (IT-systems reliability audits, digital audits on full populations, audits of automated/AI payment processes by specialised staff, mandatory access to auditees' and contractors' systems) and an 'Audit Informatics Commissioner's Unit' in the organisation chart.",
+    "status": "narrowed",
+    "finding_en": "The Court of Audit's public case-law collection (elsyn.gr/el/νομολογία, body-text filter) was searched for λογισμικό, λογισμικού, λογισμικ, Microsoft, πληροφοριακού, άδειες χρήσης, αδειών, πληροφορικ, ψηφιακ: no decision on software or licence purchases (hits only on unrelated subjects, e.g. 1175/2025 on electronic filing, opinions on e-EFKA law). The collection is a selection, not the full repertory. Legal frame confirmed in the official Greek text of Law 4700/2020 (FEK A 127/29.06.2020, on elsyn.gr): art. 324 makes prior legality review (προσυμβατικός έλεγχος) by a Court chamber mandatory for public works, supply and service contracts above 1,000,000 EUR excl. VAT, so large licence agreements fall under it. The Court's IT-audit capacity is documented in the Organic Law arts 107-110 and the Audit Informatics Commissioner's Unit. Still open: no published decision on a software/licence contract located; the full repertory (not public as a searchable database) was not available.",
     "evidence": [
      {
       "url": "https://www.elsyn.gr/sites/default/files/fek/ORGANIC%20LAW_consolidated_2025_en.pdf",
@@ -158,10 +158,31 @@
       "date": "2026-12-22",
       "locator": "list of Commissioner's Units",
       "evidence_type": "official_page"
+     },
+     {
+      "url": "https://www.elsyn.gr/el/%CE%BD%CE%BF%CE%BC%CE%BF%CE%BB%CE%BF%CE%B3%CE%AF%CE%B1",
+      "title": "Νομολογία | Ελεγκτικό Συνέδριο (public case-law selection)",
+      "date": "2026-12-24",
+      "locator": "body_value filter, 9 search terms, no software/licence decisions",
+      "evidence_type": "official_page"
+     },
+     {
+      "url": "https://www.elsyn.gr/sites/default/files/fek/%CE%BD.%204700.2020%20%CE%94%CE%B9%CE%BA%CE%BF%CE%BD%CE%BF%CE%BC%CE%AF%CE%B1.pdf",
+      "title": "Ν. 4700/2020 Ενιαίο κείμενο Δικονομίας για το Ελεγκτικό Συνέδριο (ΦΕΚ Α 127/29.06.2020)",
+      "date": "2020-06-29",
+      "locator": "art. 324 para 1",
+      "evidence_type": "law"
      }
     ],
     "new_case_candidate": null,
-    "reviewed_by": "agent verification run 2026-12-22 (Claude Opus 5.5 subagent, region south); not yet reviewed by a person"
+    "reviewed_by": "agent verification run 2026-12-24 (Claude Opus 5.5 subagent, region south, round 2); not yet reviewed by a person",
+    "history": [
+     {
+      "status": "still_open",
+      "finding_en": "No Court of Audit decision on software licence purchases (e.g. Microsoft) was found by web search; elsyn.gr case-law search not systematically run within the time box. The Court's IT-audit capacity is, however, documented: Organic Law arts 107-110 (IT-systems reliability audits, digital audits on full populations, audits of automated/AI payment processes by specialised staff, mandatory access to auditees' and contractors' systems) and an 'Audit Informatics Commissioner's Unit' in the organisation chart.",
+      "reviewed_by": "agent verification run 2026-12-22 (Claude Opus 5.5 subagent, region south); not yet reviewed by a person"
+     }
+    ]
    }
   ],
   "new_case_candidates": [],

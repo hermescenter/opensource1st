@@ -122,25 +122,39 @@
    {
     "code": "PT",
     "gap": "Ricercare decisioni di fiscalização prévia su acquisti ICT",
-    "status": "narrowed",
-    "finding_en": "Lead found but not verified on the official site: Tribunal de Contas 1st Section Acórdão n.º 04/2015 (3 Feb 2015) refused the visa for a Ministry of Defence contract for SAP licence maintenance services, appealed in Recurso Ordinário 05/2015 (Acórdão 15/2015, 28 May 2015); only a third-party copy (lawinsider) surfaced; guessed tcontas.pt URLs returned 404. Outcome and grounds to verify on the TC jurisprudence database.",
+    "status": "closed",
+    "finding_en": "Primary texts found on tcontas.pt and read. Acórdão n.º 4/2015 (1.ª S/SS, 3 Feb 2015, proc. 2306/2014) refused the visa for the Defence Ministry General Secretariat's 2014 contract with the software owner for maintenance of SAP licences of the integrated management system SIGDN (1,045,846.92 EUR + VAT): direct award to a single invited entity on an unsubstantiated security ground after a no-bid open tender, with the base price raised 12%; the public interest required at least a minimum of competition (paras 56-60). Acórdão n.º 15/2015 (1.ª S/PL, 28 May 2015, Recurso Ordinário 05/2015) confirmed the illegality of the procedure choice and of inviting one entity, called the ministry's claim that no SAP partner could offer similar or lower prices an undemonstrated assertion that only broad competition could test, but granted the visa under LOPTC art. 44(4) because the services had already been rendered, with recommendations and referral for liability findings. The cover of Acórdão 4/2015 notes it was revoked by Acórdão 15/2015. Nothing further remains for this lead.",
     "evidence": [
      {
-      "url": "https://www.lawinsider.com/pt/contracts/a3bHEWlYPD5",
-      "title": "Recurso Ordinário n.º 05/2015, Processo n.º 2306/2014 (third-party copy, not opened)",
+      "url": "https://www.tcontas.pt/pt-pt/ProdutosTC/acordaos/1sss/Documents/2015/ac004-2015-1sss.pdf",
+      "title": "Acórdão n.º 4/2015-03.Fev-1.S/SS (Processo 2306/2014)",
+      "date": "2015-02-03",
+      "locator": "paras 1, 4-12, 56-60; III Decisão",
+      "evidence_type": "official_report"
+     },
+     {
+      "url": "https://www.tcontas.pt/pt-pt/ProdutosTC/acordaos/1spl/Documents/2015/ac015-2015-1spl.pdf",
+      "title": "Acórdão n.º 15/2015 - 28 de maio - 1.ª Secção/PL, Recurso Ordinário 05/2015",
       "date": "2015-05-28",
-      "locator": "search snippet only",
-      "evidence_type": "secondary"
+      "locator": "Sumário; facts 5-6; section 11 (convite a uma só entidade); III Decisão (c)-(e)",
+      "evidence_type": "official_report"
      }
     ],
-    "new_case_candidate": null,
-    "reviewed_by": "agent verification run 2026-12-22 (Claude Opus 5.5 subagent, region south); not yet reviewed by a person"
+    "new_case_candidate": "cand-52f077007dc3",
+    "reviewed_by": "agent verification run 2026-12-24 (Claude Opus 5.5 subagent, region south, round 2); not yet reviewed by a person",
+    "history": [
+     {
+      "status": "narrowed",
+      "finding_en": "Lead found but not verified on the official site: Tribunal de Contas 1st Section Acórdão n.º 04/2015 (3 Feb 2015) refused the visa for a Ministry of Defence contract for SAP licence maintenance services, appealed in Recurso Ordinário 05/2015 (Acórdão 15/2015, 28 May 2015); only a third-party copy (lawinsider) surfaced; guessed tcontas.pt URLs returned 404. Outcome and grounds to verify on the TC jurisprudence database.",
+      "reviewed_by": "agent verification run 2026-12-22 (Claude Opus 5.5 subagent, region south); not yet reviewed by a person"
+     }
+    ]
    },
    {
     "code": "PT",
     "gap": "pronunce sulla verifica delle soluzioni OSS; capacità tecnica; canale cittadini (implicit)",
     "status": "narrowed",
-    "finding_en": "No TC pronouncement on verification of OSS solutions found. Report 25/2015 records an in-house free-software procurement-aggregation platform (adoption only). Technical capacity: the support-services statute creates a Departamento de Sistemas e Tecnologias de Informação (instrumental) and allows temporary interdisciplinary audit teams. Citizen channel: online 'Denúncias' portal of the Tribunal de Contas. Thresholds 2026 and consolidated ICT requirements not checked.",
+    "finding_en": "No Tribunal de Contas pronouncement on verification of OSS solutions found. Report 25/2015 records an in-house free-software procurement-aggregation platform (adoption only). The SAP licence-maintenance case (Acórdãos 4/2015 and 15/2015) shows the Court's prior review tests competition for maintenance of installed proprietary software, not the choice of software. Technical capacity: the support-services statute creates a Departamento de Sistemas e Tecnologias de Informação (instrumental) and allows temporary interdisciplinary audit teams. Citizen channel: online \"Denúncias\" portal. Context: the Court's own Directorate-General launched a public tender for a Microsoft Enterprise Agreement software-licence subscription (Diário da República, 2nd series, notice 20679/2026 of 13 Aug 2026; base price 1,860,592.20 EUR excl. VAT, 36 months), read via residential route. Still open: OSS-verification pronouncements, 2026 thresholds and consolidated ICT prior-opinion requirements.",
     "evidence": [
      {
       "url": "https://www.tcontas.pt/pt-pt/TribunalContas/legis/estatuto-serv-apoio-tc/Documents/4_estatuto_440.pdf#page=6",
@@ -162,13 +176,57 @@
       "date": "2015-10",
       "locator": "p.23",
       "evidence_type": "official_report"
+     },
+     {
+      "url": "https://diariodarepublica.pt/dr/detalhe/anuncio-procedimento/20679-2026-1157809684",
+      "title": "Anúncio de procedimento n.º 20679/2026 - Subscrição de licenciamento de software Microsoft Enterprise Agreement (Direção-Geral do Tribunal de Contas)",
+      "date": "2026-08-13",
+      "locator": "sections 1, 7 (preço base), 10 (prazo)",
+      "evidence_type": "official_page"
+     },
+     {
+      "url": "https://www.tcontas.pt/pt-pt/ProdutosTC/acordaos/1spl/Documents/2015/ac015-2015-1spl.pdf",
+      "title": "Acórdão n.º 15/2015 - 1.ª Secção/PL",
+      "date": "2015-05-28",
+      "locator": "section 11; III Decisão",
+      "evidence_type": "official_report"
      }
     ],
     "new_case_candidate": null,
-    "reviewed_by": "agent verification run 2026-12-22 (Claude Opus 5.5 subagent, region south); not yet reviewed by a person"
+    "reviewed_by": "agent verification run 2026-12-24 (Claude Opus 5.5 subagent, region south, round 2); not yet reviewed by a person",
+    "history": [
+     {
+      "status": "narrowed",
+      "finding_en": "No TC pronouncement on verification of OSS solutions found. Report 25/2015 records an in-house free-software procurement-aggregation platform (adoption only). Technical capacity: the support-services statute creates a Departamento de Sistemas e Tecnologias de Informação (instrumental) and allows temporary interdisciplinary audit teams. Citizen channel: online 'Denúncias' portal of the Tribunal de Contas. Thresholds 2026 and consolidated ICT requirements not checked.",
+      "reviewed_by": "agent verification run 2026-12-22 (Claude Opus 5.5 subagent, region south); not yet reviewed by a person"
+     }
+    ]
    }
   ],
-  "new_case_candidates": [],
+  "new_case_candidates": [
+   {
+    "id": "cand-52f077007dc3",
+    "country_code": "PT",
+    "title": "Acórdão 4/2015-1.ª S/SS and Acórdão 15/2015-1.ª S/PL (Recurso 05/2015) - prior review of a SAP licence-maintenance contract for the Defence integrated management system (SIGDN)",
+    "year": 2015,
+    "body": "Tribunal de Contas (1.ª Secção, fiscalização prévia)",
+    "url": "https://www.tcontas.pt/pt-pt/ProdutosTC/acordaos/1spl/Documents/2015/ac015-2015-1spl.pdf",
+    "summary_en": "Prior-review (visa) case on a 2014 contract between the Defence Ministry General Secretariat and the software owner for maintenance of SAP licences of the SIGDN, 1,045,846.92 EUR + VAT, awarded by direct award with an invitation to the licence owner only, after an international open tender received no bids (the owner declared the base price, 12% below its previous year price, insufficient; the base price was then raised). The ministry invoked special security measures (CCP art. 24(1)(f)) and argued that the software owner offered full technical and legal security and that no partner could offer similar or lower prices. Acórdão 4/2015 (3 Feb 2015) refused the visa: the security ground was not substantiated, the 12% price increase excluded the no-bid exception, and given the amounts the public interest required at least a minimum of competition (inviting other operators) (paras 56-60, decision III). On appeal Acórdão 15/2015 (28 May 2015) agreed the direct award lacked a legal basis and that invitations should have gone to several entities; it called the claim that no SAP partner could offer similar prices a mere assertion that only a broad competitive procedure could verify (section 11), but granted the visa under LOPTC art. 44(4) because the services had already been rendered since 1 Jan 2014, with recommendations to safeguard competition, start procedures in time and avoid retroactive effects, and sent the file for possible liability findings. No OSS or alternative-product comparison in the texts: the issue is competition for maintenance of installed proprietary licences.",
+    "oss_comparison_in_text": "none",
+    "amounts": [
+     {
+      "value": 1045846.92,
+      "currency": "EUR",
+      "kind": "gross_spend",
+      "what": "contract value for 2014 SAP licence maintenance (SIGDN), excl. VAT",
+      "locator": "Acórdão 4/2015 paras 1 and 4; Acórdão 15/2015 facts 5(c)"
+     }
+    ],
+    "status": "candidate, not in the imported dataset",
+    "found_for_gap": "Ricercare decisioni di fiscalização prévia su acquisti ICT",
+    "reviewed_by": "agent verification run 2026-12-24 (Claude Opus 5.5 subagent, region south, round 2); not yet reviewed by a person"
+   }
+  ],
   "resolutions": []
  }
 }

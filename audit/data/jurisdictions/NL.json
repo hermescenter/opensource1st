@@ -152,7 +152,7 @@
     "code": "NL",
     "gap": "verificare i casi post-2011 sulle comparazioni OSS",
     "status": "narrowed",
-    "finding_en": "In its 9 June 2026 answers to the House committee on Digital Affairs about the 2025 accountability audit (BZK), the Court of Audit states it did not audit digital autonomy specifically, but noted that the two central ICT providers SSC-ICT and DICTU jointly tested an open-source collaboration platform in 2025 as a possible autonomous alternative (continuing in 2026, results outside scope). It also reports a large unexplained difference in 2025 workstation tariffs (account without laptop): about EUR 1,500/year at SSC-ICT vs about EUR 3,000/year at DICTU, and procurement irregularities (e.g. EUR 80.5 m at Logius for extending expired contracts; EUR 38.5 m SSC-ICT orders above contract ceilings). No OSS vs proprietary cost comparison was found after 2011.",
+    "finding_en": "Post-2011, the Algemene Rekenkamer has addressed vendor dependence and alternatives, though not with an OSS vs proprietary cost comparison. (1) New: 'Het Rijk in de cloud. Donkere wolken pakken samen' (January 2025): almost the whole central government uses Microsoft 365, bought centrally via SSC-ICT; the ADR warned about too great a dependence on cloud providers; main recommendation that the State weigh opportunities, risks and alternatives before and during cloud use; recommendation to all ministers to consider realistic EU alternatives together with a workable exit strategy and to buy jointly (PDF pp. 8-9, 12, 52-54). (2) New: 'Een schat aan gegevens. Weerbaarheid van overheidsregisters onderzocht' (December 2026, 23 registers): none of the organisations controls supplier-dependence risks; only 4 registers had an ex-ante risk assessment and an exit strategy; using open standards makes switching supplier easier; the revised 2026 central cloud policy aims to reduce dependence on US big tech and makes an exit plan mandatory (PDF pp. 6, 30-32). (3) June 2026 answers to the House (round 1): SSC-ICT and DICTU tested an open-source collaboration platform in 2025; workstation tariffs about EUR 1,500 vs EUR 3,000 a year. Still open: any post-2011 OSS vs proprietary cost comparison (none found).",
     "evidence": [
      {
       "url": "https://www.rekenkamer.nl/site/binaries/site-content/collections/documents/2026/06/09/beantwoording-vragen-tweede-kamer-over-het-verantwoordingsonderzoek-2025-vanuit-de-vaste-commissie-digitale-zaken/beantwoording-vragen-tweede-kamer-vo-2025-digitale-zaken.pdf",
@@ -160,16 +160,37 @@
       "date": "2026-06-09",
       "locator": "answers to questions 18-22 (pp.7-9) and 24 (p.10)",
       "evidence_type": "official_report"
+     },
+     {
+      "url": "https://www.rekenkamer.nl/site/binaries/site-content/collections/documents/2025/01/15/het-rijk-in-de-cloud/Het+Rijk+in+de+cloud.pdf#page=9",
+      "title": "Het Rijk in de cloud. Donkere wolken pakken samen",
+      "date": "2025-01-15",
+      "locator": "Samenvatting/aanbevelingen PDF pp. 8-9; §2.1.1 p. 10; p. 12; §6.2 PDF pp. 52-54",
+      "evidence_type": "official_report"
+     },
+     {
+      "url": "https://www.rekenkamer.nl/site/binaries/site-content/collections/documents/2026/12/02/een-schat-aan-gegevens-weerbaarheid-van-overheidsregisters-onderzocht/rapport-een-schat-aan-gegevens.pdf#page=32",
+      "title": "Een schat aan gegevens. Weerbaarheid van overheidsregisters onderzocht",
+      "date": "2026-12-02",
+      "locator": "Samenvatting PDF p. 6; §5.2 PDF pp. 30-32",
+      "evidence_type": "official_report"
      }
     ],
-    "new_case_candidate": "cand-a20d2ade9a32",
-    "reviewed_by": "agent verification run 2026-12-22 (Claude Opus 5.5 subagent, region west); not yet reviewed by a person"
+    "new_case_candidate": "cand-dbf0a98b6d2c",
+    "reviewed_by": "agent verification run 2026-12-24 (Claude Opus 5.5 subagent, region west, round 2); not yet reviewed by a person",
+    "history": [
+     {
+      "status": "narrowed",
+      "finding_en": "In its 9 June 2026 answers to the House committee on Digital Affairs about the 2025 accountability audit (BZK), the Court of Audit states it did not audit digital autonomy specifically, but noted that the two central ICT providers SSC-ICT and DICTU jointly tested an open-source collaboration platform in 2025 as a possible autonomous alternative (continuing in 2026, results outside scope). It also reports a large unexplained difference in 2025 workstation tariffs (account without laptop): about EUR 1,500/year at SSC-ICT vs about EUR 3,000/year at DICTU, and procurement irregularities (e.g. EUR 80.5 m at Logius for extending expired contracts; EUR 38.5 m SSC-ICT orders above contract ceilings). No OSS vs proprietary cost comparison was found after 2011.",
+      "reviewed_by": "agent verification run 2026-12-22 (Claude Opus 5.5 subagent, region west); not yet reviewed by a person"
+     }
+    ]
    },
    {
     "code": "NL",
     "gap": "Estendere ricerca agli audit comunali, provinciali e water boards",
     "status": "narrowed",
-    "finding_en": "Every municipality, province and water board must have a rekenkamer (association description; statutory texts not opened); the Vereniging van Rekenkamers publishes a member directory by province. One municipal example: the Lelystad municipal audit office's December 2016 ICT-policy report examined whether the municipality used open source to a sufficient extent as the council had asked around 2006; it found no policy elaboration of open source (as in most municipalities), some OSS applications in use, use of open standards to reduce supplier dependence, and inadequate follow-up of the ICT-related council motion. No cost comparison was made.",
+    "finding_en": "Every municipality, province and water board must have a rekenkamer (association description; statutory texts not opened); the Vereniging van Rekenkamers publishes a member directory by province. One municipal example: the Lelystad municipal audit office's December 2016 ICT-policy report examined whether the municipality used open source to a sufficient extent as the council had asked around 2006; it found no policy elaboration of open source (as in most municipalities), some OSS applications in use, use of open standards to reduce supplier dependence, and inadequate follow-up of the ICT-related council motion. No cost comparison was made. Round 2 (2026-12-24): a web search for recent municipal rekenkamer reports on open source and supplier dependence found only the Lelystad report and press items; no new primary report. Still open: as in round 1.",
     "evidence": [
      {
       "url": "https://www.rekenkamers.nl/wat-zijn-rekenkamers/",
@@ -194,13 +215,20 @@
      }
     ],
     "new_case_candidate": "cand-f98077c13bed",
-    "reviewed_by": "agent verification run 2026-12-22 (Claude Opus 5.5 subagent, region west); not yet reviewed by a person"
+    "reviewed_by": "agent verification run 2026-12-24 (Claude Opus 5.5 subagent, region west, round 2); not yet reviewed by a person",
+    "history": [
+     {
+      "status": "narrowed",
+      "finding_en": "Every municipality, province and water board must have a rekenkamer (association description; statutory texts not opened); the Vereniging van Rekenkamers publishes a member directory by province. One municipal example: the Lelystad municipal audit office's December 2016 ICT-policy report examined whether the municipality used open source to a sufficient extent as the council had asked around 2006; it found no policy elaboration of open source (as in most municipalities), some OSS applications in use, use of open standards to reduce supplier dependence, and inadequate follow-up of the ICT-related council motion. No cost comparison was made.",
+      "reviewed_by": "agent verification run 2026-12-22 (Claude Opus 5.5 subagent, region west); not yet reviewed by a person"
+     }
+    ]
    },
    {
     "code": "NL",
     "gap": "presenza di specialisti (technical audit capacity)",
     "status": "narrowed",
-    "finding_en": "A 2026 central-government tender annex describes the Algemene Rekenkamer's I-function: a CIO office, an IV department, an Analytics department under the Director Audit and Data, and a digitalisation programme running to end 2026; about 110 applications, mostly self-managed in government data centres; it follows central-government standards (open standards list, BIO, cloud policy) on a comply-or-explain basis. This is a self-description for a procurement, not an audit document.",
+    "finding_en": "A 2026 central-government tender annex describes the Algemene Rekenkamer's I-function: a CIO office, an IV department, an Analytics department under the Director Audit and Data, and a digitalisation programme running to end 2026; about 110 applications, mostly self-managed in government data centres; it follows central-government standards (open standards list, BIO, cloud policy) on a comply-or-explain basis. This is a self-description for a procurement, not an audit document. Round 2 (2026-12-24): not re-researched (time budget). Still open: as in round 1.",
     "evidence": [
      {
       "url": "https://www.tenderned.nl/papi/tenderned-rs-tns/v2/publicaties/448614/documenten/15255080/content#page=2",
@@ -211,7 +239,14 @@
      }
     ],
     "new_case_candidate": null,
-    "reviewed_by": "agent verification run 2026-12-22 (Claude Opus 5.5 subagent, region west); not yet reviewed by a person"
+    "reviewed_by": "agent verification run 2026-12-24 (Claude Opus 5.5 subagent, region west, round 2); not yet reviewed by a person",
+    "history": [
+     {
+      "status": "narrowed",
+      "finding_en": "A 2026 central-government tender annex describes the Algemene Rekenkamer's I-function: a CIO office, an IV department, an Analytics department under the Director Audit and Data, and a digitalisation programme running to end 2026; about 110 applications, mostly self-managed in government data centres; it follows central-government standards (open standards list, BIO, cloud policy) on a comply-or-explain basis. This is a self-description for a procurement, not an audit document.",
+      "reviewed_by": "agent verification run 2026-12-22 (Claude Opus 5.5 subagent, region west); not yet reviewed by a person"
+     }
+    ]
    }
   ],
   "new_case_candidates": [
@@ -264,6 +299,34 @@
     "status": "candidate, not in the imported dataset",
     "found_for_gap": "Estendere ricerca agli audit comunali, provinciali e water boards",
     "reviewed_by": "agent verification run 2026-12-22 (Claude Opus 5.5 subagent, region west); not yet reviewed by a person"
+   },
+   {
+    "id": "cand-dbf0a98b6d2c",
+    "country_code": "NL",
+    "title": "Het Rijk in de cloud. Donkere wolken pakken samen",
+    "year": 2025,
+    "body": "Algemene Rekenkamer",
+    "url": "https://www.rekenkamer.nl/site/binaries/site-content/collections/documents/2025/01/15/het-rijk-in-de-cloud/Het+Rijk+in+de+cloud.pdf",
+    "summary_en": "Audit of central government cloud use: almost all of central government uses Microsoft 365, procured centrally through SSC-ICT; risk assessments and contractual safeguards often missing; the ADR warned of excessive dependence on cloud providers. Main recommendation: weigh opportunities, risks and alternatives before and during cloud use; to all ministers: buy jointly, negotiate conditions, have audits done, and consider realistic EU alternatives with a workable exit strategy.",
+    "oss_comparison_in_text": "none",
+    "amounts": [],
+    "status": "candidate, not in the imported dataset",
+    "found_for_gap": "verificare i casi post-2011 sulle comparazioni OSS",
+    "reviewed_by": "agent verification run 2026-12-24 (Claude Opus 5.5 subagent, region west, round 2); not yet reviewed by a person"
+   },
+   {
+    "id": "cand-d16e7e8c7e95",
+    "country_code": "NL",
+    "title": "Een schat aan gegevens. Weerbaarheid van overheidsregisters onderzocht",
+    "year": 2026,
+    "body": "Algemene Rekenkamer",
+    "url": "https://www.rekenkamer.nl/site/binaries/site-content/collections/documents/2026/12/02/een-schat-aan-gegevens-weerbaarheid-van-overheidsregisters-onderzocht/rapport-een-schat-aan-gegevens.pdf",
+    "summary_en": "Resilience audit of 23 government registers: none of the providers controls supplier-dependence risks; only 4 registers had an ex-ante supplier-risk assessment and an exit strategy; no provider monitors those risks adequately during the contract; open standards make switching suppliers easier; the revised 2026 central cloud policy aims to reduce dependence on US big tech and requires an exit plan (PDF pp. 6, 30-32).",
+    "oss_comparison_in_text": "none",
+    "amounts": [],
+    "status": "candidate, not in the imported dataset",
+    "found_for_gap": "verificare i casi post-2011 sulle comparazioni OSS",
+    "reviewed_by": "agent verification run 2026-12-24 (Claude Opus 5.5 subagent, region west, round 2); not yet reviewed by a person"
    }
   ],
   "resolutions": []

@@ -188,7 +188,7 @@
     "code": "LU",
     "gap": "reperire audit ICT recenti e confronti indipendenti OSS/Big Tech",
     "status": "narrowed",
-    "finding_en": "An ICT audit was found: special report 'Contrôle du programme eGovernment' (2005), requested by the Chamber of Deputies as a sound-financial-management audit of the State's computerisation, sample of eGovernment projects 2001-June 2004: about 23.4 M€ spent 2000-2003 on eLuxembourg budget lines; eGovernment spending hard to identify because ministry budgets do not separate it from other IT costs; procurement compliance checks on the sample gave no particular findings; parallel document-management systems created extra costs. No recent (post-2010) ICT/software-licence audit and no OSS vs Big Tech comparison found in the special-report list titles (2010-2026 titles are non-ICT). Technical capacity: the staff page lists one 'Informaticien' among ~18 auditors; the organic law (art. 4(2)) gives access to all data including programs for IT-based operations.",
+    "finding_en": "An ICT audit was found: special report 'Contrôle du programme eGovernment' (2005), requested by the Chamber of Deputies as a sound-financial-management audit of the State's computerisation, sample of eGovernment projects 2001-June 2004: about 23.4 M€ spent 2000-2003 on eLuxembourg budget lines; eGovernment spending hard to identify because ministry budgets do not separate it from other IT costs; procurement compliance checks on the sample gave no particular findings; parallel document-management systems created extra costs. No recent (post-2010) ICT/software-licence audit and no OSS vs Big Tech comparison found in the special-report list titles (2010-2026 titles are non-ICT). Technical capacity: the staff page lists one 'Informaticien' among ~18 auditors; the organic law (art. 4(2)) gives access to all data including programs for IT-based operations. Round 2 (2026-12-24): not re-researched (time budget prioritised other gaps). Still open: post-2010 ICT/licence audit and OSS vs Big Tech comparison.",
     "evidence": [
      {
       "url": "https://cour-des-comptes.public.lu/dam-assets/fr/rapports/rapports-speciaux/2005/egovernment.pdf#page=30",
@@ -213,7 +213,14 @@
      }
     ],
     "new_case_candidate": "cand-0102288b4859",
-    "reviewed_by": "agent verification run 2026-12-22 (Claude Opus 5.5 subagent, region west); not yet reviewed by a person"
+    "reviewed_by": "agent verification run 2026-12-24 (Claude Opus 5.5 subagent, region west, round 2); not yet reviewed by a person",
+    "history": [
+     {
+      "status": "narrowed",
+      "finding_en": "An ICT audit was found: special report 'Contrôle du programme eGovernment' (2005), requested by the Chamber of Deputies as a sound-financial-management audit of the State's computerisation, sample of eGovernment projects 2001-June 2004: about 23.4 M€ spent 2000-2003 on eLuxembourg budget lines; eGovernment spending hard to identify because ministry budgets do not separate it from other IT costs; procurement compliance checks on the sample gave no particular findings; parallel document-management systems created extra costs. No recent (post-2010) ICT/software-licence audit and no OSS vs Big Tech comparison found in the special-report list titles (2010-2026 titles are non-ICT). Technical capacity: the staff page lists one 'Informaticien' among ~18 auditors; the organic law (art. 4(2)) gives access to all data including programs for IT-based operations.",
+      "reviewed_by": "agent verification run 2026-12-22 (Claude Opus 5.5 subagent, region west); not yet reviewed by a person"
+     }
+    ]
    }
   ],
   "new_case_candidates": [

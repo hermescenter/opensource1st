@@ -117,7 +117,7 @@
     "code": "CH",
     "gap": "Approfondire rapporto integrale CEBA e rapporti cantonali; verificare costi di alternative OSS e indipendenza",
     "status": "narrowed",
-    "finding_en": "The full EFK-23740 report was read: the EFK judged CEBA's option studies too narrow (only Microsoft 365 vs Google G-Suite, no on-premises sourcing), noted the project acknowledges growing Microsoft dependence with the cloud, and welcomed the DTI's OSS exit-strategy study (BOSS, Bern University of Applied Sciences, May 2023) and planned 30-seat OSS lab; no OSS cost figures are given. SFAO's competence centres include IT, procurement and project audits. Cantonal audit reports were not researched.",
+    "finding_en": "The full EFK-23740 report was read: the EFK judged CEBA's option studies too narrow (only Microsoft 365 vs Google G-Suite, no on-premises sourcing), noted the project acknowledges growing Microsoft dependence with the cloud, and welcomed the DTI's OSS exit-strategy study (BOSS, Bern University of Applied Sciences, May 2023) and planned 30-seat OSS lab; no OSS cost figures are given. SFAO's competence centres include IT, procurement and project audits. Cantonal audit reports were not researched. Round 2: not reached within the run budget, no new evidence. Still open: cantonal finance control reports (for example on cantonal office/cloud migrations) and independent costing of OSS alternatives.",
     "evidence": [
      {
       "url": "https://www.efk.admin.ch/wp-content/uploads/publikationen/berichte/wirtschaft_und_verwaltung/informatikprojekte/23740/23740be-endgueltige-fassung-v04.pdf",
@@ -135,7 +135,14 @@
      }
     ],
     "new_case_candidate": null,
-    "reviewed_by": "agent verification run 2026-12-22 (Claude Opus 5.5 subagent, region north); not yet reviewed by a person"
+    "reviewed_by": "agent verification run 2026-12-24 (Claude Opus 5.5 subagent, region north, round 2); not yet reviewed by a person",
+    "history": [
+     {
+      "status": "narrowed",
+      "finding_en": "The full EFK-23740 report was read: the EFK judged CEBA's option studies too narrow (only Microsoft 365 vs Google G-Suite, no on-premises sourcing), noted the project acknowledges growing Microsoft dependence with the cloud, and welcomed the DTI's OSS exit-strategy study (BOSS, Bern University of Applied Sciences, May 2023) and planned 30-seat OSS lab; no OSS cost figures are given. SFAO's competence centres include IT, procurement and project audits. Cantonal audit reports were not researched.",
+      "reviewed_by": "agent verification run 2026-12-22 (Claude Opus 5.5 subagent, region north); not yet reviewed by a person"
+     }
+    ]
    }
   ],
   "new_case_candidates": [],

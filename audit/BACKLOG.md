@@ -7,8 +7,8 @@ Order of work suggested by the handoff: France, Germany, Spain, Netherlands, Lit
 ## Status
 
 - Leads (press or secondary): 10; reviewed on the primary source: 10 — confirmed 4, not_accessible 3, partially_confirmed 3
-- Other cases: 69; reviewed: 69 — confirmed 40, partially_confirmed 21, not_accessible 8
-- Registered sources: 391; checked: 391 — ok 301, captcha 38, blocked 19, redirect 14, not_found 9, timeout 9, login 1
+- Other cases: 69; reviewed: 69 — confirmed 48, partially_confirmed 21
+- Registered sources: 391; checked: 391 — ok 344, redirect 16, not_found 13, captcha 6, blocked 6, timeout 6
 - Jurisdictions with gap research: 32 of 32
 
 ## Leads
@@ -26,87 +26,36 @@ Order of work suggested by the handoff: France, Germany, Spain, Netherlands, Lit
 
 ## Cases still without a primary-source review
 
-- `AUD-verify-audit-535ef82971b9` LT: primary document for "Consolidation of the State's information resources infrastructure" — https://www.valstybeskontrole.lt/EN/Product/Download/4867
-- `AUD-verify-audit-3ac45f63b6b6` LT: primary document for "Digital Transformation of Education in Schools — Microsoft Office 365 A3" — https://www.valstybeskontrole.lt/EN/Product/Download/4794#page=18
-- `AUD-verify-audit-dffdde852cf4` MT: primary document for "Follow-up dell'IT audit della Planning Authority (audit originario 2020)" — https://nao.gov.mt/wp-content/uploads/2026/02/FollowupFeb2026.pdf#page=46
-- `AUD-verify-audit-17e2419c4026` MT: primary document for "IT Asset Management across Government Ministries and Departments" — https://nao.gov.mt/wp-content/uploads/2022/05/ITassetNov2021.pdf#page=44
-- `AUD-verify-audit-52322d4e9b63` MT: primary document for "Malta Industrial Parks Ltd – IT audit" — https://nao.gov.mt/wp-content/uploads/2022/07/Malta-Industrial-Parks-Nov-2020.pdf#page=6
-- `AUD-verify-audit-5d56129b6c0d` MT: primary document for "Information Technology Audit – Institute of Tourism Studies" — https://nao.gov.mt/wp-content/uploads/2024/04/Institute-of-Tourism-Studies-July-2013.pdf#page=54
-- `AUD-verify-audit-ff191b416561` RO: primary document for "Follow-up TVR Târgu-Mureș, n. 86382/17.12.2025" — https://www.curteadeconturi.ro/rapoarte-audit/downloads/13264#page=7
-- `AUD-verify-audit-7c46dfff7f9a` RO: primary document for "Follow-up — Spitalul Clinic de Urgență pentru Copii M.S. Curie" — https://www.curteadeconturi.ro/rapoarte-audit/downloads/8558
+- none
 
 ## Sources not reachable or not yet checked
 
 | Source | Countries | Priority | Status |
 |---|---|---|---|
-| https://en.philenews.com/insider/cyprus-audit-office-digital-citizen-app-contract-concerns/ | CY | P1 | captcha |
-| https://en.philenews.com/local/audit-service-highlights-e-justice-project-mishandling/ | CY | P1 | captcha |
-| https://eur-lex.europa.eu/legal-content/EN/TXT/?toc=OJ%3AC%3A2019%3A417%3AFULL&uri=uriserv%3AOJ.C_.2019.417.01.0001.01.ENG | EU | P1 | blocked |
 | https://finlex.fi/api/media/statute-foreign-language-translation/81545/mainPdf/main.pdf?timestamp=2015-04-10T00%3A00%3A00.000Z#page=76 | FI | P1 | not_found |
-| https://link.springer.com/article/10.1007/s11115-025-00823-2 | — | P1 | blocked |
-| https://nao.gov.mt/wp-content/uploads/2018/06/followupOct2018.pdf#page=87 | MT | P1 | blocked |
-| https://nao.gov.mt/wp-content/uploads/2022/05/ITassetNov2021.pdf#page=44 | MT | P1 | blocked |
-| https://nao.gov.mt/wp-content/uploads/2022/07/Malta-Industrial-Parks-Nov-2020.pdf#page=6 | MT | P1 | blocked |
-| https://nao.gov.mt/wp-content/uploads/2024/04/Institute-of-Tourism-Studies-July-2013.pdf#page=54 | MT | P1 | blocked |
-| https://nao.gov.mt/wp-content/uploads/2026/02/FollowupFeb2026.pdf#page=46 | MT | P1 | blocked |
+| https://link.springer.com/article/10.1007/s11115-025-00823-2 | — | P1 | captcha |
 | https://ren.is/skyrslur/nanar?id=2030 | IS | P1 | blocked |
 | https://ren.is/skyrslur/nanar?id=2071 | IS | P1 | blocked |
-| https://vpt.lrv.lt/en/legal-information/ | LT | P1 | captcha |
-| https://vpt.lrv.lt/en/legal-information/relevant-bodies/ | LT | P1 | captcha |
-| https://www.asz.hu/en/dokumentumok/26038.pdf/ | HU | P1 | captcha |
-| https://www.asz.hu/en/dokumentumok/26040.pdf/ | HU | P1 | captcha |
-| https://www.ccrek.be/sites/default/files/Docs/2009_13_EntreprisesInformatiquesPouvoirsPublics.pdf#page=9 | BE | P1 | captcha |
-| https://www.ccrek.be/sites/default/files/Docs/2016_11_Fedict_GestionBesoinsPersonnelInformatique.pdf#page=2 | BE | P1 | captcha |
-| https://www.ccrek.be/sites/default/files/Docs/2025_03_MarPubAdmFed.pdf#page=58 | BE | P1 | captcha |
-| https://www.congreso.es/gl/busqueda-de-publicaciones?_publicaciones_id_texto=CGA200510310199.CODI.&_publicaciones_legislatura=VIII&_publicaciones_mode=mostrarTextoIntegro&p_p_id=publicaciones&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal | ES | P1 | blocked |
-| https://www.curteadeconturi.ro/en/cine-suntem/cadru-de-reglementare/cadru-de-reglementare/ | RO | P1 | captcha |
-| https://www.curteadeconturi.ro/rapoarte-audit/downloads/13264#page=7 | RO | P1 | captcha |
-| https://www.curteadeconturi.ro/rapoarte-audit/downloads/8558 | RO | P1 | captcha |
-| https://www.curteadeconturi.ro/wp-content/uploads/2026/10/Sinteza-RFPL-2024.pdf#page=41 | RO | P1 | captcha |
+| https://www.curteadeconturi.ro/rapoarte-audit/downloads/13264#page=7 | RO | P1 | not_found |
+| https://www.curteadeconturi.ro/rapoarte-audit/downloads/8558 | RO | P1 | not_found |
 | https://www.elsyn.gr/sites/default/files/Rules%20Of%20Procedures-Public%20Contracts-324%20to%20329%20l.4700-2020_0.pdf#page=1 | GR | P1 | not_found |
 | https://www.lrvk.gov.lv/en/news/implementing-cloud-computing-in-state-administration-requires-a-clear-strategy-coordination-and-practical-support | LV | P1 | timeout |
 | https://www.rekenkamer.nl/binaries/rekenkamer/documenten/rapporten/2011/03/15/open-standaarden-en-opensourcesoftware-bij-de-rijksoverheid/Open%2Bstandaarden%2Ben%2Bopensourcesoftware%2Bbij%2Bde%2Brijksoverheid.pdf#page=13 | NL | P1 | not_found |
-| https://www.sciencedirect.com/org/science/article/abs/pii/S1096336723000066 | — | P1 | blocked |
-| https://www.valstybeskontrole.lt/EN/Post/18327 | LT | P1 | captcha |
-| https://www.valstybeskontrole.lt/EN/Post/18755/9-out-of-11-municipal-audits-reviewed-had-shortcomings-the-national-audit-office-urges-to-improve-their-quality | LT | P1 | captcha |
+| https://www.sciencedirect.com/org/science/article/abs/pii/S1096336723000066 | — | P1 | captcha |
 | https://www.valstybeskontrole.lt/EN/Product/Download/4794#page=18 | LT | P1 | captcha |
-| https://www.valstybeskontrole.lt/EN/Product/Download/4867 | LT | P1 | captcha |
-| https://bip.nik.gov.pl/o-nik/struktura-organizacyjna-nik/delegatury-nik.html | PL | P2 | captcha |
-| https://eur-lex.europa.eu/eli/res/2023/1830/oj/eng/pdf#page=9 | EU | P2 | blocked |
-| https://hkee-tvcp.eus/ | ES | P2 | blocked |
 | https://lrvk.gov.lv/en/contacts | LV | P2 | timeout |
-| https://nao.gov.mt | MT | P2 | blocked |
-| https://nao.gov.mt/contact-us/ | MT | P2 | blocked |
+| https://nao.gov.mt | MT | P2 | captcha |
 | https://ren.is/english.html | IS | P2 | blocked |
-| https://www.asz.hu/ | HU | P2 | captcha |
-| https://www.asz.hu/contact-us | HU | P2 | captcha |
-| https://www.asz.hu/gyakran-ismetelt-kerdesek | HU | P2 | captcha |
-| https://www.ccontasgalicia.es/ | ES | P2 | timeout |
-| https://www.ccrek.be/fr | BE | P2 | captcha |
-| https://www.congreso.es/public_oficiales/L8/CORT/DS/CM/CM_039.PDF#page=15 | ES | P2 | blocked |
-| https://www.curteadeconturi.ro/ | RO | P2 | captcha |
-| https://www.curteadeconturi.ro/contact/ | RO | P2 | captcha |
+| https://www.ccontasgalicia.es/ | ES | P2 | blocked |
 | https://www.lrh.schleswig-holstein.de/ | DE | P2 | blocked |
 | https://www.lrvk.gov.lv/en | LV | P2 | timeout |
 | https://www.lrvk.gov.lv/en/about-us/sao-of-latvia/structure | LV | P2 | timeout |
-| https://www.sindicom.gva.es/ | ES | P2 | timeout |
-| https://www.valstybeskontrole.lt/EN/Questions/List | LT | P2 | captcha |
-| https://www.valstybeskontrole.lt/EN/national-audit | LT | P2 | captcha |
-| https://www.valstybeskontrole.lt/EN/post/17131/contacts | LT | P2 | captcha |
-| https://www.valstybeskontrole.lt/kontaktai.aspx | LT | P2 | captcha |
-| https://diariodarepublica.pt/dr/detalhe/anuncio-procedimento/20679-2026-1157809684 | PT | P3 | login |
-| https://doi.org/10.1111/faam.12188 | — | P3 | captcha |
+| https://www.sindicom.gva.es/ | ES | P2 | blocked |
 | https://doi.org/10.4335/20.1.129-159(2022) | — | P3 | not_found |
-| https://nao.gov.mt/wp-content/uploads/2022/07/AR2021report.pdf#page=37 | MT | P3 | blocked |
-| https://participationcitoyenne.ccomptes.fr/ | FR | P3 | captcha |
 | https://skr.se/download/18.40c889381840e60521a3d864/1667222202904/SKR-God-revisionssed-2022.pdf#page=18 | SE | P3 | not_found |
 | https://www.ccrek.be/sites/default/files/Docs/2021_20_Activiteitenverslag_2020.pdf#page=42 | BE | P3 | captcha |
-| https://www.ccrek.be/sites/default/files/PDF/D%C3%A9clarationViePriv%C3%A9e_Visiteurs.pdf#page=2 | BE | P3 | captcha |
-| https://www.ccrek.be/sites/default/files/job/attachments/2024VER_Redacteur_Examenreglement.pdf#page=2 | BE | P3 | captcha |
-| https://www.curteadeconturi.ro/uploads/b3578fec/2e705397/8f5ff376/123728f6/08da8783/a7cf8c9a/974875d0/4f7867de/GHID_AUDIT_IT_CCR_24102012.pdf | RO | P3 | captcha |
-| https://www.curteadeconturi.ro/uploads/b4a89484/3e45b317/f6bd022c/dbca7cb4/e8733afa/a5d71463/84d6696d/675d6bcc/Raport_de_activitate_pe_anul_2023.pdf#page=14 | RO | P3 | captcha |
-| https://www.curteadeconturi.ro/wp-content/uploads/2025/12/Anunt_concurs_Curtea_de_Conturi.pdf#page=11 | RO | P3 | captcha |
-| https://www.dekamer.be/kvvcr/pdf_sections/pri/fiche/en_31_00.pdf#page=2 | BE | P3 | timeout |
+| https://www.curteadeconturi.ro/uploads/b3578fec/2e705397/8f5ff376/123728f6/08da8783/a7cf8c9a/974875d0/4f7867de/GHID_AUDIT_IT_CCR_24102012.pdf | RO | P3 | not_found |
+| https://www.curteadeconturi.ro/uploads/b4a89484/3e45b317/f6bd022c/dbca7cb4/e8733afa/a5d71463/84d6696d/675d6bcc/Raport_de_activitate_pe_anul_2023.pdf#page=14 | RO | P3 | not_found |
 | https://www.fsr.dk/Files/Files/Dokumenter/V%C3%A6rkt%C3%B8jer/SIGNATUR/Magasiner/SIGNATUR_%20nummer%203_%202018.pdf#page=9 | DK | P3 | not_found |
 | https://www.lrvk.gov.lv/en/audit-summaries/audit-summaries/risk-assessment-and-determination-of-audit-topics | LV | P3 | timeout |
 | https://www.lrvk.gov.lv/en/international-cooperation/international-cooperation/advisory-support-to-other-sais/expertise-on-behalf-of-international-organizations | LV | P3 | timeout |
@@ -114,7 +63,6 @@ Order of work suggested by the handoff: France, Germany, Spain, Netherlands, Lit
 | https://www.oecd.org/en/publications/2026/05/strengthening-the-independence-of-supreme-audit-institutions_9b8f56ad/full-report/summary-of-recommendations_a036ffd9.html | — | P3 | captcha |
 | https://www.rekenkamer.nl/organisatie-algemene-rekenkamer/werken-bij/collegas-aan-het-woord/zinnig-zuinig-en-zorgvuldig | NL | P3 | not_found |
 | https://www.riksrevisionen.se/annons/1457843 | SE | P3 | not_found |
-| https://www.valstybeskontrole.lt/EN/Post/17607/national-audit-office-assessed-the-digitalisation-of-public-and-administrative-services-not-all-electronic-services-are | LT | P3 | captcha |
 
 ## Gaps per jurisdiction (as recorded by the original research, Italian)
 
@@ -126,11 +74,11 @@ Verificare i nove Landesrechnungshöfe e norme comunali; non individuato un conf
 
 Verificare i nove Landesrechnungshöfe e norme comunali; non individuato un confronto indipendente e quantificato con una specifica soluzione Big Tech.
 
-### BE: research priorities — researched (still_open 1, narrowed 2, closed 1)
+### BE: research priorities — researched (closed 2, narrowed 2)
 
 Canale dedicato per cittadini, indici delle autorità regionali di controllo comunale e ricerca di audit comparativi sui costi OSS ancora da approfondire.
 
-### BE: data gaps — researched (still_open 1, narrowed 2, closed 1)
+### BE: data gaps — researched (closed 2, narrowed 2)
 
 Canale dedicato per cittadini, indici delle autorità regionali di controllo comunale e ricerca di audit comparativi sui costi OSS ancora da approfondire.
 
@@ -150,11 +98,11 @@ Mappare i singoli audit territoriali dei kraj e revisori comunali. Mancano prece
 
 Mappare i singoli audit territoriali dei kraj e revisori comunali. Mancano precedenti verificati di sostituzione di Big Tech USA con OSS.
 
-### CY: research priorities — researched (narrowed 2, still_open 2, closed 1)
+### CY: research priorities — researched (narrowed 3, still_open 1, closed 1)
 
 Acquisire i rapporti primari e-Justice e Digital Citizen, verificare gli esiti delle raccomandazioni. Non trovato confronto documentato dei costi OSS/Big Tech. Aggiornare verifica del Computer Audit Service dopo il peer review 2018.
 
-### CY: data gaps — researched (narrowed 2, still_open 2, closed 1)
+### CY: data gaps — researched (narrowed 3, still_open 1, closed 1)
 
 Acquisire i rapporti primari e-Justice e Digital Citizen, verificare gli esiti delle raccomandazioni. Non trovato confronto documentato dei costi OSS/Big Tech. Aggiornare verifica del Computer Audit Service dopo il peer review 2018.
 
@@ -182,19 +130,19 @@ Verificare fonte primaria consolidata §10 e casi di acquisto licenze cloud/offi
 
 Verificare fonte primaria consolidata §10 e casi di acquisto licenze cloud/office specifici, nonché controllo municipale per economicità di risorse proprie. Nessuna comparazione monetaria esplicita USA-OSS verificata.
 
-### FI: research priorities — researched (narrowed 1)
+### FI: research priorities — researched (closed 1)
 
 Audit Valtori previsto nel 2027, non precedente già concluso: https://vtv.fi/en/report/government-ict-centre-valtoris-procurements-and-contract-management/ . Estendere ricerca agli auditor dei comuni e al confronto diretto dei costi tra OSS e Big Tech.
 
-### FI: data gaps — researched (narrowed 1)
+### FI: data gaps — researched (closed 1)
 
 Audit Valtori previsto nel 2027, non precedente già concluso: https://vtv.fi/en/report/government-ict-centre-valtoris-procurements-and-contract-management/ . Estendere ricerca agli auditor dei comuni e al confronto diretto dei costi tra OSS e Big Tech.
 
-### FR: research priorities — researched (narrowed 2, closed 2)
+### FR: research priorities — researched (narrowed 1, closed 3)
 
 Estendere ricerca a ciascuna CRTC, in particolare audit sui comuni che hanno adottato soluzioni OSS; distinguere controlli di gestione e decisioni della Chambre du contentieux.
 
-### FR: data gaps — researched (narrowed 2, closed 2)
+### FR: data gaps — researched (narrowed 1, closed 3)
 
 Estendere ricerca a ciascuna CRTC, in particolare audit sui comuni che hanno adottato soluzioni OSS; distinguere controlli di gestione e decisioni della Chambre du contentieux.
 
@@ -206,11 +154,11 @@ Completare una mappatura delle competenze comunali e norme di procurement per tu
 
 Completare una mappatura delle competenze comunali e norme di procurement per tutti i Länder; aggiornare la comparazione dei costi citata nel 2001.
 
-### GR: research priorities — researched (closed 1, still_open 1)
+### GR: research priorities — researched (closed 1, narrowed 1)
 
 Verificare il canale formale per segnalazioni cittadine e ricercare nel repertorio greco decisioni su acquisto licenze e software. Nessun confronto esplicito Big Tech/OSS verificato.
 
-### GR: data gaps — researched (closed 1, still_open 1)
+### GR: data gaps — researched (closed 1, narrowed 1)
 
 Verificare il canale formale per segnalazioni cittadine e ricercare nel repertorio greco decisioni su acquisto licenze e software. Nessun confronto esplicito Big Tech/OSS verificato.
 
@@ -230,19 +178,19 @@ Priorità: acquisire sentenze originali e verificare gli appelli; ricercare di p
 
 Priorità: acquisire sentenze originali e verificare gli appelli; ricercare di più nelle sezioni regionali di controllo, incluse relazioni sulla spesa software e atti sugli obblighi CAD. Nessuna decisione primaria verificata che quantifichi il sovraccosto di Big Tech USA rispetto a OSS. Aggiornare verifica legislativa alla data d'uso.
 
-### LV: research priorities — researched (still_open 2)
+### LV: research priorities — researched (closed 2)
 
 Verificare canale esterno di segnalazione, art. e versione consolidata appalti dopo riforma 2026, scaricare integralmente il report cloud in lettone per eventuali marchi nominati. Nessun confronto monetario specifico USA-OSS verificato.
 
-### LV: data gaps — researched (still_open 2)
+### LV: data gaps — researched (closed 2)
 
 Verificare canale esterno di segnalazione, art. e versione consolidata appalti dopo riforma 2026, scaricare integralmente il report cloud in lettone per eventuali marchi nominati. Nessun confronto monetario specifico USA-OSS verificato.
 
-### LT: research priorities — researched (still_open 1)
+### LT: research priorities — researched (narrowed 1)
 
 Reperire directory completa SKAT dei comuni e link persistente al formulario suggerimenti; verificare testo art.27 e precedenti su sostituzione suite Big Tech con software OSS.
 
-### LT: data gaps — researched (still_open 1)
+### LT: data gaps — researched (narrowed 1)
 
 Reperire directory completa SKAT dei comuni e link persistente al formulario suggerimenti; verificare testo art.27 e precedenti su sostituzione suite Big Tech con software OSS.
 
@@ -254,11 +202,11 @@ Verificare contatto web diretto e repertorio locale, reperire audit ICT recenti 
 
 Verificare contatto web diretto e repertorio locale, reperire audit ICT recenti e confronti indipendenti OSS/Big Tech. Due riscontri storici provengono da relazioni di commissione, non dai PDF originari dell'audit.
 
-### MT: research priorities — researched (still_open 1)
+### MT: research priorities — researched (narrowed 1)
 
 Ricercare specifici casi con comparazione produttori, licenze Microsoft e alternative aperte e canali formali per citizen reporting. Le soglie ICT della Planning Authority sono regole dell'ente, non leggi nazionali.
 
-### MT: data gaps — researched (still_open 1)
+### MT: data gaps — researched (narrowed 1)
 
 Ricercare specifici casi con comparazione produttori, licenze Microsoft e alternative aperte e canali formali per citizen reporting. Le soglie ICT della Planning Authority sono regole dell'ente, non leggi nazionali.
 
@@ -270,43 +218,43 @@ Estendere ricerca agli audit comunali, provinciali e water boards; verificare i 
 
 Estendere ricerca agli audit comunali, provinciali e water boards; verificare i casi post-2011 sulle comparazioni OSS, e le norme sugli standard aperti con esatte soglie e ambito.
 
-### PL: research priorities — researched (narrowed 1, still_open 1)
+### PL: research priorities — researched (narrowed 2)
 
 Approfondire le RIO e i report per singolo ministero; verificare se casi su licenze Microsoft nominino effettivamente una soluzione OSS scartata. Nessun caso verificato di comparazione esplicita Big Tech USA vs OSS.
 
-### PL: data gaps — researched (narrowed 1, still_open 1)
+### PL: data gaps — researched (narrowed 2)
 
 Approfondire le RIO e i report per singolo ministero; verificare se casi su licenze Microsoft nominino effettivamente una soluzione OSS scartata. Nessun caso verificato di comparazione esplicita Big Tech USA vs OSS.
 
-### PT: research priorities — researched (narrowed 2)
+### PT: research priorities — researched (closed 1, narrowed 1)
 
 Ricercare decisioni di fiscalização prévia su acquisti ICT e pronunce sulla verifica delle soluzioni OSS; verificare testo consolidato dei requisiti ICT e soglie 2026.
 
-### PT: data gaps — researched (narrowed 2)
+### PT: data gaps — researched (closed 1, narrowed 1)
 
 Ricercare decisioni di fiscalização prévia su acquisti ICT e pronunce sulla verifica delle soluzioni OSS; verificare testo consolidato dei requisiti ICT e soglie 2026.
 
-### RO: research priorities — researched (still_open 1)
+### RO: research priorities — researched (narrowed 1)
 
 Verificare elenco completo e numero aggiornato delle Camere de Conturi; reperire audit di performance nazionali su digitalizzazione, sul costo di licenze e sul nuovo quadro di pareri ICT preventivi. Nessun confronto Big Tech USA vs OSS verificato.
 
-### RO: data gaps — researched (still_open 1)
+### RO: data gaps — researched (narrowed 1)
 
 Verificare elenco completo e numero aggiornato delle Camere de Conturi; reperire audit di performance nazionali su digitalizzazione, sul costo di licenze e sul nuovo quadro di pareri ICT preventivi. Nessun confronto Big Tech USA vs OSS verificato.
 
-### SK: research priorities — researched (narrowed 1, still_open 1)
+### SK: research priorities — researched (narrowed 2)
 
 Identificare decisioni su singole licenze Big Tech, recuperare testi integrali del caso catastale, verificare edizioni legislative e applicazione del §15 ai singoli casi.
 
-### SK: data gaps — researched (narrowed 1, still_open 1)
+### SK: data gaps — researched (narrowed 2)
 
 Identificare decisioni su singole licenze Big Tech, recuperare testi integrali del caso catastale, verificare edizioni legislative e applicazione del §15 ai singoli casi.
 
-### SI: research priorities — researched (narrowed 1, still_open 1)
+### SI: research priorities — researched (narrowed 2)
 
 Ricercare ulteriori casi sulle suite d’ufficio e infrastruttura cloud; approfondire numerosità e qualifiche del team B5.
 
-### SI: data gaps — researched (narrowed 1, still_open 1)
+### SI: data gaps — researched (narrowed 2)
 
 Ricercare ulteriori casi sulle suite d’ufficio e infrastruttura cloud; approfondire numerosità e qualifiche del team B5.
 
@@ -326,19 +274,19 @@ Ricercare le relazioni degli auditor comunali e regionali; nessun confronto indi
 
 Ricercare le relazioni degli auditor comunali e regionali; nessun confronto indipendente OSS/Big Tech quantificato reperito nel campione.
 
-### HU: research priorities — researched (narrowed 2)
+### HU: research priorities — researched (narrowed 1, closed 1)
 
 Verificare il canale formale più recente di whistleblowing; cercare gli eventuali audit che esaminino alternative di virtualizzazione Open Source o spese Microsoft.
 
-### HU: data gaps — researched (narrowed 2)
+### HU: data gaps — researched (narrowed 1, closed 1)
 
 Verificare il canale formale più recente di whistleblowing; cercare gli eventuali audit che esaminino alternative di virtualizzazione Open Source o spese Microsoft.
 
-### EU: research priorities — researched (narrowed 1, closed 2, still_open 1)
+### EU: research priorities — researched (narrowed 1, closed 3)
 
 Ricercare audit con comparazione esplicita di alternative software open source e produttori UE/USA. Le evidenze su licenze Microsoft/OSS come uso interno dell'ECA non sono di per sé risultati di audit.
 
-### EU: data gaps — researched (narrowed 1, closed 2, still_open 1)
+### EU: data gaps — researched (narrowed 1, closed 3)
 
 Ricercare audit con comparazione esplicita di alternative software open source e produttori UE/USA. Le evidenze su licenze Microsoft/OSS come uso interno dell'ECA non sono di per sé risultati di audit.
 
@@ -350,11 +298,11 @@ Casi Microsoft e procurement: testo integrale non accessibile mediante ricerca; 
 
 Casi Microsoft e procurement: testo integrale non accessibile mediante ricerca; approfondire risultati e contatto specifico per segnalazioni; audit municipali.
 
-### NO: research priorities — researched (narrowed 1)
+### NO: research priorities — researched (closed 1)
 
 Audit ICT specifici e disciplina comunale non ancora verificati in dettaglio; non significa assenza.
 
-### NO: data gaps — researched (narrowed 1)
+### NO: data gaps — researched (closed 1)
 
 Audit ICT specifici e disciplina comunale non ancora verificati in dettaglio; non significa assenza.
 

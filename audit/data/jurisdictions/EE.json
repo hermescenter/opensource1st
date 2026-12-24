@@ -128,7 +128,7 @@
     "code": "EE",
     "gap": "casi di acquisto licenze cloud/office specifici, nonché controllo municipale",
     "status": "narrowed",
-    "finding_en": "The NAOE states it audits all public sector entities with information technology and local governments among its emphasis areas, and it chairs the EUROSAI IT Working Group since 2020 (technical capacity). The 2019 software-development audit was verified (closed source listed as a generic technological risk). No Estonian audit on cloud or office licence purchases was identified in this pass, and the consolidated legal text (§10) was not checked.",
+    "finding_en": "The NAOE states it audits all public sector entities with information technology and local governments among its emphasis areas, and it chairs the EUROSAI IT Working Group since 2020 (technical capacity). The 2019 software-development audit was verified (closed source listed as a generic technological risk). No Estonian audit on cloud or office licence purchases was identified in this pass, and the consolidated legal text (§10) was not checked. Round 2: not reached within the run budget, no new evidence. Still open: Estonian audits of cloud or office licence purchases, municipal audit (local-government audit committees and auditors), and the consolidated State Audit Office Act §10.",
     "evidence": [
      {
       "url": "https://riigikontroll.ee/en/auditing/auditing/what-and-who-we-audit",
@@ -153,7 +153,14 @@
      }
     ],
     "new_case_candidate": null,
-    "reviewed_by": "agent verification run 2026-12-22 (Claude Opus 5.5 subagent, region north); not yet reviewed by a person"
+    "reviewed_by": "agent verification run 2026-12-24 (Claude Opus 5.5 subagent, region north, round 2); not yet reviewed by a person",
+    "history": [
+     {
+      "status": "narrowed",
+      "finding_en": "The NAOE states it audits all public sector entities with information technology and local governments among its emphasis areas, and it chairs the EUROSAI IT Working Group since 2020 (technical capacity). The 2019 software-development audit was verified (closed source listed as a generic technological risk). No Estonian audit on cloud or office licence purchases was identified in this pass, and the consolidated legal text (§10) was not checked.",
+      "reviewed_by": "agent verification run 2026-12-22 (Claude Opus 5.5 subagent, region north); not yet reviewed by a person"
+     }
+    ]
    }
   ],
   "new_case_candidates": [],
