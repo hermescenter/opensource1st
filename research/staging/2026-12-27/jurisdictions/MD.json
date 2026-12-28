@@ -1,0 +1,287 @@
+{
+  "code": "MD",
+  "name": "Moldova",
+  "status": "agent-draft",
+  "last_verified": "2026-12-28",
+  "categories": [
+    "C",
+    "B",
+    "D"
+  ],
+  "summary": "Moldova has no statutory comparative software assessment and no general open-source priority (drafts of the 2025 joint order on workstation rules under HG 544/2019 ask public authorities to prioritise free or open-source software only for routine desktop utilities; the published text was not verified), but it has a binding prior-coordination regime for central-government ICT purchasing. Under Government Decision (HG) 544/2019, ministries and other bodies subordinate to the Government must obtain the opinion (aviz) of the e-Governance Agency (Agenția de Guvernare Electronică, AGE) on their ICT budget proposals and annual ICT procurement plans, must have the opportunity (oportunitatea) of every ICT purchase decided by AGE and must coordinate the tender documents with it before launch; the delivered source code and documentation are to be registered with AGE. HG 128/2014 (as amended by HG 414/2018) obliges the same bodies to host systems on the government cloud (MCloud) and not to build their own server infrastructure, and Law 142/2018 obliges public bodies to exchange data through the government interoperability platform. Procurement law (Law 131/2015 art. 38; from 1 January 2027 Law 325/2025 art. 40) makes preliminary market consultation an option, not a duty.",
+  "existing_entry_check": {
+    "verdict": "uncertain",
+    "notes": "new jurisdiction, no matrix row yet",
+    "proposed_text": "HG 544/2019: central bodies must have ICT budgets, annual ICT procurement plans, the opportunity of each ICT purchase and the tender documents coordinated with the e-Governance Agency before launch; HG 128/2014 pt. 4 requires hosting on the government cloud (MCloud). No comparative-assessment or general open-source duty identified (a free/open-source priority for routine desktop utilities appears in drafts of the workstation rules, Order 36/2025, not verified in the published text); market consultation is optional (Law 131/2015 art. 38; Law 325/2025 art. 40 from 1 January 2027)."
+  },
+  "instruments": [
+    {
+      "id": "MD-HG544-2019",
+      "title": "Hotărârea Guvernului nr. 544/2019 cu privire la unele măsuri de organizare a procesului de achiziții în domeniul tehnologiei informației și comunicațiilor, with the annexed Metodologia de coordonare a achizițiilor în domeniul tehnologiei informației și comunicațiilor",
+      "citation": "HG nr. 544 din 12.11.2019, Monitorul Oficial nr. 346-351 din 22.11.2019, art. 856",
+      "type": "decree",
+      "binding": "binding-central-only",
+      "status": "in-force",
+      "in_force_from": "2019-11-22",
+      "url": "https://monitorul.gov.md/ro/monitorul/view/pdf/2164",
+      "official_language": "ro",
+      "consulted": "2026-12-27",
+      "provision": "Original text read in the official gazette (issue 346-351, pp. 67-70). Pt. 3: the Ministry of Finance approves for financing only ICT budget proposals that received a positive opinion of AGE. Pt. 4: ministries, other central administrative authorities subordinate to the Government, the State Chancellery and the organisational structures in their remit (subordinate authorities, deconcentrated services, public institutions and state enterprises they founded) and autonomous public bodies subordinate to or founded by the Government must apply the Methodology, have ICT budget proposals and the *plan general de achiziții pentru tehnologii informaționale și comunicații* (annual ICT procurement plan) coordinated with and approved by AGE, publish the approved plan, and give AGE information on all ICT purchases. Pt. 5: AGE issues the opinions using a public *Lista de verificare* (checklist) approved by joint order of AGE, the Ministry of Finance and the Public Procurement Agency. Methodology pt. 1: aims include competitiveness, compatibility and *neutralitate tehnologică* (technological neutrality). Pt. 2: applies to ICT purchases whatever the type, method or funding source (pt. 3 includes grants and donations). Pt. 3: four risk categories by budget (I: above MDL 10 million; II: MDL 3-10 million; III: MDL 500,000-3 million; IV: up to MDL 500,000) and impact. Pt. 8: before launching any ICT purchase the body (1) stays within the plan approved by AGE, (2) coordinates the *oportunitatea achiziției* with AGE, 'which decides' and makes recommendations on the justification, (3) coordinates the tender documentation (notice, *caiet de sarcini*, qualification criteria, terms of reference, technical specification) with AGE, (4) includes an AGE representative in the working group for categories I-III, (7) registers the deliverables (source code of the information system, full technical documentation, user and administration guides) following AGE instructions. Pt. 5(4): AGE keeps record of deliverables, including by providing and administering a specialised repository. Pt. 9: where the procedure is not followed or AGE recommendations are ignored, AGE reports to the State Chancellery and the responsible authorities with proposals. In force on publication (pt. 9 of the decision). The consolidated version on legis.md could not be opened, so later amendments are not verified; the decision is cited as the legal basis in 2025-2026 documents (see MD-OMF36-2025 and MD-PRACTICE-SPEC-2026)."
+    },
+    {
+      "id": "MD-AGE-GUIDE-2022",
+      "title": "Ghid practic pentru punerea în aplicare a Metodologiei de coordonare a achizițiilor în domeniul tehnologiei informației și comunicațiilor",
+      "citation": "Ordinul directorului I.P. Agenția de Guvernare Electronică nr. 3005-59 din 26.07.2022",
+      "type": "guideline",
+      "binding": "soft-law",
+      "status": "in-force",
+      "in_force_from": "2022-07-26",
+      "url": "https://www.egov.md/sites/default/files/document/attachments/ordin_ip_age_nr.3005-59_din_26.07.2022_aprobare.ghid_.practic.aplicare.metodologie.coordonare.achizitii.tic_.signed.pdf",
+      "official_language": "ro",
+      "consulted": "2026-12-27",
+      "provision": "Order of the AGE director approving a practical guide, issued under HG 544/2019 pt. 5(1); in force 'din data semnării' (order dated 26.07.2022; the electronic signature on the PDF is timestamped 28.07.2022). Pt. 18: for development and maintenance services the body lists the services and argues their opportunity/necessity with a cost estimate. Pt. 20: when budgeting the development of an information system, bodies give priority to funding its integration with the *sisteme informaționale partajate* (reusable shared systems set up by the Government: MPass, MSign, MLog, MNotify, MPay, MConnect, MPower, the service portal and others). Pt. 21 and note: server-type and data-centre equipment is not considered opportune and is not accepted for financing; from July 2021 budgeting for data-centre goods and services 'has no legal basis'. Pt. 22: software licences are listed with type, quantity, technical specification and the necessity/opportunity of buying them. Pts. 32-34: restate Methodology pt. 8. Pts. 49-52: AGE examines the package for justification and opportunity and compliance with procurement law and issues a positive opinion, a negative opinion (purchase not opportune in the light of HG 544/2019) or an opinion with recommendations/reservations. Pts. 53-54: the AGE opinion is presented to the Ministry of Finance when the contract is registered, and the Ministry registers only ICT procurement contracts coordinated with AGE. Pt. 67 (a list of points bodies 'shall take into account'): technical specifications are to be drafted as concisely as possible and without exaggerated parameters that narrow competition; contracts should provide monitoring and registration of deliverables. Whether the guide was later amended is not verified."
+    },
+    {
+      "id": "MD-HG128-2014",
+      "title": "Hotărârea Guvernului nr. 128/2014 privind platforma tehnologică guvernamentală comună (MCloud), pt. 4 as replaced by Annex 2 to HG 414/2018",
+      "citation": "HG nr. 128 din 20.02.2014, Monitorul Oficial 2014, nr. 47-48, art. 145 (as cited in HG 414/2018); pts. 3-5 and 7-8 in the wording of HG nr. 414/2018, Annex 2 pt. 27 (Monitorul Oficial nr. 157-166 din 18.05.2018, art. 474)",
+      "type": "decree",
+      "binding": "binding-central-only",
+      "status": "in-force",
+      "in_force_from": null,
+      "url": "https://monitorul.gov.md/ro/monitorul/view/pdf/2040",
+      "official_language": "ro",
+      "consulted": "2026-12-27",
+      "provision": "Read only in the amending text published in the gazette (issue 157-166, pp. 136-137), not in a consolidated version. Pt. 4: ministries, other central authorities subordinate to the Government, the State Chancellery and bodies in their remit (1) host existing and new information systems on MCloud, except where normative acts expressly provide otherwise, (2) conclude agreements or contracts with the IT and Cyber Security Service (STISC) on model terms approved by the State Chancellery, (3) 'vor reutiliza' (shall reuse) MCloud and shall not create new own centralised server and storage infrastructure, 'including the purchase of licences for the (software) components of newly created infrastructures'. Pt. 3: STISC is the owner (*posesor*) and AGE the developer of MCloud. Pt. 7: information classified as state secret may be processed in MCloud subject to the state-secret law."
+    },
+    {
+      "id": "MD-HG414-2018",
+      "title": "Hotărârea Guvernului nr. 414/2018 cu privire la măsurile de consolidare a centrelor de date în sectorul public și de raționalizare a administrării sistemelor informaționale de stat",
+      "citation": "HG nr. 414 din 08.05.2018, Monitorul Oficial nr. 157-166 din 18.05.2018, art. 474",
+      "type": "decree",
+      "binding": "binding-central-only",
+      "status": "in-force",
+      "in_force_from": null,
+      "url": "https://monitorul.gov.md/ro/monitorul/view/pdf/2040",
+      "official_language": "ro",
+      "consulted": "2026-12-27",
+      "provision": "Original text read (pp. 126-128 and annexes). Pt. 19: technical administration and maintenance of state information systems passes from central bodies to STISC, except the systems of the Ministry of Finance, Ministry of Internal Affairs, Ministry of Defence and their subordinate entities and those of the Public Services Agency. Pt. 21: STISC becomes owner of MCloud. Pt. 22: central bodies create and develop state infrastructures, resources and information systems, whatever the funding source, 'în coordonare cu' (in coordination with) AGE; HG 544/2019 cites this point as its basis. Pt. 23: authorities autonomous from the Government and local public administration are recommended to coordinate with AGE. Pt. 24: on migration to MCloud, server hardware and server software with licences and documentation are handed to STISC. Pt. 32: inventory of all public-sector data centres and of state information resources and systems. The decision has been amended several times since 2018 (amendments not read; government drafts of 2024-2026 seen only in search results)."
+    },
+    {
+      "id": "MD-L325-2025",
+      "title": "Legea nr. 325/2025 privind achizițiile publice",
+      "citation": "Legea nr. 325 din 29.12.2025, Monitorul Oficial nr. 76-79 din 12.02.2026, art. 39",
+      "type": "statute",
+      "binding": "binding",
+      "status": "not-yet-in-force",
+      "in_force_from": "2027-01-01",
+      "url": "https://monitorul.gov.md/ro/monitorul/view/pdf/3229/part/1",
+      "official_language": "ro",
+      "consulted": "2026-12-27",
+      "provision": "Full gazette text downloaded; arts. 1, 32, 40-42, 68, 90-91 read. Preamble: the law partially transposes Directive 2014/24/EU (listing among others arts. 23-55 and 62-70 of the Directive). Art. 1(1): applies from MDL 600,000 for goods and services of central public authorities and MDL 800,000 for local authorities and bodies governed by public law (MDL 1,000,000 for works); art. 1(4): contracts below these values follow procedures regulated by the Government. Art. 40 *Consultarea pieței*: before launching the award procedure the contracting authority 'are dreptul' (has the right) to organise a market consultation to prepare the procurement and inform operators of its plans and requirements, may invite independent experts, public authorities or economic operators, and may use the advice if competition, non-discrimination and transparency are not distorted. Art. 41: prior involvement of candidates or tenderers; measures to avoid distortion, exclusion only as a last resort, documented in the procedure report. Art. 42: technical specifications; (3) they may state whether a transfer of intellectual property rights is required; (6) equal access, no unjustified obstacles to competition; (7) performance or functional requirements or reference to standards with 'sau echivalentul'; (9)-(10) no reference to a specific make, source, process, trade mark or patent unless justified by the subject-matter, and then with 'sau echivalentul'. Art. 32(2) pt. 2 and (5): negotiated procedure without prior publication for technical reasons or exclusive rights only where no reasonable alternative or substitute exists and the absence of competition is not the result of an artificial narrowing of the parameters of the procurement. Art. 68: life-cycle costing (acquisition, use, maintenance, end-of-life costs); calculation tools to be set by the Government. Art. 90: in force 1 January 2027; Law 131/2015 repealed on that date; the Government aligns secondary legislation before then. Art. 91: ongoing procedures are completed under the law in force when they were started."
+    },
+    {
+      "id": "MD-L131-2015",
+      "title": "Legea nr. 131/2015 privind achizițiile publice (republished)",
+      "citation": "Legea nr. 131 din 03.07.2015, republicată în Monitorul Oficial nr. 424-429 din 16.11.2018, art. 666",
+      "type": "statute",
+      "binding": "binding",
+      "status": "in-force",
+      "in_force_from": null,
+      "url": "https://monitorul.gov.md/ro/monitorul/view/pdf/2077",
+      "official_language": "ro",
+      "consulted": "2026-12-27",
+      "provision": "Read in the 2018 republication (arts. 37-38, pp. 24-25); amendments after November 2018 were not checked. Preamble: the law transposes Directive 2014/24/EU and Directive 89/665/EEC. Art. 38 *Consultarea pieței*: before launching the award procedure the contracting authority has the right to organise market consultations to prepare the procurement and inform operators, announcing this through the Public Procurement Bulletin and other means (1); it may invite independent experts, public authorities or economic operators (2) and use the advice without distorting competition (3); the modalities, conditions and procedure are approved by the Ministry of Finance (4). Art. 37: technical specifications; (3) may state whether a transfer of intellectual property rights is required; (5) physical description only where performance or functional requirements cannot be described; (6) no reference to a trade mark, patent, type, origin, producer or operator, otherwise 'sau echivalentul'; (9) equal access. The law remains applicable until 31 December 2026 and to procedures started before 1 January 2027 (Law 325/2025 arts. 90-91)."
+    },
+    {
+      "id": "MD-L142-2018",
+      "title": "Legea nr. 142/2018 cu privire la schimbul de date și interoperabilitate",
+      "citation": "Legea nr. 142 din 19.07.2018, Monitorul Oficial nr. 295-308 din 10.08.2018, art. 452 (promulgated by Decree nr. 803-VIII of 06.08.2018)",
+      "type": "statute",
+      "binding": "binding",
+      "status": "in-force",
+      "in_force_from": null,
+      "url": "https://monitorul.gov.md/ro/monitorul/view/pdf/2060",
+      "official_language": "ro",
+      "consulted": "2026-12-27",
+      "provision": "Original text read (arts. 1-10, pp. 24-27); final provisions and later amendments not read. Art. 2: applies to public authorities and institutions, including autonomous administrative authorities, and to private legal persons that manage state information systems on their behalf. Art. 3: AGE is the competent authority and holder of the interoperability platform; interoperability is defined in legal, organisational, semantic and technical layers. Art. 4: data held by public participants are available free of charge to other public participants. Art. 6(3): public participants are obliged to exchange data through the interoperability platform and to ensure the technical conditions for it; exceptions for financial supervision, defence, state security, public order and anti-corruption bodies where special legislation applies. Art. 7: AGE decides on connection requests, administers the semantic catalogue and approves standard technical conditions. The law contains no rule on how software is purchased; it is relevant as a binding interoperability requirement for any state information system."
+    },
+    {
+      "id": "MD-OMF36-2025",
+      "title": "Ordinul comun al ministrului finanțelor, directorului Agenției Achiziții Publice și directorului I.P. Agenția de Guvernare Electronică nr. 36/2025 (reguli privind cerințele tehnice și configurațiile minime ale stațiilor de lucru pentru angajații din sectorul public) and draft amendment of 2026",
+      "citation": "Ordin nr. 36 din 05.05.2025, Monitorul Oficial 2025, nr. 237-240, art. 335 (as cited in the Ministry of Finance draft amending order, 2026)",
+      "type": "regulation",
+      "binding": "binding-central-only",
+      "status": "in-force",
+      "in_force_from": null,
+      "url": "https://mf.gov.md/sites/default/files/Ordin%20modificare%20OMF%2036-2025%20%28AAP-AGE%29.docx",
+      "official_language": "ro",
+      "consulted": "2026-12-27",
+      "provision": "The published order was not opened (legis.md blocked). What was read is two Ministry of Finance drafts: the 2025 draft of the order (https://mf.gov.md/sites/default/files/Ordin%20MF-AAP-EGov%2014.03.2025.docx) and a 2026 draft replacing its annex (URL of this entry). Both implement pt. 2(4) of HG 544/2019. 2025 draft: central bodies in the scope of HG 544/2019 prepare tender documents for workstations, peripherals and software solutions in line with the rules; local authorities are recommended to do so. 2026 draft annex: aims include vendor-neutral specifications ('specificații neutre față de producători') and evaluation on real performance and *Cost Total de Proprietate* (TCO, defined as all acquisition, operating, maintenance and disposal costs over the life cycle); contracting authorities must justify the necessity and opportunity of the workstation, peripheral and software solution to be bought. Correction (verification of 28.12.2026): both drafts contain a narrow free-software priority. 2025 draft annex: 'autoritățile publice vor prioritiza utilizarea de soluții software gratuite pentru activitățile uzuale' (file compression, document conversion, web browsing, viewing PDF and image files), provided they do not compromise data security through pirated software. 2026 draft annex, chapter IV *Soluțiile software*: the same priority worded as 'soluții software gratuite (open source)', with conditions (no pirated or unauthorised sources; mandatory central administration via GPO or MDM for security updates and uniform policies); specialised software may be bought in justified cases with compliant licensing, vendor support and security updates. The 2026 draft also sets the preinstalled operating system as 'Microsoft Windows 11 Pro sau echivalent' (specialised profile: Windows, macOS or equivalent, including certified Linux distributions), makes the operating system, office suite and antivirus optional where valid licences are already held, and uses TCO for evaluating printers. The priority covers routine desktop utilities only, not information systems or the choice between open-source and proprietary solutions in general; there is no comparative-assessment rule. Whether the published Order 36/2025 (and any adopted amendment) contains this priority is not verified: treat the content as unverified against the published text."
+    },
+    {
+      "id": "MD-STD-2023",
+      "title": "Strategia de transformare digitală a Republicii Moldova pentru anii 2023-2030",
+      "citation": "Hotărârea Guvernului nr. 650/2023 (Monitorul Oficial 2023, nr. 383-386, art. 900: taken from secondary search results, not checked in the gazette; the English text read does not state the approving act); English version published by the Ministry of Economic Development and Digitalization",
+      "type": "policy",
+      "binding": "policy",
+      "status": "in-force",
+      "in_force_from": null,
+      "url": "https://mded.gov.md/wp-content/uploads/2023/11/STD_EN.pdf",
+      "official_language": "ro",
+      "consulted": "2026-12-27",
+      "provision": "English version on the ministry's site read by keyword; the Romanian text in the gazette was not opened. Situation analysis: 'There is not much awareness regarding the use of open-source technologies around government procurement, indicating a gap and potential barrier in terms of the opportunity to expand the local ICT sector.' Strategy implementation considerations (Chapter IV, Section 1, points 4-5): agile delivery 'while reusing existing platforms and off-the-shelf services'; private companies as implementation partners through public procurement of government information systems and, where possible, open APIs. Objective on cyber security: security requirements in the development and/or procurement of software and hardware used for critical services. The strategy sets no open-source priority and no comparative assessment duty."
+    },
+    {
+      "id": "MD-HCC45-2022",
+      "title": "Hotărârea Curții de Conturi nr. 45/2022 cu privire la Raportul auditului performanței „Sistemele informaționale implementate în sectorul public contribuie la un management eficient și sigur al documentelor?”",
+      "citation": "Hotărârea Curții de Conturi nr. 45 din 25.08.2022, Monitorul Oficial nr. 284-290 din 16.09.2022, Partea I, act nr. 40",
+      "type": "audit",
+      "binding": "soft-law",
+      "status": "in-force",
+      "in_force_from": null,
+      "url": "https://monitorul.gov.md/ro/monitorul/view/pdf/2552/part/1",
+      "official_language": "ro",
+      "consulted": "2026-12-27",
+      "provision": "Decision read in the gazette (pp. 58-59); the annexed audit report itself was not opened (ccrm.md returned HTTP 403). Findings: actions to implement an integrated electronic document management system did not produce the expected results; the audit found several deficiencies in the normative framework for ICT; in the absence of a common system, public authorities implemented different information systems and services bought from various economic operators and from STISC, with deficiencies in implementation, use and management, including against the mandatory minimum cyber security requirements. Causes named include insufficient monitoring and control by the responsible authorities and an imperfect regulatory framework. The decision and report were sent to Parliament, the Government and the audited bodies for implementation of the recommendations."
+    },
+    {
+      "id": "MD-PRACTICE-SPEC-2026",
+      "title": "Caiet de sarcini for a state information system, version 2.0, revised following AGE opinion nr. 3011-598 of 08.06.2026 (published in the MTender procurement system)",
+      "citation": "Caiet de sarcini of the Ministry of Culture for the information system 'Registrul circulației bunurilor culturale mobile' (SI RCBCM), v2.0, 2026, published on storage.mtender.gov.md",
+      "type": "other",
+      "binding": "policy",
+      "status": "in-force",
+      "in_force_from": null,
+      "url": "https://storage.mtender.gov.md/get/f3b7025c-3c32-433a-b679-0363eba3729a-1781790996203",
+      "official_language": "ro",
+      "consulted": "2026-12-27",
+      "provision": "Evidence of practice, not a legal text. The specification states that it was fully revised on the basis of an AGE opinion issued under the HG 544/2019 Methodology and lists the points of the opinion it implements. It requires: compliance of the proposed stack with the *Stiva tehnologică guvernamentală* (STG, government technology stack), deviations only with documented justification and written AGE approval; hosting, build and deployment only on MCloud; data exchange only through MConnect; transfer of all intellectual property rights in the software created to the beneficiary; delivery of the complete source code to the government repository; a licensing policy for third-party dependencies 'conform STG §8' (permissive licences preferred, copyleft licences only with prior written approval, proprietary libraries that create vendor lock-in excluded); a software bill of materials; acceptance against the checklist of the AGE *Cadrul de acceptanță și guvernanță pentru sistemele informaționale de stat* (43 criteria) and an exit procedure. The specification itself describes both reference documents as drafts: 'Stiva tehnologică guvernamentală (STG, proiect, PMDU-002) – comunicată prin Scrisoarea AGE nr. 3004-410 din 20.05.2026' and 'Cadrul de acceptanță și guvernanță pentru sistemele informaționale de stat (proiect, v3.1, AGE)' with its Annex B checklist of 43 criteria. It also excludes a proprietary DBMS for this new system (PostgreSQL as 'Golden Path', MariaDB as accepted alternative); copyleft dependencies need the prior written approval of the beneficiary. The STG and the acceptance framework themselves were not found on an official site."
+    }
+  ],
+  "analysis": {
+    "scope_and_addressees": "The ICT-specific rules bind the central executive only. HG 544/2019 (pt. 4; Methodology pt. 2) and HG 128/2014 pt. 4 apply to ministries, other central administrative authorities subordinate to the Government, the State Chancellery, the bodies in their remit (subordinate authorities, deconcentrated services, public institutions and state enterprises they founded) and autonomous public bodies subordinate to or founded by the Government. They apply to every ICT purchase whatever its type, method or funding source, including grants and donations (Methodology pts. 2-3); there is no value threshold, only four risk categories that change how closely AGE is involved (above MDL 10 million down to below MDL 500,000).\n\nAuthorities autonomous from the Government and local public administration are outside the binding scope: HG 414/2018 pt. 23 only recommends that they coordinate with AGE. Procurement law (Law 131/2015 until 31 December 2026, Law 325/2025 from 1 January 2027) and Law 142/2018 on interoperability apply to all contracting authorities and public bodies respectively. Under HG 414/2018 pt. 19 the systems of the Ministry of Finance, the Ministry of Internal Affairs, the Ministry of Defence and the Public Services Agency are excepted from the transfer of technical administration to STISC; whether they are also treated differently under HG 544/2019 was not identified.",
+    "core_obligation": "Sequence under HG 544/2019 as detailed by the AGE practical guide of 2022: (1) the ICT budget proposal is submitted on a standard form and needs a positive AGE opinion before the Ministry of Finance accepts it (decision pts. 3-5); (2) an annual general ICT procurement plan covering all purchases is coordinated with and approved by AGE and published (pt. 4(4)-(5)); (3) before each purchase is launched the body coordinates its opportunity with AGE, which decides and recommends on the justification (Methodology pt. 8(2)); (4) the tender documentation (notice, specification, qualification criteria, terms of reference) is coordinated with AGE (pt. 8(3)); (5) for risk categories I-III an AGE representative sits in the procurement working group (pt. 8(4)); (6) contract execution is monitored and the deliverables, expressly including the source code and full technical documentation, are registered following AGE instructions (pt. 8(6)-(7), pt. 5(4)).\n\nThis is a justification and approval regime, not a comparison of alternatives. The texts read do not require the buyer to compare existing, reusable, open-source and proprietary solutions or to compute total cost of ownership for software. The reuse element is infrastructural: systems must be hosted on MCloud and no own server infrastructure or related licences may be bought (HG 128/2014 pt. 4), public bodies must exchange data through the interoperability platform (Law 142/2018 art. 6(3)), and the guide asks bodies to give priority to integration with the Government's shared systems (guide pt. 20). No general open-source priority, 'public money, public code' rule or public catalogue of reusable government software was identified. The only open-source preference found is narrow and unverified: Ministry of Finance drafts of the 2025 joint order on workstation rules (Order 36/2025, implementing HG 544/2019 pt. 2(4)) say that public authorities 'vor prioritiza' free software ('soluții software gratuite', in the 2026 draft 'gratuite (open source)') for routine utilities such as file compression, document conversion, web browsing and PDF or image viewing, subject to security and central-administration conditions; whether the published order contains this was not checked; the 2023-2030 digital transformation strategy itself records low awareness of open-source technologies in government procurement.",
+    "binding_force": "HG 544/2019, HG 128/2014 and HG 414/2018 are Government decisions, binding on the central bodies listed and adopted under the Law on the Government; Law 142/2018 and the procurement laws are acts of Parliament. The AGE practical guide is an order of the director of a public institution and works as administrative guidance on how AGE applies the Methodology.\n\nConsequences of non-compliance are administrative and financial rather than contractual: the Ministry of Finance finances only ICT budget proposals with a positive AGE opinion (HG 544/2019 pt. 3) and, according to the guide (pts. 53-54), registers only ICT procurement contracts coordinated with AGE; where the procedure is not followed or recommendations are ignored AGE reports to the State Chancellery and the responsible authorities (Methodology pt. 9); the State Chancellery supervises execution (decision pt. 8). No rule making a non-coordinated contract void was identified. The legal basis of the contract-registration consequence beyond the guide was not verified.",
+    "justification_and_exceptions": "The justification is the argued opportunity and necessity of the purchase, examined by AGE against the objectives of HG 544/2019 and procurement law; AGE may issue a positive opinion, a negative opinion or an opinion with recommendations or reservations, and the body may ask for a re-examination (guide pts. 50-52). The checklist of criteria is to be approved by joint order of AGE, the Ministry of Finance and the Public Procurement Agency and to be public (HG 544/2019 pt. 5(2)); it was not found.\n\nExceptions identified: hosting on MCloud applies 'except in cases expressly provided for in normative acts' (HG 128/2014 pt. 4(1)); the interoperability-platform duty does not apply to financial supervision, defence, state security, public order and anti-corruption bodies where special legislation applies (Law 142/2018 art. 6(3)). HG 544/2019 itself contains no exemption for defence or security purchases in the text read. In procurement law, direct negotiation for technical reasons or exclusive rights is allowed only where no reasonable alternative or substitute exists and the lack of competition is not the result of an artificial narrowing of the procurement (Law 325/2025 art. 32(5), from 2027).",
+    "oversight_and_enforcement": "AGE (a public institution) coordinates, issues opinions, takes part in working groups and monitors contracts; the State Chancellery supervises; the Ministry of Finance enforces through budget approval and contract registration; the Public Procurement Agency co-signs the implementing orders. AGE is also the competent authority for interoperability (Law 142/2018 art. 7). STISC owns and operates MCloud and administers state information systems.\n\nAudit: Court of Accounts Decision 45/2022 (performance audit of document-management information systems) found that, lacking a common system, authorities bought different systems from various operators, and pointed to deficiencies in the ICT normative framework and insufficient monitoring by the responsible authorities. A follow-up report (Court of Accounts Decision 52/2024) is reported in search results to say that gaps in the framework for coordinating ICT procurement keep earlier problems unresolved; it could not be opened and is not relied on. Case law: no decision of the National Agency for the Resolution of Complaints or of the courts on software specifications was read (the agency's site could not be reached).",
+    "interplay_with_procurement_law": "Moldova is an EU candidate country and approximates Directive 2014/24/EU. Law 131/2015 states that it transposes the Directive; Law 325/2025, in force from 1 January 2027, states that it partially transposes it and lists the transposed articles. Preliminary market consultation (Directive art. 40) is an option in both: Law 131/2015 art. 38 and Law 325/2025 art. 40 use 'are dreptul' (has the right). Under art. 38(4) of the 2015 law the Ministry of Finance approves the procedure; a 2019 ministry draft instruction recommends consultation for purchases of high technical, financial or contractual complexity or in fields of rapid technological progress, but the adopted text was not verified. Prior involvement of candidates (Directive art. 41) is in Law 325/2025 art. 41. Technical specifications (Directive art. 42) are in Law 131/2015 art. 37 and Law 325/2025 art. 42: functional or performance requirements, standards with 'or equivalent', no brand, patent or source references unless unavoidable, and the option to require transfer of intellectual property rights. Life-cycle costing (Directive art. 68) is in Law 325/2025 art. 68 as an option, with tools to be set by the Government.\n\nThe ICT coordination regime sits in front of the procurement procedure: AGE reviews opportunity and tender documents before the notice is published and the guide (pts. 35-38) tells bodies to draft under the procurement law and the standard documentation of the Ministry of Finance. HG 544/2019 refers to Law 131/2015; how it will be aligned with Law 325/2025 from 2027 was not identified (art. 90(3) of the new law requires the Government to align its acts).",
+    "regional_and_local_level": "Moldova is a unitary state. Local public authorities are contracting authorities under the procurement law but are outside HG 544/2019 and HG 128/2014; they are only recommended to coordinate the creation of information systems with AGE (HG 414/2018 pt. 23) and to follow the workstation rules (Ministry of Finance drafts of Order 36/2025). No rule of the autonomous territorial unit of Găgăuzia on software purchasing was searched or identified, and the Transnistrian region was not covered. This is a research gap, not a negative finding.",
+    "practice_and_evidence": "The regime is applied in practice. Public bodies publish annual ICT procurement plans that follow the headings of the AGE guide (for example the 2026 plan of the State Agency on Intellectual Property and plans of STISC and ministries seen in search results). A 2026 tender specification for a state information system, published in the MTender system, says it was fully rewritten after an AGE opinion under HG 544/2019 and shows what AGE now asks for: compliance with a government technology stack, hosting only on MCloud, integration through MConnect, transfer of all intellectual property rights and of the full source code to a government repository, a licensing policy that prefers permissive open-source licences and excludes proprietary libraries creating vendor lock-in, a software bill of materials, acceptance against an AGE checklist and an exit procedure. These documents (the government technology stack and the acceptance and governance framework for state information systems) appear to be the closest thing to an open-standards and anti-lock-in policy, but they were seen only through that specification and their legal status is unknown.\n\nNot found: a public catalogue of reusable government software or source code, published AGE opinions, statistics on negative opinions, and the report on the first six months of HG 544/2019 required by pt. 7 of the decision. The Court of Accounts decision of 2022 is evidence that, at least in document management, fragmented purchasing of different systems persisted after 2019."
+  },
+  "open_questions": [
+    "legis.md (official consolidated legislation, Ministry of Justice) returned HTTP 403 (Cloudflare challenge) to curl and WebFetch for every document; Wayback Machine captures of legis.md pages are empty JavaScript shells. All legal texts were therefore read in the original Monitorul Oficial issues (monitorul.gov.md), not in consolidated form: check on legis.md the current wording and amendments of HG 544/2019 (doc_id=118946), HG 414/2018 (doc_id=128904), HG 128/2014 (doc_id=126457), Law 131/2015 (doc_id=131046) and Law 142/2018 (doc_id=129134).",
+    "Law 467/2003 cu privire la informatizare și la resursele informaționale de stat (arts. 7^6 and 22 are cited by the AGE guide for the duty to approve a concept and regulation for each state information system) and HG 562/2006 on creating state automated information systems were not read; check for rules on ownership of software, documentation and source code.",
+    "Find the published Lista de verificare (joint order of AGE, Ministry of Finance and Public Procurement Agency under HG 544/2019 pt. 5(2)) and the standard budget form and procurement plan model (pt. 2(2)-(3)).",
+    "Locate the official text and legal status of the Stiva tehnologică guvernamentală (STG, including its §8 licensing policy) and of the AGE Cadrul de acceptanță și guvernanță pentru sistemele informaționale de stat; they were seen only as referenced in a 2026 tender specification. Not found on egov.md (site search) or by web search. The 2026 specification calls both documents drafts ('proiect'; STG PMDU-002 sent with AGE letter nr. 3004-410 of 20.05.2026; acceptance framework v3.1): check whether they were adopted and by which act.",
+    "Read the published Order 36/2025 (Monitorul Oficial 2025, nr. 237-240, art. 335; legis.md doc_id=148472): confirm whether it contains the priority for free (open-source) software for routine utilities found in both Ministry of Finance drafts, and whether the 2026 draft annex (TCO, vendor-neutral specifications, 'soluții software gratuite (open source)') was adopted.",
+    "Confirm whether the Ministry of Finance instruction on market consultation under Law 131/2015 art. 38(4) was adopted (only a 2019 draft on mf.gov.md was read) and what replaces it under Law 325/2025.",
+    "Court of Accounts: the audit report annexed to Decision 45/2022 and the follow-up Decision 52/2024 with its report could not be opened (ccrm.md and gov.md returned HTTP 403). Read them for findings on coordination of ICT procurement, source-code handover and supplier dependence.",
+    "Secondary legislation implementing Law 325/2025 from 1 January 2027 (procedures below the thresholds, life-cycle costing tools, alignment of HG 544/2019) was not identified; gov.md, parlament.md, tender.gov.md and cancelaria.gov.md returned HTTP 403.",
+    "HG 153/2021 (Registrul resurselor și sistemelor informaționale de stat), HG 822/2020 and HG 823/2020 (follow-up to the inventory of systems and data centres), HG 677/2025 and HG 562/2025 (cited in the 2026 specification for the unitary design model and security by design) were not read.",
+    "Romanian text of the Digital Transformation Strategy 2023-2030 (HG 650/2023) and its 2025-2027 implementation programme: check for actions on open source, reuse or procurement; only the English version on mded.gov.md was read.",
+    "Case law of the National Agency for the Resolution of Complaints (ansc.md, no connection) and of the courts on brand-specific or restrictive software specifications; the Cybersecurity Law 48/2023 and cloud or data-localisation rules for systems outside MCloud; rules of Găgăuzia and of large municipalities."
+  ],
+  "confidence": "medium",
+  "sources": [],
+  "new_sources": [
+    {
+      "id": "MD1",
+      "type": "Legislation",
+      "title": "HG nr. 544/2019 on ICT procurement organisation, with the Methodology for coordinating ICT procurement (Monitorul Oficial nr. 346-351, 22.11.2019, art. 856, pp. 67-70)",
+      "url": "https://monitorul.gov.md/ro/monitorul/view/pdf/2164",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "MD2",
+      "type": "Guidance",
+      "title": "AGE Order nr. 3005-59 of 26.07.2022 approving the practical guide for applying the ICT procurement coordination Methodology",
+      "url": "https://www.egov.md/sites/default/files/document/attachments/ordin_ip_age_nr.3005-59_din_26.07.2022_aprobare.ghid_.practic.aplicare.metodologie.coordonare.achizitii.tic_.signed.pdf",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "MD3",
+      "type": "Legislation",
+      "title": "HG nr. 414/2018 on consolidation of public-sector data centres and administration of state information systems, with Annex 2 amending HG nr. 128/2014 on MCloud (Monitorul Oficial nr. 157-166, 18.05.2018, art. 474, pp. 126-142)",
+      "url": "https://monitorul.gov.md/ro/monitorul/view/pdf/2040",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "MD4",
+      "type": "Legislation",
+      "title": "Legea nr. 325/2025 privind achizițiile publice (Monitorul Oficial nr. 76-79, 12.02.2026, art. 39; in force 1 January 2027)",
+      "url": "https://monitorul.gov.md/ro/monitorul/view/pdf/3229/part/1",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "MD5",
+      "type": "Legislation",
+      "title": "Legea nr. 131/2015 privind achizițiile publice, republished (Monitorul Oficial nr. 424-429, 16.11.2018, art. 666)",
+      "url": "https://monitorul.gov.md/ro/monitorul/view/pdf/2077",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "MD6",
+      "type": "Legislation",
+      "title": "Legea nr. 142/2018 cu privire la schimbul de date și interoperabilitate (Monitorul Oficial nr. 295-308, 10.08.2018, art. 452)",
+      "url": "https://monitorul.gov.md/ro/monitorul/view/pdf/2060",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "MD7",
+      "type": "Audit",
+      "title": "Hotărârea Curții de Conturi nr. 45/2022, performance audit of document-management information systems in the public sector (Monitorul Oficial nr. 284-290, 16.09.2022)",
+      "url": "https://monitorul.gov.md/ro/monitorul/view/pdf/2552/part/1",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "MD8",
+      "type": "Policy",
+      "title": "Republic of Moldova Digital Transformation Strategy 2023-2030, English version (Ministry of Economic Development and Digitalization)",
+      "url": "https://mded.gov.md/wp-content/uploads/2023/11/STD_EN.pdf",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "MD9",
+      "type": "Draft legislation",
+      "title": "Ministry of Finance, draft joint order amending Order nr. 36/2025 on technical requirements and minimum configurations of public-sector workstations (2026)",
+      "url": "https://mf.gov.md/sites/default/files/Ordin%20modificare%20OMF%2036-2025%20%28AAP-AGE%29.docx",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "MD10",
+      "type": "Draft legislation",
+      "title": "Ministry of Finance, draft joint order approving the rules on profiling of public-sector workstations (14.03.2025)",
+      "url": "https://mf.gov.md/sites/default/files/Ordin%20MF-AAP-EGov%2014.03.2025.docx",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "MD11",
+      "type": "Draft legislation",
+      "title": "Ministry of Finance, draft order and instruction on organising market consultation under Law 131/2015 art. 38 (2019)",
+      "url": "https://www.mf.gov.md/sites/default/files/Proiect%20Ordinului%20MF%20Consultarea%20pie%C8%9Bei.docx",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "MD12",
+      "type": "Practice",
+      "title": "Tender specification for a state information system, v2.0, revised following AGE opinion nr. 3011-598 of 08.06.2026 (MTender document store)",
+      "url": "https://storage.mtender.gov.md/get/f3b7025c-3c32-433a-b679-0363eba3729a-1781790996203",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "MD13",
+      "type": "Practice",
+      "title": "State Agency on Intellectual Property, ICT procurement plan for 2026 (structured by the points of the AGE practical guide)",
+      "url": "https://agepi.md/sites/default/files/2026/01/plan_achizitii_tic_2026.pdf",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "MD14",
+      "type": "Official portal",
+      "title": "e-Governance Agency, legislation pages (laws, Government decisions, acts of authorities, AGE orders) used to identify the applicable framework",
+      "url": "https://www.egov.md/ro/legislatie/hotarari-de-guvern",
+      "consulted": "2026-12-27"
+    }
+  ]
+}

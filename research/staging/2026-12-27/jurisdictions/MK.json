@@ -1,0 +1,268 @@
+{
+  "code": "MK",
+  "name": "North Macedonia",
+  "status": "agent-draft",
+  "last_verified": "2026-12-28",
+  "categories": [
+    "B",
+    "D"
+  ],
+  "summary": "North Macedonia (EU candidate country) has no rule identified that requires a comparative assessment of software alternatives, a reuse check or open-source priority before buying software. The Public Procurement Act (Закон за јавните набавки, 2019, aligned with Directive 2014/24/EU) offers only an optional pre-notice check, Art. 76 претходна проверка на пазарот, carried out as a технички дијалог on the draft tender documentation, plus neutral technical specifications (Art. 82), an optional transfer of intellectual property rights (Art. 81(7)) and a ban on price-only award for software development services (Art. 99(5)). The binding digital layer is interoperability: mandatory use of the national interoperability platform (МИМ) and a 2020 rulebook whose standards include preference for open specifications and not imposing specific technological solutions; from 2026 the network-security law adds a register of high-risk ICT products excluded from procurement. Reuse of digital solutions and a register and catalogue of open-source solutions are only planned in the ICT strategy SMART/MK 2030 (legal amendments scheduled for 2026, repository for 2027).",
+  "existing_entry_check": {
+    "verdict": "uncertain",
+    "notes": "new jurisdiction, no matrix row yet",
+    "proposed_text": "Public Procurement Act 2019: optional pre-notice market check as a technical dialogue on the draft tender documents (Art. 76), neutral technical specifications (Art. 82), no price-only award for software development (Art. 99(5)). Binding interoperability rules prefer open specifications and technology neutrality. No software-specific comparison or reuse duty identified; reuse rules and an open-source register are planned (SMART/MK 2030)."
+  },
+  "instruments": [
+    {
+      "id": "MK-ZJN-2019",
+      "title": "Public Procurement Act, Arts. 2, 40, 76, 79, 81, 82, 99, 129 (editorially consolidated text including Law 271/26)",
+      "citation": "Закон за јавните набавки, Службен весник на РМ бр. 24/19 и Службен весник на РСМ бр. 87/21, 14/25, 183/26 (Constitutional Court decision У.бр. 64/25), 212/26 и 271/26; редакциски пречистен текст published by the Public Procurement Bureau (Биро за јавни набавки), December 2026",
+      "type": "statute",
+      "binding": "binding",
+      "status": "in-force",
+      "in_force_from": "2019-04-01",
+      "url": "https://www.bjn.gov.mk/wp-content/uploads/2026/12/%D0%97%D0%88%D0%9D-%D0%A0%D0%B5%D0%B4%D0%B0%D0%BA%D1%86%D0%B8%D1%81%D0%BA%D0%B8-%D0%BF%D1%80%D0%B5%D1%87%D0%B8%D1%81%D1%82%D0%B5%D0%BD-%D1%82%D0%B5%D0%BA%D1%81%D1%82-%D1%81%D0%BE-%D0%B8%D0%B7%D0%BC%D0%B5%D0%BD%D0%B0-%D0%BD%D0%B0-%D0%97%D0%88%D0%9D-271-26.pdf",
+      "official_language": "mk",
+      "consulted": "2026-12-27",
+      "provision": "The original text (Official Gazette 24 of 1.2.2019) states in its footnote that the Act is aligned (*усогласување*) with Directives 2014/24/EU, 2014/25/EU and 2007/66/EC; Art. 192: in force on the eighth day after publication, applied from 1 April 2019 (date used in in_force_from). Art. 76 *Претходна проверка на пазарот* (preliminary market check): the contracting authority 'може' (may), after the procurement decision and before publishing the contract notice, hold a *технички дијалог* (technical dialogue) with economic operators by publishing the planned tender documentation in the electronic procurement system (ЕСЈН), letting any interested operator submit proposals and comments electronically or at a joint meeting, and examining them and, if acceptable, implementing them (para. 1); the procurement commission draws up minutes with a short description of the proposals and reasons for those not accepted, the minutes are part of the procedure file (para. 2) and are sent through ЕСЈН within three days to the operators that commented (para. 3). Art. 79(2): holding the technical dialogue is a task of the procurement commission. Art. 129(6): the procedure file contains the minutes of the technical dialogue. Art. 81(7): the authority may state in the tender documentation whether it will require transfer of intellectual property rights. Art. 82 *Технички спецификации*: the subject must be described clearly, completely and neutrally so that tenders are comparable (para. 1); specifications must give equal access and not unjustifiably obstruct competition (para. 6); they are set by performance or functional requirements or by reference, in order, to Macedonian standards transposing European standards, European technical approvals, common technical specifications, international standards, each with 'или еквивалентно' (para. 7); no reference to a specific make, process, trade mark, patent, type or origin with the aim of favouring or eliminating operators or goods (para. 8), except exceptionally with 'or equivalent' (para. 9). Art. 99(5): in procedures for services of software development (*услуги за изработка на софтвер*), architectural, engineering, translation and consultancy services, price may not be the sole award criterion. Art. 40(1) as replaced by Law 271/26: the Act applies from EUR 2,000 (goods, services) and EUR 10,000 (works, special services) in the classic sector. No article on software, open source, reuse or a comparative assessment of alternatives was found by keyword search of the whole text ('софтвер' occurs only in Art. 99(5) and in the rules on electronic means)."
+    },
+    {
+      "id": "MK-ZJN-271-2026",
+      "title": "Act amending the Public Procurement Act (November 2026)",
+      "citation": "Закон за изменување и дополнување на Законот за јавните набавки, Службен весник на РСМ бр. 271 од 19.11.2026",
+      "type": "statute",
+      "binding": "binding",
+      "status": "in-force",
+      "in_force_from": "2026-11-27",
+      "url": "https://www.bjn.gov.mk/wp-content/uploads/2026/11/Izmena-na-ZJN-271-26.pdf",
+      "official_language": "mk",
+      "consulted": "2026-12-27",
+      "provision": "Adopted 13 November 2026, published 19 November 2026, in force on the eighth day after publication (Art. 20); some provisions apply from 1 January 2027 (Art. 19). Changes thresholds (Art. 40), small-value procurement, certification wording (Arts. 46, 80), simplifies Art. 81(3) and inserts Art. 99-a: an authority planning more than three procurements above EUR 130,000 in a year must conclude at least three of them with the best price-quality ratio criterion. It does not amend Art. 76 (market check) or Art. 82 (technical specifications)."
+    },
+    {
+      "id": "MK-MIM-STANDARDS-2020",
+      "title": "Rulebook on the interoperability standards of the Macedonian Information Highway (МИМ) and on information-system security standards and rules, Art. 3",
+      "citation": "Правилник за стандардите за интероперабилност на македонската информациска магистрала и стандардите и правилата за безбедност на информациските системи [...], Службен весник на РСМ бр. 175 од 1.7.2020 (minister for information society and administration, on the basis of Arts. 9(2) and 32(2)-(3) of the Act on Electronic Management and Electronic Services)",
+      "type": "regulation",
+      "binding": "binding",
+      "status": "in-force",
+      "in_force_from": "2020-07-02",
+      "url": "https://portal.mdt.gov.mk/post-body-files/zakoni-mdt-file-VihS.pdf",
+      "official_language": "mk",
+      "consulted": "2026-12-27",
+      "provision": "Art. 3: interoperability 'подразбира почитување на следните стандарди' (means respecting the following standards), among them: *ненаметнување на конкретни технолошки решенија* on users, bodies and other subjects when providing electronic services (not imposing specific technological solutions); use of technological solutions that allow efficient and effective use of available resources; developing interfaces to the databases held and giving access to other bodies under the law; facilitating semantic interoperability and encouraging the sharing of results on different platforms; documenting the processes for providing electronic services and sharing them with other bodies; *претпочитување на отворени спецификации* (preference for open specifications) when providing electronic services, taking into account functional needs, maturity and market support; active participation in standardisation. Arts. 4 onward: architecture of МИМ (central communication server, communication client), exchange of structured documents in XML. The text is worded as principles for electronic services; it contains no procedure, evidence requirement or sanction tied to software purchasing, and does not mention open-source software. Art. 18: in force on the day after publication in the Official Gazette (1.7.2020), hence in_force_from 2020-07-02."
+    },
+    {
+      "id": "MK-ZEUEU-2019",
+      "title": "Act on Electronic Management and Electronic Services, Arts. 1, 9, 16, 31-35, 42-в, 42-г, 43, 52",
+      "citation": "Закон за електронско управување и електронски услуги, Службен весник на РСМ бр. 98 од 21.5.2019, amended by бр. 244/19 and бр. 3/25",
+      "type": "statute",
+      "binding": "binding",
+      "status": "in-force",
+      "in_force_from": null,
+      "url": "https://portal.mdt.gov.mk/post-body-files/zakoni-mdt-file-1jJW.pdf",
+      "official_language": "mk",
+      "consulted": "2026-12-27",
+      "provision": "Art. 1: applies to state administration bodies and local self-government units (*органи*), and to courts, prosecutors, bodies with public powers and providers of services of public interest (*други субјекти*) when exchanging electronic data and documents and providing electronic services. Art. 9(1): bodies and other subjects 'се должни' (must) use the national interoperability platform МИМ (*Македонска информациска магистрала*) for exchanging electronic documents and data; 9(2): the minister prescribes the МИМ interoperability standards. Art. 16: providers of electronic services meet minimum technical requirements and standards prescribed by the minister. Art. 31: unified nomenclatures. Art. 32: information-security measures and standards. Art. 34: the ministry keeps a list of legal persons that check interoperability of information systems and prescribes interoperability certificates (*сертификат за интероперабилност*). Art. 35: the ministry checks the security and interoperability of the information systems that bodies use to communicate through the common environment. Art. 43: supervision by the ministry; Arts. 45-47: fines. Art. 52: in force on the eighth day after publication, applied within three months. The 2025 amendment (Official Gazette 3/25) replaces the Ministry of Information Society and Administration by the Ministry of Digital Transformation, retitles Chapter 6 'supervision and inspection supervision', changes the fines (Arts. 45-47, new Art. 47-а), adds an electronic-exam chapter (Arts. 42-а, 42-б) and inserts Chapter 5-б: Art. 42-в, the Government adopts, on the minister's proposal and within 10 days of the budget, an Annual Digitalisation Programme (*Годишна програма за дигитализација*) listing databases to be digitalised, state administration bodies and Government-founded public enterprises that must connect to МИМ and be certified, and services to be put on the national portal; those bodies and enterprises send the ministry, by 31 August, information on the status of their databases, services, information and communication systems and IT equipment; Art. 42-г, institutions report on implementation and the ministry sends the Government a consolidated report and a list of institutions whose funded activities were not carried out, for determining the responsibility of their heads. The Act, as amended, has no provision on software procurement, reuse of software, open source or prior approval of ICT purchases (keyword search of the 2019 text and of the 3/25 amendment)."
+    },
+    {
+      "id": "MK-MIN-TECH-2019",
+      "title": "Rulebook on minimum technical requirements and standards for providing electronic services",
+      "citation": "Правилник за минималните технички барања и стандарди за обезбедување на електронски услуги, Службен весник на РСМ бр. 263 од 20.12.2019",
+      "type": "regulation",
+      "binding": "binding",
+      "status": "in-force",
+      "in_force_from": "2019-12-21",
+      "url": "https://portal.mdt.gov.mk/post-body-files/zakoni-mdt-file-0OSh.pdf",
+      "official_language": "mk",
+      "consulted": "2026-12-27",
+      "provision": "Art. 2: providers of electronic services apply technical requirements and standards on character encoding, compression, secure message exchange (HTTPS or another protocol), encryption of XML-based messages and electronic signing of PDF and XML documents. Arts. 3-4: requirements for the user interface. PDF, XML or another format is used for electronic services. No rule on software licensing, source code or reuse. Art. 7: in force on the day after publication (20.12.2019), hence in_force_from 2019-12-21; Art. 6 repeals the 2010 rulebook (Official Gazette 83/10)."
+    },
+    {
+      "id": "MK-ZBMIS-2025",
+      "title": "Act on Security of Network and Information Systems, Arts. 9(6) and 36",
+      "citation": "Закон за безбедност на мрежни и информациски системи, Службен весник на РСМ бр. 135 од 4.7.2025",
+      "type": "statute",
+      "binding": "binding",
+      "status": "in-force",
+      "in_force_from": "2026-01-01",
+      "url": "https://portal.mdt.gov.mk/post-body-files/zakoni-mdt-file-I4ez.pdf",
+      "official_language": "mk",
+      "consulted": "2026-12-27",
+      "provision": "Aligned with Directive (EU) 2022/2555 (footnote). Final provision: in force on the eighth day after publication, applied from 1 January 2026 (date used in in_force_from). Art. 36(1): the ministry sets security standards for network and information systems aligned with EU and international standards, and implementation guidance; 36(2): the ministry, with the Ministry of Finance - Public Procurement Bureau, prepares model technical specifications for the procurement of network and information systems aligned with international standards; 36(3): on the basis of the guidance the ministry establishes and keeps a *Регистар на ИКТ-услуги, ИКТ-системи и ИКТ-производи и нивни производители со висок ризик* (register of high-risk ICT services, systems, products and their manufacturers) which 'нема да се земаат во предвид, односно се исклучуваат при постапките за јавни набавки' (are excluded in public procurement procedures). Art. 9(6): public-sector institutions may not conclude public contracts with the foreign service providers referred to in Art. 9(1) that have not designated a representative in the Republic. Whether the register and the model specifications exist yet was not verified."
+    },
+    {
+      "id": "MK-SMART-MK-2030",
+      "title": "ICT Development Strategy SMART/MK 2030 with action plan, measures M 1.2.3 and M 3.1.7",
+      "citation": "Стратегија за развој на ИКТ: СМАРТ/МК 2030, Министерство за дигитална трансформација (PDF dated October 2025)",
+      "type": "policy",
+      "binding": "policy",
+      "status": "in-force",
+      "in_force_from": null,
+      "url": "https://portal.mdt.gov.mk/post-body-files/strategija-za-razvoj-na-ikt-smart-mk-2030-file-mBdU.pdf",
+      "official_language": "mk",
+      "consulted": "2026-12-27",
+      "provision": "Diagnosis (section 2.3): institutions and municipalities, lacking clear guidance, develop similar systems in parallel or prepare inadequate and unclear technical specifications, which leads to purchasing incompatible systems; fragmented development and ICT purchasing wastes resources; the Ministry of Digital Transformation is competent under the Act on the Organisation and Operation of State Administration Bodies for a register of the information and communication systems and IT equipment of state administration bodies, but that central register 'сé уште не е воспоставена' (has not yet been established). Action plan, measure M 3.1.7 *Ре-употреба на дигитални решенија* (reuse of digital solutions): A 3.1.7.1 analysis of the legal framework to determine the institution that coordinates reuse in the public sector (Q4 2025 - Q1 2026); A 3.1.7.2 preparation of legal amendments establishing competence and the possibilities/obligations for reuse of digital solutions for state administration bodies (Q1-Q3 2026); A 3.1.7.3 register of digital solutions and open-source solutions (*решенија со отворен код*) for state administration bodies (Q3-Q4 2026); A 3.1.7.4 online repository and catalogue of digital solutions, software components and open-source software available to state bodies and interested public institutions (Q1 2027); indicator: number of solutions in the repository, baseline 2025 = 0, target 2027 > 10. Measure M 1.2.3: preparation of a legal solution for 'Cloud-first' policies (Q2-Q4 2026), feasibility study and national government cloud centre. Interoperability: analysis of upgrading or replacing the present platform towards open standards, aligned with the European Interoperability Framework. The date of adoption by the Government was not found in the text read."
+    },
+    {
+      "id": "MK-DZR-2023",
+      "title": "State Audit Office, Annual report on audits and operations for 2023, section 5.6 (information systems, security and data protection)",
+      "citation": "Државен завод за ревизија, Годишен извештај за извршените ревизии и за работата на Државниот завод за ревизија за 2023 година, точки 5.6.1 и 5.6.2",
+      "type": "audit",
+      "binding": "soft-law",
+      "status": "in-force",
+      "in_force_from": null,
+      "url": "https://dzr.mk/sites/default/files/dzr/doc/izvestai/Godisen_izvestaj_MKD_2023.pdf",
+      "official_language": "mk",
+      "consulted": "2026-12-27",
+      "provision": "5.6.1, performance audit 'Effectiveness of the national e-services portal': competent bodies are only partly committed to digital transformation; digitalisation is slow (140 laws not yet aligned with the digitalisation package); institutions lack experienced IT staff; MKD 829,167 thousand were spent on developing and maintaining the national portal, 112,657 registered users and 64,700 requested e-services give a cost of MKD 12,815 per delivered e-service. 5.6.2, performance audit on protection of critical information systems: no efficient and complete protection; no ICT strategy in force since 2017 and no cybersecurity strategy since 2022 at the time of the audit. Only the summaries in the annual report were read (two-column PDF, partly garbled in text extraction); no finding on software licensing, source-code ownership, reuse or supplier dependence was seen in these summaries."
+    },
+    {
+      "id": "MK-OSOR-2025",
+      "title": "Open Source Software Country Intelligence Report: Republic of North Macedonia, 2025 (secondary source)",
+      "citation": "OSOR (European Commission, Interoperable Europe), country intelligence report updated November 2025",
+      "type": "other",
+      "binding": "policy",
+      "status": "in-force",
+      "in_force_from": null,
+      "url": "https://interoperable-europe.ec.europa.eu/sites/default/files/inline-files/osor-country-report-north-macedonia-2025.pdf",
+      "official_language": "en",
+      "consulted": "2026-12-27",
+      "provision": "Secondary source, used as a lead and cross-check only. Describes the Ministry of Digital Transformation (formed June 2024 by splitting the Ministry of Information Society and Administration) as the digital policymaker, the SMART/MK 2030 goal 'reuse of digital solutions' with its three measures, and 'an upcoming legal framework for software reuse between public entities'. Lists no statute or binding policy on open-source software in procurement."
+    }
+  ],
+  "analysis": {
+    "scope_and_addressees": "The Public Procurement Act binds all contracting authorities of the classic public sector (state bodies, municipalities and the City of Skopje, bodies governed by public law) and sectoral entities, from EUR 2,000 for goods and services after Law 271/26 (MK-ZJN-2019, Art. 40). The Act on Electronic Management and Electronic Services binds state administration bodies and local self-government units, and also courts, prosecutors, bodies with public powers and providers of services of public interest, when they exchange data electronically or provide electronic services (MK-ZEUEU-2019, Art. 1). The network-security Act addresses public-sector institutions as buyers in Arts. 9(6) and 36. The reuse measures of SMART/MK 2030 target state administration bodies (ОДУ) and, for the catalogue, interested public institutions.",
+    "core_obligation": "No duty was identified to compare software alternatives, to check for reusable public software or to prefer open source before procurement or development. What exists before purchase is: (1) an optional market check under Art. 76 of the Public Procurement Act, which is narrower than a market consultation: the authority publishes the draft tender documentation in the e-procurement system, collects comments from economic operators and records in minutes which comments it rejected and why; (2) the duty to write neutral, functional or standards-based technical specifications (Art. 82); (3) for software development services, an award criterion other than price alone (Art. 99(5)); (4) the possibility to require transfer of intellectual property rights (Art. 81(7)).\n\nOn the digital side the binding duties concern connection and standards, not the choice of software: mandatory use of the interoperability platform МИМ (MK-ZEUEU-2019, Art. 9), minimum technical standards (MK-MIN-TECH-2019) and the interoperability standards of the 2020 rulebook, which include not imposing specific technological solutions and preferring open specifications (MK-MIM-STANDARDS-2020, Art. 3). A legal basis for reuse of digital solutions, a register of digital and open-source solutions and an online catalogue are planned in SMART/MK 2030 for 2026-2027; no adopted text was found.",
+    "binding_force": "The Public Procurement Act, the Act on Electronic Management and Electronic Services, the two rulebooks and the network-security Act are binding law published in the Official Gazette. Art. 76 is discretionary ('може'). The open-specification and technology-neutrality standards of the 2020 rulebook are binding in form but worded as principles, without procedure, evidence format or specific sanction. SMART/MK 2030 is government policy: its reuse and cloud-first measures are commitments to prepare legislation, not rules for buyers. The OSOR report is a secondary description.",
+    "justification_and_exceptions": "Art. 76: when the technical dialogue is held, the reasons for not accepting operators' proposals must be recorded in the minutes. Art. 82(9): reference to a specific make, trade mark or patent only exceptionally, when a sufficiently precise description is otherwise impossible, and with 'или еквивалентно'. The preference for open specifications in the 2020 rulebook is qualified by functional needs, maturity and market support. Defence and security procurement has its own Act (listed on the Bureau's site, not read). No comply-or-explain mechanism on software choice was identified.",
+    "oversight_and_enforcement": "Procurement: the Public Procurement Bureau (Биро за јавни набавки, within the Ministry of Finance) monitors and publishes models and guidance; the State Appeals Commission on Public Procurement (Државна комисија за жалби по јавни набавки) decides appeals; according to the State Audit Office annual report it handled 837 cases in 2022. Its decisions on software specifications were not searched (site returned a script shell to curl). Digital: the Ministry of Digital Transformation supervises the e-services Act, checks the security and interoperability of information systems connected to the platform (MK-ZEUEU-2019, Arts. 35, 43), and prepares the Government's Annual Digitalisation Programme, for which state administration bodies and Government-founded public enterprises report each year on their information and communication systems and IT equipment, followed by implementation reports (MK-ZEUEU-2019, Arts. 42-в, 42-г, inserted by Law 3/25) and, under the network-security Act, keeps the register of high-risk ICT products excluded from procurement (MK-ZBMIS-2025, Art. 36(3)). The Annual Digitalisation Programme is planning and reporting, not approval: no body was identified that approves ICT projects or ICT spending of other institutions before procurement; SMART/MK 2030 itself notes that the ministry's register of state ICT systems and equipment has not been established. The State Audit Office performs IT audits; the 2023 summaries read concern the e-services portal and critical information systems, not software acquisition choices.",
+    "interplay_with_procurement_law": "The 2019 Act declares alignment with Directive 2014/24/EU. Directive Art. 40 (preliminary market consultations) is approximated by Art. 76 in a narrower form: only after the procurement decision, only as publication of the draft tender documentation for comments, with minutes. Beyond the option in Art. 77(2) for the procurement decision to provide for engaging external experts (*ангажирање надворешни стручни лица*), no provision allowing the authority to seek advice from independent experts or authorities in a market consultation before launch, and no provision equivalent to Directive Art. 41 (prior involvement of candidates or tenderers) was found by keyword search; this needs a reviewer's confirmation against the full text. Directive Art. 42 is approximated by Art. 82 (functional or standards-based specifications, 'or equivalent', ban on brand references). Life-cycle costing and best price-quality ratio are available in Art. 99, and Law 271/26 makes price-quality mandatory for at least three large procurements a year (Art. 99-a). An amending Act of 2013 to the former 2007 Act refers to cases where the technical dialogue was mandatory (Official Gazette 148/13); under the 2019 Act it is optional.",
+    "regional_and_local_level": "Unitary state. Municipalities and the City of Skopje have no legislative power in this field and are covered by the same Public Procurement Act and by the e-services Act as *органи*. No municipal rule on software evaluation was searched for or identified. SMART/MK 2030 names local self-government units among those that develop parallel systems and write unclear technical specifications.",
+    "practice_and_evidence": "The Public Procurement Bureau publishes model technical specifications; the list opened contains a model for IT equipment and for printing devices, none for software (the models themselves were not opened). The Ministry's ICT strategy reports parallel development of similar systems, incompatible purchases and the absence of the central register of state ICT systems; its indicator for reusable solutions in a public repository has baseline 0 in 2025. The State Audit Office reported a cost of MKD 12,815 per e-service delivered through the national portal. OSOR 2025 names the CKAN-based open data portal as the most relevant national open-source project in the public sector. No published comparative assessment, reuse decision or catalogue of public software was found: absence of evidence, not evidence of absence."
+  },
+  "open_questions": [
+    "Official gazette portal https://www.slvesnik.com.mk/ could not be reached (curl: no connection within 30 s, HTTP code 000). All texts were read as gazette-layout PDFs republished by the Public Procurement Bureau (bjn.gov.mk) and the Ministry of Digital Transformation (portal.mdt.gov.mk), which are official bodies but not the gazette itself. Re-check citations and entry-into-force dates against the gazette.",
+    "Act on the Organisation and Operation of State Administration Bodies (2024 text creating the Ministry of Digital Transformation): not found on an official site; the ministry's competence for a register of state ICT systems is taken from the SMART/MK 2030 text. Check whether the Act or a Government conclusion gives the ministry a prior opinion on ICT procurement or technical specifications of other bodies (not confirmed, no source found).",
+    "SMART/MK 2030: date and form of Government adoption not found in the PDF. Check whether activities A 3.1.7.1 to A 3.1.7.3 (legal analysis, amendments on reuse of digital solutions, register of digital and open-source solutions, all due in 2026) have produced a draft law on ENER (ener.gov.mk) or an adopted text; same for the 'Cloud-first' legal solution (A 1.2.3.1).",
+    "Network-security Act Art. 36: has the register of high-risk ICT services, systems, products and manufacturers been established, and have the model technical specifications for network and information systems been published? By-laws under this Act were listed on the ministry site but not opened.",
+    "State Appeals Commission on Public Procurement (https://dkzjn.gov.mk/ returned a 1.1 kB script shell to curl; no headless browser allowed in this session): search decisions on software specifications, brand references and licence renewals without competition. Administrative Court case law not searched.",
+    "State Audit Office: read the full reports of the IT audits (e-services portal; critical information systems) and search for IT audits of specific systems for findings on source-code ownership, licences and supplier dependence. Only the annual-report summaries were read, in imperfect text extraction.",
+    "Public Procurement Act: confirm by full reading that there is no equivalent of Directive 2014/24/EU Art. 41 (prior involvement) and no market research duty linked to the estimated value; read the by-laws and the Bureau's manuals on technical dialogue; verify the threshold of the mandatory technical dialogue under the former Act (reference seen in Official Gazette 148/13, threshold not read).",
+    "Act on public procurement in defence and security, the Act on electronic documents, electronic identification and trust services, the 2025 amending Act 14/25 and Acts 183/26 and 212/26 were not read individually (only through the consolidated text).",
+    "European Commission enlargement report (chapter 5, public procurement; chapter 10, digital transformation) not read: would give an external assessment of the degree of alignment with Directive 2014/24/EU.",
+    "A draft National Policy on Free Software (2011) is mentioned in the older OSOR factsheet (search-result lead only, not opened); its fate was not verified.",
+    "Annual Digitalisation Programme (e-government Act Arts. 42-в, 42-г, inserted by Law 3/25; found during verification on 28/12): not checked whether a programme has been adopted, or whether the minister's rulebook on its form and on the information bodies submit about their ICT systems and IT equipment adds any review of planned ICT purchases. If it does, category C may apply.",
+    "Verification 28/12: bjn.gov.mk answered HTTP 429 to the re-check of MK12 (model specifications page) and MK14 (Gazette 148/13). Their content was confirmed only in the copies downloaded on 27/12."
+  ],
+  "confidence": "medium",
+  "sources": [],
+  "new_sources": [
+    {
+      "id": "MK1",
+      "type": "Legislation",
+      "title": "Закон за јавните набавки, редакциски пречистен текст со измената 271/26 (Биро за јавни набавки)",
+      "url": "https://www.bjn.gov.mk/wp-content/uploads/2026/12/%D0%97%D0%88%D0%9D-%D0%A0%D0%B5%D0%B4%D0%B0%D0%BA%D1%86%D0%B8%D1%81%D0%BA%D0%B8-%D0%BF%D1%80%D0%B5%D1%87%D0%B8%D1%81%D1%82%D0%B5%D0%BD-%D1%82%D0%B5%D0%BA%D1%81%D1%82-%D1%81%D0%BE-%D0%B8%D0%B7%D0%BC%D0%B5%D0%BD%D0%B0-%D0%BD%D0%B0-%D0%97%D0%88%D0%9D-271-26.pdf",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "MK2",
+      "type": "Legislation",
+      "title": "Закон за јавните набавки, Службен весник на РМ бр. 24/19 (original text with EU alignment footnote)",
+      "url": "https://www.bjn.gov.mk/wp-content/uploads/2024/10/Zakon-za-javni-nabavki-br.24-19.pdf",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "MK3",
+      "type": "Legislation",
+      "title": "Закон за изменување и дополнување на Законот за јавните набавки, Службен весник на РСМ бр. 271/26",
+      "url": "https://www.bjn.gov.mk/wp-content/uploads/2026/11/Izmena-na-ZJN-271-26.pdf",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "MK4",
+      "type": "Portal",
+      "title": "Биро за јавни набавки: Закон за јавни набавки (list of the Act, amendments and consolidated texts)",
+      "url": "https://www.bjn.gov.mk/propisi/zakon-za-javni-nabavki/",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "MK5",
+      "type": "Legislation",
+      "title": "Закон за електронско управување и електронски услуги, Службен весник на РСМ бр. 98/19",
+      "url": "https://portal.mdt.gov.mk/post-body-files/zakoni-mdt-file-1jJW.pdf",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "MK6",
+      "type": "Legislation",
+      "title": "Закон за изменување и дополнување на Законот за електронско управување и електронски услуги, Службен весник на РСМ бр. 3/25",
+      "url": "https://portal.mdt.gov.mk/post-body-files/zakoni-mdt-file-IHy7.pdf",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "MK7",
+      "type": "Legislation",
+      "title": "Правилник за стандардите за интероперабилност на македонската информациска магистрала [...], Службен весник на РСМ бр. 175/20",
+      "url": "https://portal.mdt.gov.mk/post-body-files/zakoni-mdt-file-VihS.pdf",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "MK8",
+      "type": "Legislation",
+      "title": "Правилник за минималните технички барања и стандарди за обезбедување на електронски услуги, Службен весник на РСМ бр. 263/19",
+      "url": "https://portal.mdt.gov.mk/post-body-files/zakoni-mdt-file-0OSh.pdf",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "MK9",
+      "type": "Legislation",
+      "title": "Закон за безбедност на мрежни и информациски системи, Службен весник на РСМ бр. 135/25",
+      "url": "https://portal.mdt.gov.mk/post-body-files/zakoni-mdt-file-I4ez.pdf",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "MK10",
+      "type": "Policy",
+      "title": "Стратегија за развој на ИКТ: СМАРТ/МК 2030 (Министерство за дигитална трансформација)",
+      "url": "https://portal.mdt.gov.mk/post-body-files/strategija-za-razvoj-na-ikt-smart-mk-2030-file-mBdU.pdf",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "MK11",
+      "type": "Audit",
+      "title": "Државен завод за ревизија, Годишен извештај за 2023 година",
+      "url": "https://dzr.mk/sites/default/files/dzr/doc/izvestai/Godisen_izvestaj_MKD_2023.pdf",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "MK12",
+      "type": "Portal",
+      "title": "Биро за јавни набавки: Модели на технички спецификации",
+      "url": "https://www.bjn.gov.mk/%d0%bc%d0%be%d0%b4%d0%b5%d0%bb%d0%b8/modeli-na-tehnicki-specifikacii/",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "MK13",
+      "type": "Portal",
+      "title": "Министерство за дигитална трансформација: Закони (list of laws and by-laws)",
+      "url": "https://mdt.gov.mk/mk-MK/regulativa/zakoni",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "MK14",
+      "type": "Legislation",
+      "title": "Закон за изменување и дополнување на Законот за јавните набавки, Службен весник на РМ бр. 148/13 (former Act, historical)",
+      "url": "https://www.bjn.gov.mk/wp-content/uploads/2024/10/zjn_izm_148_13.pdf",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "MK15",
+      "type": "Guidance",
+      "title": "OSOR Open Source Software Country Intelligence Report: Republic of North Macedonia 2025 (secondary source)",
+      "url": "https://interoperable-europe.ec.europa.eu/sites/default/files/inline-files/osor-country-report-north-macedonia-2025.pdf",
+      "consulted": "2026-12-27"
+    }
+  ]
+}

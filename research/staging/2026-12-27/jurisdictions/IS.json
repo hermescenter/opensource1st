@@ -1,0 +1,279 @@
+{
+  "code": "IS",
+  "name": "Iceland",
+  "status": "agent-draft",
+  "last_verified": "2026-12-27",
+  "categories": [
+    "D",
+    "C"
+  ],
+  "summary": "Iceland has no statute requiring a comparative software assessment or giving open source priority. The government's 2008 policy on free and open-source software (equal opportunity for free software in purchasing decisions, total cost of ownership, open standards, avoiding supplier dependence, reusability of publicly funded software) is a cabinet policy for state institutions; the Minister of Finance told Parliament in 2019 that it has an indefinite scope, was never repealed or updated, and that no harmonised contract rules implement it. The operative layer today is administrative: the central purchasing body's software purchasing handbook (reuse check, market survey, total-cost comparison, exit plan, open-source and code-ownership requirements for custom builds), the Ministry of Finance / Digital Iceland technical criteria for renewing legacy state systems (technical assessment before development or purchase; an independent buy/adapt/build and lock-in analysis as a condition for central co-funding of core systems above ISK 100 million) and the 2022 cloud policy (data ownership and portability at contract end). The Public Procurement Act No. 120/2016, which implements Directive 2014/24/EU under the EEA Agreement, adds only an optional preliminary market survey and the usual technical-specification rules.",
+  "existing_entry_check": {
+    "verdict": "uncertain",
+    "notes": "new jurisdiction, no matrix row yet",
+    "proposed_text": "2008 government policy: free software gets the same opportunity as proprietary software in purchasing, with total cost of ownership and a reuse plan for publicly funded software; not enforced. Central purchasing handbook and legacy-renewal criteria add reuse check, technical assessment before purchase and lock-in analysis (funding condition above ISK 100m)."
+  },
+  "instruments": [
+    {
+      "id": "IS-OSS-POLICY-2008",
+      "title": "Free and open-source software: Government policy",
+      "citation": "Frjáls og opinn hugbúnaður - Stefna stjórnvalda, Forsætisráðuneytið (Prime Minister's Office), December 2007; approved by the Government in March 2008",
+      "type": "policy",
+      "binding": "policy",
+      "status": "in-force",
+      "in_force_from": null,
+      "url": "https://www.stjornarradid.is/media/forsaetisraduneyti-media/media/verkefnisstjorn-radstefna-rafraen-framtid/Frjals_og_opinn_hugbunadur_-_Stefna_stjornvalda.pdf",
+      "official_language": "is",
+      "consulted": "2026-12-27",
+      "provision": "Five points. (1) 'Gæta skal þess að gefa frjálsum hugbúnaði sömu tækifæri og séreignarhugbúnaði þegar tekin er ákvörðun um kaup á nýjum búnaði og ávallt skal leitast við að gera sem hagstæðust innkaup' (free software must be given the same opportunity as proprietary software when a purchase of new equipment is decided; always seek the most advantageous purchase); the explanatory note adds that bodies assess free software on the same criteria as other software, that *eignarhaldskostnaður* (total cost of ownership) net of benefits is examined, and that decision-makers may have to look for information on free software on their own initiative. (2) Software built on *opnir staðlar* (open standards) is to be sought, for standard and custom software alike. (3) Public bodies should not become too dependent on individual software producers and service providers; the note asks for an assessment of options if development or service stops (*fastbinding*, lock-in). (4) Software built and financed by public bodies should be reusable, being free software is part of that, and 'Í upphafi slíkra verkefna skal gera áætlun um endurnýtingu hugbúnaðarins' (a reuse plan at the start of such projects). (5) Students should get to know free software. Scope: 'allra ríkisstofnana og félaga sem rekin eru fyrir opinbert fé' (all state institutions and companies run on public funds). The introduction states that acquisition follows the public procurement legislation then in force (Acts 94/2001 and 65/1993) and that the policy is to be reviewed if those rules change. No sanction, no reporting duty, no approval step. The adoption date (March 2008) is taken from the 2011 action plan and the 2019 ministerial answer; the day is not stated in the documents read."
+    },
+    {
+      "id": "IS-ALTHINGI-239-150",
+      "title": "Written answer of the Minister of Finance and Economic Affairs on the implementation of the policy on open and free software",
+      "citation": "Alþingi, 150. löggjafarþing 2019-2020, þingskjal 239 - 105. mál (svar fjármála- og efnahagsráðherra)",
+      "type": "other",
+      "binding": "policy",
+      "status": "in-force",
+      "in_force_from": null,
+      "url": "https://www.althingi.is/altext/150/s/0239.html",
+      "official_language": "is",
+      "consulted": "2026-12-27",
+      "provision": "Official statement of the status of the 2008 policy: it 'hefur ótímabundið gildissvið. Hún hefur hvorki verið felld úr gildi né uppfærð' (indefinite scope; neither repealed nor updated). No formal evaluation of the 2011 action plan was made; the unit then in charge could not intervene in agencies' operations and agencies showed uneven interest. No guidelines or rules on contract requirements for buyers of custom software had been harmonised by the State or the central purchasing body, there were no standard tender requirements on delivery of and access to code, and the State had no published standard contract terms for software purchases (Nordic standard terms were looked at). An example tender clause gives the buyer ownership of all software and code created. A 2015 ministry survey found open licences on about 12% of end-user software; a sample survey for the technical architecture work found about 80% of sampled agencies using some open solutions. New development for the central service portal was to be delivered to a public code repository. althingi.is returned HTTP 403 (bot challenge) to direct requests on 27 December 2026; the text was read from the Internet Archive capture of this same official page (https://web.archive.org/web/20191014203019/https://www.althingi.is/altext/150/s/0239.html)."
+    },
+    {
+      "id": "IS-ACTION-PLAN-2011",
+      "title": "Action plan for the introduction of free and open-source software in public bodies",
+      "citation": "Aðgerðaáætlun fyrir innleiðingu frjáls og opins hugbúnaðar hjá opinberum aðilum, Forsætisráðuneyti, March 2011",
+      "type": "policy",
+      "binding": "policy",
+      "status": "in-force",
+      "in_force_from": null,
+      "url": "https://www.stjornarradid.is/media/forsaetisraduneyti-media/media/utvefur/adgerdaaaetlun_fyrir_innleidingu_frjals_og_opins_hugbunadar_lokaskil.pdf",
+      "official_language": "is",
+      "consulted": "2026-12-27",
+      "provision": "Working-group proposals supporting the 2008 policy, which the foreword reproduces in full. Section 1.3 (purchasing and reuse): actions A.3.2 (choose a free licence for public bodies), A.3.3 (survey of software use), A.3.5 (framework agreement for software services), A.3.7 (guidance), A.3.8 (a source-code site for code developed by or for public bodies, possibly federated with the EU Open Source Observatory and Repository). Proposed recommendations (*tilmæli*) B.2.1 (grant applications that release free software get priority) and B.2.2: 'Allur hugbúnaður sem þróaður er fyrir opinbert fé, fyrir eða af opinberum stofnunum, verði gefin út undir frjálsu hugbúnaðarleyfi' (all software developed with public money to be released under a free licence, with developers signing an agreement to that effect, and a reuse plan where a free licence is not possible). These are proposals of the working group; no evidence was found that B.2.1 or B.2.2 were issued as instructions. Status field: never formally withdrawn, but the 2019 ministerial answer says no formal evaluation was made, reports implementation activity (meetings, courses) only for 2011-2012 and difficulty in getting agencies on board; treat as historical."
+    },
+    {
+      "id": "IS-PPA-120-2016",
+      "title": "Public Procurement Act No. 120/2016, Arts. 1, 3, 23-24, 39, 45-46, 49-50, 80, 99, 102-106",
+      "citation": "Lög um opinber innkaup nr. 120/2016 (20 October 2016), as amended by Acts 142/2018, 37/2019, 55/2019 and 64/2024; Lagasafn edition 158a (Icelandic law as of 1 October 2026)",
+      "type": "statute",
+      "binding": "binding",
+      "status": "in-force",
+      "in_force_from": "2016-10-29",
+      "url": "https://www.althingi.is/lagas/nuna/2016120.html",
+      "official_language": "is",
+      "consulted": "2026-12-27",
+      "provision": "The header records that the Act gives effect to EEA Agreement Annex XVI, Directives 2007/66/EC, 2009/81/EC, 2014/23/EU, 2014/24/EU and 2014/25/EU. Art. 3: applies to the State, municipalities, their institutions and other public bodies. Art. 45 (*Undanfarandi markaðskannanir*, corresponding to Art. 40 of the Directive): before a procedure starts the buyer 'er ... heimilt' (may) carry out market surveys to prepare the purchase and inform undertakings, and may take advice from undertakings, independent experts or other public bodies provided competition is not distorted and transparency and equal treatment are respected. Art. 46 (Art. 41 of the Directive): where an undertaking advised or took part in preparation, the buyer must take measures (sharing relevant information, adequate time limits); exclusion only as a last resort after hearing the undertaking. Art. 49 (*Tæknilýsingar*, Art. 42 of the Directive): technical specifications must give equal access and not create unjustified obstacles; formulated by reference to standards in the listed order with 'eða jafngildur' (or equivalent) or by performance/functional requirements; no reference to a specific make, source, trade mark or patent unless justified by the subject matter; 'Í tæknilýsingum má einnig tilgreina hvort krafist verður yfirfærslu hugverkaréttinda' (specifications may state whether transfer of intellectual property rights is required). Art. 50: labels. Art. 80: life-cycle costing (*vistferilskostnaður*), including acquisition, use and maintenance costs. Art. 39(1)(b): negotiated procedure without prior publication where only one undertaking can perform for technical reasons or because of a legally protected exclusive right. Art. 23: tender thresholds (works ISK 49,000,000 in the text; goods and services by reference to para. 4 and a ministerial regulation, not read). Art. 24: below the national thresholds the buyer must always observe economy and 'gera samanburð meðal sem flestra fyrirtækja' (compare among as many undertakings as possible), normally electronically, respecting Art. 49. Art. 99: the Minister ensures transparent, economical joint state purchasing and designates a central purchasing body by regulation. Art. 102: ministries, state institutions and state-owned companies appoint a person responsible for procurement compliance. Arts. 103-106: Public Procurement Complaints Board (*kærunefnd útboðsmála*), 20-day complaint period. The Act contains no software-specific, open-source or reuse provision. althingi.is returned HTTP 403 (bot challenge) to direct requests on 27 December 2026; the text was read from the Internet Archive capture of this same official page dated 20 November 2026 (https://web.archive.org/web/20261120215212/https://www.althingi.is/lagas/nuna/2016120.html)."
+    },
+    {
+      "id": "IS-REG-895-2024",
+      "title": "Regulation No. 895/2024 on the organisation of state procurement",
+      "citation": "Reglugerð nr. 895/2024 um fyrirkomulag innkaupa ríkisins (Fjármála- og efnahagsráðuneyti, signed 28 June 2024, published in the B-series on 24 July 2024; consolidated text as last amended 22 August 2026 by Regulation 906/2026)",
+      "type": "regulation",
+      "binding": "binding-central-only",
+      "status": "in-force",
+      "in_force_from": "2024-08-01",
+      "url": "https://island.is/reglugerdir/nr/0895-2024",
+      "official_language": "is",
+      "consulted": "2026-12-27",
+      "provision": "Based on Art. 99 of Act 120/2016; replaces Regulation 755/2019. Art. 1: aims at economical, professional, targeted state purchasing and more joint purchasing; applies to public bodies under Act 120/2016, in particular state institutions in parts A1 and A2 of the state accounts. Art. 2: *Fjársýsla ríkisins* (the Financial Management Authority, Fjársýslan) is the State's central purchasing body, handles general purchasing for A1/A2 institutions, studies common needs, develops purchasing systems and gives training, assistance and guidance on tenders. Art. 3: Fjársýslan concludes joint-purchasing contracts for the State and runs tenders and other procedures for A1/A2 institutions above the national or EEA thresholds; disagreements on award between Fjársýslan and the buying institution may be referred to the ministry; other public bodies may ask to join its framework agreements. Art. 4: delegated tendering licences for four named state bodies in construction, roads and health purchasing, which must follow the state procurement policy (*innkaupastefna ríkisins*). Art. 5: in force 1 August 2024. Nothing software-specific. The reader page states that the B-series of Stjórnartíðindi prevails in case of discrepancy; the amending Regulation 906/2026 was not read separately."
+    },
+    {
+      "id": "IS-HUGBUNADARRAMMI",
+      "title": "Fjársýslan software framework: handbook on state software purchasing",
+      "citation": "Hugbúnaðarrammi Fjársýslunnar (handbók: hugbúnaðarkaup ríkisins), Fjársýslan, chapters 1-5 (undated web handbook)",
+      "type": "guideline",
+      "binding": "soft-law",
+      "status": "in-force",
+      "in_force_from": null,
+      "url": "https://island.is/handbaekur/hugbunadarkaup-rikisins",
+      "official_language": "is",
+      "consulted": "2026-12-27",
+      "provision": "Guide (*leiðarvísir*) by the central purchasing body for public bodies buying software, covering needs analysis, objectives, defence against *birgjalæsing* (supplier lock-in) and technical and legal requirements by solution type. Ch. 1: start by asking whether internal processes can be changed so the purchase is avoided; 1.5 lists lock-in tests (no ownership of source code, bespoke integrations, costly termination) and general defences: after a market survey look at as many suppliers as possible, negotiate flexibility on termination, data ownership, data portability and licence transfer, and 'Setja þarf saman útgöngu áætlun (exit strategy)' with steps and cost of changing supplier; 1.6 'Er lausnin til hjá opinberum þjónustuaðilum?': the body must check whether a solution already exists at the state's shared-service providers, what other public bodies use for the same need, or on the general market, and may run a public, non-committal market survey through the central purchasing body. Ch. 2: check existing central contracts, framework agreements and thresholds before tendering. Ch. 4: choice of software type (standard, low-code platform, custom): 'Bera þarf saman kostnað á mögulegum lausnum' with all cost elements and *heildarkostnaður við eignarhald (TCO)* over the expected lifetime; general minimum requirements against lock-in (standard data formats, data ownership, portability). Ch. 4.1: for standard solutions, access to source code or an open-source basis is an advantage and open standards are to be ensured; for integrations 'Krafa um opinn hugbúnað' reduces lock-in risk; for custom builds 'Við sérsmíði þarf að gera kröfu um að hugbúnaðurinn sé ... Þróaður með opnum hugbúnaði (Free and open source, FOSS)' and the buyer must be able to publish the code under an open licence (MIT for code, CC BY 4.0 for documentation are given as examples), with code kept in a shared code repository as Digital Iceland requires; 4.1.8: two routes on ownership, either the buyer owns all source code, design documents and data (which 'minnkar ... líkur á læsingu hjá birgja'), or a right of use with safeguards (data ownership and export, access to compiled versions, review and termination clauses). Guidance only: no approval, reporting or sanction. The handbook also names specific commercial products used centrally by the State; these are not reproduced here."
+    },
+    {
+      "id": "IS-VIDMID-ENDURNYJUN",
+      "title": "Technical criteria and principles for the renewal of older state information systems",
+      "citation": "Tæknileg viðmið og meginreglur um endurnýjun eldri upplýsingakerfa ríkisins (Fjármála- og efnahagsráðuneytið / Stafrænt Ísland), points 1-14 (undated web publication)",
+      "type": "guideline",
+      "binding": "policy",
+      "status": "in-force",
+      "in_force_from": null,
+      "url": "https://island.is/s/stafraent-island/endurnyjun-kerfa/vidmid-um-endurnyjun-upplysingakerfa-rikisins",
+      "official_language": "is",
+      "consulted": "2026-12-27",
+      "provision": "Introduction: the Minister of Finance and Economic Affairs coordinates the governance of IT and data in state operations, among other things by issuing technical criteria and principles; a basic rule is that 'endurnýting og öryggi séu höfð að leiðarljósi áður en nýjar lausnir eru byggðar eða innleiddar' (reuse and security guide before new solutions are built or introduced). Point 1: digital services to the public are built on the shared infrastructure and front-end solutions of Digital Iceland unless specific professional or technical reasons argue against it; own front ends are reduced where equivalent shared functionality exists. Point 2: 'Leitast skal við að nýta staðlaðar og endurnýtanlegar hugbúnaðarlausnir þegar við á'; shared infrastructure is used where it meets the need. Point 3: API-first; systems are encapsulated by a web-service layer so that a system can be replaced with minimal effect on others. Point 5: 'Endurhanna skal viðskiptaferla áður en þróun eða kaup á hugbúnaði eru ákveðin' (redesign processes before development or purchase is decided); 'Forðast skal lokaðar lausnir sem hindra samvirkni' (avoid closed solutions that hinder interoperability). Point 8: authentication on recognised open standards. Point 12 (governance): an architecture board is set up or designated to assess conformity of new solutions; 'Allar nýjar lausnir og meiriháttar breytingar skulu fara í gegnum tæknilegt mat áður en þróun eða kaup hefjast' (all new solutions and major changes go through a technical assessment before development or purchase starts); 'Tryggja skal samræmi við tæknileg viðmið, stefnu og sameiginlega innviði Stafræns Íslands áður en fjárfest er í nýjum lausnum'. Open-source software is not mentioned. The legal basis and adoption date are not stated on the page; the criteria are framed for the renewal of older state systems and are a condition of the related central funding."
+    },
+    {
+      "id": "IS-ENDURNYJUN-FUNDING",
+      "title": "Renewal of older information systems: five-step framework and funding routes of the Ministry of Finance and Economic Affairs",
+      "citation": "Endurnýjun eldri upplýsingakerfa; Umsóknarleiðir; Gögn sem þurfa að fylgja umsóknum (Fjármála- og efnahagsráðuneytið with Stafrænt Ísland, undated web publication)",
+      "type": "policy",
+      "binding": "policy",
+      "status": "in-force",
+      "in_force_from": null,
+      "url": "https://island.is/s/stafraent-island/endurnyjun-kerfa/endurnyjun-eldri-upplysingakerfa",
+      "official_language": "is",
+      "consulted": "2026-12-27",
+      "provision": "Renewal is the responsibility of each institution and its line ministry; the Ministry of Finance with Digital Iceland gives advice, criteria and support. Five steps (H1-H5). H1 preliminary study and scoping, including what role the core solutions of Digital Iceland or other state infrastructure can play. H2 '*Óháð tæknigreining* og val á leið til nútímavæðingar' (independent technical analysis and choice of route): whether to buy, adapt or develop ('hvort rétt sé að kaupa, aðlaga eða þróa lausn'), whether a comparable solution or shared service exists that can be used, how *birgjalæsing* (lock-in) will be reduced, standard access to data and functions, and how the solution can later be replaced; the output is a requirements and technical specification and, where relevant, tender documents. H3 implementation: 'Mikilvægt er' (it is important) that contracts and responsibilities are clear from the start so that the State keeps control of data, documentation and, where relevant, the system's source code (worded as advice, not as a condition). Funding is granted only at H2 (technical analysis) and H3 (implementation). The H3 application must show the H2 result and chosen route, a realistic plan, own contribution and a cost overview; the project must concern a systemically important core system of the State and exceed ISK 100 million ('að verkefnið sé yfir 100 m.kr.'); the overview page adds that the ministry's contribution may not exceed 35% of the estimated total cost. H2 funding for the technical analysis itself is not tied to the ISK 100 million threshold on the pages read. No funding where the analysis or technical approach does not fit the State's criteria, where implementation has already started, or for mere maintenance (pages 'Umsóknarleiðir' https://island.is/s/stafraent-island/endurnyjun-kerfa/umsoknarleidir and 'Gögn sem þurfa að fylgja umsóknum' https://island.is/s/stafraent-island/endurnyjun-kerfa/gogn-sem-thurfa-ad-fylgja-umsoknum, both read). This is a voluntary funding gate, not a general prior-approval requirement for ICT spending."
+    },
+    {
+      "id": "IS-CLOUD-POLICY-2022",
+      "title": "Security and service policy for hosting environments: policy on the use of cloud solutions",
+      "citation": "Öryggis- og þjónustustefna fyrir hýsingarumhverfi - Stefna um notkun skýjalausna, Fjármála- og efnahagsráðuneytið, June 2022",
+      "type": "policy",
+      "binding": "policy",
+      "status": "in-force",
+      "in_force_from": null,
+      "url": "https://www.stjornarradid.is/library/02-Rit--skyrslur-og-skrar/FJR_island_skyjastefna_juni2022.pdf",
+      "official_language": "is",
+      "consulted": "2026-12-27",
+      "provision": "Public-sector cloud policy. Route 3: cloud services are chosen on a comprehensive risk assessment and 'Almenna skýjaþjónustu skal nota nema annað sé sérstaklega rökstutt' (public cloud is used unless otherwise specifically justified). Route 4: only trusted and qualified providers after an appropriate selection and procurement process; 'Samningar tryggi við samningslok fullan rétt á yfirfærslu og eignarhaldi gagna'. Emphasis 4 (procurement and cost control): institutions analyse needs and requirements at the start; purchases of services are joint where appropriate; the provider meets conditions on security certification, processing terms, service level, jurisdiction and ownership of information and systems; 'Samningar skulu tryggja fullt eignarhald kaupenda á gögnum ... og að við lok samnings eða útleiðingu skal vera mögulegt að færa gögn til annars þjónustuaðila eða til kaupanda' (contracts ensure full buyer ownership of data and that at contract end or phase-out data can be moved to another provider or to the buyer). Emphasis 5: standard solutions needing minimal adaptation are chosen; data and functions can be shared in a standard way. Emphasis 6: continuous monitoring of cost, security and contractual position towards providers. No open-source or sovereignty preference; no approval step in the text read. The PDF itself does not name the issuing ministry; the attribution to the Ministry of Finance and Economic Affairs rests on the file name (FJR) and its publication in the Government Offices library."
+    },
+    {
+      "id": "IS-SI-TECH-DIRECTION",
+      "title": "Digital Iceland technical direction (developer documentation)",
+      "citation": "Stafrænt Ísland, Technical Direction, docs.devland.is (undated; referred to as *tæknistefna Stafræns Íslands* in the Fjársýslan handbook)",
+      "type": "guideline",
+      "binding": "soft-law",
+      "status": "in-force",
+      "in_force_from": null,
+      "url": "https://docs.devland.is/technical-overview/technical-direction",
+      "official_language": "en",
+      "consulted": "2026-12-27",
+      "provision": "Section 'Free and Open-Source Software (FOSS)': 'Digital Iceland dedicates to develop new software in a free and open-source way, whenever possible', especially reusable components; 'All code used by Digital Iceland needs to have permissive open-source licenses. Vendors agree to release all rights to their work so Digital Iceland can publish it with an open-source license (i.e. the MIT license for code and CC BY 4.0 for documentation)'. Solutions from multiple vendors are developed in a single open-source code repository (monorepo) to facilitate reuse. Hosting: 'To avoid lock-in, we use open-source databases and tools that we can host on any cloud infrastructure'; open source is the first prerequisite for technology choices, 'to minimise operational costs and reduce gatekeeping when it comes to tenders'. Applies to Digital Iceland's own solutions (the central service portal and its core services), not to public bodies generally; the page does not say through which contract or tender documents vendors give that agreement. Page read directly on 28 December 2026 (verification pass)."
+    },
+    {
+      "id": "IS-KNU-6-2023",
+      "title": "Public Procurement Complaints Board, case No. 6/2023 (ruling of 17 November 2023, published 21 November 2023), recounting the ruling of 22 February 2022 in case No. 8/2021",
+      "citation": "Kærunefnd útboðsmála, mál nr. 6/2023, úrskurður 17. nóvember 2023 (published on stjornarradid.is 21. nóvember 2023); mál nr. 8/2021, úrskurður 22. febrúar 2022",
+      "type": "case-law",
+      "binding": "binding",
+      "status": "in-force",
+      "in_force_from": null,
+      "url": "https://www.stjornarradid.is/gogn/urskurdir-og-alit-/stakur-urskurdur/2023-11-21-Mal-nr.-6-2023.-Urskurdur-kaerunefndar-utbodsmala",
+      "official_language": "is",
+      "consulted": "2026-12-27",
+      "provision": "Software lock-in in health IT. As recounted in the 2023 ruling, in case 8/2021 the Board dismissed the claims concerning licence agreements for the national electronic health-record system and rejected the other claims on that system (the supplier relied on Art. 39(1)(b) of Act 120/2016: no duty to tender development and changes of the core system for technical reasons and because of the supplier's copyright; according to the complainant's summary in the 2023 ruling, the Board had regarded the system's source code as extensive, complex and unique), but ordered the Directorate of Health (*embætti landlæknis*) to put out to tender the development of the health-network software, the creation and development of the patient-portal software and the development of a video-consultation solution for health care, and imposed an administrative fine (*stjórnvaldssekt*) on the Directorate. In case 6/2023 the Board found no defect in its earlier ruling and noted that its operative part unconditionally ('fortakslaust') required the video-consultation solution to be tendered, a duty not suspended by the pending court action; 21 months later the purchase had still not been advertised. Claims on purchases before 22 February 2022 were dismissed as already decided; later purchases for the same solution should have been advertised but could not be declared ineffective because they were completed (Art. 115); no separate fine was imposed in view of the fine in case 8/2021, and costs of ISK 750,000 were awarded to the complainant. The 2023 ruling records that the 2022 ruling was brought before the courts by both sides (district court case E-3742/2022); the court outcome was not traced. The full text of the 2022 ruling was not read."
+    }
+  ],
+  "analysis": {
+    "scope_and_addressees": "The 2008 free and open-source software policy addresses 'all state institutions and companies run on public funds' (IS-OSS-POLICY-2008); municipalities are not named as addressees. The Public Procurement Act No. 120/2016 binds the State, municipalities, their institutions and other bodies governed by public law (Art. 3). Regulation 895/2024 on state purchasing addresses chiefly state institutions in parts A1 and A2 of the state accounts, for which Fjársýslan acts as central purchasing body; other public bodies may join its framework agreements.\n\nThe Fjársýslan software handbook is written for 'opinberir aðilar' (public bodies) in general. The technical criteria for renewing older state information systems and the associated funding routes address state institutions and their line ministries; central implementation funding is limited to systemically important core systems of the State in projects above ISK 100 million. The 2022 cloud policy addresses 'stofnanir og opinberir aðilar'. The Digital Iceland technical direction governs work for the central service portal only.",
+    "core_obligation": "No binding rule was identified that requires a documented comparison of software alternatives, a reuse check or an open-source assessment before a public body buys or develops software. What exists is layered policy and guidance.\n\n(1) Policy: free software is to be given the same opportunity as proprietary software when a purchase is decided, on the same criteria and with total cost of ownership considered; software on open standards is to be sought; supplier dependence is to be limited; publicly funded software is to be reusable, with a reuse plan at the start of the project (IS-OSS-POLICY-2008).\n\n(2) Central purchasing guidance: before tendering, a body should ask whether the purchase can be avoided, check whether a solution already exists at the State's shared-service providers, at other public bodies or on the market, run a market survey, check existing central contracts, compare the total cost of ownership of the candidate solution types, prepare an exit plan and, for custom builds, require open-source development and either code ownership or safeguarded rights of use (IS-HUGBUNADARRAMMI).\n\n(3) State ICT governance: for older state systems, all new solutions and major changes pass a technical assessment before development or purchase starts, reuse and shared infrastructure come first, and closed solutions that hinder interoperability are to be avoided (IS-VIDMID-ENDURNYJUN). Where central co-funding is sought, an independent technical analysis must take a position on buy, adapt or build, on existing comparable solutions or shared services and on reducing lock-in before implementation funding is granted (IS-ENDURNYJUN-FUNDING). Cloud contracts must secure data ownership and transfer at contract end (IS-CLOUD-POLICY-2022).",
+    "binding_force": "Only the Public Procurement Act and Regulation 895/2024 are binding law, and neither contains a software-specific duty. The 2008 policy is a cabinet-approved policy without legal sanction; the Minister of Finance confirmed in 2019 that it remains valid for an indefinite period but that the unit charged with it could not intervene in agencies' operations and that no harmonised contract requirements had been issued (IS-ALTHINGI-239-150). Its status after 2019 was not verified from a later official statement.\n\nThe Fjársýslan handbook is guidance. The renewal criteria use mandatory language ('skal') and are issued under the Minister's coordinating role for state IT, but the page read states neither a legal basis nor a sanction; their practical force comes from the funding condition: no central funding where the analysis or technical approach does not fit the State's criteria or where implementation has already begun. The cloud policy is a government policy. Under the Digital Iceland technical direction, vendors working on Digital Iceland's own solutions agree to release their rights for open-source publication; the contractual instrument was not read.",
+    "justification_and_exceptions": "None of the instruments sets up a formal comply-or-explain mechanism. The 2008 policy is worded as aims ('gæta skal', 'leitast verði við', 'stefnt verði að') and requires no written justification for choosing proprietary software. The Fjársýslan handbook accepts that lock-in cannot always be avoided and asks bodies to weigh advantages and drawbacks. The renewal criteria allow departure from shared front-end infrastructure where 'sérstakar faglegar eða tæknilegar ástæður' (specific professional or technical reasons) argue against it, and several points apply 'þar sem það á við' (where appropriate). The cloud policy requires specific justification for not using public cloud services.\n\nIn procurement law, Art. 39(1)(b) of Act 120/2016 allows a negotiated procedure without prior publication where only one undertaking can perform for technical reasons or because of exclusive rights; the Complaints Board accepted this for development of an existing proprietary core system but not for separable new developments (IS-KNU-6-2023). Defence and security purchasing follows separate rules under the Act and was not examined.",
+    "oversight_and_enforcement": "Procurement law is enforced by the Public Procurement Complaints Board (*kærunefnd útboðsmála*, Arts. 103-106 of Act 120/2016), whose rulings are published on the Government Offices website; each ministry, state institution and state-owned company must appoint a person responsible for procurement compliance (Art. 102). Fjársýslan, as central purchasing body, runs tenders for A1/A2 state institutions and gives guidance (Regulation 895/2024, Arts. 2-3).\n\nFor the software-specific layer no approving or auditing body with a general mandate was identified. The Ministry of Finance and Economic Affairs, with Digital Iceland, assesses applications for legacy-renewal funding; institutions are told to set up or designate their own architecture board. No published assessments, no decisions refusing a purchase, and no national-audit report on open source or software alternatives were found in this pass. A 2009 guidance booklet of the National Audit Office (*Ríkisendurskoðun*) on free and open-source software is cited in the 2011 action plan but could not be retrieved (see open questions).",
+    "interplay_with_procurement_law": "Iceland is an EEA EFTA State; Act No. 120/2016 states in its header that it gives effect to Directive 2014/24/EU as incorporated in Annex XVI to the EEA Agreement. Art. 45 reproduces Art. 40 of the Directive: the preliminary market survey is optional ('er kaupanda heimilt'). Art. 46 reproduces Art. 41 (prior involvement of candidates). Art. 49 reproduces Art. 42 (technical specifications: equal access, standards with 'or equivalent', functional requirements, no reference to a specific make or source unless justified) and expressly lets the buyer state whether transfer of intellectual property rights is required, which is the statutory hook for code-ownership clauses. Art. 80 covers life-cycle costing; Art. 24 requires a comparison among as many undertakings as possible below the national thresholds.\n\nThe 2008 policy places itself under procurement law: acquisition of free software follows the procurement acts and the state procurement policy, and the policy was to be reviewed when those rules changed (it refers to the repealed Acts 94/2001 and 65/1993 and was not updated for Act 120/2016). The Fjársýslan handbook refers expressly to Art. 46 (a technical adviser who prepared the specification may be disqualified) and Arts. 49-50 (technical specification) of the Act, and recommends a non-committal public market survey, which corresponds to Art. 45, without citing that article in the chapters read.",
+    "regional_and_local_level": "Iceland is a unitary state with a single municipal tier; there is no regional legislature, so no instrument of level 'region' applies. Municipalities are contracting authorities under Act 120/2016 (Art. 3); the Minister may not set lower national thresholds for municipalities by regulation (Art. 23(3)), and Regulation 895/2024 is aimed at state institutions. The 2008 open-source policy does not name municipalities. The Government Offices page on state IT policy says the Icelandic Association of Local Authorities was a party to the 2021 policy on digital public services on behalf of municipalities; that policy text could not be read in this pass.\n\nCity level: a search result indicates that the City of Reykjavík's digital policy 2026-2030 states that software developed by the city is open and reusable where possible, and that a 2023 city council item concerned open-source software; the city's document server refused access (HTTP 403), so no city instrument is recorded. This is a research gap, not a finding of absence.",
+    "practice_and_evidence": "Evidence of practice is limited and mostly comes from the Government itself. The 2019 ministerial answer reports: no formal evaluation of the 2011 action plan; open licences on about 12% of end-user software in a 2015 ministry survey; about 80% of sampled agencies using some open solutions, mainly large bodies with their own IT departments; open source rare in procurement projects because buyers felt they lacked in-house knowledge; no standard tender requirements on code delivery (IS-ALTHINGI-239-150). The same answer and the Digital Iceland technical direction indicate that software developed for the central service portal is published in a public code repository under permissive licences; no national catalogue of reusable public software was identified (the 2011 plan proposed a source-code site, A.3.8).\n\nThe Complaints Board cases 8/2021 and 6/2023 document a long-running dependence of the health sector on a proprietary core system whose further development was held exempt from tendering, while separable developments had to be tendered. The Fjársýslan handbook itself states that legacy systems of public bodies are in most cases in a locked position with a supplier. No published comparative assessments, exit plans or technical-assessment records were found; absence of evidence, not evidence of absence."
+  },
+  "open_questions": [
+    "althingi.is (official law collection and parliamentary documents) answered HTTP 403 with a bot challenge to curl and to the fetch tool on 27 December 2026. Act 120/2016 and the 2019 ministerial answer were read from Internet Archive captures of the official pages (captures of 20 November 2026 and 14 October 2019). Re-read both on althingi.is from a normal browser and check for amendments to Act 120/2016 after Lagasafn edition 158a (1 October 2026).",
+    "Current status of the 2008 open-source policy: the last official statement found is the 2019 answer (indefinite scope, not repealed, not updated). Check whether the 2021 policy on digital public services (Stefna um stafræna þjónustu hins opinbera) or the newer policy on public services (Stefna um opinbera þjónustu, https://www.stjornarradid.is/verkefni/rekstur-og-eignir-rikisins/stefna-um-opinbera-thjonustu/) replaced or restated it; that page returned only a script shell to curl and island.is/s/stafraent-island/stafraen-stefna redirected to it, so neither policy text was read.",
+    "Legal basis, adoption date and addressees of the 'Tæknileg viðmið og meginreglur um endurnýjun eldri upplýsingakerfa ríkisins' and of the H2/H3 funding routes: which act, budget item or ministerial decision makes the technical assessment before purchase mandatory, and since when? Is there a published list of funded projects or refused applications?",
+    "Is there any general prior-approval or review step for state ICT investments (Ministry of Finance, Digital Iceland, budget process under Act 123/2015 on public finances)? None was identified; the public finances act and the state procurement policy (innkaupastefna ríkisins) were not read.",
+    "Regulation 360/2022 as amended by 286/2024 (thresholds) and Regulation 906/2026 amending Regulation 895/2024 were not read; confirm the current national and EEA thresholds for goods and services and what the 2026 amendment changed. Read the B-series Stjórnartíðindi publication of Regulation 895/2024.",
+    "Full text of the Complaints Board ruling of 22 February 2022 in case 8/2021 and the outcome of the court proceedings brought against it: not read. Search the Board's rulings for other software cases under Art. 39(1)(b) and Art. 49 of Act 120/2016.",
+    "Ríkisendurskoðun (National Audit Office): the March 2009 guidance booklet 'Frjáls og opinn hugbúnaður' cited in the 2011 action plan returned HTTP 404 at its original address (https://www.rikisendurskodun.is/fileadmin/media/skyrslur/Frjals_og_opinn_hugbunadur_01.pdf); a site search gave no usable result. Look for it and for audit reports on state IT purchasing, software licences and legacy systems on rikisendurskodun.is.",
+    "Municipal level: the City of Reykjavík digital policy 2026-2030 and the 2023 council item on open-source software on fundur.reykjavik.is returned HTTP 403 (and no archive capture); reykjavik.is/stafraen-stefna returned 404. Read them, and check whether the Association of Local Authorities has joint software or reuse arrangements.",
+    "EEA layer: the Joint Committee decision incorporating Directive 2014/24/EU into Annex XVI was not opened; confirm its number and any EEA adaptations, and check whether the EFTA Surveillance Authority has open cases on Iceland's transposition of Arts. 40-42.",
+    "The Digital Iceland technical direction was read directly in the verification pass (28 December 2026) and confirms the licence and repository rules; still to read: the technical specification or contract terms of a recent Digital Iceland framework tender, to confirm how vendors' release of rights is made binding.",
+    "The Government web handbook section '1.3 Mat á valkostum' (assessment of options, open vs proprietary software) cited in the 2019 answer now returns 404 on stjornarradid.is; find its current location or confirm withdrawal."
+  ],
+  "confidence": "medium",
+  "sources": [],
+  "new_sources": [
+    {
+      "id": "IS1",
+      "type": "Policy",
+      "title": "Frjáls og opinn hugbúnaður - Stefna stjórnvalda (Forsætisráðuneytið, December 2007; approved March 2008)",
+      "url": "https://www.stjornarradid.is/media/forsaetisraduneyti-media/media/verkefnisstjorn-radstefna-rafraen-framtid/Frjals_og_opinn_hugbunadur_-_Stefna_stjornvalda.pdf",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "IS2",
+      "type": "Parliamentary document",
+      "title": "Alþingi, 150th session, document 239: answer of the Minister of Finance and Economic Affairs on the implementation of the open and free software policy (read via Internet Archive capture of 14 October 2019; althingi.is returned 403)",
+      "url": "https://www.althingi.is/altext/150/s/0239.html",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "IS3",
+      "type": "Legislation",
+      "title": "Lög um opinber innkaup nr. 120/2016, Lagasafn edition 158a (read via Internet Archive capture of 20 November 2026; althingi.is returned 403)",
+      "url": "https://www.althingi.is/lagas/nuna/2016120.html",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "IS4",
+      "type": "Legislation",
+      "title": "Reglugerð nr. 895/2024 um fyrirkomulag innkaupa ríkisins (consolidated, last amended 22 August 2026)",
+      "url": "https://island.is/reglugerdir/nr/0895-2024",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "IS5",
+      "type": "Guidance",
+      "title": "Hugbúnaðarrammi Fjársýslunnar: handbook on state software purchasing (chapters 1-5)",
+      "url": "https://island.is/handbaekur/hugbunadarkaup-rikisins",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "IS6",
+      "type": "Guidance",
+      "title": "Tæknileg viðmið og meginreglur um endurnýjun eldri upplýsingakerfa ríkisins (Stafrænt Ísland / Fjármála- og efnahagsráðuneytið)",
+      "url": "https://island.is/s/stafraent-island/endurnyjun-kerfa/vidmid-um-endurnyjun-upplysingakerfa-rikisins",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "IS7",
+      "type": "Policy",
+      "title": "Endurnýjun eldri upplýsingakerfa: five-step framework and funding routes (H2/H3)",
+      "url": "https://island.is/s/stafraent-island/endurnyjun-kerfa/endurnyjun-eldri-upplysingakerfa",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "IS8",
+      "type": "Policy",
+      "title": "Öryggis- og þjónustustefna fyrir hýsingarumhverfi - Stefna um notkun skýjalausna (June 2022)",
+      "url": "https://www.stjornarradid.is/library/02-Rit--skyrslur-og-skrar/FJR_island_skyjastefna_juni2022.pdf",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "IS9",
+      "type": "Policy",
+      "title": "Aðgerðaáætlun fyrir innleiðingu frjáls og opins hugbúnaðar hjá opinberum aðilum (Forsætisráðuneyti, March 2011)",
+      "url": "https://www.stjornarradid.is/media/forsaetisraduneyti-media/media/utvefur/adgerdaaaetlun_fyrir_innleidingu_frjals_og_opins_hugbunadar_lokaskil.pdf",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "IS10",
+      "type": "Case law",
+      "title": "Kærunefnd útboðsmála, mál nr. 6/2023, úrskurður 21. nóvember 2023 (recounting mál nr. 8/2021)",
+      "url": "https://www.stjornarradid.is/gogn/urskurdir-og-alit-/stakur-urskurdur/2023-11-21-Mal-nr.-6-2023.-Urskurdur-kaerunefndar-utbodsmala",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "IS11",
+      "type": "Guidance",
+      "title": "Digital Iceland technical direction (developer documentation; read directly in the verification pass of 28 December 2026)",
+      "url": "https://docs.devland.is/technical-overview/technical-direction",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "IS12",
+      "type": "Policy",
+      "title": "Opinn hugbúnaður - Stefna stjórnvalda, Drög 1,0 (Forsætisráðuneytið, February 2007; draft of the 2008 policy)",
+      "url": "https://www.stjornarradid.is/media/forsaetisraduneyti-media/media/Skyrslur/Stefna_um_opinn_hugbunad_Drog.pdf",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "IS13",
+      "type": "Government page",
+      "title": "Stjórnarráðið: Upplýsingatæknimál ríkisins - Stefnumótun og samstarf",
+      "url": "https://www.stjornarradid.is/verkefni/upplysingataeknimal-rikisins/stefnumotun/",
+      "consulted": "2026-12-27"
+    }
+  ]
+}

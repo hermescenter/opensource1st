@@ -1,0 +1,223 @@
+{
+  "code": "BA",
+  "name": "Bosnia and Herzegovina",
+  "status": "agent-draft",
+  "last_verified": "2026-12-28",
+  "categories": [
+    "B",
+    "D",
+    "C"
+  ],
+  "summary": "No rule of Bosnia and Herzegovina requiring a software-specific comparative assessment, a reuse check or open-source priority before a software purchase was identified. The one general pre-market duty is in the state-wide Public Procurement Act: since the 2022 amendments, Art. 14a obliges every contracting authority to check the market before starting a procedure and to keep a written note in the file; the state audit office reports that this check is applied unevenly and that software tenders often use brand-specific specifications. The 2018 Interoperability Framework (Council of Ministers decision, state institutions only) states reuse, openness, technological neutrality and a preference for open standards as principles, without a procurement procedure or sanction. Prior approval of ICT projects exists at sub-state level (Sarajevo Canton by law since 2025; Republika Srpska's ICT agency according to a non-official copy of its 2023 law) and, for bodies connected to the state identity registers, as a prior opinion on technical specifications.",
+  "existing_entry_check": {
+    "verdict": "uncertain",
+    "notes": "new jurisdiction, no matrix row yet",
+    "proposed_text": "Public Procurement Act Art. 14a (since 2022): every contracting authority must check the market before starting a procedure and file a written note; no software-specific assessment. The 2018 Interoperability Framework (state institutions) sets reuse, openness and open-standards principles as policy. Prior ICT approval exists only at sub-state level (Sarajevo Canton, Republika Srpska)."
+  },
+  "instruments": [
+    {
+      "id": "BA-ZJN-14A",
+      "title": "Public Procurement Act, Art. 14a (prior market check), with Arts. 17, 21-22, 52, 54, 64, 68, 72, 116",
+      "citation": "Zakon o javnim nabavkama, Službeni glasnik BiH br. 39/14, 59/22 i 50/24 (neslužbeni prečišćeni tekst, published by the Parliamentary Assembly of BiH)",
+      "type": "statute",
+      "binding": "binding",
+      "status": "in-force",
+      "in_force_from": null,
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=90b58fb3-de81-4eed-8311-5fb250d3f910&langTag=bs",
+      "official_language": "bs",
+      "consulted": "2026-12-27",
+      "provision": "Unofficial consolidated text on the Parliamentary Assembly site (the file itself says it is unofficial; the gazette issues were not opened). Art. 14a *Prethodna provjera tržišta*, inserted by the 2022 amending act (Sl. glasnik BiH 59/22): (1) before starting a procedure the contracting authority checks the market (*provjerava tržište*) in order to prepare the procurement and inform economic operators of its plans and requirements; it may seek or accept advice from independent experts, competent bodies or market participants; (2) a written note (*pisana zabilješka*) on all steps is drawn up and filed; the advice may be used in planning and running the procedure provided it does not distort competition or breach non-discrimination and transparency. Art. 17: a procedure may start only if the purchase is in the published procurement plan (or a special decision amends the plan). Art. 21(c): negotiated procedure without notice where, for essential, demonstrable technical or artistic reasons or protection of exclusive rights, only one supplier can perform; Art. 22(b) (goods contracts only): additional deliveries from the original supplier where a change of supplier would cause technical incompatibility, provided the original and repeat contracts last no more than one year and do not exceed 10% of the original contract value. Art. 52: conflicts of interest; Art. 68(2) and Art. 72(6): tenderers who took part in preparing the procedure are rejected in the Art. 52(7) case, and the contractor may not employ, for performing the contract, persons who took part in preparing the tender documents or assisted the procurement commission, for at least six months after conclusion. Art. 54: technical specifications give equal access; reference to standards with 'or equivalent' or performance/functional requirements; (9) no reference to a specific make, source, trade mark, patent or type unless justified by the subject, and then only with *ili ekvivalent*. Art. 64: award on most economically advantageous tender or lowest price; sub-criteria may include operating costs and after-sales service. Art. 116(2): fines of KM 1,500-15,000 for, among others, unlawful use of the negotiated procedure without notice (d), specifications tailored to a tenderer or award to a tenderer who helped prepare the documents (o). Final provisions of the 2022 act: Art. 56 states that the act takes over provisions of Directives 2014/24/EU, 2014/25/EU, 2007/66/EC and 2009/81/EC; Art. 59: in force on the eighth day after publication, applicable three months after entry into force (with listed exceptions). The original Act (Art. 125) entered into force on the eighth day after publication and applied six months later; it is also published in the entity and Brčko District gazettes. Attribution of Art. 14a to the 2022 act follows the drafter; the consolidated text marks the two amending acts only by underline styles, which plain-text extraction does not show (verifier, 28 Dec 2026). No provision specific to software, source code, licences or exit was found in the text."
+    },
+    {
+      "id": "BA-OI-2018",
+      "title": "Decision adopting the Interoperability Framework of Bosnia and Herzegovina",
+      "citation": "Odluka o usvajanju Okvira interoperabilnosti Bosne i Hercegovine, Vijeće ministara BiH, VM broj 114/18, 18 June 2018, Službeni glasnik BiH br. 53/18 (31 July 2018)",
+      "type": "decree",
+      "binding": "binding-central-only",
+      "status": "in-force",
+      "in_force_from": "2018-06-18",
+      "url": "https://web.archive.org/web/20230517143646/https://www.vijeceministara.gov.ba/elektronska_vlada/Akti/OdlukaSl53_18.pdf",
+      "official_language": "hr",
+      "consulted": "2026-12-27",
+      "provision": "Read from an Internet Archive capture (17 May 2023) of the gazette PDF on the Council of Ministers site; the live site refused connections. The Croatian-language version of the gazette text was read (the gazette publishes in Bosnian, Croatian and Serbian). Art. 1: adopts the Framework as an integral part of the Decision. Art. 2: applies in all institutions of BiH, except the Presidency, the Parliamentary Assembly, the Court and Prosecutor's Office of BiH and the High Judicial and Prosecutorial Council. Art. 3: takes the European Interoperability Framework 2.0 as its basis. Art. 5: asks competent state bodies (2019-2021) and entity bodies, in line with their own interoperability frameworks, to create conditions for e-services through registers on a phased timetable. Art. 12: the ministry submits a three-year implementation plan. Art. 13: in force on the day of adoption. Framework principles: 3.9 *Otvorenost* (institutions share information and knowledge to cut the cost of setting up services); 3.10 *Višestruko (ponovno) korištenje* (knowledge, solutions and data produced by public institutions will be made available to other institutions; sharing of solutions and joint development); 3.11 *Tehnološka neutralnost i prilagodljivost* (focus on functional needs; avoid imposing specific technologies). Chapter on the conceptual model: institutions 'should prefer open standards' (*trebaju preferirati otvorene standarde*), taking account of functional coverage, maturity and market support. Section 5.1: among the steps listed as being 'in the interest' of an institution (*Interes je jedne institucije javne uprave da*) is preparing public procurement documentation 'according to the recommendations of the Framework' (*priprema dokumentacije za javnu nabavku prema preporukama Okvira*); this is worded as an interest, not as a duty. Section 6.10 *Potporni servisi*: institutions will develop and share open-source libraries (*biblioteke otvorenog koda*) for interoperability; an open catalogue of technical standards and a component library are listed as planned instruments. No procedure, form, approval step or sanction is attached to these principles."
+    },
+    {
+      "id": "BA-IDDEEA-STD-V8",
+      "title": "IDDEEA Standards for equipment and software, version 8",
+      "citation": "Agencija za identifikacione dokumente, evidenciju i razmjenu podataka BiH, Standardi za opremu i softver, verzija 8, broj 15-04-50-2-663-4/2024, 30 April 2024 (issued under Art. 20 of the Act on the Agency, Sl. glasnik BiH 56/08)",
+      "type": "guideline",
+      "binding": "binding-central-only",
+      "status": "in-force",
+      "in_force_from": null,
+      "url": "https://www.iddeea.gov.ba/wp-content/uploads/2024/05/standardi-za-opremu-i-softver.docx",
+      "official_language": "bs",
+      "consulted": "2026-12-27",
+      "provision": "Sector-specific: minimum standards for the use and purchase of IT equipment and software by the bodies that process data in the state identity, residence, document, vehicle and related registers (entity and cantonal interior ministries, Brčko District register, some state ministries). Procedure before buying equipment: draw up the technical specification under the standards, send it to the Agency for an opinion (*mišljenje*) within 15 days, then procure; equipment bought outside the procedure is not guaranteed integration. Software must be legal. The text recommends that open-source operating systems and programs be used 'wherever possible' (*gdje god je to moguće*), and at the same time names specific commercial products as the standard for some components (product names not reproduced here). Data exchange with the Agency's registers runs through XML messages and web services (HTTP/SOAP), with OASIS Web Services Security where no secure link is used. The document states that heads of the competent bodies are responsible for implementing the standards and must adopt acts to that end; it cites Art. 20 of the Act on the Agency (Sl. glasnik BiH 56/08) as the basis, which was not opened. The prior-opinion procedure is written for equipment; for software the text sets only the legality requirement and recommendations."
+    },
+    {
+      "id": "BA-KS-ZEU-2025",
+      "level": "region",
+      "title": "Sarajevo Canton, Act on electronic governance",
+      "citation": "Zakon o elektronskom upravljanju u Kantonu Sarajevo, Skupština Kantona Sarajevo, broj 01-02-4869/25, 11 February 2025 (Službene novine Kantona Sarajevo; issue number not checked)",
+      "type": "statute",
+      "binding": "binding",
+      "status": "in-force",
+      "in_force_from": null,
+      "url": "https://skupstina.ks.gov.ba/sites/default/files/2025-02/zakon-elektronsko-upravljanje.doc",
+      "official_language": "bs",
+      "consulted": "2026-12-27",
+      "provision": "Text as adopted, from the Cantonal Assembly site (.doc; text extracted without layout). Scope (Art. 1): cantonal civil-service bodies, public enterprises, institutions, agencies, funds and other entities founded or majority-owned by the Canton. Art. 9: bodies must ensure the technical conditions and the conditions of interoperability, portability and responsiveness set by a government decree; Art. 2 defines *portabilnost* as the ability to use an information system on different platforms. Art. 11: the cantonal institute for informatics and statistics (*Zavod*) sets up and manages the single information system. Art. 41: the Government sets up a Council for e-government (*Savjet za elektronsku upravu*); (6) projects, programmes and activities aimed at digitalisation and digital transformation planned by public-sector bodies 'must have the prior consent of the Council' (*moraju imati prethodnu saglasnost Savjeta*). Art. 43: bodies plan digitalisation funds on the basis of that consent; a budget line of 0.05% of the previous year's revenue is reserved. Art. 17(3): consent of the Zavod before a public register is set up. Art. 4(b): the Act's e-procedure rules do not cover the conduct of public procurement procedures. Art. 42: supervision by the cantonal ministry of justice and administration and the Zavod. Art. 44 (offences, read in full): fines for the ePortal administrator, for persons responsible for registers and for failures to enable e-procedures; no offence for acting without the Council's consent. Art. 49: the Council is to be set up within two months of entry into force. Art. 50: in force on the eighth day after publication in the cantonal gazette. Publication in the gazette and the date of entry into force were not verified, so 'in-force' is assumed from adoption (verifier, 28 Dec 2026). No open-source or reuse-of-software clause found."
+    },
+    {
+      "id": "BA-RS-AIKT-2023",
+      "level": "region",
+      "title": "Republika Srpska, Act on the Agency for Information and Communication Technologies (read from a non-official copy)",
+      "citation": "Zakon o Agenciji za informaciono-komunikacione tehnologije, Narodna skupština Republike Srpske, broj 02/1-021-1048/23, 28 September 2023 (Službeni glasnik Republike Srpske; issue number not verified)",
+      "type": "statute",
+      "binding": "binding",
+      "status": "in-force",
+      "in_force_from": null,
+      "url": "https://web.archive.org/web/20240304203821/https://komorars.ba/wp-content/uploads/2023/06/Zakon-o-Agenciji-za-informaciono-komunikacione-tehnologije.pdf",
+      "official_language": "sr",
+      "consulted": "2026-12-27",
+      "provision": "NOT read from an official source: the text was read from an Internet Archive capture of a copy hosted by the Republika Srpska Chamber of Commerce (the live copy returned HTTP 403; the National Assembly site search returned no document; the official gazette is behind a subscription and was not tried). Treat as a lead until the gazette text is read. According to that copy, Art. 5(1)(15): the Agency 'performs expert verification and gives prior consent to ICT projects and ICT procurements and related services' (*vrši stručnu verifikaciju i daje prethodne saglasnosti na projekte i nabavke informaciono-komunikacionih tehnologija i povezanih usluga*) for the Government, republic administrative bodies, local self-government units and other legal persons with public powers; Art. 5(1)(14): sets ICT standards; Art. 5(1)(16): provides shared ICT services; Art. 5(2): the Ministry of the Interior is excluded; Art. 25: expert groups, including one on joint ICT procurement. Implementing acts, thresholds and practice were not found. Verifier (28 Dec 2026): re-read from the Internet Archive capture of 4 March 2024 (PDF created 3 Nov 2023); number 02/1-021-1048/23, date 28 September 2023 and Art. 5(1)(14)-(16), 5(2) and 25(1) match the copy; publication in the official gazette and entry into force remain unverified, so 'in-force' is an assumption."
+    },
+    {
+      "id": "BA-AUDIT-2025",
+      "title": "Audit Office of the Institutions of BiH, annual report on main findings and recommendations for 2025",
+      "citation": "Ured za reviziju institucija BiH, Godišnji revizorski izvještaj o glavnim nalazima i preporukama za 2025. godinu (published September 2026; the file name on the site says 2024, the cover says 2025)",
+      "type": "audit",
+      "binding": "soft-law",
+      "status": "in-force",
+      "in_force_from": null,
+      "url": "https://www.revizija.gov.ba/app/uploads/2026/09/Godisnji_revizorski_izvjestaj_o_glavnim_nalazima_i_preporukama_za_2024._godinu_BS.pdf",
+      "official_language": "bs",
+      "consulted": "2026-12-27",
+      "provision": "Section 3.6.1 *Istraživanje tržišta*: established weaknesses in market research by state institutions: unsystematic, formal and lump-sum approaches that do not produce the financial and technical information needed, leading to cancelled and repeated procedures; recommendation to carry out market research systematically and substantively. Section 3.6.4 *Tehničke specifikacije*: references to particular brands in specifications recur year after year, most often in purchases of technical equipment and systems and 'of software and maintenance services'; manufacturer specifications are used instead of functional ones and in most such cases only one qualified bid is received; recommendation to write functional and objective specifications. Summary of the performance audit on competition in public procurement: about 15% of contracts of state institutions awarded by negotiated procedure without notice (the same passage refers to 2023 practice, so the performance-audit data appear to cover 2023); the prior market check 'is applied and documented differently, and the legislation does not specify its scope and minimum conditions'. The table of opinions records, for one ministry, irregular qualification conditions in a tender for the rental of office-software licences."
+    },
+    {
+      "id": "BA-SAA-74",
+      "title": "Stabilisation and Association Agreement EU - Bosnia and Herzegovina, Art. 74 (public contracts), with Art. 70 (approximation of legislation)",
+      "citation": "Stabilisation and Association Agreement between the European Communities and their Member States, of the one part, and Bosnia and Herzegovina, of the other part, OJ L 164, 30.6.2015, CELEX 22015A0630(01)",
+      "type": "other",
+      "binding": "binding",
+      "status": "in-force",
+      "in_force_from": null,
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:22015A0630(01)",
+      "official_language": "en",
+      "consulted": "2026-12-27",
+      "provision": "Art. 74: opening-up of public contract awards on the basis of non-discrimination and reciprocity; access of EU companies to award procedures in Bosnia and Herzegovina on terms no less favourable than domestic companies, with a five-year transitional reduction of domestic preferences. Art. 74(5): Bosnia and Herzegovina reports annually to the Stabilisation and Association Council on transparency and judicial review in public procurement. The general duty to approximate legislation to the acquis is in Art. 70, not Art. 74 (verifier, 28 Dec 2026). The date of entry into force was not checked."
+    },
+    {
+      "id": "BA-EC-REPORT-2024",
+      "title": "European Commission, Bosnia and Herzegovina 2024 Report, Chapter 5 (public procurement)",
+      "citation": "Commission Staff Working Document SWD(2024) 691 final, Bosnia and Herzegovina 2024 Report",
+      "type": "other",
+      "binding": "policy",
+      "status": "in-force",
+      "in_force_from": null,
+      "url": "https://www.eeas.europa.eu/sites/default/files/documents/2024/Bosnia%20and%20Herzegovina%20Report%202024.pdf",
+      "official_language": "en",
+      "consulted": "2026-12-27",
+      "provision": "Secondary source (EU assessment). Chapter 5 summary: 'some level of preparation' in public procurement; some progress with the 2024-2028 public procurement strategy and the amendment of the procurement law on legal protection; recommendation to 'further align the public procurement law with the EU public procurement acquis'. Only the summary section was read; the 2025 report (SWD(2025) 751) was not located on an official host."
+    }
+  ],
+  "analysis": {
+    "scope_and_addressees": "Procurement law is a single state-level statute that applies country-wide: the Public Procurement Act (BA-ZJN-14A) binds contracting authorities at state, entity (Federation of BiH, Republika Srpska), Brčko District, cantonal and municipal level and sector contracting authorities; its Art. 125 says it is also published in the entity and Brčko gazettes. Digital-government rules, by contrast, are split by level of government. The 2018 Interoperability Framework decision (BA-OI-2018) applies to institutions of BiH only, with the Presidency, Parliament, state court, state prosecutor and the judicial council excluded, and merely asks the entities to act under their own frameworks. The IDDEEA standards (BA-IDDEEA-STD-V8) bind only the bodies that feed the state identity and document registers. The Sarajevo Canton Act (BA-KS-ZEU-2025) covers cantonal bodies and entities founded or majority-owned by the Canton. The Republika Srpska ICT agency law (BA-RS-AIKT-2023, non-official copy) would cover the Government, republic administrative bodies, local self-government and holders of public powers, except the Ministry of the Interior.",
+    "core_obligation": "Not identified: no rule requiring a comparative assessment of software options (own development, reuse, open source, proprietary) before a purchase, at any level examined.\n\nGeneral pre-market step: under Art. 14a of the Public Procurement Act every contracting authority checks the market before starting a procedure, may take advice from independent experts, competent bodies or market participants, and files a written note on what it did. The wording is mandatory ('provjerava'), unlike the optional consultation of Directive 2014/24/EU Art. 40, but the Act does not say what the check must cover. The purchase must also be in the published procurement plan (Art. 17).\n\nPolicy layer for state institutions: the Interoperability Framework states that solutions produced by public institutions will be made available to other institutions, that institutions should prefer open standards and avoid imposing specific technologies, lists preparing procurement documentation according to the Framework's recommendations among the steps in an institution's interest, and says that open-source libraries will be developed and shared. No sequence of steps, template or catalogue obligation accompanies these statements.",
+    "binding_force": "Art. 14a and the specification rules of Art. 54 are binding statute law. Fines under Art. 116(2) (KM 1,500-15,000 for the authority, lower amounts for the responsible person) attach to listed breaches such as unlawful use of the negotiated procedure without notice or specifications tailored to a tenderer; omission of the market check or of the written note is not among the breaches read in that list, so its direct sanction was not identified.\n\nThe Interoperability Framework is a Council of Ministers decision published in the official gazette; it binds state institutions as an internal government act, but its reuse, openness and open-standards passages are worded as principles and intentions ('će', 'teže', 'trebaju preferirati') and carry no consequence for non-compliance. The IDDEEA open-source passage is expressly a recommendation. The Sarajevo Canton prior-consent rule is statute law (Art. 41(6)); its penalty article (Art. 44, read in full) lists offences about the portal, registers and e-procedure and contains no fine for acting without the Council's consent; publication of the Act in the cantonal gazette was not verified.",
+    "justification_and_exceptions": "The Procurement Act requires justification where competition is narrowed: Art. 21(c) allows a negotiated procedure without notice only for essential, demonstrable technical reasons or exclusive rights; Art. 22(b) allows, for goods contracts, additional deliveries from the original supplier only where a change would cause technical incompatibility, within one year and 10% of the original value; Art. 54(9) allows a brand reference only if the subject cannot otherwise be described, always with 'or equivalent'. These are the provisions through which software lock-in is handled in practice; none of them mentions software.\n\nThe Interoperability Framework contains no comply-or-explain mechanism; its preference for open standards is qualified by functional coverage, maturity and market support. Defence and security contracts follow a special regime to be set by a Council of Ministers rulebook (Art. 8(3)), and certain contracts with defence or security aspects are excluded from the Act (Art. 10d).",
+    "oversight_and_enforcement": "The Public Procurement Agency (*Agencija za javne nabavke*) monitors and files misdemeanour reports where there was no appeal; the Procurement Review Body (*Ured za razmatranje žalbi*) decides appeals and requests misdemeanour proceedings (Art. 116(1)); its decisions can be challenged before the Court of BiH. No review decision or court ruling on software, source code or licence exclusivity was located in this pass.\n\nThe Audit Office of the Institutions of BiH audits state institutions. Its annual report for 2025 (BA-AUDIT-2025) records weak and formalistic market research, recurring brand-specific specifications in software and software-maintenance purchases with single qualified bids, about 15% of contracts awarded by negotiated procedure without notice (summary of a performance audit whose data appear to refer to 2023), and that the prior market check is applied and documented unevenly because the law does not define its scope. Entity audit offices (Federation, Republika Srpska) and the Brčko audit office were not searched.\n\nNo central body approves ICT spending of state institutions was identified. For the Interoperability Framework the decision provides a coordination body and an inter-ministerial working group, not an approval function.",
+    "interplay_with_procurement_law": "Bosnia and Herzegovina is an EU candidate country; Art. 74 of the Stabilisation and Association Agreement (BA-SAA-74) commits the parties to opening procurement markets, and Art. 70 to gradual approximation of legislation to the acquis, and the 2022 amending act states that it takes over provisions of Directives 2014/24/EU, 2014/25/EU, 2007/66/EC and 2009/81/EC. The Commission's 2024 report still asks the country to further align the law with the EU procurement acquis (BA-EC-REPORT-2024).\n\nDirective Art. 40 (preliminary market consultation) corresponds to Art. 14a, drafted as a duty and with a documentation requirement. Directive Art. 41 (prior involvement) is reflected in Arts. 52, 68(2), 72(6) and the offence in Art. 116(2)(o): a tenderer who took part in preparing the documents must show it gained no advantage. Directive Art. 42 (technical specifications) corresponds to Art. 54, which still follows the structure of the 2004 directive (order of standards, 'or equivalent', functional requirements, eco-labels); no provision on transfer of intellectual property rights in specifications was found. Art. 64 keeps lowest price as a free-standing criterion alongside the most economically advantageous tender, with operating costs as a possible sub-criterion; a definition of life cycle (*životni vijek*) exists in Art. 2 but life-cycle costing in the sense of Directive Art. 68 was not found. Drafts of a new procurement act are published on the Agency's site; they were not read.",
+    "regional_and_local_level": "Sarajevo Canton (level region): the 2025 Act on electronic governance requires the prior consent of the cantonal Council for e-government for digitalisation projects, programmes and activities of cantonal public-sector bodies and ties budget planning to that consent; bodies must meet interoperability and portability conditions set by decree (BA-KS-ZEU-2025). The implementing decree and the Council's rules were not read.\n\nRepublika Srpska (entity, level region): according to a non-official copy, the 2023 Act on the ICT Agency gives the Agency expert verification and prior consent over ICT projects and ICT procurement of republic bodies and local self-government, standard-setting and shared services (BA-RS-AIKT-2023). The official gazette text, implementing acts and practice were not read.\n\nFederation of BiH (entity): no entity-level rule on software purchasing, ICT approval or open source was identified; the budget-execution act that was downloaded is a scanned file and could not be read without OCR. Brčko District and the other nine cantons were not researched. Municipal level: not researched.",
+    "practice_and_evidence": "Evidence of application is mostly negative. The state audit office reports unsystematic market research, brand-specific specifications in software purchases and frequent single bids (BA-AUDIT-2025). No public catalogue of reusable public-sector software, no published comparative assessments and no open-source policy for the public sector were found; the Framework's planned open catalogue of standards and shared component library were not located online. The EU Open Source Observatory factsheet (secondary source) states that no single government entity is responsible for digital affairs and open source and that open-source mentions in the legal framework have decreased; the Commission's digital public administration factsheet for 2024 (secondary, June 2024) reports no particular cloud initiative and says that a new Information Society Development Strategy is planned but still awaits political support, the 2017-2021 Policy for Information Society Development (Sl. glasnik BiH 42/17) being the last adopted one. No cloud or digital-sovereignty policy binding software purchasing was identified. Absence of evidence here reflects a limited search, not a finding that nothing exists."
+  },
+  "open_questions": [
+    "Official gazette texts not opened: Službeni glasnik BiH 39/14, 59/22 and 50/24 (sluzbenilist.ba is subscription/JavaScript based). The Act was read in the unofficial consolidated text on parlament.ba; the exact dates of entry into force and application of Art. 14a (three months after the 2022 act entered into force) should be confirmed. Verifier (28 Dec 2026): the consolidated text distinguishes the 59/22 and 50/24 changes only by underline style, so the attribution of Art. 14a to the 2022 act could not be confirmed from the extracted text; check in Sl. glasnik BiH 59/22.",
+    "Public Procurement Agency site (www.javnenabavke.gov.ba): JavaScript application; the legislation list returned no items to curl or the fetch tool. Not read: any Agency guidance or opinion on Art. 14a (scope of the market check, whether it applies to direct agreements), the rulebook on direct agreement, model tender documents, the 2024-2028 procurement strategy, and the drafts of a new procurement act (files.javnenabavke.gov.ba). The Agency's August 2024 instruction on the 50/24 amendments was opened and does not deal with Art. 14a.",
+    "Council of Ministers site (vijeceministara.gov.ba): connection refused (curl exit 000; fetch tool ECONNREFUSED). The Interoperability Framework decision was read from an Internet Archive capture of the official PDF. Not read: the e-government section's acts list, the form for installing non-standard software on the Council of Ministers ICT system and the internal rule behind it, the three-year implementation plans of the Framework, and whether the Framework has been revised to follow the 2017 EIF or the Interoperable Europe Act.",
+    "Republika Srpska: read the official text of the Act on the Agency for Information and Communication Technologies in Službeni glasnik Republike Srpske (issue number to be confirmed) and its implementing acts on prior consent for ICT projects and procurement; check the e-government strategy and the Act on information security for software clauses. Tried: komorars.ba copy (HTTP 403, read via Internet Archive), narodnaskupstinars.net direct URL and site search (returned the home page).",
+    "Federation of BiH: entity rules on ICT purchasing, any consent requirement in the annual budget-execution act (Zakon o izvršavanju Budžeta FBiH; the 2025 file on parlamentfbih.gov.ba is a scan without text layer, OCR not allowed in this session), and any entity interoperability framework or digital strategy.",
+    "Brčko District, the nine other cantons and municipalities: not researched. Sarajevo Canton: gazette issue and date of entry into force of the 2025 Act, the decree under Art. 9(2), the act establishing the Council and how prior consent works in practice; the cantonal decree on information security measures (January 2026) was seen in search results but not read.",
+    "Case law: decisions of the Procurement Review Body (URŽ/KRŽ) and judgments of the Court of BiH on negotiated procedures without notice for software licences or maintenance (Art. 21(c), Art. 22(b)) and on brand-specific software specifications were searched for and not found; the review body's decision database was not queried.",
+    "Audit: the full performance audit on competition in public procurement and any performance audit on IT or software licensing by the state audit office (the 2014 telecommunications audit was seen only on a non-official host); reports of the Federation and Republika Srpska audit offices.",
+    "Policy for Information Society Development 2017-2021 (Sl. glasnik BiH 42/17) and any successor, the public administration reform strategic framework and action plan (e-government pillar), and the Open Government Partnership action plan 2025-2027: known only from secondary sources; check for open-source, reuse or cloud commitments.",
+    "Statute of the identity-documents agency (Sl. glasnik BiH 56/08, Art. 20): confirm the legal force of its Standards for equipment and software and whether the prior opinion on specifications also covers software purchases.",
+    "European Commission 2025 report on Bosnia and Herzegovina (SWD(2025) 751), Chapter 5: not located on an official host; the full Chapter 5 of the 2024 report was not read beyond the summary. Date of entry into force of the SAA to be confirmed on EUR-Lex.",
+    "Sarajevo Canton Act on electronic governance and Republika Srpska ICT Agency Act: both are recorded as 'in-force' on the basis of the adopted text only; publication in the respective gazettes and dates of entry into force were not verified (verifier, 28 Dec 2026)."
+  ],
+  "confidence": "medium",
+  "sources": [],
+  "new_sources": [
+    {
+      "id": "BA1",
+      "type": "Legislation",
+      "title": "Zakon o javnim nabavkama (Sl. glasnik BiH 39/14, 59/22, 50/24), unofficial consolidated text, Parliamentary Assembly of BiH",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=90b58fb3-de81-4eed-8311-5fb250d3f910&langTag=bs",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "BA2",
+      "type": "Regulation",
+      "title": "Odluka o usvajanju Okvira interoperabilnosti Bosne i Hercegovine (Sl. glasnik BiH 53/18), Council of Ministers site, Internet Archive capture of 17 May 2023",
+      "url": "https://web.archive.org/web/20230517143646/https://www.vijeceministara.gov.ba/elektronska_vlada/Akti/OdlukaSl53_18.pdf",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "BA3",
+      "type": "Audit",
+      "title": "Ured za reviziju institucija BiH, Godišnji revizorski izvještaj o glavnim nalazima i preporukama za 2025. godinu",
+      "url": "https://www.revizija.gov.ba/app/uploads/2026/09/Godisnji_revizorski_izvjestaj_o_glavnim_nalazima_i_preporukama_za_2024._godinu_BS.pdf",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "BA4",
+      "type": "Legislation",
+      "title": "Zakon o elektronskom upravljanju u Kantonu Sarajevo (11 February 2025), Sarajevo Canton Assembly",
+      "url": "https://skupstina.ks.gov.ba/sites/default/files/2025-02/zakon-elektronsko-upravljanje.doc",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "BA5",
+      "type": "Guidance",
+      "title": "IDDEEA, Standardi za opremu i softver, verzija 8 (30 April 2024)",
+      "url": "https://www.iddeea.gov.ba/wp-content/uploads/2024/05/standardi-za-opremu-i-softver.docx",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "BA6",
+      "type": "Legislation",
+      "title": "Zakon o Agenciji za informaciono-komunikacione tehnologije Republike Srpske (28 September 2023), non-official copy hosted by the RS Chamber of Commerce, Internet Archive capture of 4 March 2024",
+      "url": "https://web.archive.org/web/20240304203821/https://komorars.ba/wp-content/uploads/2023/06/Zakon-o-Agenciji-za-informaciono-komunikacione-tehnologije.pdf",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "BA7",
+      "type": "Legislation",
+      "title": "Stabilisation and Association Agreement EU - Bosnia and Herzegovina, OJ L 164, 30.6.2015 (EUR-Lex)",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:22015A0630(01)",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "BA8",
+      "type": "Report",
+      "title": "European Commission, Bosnia and Herzegovina 2024 Report, SWD(2024) 691 final (secondary source)",
+      "url": "https://www.eeas.europa.eu/sites/default/files/documents/2024/Bosnia%20and%20Herzegovina%20Report%202024.pdf",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "BA9",
+      "type": "Report",
+      "title": "European Commission, Digital Public Administration factsheet 2024, supporting document Bosnia and Herzegovina (secondary source)",
+      "url": "https://joinup.ec.europa.eu/sites/default/files/inline-files/NIFO_2024_Supporting%20Document_Bosnia_and%20Herzegovina_vFinal_Final.pdf",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "BA10",
+      "type": "Report",
+      "title": "Open Source Observatory policy factsheet, Bosnia and Herzegovina (secondary source)",
+      "url": "https://interoperable-europe.ec.europa.eu/sites/default/files/inline-files/osor-factsheet-bosnia-and-herzegovina.pdf",
+      "consulted": "2026-12-27"
+    }
+  ]
+}

@@ -1,0 +1,241 @@
+{
+  "code": "XK",
+  "name": "Kosovo",
+  "status": "agent-draft",
+  "last_verified": "2026-12-27",
+  "categories": [
+    "C",
+    "B",
+    "D"
+  ],
+  "summary": "Kosovo has no statute requiring a comparative assessment of software alternatives, a documented reuse check for software, or priority for open source. The binding layer is central ICT governance under Law 04/L-145: institutions submit all planned ICT investments to the Agency for Information Society (Agjencia e Shoqërisë së Informacionit, ASHI/AIS), need its prior consent for every ICT project idea (Regulation QRK 06/2018 Art. 6, answer within 20 working days; Regulation QRK 02/2016 Art. 6) and its prior approval for buying software or accepting software donations, while licensed software is bought centrally by the Agency (Regulation MAP 02/2015 Art. 5). Procurement law (Law 04/L-042 Art. 9) adds a general written needs assessment before any procurement, including a duty of public authorities to check that the object is not available from another public authority. Open specifications, reuse and technological neutrality appear as recommendations of the Interoperability Framework and as a one-line principle in the ICT project regulation; the only binding reuse-type rule found is the duty to use applications of common interest (Regulation QRK 02/2016 Art. 10(3)); the procurement law is only partially aligned with the EU acquis and no preliminary market consultation provision was found.",
+  "existing_entry_check": {
+    "verdict": "uncertain",
+    "notes": "new jurisdiction, no matrix row yet",
+    "proposed_text": "Prior consent of the Agency for Information Society for every ICT project idea (Regulations QRK 06/2018 Art. 6 and 02/2016 Art. 6) and prior approval of software purchases (Regulation MAP 02/2015 Art. 5). Procurement law requires a written needs assessment and a check that the object is not available from another public authority (Law 04/L-042 Art. 9)."
+  },
+  "instruments": [
+    {
+      "id": "XK-REG-QRK-06-2018",
+      "title": "Regulation on project management in the field of information and communication technology, Arts. 2, 4, 6-9, 13, 14 and Annex 1",
+      "citation": "Rregullore (QRK) nr. 06/2018 për menaxhimin e projekteve në fushën e teknologjisë së informacionit dhe komunikimit, approved by Government decision no. 04/39 of 4 April 2018, signed 19 April 2018",
+      "type": "regulation",
+      "binding": "binding",
+      "status": "in-force",
+      "in_force_from": "2018-04-26",
+      "url": "https://gzk.rks-gov.net/ActDocumentDetail.aspx?ActID=18781",
+      "official_language": "sq",
+      "consulted": "2026-12-27",
+      "provision": "Art. 2: applies to all institutions of the Republic of Kosovo (IRK) for ICT projects financed from the Kosovo Budget and from donations. Art. 4(1.9): principle of technological neutrality (projects 'should reflect the principles of technological neutrality'); Art. 4(1.6): every project must be linked to institutional objectives and to sectoral or national strategy. Art. 6(1)-(2): the project idea (*ideja e projektit*) is developed before initiation, contains the technical and economic information and is based on legislation, strategic documents and best international practice. Art. 6(3): for the project idea, i.e. for initiating the project, institutions obtain *pëlqim paraprak* (prior consent) from the Agency for Information Society within 20 working days of receipt of the request; Art. 6(4): the project idea is attached in the form of Annex 1. Art. 7: the initiation phase starts only after approval of the project idea. Art. 9: planning and conduct of procurement follow the Public Procurement Law. Art. 13: completed projects are registered in a Project Register kept by the Agency; institutions had six months to report already implemented IT projects. Art. 14: the Agency oversees the regulation. Annex 1 (project conceptual plan): beneficiary, background, state of play (including whether 'any similar/same project has been implemented before'), purpose, objectives, results, activities, assumptions and risks, duration, cost table, and approving signatures of the head of the ICT unit, the chief administrative officer and the Agency's request evaluation group. The annex has no heading for alternatives, open source, reuse of existing software, exit or total cost of ownership. No sanction clause was found. Entry into force: seven days after signature (date computed from the signature date of 19 April 2018)."
+    },
+    {
+      "id": "XK-REG-MAP-02-2015",
+      "title": "Regulation on software and hardware standards, Arts. 2, 5, 6, 11-13",
+      "citation": "Rregullore (MAP) nr. 02/2015 për standarde për softuer dhe harduer, Ministry of Public Administration, signed 14 December 2015",
+      "type": "regulation",
+      "binding": "binding",
+      "status": "in-force",
+      "in_force_from": "2015-12-21",
+      "url": "https://gzk.rks-gov.net/ActDocumentDetail.aspx?ActID=11319",
+      "official_language": "sq",
+      "consulted": "2026-12-27",
+      "provision": "Art. 2: applies to all institutions of the Republic of Kosovo 'unless specified or decided otherwise'. Art. 5(1): software used by officials must be licensed. Art. 5(4): purchase of software and acceptance of software donations take place in accordance with the regulation and 'pas konsultimit dhe aprovimit paraprak të ASHI-së' (after consultation with and prior approval of the Agency). Art. 5(5): purchase of licensed software is carried out by the Agency. Art. 5(6): institutions plan and submit their requests for software contracted by the Agency by the end of September for the following year. Art. 5(9)-(10): installing software outside the standard package needs the Agency's approval; the Agency issues the *Standardi për Softuer të Licencuar* (standard for licensed software). Art. 6(4)-(5): purchased PCs and laptops need not carry a licensed operating system; hardware outside the annual hardware standard needs prior approval. Art. 11(3): the Agency prepares an annual report on licensed software in use and number of licences in all institutions. Art. 12: annual review of standards. Art. 13: for non-compliance the Agency notifies the highest administrative officer of the institution and reserves the right to disconnect the device from the state network. Art. 14 repeals Administrative Instructions 03/2010 and 2007/02. The regulation does not mention open-source software, alternatives or a comparison. Entry into force: seven days after signature (date computed)."
+    },
+    {
+      "id": "XK-REG-QRK-02-2016",
+      "title": "Regulation on coordination between the Agency for Information Society and ICT structures or officials in the institutions of the Republic of Kosovo, Arts. 2, 4, 6, 8, 10, 12",
+      "citation": "Rregullore (QRK) nr. 02/2016 për koordinim në mes të Agjencisë së Shoqërisë së Informacionit dhe strukturave organizative/zyrtarëve të teknologjisë së informacionit dhe komunikimit në institucionet e Republikës së Kosovës, signed 4 March 2016",
+      "type": "regulation",
+      "binding": "binding",
+      "status": "in-force",
+      "in_force_from": "2016-03-11",
+      "url": "https://gzk.rks-gov.net/ActDocumentDetail.aspx?ActID=15026",
+      "official_language": "sq",
+      "consulted": "2026-12-27",
+      "provision": "Issued under Art. 8(6) of Law 04/L-145. Art. 2: applies to all IRK as defined by that Law. Art. 4(1.3): the Agency considers requests for planned projects and monitors their implementation in line with policies and the e-Government Strategy. Art. 6(2): institutions must inform the Agency and obtain its consent (*pëlqimin*) for the projects they plan to invest in in the ICT field; the notification contains the purpose, a short description and the *kost-benefitin* (cost-benefit) of the project. Art. 6(3): the Agency examines whether projects comply with laws, sub-legal acts, the e-Government Strategy and IT standards and answers within 20 working days. Art. 8(4): servers kept outside the State Data Centre without proper conditions should be moved to it. Art. 10(1): state registers and electronic services are hosted in the State Data Centre or in the institution's data centre with a backup copy in the State Data Centre. Art. 10(3): institutions are obliged to use the applications that are of common interest or that serve officials of the institutions in performing their tasks ('Institucionet janë të obliguara t'i shfrytëzojnë aplikacionet të cilat janë me interes të përbashkët apo që iu shërbejnë zyrtarëve të IRK-ve për kryerjen e detyrave të punës'); the article does not say who designates such applications. Art. 12-13: monitoring and supervision by the Agency. Entry into force: seven days after signature (date computed)."
+    },
+    {
+      "id": "XK-L04-145",
+      "title": "Law on Information Society Government Bodies, Arts. 2, 5, 6, 8, 10, 11",
+      "citation": "Ligji nr. 04/L-145 për organet qeveritare për shoqërinë e informacionit, 18 April 2013, Gazeta Zyrtare nr. 15 of 15 May 2013; amended by Law no. 08/L-276 (published 27 December 2024)",
+      "type": "statute",
+      "binding": "binding",
+      "status": "in-force",
+      "in_force_from": "2013-05-30",
+      "url": "https://gzk.rks-gov.net/ActDocumentDetail.aspx?ActID=8669",
+      "official_language": "sq",
+      "consulted": "2026-12-27",
+      "provision": "Art. 5: the Agency for Information Society is an executive agency within the ministry responsible for public administration (or another body decided by the Government) and the central body for developing and implementing ICT for the institutions of the Republic of Kosovo. Art. 6(1.3): the Agency leads and supervises the implementation of IT-related projects in the institutions. Art. 6(2.6): it takes care of the management and preservation of intellectual property and rights in databases and software that are state property. Art. 8(1)-(3): every institution has an ICT structure or officer acting in line with ICT policies, standards and instructions. Art. 8(4): 'Të gjitha institucionet paraqesin kërkesat e tyre në Agjenci për të gjitha investimet e planifikuara në fushën e TIK-ut' (all institutions submit their requests to the Agency for all planned ICT investments). Art. 8(5): the Agency reviews the requests for planned investments in line with e-government policies and strategies, proposes the Agency's budget for them and implements them. Art. 8(6): coordination rules by sub-legal act. Art. 10(3): institutions with constitutional independence are excluded from the Law and may conclude memoranda of understanding. Art. 11(3): the Agency proposes basic policies and standards for IT services, approved by the Government. The Law contains no rule on open source, reuse or comparative assessment and no sanction. The text read is the 2013 gazette text; the 2024 amendment by Law 08/L-276 (legal bases for sub-legal acts) was not read. In force 15 days after publication (date computed)."
+    },
+    {
+      "id": "XK-PPL-04-L-042",
+      "title": "Law on Public Procurement in the Republic of Kosovo, Arts. 8, 9, 27-29, 35, 63 (consolidated)",
+      "citation": "Ligji nr. 04/L-042 për prokurimin publik në Republikën e Kosovës (Gazeta Zyrtare 18/2011), as amended by Laws no. 04/L-237, 05/L-068 and 05/L-092; consolidated English version published by the Public Procurement Regulatory Commission",
+      "type": "statute",
+      "binding": "binding",
+      "status": "in-force",
+      "in_force_from": "2011-10-05",
+      "url": "https://e-prokurimi.rks-gov.net/Home/Documents/Legislation/Ligjet/eng/PPL%20consolidated.pdf",
+      "official_language": "sq",
+      "consulted": "2026-12-27",
+      "provision": "Art. 9(1): before any procurement activity the chief administrative officer ensures that a formal needs assessment is conducted and recorded in writing, determining the nature and scope of the needs, estimated value and type of contract, proposed functional specifications, expected benefits, for equipment, durable goods and works an estimate of the cost of ownership over the whole operational life, whether the purchase was in the procurement forecast, and how it promotes institutional objectives. Art. 9(4): a public authority 'shall take reasonable measures to ensure that objects meeting such needs are not available from another public authority'. Art. 9(5): the chief administrative officer and chief financial officer sign a written 'Statement of Needs and Determination of Availability of Funds', which includes, where applicable, a statement of the measures taken under para. 4. Art. 9(6): for purchases outside the forecast the Central Procurement Agency reviews the statement to see whether there is a more efficient or cost-effective way of acquiring the objects. Art. 28(2): technical specifications must give the greatest possible access to operators and may not favour or disfavour operators; 28(3)-(6): by reference to standards in a fixed order or in performance or functional terms, with equivalence; 28(7): no reference to a specific make, source, trade mark or patent unless unavoidable and then with 'or equivalent'. Art. 35(2.1)(ii): negotiated procedure without publication where, for protection of intellectual or industrial property or other exclusive rights, only one operator can perform; Art. 35(1): notification to the regulator within two days with detailed justification; Art. 35(3): the authority must ensure the price is not above market price. Art. 63(1): performance security may be required for software development service contracts. A keyword search of the consolidated text found no provision on preliminary market consultation or prior involvement of candidates. Read in the regulator's English consolidation, not in the Albanian gazette text."
+    },
+    {
+      "id": "XK-PPRC-REG-001-2022",
+      "title": "Regulation No. 001/2022 on Public Procurement, Arts. 8, 9, 13",
+      "citation": "Public Procurement Regulatory Commission (KRPP/PPRC), Regulation No. 001/2022 on Public Procurement, 20 October 2022",
+      "type": "regulation",
+      "binding": "binding",
+      "status": "in-force",
+      "in_force_from": "2022-11-01",
+      "url": "https://e-prokurimi.rks-gov.net/HOME/Documents/Legislation/SecondaryLegislation/eng/A01%20Regulation%20No.001_2022%20on%20Public%20Procurement.pdf",
+      "official_language": "sq",
+      "consulted": "2026-12-27",
+      "provision": "Art. 8: the statement of needs under Art. 9 of the Law is made on standard form B04 'Statement of needs and determination of availability of funds (SNDAF)', signed by the chief administrative officer and chief financial officer; signature confirms approval of the initiation of the procurement; the form is part of the procurement file. Art. 9.1(a): the chief administrative officer ensures a formal needs assessment for each procurement activity included in the procurement forecast; Art. 10(a): the requesting unit prepares the procurement request and the needs assessment (SNDAF). Art. 13.1 and 13.3: the estimated value is calculated before initiation and the contracting authority is responsible for comparing market prices and prices of previous contracts, with cost analysis of the technical specifications. A keyword search found no rule on market consultation with operators, source code or intellectual property in specifications; 'software' appears only in the e-procurement system requirements (Art. 3.13) and in the performance-security rule for software development service contracts (Art. 29). Art. 103: in force on 1 November 2022; signed in Pristina on 20 October 2022 by the chair of the regulator's board. Read in the regulator's English version; later amendments (a 2024 amending regulation is mentioned on the regulator's site) were not read."
+    },
+    {
+      "id": "XK-IF",
+      "title": "Interoperability Framework of the Republic of Kosovo, sections 2, 3.9-3.11, Recommendations 10-12, 33, 44",
+      "citation": "Ministry of Public Administration, Korniza e Interoperabilitetit e Republikës së Kosovës / Interoperability Framework of the Republic of Kosovo (undated document; reported as adopted in 2013 by the European Commission's NIFO country document)",
+      "type": "guideline",
+      "binding": "soft-law",
+      "status": "in-force",
+      "in_force_from": null,
+      "url": "https://web.archive.org/web/20240331191954/https://mpb.rks-gov.net/ap/desk/inc/media/15ADEA30-72EF-41FD-BD2A-2B41810371E7.pdf",
+      "official_language": "sq",
+      "consulted": "2026-12-27",
+      "provision": "Based on the European Interoperability Framework and on the e-Governance Strategy 2009-2015. Section 2: the framework serves as a guide for institutions and IT project managers, as 'support for organizing and preparing public procurement in the area of IT', to 'establish interactions through new projects in IT which will be based on open standards' and to 'ensure free competition in public procurement'; it is 'based on ... transparency, open source and innovation'. Principle 9 and Recommendation 10: institutions 'should favor openness' when establishing systems. Principle 10 and Recommendation 11: institutions 'are encouraged to reuse and share solutions and collaborate on finding common solutions'. Principle 11 and Recommendation 12: technological neutrality, no imposition of a specific technological solution. Recommendation 33: institutions 'should prefer open specifications' when establishing electronic services. Recommendation 44: institutions should enable an environment for the application of open software in connection with electronic ID cards. All wording is recommendatory; no procedure, evidence or sanction. Read in the English version from an Internet Archive snapshot (31 March 2024) of the ministry's own URL, which now returns HTTP 404; current status and replacement by the planned new framework are not confirmed."
+    },
+    {
+      "id": "XK-EGOV-2023-2027",
+      "title": "e-Government Strategy Kosovo 2023-2027 and Action Plan 2023-2025",
+      "citation": "Government of the Republic of Kosovo, e-Government Strategy Kosovo 2023-2027, final version 5 May 2023 (Ministry of Internal Affairs)",
+      "type": "policy",
+      "binding": "policy",
+      "status": "in-force",
+      "in_force_from": null,
+      "url": "https://mpb.rks-gov.net/Uploads/Documents/Pdf/EN/2700/e-Government%20Strategy%20Kosovo%202023-2027.pdf",
+      "official_language": "sq",
+      "consulted": "2026-12-27",
+      "provision": "Principle 9 'Open innovation': solutions are created and built openly with government agencies, the private sector, academia and citizens. The strategy states that it 'is aligned with the recommendations of the EIF on open data and open software'. Problem 4: government enterprise architecture and the interoperability framework 'are missing or outdated'; management of technical enablers (digital identity, government gateway, e-Kosova, data centre) 'is dependent on outside partners', which 'increases the risk that critical know-how is missing in the public sector'; there is 'no overview of IT systems being used in the public sector'. Specific objective III.1: government enterprise architecture and interoperability framework established (indicator: share of institutions' information systems compliant with the interoperability framework). Specific objective III.2: technical enablers meet public-sector needs (indicator: share of institutions using government cloud, from a baseline still to be measured to targets of 30% and then 50%). The Action Plan 2023-2025 (XK10) plans a National Interoperability Framework (activity III.1.2, 2024), a strategic approach to cloud computing (III.2.2, 2024) and an updated mandate of the Agency in regulations (I.1.5, 2024). The strategy was prepared by a working group coordinated by the Office of the Prime Minister and the Ministry of Internal Affairs. Keyword search of the English text found no occurrence of 'open source', 'lock-in', 'reuse' or 'source code' and no software purchasing rule."
+    }
+  ],
+  "analysis": {
+    "scope_and_addressees": "The ICT governance rules address 'the institutions of the Republic of Kosovo' (IRK). Law 04/L-145 does not define the term; Art. 10(3) excludes institutions with constitutional independence, which may opt in by memorandum. Regulation QRK 06/2018 covers ICT projects financed from the Kosovo Budget or from donations, with no value threshold. Regulation MAP 02/2015 covers software and hardware used by officials of all institutions 'unless specified or decided otherwise'. Whether municipalities and publicly owned enterprises are bound is not stated in the texts read.\n\nThe needs-assessment rule of the Public Procurement Law (Art. 9) binds every contracting authority; the duty to check availability from another public authority (Art. 9(4)) binds public authorities only.",
+    "core_obligation": "Sequence found in the texts: (1) institutions submit all planned ICT investments to the Agency for Information Society (Law 04/L-145 Art. 8(4)) and notify each planned project with purpose, short description and cost-benefit (Regulation 02/2016 Art. 6(2)); (2) before initiating an ICT project they draw up the project idea on the Annex 1 template and obtain the Agency's prior consent, given within 20 working days (Regulation 06/2018 Art. 6(3)-(4)); (3) software purchases and software donations need the Agency's prior approval and licensed software is bought by the Agency itself on the basis of yearly requests (Regulation 02/2015 Art. 5(4)-(6)); (4) before the procurement starts, a written needs assessment and the signed Statement of Needs and Determination of Availability of Funds (Law 04/L-042 Art. 9; form B04), including for public authorities the measures taken to check that the object is not available from another public authority; (5) procurement under the Public Procurement Law.\n\nNone of these steps requires a comparison of alternative software solutions, an open-source option, a search of a software catalogue or an exit plan. The closest elements are the 'state of play' heading of Annex 1 (whether a similar or the same project was implemented before), the cost-benefit in the notification, the technological-neutrality principle (Regulation 06/2018 Art. 4(1.9)) and the duty to use applications of common interest (Regulation 02/2016 Art. 10(3)).",
+    "binding_force": "Law 04/L-145 and the Public Procurement Law are statutes; Regulations QRK 06/2018 and 02/2016 are Government regulations and Regulation MAP 02/2015 a ministerial regulation, all published in the Official Gazette and listed there without a repeal entry on 27 December 2026. The only consequence found is Regulation 02/2015 Art. 13: the Agency notifies the highest administrative officer and may disconnect the device from the state network. No sanction is attached to starting an ICT project without the Agency's consent, and the texts do not say that consent is a condition of validity of the procurement.\n\nThe Interoperability Framework is recommendatory ('should', 'are encouraged'); the e-Government Strategy 2023-2027 is government policy.",
+    "justification_and_exceptions": "No comply-or-explain mechanism for software choices was identified. Institutions with constitutional independence are outside Law 04/L-145 (Art. 10(3)); Regulation 02/2015 applies 'unless specified or decided otherwise'. Under the Public Procurement Law, a reference to a specific make, trade mark or patent in technical specifications is allowed only when a precise description is otherwise impossible and with the words 'or equivalent' (Art. 28(7)); a negotiated procedure without publication for exclusive rights requires notification to the Public Procurement Regulatory Commission within two days with a detailed justification (Art. 35(1), 35(2.1)(ii)). Defence, security and threshold exemptions specific to the ICT consent procedure: not identified.",
+    "oversight_and_enforcement": "The Agency for Information Society oversees all three ICT regulations (06/2018 Art. 14; 02/2016 Art. 13; 02/2015 Art. 11), keeps the Project Register (06/2018 Art. 13) and prepares an annual report on licensed software in use (02/2015 Art. 11(3)). Neither the register nor the annual report was found published. Under the Public Procurement Law, procurement is monitored by the Public Procurement Regulatory Commission and complaints go to the Procurement Review Body (Law 04/L-042 Art. 4(1.40) and Title VIII).\n\nCase law and review decisions on software specifications or on the Agency's consent: not searched in the review body's database, none identified (research gap). A National Audit Office performance audit on IT investments in public institutions is reported in the press; the report could not be retrieved and its findings are not used here (see open_questions).",
+    "interplay_with_procurement_law": "Kosovo is not an EU Member State; under the Stabilisation and Association Agreement it approximates its law. Law 04/L-042 dates from 2011 and its technical-specification rules (Art. 28: standards in a fixed order or functional and performance terms, equivalence, no brand reference without 'or equivalent') appear, on a comparison of the wording (an interpretation, not stated in the Law), to follow the model of the earlier Directive 2004/18/EC Art. 23 rather than Directive 2014/24/EU Art. 42. No equivalent of Arts. 40-41 (preliminary market consultation, prior involvement of candidates) was found in the consolidated Law or in Regulation 001/2022; the nearest rules are the needs assessment (Art. 9) and the duty to compare market prices when estimating value (Regulation 001/2022 Art. 13.3). The European Commission's 2026 report (4 November 2026) states that the legal framework 'remains partially aligned with the EU acquis', that the revision of procurement legislation 'has stalled, pending approval by the Ministry of Finance', and recommends adopting a new Law on Public Procurement.\n\nRegulation 06/2018 Art. 9 simply refers ICT project procurement to the Public Procurement Law; the texts do not link the Agency's consent to the tender dossier or to the Statement of Needs.",
+    "regional_and_local_level": "Kosovo is a unitary state with municipalities; no regional or entity level with its own software rules was identified. Whether the Agency's consent procedure binds municipalities is not clear from the texts read (see scope). The Commission's NIFO country document (secondary) reports 19 local government institutions connected to the interoperability platform. Municipal acts on software were not searched; this is a research gap, not a negative finding.",
+    "practice_and_evidence": "No public catalogue of reusable government software, no published Agency consents and no published project register were found. The e-Government Strategy 2023-2027 itself records that there is 'no overview of IT systems being used in the public sector', that the interoperability framework is 'missing or outdated' and that key enablers depend on outside partners. The European Commission's OSOR country report 2025 (secondary) finds that 'explicit policy support for open source remains limited' and that open source 'is not systematically prioritised', and reports a provision of the Digital Agenda 2030 on publishing publicly funded software under an open-source licence; that document could not be opened, so the provision is unverified. A new National Interoperability Framework and a cloud strategy were planned in the Action Plan 2023-2025; their adoption was not confirmed. Evidence on how often the Agency refuses or conditions consent: none found."
+  },
+  "open_questions": [
+    "National Audit Office (zka-rks.org): the performance audit on organisation and management of IT investments in public institutions (reported by the press: about EUR 49 million of IT spending in 2015-2018, investments started without needs identification, feasibility analysis or market-price research, 17 recommendations; figures unverified) and later IT audits of the Agency for Information Society could not be retrieved. The site is a script-driven application; a GET on /Search returned HTTP 405 and a form POST with the page's anti-forgery token returned a results page without items. Obtain the report PDF from the audit office and add it as an audit instrument.",
+    "Digital Agenda of Kosovo 2030 (Ministry of Economy, approved June 2023): the PDF link cited by the OSOR report (arkep-rks.org) returned HTTP 404 and the ministry pages https://me.rks-gov.net/?p=22271 and /teknologjia-informative-dhe-telekomunikacioni/ returned HTTP 404 or no response. Verify the reported provision that software developed with public money is to be published under an open-source licence, and its legal force.",
+    "Is the consent procedure of Regulation QRK 06/2018 Art. 6 applied in practice in 2026, with which form and by which unit of the Agency? Are consents, the Project Register (Art. 13) and the annual licensed-software report (Regulation MAP 02/2015 Art. 11(3)) published?",
+    "Definition of 'institutions of the Republic of Kosovo' for Law 04/L-145: are municipalities, independent agencies and publicly owned enterprises bound by the consent and software-approval rules?",
+    "Law no. 08/L-276 (published 27 December 2024) amends Law 04/L-145: the gazette document page returned no text (ActDocumentDetail.aspx?ActID=100032). Read the amendment and check whether new sub-legal acts replaced Regulations 02/2015, 02/2016 or 06/2018. A 2026 government reorganisation moving digitalisation to a new ministry is mentioned in search results only and is unverified; confirm the Agency's current parent ministry.",
+    "Standards issued by the Agency under Regulation MAP 02/2015 (Standard for Licensed Software, hardware standard, computer configuration standard): not found online; check whether they name products or admit open-source alternatives.",
+    "Public Procurement Law: read the Albanian gazette text (gzk.rks-gov.net ActID=2772; only the act page was opened, the Law was read in the regulator's English consolidation) and the amending regulation to Regulation 001/2022; confirm by full reading that no preliminary market consultation rule exists. Track the draft new Law on Public Procurement (stalled according to the Commission's 2026 report) and its approximation of Directive 2014/24/EU Arts. 40-42.",
+    "Interoperability Framework: adoption act and date are not in the document (the Commission's NIFO document says 2013); the ministry URL now returns HTTP 404 and the text was read from an Internet Archive snapshot. Confirm whether the new National Interoperability Framework and the cloud strategy planned in the Action Plan 2023-2025 have been adopted and whether they contain reuse or open-source rules.",
+    "Procurement Review Body decisions on software tenders (brand-specific specifications, exclusive-rights negotiated procedures) and court decisions were not searched.",
+    "Cybersecurity law and data-localisation or cloud rules binding software purchasing were not researched.",
+    "Verification of 28 December 2026: the Internet Archive snapshot of the Interoperability Framework returned HTTP 503 twice; the content was checked against the copy fetched from the same snapshot on 27 December. Re-open when the archive is available, or find a current official copy."
+  ],
+  "confidence": "medium",
+  "sources": [],
+  "new_sources": [
+    {
+      "id": "XK1",
+      "type": "Legislation",
+      "title": "Ligji nr. 04/L-145 për organet qeveritare për shoqërinë e informacionit (Official Gazette of the Republic of Kosovo, text page)",
+      "url": "https://gzk.rks-gov.net/ActDocumentDetail.aspx?ActID=8669",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "XK2",
+      "type": "Legislation",
+      "title": "Rregullore (QRK) nr. 06/2018 për menaxhimin e projekteve në fushën e teknologjisë së informacionit dhe komunikimit (Official Gazette, trilingual text)",
+      "url": "https://gzk.rks-gov.net/ActDocumentDetail.aspx?ActID=18781",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "XK3",
+      "type": "Legislation",
+      "title": "Rregullore (MAP) nr. 02/2015 për standarde për softuer dhe harduer (Official Gazette, trilingual text)",
+      "url": "https://gzk.rks-gov.net/ActDocumentDetail.aspx?ActID=11319",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "XK4",
+      "type": "Legislation",
+      "title": "Rregullore (QRK) nr. 02/2016 për koordinim në mes të Agjencisë së Shoqërisë së Informacionit dhe strukturave/zyrtarëve të TIK-ut (Official Gazette, trilingual text)",
+      "url": "https://gzk.rks-gov.net/ActDocumentDetail.aspx?ActID=15026",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "XK5",
+      "type": "Legislation",
+      "title": "Law no. 04/L-042 on Public Procurement in the Republic of Kosovo, consolidated version (Public Procurement Regulatory Commission, English)",
+      "url": "https://e-prokurimi.rks-gov.net/Home/Documents/Legislation/Ligjet/eng/PPL%20consolidated.pdf",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "XK6",
+      "type": "Legislation",
+      "title": "Ligji nr. 04/L-042 për prokurimin publik në Republikën e Kosovës, act page with amendment history (Official Gazette)",
+      "url": "https://gzk.rks-gov.net/ActDetail.aspx?ActID=2772",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "XK7",
+      "type": "Legislation",
+      "title": "Regulation No. 001/2022 on Public Procurement (Public Procurement Regulatory Commission, English)",
+      "url": "https://e-prokurimi.rks-gov.net/HOME/Documents/Legislation/SecondaryLegislation/eng/A01%20Regulation%20No.001_2022%20on%20Public%20Procurement.pdf",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "XK8",
+      "type": "Guidance",
+      "title": "Interoperability Framework of the Republic of Kosovo (Ministry of Public Administration; Internet Archive snapshot of 31 March 2024 of the ministry URL, which now returns 404)",
+      "url": "https://web.archive.org/web/20240331191954/https://mpb.rks-gov.net/ap/desk/inc/media/15ADEA30-72EF-41FD-BD2A-2B41810371E7.pdf",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "XK9",
+      "type": "Policy",
+      "title": "e-Government Strategy Kosovo 2023-2027, final version 5 May 2023 (Ministry of Internal Affairs)",
+      "url": "https://mpb.rks-gov.net/Uploads/Documents/Pdf/EN/2700/e-Government%20Strategy%20Kosovo%202023-2027.pdf",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "XK10",
+      "type": "Policy",
+      "title": "Action Plan for the e-Government Strategy 2023-2025 (Ministry of Internal Affairs)",
+      "url": "https://mpb.rks-gov.net/Uploads/Documents/Pdf/EN/2699/Action%20Plan%20for%20the%20e-Government%20Strategy%202023-2025.pdf",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "XK11",
+      "type": "Report",
+      "title": "European Commission, Kosovo 2026 Report, Council document 15404/26 ADD 10 of 4 November 2026, Chapter 5 Public procurement (secondary source)",
+      "url": "https://data.consilium.europa.eu/doc/document/ST-15404-2026-ADD-10/en/pdf",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "XK12",
+      "type": "Report",
+      "title": "European Commission (OSOR), Open Source Software Country Intelligence Report Kosovo 2025 (secondary source)",
+      "url": "https://interoperable-europe.ec.europa.eu/sites/default/files/inline-files/kosovo-2025-osor-country-report.docx_0_0.pdf",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "XK13",
+      "type": "Report",
+      "title": "European Commission (NIFO), 2024 supporting document Kosovo, digital public administration factsheet (secondary source)",
+      "url": "https://joinup.ec.europa.eu/sites/default/files/inline-files/NIFO_2024%20Supporting%20Document_Kosovo_vFinal_rev.pdf",
+      "consulted": "2026-12-27"
+    }
+  ]
+}

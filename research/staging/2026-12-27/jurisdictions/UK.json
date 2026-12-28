@@ -1,0 +1,485 @@
+{
+  "code": "UK",
+  "name": "United Kingdom",
+  "status": "agent-draft",
+  "last_verified": "2026-12-27",
+  "categories": [
+    "A",
+    "C",
+    "D"
+  ],
+  "summary": "The United Kingdom has no statute requiring a comparative assessment of software, reuse-first or open-source priority. The rules are central-government policy: the Technology Code of Practice asks that plans show open source was given 'equal consideration', that existing government components were checked before building or buying, that public cloud was considered first and that the build-or-buy decision is documented; open standards must be specified unless there is a clear reason not to, and code written for government is open by default. Since 1 April 2026 the central digital and technology spend controls that enforced these rules have been removed: departments assure their own spend, record initiatives above GBP 5 million in a central pipeline and need HM Treasury approval only above their delegated limits. Procurement law (Procurement Act 2023, in force 24 February 2025, replacing the transposition of Directive 2014/24/EU outside Scotland) makes preliminary market engagement optional with a notice-or-reasons duty, and its technical-specification rule bars reference to 'a particular licensing model' where functional requirements would do.",
+  "existing_entry_check": {
+    "verdict": "uncertain",
+    "notes": "new jurisdiction, no matrix row yet",
+    "proposed_text": "Technology Code of Practice and DDaT Playbook (central government, comply-or-explain): plans must show equal consideration of open source, a reuse check, cloud first and a build-or-buy decision; open standards unless justified; new code open by default. Central spend controls ended 1 April 2026 (departmental assurance; pipeline from GBP 5m). Procurement Act 2023 ss. 16-17: optional market engagement, notice or reasons."
+  },
+  "instruments": [
+    {
+      "id": "UK-TCOP",
+      "title": "Technology Code of Practice (TCoP), points 3, 4, 5, 8 and 11",
+      "citation": "Government Digital Service (Department for Science, Innovation and Technology), Technology Code of Practice, 13 points; landing page last updated 29 October 2026; point 3 last updated 31 March 2021; point 8 updated 29 October 2026; point 11 updated 3 September 2026; point 5 updated 17 December 2026",
+      "type": "policy",
+      "binding": "policy",
+      "status": "in-force",
+      "in_force_from": null,
+      "url": "https://www.gov.uk/guidance/the-technology-code-of-practice",
+      "official_language": "en",
+      "consulted": "2026-12-27",
+      "provision": "Landing page: the TCoP 'is the agreed standard for cross-government projects and programmes'; 'You should use the TCoP for all of your technology projects and programmes, and follow as many points as are practical'; the only 'must' on the landing page is contractual (suppliers on the G-Cloud framework must support buyers in meeting the TCoP) plus a pointer to each department's assurance team. Point 3 (*Be open and use open source*): 'your plans must show you've considered using open source and publishing your code openly'; 'Give equal consideration to open source software when you choose technology'; a 15-question checklist for comparing an open-source and a proprietary solution (fit, user needs, initial and ongoing costs, training, maturity, support, maintenance, reliability, performance, scalability, security, flexibility, interoperability, licence, warranty); take into account 'the total cost of migrating, including exit and transition costs'. Point 4: plans must show open standards were considered; requirements must include the open standards that are compulsory for government. Point 5: 'The government's Cloud First policy makes it mandatory for central government organisations to default to public cloud'; if public cloud is not suitable, 'you should document your decision within your business case' (a 'should', not a 'must'; for the wider public sector default to public cloud 'is not mandatory'); whole-life costs include exit. Point 8 (*Share, reuse and collaborate*): before building, check what exists (API Catalogue, communities, common government platforms such as Notify, Pay, One Login, Forms), with a 'market scan' for work with significant reuse potential; depth of the pre-build check scales with size and risk. Point 11 (*Define your purchasing strategy*): plans must show the user need, 'your decision process for building or buying technology' and compliance with contractual limitations; contracts 'must' be explicit about ownership of data and of intellectual property including software code; contracts 'should', where economic, include a break clause at a maximum of 2 years with minimal exit costs; 'suppliers must not be both component providers and systems or services integrators within one system'; no automatic extensions. Points 3, 4 and 11 still say 'If you're going through the spend control process you must explain how you're trying to meet' the point, although the digital and technology spend controls were removed on 1 April 2026 (see UK-DAP)."
+    },
+    {
+      "id": "UK-DAP",
+      "title": "Digital Assurance Playbook (replaces the digital and technology spend controls, version 6)",
+      "citation": "Government Digital Service, Digital Assurance Playbook, published 1 April 2026",
+      "type": "policy",
+      "binding": "binding-central-only",
+      "status": "in-force",
+      "in_force_from": "2026-04-01",
+      "url": "https://www.gov.uk/government/publications/digital-assurance-playbook/digital-assurance-playbook",
+      "official_language": "en",
+      "consulted": "2026-12-27",
+      "provision": "Section 2: 'After 1 April 2026, digital and technology spend controls are removed. In their place, HM Treasury mandates that all organisations maintain and share a pipeline of upcoming spend and are conducting appropriate functional assurance.' Central approval is needed only for spend above an organisation's Delegated Authority Limit (DAL, set by HM Treasury) or spend that HM Treasury determines to be novel, contentious or repercussive (NCR), through a desk-level review or a Treasury Approval Process (TAP) panel; the example of 'repercussive' spend is 'implementing a particular licensing approach with a popular product that sets a precedent for government'. Section 5.1: 'Assurance must be undertaken before any procurement or discovery phase activities are undertaken.' Sections 6.1 and 7.9: initiatives above GBP 5 million whole-life cost (GBP 0 for cryptographic products) must be added to the central pipeline (Government Assurance Services, formerly Get Approval To Spend). Section 7: exact assurance and approval processes 'will not be mandated from the centre'; each organisation designs its own. Section 8: what assurers should test, including avoiding duplication (8.3), alignment with standards (8.4: 'If the initiative is not following any specific, relevant cross-government standard, then you should test the justification behind this decision'), legacy debt (8.7) and Cloud First (8.8). Section 12 lists the standards: GovS 005, Service Manual, Service Standard, TCoP. Open source and reuse of software are not named as separate tests in section 8."
+    },
+    {
+      "id": "UK-GOVS005",
+      "title": "Government Functional Standard GovS 005: Digital (version 2.2, 2026)",
+      "citation": "Government Functional Standard GovS 005: Digital, HTML version; publication page last updated 1 October 2026 (PDF named GovS005_Digital_v2.2_2026)",
+      "type": "policy",
+      "binding": "binding-central-only",
+      "status": "in-force",
+      "in_force_from": null,
+      "url": "https://www.gov.uk/government/publications/government-functional-standard-govs-005-digital/government-functional-standard-govs-005-digital-html",
+      "official_language": "en",
+      "consulted": "2026-12-27",
+      "provision": "Section 1: 'This standard shall apply to government departments, arm's length bodies and any other organisation in scope of a government functional standard'; it is supported by the Service Standard and the TCoP. Section 4.3: organisations 'should have a defined approach to assurance of government digital and data spend and activity', proportionate to risk, value and impact. Section 4.4: GovS 008 Commercial 'shall be complied with' for commercial decisions and GovS 010 Analysis for the assessment of options. Section 5: 'Services shall be delivered in accordance with the Service Standard'; organisations should maintain a service catalogue so services and technologies are 'discoverable for use and possible reuse'. Section 6.1: relevant standards 'should be followed, including' the TCoP, the Cloud First strategy and 'Managing Vendor Lock-in'. Section 6.2: solutions 'should ... use open standards and open code'; governance controls should 'reduce legacy technology ... understand supplier and supply-chain dependencies, and avoid unnecessary duplication'. The open-standards, open-code and TCoP clauses use 'should', the Service Standard clause uses 'shall'; by the drafting convention of functional standards (not re-read in this text) 'shall' marks a requirement and 'should' a recommendation."
+    },
+    {
+      "id": "UK-OSP",
+      "title": "Open Standards Principles",
+      "citation": "Cabinet Office / Government Digital Service, Open Standards Principles (GOV.UK page first published 20 October 2016; this version 5 April 2018)",
+      "type": "policy",
+      "binding": "binding-central-only",
+      "status": "in-force",
+      "in_force_from": null,
+      "url": "https://www.gov.uk/government/publications/open-standards-principles/open-standards-principles",
+      "official_language": "en",
+      "consulted": "2026-12-27",
+      "provision": "Principle 2: when specifying IT requirements for software interoperability, data or document formats, government bodies 'must: specify open standards in your IT requirements unless there is a clear reason why this is not possible', make sure the chosen supplier uses open standards that meet the policy definition, and follow the principle of equivalence in regulation 42(11) of the Public Contracts Regulations 2015; government IT frameworks must do the same. Open standards must be 'compatible with both open source and proprietary licensed solutions' and give 'equal access to government IT contracts for open source and proprietary software providers'. Principle 4: 'estimate exit and migration costs at the start of any new IT project or programme' and associate them with the incumbent supplier or system; treat non-modifiable systems as legacy and form exit management plans. Exemption: 'In exceptional cases, your government body can request an exemption from using open standards', with an economic appraisal, decided case by case by the Open Standards Board; agreed exemptions must be published. The text still cites Directive 2014/24/EU Art. 42 and the (now revoked) 2015 Regulations and refers to Cabinet Office spend controls; it has not been updated since 2018."
+    },
+    {
+      "id": "UK-SS12",
+      "title": "Service Standard, point 12 'Make new source code open' (and point 13)",
+      "citation": "Government Digital Service, Service Standard, point 12 (page last updated 30 May 2022)",
+      "type": "policy",
+      "binding": "binding-central-only",
+      "status": "in-force",
+      "in_force_from": null,
+      "url": "https://www.gov.uk/service-manual/service-standard/point-12-make-new-source-code-open",
+      "official_language": "en",
+      "consulted": "2026-12-27",
+      "provision": "'Public services are built with public money. So unless there's a good reason not to do so, the code they're based on should be made available for people to reuse and build on.' Service teams should write code in the open from the start, 'keep ownership of the intellectual property of new source code that's created as part of the service, and make it available for reuse under an open licence'; exception for sensitive material (e.g. unannounced policy, keys and credentials). 'publishing source code under an open licence means that you're less likely to get locked in to working with a single supplier'. Made mandatory for services by GovS 005 section 5 ('Services shall be delivered in accordance with the Service Standard'). This is a publish-your-own-code rule; it does not create a priority for acquiring open-source software."
+    },
+    {
+      "id": "UK-CLOUD-FIRST",
+      "title": "Government Cloud First policy",
+      "citation": "Government Digital Service, Government Cloud First policy (page first published 3 February 2017, last updated 19 June 2023)",
+      "type": "policy",
+      "binding": "binding-central-only",
+      "status": "in-force",
+      "in_force_from": null,
+      "url": "https://www.gov.uk/guidance/government-cloud-first-policy",
+      "official_language": "en",
+      "consulted": "2026-12-27",
+      "provision": "'When procuring new or existing services, public sector organisations should default to Public Cloud first, using other solutions only where this is not possible. This approach is mandatory for central government, and strongly recommended to the wider public sector.' Organisations that do not deploy in public cloud 'should ensure they can evidence the decision, business case and value for money'. Whole-life cost includes 'capital, maintenance, management, operating and exit costs'. 'Where incumbent vendors are used, organisations should be aware of, and actively manage vendor lock-in'; 'consider all the vendors'. The policy is deployment-model preference, not a sovereignty or open-source rule: one principle is to 'Enable teams to use Cloud services provided overseas or globally'."
+    },
+    {
+      "id": "UK-LOCKIN",
+      "title": "Managing technical lock-in in the cloud",
+      "citation": "Government Digital Service guidance, first published 17 December 2019, last updated 3 September 2026",
+      "type": "guideline",
+      "binding": "soft-law",
+      "status": "in-force",
+      "in_force_from": null,
+      "url": "https://www.gov.uk/guidance/managing-technical-lock-in-in-the-cloud",
+      "official_language": "en",
+      "consulted": "2026-12-27",
+      "provision": "Distinguishes commercial lock-in (long, inflexible contracts) from technical lock-in. 'You must follow Government Commercial Agency's contract management standards to make sure you: agree contracts of appropriate length; retain ownership of intellectual property of your products and services; retain ownership and access to any data held by third parties'. On technical lock-in the guidance is permissive: 'in the cloud the advantages of being locked-in can often outweigh the disadvantages'; organisations should monitor the cloud portfolio (e.g. through a Cloud Centre of Excellence) to identify early where exit or switching costs could grow disproportionately."
+    },
+    {
+      "id": "UK-DDAT-PLAYBOOK",
+      "title": "The Digital, Data and Technology Playbook",
+      "citation": "Cabinet Office (Government Commercial Function) and Central Digital and Data Office, The Digital, Data and Technology Playbook, first published 28 March 2022, updated 20 June 2023",
+      "type": "policy",
+      "binding": "binding-central-only",
+      "status": "in-force",
+      "in_force_from": "2022-03-28",
+      "url": "https://www.gov.uk/government/publications/the-digital-data-and-technology-playbook/the-digital-data-and-technology-playbook-html",
+      "official_language": "en",
+      "consulted": "2026-12-27",
+      "provision": "'The Digital, Data and Technology Playbook applies to all new DDaT projects. It is mandated for central government departments and arm's-length bodies (ALBs) on a 'comply or explain' basis and ... is expected to be taken into account by the wider public sector.' Eleven key policies, including: an assessment of the market early in preparation and planning with early market engagement; a *delivery model assessment* (DMA), an 'evidence-based process to decide the most appropriate delivery model' (insourcing, outsourcing or mixed), 'conducted proportionately on all public sector projects and programmes' and early enough to inform the Strategic Outline Case; a *Should Cost Model* of whole-life costs as part of the DMA; testing and piloting. On intellectual property: 'Open sourcing is the default ownership option across the public sector'; 'There is an expectation that government software and code is open-source by default. This means it should be developed in the open and published using an Open Source Initiative (OSI) approved licence.' The pricing model should include costs of migration at contract end; the DMA asks whether the delivery model mitigates 'risk of vendor lock-in'. The Playbook states that compliance with the TCoP 'is assured through the Cabinet Office spend control process', which ended on 1 April 2026; the text predates the Procurement Act 2023 commencement."
+    },
+    {
+      "id": "UK-PA2023-16-17",
+      "title": "Procurement Act 2023, sections 16-17 (preliminary market engagement and notices)",
+      "citation": "Procurement Act 2023 (c. 54), ss. 16-17; in force 24 February 2025 (S.I. 2024/716, as amended by S.I. 2024/959)",
+      "type": "statute",
+      "binding": "binding",
+      "status": "in-force",
+      "in_force_from": "2025-02-24",
+      "url": "https://www.legislation.gov.uk/ukpga/2023/54/part/3/chapter/1",
+      "official_language": "en",
+      "consulted": "2026-12-27",
+      "provision": "S. 16(1): before publishing a tender notice for a public contract a contracting authority 'may engage with suppliers and other persons' to develop its requirements and approach, design the procedure, conditions of participation or award criteria, prepare the tender documents, identify suppliers, identify likely contractual terms and build supplier capacity (*preliminary market engagement*). S. 16(3): the authority 'must take steps to ensure that' participating suppliers 'are not put at an unfair advantage' and competition 'is not otherwise distorted'. S. 16(4)-(5): where an unfair advantage cannot be avoided the supplier must be treated as an excluded supplier and excluded from the procedure. S. 17(1): if preliminary market engagement is carried out the authority 'must (a) publish a preliminary market engagement notice before publishing a tender notice, or (b) provide reasons for not doing so in the tender notice'. S. 17(3): not applicable to private utilities. S. 18 (same chapter): duty to consider lots, comply or give reasons. These provisions replace regulations 40-41 of the Public Contracts Regulations 2015, which transposed Arts. 40-41 of Directive 2014/24/EU."
+    },
+    {
+      "id": "UK-PA2023-56",
+      "title": "Procurement Act 2023, section 56 (technical specifications)",
+      "citation": "Procurement Act 2023 (c. 54), s. 56; in force 24 February 2025",
+      "type": "statute",
+      "binding": "binding",
+      "status": "in-force",
+      "in_force_from": "2025-02-24",
+      "url": "https://www.legislation.gov.uk/ukpga/2023/54/section/56",
+      "official_language": "en",
+      "consulted": "2026-12-27",
+      "provision": "S. 56(2): 'The procurement documents may not refer to design, a particular licensing model or a description of characteristics in circumstances where they could appropriately refer to performance or functional requirements.' S. 56(3)-(6): a United Kingdom standard may be referred to only if it adopts an internationally-recognised equivalent or none exists, and equivalent standards must be accepted. S. 56(7)-(8): no reference to a particular trademark, trade name, patent, design or type, place of origin, or producer or supplier unless the authority 'considers it necessary in order to make its requirements understood', and then tenders 'demonstrating equivalent quality or performance will not be disadvantaged'. Applies to competitive tendering procedures, awards under frameworks and dynamic-market membership. The express reference to 'a particular licensing model' has no counterpart in the wording of Art. 42 of Directive 2014/24/EU; its effect on a tender that requires an open-source licence has not been tested in a decision identified here."
+    },
+    {
+      "id": "UK-PA2023-GUIDANCE",
+      "title": "Procurement Act 2023 guidance: Preliminary Market Engagement; Technical Specifications",
+      "citation": "Cabinet Office, Procurement Act 2023 guidance documents - Define phase (collection last updated 13 July 2026): Guidance: Preliminary Market Engagement; Guidance: Technical Specifications",
+      "type": "guideline",
+      "binding": "soft-law",
+      "status": "in-force",
+      "in_force_from": null,
+      "url": "https://www.gov.uk/government/publications/procurement-act-2023-guidance-documents-define-phase/guidance-preliminary-market-engagement-html",
+      "official_language": "en",
+      "consulted": "2026-12-27",
+      "provision": "PME guidance para. 8: 'Contracting authorities are not required by the Act to conduct preliminary market engagement'; para. 10: the policy objective is to encourage authorities to speak with the market before a procurement, 'Whilst this is not mandatory'; para. 12: what counts is the purpose of the engagement, not whether it is formal; para. 19: keep a record of information shared and received; para. 22: publishing a PME notice 'should be standard practice'; para. 35: ss. 16-17 do not apply to below-threshold contracts. Technical Specifications guidance (same collection, URL ending guidance-technical-specifications-html) para. 13-14: procurement documents must refer to performance or functional requirements 'and not design, a particular licensing model or descriptive characteristics', unless that is not appropriate; para. 27: brand references only where necessary and with equivalents. The guidance gives no software or open-source example for 'licensing model'."
+    },
+    {
+      "id": "UK-NPPS",
+      "title": "National Procurement Policy Statement (February 2025)",
+      "citation": "National Procurement Policy Statement, laid under s. 13 Procurement Act 2023, in effect 24 February 2025 (publication page updated 4 March 2025)",
+      "type": "policy",
+      "binding": "binding",
+      "status": "in-force",
+      "in_force_from": "2025-02-24",
+      "url": "https://www.gov.uk/government/publications/national-procurement-policy-statement",
+      "official_language": "en",
+      "consulted": "2026-12-27",
+      "provision": "Publication page: 'All contracting authorities must have regard to this statement as mandated by section 13 of the Procurement Act', except private utilities, contracts awarded under a framework or dynamic market, and devolved Welsh or transferred Northern Irish authorities and procurements. Full text (PDF, 'Presented to Parliament pursuant to section 13(3)(c)', dated 13 February 2025, 'This Statement will come into effect on 24 February 2025'; https://assets.publishing.service.gov.uk/media/67ab332fd41dfb0b59cec46a/E03274856_National_Procurement_Policy_Statement_Accessible.pdf, read in verification on 28 December 2026): no mention of software, open source or open standards; its only digital content is a pointer to the Commercial Playbooks, including the Digital, Data and Technology Playbook, under 'Apply commercial best practice'."
+    },
+    {
+      "id": "UK-PCR2015",
+      "title": "Public Contracts Regulations 2015, regulations 40-42 (revoked)",
+      "citation": "The Public Contracts Regulations 2015, S.I. 2015/102, regs. 40-42; revoked 24 February 2025 by Procurement Act 2023 s. 127(2), Sch. 11 para. 5 (with savings in S.I. 2024/716 regs. 5-6)",
+      "type": "regulation",
+      "binding": "binding",
+      "status": "repealed",
+      "in_force_from": null,
+      "url": "https://www.legislation.gov.uk/uksi/2015/102/regulation/40",
+      "official_language": "en",
+      "consulted": "2026-12-27",
+      "provision": "Former transposition of Directive 2014/24/EU Arts. 40-42 for England, Wales and Northern Ireland (reg. 40 preliminary market consultations, reg. 42 technical specifications; reg. 41 was not opened). legislation.gov.uk shows regs. 40 and 42 as 'no longer has effect', with the annotation 'Regulations revoked (24.2.2025) by Procurement Act 2023 (c. 54), s. 127(2), Sch. 11 para. 5; S.I. 2024/716, Sch. (with regs. 5, 6)'. The saving provisions (regs. 5-6 of S.I. 2024/716) were not opened; on the general understanding they keep the 2015 Regulations alive for procurements started before 24 February 2025, which is to be confirmed. The Open Standards Principles still cite reg. 42(11)."
+    },
+    {
+      "id": "UK-NAO-2025",
+      "title": "National Audit Office: Government's approach to technology suppliers: addressing the challenges",
+      "citation": "National Audit Office, report by the Comptroller and Auditor General, Government's approach to technology suppliers: addressing the challenges, Session 2024-25, HC 543, 16 January 2025",
+      "type": "audit",
+      "binding": "soft-law",
+      "status": "in-force",
+      "in_force_from": null,
+      "url": "https://www.nao.org.uk/wp-content/uploads/2025/01/governments-approach-to-technology-suppliers-addressing-the-challenges.pdf",
+      "official_language": "en",
+      "consulted": "2026-12-27",
+      "provision": "Government spends 'at least GBP 14 billion annually' on digital procurement. Para. 1.13: 'Government does not have a sourcing strategy for digital procurement.' Summary para. 14: 'Existing procurement guidance does not address all the complexities of digital commercial issues for major business change'; para. 15: 'Current government processes from business case development to contract award do not work well for digital programmes. Departments can present investment cases without a detailed assessment of technical feasibility, for which there is no detailed central government guidance.' Para. 3.21: 'There is no current central guidance on durations for digital contracts, but spend controls in force from 2016 to 2021 emphasised the use of short contracts to avoid lock-in to a single supplier.' Recommendation 23(b): produce a sourcing strategy, including how government can better negotiate with 'big tech' and strategic suppliers. The report does not discuss open-source software as a sourcing option (no occurrence found in the text extracted from the PDF)."
+    },
+    {
+      "id": "UK-SCT-PCSR2015",
+      "title": "Public Contracts (Scotland) Regulations 2015, regulation 41 (preliminary market consultation)",
+      "citation": "The Public Contracts (Scotland) Regulations 2015, S.S.I. 2015/446, reg. 41",
+      "type": "regulation",
+      "binding": "binding",
+      "status": "in-force",
+      "in_force_from": null,
+      "url": "https://www.legislation.gov.uk/ssi/2015/446/regulation/41",
+      "official_language": "en",
+      "consulted": "2026-12-27",
+      "provision": "Reg. 41(1): 'Before commencing a procurement, a contracting authority may conduct market consultation with a view to preparing the procurement and informing economic operators of the authority's procurement plans and requirements.' (2): it may seek or accept advice from independent experts, authorities or market participants. (3): such advice may be used 'provided that it does not have the effect of distorting competition and does not result in a violation of the principles of non-discrimination and transparency'. This is the near-verbatim transposition of Art. 40 of Directive 2014/24/EU and remains in force in Scotland (legislation.gov.uk: 'up to date with all changes known to be in force on or before 27 December 2026'; a pending insertion of reg. 5B by 2025 asp 9 is noted). Regs. 42-43 (prior involvement, technical specifications) were not opened.",
+      "level": "region"
+    },
+    {
+      "id": "UK-SCT-DSSS",
+      "title": "Digital Scotland Service Standard, criteria 8-10",
+      "citation": "Scottish Government, Digital Scotland Service Standard (12 criteria), Service Manual",
+      "type": "policy",
+      "binding": "policy",
+      "status": "in-force",
+      "in_force_from": null,
+      "url": "https://servicemanual.gov.scot/service-standard",
+      "official_language": "en",
+      "consulted": "2026-12-27",
+      "provision": "'a set of 12 criteria that all organisations delivering public services should work towards'. Criterion 8 (technology): 'To keep costs low, you should look to reuse existing technologies wherever possible.' Criterion 9: use and contribute to shared components, standards, patterns and platforms. Criterion 10 (*Make new source code open*): 'Public services are built with public money. So unless there's a good reason not to, the code your service uses should be made available for people to reuse or build on'; 'Regardless of your technology choice - reuse, buy or build - you should be able to open source your code.' Whether and for whom assessment against the standard is mandatory was not established from the page read.",
+      "level": "region"
+    },
+    {
+      "id": "UK-WLS-DSS",
+      "title": "Digital Service Standard for Wales",
+      "citation": "Centre for Digital Public Services (Wales), Digital Service Standard for Wales (12 points, 3 categories)",
+      "type": "policy",
+      "binding": "policy",
+      "status": "in-force",
+      "in_force_from": null,
+      "url": "https://digitalpublicservices.gov.wales/guidance-and-standards/digital-service-standard-wales",
+      "official_language": "en",
+      "consulted": "2026-12-27",
+      "provision": "Developed with the Welsh Government and Welsh local authorities; 'You should aim to meet the Standard as a whole'. Points include 'Work in the open' and 'Use scalable technology'. The author read only the overview page (the sub-page URL tried, .../use-scalable-technology, returned 'Page not found'). In verification (28 December 2026) the category page https://digitalpublicservices.gov.wales/guidance-and-standards/digital-service-standard-wales/use-right-technology was read: the standards 'set out what's expected from new or redesigned digital services funded by Welsh public sector organisations'; point 10 (Use scalable technology): 'Avoid contracts that make it hard to change technology later', encourage tools that 'meet open standards', and 'Use cloud-based, open source technologies and reduce reliance on inflexible and expensive systems'; 'Include these digital service standards when buying technology or services'. This is guidance ('should aim to meet'), not a binding open-source priority. The 'Work in the open' point was not read.",
+      "level": "region"
+    },
+    {
+      "id": "UK-LOCAL-DECLARATION",
+      "title": "Local Digital Declaration",
+      "citation": "Local Digital Declaration, 'co-published with 45 organisations on 4 July 2018' (central government digital and local-government bodies and councils)",
+      "type": "policy",
+      "binding": "soft-law",
+      "status": "in-force",
+      "in_force_from": "2018-07-04",
+      "url": "https://www.localdigital.gov.uk/about-the-declaration/declaration/",
+      "official_language": "en",
+      "consulted": "2026-12-27",
+      "provision": "Voluntary commitment by signatory councils: 'research how to reuse existing user research, service design, common components, and data and technology standards before starting to design or procure something new'; 'where appropriate, every new IT solution procured must operate according to the technology code of practice, putting us in control of our service data, using open standards where they exist'; break 'dependence on inflexible and expensive technology' through modular building blocks and open standards. No sanction; signatories commit politically."
+    },
+    {
+      "id": "UK-GDS-BLOG-2026",
+      "title": "GDS blog: Adopting open-source in local government (27 May 2026)",
+      "citation": "Government Digital Service, Technology in government blog, 'Adopting open-source in local government', 27 May 2026",
+      "type": "other",
+      "binding": "policy",
+      "status": "in-force",
+      "in_force_from": null,
+      "url": "https://technology.blog.gov.uk/2026/05/27/adopting-open-source-in-local-government/",
+      "official_language": "en",
+      "consulted": "2026-12-27",
+      "provision": "Official blog post, not a rule. States: 'At present, there is no formal or standardised process across government for evaluating, recommending, or providing confidence in open-source products or components for use in the public sector'; GDS Local's 'Sourcing the Stack' initiative will identify candidate products through 'buy, borrow, build' approaches, 'including evaluating open-source options', and is exploring an assurance process. Open source in the public sector 'is usually framed around transparency and reuse' of government's own code; adoption of externally developed open source 'is far less often considered'. Cites savings figures from a council collaboration compiled by a third party (not verified here)."
+    }
+  ],
+  "analysis": {
+    "scope_and_addressees": "Two layers with different addressees. (1) Procurement statute: the Procurement Act 2023 binds contracting authorities in England, Wales and Northern Ireland for procurements started from 24 February 2025; Scotland keeps its own regulations (Public Contracts (Scotland) Regulations 2015), which still transpose Directive 2014/24/EU. The precise carve-out for devolved Scottish authorities in the Act was not read. (2) Digital governance policy: the Technology Code of Practice, Service Standard, GovS 005, Cloud First policy, Open Standards Principles and the Digital, Data and Technology Playbook are addressed to UK central government departments and their arm's-length bodies; the wider public sector (local authorities, NHS bodies, devolved administrations) is 'expected to take into account' or 'strongly recommended' to follow them. Local authorities are reached only through the voluntary Local Digital Declaration.\n\nThresholds: initiatives above GBP 5 million whole-life cost must be entered in the central digital pipeline; HM Treasury approval applies above each organisation's Delegated Authority Limit or for novel, contentious or repercussive spend. The DAL values were not found in the sources read.",
+    "core_obligation": "There is no statutory duty to carry out a comparative assessment of software or to prefer open source. The policy sequence for a central-government technology initiative is: (a) record it in the pipeline 'at the earliest sensible time' and obtain digital assurance 'before any procurement or discovery phase activities' (Digital Assurance Playbook 5.1); (b) under the Technology Code of Practice, show in the plans that open source and open publication of code were considered and given 'equal consideration' (point 3), that existing government components, platforms and APIs were checked before building or procuring (point 8), that public cloud was evaluated first (point 5) and that there is a documented 'decision process for building or buying technology' (point 11); (c) under the DDaT Playbook, on a comply-or-explain basis, an early market assessment, a delivery model assessment and a Should Cost Model of whole-life costs before the Strategic Outline Case; (d) specify open standards in IT requirements unless there is a clear reason not to (Open Standards Principles); (e) for services, publish new source code under an open licence and keep the intellectual property (Service Standard point 12).\n\nThe rule on open source is neutrality plus consideration ('equal consideration'), not priority; the strong default concerns code that government itself commissions ('open-source by default', 'public money'), not the choice between proprietary and open-source products. Preliminary market engagement under the Procurement Act is optional; only the notice (or reasons for no notice) is mandatory once engagement takes place.",
+    "binding_force": "Statute: Procurement Act 2023 ss. 16-18 and 56 are binding law with the Act's remedies. Everything specific to software is administrative policy. Functional standards and the playbooks are mandated for departments and arm's-length bodies by government (GovS 005 'shall apply'; DDaT Playbook 'comply or explain'), without statutory basis identified and without rights for third parties. Within GovS 005 the Service Standard is a 'shall' requirement, while the TCoP, open standards and open code are 'should' recommendations.\n\nThe main enforcement lever disappeared in 2026: until 31 March 2026 central approval of digital spend above the spend-control thresholds depended on a positive assurance against the TCoP; from 1 April 2026 'digital and technology spend controls are removed' and each organisation runs its own approvals, with GDS involved only for high-risk initiatives and HM Treasury only above the DAL or for NCR spend. The TCoP landing page (October 2026) now says to 'follow as many points as are practical'. Several TCoP points, the Open Standards Principles, the Cloud First policy and the DDaT Playbook still refer to the abolished spend-control process, so their practical force after April 2026 is uncertain.",
+    "justification_and_exceptions": "Open standards: exemption 'in exceptional cases' on request, with an economic appraisal, decided by the Open Standards Board and published. Cloud First: a decision not to use public cloud must be evidenced in the business case with value for money; SECRET and TOP SECRET workloads are treated as unlikely to suit public cloud. Open code: exceptions for 'a good reason', such as keys and credentials, fraud-detection algorithms and unannounced policy. DDaT Playbook: 'comply or explain' (to whom the explanation is given after April 2026 was not established). Digital Assurance Playbook 8.4: where a relevant cross-government standard is not followed, the assurer 'should test the justification' and may flag it to GDS. Procurement Act s. 17: reasons for not publishing a preliminary market engagement notice go in the tender notice; s. 56(2) and (7): design, licensing-model or brand references allowed only where functional description is not appropriate or the reference is necessary to make the requirement understood. No template for a software comparison or a required content of the justification was identified.",
+    "oversight_and_enforcement": "Organisational digital assurance teams (first and second line) and each organisation's investment board; the Government Digital Service (in the Department for Science, Innovation and Technology) maintains the standards, runs the central pipeline (Government Assurance Services) and supports high-risk initiatives; HM Treasury approves above DAL through desk review or a Treasury Approval Process panel; the Chief Digital and Information Officer of each organisation is accountable to HM Treasury for the pipeline. Service assessments check the Service Standard. The Open Standards Board decides exemptions.\n\nAudit: the National Audit Office (January 2025) found that government has no sourcing strategy for digital procurement, that guidance does not address digital commercial complexity and that business cases are approved without detailed technical feasibility assessment; it does not examine open source. Case law on ss. 16-17 or 56 of the 2023 Act, or on open-source requirements in UK tenders, was not searched in an official case-law database in this pass and none is cited. The Procurement Review Unit (compliance and oversight under the Act) was not examined.",
+    "interplay_with_procurement_law": "The UK is no longer bound by Directive 2014/24/EU. For England, Wales and Northern Ireland the Public Contracts Regulations 2015 (regs. 40-42, which transposed Arts. 40-42) were revoked on 24 February 2025 and replaced by the Procurement Act 2023: s. 16 keeps optional preliminary market engagement with an anti-distortion duty and adds mandatory exclusion where an unfair advantage cannot be avoided; s. 17 adds a notice-or-reasons duty not found in the Directive; s. 56 restates the technical-specification rules in shorter form (functional or performance requirements first, equivalence, no brands) and expressly lists 'a particular licensing model' among the things a specification may not refer to where functional requirements would do. That wording is relevant to any tender that would require an open-source licence as such: it would need to be justified as a case where functional or performance requirements are not appropriate, or be framed as a requirement about rights of use, modification and reuse. This reading is the author's inference from the text; no guidance example or decision was found. Scotland still applies near-verbatim transposition (reg. 41 read).\n\nThe software policies sit upstream of procurement: assurance 'before any procurement'; the TCoP purchasing strategy and the Playbook's delivery model assessment are make-or-buy steps preceding the choice of procedure. The Open Standards Principles tie open-standard requirements to the equivalence rule, still citing the revoked reg. 42(11).",
+    "regional_and_local_level": "Scotland: separate procurement regime (Public Contracts (Scotland) Regulations 2015; the Procurement Reform (Scotland) Act 2014 was not opened) and its own Digital Scotland Service Standard, whose criteria 8-10 ask to reuse existing technology, use shared components and make new source code open 'unless there's a good reason not to'. Wales: under the Procurement Act with its own regulations (the Procurement (Wales) Regulations 2024 amended s. 17) and excluded from the National Procurement Policy Statement; the Digital Service Standard for Wales has points on working in the open and scalable technology, whose text was not read; the Wales Procurement Policy Statement was not opened. Northern Ireland: under the Procurement Act, excluded from the NPPS; no digital or open-source purchasing rule was researched. Local government in England: no binding rule identified; the Local Digital Declaration (2018) is a voluntary commitment to reuse before procuring and to buy IT that follows the TCoP; GDS stated in May 2026 that no formal cross-government process exists for evaluating open-source products and that it is exploring one for local government.",
+    "practice_and_evidence": "The policy texts read show a long-standing neutrality-and-openness line (TCoP points 3 and 8, Service Standard point 12) and shared platforms (Notify, Pay, One Login, Forms) and an API Catalogue that TCoP point 8 tells teams to check first; how far services actually publish their code was not measured in this pass. No public register of TCoP assessments, delivery model assessments or open-standards exemptions was found in this pass (the Principles require exemptions to be published; where they are published was not located). No national catalogue of reusable public-sector software was identified in this pass (a research gap, not proof of absence); in the sources read, reuse is channelled through platforms, the API Catalogue and communities.\n\nThe GDS May 2026 blog states that there is no formal or standardised cross-government process for evaluating open-source products; the NAO's 2025 report does not discuss open source at all (no occurrence in the text), so it neither confirms nor contradicts this. Press and advocacy sources (not relied on as evidence) report that the UK has no overarching digital-sovereignty policy; the House of Commons Library briefing said to state this could not be opened (HTTP 403). Whether departments rebuilt effective assurance after the April 2026 removal of spend controls is unknown; the Playbook itself expects 'more divergent' processes."
+  },
+  "open_questions": [
+    "Read the Controls Report of the Office for Value for Money (published with the 2025 Budget) and the HM Treasury rules on Delegated Authority Limits and the Treasury Approval Process, to state the DAL values and what 'functional assurance' HM Treasury actually mandates; only the Digital Assurance Playbook's description was read.",
+    "Confirm whether TCoP points 3, 4 and 11, the Open Standards Principles, the Cloud First policy page and the DDaT Playbook will be re-issued after the removal of spend controls on 1 April 2026; they still say 'if you're going through the spend control process you must explain'. Check the GDS guidance on open code mentioned in the May 2026 blog as 'recently published' (not located).",
+    "Open the Wales Procurement Policy Statement for any digital, open-standards or software priority (the NPPS full text was read in verification: none).",
+    "Read Procurement Act 2023 s. 2 and the devolved-authority provisions to state precisely how the Act applies in Scotland, Wales and Northern Ireland, and regs. 5-6 of S.I. 2024/716 (savings for procurements begun before 24 February 2025).",
+    "Find the legislative history of 'a particular licensing model' in s. 56(2) (Explanatory Notes say none for this section; check Hansard and the WTO GPA/CPTPP technical-specification articles) and any decision or guidance applying it to open-source licence requirements.",
+    "Case law: search the National Archives Find Case Law service and BAILII for Technology and Construction Court decisions on preliminary market engagement or incumbent advantage in software procurements, and on lock-in driven direct awards; not done in this pass.",
+    "Scotland: open the Procurement Reform (Scotland) Act 2014, regs. 42-43 of S.S.I. 2015/446, the Scottish Government's digital assurance (Technology Assurance Framework) and whether the Digital Scotland Service Standard is mandatory for central bodies. Wales: read the 'Work in the open' point of the Digital Service Standard for Wales (points 10-12 were read in verification under .../digital-service-standard-wales/use-right-technology; .../use-scalable-technology returned 'Page not found'). Northern Ireland: Department of Finance procurement policy notes and digital standards not researched.",
+    "House of Commons Library briefing on digital sovereignty (2026): https://commonslibrary.parliament.uk/?s=digital+sovereignty returned HTTP 403 to curl; the claim that the UK has no overarching digital-sovereignty policy rests on press reports and is not used as a finding.",
+    "Read GovS 008 Commercial, the Sourcing Playbook (updated 5 November 2026), the Delivery Model Assessment guidance note and the DDaT Playbook's Intellectual Property Rights guidance note for the exact make-or-buy and IP/exit requirements; read the Model Services Contract exit schedule.",
+    "Read the Service Manual pages 'When code should be open or closed' and 'Choosing technology', the list of open standards compulsory for government, and locate published Open Standards Board exemption decisions.",
+    "Check Public Accounts Committee reports following the NAO's January 2025 report, the State of digital government review and the Blueprint and Roadmap for modern digital government (2025-2026) for commitments on sourcing strategy, open source or a Digital Commercial Centre of Excellence; and the Competition and Markets Authority cloud services market investigation outcome referred to in TCoP point 5."
+  ],
+  "confidence": "medium",
+  "sources": [],
+  "new_sources": [
+    {
+      "id": "UK1",
+      "type": "Guidance",
+      "title": "The Technology Code of Practice (GDS; updated 29 October 2026)",
+      "url": "https://www.gov.uk/guidance/the-technology-code-of-practice",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "UK2",
+      "type": "Guidance",
+      "title": "Technology Code of Practice point 3: Be open and use open source",
+      "url": "https://www.gov.uk/guidance/be-open-and-use-open-source",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "UK3",
+      "type": "Guidance",
+      "title": "Technology Code of Practice point 8: Share, reuse and collaborate",
+      "url": "https://www.gov.uk/guidance/share-and-reuse-technology",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "UK4",
+      "type": "Guidance",
+      "title": "Technology Code of Practice point 11: Define your purchasing strategy",
+      "url": "https://www.gov.uk/guidance/define-your-purchasing-strategy",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "UK5",
+      "type": "Guidance",
+      "title": "Technology Code of Practice point 5: Use cloud first",
+      "url": "https://www.gov.uk/guidance/use-cloud-first",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "UK6",
+      "type": "Guidance",
+      "title": "Technology Code of Practice point 4: Make use of open standards",
+      "url": "https://www.gov.uk/guidance/make-use-of-open-standards",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "UK7",
+      "type": "Policy",
+      "title": "Digital Assurance Playbook (GDS, 1 April 2026)",
+      "url": "https://www.gov.uk/government/publications/digital-assurance-playbook/digital-assurance-playbook",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "UK8",
+      "type": "Policy",
+      "title": "Cabinet Office Controls (collection; spend controls ceased 1 April 2026)",
+      "url": "https://www.gov.uk/government/collections/cabinet-office-controls",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "UK9",
+      "type": "Policy",
+      "title": "Government Functional Standard GovS 005: Digital (HTML)",
+      "url": "https://www.gov.uk/government/publications/government-functional-standard-govs-005-digital/government-functional-standard-govs-005-digital-html",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "UK10",
+      "type": "Policy",
+      "title": "Open Standards Principles (2018 version)",
+      "url": "https://www.gov.uk/government/publications/open-standards-principles/open-standards-principles",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "UK11",
+      "type": "Policy",
+      "title": "Service Standard point 12: Make new source code open",
+      "url": "https://www.gov.uk/service-manual/service-standard/point-12-make-new-source-code-open",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "UK12",
+      "type": "Policy",
+      "title": "Government Cloud First policy",
+      "url": "https://www.gov.uk/guidance/government-cloud-first-policy",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "UK13",
+      "type": "Guidance",
+      "title": "Managing technical lock-in in the cloud",
+      "url": "https://www.gov.uk/guidance/managing-technical-lock-in-in-the-cloud",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "UK14",
+      "type": "Policy",
+      "title": "The Digital, Data and Technology Playbook (HTML)",
+      "url": "https://www.gov.uk/government/publications/the-digital-data-and-technology-playbook/the-digital-data-and-technology-playbook-html",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "UK15",
+      "type": "Legislation",
+      "title": "Procurement Act 2023 (c. 54), Part 3 Chapter 1 (ss. 15-18)",
+      "url": "https://www.legislation.gov.uk/ukpga/2023/54/part/3/chapter/1",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "UK16",
+      "type": "Legislation",
+      "title": "Procurement Act 2023 (c. 54), s. 56 Technical specifications",
+      "url": "https://www.legislation.gov.uk/ukpga/2023/54/section/56",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "UK17",
+      "type": "Guidance",
+      "title": "Procurement Act 2023 guidance: Preliminary Market Engagement",
+      "url": "https://www.gov.uk/government/publications/procurement-act-2023-guidance-documents-define-phase/guidance-preliminary-market-engagement-html",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "UK18",
+      "type": "Guidance",
+      "title": "Procurement Act 2023 guidance: Technical Specifications",
+      "url": "https://www.gov.uk/government/publications/procurement-act-2023-guidance-documents-define-phase/guidance-technical-specifications-html",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "UK19",
+      "type": "Policy",
+      "title": "National Procurement Policy Statement (publication page)",
+      "url": "https://www.gov.uk/government/publications/national-procurement-policy-statement",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "UK20",
+      "type": "Regulation",
+      "title": "Public Contracts Regulations 2015, reg. 40 (revoked 24 February 2025)",
+      "url": "https://www.legislation.gov.uk/uksi/2015/102/regulation/40",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "UK21",
+      "type": "Regulation",
+      "title": "Public Contracts Regulations 2015, reg. 42 (revoked 24 February 2025)",
+      "url": "https://www.legislation.gov.uk/uksi/2015/102/regulation/42",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "UK22",
+      "type": "Report",
+      "title": "National Audit Office: Government's approach to technology suppliers: addressing the challenges (January 2025)",
+      "url": "https://www.nao.org.uk/wp-content/uploads/2025/01/governments-approach-to-technology-suppliers-addressing-the-challenges.pdf",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "UK23",
+      "type": "Regulation",
+      "title": "Public Contracts (Scotland) Regulations 2015, reg. 41",
+      "url": "https://www.legislation.gov.uk/ssi/2015/446/regulation/41",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "UK24",
+      "type": "Policy",
+      "title": "Digital Scotland Service Standard",
+      "url": "https://servicemanual.gov.scot/service-standard",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "UK25",
+      "type": "Policy",
+      "title": "Digital Service Standard for Wales (overview)",
+      "url": "https://digitalpublicservices.gov.wales/guidance-and-standards/digital-service-standard-wales",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "UK26",
+      "type": "Policy",
+      "title": "Local Digital Declaration (2018)",
+      "url": "https://www.localdigital.gov.uk/about-the-declaration/declaration/",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "UK27",
+      "type": "Other",
+      "title": "GDS Technology in government blog: Adopting open-source in local government (27 May 2026)",
+      "url": "https://technology.blog.gov.uk/2026/05/27/adopting-open-source-in-local-government/",
+      "consulted": "2026-12-27"
+    }
+  ]
+}

@@ -1,0 +1,254 @@
+{
+ "code": "ME",
+ "name": "Montenegro",
+ "status": "agent-draft",
+ "last_verified": "2026-12-28",
+ "categories": [
+  "B",
+  "C",
+  "D"
+ ],
+ "summary": "Montenegro (EU candidate) has no software-specific comparative assessment, reuse-first or open-source-priority rule in binding law. What it does have is a statutory prior ICT approval: under Art. 32 of the Zakon o elektronskoj upravi (Law on Electronic Government, Sl. list CG 72/2019) a state administration body must obtain the consent (saglasnost) of the ministry responsible for e-government on the concept design and project documentation before establishing or upgrading an information system, and the Ministry of Finance will not approve budget financing without it. Procurement law makes market research optional (Art. 85 ZJN) and requires neutral technical specifications with 'or equivalent' (Arts. 87-88). Open source, open specifications, reuse and data portability appear only as recommendations of the 2019 National Interoperability Framework and in a 2011 open-source strategy. The 2024 and 2026 amendments to the procurement law were not read.",
+ "existing_entry_check": {
+  "verdict": "uncertain",
+  "notes": "new jurisdiction, no matrix row yet",
+  "proposed_text": "E-Government Act (Sl. list CG 72/2019) Art. 32: state administration bodies need the digital ministry's prior consent on the concept design and project documentation of any new or upgraded information system; no budget financing without it. Procurement Act Arts. 85, 87-88: optional market research, neutral specifications. Open source and reuse only as 2019 interoperability-framework recommendations."
+ },
+ "instruments": [
+  {
+   "id": "ME-ZEU-2019",
+   "title": "Zakon o elektronskoj upravi (Law on Electronic Government), Arts. 1-4, 9-14, 29-36, 47-48",
+   "citation": "Službeni list CG, br. 72/2019 of 26 December 2019",
+   "type": "statute",
+   "binding": "binding",
+   "status": "in-force",
+   "in_force_from": "2020-01-03",
+   "url": "https://wapi.gov.me/download/0ee38c03-d492-462c-937b-f2a029bc58ad?version=1.0",
+   "official_language": "cnr",
+   "consulted": "2026-12-28",
+   "provision": "Text read as published by the Ministry of Public Administration in the gov.me document library (PDF; header: published in Sl. list CG 72/2019, in force 3 January 2020, applied six months later, Art. 48); later amendments, if any, were not identified. Arts. 1-2: applies to state bodies, state administration bodies, agencies, funds and other holders of public powers (*organi*), and to local self-government and local administration bodies, public services and independent regulators (*drugi subjekti*). Art. 4 excludes, among others, classified data, identity-document systems, international and temporary protection of foreigners, natural-disaster protection, police, intelligence-security and foreign affairs, defence, anti-money-laundering and international legal assistance. Arts. 9-11: e-government services run through the *jedinstveni informacioni sistem* (single information system: data centre, disaster-recovery centre, shared infrastructure, shared application and internet systems) set up and managed by the Ministry. Art. 14: a body may provide e-government services through an information system it sets up itself only 'if necessary because of the nature of its tasks, security or other justified reasons', with the Ministry's *saglasnost* (consent), requested before the system is established or upgraded; decision within 20 days. Arts. 29-30: bodies manage and develop their own systems according to international standards, in the manner prescribed by the Ministry. Art. 31: the Ministry audits the information systems referred to in Art. 14 (own systems for e-government services) that are managed by state administration bodies, at least every two years (functionality, reliability, security, efficiency and effectiveness, compliance). Art. 32: a state administration body (*organ državne uprave*) must, before establishing or upgrading an information system it manages, obtain the Ministry's consent on the *idejno rješenje* (concept design) and on the *projektna dokumentacija* (project documentation); request on a prescribed form; decision within 30 days; where the system is financed from the state budget the consent is forwarded to the finance ministry within 30 days, and the finance ministry 'will not approve financing ... from the budget of Montenegro without the consent of the Ministry'. Art. 33: Government *Savjet za elektronsku upravu* (E-Government Council). Art. 34: supervision by the Ministry; inspection by the information-society services inspectorate. Art. 35(24)-(25): fine of EUR 500 to 2,000 on the responsible person of a body that does not obtain the Art. 32 consent or does not forward it to the finance ministry. The Act contains no criteria for the consent, no comparative assessment of alternatives and no reference to open source; 'open format' (Art. 8(7)) concerns documents and data only."
+  },
+  {
+   "id": "ME-ZEU-FORM",
+   "title": "Obrazac zahtjeva za dobijanje saglasnosti na idejno rješenje, odnosno projektnu dokumentaciju za uspostavljanje, odnosno unapređenje informacionog sistema organa državne uprave (request form under Art. 32(2) ZEU)",
+   "citation": "Form published by the Ministry of Public Administration on gov.me, 30 November 2021; the underlying Pravilnik is reported (secondary gazette index) as Sl. list CG 111/2020, not read",
+   "type": "other",
+   "binding": "binding-central-only",
+   "status": "in-force",
+   "in_force_from": null,
+   "url": "https://www.gov.me/dokumenta/50f71798-fb07-4907-bce7-03876ed6ab11",
+   "official_language": "cnr",
+   "consulted": "2026-12-28",
+   "provision": "The form asks for: the body and the system name; new system or upgrade; legal basis or strategy from which the system follows; planned time; main and specific goals; short description of content and scope; main constraints and risks (time, budget, staff, specific technological knowledge); benefits; the subjects served; planned activities and schedule 'according to the chosen methodology'; data exchange (body from which data are taken, data, receiving body); planned electronic services; plan for future maintenance; resources already secured and resources to be secured; and whether the body builds or upgrades the system itself or engages others. It does not ask for an analysis of alternatives, existing or reusable solutions, open-source options, total cost of ownership, exit or lock-in. The rulebook that prescribes the form and the content of the accompanying documentation (Art. 32(7) ZEU) was not opened in its gazette version; its number and date come from a private gazette index and are unverified. Verification note (28/12): the form is the Ministry's gov.me posting, not a gazette text; its type is recorded as 'other' and its binding force rests on Art. 32(2) ZEU (request 'na propisanom obrascu') and on the unread rulebook, so whether this posted version is the one currently prescribed is unverified."
+  },
+  {
+   "id": "ME-ZJN-2019",
+   "title": "Zakon o javnim nabavkama (Public Procurement Act), Arts. 2, 23, 26, 42, 59, 84-90, 117-119",
+   "citation": "Službeni list CG, br. 74/2019, 3/2023, 11/2023 (consolidated text read); further amendments 84/2024 and of July and September 2026 not read",
+   "type": "statute",
+   "binding": "binding",
+   "status": "in-force",
+   "in_force_from": "2020-01-07",
+   "url": "https://www.gov.me/en/documents/32f9d520-cdfe-41d0-b75a-b28935ea4c24",
+   "official_language": "cnr",
+   "consulted": "2026-12-28",
+   "provision": "Read in the consolidated text posted by the Ministry of Finance on gov.me on 27 January 2023 (a commercial legal-catalogue consolidation covering Sl. list CG 74/19, 3/23 and 11/23, not the gazette itself). Art. 2: contracting authorities are state bodies, local self-government units, public services and majority publicly owned or financed companies, plus sector entities. Arts. 23 and 26: the Act does not apply to *jednostavne nabavke* (simple procurements: goods and services below EUR 25,000 a year, works below EUR 40,000), governed by a finance-ministry rulebook. Art. 84: procurement plan; the finance ministry consents to the plans of state budget users. Art. 85 *Istraživanje tržišta* (market research): the authority *može* (may), before preparing the procurement plan and launching a procedure, carry out market research to define the subject matter and its estimated value, and may ask independent experts, competent bodies or potential market participants for an opinion, which may be used in planning and conducting procurements provided competition, non-discrimination and transparency are not impaired (approximates Art. 40 of Directive 2014/24/EU). Art. 42: conflict of interest from prior involvement is regulated in detail only for works and works supervision (persons who prepared technical documentation or took part in technical consultations may not bid unless the full content of the consultations is part of the tender documents); no general Art. 41-type rule for supplies and services was found in the text read. Art. 87: technical specifications must give equal access and not restrict competition, are set as performance or functional requirements or by reference to Montenegrin standards aligned with European standards with the words 'ili ekvivalentan', and may include requirements on protection and transfer of intellectual property rights. Art. 88: specifications may not be tailored to an economic operator nor name a trade mark, patent, type, origin or production, except where the subject cannot otherwise be described, then with 'ili ekvivalentno' and stated equivalence criteria. Art. 59(1)(2): negotiated procedure without prior publication where only one operator can perform for technical reasons or protection of exclusive rights including intellectual property; Art. 59(1)(5): additional deliveries from the original supplier where a change would cause technical problems, up to 20% of the contract value and three years. Arts. 117-119: award to the most economically advantageous tender on the basis of price, price-quality ratio or life-cycle cost (acquisition, use, maintenance, end of life); price alone may be used only in listed cases (negotiated procedure without publication, certain framework call-offs, e-auctions, dynamic purchasing systems, social services, defence and security, diplomatic missions), and in the price-quality ratio price may carry at most 90% of the points (Art. 118). Art. 219: in force on the eighth day after publication in the gazette of 30 December 2019."
+  },
+  {
+   "id": "ME-NOI-2019",
+   "title": "Nacionalni okvir interoperabilnosti Crne Gore (National Interoperability Framework), recommendations 3, 4, 6, 8, 9, 21-23",
+   "citation": "Ministarstvo javne uprave, Podgorica, June 2019; adopted by the Government as a 'strateški dokument javne uprave' (gov.me library entry, author Vlada Crne Gore, published 12 July 2019); date of the Government decision not verified",
+   "type": "guideline",
+   "binding": "soft-law",
+   "status": "in-force",
+   "in_force_from": null,
+   "url": "https://www.gov.me/dokumenta/daee1e0d-3142-471b-968d-d36d97c45d77",
+   "official_language": "cnr",
+   "consulted": "2026-12-28",
+   "provision": "Modelled on the European Interoperability Framework of 2017; described as a 'strategic document of the public administration' that defines rules for interoperability 'without imposing specific technological solutions'. *Preporuka 3*: ensure equal conditions for open-source software and show that its use is 'actively and rationally considered, taking into account the total cost of ownership of the solution'; the accompanying text says authorities should use open-source software and, where possible, contribute to its communities, and that it helps to avoid dependence on a particular program. *Preporuka 4*: give preference to open specifications, taking into account functional coverage, maturity and market support. *Preporuka 6*: reuse and share IT solutions and cooperate in developing common ones. *Preporuka 8*: do not impose on citizens, businesses and other organisations technological solutions tied to a specific technology or disproportionate to their real needs; the text asks authorities to focus on functional needs to reduce technological dependence. *Preporuka 9*: ensure data portability between systems and applications. *Preporuke 21-22*: structured and transparent selection of standards and specifications. *Preporuka 23*: when procuring and developing information systems, use the guidelines of the body responsible for the information society and for implementing the framework. All are worded as recommendations; the framework says the Government 'will oblige' participants through annual implementation plans, which were not found. Whether the framework has been updated after 2019 (for example for the Interoperable Europe Act) was not verified."
+  },
+  {
+   "id": "ME-ZIB-2024",
+   "title": "Zakon o informacionoj bezbjednosti (Information Security Act), Arts. 13-18",
+   "citation": "Službeni list CG, br. 113/2024 of 27 November 2024",
+   "type": "statute",
+   "binding": "binding",
+   "status": "in-force",
+   "in_force_from": "2024-12-05",
+   "url": "https://www.gov.me/en/documents/23936380-482a-4784-bd94-be69413d7334",
+   "official_language": "cnr",
+   "consulted": "2026-12-28",
+   "provision": "Aligned with Directive (EU) 2022/2555 (NIS 2), as stated in the footnote to the title. Art. 15: protection of network and information systems covers the planning, design, construction, use, maintenance and decommissioning of the system. Art. 16: cybersecurity risk management includes a risk analysis, a business-continuity plan, an internal act on *bezbjednost lanca snabdijevanja* (supply-chain security) between the body or other entity that manages the system and its supplier or service provider, and internal acts on the establishment, development and maintenance of network and information systems; details are set by the Government (Art. 17). Art. 18: the Art. 16 measures bind only bodies and entities designated as key or important entities (*ključni i važni subjekti*); other bodies apply Arts. 11-15 only; key entities must meet MEST ISO/IEC 27001 and be certified. It contains no rule on the choice of software, licensing model, exit or cloud location in the provisions read (keyword search for procurement, supplier, software and cloud terms over the whole text)."
+  },
+  {
+   "id": "ME-PRAV-REVIZIJA-2022",
+   "title": "Pravilnik o načinu vršenja revizije informacionih sistema organa državne uprave (Rulebook on the audit of information systems of state administration bodies)",
+   "citation": "Službeni list CG, br. 15/2022 of 11 February 2022",
+   "type": "regulation",
+   "binding": "binding-central-only",
+   "status": "in-force",
+   "in_force_from": "2022-02-19",
+   "url": "https://www.gov.me/en/documents/da4f37d2-8528-4b9d-97ba-48e4a2fc325b",
+   "official_language": "cnr",
+   "consulted": "2026-12-28",
+   "provision": "Adopted under Art. 31(4) ZEU by the Ministarstvo javne uprave, digitalnog društva i medija (9 February 2022; gazette 15/2022 of 11 February 2022, in force 19 February 2022, Art. 9). Nine articles, read in full on verification. Art. 1: it governs the audit of information systems managed by state administration bodies. Art. 4: audits follow an annual plan adopted by the minister (initial risk assessment per system, list of systems to audit, audit capacity), or a specific request of the minister. Art. 7: auditors check functionality against the project and other documentation, reliability and security, efficiency and effectiveness (including risk management in planning and maintenance) and compliance with regulations and international standards. Art. 8: draft report, comments of the audited body, final report with an action plan. It contains no audit criterion on procurement, licences, supplier dependence, source code or the Art. 32 consent."
+  },
+  {
+   "id": "ME-OSS-STRATEGY-2011",
+   "title": "Strategija korišćenja Open Source tehnologija u Crnoj Gori (Strategy for the use of open-source technologies)",
+   "citation": "Ministarstvo za informaciono društvo i telekomunikacije, Podgorica, August 2011 (posted on gov.me on 16 September 2011 under the title 'Predlog strategije ...')",
+   "type": "policy",
+   "binding": "policy",
+   "status": "in-force",
+   "in_force_from": null,
+   "url": "https://www.gov.me/en/documents/8ad5bb33-4ef2-42c5-a846-c2b2f87b46e0",
+   "official_language": "cnr",
+   "consulted": "2026-12-28",
+   "provision": "Currency unverified: the text read is the 2011 proposal; its formal adoption and a 2016 action plan are reported only by a secondary EU source, and no later replacement or repeal was found. Section 3.1: the ministry should, through normative acts and promotion, create conditions for 'equal participation of OSS and commercial software in public procurement of IT projects'. Section 3.3: other ICT and procurement acts 'have not sufficiently addressed' the use of these technologies; the ministry is to prepare 'a minimal set of regulations' and the strategy 'needs to be supported by regulations in the field of public procurement'. Section 5: training of IT and procurement officials 'to increase capacity and quality in the selection and application of software solutions'. It sets no obligation or preference for buyers."
+  },
+  {
+   "id": "ME-SDT-2022-2026",
+   "title": "Strategija digitalne transformacije Crne Gore 2022-2026 sa Akcionim planom 2022-2024 (draft text, October 2021)",
+   "citation": "Ministarstvo javne uprave, digitalnog društva i medija, Nacrt, October 2021; adoption in December 2021 reported by the Government, adopted text not read",
+   "type": "policy",
+   "binding": "policy",
+   "status": "in-force",
+   "in_force_from": null,
+   "url": "https://wapi.gov.me/download/d9bb2e11-a08f-430a-a786-041ba08c61fc?version=1.0",
+   "official_language": "cnr",
+   "consulted": "2026-12-28",
+   "provision": "Only the public-consultation draft was read (keyword search plus the relevant passages). It lists the 2019 interoperability framework and the 2021 EU open-source country report among its sources, names 'strengthening of Montenegrin dependence on external knowledge' as a threat, and under operational objective 1.2 plans a list of technical interoperability standards. It contains no measure on open-source software, software reuse, lock-in or cloud sourcing in the draft read. A successor strategy for the period after 2026 was not found."
+  },
+  {
+   "id": "ME-DRI-KUDIS-2024",
+   "title": "Državna revizorska institucija, Revizija Informacionog sistema kulturnih dobara KuDIS, Konačni izvještaj (State Audit Institution, IT audit, final report)",
+   "citation": "DRI broj 03-035/24-58/3, Podgorica, 15 January 2024",
+   "type": "audit",
+   "binding": "soft-law",
+   "status": "in-force",
+   "in_force_from": null,
+   "url": "https://www.dri.co.me/doc/Izvjestaj%20o%20reviziji%20Informacionog%20sistema%20kulturnih%20dobara%20KuDIS.pdf",
+   "official_language": "cnr",
+   "consulted": "2026-12-28",
+   "provision": "Example of the State Audit Institution's information-system audits; passages located by keyword, report not read in full. The system was procured in 2018 through tenders run by an international organisation (software about USD 42,469; hardware about USD 37,445). The auditors record that the administration 'is the owner of the source code' of the system, that data entry had been halted (last entry 27 November 2019) and the body had not obtained the budget funds it requested to put the system fully into use, that the administration attributed malfunctions to the Linux server operating system while the system worked on the contractor's Windows environment, and that it had requested a Windows server licence from the Ministry of Public Administration without obtaining it, nor bought one from its own budget. No reference to the Art. 32 ZEU consent was found by keyword search."
+  },
+  {
+   "id": "ME-EC-REPORT-2026",
+   "title": "European Commission, Montenegro 2026 Report, Chapters 5 and 10 (secondary source on alignment)",
+   "citation": "SWD(2026) 694 final, 4 November 2026 (Council doc. 15404/26 ADD 3)",
+   "type": "other",
+   "binding": "soft-law",
+   "status": "in-force",
+   "in_force_from": null,
+   "url": "https://data.consilium.europa.eu/doc/document/ST-15404-2026-ADD-3/en/pdf",
+   "official_language": "en",
+   "consulted": "2026-12-28",
+   "provision": "Secondary source. Chapter 5: 'The legal framework on public procurement is aligned with the EU acquis'; the Law on public procurement 'has been amended in July and September 2026, strengthening the oversight of public procurement'; amendments revising the anti-corruption, integrity and conflict-of-interest framework for procurement were adopted by Parliament in July 2026; a Strategy for the Improvement of Public Procurement Policy and Public-Private Partnership 2026-2030 was adopted in December 2025; centralised procurement rose to 27% in 2025. Chapter 10: Montenegro 'needs to accelerate alignment with the Interoperable Europe Act'; a Cybersecurity Agency was established; the Law on free access to information was updated to align with the Open Data Directive."
+  }
+ ],
+ "analysis": {
+  "scope_and_addressees": "The prior-consent rule of Art. 32 ZEU binds *organi državne uprave* (state administration bodies: ministries and administrative authorities) for every information system they manage, whatever its value. The wider duties of the Act (use of the single information system, Art. 14 consent for own e-service systems) bind all *organi* (state bodies, agencies, funds, holders of public powers); local self-government, public services and independent regulators are *drugi subjekti* covered by the Act when they use ICT, but not by Art. 32. Art. 4 excludes classified data, identity documents, police, intelligence, foreign affairs, defence and anti-money-laundering systems [ME-ZEU-2019].\n\nThe Public Procurement Act binds state bodies, municipalities, public services and majority publicly owned or financed companies, above EUR 25,000 a year for goods and services; below that, *jednostavne nabavke* follow a finance-ministry rulebook that was not read [ME-ZJN-2019]. The interoperability framework addresses all public authorities as recommendations [ME-NOI-2019].",
+  "core_obligation": "Before establishing or upgrading an information system, a state administration body submits to the ministry responsible for e-government a request on the prescribed form with the concept design or project documentation; the ministry decides within 30 days; for budget-financed systems the consent goes to the finance ministry, which does not approve financing without it [ME-ZEU-2019, ME-ZEU-FORM]. Separately, e-government services are to be delivered through the centrally run single information system; a body may run its own system only for justified reasons and with consent requested beforehand (Art. 14).\n\nNeither the Act nor the form requires a comparison of alternatives, a check for existing or reusable solutions, an open-source assessment, a total-cost calculation or an exit plan. The form asks for goals, scope, risks, data exchange, maintenance plan, resources and whether the work is done in-house or by others [ME-ZEU-FORM]. In procurement, market research before the plan and the procedure is a faculty ('može'), not a duty (Art. 85 ZJN). A software-specific comparative assessment or reuse-first rule was not identified.",
+  "binding_force": "Art. 32 ZEU is binding statute with two consequences: the finance ministry refuses budget financing without the consent (Art. 32(6)), and the responsible person of the body is liable to a fine of EUR 500 to 2,000 (Art. 35(24)-(25)). No rule on the validity of a contract concluded without consent was found [ME-ZEU-2019]. The Procurement Act is binding statute [ME-ZJN-2019]. The Information Security Act is binding; for bodies designated as key or important entities it requires internal acts on supply-chain security and on system development (Arts. 16 and 18) [ME-ZIB-2024].\n\nOpen source, open specifications, reuse of IT solutions, technology neutrality and data portability exist only as recommendations of a Government strategic document (National Interoperability Framework, 2019) and as policy aims of the 2011 open-source strategy [ME-NOI-2019, ME-OSS-STRATEGY-2011]. No sanction or reporting duty attaches to them.",
+  "justification_and_exceptions": "Art. 14 ZEU has a justify-to-deviate structure for platforms: own systems for e-government services are allowed 'if necessary because of the nature of the tasks, security or other justified reasons' and with ministerial consent. The Act states no criteria for granting or refusing the Art. 32 consent, and no threshold. Exclusions are those of Art. 4 (classified data, security, defence, police, foreign affairs and similar) [ME-ZEU-2019].\n\nIn procurement, naming a trade mark, patent, type or producer is allowed only where the subject cannot be described otherwise and with 'ili ekvivalentno' plus equivalence criteria (Art. 88); direct negotiation with one operator is allowed for technical reasons or exclusive rights including intellectual property (Art. 59(1)(2)) and for additional deliveries from the original supplier up to 20% and three years where a change would cause technical problems (Art. 59(1)(5)). The text read does not contain the Directive's proviso that no reasonable alternative exists and that the absence of competition is not the result of an artificial narrowing of the procurement; whether it was added by the 2024 or 2026 amendments is not known [ME-ZJN-2019]. The interoperability framework lets authorities use less open specifications where open ones do not exist or do not meet functional needs [ME-NOI-2019].",
+  "oversight_and_enforcement": "The ministry responsible for e-government (at the time of the texts read: Ministarstvo javne uprave) grants the consents, supervises the Act, and audits, at least every two years and under a 2022 rulebook, the own information systems for e-government services (Art. 14 systems) managed by state administration bodies; the information-society services inspectorate inspects e-government services [ME-ZEU-2019, ME-PRAV-REVIZIJA-2022]. A Government-appointed E-Government Council coordinates (Art. 33). Published consents, refusals or statistics on Art. 32 were not found.\n\nThe State Audit Institution (*Državna revizorska institucija*) publishes information-system audits of individual bodies; the one read records source-code ownership and operational failure but does not test compliance with Art. 32 [ME-DRI-KUDIS-2024]. Procurement remedies lie with the *Komisija za zaštitu prava u postupcima javnih nabavki*; no decision on software specifications or lock-in was located (its reports on the Parliament's document server returned HTTP 404). Case law: not identified.",
+  "interplay_with_procurement_law": "Montenegro approximates Directive 2014/24/EU as a candidate country; the European Commission's 2026 report states that the legal framework is aligned with the acquis and that the Act was amended in July and September 2026 [ME-EC-REPORT-2026]. In the consolidated text of January 2023: Art. 40 of the Directive corresponds to Art. 85 ZJN (*istraživanje tržišta*, optional, opinions of experts, authorities or market participants usable if competition, non-discrimination and transparency are preserved); Art. 41 has only a works-specific counterpart in Art. 42 ZJN; Art. 42 corresponds to Arts. 87-88 ZJN (functional or standards-based specifications, 'or equivalent', ban on brand references, and an express mention of requirements on protection and transfer of intellectual property rights); Arts. 67-68 correspond to Arts. 117-119 (most economically advantageous tender, life-cycle cost optional) [ME-ZJN-2019].\n\nThe e-government consent and the procurement procedure are not linked in the texts read: the Procurement Act does not make the Art. 32 consent a condition for the procurement plan or the tender, and the link runs only through budget approval by the finance ministry. The interoperability framework's recommendation 23 asks buyers to use the digital ministry's guidelines when procuring and developing information systems; such guidelines were not found [ME-NOI-2019].",
+  "regional_and_local_level": "Montenegro is a unitary state with municipalities and no regional tier; no instrument at level 'region' exists. Municipalities are contracting authorities under the Procurement Act and are *drugi subjekti* under the e-government Act, but the Art. 32 prior consent applies to state administration bodies only, so municipal information systems are outside it [ME-ZEU-2019, ME-ZJN-2019]. Municipal rules on software purchasing were not researched; none was identified.",
+  "practice_and_evidence": "Evidence of application is thin. The ministry published the Art. 32 request form in November 2021 [ME-ZEU-FORM]; no register of consents was found. A 2021 EU open-source country report (secondary) describes the 2011 strategy and a 2016 action plan focused on awareness, schools and promotion, and says open source in the administration was limited to servers and databases in 2012 [ME11]. The State Audit Institution's 2024 audit of a cultural-heritage system shows a bespoke system whose source code the body owns, with data entry halted since November 2019, with a dispute over the server operating system and a licence the body could not obtain [ME-DRI-KUDIS-2024]. The draft digital transformation strategy 2022-2026 names dependence on external knowledge as a threat without a sourcing measure [ME-SDT-2022-2026].\n\nNo public software catalogue, reuse repository or published comparative assessments were identified; this is an absence of evidence, not a finding that none exists. The 2025 annual procurement report on gov.me is a scanned image and could not be read without OCR."
+ },
+ "open_questions": [
+  "Amendments to the Zakon o javnim nabavkama after Sl. list CG 11/2023 were not read: Sl. list CG 84/2024 (cited by secondary references) and the July and September 2026 amendments reported by the European Commission. Check whether Arts. 42, 59, 85, 87-88 changed (for example a general prior-involvement rule or the 'no reasonable alternative' proviso). The official gazette site sluzbenilist.me offers issue downloads but its search URL returned HTTP 404 to this agent; ujn.gov.me (procurement authority) timed out twice (curl, 60-120 s).",
+  "The consolidated procurement text read is a commercial legal-catalogue consolidation hosted by the Ministry of Finance on gov.me, not the gazette text; confirm article wording against Službeni list CG.",
+  "Pravilnik on the form and documentation for the Art. 32 ZEU consent (reported as Sl. list CG 111/2020 by a private gazette index): open the gazette text and check whether the documentation must contain alternatives, standards or reuse elements. Also the ministry rulebooks under Arts. 9, 11, 29 and 30 ZEU (technical conditions, portability, manner of developing information systems).",
+  "Has the Zakon o elektronskoj upravi been amended or replaced since 2019, and which ministry now holds the competence (ministry names changed several times)? No amendment was found by search, but the gazette register was not searchable.",
+  "Practice of Art. 32: number of consents and refusals, whether the finance ministry in fact blocks financing, any published decisions. Ask the ministry or check its annual reports (the 2022 report was downloaded but not searched for this).",
+  "Status of the 2011 open-source strategy and its 2016 action plan: formally adopted, expired or replaced? The gov.me entry is titled 'Predlog'.",
+  "Adopted text of the Strategija digitalne transformacije 2022-2026 and any successor for 2027 onwards; any state cloud policy or data-classification rule limiting foreign cloud (a secondary source says there is no clear framework); alignment plan for the Interoperable Europe Act (Regulation (EU) 2024/903).",
+  "Strategy for the Improvement of Public Procurement Policy and Public-Private Partnership 2026-2030 (adopted December 2025 per the Commission): not found on gov.me; check for measures on market consultation or ICT procurement.",
+  "Decisions of the Komisija za zaštitu prava u postupcima javnih nabavki and Administrative Court case law on software specifications, brand references and negotiated procedures for licences: not searched at source; zakoni.skupstina.me PDF links returned HTTP 404 (curl and WebFetch).",
+  "State Audit Institution: only one information-system audit was opened; others (education information system, health insurance fund, statistics office, personnel register) may contain findings on supplier dependence or licensing.",
+  "Rulebook on simple procurements (below EUR 25,000) and the centralised procurement body's ICT framework agreements: not read.",
+  "Godišnji izvještaj o javnim nabavkama za 2025 (gov.me, 28 May 2026) is a 44 MB scanned PDF without text layer; not read (no OCR in this session)."
+ ],
+ "confidence": "medium",
+ "sources": [],
+ "new_sources": [
+  {
+   "id": "ME1",
+   "type": "Legislation",
+   "title": "Zakon o elektronskoj upravi, Sl. list CG 72/2019 (gov.me, Ministry of Public Administration)",
+   "url": "https://wapi.gov.me/download/0ee38c03-d492-462c-937b-f2a029bc58ad?version=1.0",
+   "consulted": "2026-12-28"
+  },
+  {
+   "id": "ME2",
+   "type": "Legislation",
+   "title": "Zakon o javnim nabavkama, consolidated text Sl. list CG 74/19, 3/23, 11/23 (gov.me, Ministry of Finance, 27 January 2023)",
+   "url": "https://www.gov.me/en/documents/32f9d520-cdfe-41d0-b75a-b28935ea4c24",
+   "consulted": "2026-12-28"
+  },
+  {
+   "id": "ME3",
+   "type": "Official form",
+   "title": "Obrazac zahtjeva za dobijanje saglasnosti na idejno rješenje IS (gov.me, 30 November 2021)",
+   "url": "https://www.gov.me/dokumenta/50f71798-fb07-4907-bce7-03876ed6ab11",
+   "consulted": "2026-12-28"
+  },
+  {
+   "id": "ME4",
+   "type": "Policy",
+   "title": "Nacionalni okvir interoperabilnosti Crne Gore, June 2019 (gov.me)",
+   "url": "https://www.gov.me/dokumenta/daee1e0d-3142-471b-968d-d36d97c45d77",
+   "consulted": "2026-12-28"
+  },
+  {
+   "id": "ME5",
+   "type": "Legislation",
+   "title": "Zakon o informacionoj bezbjednosti, Sl. list CG 113/2024 (gov.me)",
+   "url": "https://www.gov.me/en/documents/23936380-482a-4784-bd94-be69413d7334",
+   "consulted": "2026-12-28"
+  },
+  {
+   "id": "ME6",
+   "type": "Legislation",
+   "title": "Pravilnik o načinu vršenja revizije informacionih sistema organa državne uprave, Sl. list CG 15/2022 (gov.me)",
+   "url": "https://www.gov.me/en/documents/da4f37d2-8528-4b9d-97ba-48e4a2fc325b",
+   "consulted": "2026-12-28"
+  },
+  {
+   "id": "ME7",
+   "type": "Policy",
+   "title": "Strategija korišćenja Open Source tehnologija u Crnoj Gori, August 2011 (gov.me, 'Predlog strategije')",
+   "url": "https://www.gov.me/en/documents/8ad5bb33-4ef2-42c5-a846-c2b2f87b46e0",
+   "consulted": "2026-12-28"
+  },
+  {
+   "id": "ME8",
+   "type": "Policy",
+   "title": "Strategija digitalne transformacije Crne Gore 2022-2026, draft of October 2021 (wapi.gov.me)",
+   "url": "https://wapi.gov.me/download/d9bb2e11-a08f-430a-a786-041ba08c61fc?version=1.0",
+   "consulted": "2026-12-28"
+  },
+  {
+   "id": "ME9",
+   "type": "Audit",
+   "title": "Državna revizorska institucija, Revizija Informacionog sistema kulturnih dobara KuDIS, final report, 15 January 2024",
+   "url": "https://www.dri.co.me/doc/Izvjestaj%20o%20reviziji%20Informacionog%20sistema%20kulturnih%20dobara%20KuDIS.pdf",
+   "consulted": "2026-12-28"
+  },
+  {
+   "id": "ME10",
+   "type": "EU report (secondary)",
+   "title": "European Commission, Montenegro 2026 Report, SWD(2026) 694 final, 4 November 2026",
+   "url": "https://data.consilium.europa.eu/doc/document/ST-15404-2026-ADD-3/en/pdf",
+   "consulted": "2026-12-28"
+  },
+  {
+   "id": "ME11",
+   "type": "EU report (secondary)",
+   "title": "European Commission, Open Source Software Country Intelligence Report: Montenegro, 2021",
+   "url": "https://interoperable-europe.ec.europa.eu/sites/default/files/inline-files/OSS%20Country%20Intelligence%20Report_MO.pdf",
+   "consulted": "2026-12-28"
+  }
+ ]
+}
