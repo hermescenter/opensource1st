@@ -150,6 +150,18 @@ def main() -> int:
         if r["code"] not in codes:
             errs.append(f"review: unknown jurisdiction {r['code']}")
 
+    seen = set()
+    for name in ("new_case_candidates.jsonl", "pending_case_candidates.jsonl"):
+        for r in read_jl(REVIEW / name) if (REVIEW / name).exists() else []:
+            if r["id"] in seen:
+                errs.append(f"review: duplicate candidate {r['id']}")
+            seen.add(r["id"])
+            if r["country_code"] not in codes:
+                errs.append(f"review: unknown jurisdiction {r['country_code']} in {name}")
+            if not str(r.get("url", "")).startswith("https://"):
+                errs.append(f"review: candidate {r['id']} has no https URL")
+            if name.startswith("pending") and "accepted" in r:
+                errs.append(f"review: pending candidate {r['id']} is marked accepted")
     for e in errs:
         print("AUDIT:", e, file=sys.stderr)
     print(f"check_audit: {len(ds['countries'])} jurisdictions, " + ", ".join(f"{len(tables[t])} {t}" for t in TABLES)

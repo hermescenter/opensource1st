@@ -9,6 +9,8 @@ What this project checked after importing the knowledge base (#21). The imported
 | `source_checks.jsonl` | 391 registered URLs: access, route, current address, actual title, date, issuer, relevance |
 | `gap_findings.jsonl` | 72 findings against the gaps of the 32 jurisdictions (closed, narrowed, still open), with evidence |
 | `new_case_candidates.jsonl` | 32 precedents found after the import, accepted into the observatory on 2026-12-24; not part of the imported dataset |
+| `pending_case_candidates.jsonl` | 162 findings from 15 German regional audit offices (2026-12-27), each checked against the report by a second agent (2026-12-28, field `verification`); **not accepted**, shown as awaiting the maintainer's decision and not counted among the precedents (#24) |
+| `regional_bodies.jsonl` | The 15 German regional audit offices those findings come from: website, reports page, mandate, citizen channel |
 | `reports/` | The regional run reports: round 1 (`west.md` …) and round 2 (`west-round2.md` …) |
 
 ## How it was done
@@ -60,3 +62,7 @@ Round 1:
 - The 32 new precedents are accepted into the observatory. Each record keeps `reviewed_by` (the agent run) and adds `accepted`; they were not individually re-read by a person.
 - OCR readings re-checked against the page images: Romanian CNAS/PIAS report, printed p. 26 (RON 1.1 billion 2000-2024; 920,296,003 design and construction; 191,922,278 maintenance and licences, of which 50,538,229 Oracle licence maintenance) and NIK P/26/001, part 49 (PDF p. 6, Windows Server 2025 Datacenter licence after a cybersecurity incident; PDF p. 9, Microsoft subscriptions PLN 572 thousand). Both match.
 - AgID Determinazione n. 260/2020 (Bolzano schools, FUSS to Windows, Art. 68 CAD) is added to the Italian legal analysis (`countries/IT.json`, instrument `IT-AGID-DCD-260-2020`, source IT7) as an administrative enforcement case; AgID is not an audit institution.
+
+## German regional audit offices (2026-12-27/28, #24)
+
+One research agent per Landesrechnungshof read the published annual and special reports for findings on IT projects, licences, in-house IT providers and reuse; a second agent then re-read every record against the report (118 confirmed, 44 corrected, none rejected). Thüringen is missing. 151 of the 162 texts do not mention open source, 6 compare it explicitly and 5 report its adoption. The records stay pending until the maintainer decides; the working files and the per-body reports are in `research/staging/2026-12-27/audit/`.
