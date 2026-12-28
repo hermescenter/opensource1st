@@ -1,0 +1,232 @@
+{
+ "country": "DE",
+ "unit": "Bremen",
+ "consulted": "2026-12-27",
+ "instruments": [
+  {
+   "id": "DE-HB-DIGSOUVG",
+   "title": "Gesetz zur Gewährleistung der digitalen Souveränität der Freien Hansestadt Bremen – Land und Stadtgemeinde –, § 1 IT-Sicherheit und digitale Souveränität, Verlässlichkeit der Versorgung",
+   "citation": "Gesetz vom 12. Juli 2022, Brem.GBl. 2022 Nr. 79 S. 420 (verkündet am 26. Juli 2022); bill: Bremische Bürgerschaft Drs. 20/1527 of 5 July 2022, adopted in first and second reading at the 38th session, 6-7 July 2022 (Beschlussprotokoll Nr. 20/782)",
+   "type": "statute",
+   "binding": "binding",
+   "status": "in-force",
+   "in_force_from": "2023-01-01",
+   "url": "https://www.gesetzblatt.bremen.de/fastmedia/218/2022_07_26_GBl_Nr_0079_signed.pdf",
+   "provision": "§ 1 Abs. 1: 'Zur Gewährleistung der öffentlichen digitalen Daseinsvorsorge und einer dafür erforderlichen weitreichenden digitalen Souveränität der öffentlichen Verwaltung' the Land may conclude contracts 'über Leistungen zur Deckung ihres IT-Bedarfs ausschließlich mit einer anderen juristischen Person des öffentlichen Rechts', with which an 'öffentlich-öffentliche Zusammenarbeit im Sinne von § 108' GWB exists; the Stadtgemeinde Bremen may contract with the Land and with those same public-law bodies. § 1 Abs. 2: other undertakings ('sonstige Unternehmen') 'soll' be involved by the public-law contractor only 'wenn andernfalls unverhältnismäßige Nachteile zu befürchten sind', in particular where the needed services are only produced or offered by other undertakings or where the public body's own solution would give 'qualitativ oder quantitativ deutlich schlechtere Ergebnisse'; contracts concluded before entry into force may run to the end of their term. § 1 Abs. 3: exception for the Bürgerschaftskanzlei and for cooperations with other Länder, the Bund, the EU or other municipalities, in which Bremen shall still work towards solutions 'durch die die digitale Souveränität gefördert wird'. § 2: in force 1 January 2023. The statute is about WHO supplies IT (public-law provider, in practice Dataport AöR), not about software licences: it contains no open-source priority, no reuse duty and no comparative-assessment step. The explanatory memorandum (Drs. 20/1527, https://www.bremische-buergerschaft.de/dokumente/wp20/land/drucksache/D20L1527.pdf, opened on the parliament site) says it lifts into statute the internal duty in the VVBesch to cover all IT needs through Dataport and that it also works as an 'Ausschlussbestimmung' under § 2b Abs. 3 Nr. 1 UStG (no VAT on these services). How read: the official gazette host returned HTTP 403 to this server; the gazette PDF was read from the Wayback Machine copy https://web.archive.org/web/20241104170704/https://www.gesetzblatt.bremen.de/fastmedia/218/2022_07_26_GBl_Nr_0079_signed.pdf and its wording matches the bill on the parliament site (the gazette says 'öffentlich-öffentliche', the bill 'öffentlich-rechtliche' Zusammenarbeit). Later amendments were not checked because the consolidated-law portal transparenz.bremen.de was not reachable.",
+   "level": "region",
+   "unit": "Bremen",
+   "official_language": "de",
+   "consulted": "2026-12-27",
+   "verified": {
+    "date": "2026-12-28",
+    "verdict": "confirmed",
+    "note": "Gazette PDF (Brem.GBl. 2022 Nr. 79 S. 420, 26 Jul 2022; local copy of the gazette file) opened: title, 'Vom 12. Juli 2022', § 1 Abs. 1-3 and § 2 (1 Jan 2023) match verbatim. Drs. 20/1527 (5 Jul 2022) opened: VVBesch background and UStG § 2b Abs. 3 Nr. 1 'Ausschlussbestimmung' present; Beschlussprotokoll 38. Sitzung Nr. 20/782 confirms adoption in first and second reading. Live gazette host returns 403 to this server. Not verified: later amendments / current consolidated status."
+   }
+  },
+  {
+   "id": "DE-HB-EGOVG-15-16",
+   "title": "Gesetz zur Förderung der elektronischen Verwaltung in Bremen (BremEGovG), § 1 Geltungsbereich, § 15 Interoperabilität, § 16 Umsetzung von Standardisierungsbeschlüssen des IT-Planungsrates",
+   "citation": "Gesetz vom 20. März 2018, Brem.GBl. 2018 Nr. 21 S. 44 (verkündet am 21. März 2018); bill: Bremische Bürgerschaft Drs. 19/1413 of 28 November 2017",
+   "type": "statute",
+   "binding": "binding",
+   "status": "in-force",
+   "in_force_from": "2018-03-22",
+   "url": "https://www.gesetzblatt.bremen.de/fastmedia/218/2018_03_21_GBl_Nr_0021_signed.pdf",
+   "provision": "§ 1 Abs. 1: applies to the public-law administrative activity of 'Behörden des Landes, der Gemeinden' and other public-law bodies under Land supervision (list of exclusions in Abs. 2-3). § 15 (as promulgated): 'Die Behörden des Landes haben die informationstechnischen Systeme zur Unterstützung ihrer Verwaltungsprozesse so auszugestalten, dass Datenübermittlungen zwischen ihnen medienbruchfrei (interoperabel) ermöglicht werden und die Interoperabilität im Verhältnis zu anderen Verwaltungsebenen gefördert wird.' § 16: IT-Interoperabilitäts- und IT-Sicherheitsstandards made binding by decisions of the IT-Planungsrat under Art. 91c Abs. 2 Satz 1 GG 'sind ... durch die Behörden bei den von ihnen eingesetzten informationstechnischen Systemen einzuhalten'. § 14 Abs. 2 (Barrierefreiheit) must be taken into account 'bereits bei der Planung, Entwicklung, Ausschreibung und Beschaffung'. § 18 Abs. 1: in force the day after promulgation. The act has 18 sections and none on open-source software, open standards as such, software reuse or a pre-procurement assessment; the bill's memorandum (Drs. 19/1413, on § 13 of the draft, which became § 15) only explains that interoperability 'macht auf der Basis offener Standards den Einsatz von informationstechnischen Systemen unabhängig von den Herstellern dieser Systeme' possible. The draft's budget reservation ('unter dem Vorbehalt der Bereitstellung von Haushaltsmitteln') is not in the promulgated § 15. How read: gazette host returned HTTP 403; text read from the Wayback Machine copy https://web.archive.org/web/20220302075617/https://www.gesetzblatt.bremen.de/fastmedia/218/2018_03_21_GBl_Nr_0021_signed.pdf; the bill was opened at https://www.bremische-buergerschaft.de/dokumente/wp19/land/drucksache/D19L1413.pdf. This is the 2018 original version; amendments after 2018 were not verified (consolidated text on transparenz.bremen.de not reachable).",
+   "level": "region",
+   "unit": "Bremen",
+   "official_language": "de",
+   "consulted": "2026-12-27",
+   "verified": {
+    "date": "2026-12-28",
+    "verdict": "confirmed",
+    "note": "Gazette 2018 Nr. 21 (verkuendet 21 Mar 2018, S. 44) opened: § 1 Abs. 1, § 14 Abs. 2, § 15, § 16, § 18 Abs. 1 (day after promulgation; Abs. 2 has later dates only for § 4 Abs. 2) match; 18 sections; no open-source clause. Drs. 19/1413 (28 Nov 2017) opened: draft § 13 (with budget reservation) became § 15; memorandum quote on open standards exact. Not verified: post-2018 amendments / consolidated text."
+   }
+  },
+  {
+   "id": "DE-HB-VVBESCH",
+   "title": "Verwaltungsvorschrift für die Beschaffung der Freien Hansestadt Bremen – Land und Stadtgemeinde Bremen (VVBesch), § 3 Zentrale Beschaffungsstellen, § 7, § 14, Anlage 1",
+   "citation": "VVBesch vom 14. Mai 2019 (Senatsbeschluss of 14 May 2019; replaces the Bremische Beschaffungsordnung of 6 September 1994)",
+   "type": "regulation",
+   "binding": "binding",
+   "status": "in-force",
+   "in_force_from": "2019-06-01",
+   "url": "https://www.rathaus.bremen.de/sixcms/media.php/13/Neufassung%20der%20Verwaltungsvorschrift%20fuerr%20die%20Beschaffung.pdf",
+   "provision": "Internal administrative rule (Verwaltungsvorschrift) binding the Dienststellen of Land and Stadtgemeinde Bremen. § 3 Abs. 1 names 'Dataport A.ö.R.' as one of the 'zentrale Beschaffungsstellen'; Anlage 1 gives Dataport the 'IT-Produkte', 'vor allem Hardware inkl. Serviceleistungen, Software, Mobilfunk'. § 3 Abs. 2 Nr. 6: central purchasing bodies may restrict the choice between similar articles and set 'soweit möglich einheitliche, herstellerneutrale und leistungsbezogene Standards', binding on the Bedarfsstellen. § 7: life-cycle costs ('Lebenszykluskostenbetrachtung') in the economic assessment; Abs. 2: 'Die Grundsätze der Wirtschaftlichkeit und Sparsamkeit (§ 7 Absatz 1 und § 34 Absatz 2 der Landeshaushaltsordnung) sind zu beachten.' § 14 Abs. 2: for IT procurement the Rundschreiben of the Senatorin für Finanzen Nr. 05/2013 and 06/2013 and the 'Richtlinien für IT-Auftragsvergaben – IT Beschaffung' apply. § 15: in force 1 June 2019. No provision on open-source software, source-code access, reuse or lock-in was found in the text. How read: the Senate file 'In der Senatssitzung am 14. Mai 2019 beschlossene Fassung' (Vorlage plus the VVBesch text and annexes), from the Wayback Machine copy https://web.archive.org/web/20250807011210/https://www.rathaus.bremen.de/sixcms/media.php/13/Neufassung%20der%20Verwaltungsvorschrift%20fuerr%20die%20Beschaffung.pdf because rathaus.bremen.de returned HTTP 403. The version currently in force (the environmental annex was reported under revision in 2026) was not verified.",
+   "level": "region",
+   "unit": "Bremen",
+   "official_language": "de",
+   "consulted": "2026-12-27",
+   "verified": {
+    "date": "2026-12-28",
+    "verdict": "confirmed",
+    "note": "Senate file (Vorlage 6 May 2019, 'In der Senatssitzung am 14. Mai 2019 beschlossene Fassung') opened: § 3 Abs. 1 (Dataport), § 3 Abs. 2 Nr. 6 (herstellerneutrale Standards), § 7 Abs. 1-2, § 14 Abs. 2 (Rundschreiben 05/2013, 06/2013, Richtlinien), § 15 (1 Jun 2019, replaces BremBeschO of 6 Sep 1994), Anlage 1 (Dataport: IT-Produkte, Hardware, Software, Mobilfunk) all match; no open-source clause. Not verified: whether a later version is in force."
+   }
+  },
+  {
+   "id": "DE-HB-RILI-IT-2013",
+   "title": "Richtlinien für IT-Auftragsvergaben – IT-Beschaffung –",
+   "citation": "Die Senatorin für Finanzen, 14. Mai 2013, Amtsblatt der Freien Hansestadt Bremen 2013 Nr. 130 S. 487 (verkündet am 19. Juni 2013); replaces TuI-Regelwerk I.5 (version December 1995)",
+   "type": "guideline",
+   "binding": "binding",
+   "status": "in-force",
+   "in_force_from": null,
+   "url": "https://www.amtsblatt.bremen.de/fastmedia/233/2013-06-14-amtsblatt-2013-nr-130-rili-it-auftragsvergaben.pdf",
+   "provision": "Erster Abschnitt Abs. 1: 'Aus Gründen der Funktionsfähigkeit, der Kompatibilität und der Einhaltung der DIN-normierten Gesamtkomponenten' responsibility for IT purchases and awards lies with the central IT-Beschaffungs- und Vergabestelle at Dataport; Abs. 2: Fach- und Rechtsaufsicht with the Senatorin für Finanzen. Zweiter Abschnitt: scope covers purchase and rental of IT equipment, 'vertragliche Überlassung von IT-Programmen', and service contracts including 'Erstellung von Anwendungen (vgl. Anhang 2 EVB-IT-Erstellung)'. Dritter Abschnitt Abs. 1-2: under § 3 Abs. 1 of the Dataport-Staatsvertrag, Dataport supports Land and Stadtgemeinde Bremen as 'zentrale Informations- und Kommunikationstechnik-Dienstleisterin', including 'Entwicklung und Übernahme von IT-Verfahren' and advice on the use of IT; Abs. 4: before using the central purchasing body, the Bedarfsstelle must examine awarding the service to Dataport itself ('ist die Auftragsvergabe für Dienstleistungen an Dataport ... zu prüfen'); Abs. 5: IT purchases 'sollen über den Dataport-Shop abgewickelt werden'. Nothing on open source, reuse or licence terms. Still referred to as applicable 'in ihrer jeweiligen aktuellen Fassung' by § 14 Abs. 2 VVBesch (2019); whether a newer version exists was not verified. No entry-into-force clause in the text. How read: Wayback Machine copy https://web.archive.org/web/20230607224807/https://www.amtsblatt.bremen.de/fastmedia/233/2013-06-14-amtsblatt-2013-nr-130-rili-it-auftragsvergaben.pdf (amtsblatt.bremen.de returned HTTP 403).",
+   "level": "region",
+   "unit": "Bremen",
+   "official_language": "de",
+   "consulted": "2026-12-27",
+   "verified": {
+    "date": "2026-12-28",
+    "verdict": "confirmed",
+    "note": "Amtsblatt 2013 Nr. 130 (19 Jun 2013, S. 487-489) opened: signed 14 May 2013 by the Senatorin fuer Finanzen; Erster Abschnitt Abs. 1-2, Zweiter Abschnitt scope (IT-Programme, EVB-IT-Erstellung), Dritter Abschnitt Abs. 1-2, 4, 5 match; replaces TuI-Regelwerk I.5; no entry-into-force clause; nothing on open source. Not verified: whether still current (VVBesch 2019 refers to it)."
+   }
+  },
+  {
+   "id": "DE-HB-DRS-21-1225",
+   "title": "Mitteilung des Senats: Open Source Software und digitale Souveränität in der bremischen Verwaltung (answer to Kleine Anfrage Drs. 21/1160)",
+   "citation": "Bremische Bürgerschaft (Landtag), Drucksache 21/1225, Mitteilung des Senats vom 10. Juni 2025",
+   "type": "policy",
+   "binding": "policy",
+   "status": "in-force",
+   "in_force_from": "2025-06-10",
+   "url": "https://www.bremische-buergerschaft.de/dokumente/wp21/land/drucksache/D21L1225.pdf",
+   "provision": "Official statement of the Senate's position, not a rule. Answer 4: the Senate pays attention to 'technologieneutrale, aber Open Source Software-freundliche Ausschreibungen'; tender texts stress 'offene Standards, Interoperabilität und Zugänglichkeit des Quellcodes'; 'So folgt Bremen dem Grundsatz „Public Money, Public Code“: Neu entwickelte Software im Auftrag der öffentlichen Hand soll nach Möglichkeit unter einer Open-Source-Lizenz veröffentlicht werden', described as already practised. Answer 7: the Senator für Finanzen as CIO office 'prüft ... bei neuen Bedarfen, ob es bereits Open-Source-Anwendungen aus verwaltungseigenen Projekten gibt, die wiederverwendet werden können' (IT-Planungsrat basic services, 'Einer für Alle'); Bremen uses the Open CoDE platform. Answer 3: the 'Senatsbeschluss vom 6. August 2024 zur Office-Beschaffung' sets the aim of reducing dependence on proprietary vendors; the proprietary office solution is 'ausdrücklich als Übergangslösung' and openDesk is to be re-examined for use 'bis zum Jahr 2029'; no fixed timetable. Answer 9: Abteilung 4 of the Senator für Finanzen is the central unit for open source, know-how transfer and support of IT award procedures. Answer 10: 'Der Senat plant derzeit keine gesetzliche Verankerung der vorrangigen Nutzung von Open Source Software'; instead OSS is to be used 'wo möglich und wirtschaftlich sinnvoll'. Annex: table of IT services 2022-2024 per department, marked proprietary / open source / both. The question paper Drs. 21/1160 (29 April 2025) was also opened on the parliament site.",
+   "level": "region",
+   "unit": "Bremen",
+   "official_language": "de",
+   "consulted": "2026-12-27",
+   "verified": {
+    "date": "2026-12-28",
+    "verdict": "confirmed",
+    "note": "Drs. 21/1225 (10 Jun 2025, zu Drs. 21/1160 of 29 Apr 2025, CDU) opened: Antworten 1, 3, 4, 7, 9, 10 match the quotes (openDesk to be re-examined 'bis zum Jahr 2029', Uebergangsloesung, Public Money Public Code 'nach Moeglichkeit', reuse check by the Senator fuer Finanzen as CIO, Abteilung 4, no statutory priority planned, 'wo moeglich und wirtschaftlich sinnvoll'); annex table of IT services present. Status 'in-force' is loose for a Senate answer (no rule)."
+   }
+  },
+  {
+   "id": "DE-HB-BB-21-189",
+   "title": "Beschluss der Bremischen Bürgerschaft (Landtag) Nr. 21/189: Bürger:innen entlasten: Ein neuer digitaler Bürger:innenservice für Bremen und Bremerhaven, point 7",
+   "citation": "Beschlussprotokoll, 11. Sitzung, 17.-18. April 2024, Nr. 21/189, on the motion Drs. 21/183 of 27 November 2023 (SPD, Bündnis 90/Die Grünen, DIE LINKE); amendment Drs. 21/238 rejected",
+   "type": "other",
+   "binding": "policy",
+   "status": "in-force",
+   "in_force_from": "2024-04-18",
+   "url": "https://www.bremische-buergerschaft.de/dokumente/wp21/land/protokoll/b21l0011.pdf",
+   "provision": "Parliamentary resolution addressed to the Senate (political mandate, not law). 'Die Bürgerschaft (Landtag) fordert den Senat auf, ... 7. für die Umsetzung der Punkte 1 bis 6 nach Möglichkeit Open-Source-Lösungen zu nutzen oder zu entwickeln und auf die Nutzung von Open-Source-Software im Austausch mit anderen Landes- und Bundesbehörden hinzuwirken'. Scope limited to the new digital citizen-service portal and related measures in points 1-6. The motion text was opened at https://www.bremische-buergerschaft.de/dokumente/wp21/land/drucksache/D21L0183.pdf. The in-force date is the second day of the session; the exact day of the vote was not checked.",
+   "level": "region",
+   "unit": "Bremen",
+   "official_language": "de",
+   "consulted": "2026-12-27",
+   "verified": {
+    "date": "2026-12-28",
+    "verdict": "confirmed",
+    "note": "Beschlussprotokoll 21. WP 11. Sitzung (17-18 Apr 2024) opened: Nr. 21/189 on Drs. 21/183 (27 Nov 2023), CDU amendment Drs. 21/238 rejected, point 7 verbatim; motion Drs. 21/183 has the same point 7. Vote day within the session not stated in the protocol (as already noted). Status 'in-force' is loose for a political resolution."
+   }
+  },
+  {
+   "id": "DE-HB-SENAT-2020-DIGSOUV",
+   "title": "Senatsbeschluss: Kooperation mit dem Bund zur Förderung Digitaler Souveränität – Abschluss einer Verwaltungsvereinbarung zwischen dem Bund und der Freien Hansestadt Bremen",
+   "citation": "Vorlage des Senators für Finanzen vom 14.10.2020, 'In der Senatssitzung am 27. Oktober 2020 beschlossene Fassung'",
+   "type": "policy",
+   "binding": "policy",
+   "status": "in-force",
+   "in_force_from": "2020-10-27",
+   "url": "https://www.rathaus.bremen.de/sixcms/media.php/13/20201027_Foerderung_Digitaler_Souveraenitaet.pdf",
+   "provision": "Senate decision approving in principle an administrative agreement with the Bund on joint proofs of concept for an online collaboration platform. The Vorlage states that 'Die IT-Strategie der Freien Hansestadt Bremen fordert ausdrücklich, dass aus Gründen der Sicherheit der Betrieb möglichst so organisiert wird, dass ein maximaler Einfluss auf die Nutzung der Daten gewahrt bleibt', refers to the Bund-Länder Eckpunktepapier 'Stärkung der Digitalen Souveränität der Öffentlichen Verwaltung' of 31.03.2020, and says Bremen contributes with Dataport a 'webbasierte Open Source Kollaborationsplattform'. Project decision; it sets no general purchasing rule. How read: Wayback Machine copy https://web.archive.org/web/20201127195725/https://www.rathaus.bremen.de/sixcms/media.php/13/20201027_Foerderung_Digitaler_Souveraenitaet.pdf (rathaus.bremen.de returned HTTP 403). Whether the final agreement was signed was not checked.",
+   "level": "region",
+   "unit": "Bremen",
+   "official_language": "de",
+   "consulted": "2026-12-27",
+   "verified": {
+    "date": "2026-12-28",
+    "verdict": "confirmed",
+    "note": "Senate file opened: Vorlage 14 Oct 2020, 'In der Senatssitzung am 27. Oktober 2020 beschlossene Fassung'; quote on IT-Strategie and 'maximaler Einfluss', Eckpunktepapier of 31.03.2020, Dataport open-source collaboration platform match; Beschluss G.1 approves the agreement 'dem Grunde nach' and asks for re-submission before signing (G.2). Not verified: final signing."
+   }
+  },
+  {
+   "id": "DE-HB-DRS-19-2037",
+   "title": "Mitteilung des Senats: Stand der Digitalisierung in Bremens öffentlicher Verwaltung (answer to Große Anfrage Drs. 19/1970)",
+   "citation": "Bremische Bürgerschaft (Landtag), Drucksache 19/2037, Mitteilung des Senats vom 12. Februar 2019",
+   "type": "policy",
+   "binding": "policy",
+   "status": "in-force",
+   "in_force_from": "2019-02-12",
+   "url": "https://www.bremische-buergerschaft.de/dokumente/wp19/land/drucksache/D19L2037.pdf",
+   "provision": "Official statement, historical baseline. Answer 2: 'Ziel der IT-Strategie des Senats ist es, die Abhängigkeit von proprietärer Software zu verringern. Damit soll die digitale Souveränität über diesen Teil der Datenverarbeitung vergrößert werden.' Answer 6: experience with specialist applications 'die vollständig unter Open Source stehen' was reported to the Senate 'nur in Einzelfällen'; no separate evaluation exists. Answer 18 b (invoice workflow): the software was bought in an EU-wide tender; 'Open Source Produkte wurden durch die Ausschreibungsbedingungen nicht ausgeschlossen. Dennoch gab es keinen Bieter, der ein Open Source Produkt angeboten hat.' The IT-Strategie itself was not read.",
+   "level": "region",
+   "unit": "Bremen",
+   "official_language": "de",
+   "consulted": "2026-12-27",
+   "verified": {
+    "date": "2026-12-28",
+    "verdict": "confirmed",
+    "note": "Drs. 19/2037 (12 Feb 2019, zu Drs. 19/1970, FDP Grosse Anfrage) opened: the 'Ziel der IT-Strategie' sentence is in answer 2 (not later); answer 6 ('nur in Einzelfaellen', no separate evaluation) and answer 18 b (xFlow Suite; open source not excluded, no open-source bidder) match. Status 'in-force' is loose for a Senate answer."
+   }
+  }
+ ],
+ "summary": "Bremen has no statutory open-source priority and no statutory comparative-assessment step before software is bought or built: the Senate told the Bürgerschaft in June 2025 (Drs. 21/1225) that it plans no such law and relies on policy (open-source-friendly tenders, 'Public Money, Public Code' for newly commissioned software 'nach Möglichkeit', a reuse check by the Senator für Finanzen as CIO office). What is binding is structural: the Gesetz zur Gewährleistung der digitalen Souveränität (Brem.GBl. 2022 Nr. 79, in force 1 January 2023) obliges Land and Stadtgemeinde Bremen to cover their IT needs only through public-law bodies in a § 108 GWB cooperation (in practice Dataport AöR), with private suppliers only as subcontractors where otherwise disproportionate disadvantages would arise; the VVBesch 2019 and the 2013 Richtlinien für IT-Auftragsvergaben make Dataport the central IT purchasing body, and the VVBesch (§ 7) requires Wirtschaftlichkeit and life-cycle costing (the Richtlinien say nothing on this). The BremEGovG (2018) adds an interoperability duty for Land authorities (§ 15) and binding IT-Planungsrat standards (§ 16), but nothing on open source or reuse. City level: the Stadtgemeinde Bremen is covered by the same Land rules; for Bremerhaven only an unread 2025 council motion was found.",
+ "practice": "Evidence of application is limited to Senate statements. Drs. 21/1225 (June 2025) lists open-source use (school IT, library system, web appliances, payment component, Open CoDE) and annexes a table of IT service spending 2022-2024 per department marked proprietary / open source / both; it reports the Senate decision of 6 August 2024 to keep a proprietary office suite as a 'Übergangslösung' and to re-examine openDesk by 2029. Drs. 19/2037 (2019) reports a tender in which open-source products were not excluded but none was offered. The Senate's statement on the 2024 data-protection report (Drs. 21/1352, 16 September 2025) says the Senator für Finanzen supports checking that all IT tenders and purchases comply with the 2022 sovereignty act. No published comparative assessments, no Bremen software catalogue or reuse register, and no Rechnungshof report on software choice were found; searched: the web queries listed under 'searched', the Bürgerschaft Drucksachen above, and the Senate documents reachable through the Wayback Machine; the Rechnungshof reports were not searched specifically. The Bremen government sites themselves (transparenz.bremen.de, rathaus.bremen.de, finanzen.bremen.de) could not be searched from this server (HTTP 403), so absence of evidence here is weak.",
+ "open_questions": [
+  "Verify the current consolidated text and any amendments of the Gesetz zur Gewährleistung der digitalen Souveränität (2022) and of the BremEGovG (2018) on transparenz.bremen.de; both were read only in their original gazette versions via the Wayback Machine.",
+  "Read the Senate decision of 6 August 2024 on office software (rathaus.bremen.de, 'top 2_20240806_Beschaffung_Office_Softwarekomponenten_N.pdf'): it is described in Drs. 21/1225 as setting the aim of reducing proprietary dependence and may contain the options comparison (a de facto comparative assessment).",
+  "Read the IT-Strategie der Freien Hansestadt Bremen (2014 version on finanzen.bremen.de and any successor, e.g. 'Verwaltung 4.1' / current digital strategy) for wording on open source, open standards and lock-in; it is cited by the Senate (2019, 2020) but was not opened.",
+  "Read the Senate answer of 11 December 2018 to the Große Anfrage Drs. 19/1894 'Von Dortmund lernen und die Potentiale von Freier Software im Land Bremen systematisch untersuchen' (Drucksache number of the answer not identified; parliament database PARIS returned HTTP 502).",
+  "Bremerhaven (city): a council motion 'Digitale Souveränität Bremerhavens stärken' (reported as AT 17/2025, session of 15 May 2025: working group and concept for a switch to open-source software within three years, with ZenDiS support) appears in search results from the council information system, but the document could not be opened and the vote is unknown. Confirm text and outcome; check the mandate of the municipal IT unit (Betrieb für Informationstechnologie Bremerhaven). Note that the 2022 sovereignty act names only Land and Stadtgemeinde Bremen, not Bremerhaven.",
+  "Read the Dataport-Staatsvertrag (§ 3 tasks) in the Bremen version and the Bremische Landeshaushaltsordnung § 7 with its Verwaltungsvorschriften (Wirtschaftlichkeitsuntersuchungen) on transparenz.bremen.de; both are relied on here only through references in the VVBesch and the 2013 Richtlinien.",
+  "Check the Tariftreue- und Vergabegesetz Bremen for any IT or software-specific clause (not read; none is reported in the sources opened).",
+  "Check whether the 'Richtlinien für IT-Auftragsvergaben' of 2013 and the Rundschreiben 05/2013 and 06/2013 have been replaced, and whether the Senator für Finanzen has issued IT standards or tender templates that implement the 'open-source-friendly' tendering and reuse check described in Drs. 21/1225.",
+  "Coalition agreement 2023-2027 was not read (party document, not an official legal source); check whether it announced an open-source strategy and whether one was adopted by the Senate."
+ ],
+ "searched": [
+  "WebSearch: Bremen Open Source Software Verwaltung Bürgerschaft Drucksache Antrag Senat Beschluss",
+  "WebSearch: BremEGovG 'offene Standards' OR 'Open Source' Gesetz zur Förderung der elektronischen Verwaltung in Bremen",
+  "WebSearch: 'Gesetz zur Gewährleistung der digitalen Souveränität der Freien Hansestadt Bremen' (transparenz.bremen.de, Brem.GBl., Drucksache 20/)",
+  "WebSearch: Bremen Senat 6. August 2024 Office-Beschaffung openDesk Senatsvorlage",
+  "WebSearch: Bremen Verwaltungsvorschrift IT-Beschaffung Open Source / offene Standards / IT-Standards / Digitalstrategie",
+  "WebSearch: Bremerhaven Stadtverordnetenversammlung Open Source Antrag Magistrat; Bremerhaven digitale Souveränität Arbeitsgruppe Konzept",
+  "WebSearch: 'Von Dortmund lernen' Freie Software Bremen Mitteilung des Senats 11. Dezember 2018",
+  "WebSearch: Bremen Koalitionsvertrag 2023-2027 Open Source / Public Money Public Code / Bürgerschaft Beschluss",
+  "bremische-buergerschaft.de (opened directly): Drucksachen 21/1225, 21/1160, 21/183, 21/1352, 21/1411, 21/1653, 21/1676, 21/1773, 20/1527, 20/1641, 20/1754, 19/1413, 19/2037, 18/1799; Beschlussprotokolle Landtag 20. WP 37.-39. and 41. Sitzung, 21. WP 6.-11. Sitzung",
+  "web.archive.org: CDX index and snapshots of gesetzblatt.bremen.de (2018 Nr. 21; 2022 Nr. 67-79), amtsblatt.bremen.de (2013 Nr. 130), rathaus.bremen.de (VVBesch 2019; Senate decision 27 October 2020)",
+  "Direct requests to transparenz.bremen.de, gesetzblatt.bremen.de, amtsblatt.bremen.de, rathaus.bremen.de, finanzen.bremen.de (all HTTP 403) and sitzungsapp.bremerhaven.de (redirect to a 404 page)"
+ ],
+ "could_not_read": [
+  {
+   "url": "https://www.transparenz.bremen.de/",
+   "tried": "curl with browser User-Agent (two variants, Accept headers) on the portal root and on the BremEGovG detail page: HTTP 403 Forbidden on every *.bremen.de government host from this server; WebFetch also 403. Consolidated current law texts (BremEGovG, sovereignty act, LHO, Tariftreue- und Vergabegesetz, Dataport-Staatsvertrag) therefore not read there."
+  },
+  {
+   "url": "https://rathaus.bremen.de/sixcms/media.php/13/top%202_20240806_Beschaffung_Office_Softwarekomponenten_N.pdf",
+   "tried": "curl 403; Wayback Machine has no snapshot (404) for the www and non-www URL. Content known only through Drs. 21/1225."
+  },
+  {
+   "url": "https://www.rathaus.bremen.de/sixcms/media.php/13/20250610_top%2019_Open_Source_Software.pdf",
+   "tried": "curl and WebFetch 403; no Wayback snapshot. The same Senate answer was read as Bürgerschaft Drs. 21/1225."
+  },
+  {
+   "url": "https://www.rathaus.bremen.de/sixcms/media.php/13/top%2B31_20220705_Gewaehrleistung_digitale_Souveraenitaet.pdf",
+   "tried": "curl 403; Wayback availability API returned no snapshot. The same Senate bill was read as Bürgerschaft Drs. 20/1527."
+  },
+  {
+   "url": "https://www.finanzen.bremen.de/sixcms/media.php/13/IT-Strategie%2BFHB2014.pdf",
+   "tried": "host returns 403; Wayback Machine 404 (no snapshot under this URL)."
+  },
+  {
+   "url": "https://www.finanzen.bremen.de/sixcms/media.php/13/Mitteilung%2Bdes%2BSenats%2BGro%25C3%259Fe%2BAnfrage%2Bvon%2BDortmund%2Blernen_geschw%25C3%25A4rzt.pdf",
+   "tried": "curl 403; Wayback Machine 404. Parliament page https://www.bremische-buergerschaft.de/drucksache/19/1894 redirects to the PARIS database, which returned HTTP 502."
+  },
+  {
+   "url": "https://www.finanzen.bremen.de/sixcms/media.php/13/Strategiepapier%2Bbarrierefrei.pdf",
+   "tried": "host returns 403; Wayback Machine 404. Content unknown (appeared in a search for Bremen digital strategy)."
+  },
+  {
+   "url": "https://sitzungsapp.bremerhaven.de/ris/bremerhaven/file/getfile/272542",
+   "tried": "curl and WebFetch: HTTP 302 to a malformed bremerhaven.de URL that returns 404; Wayback CDX query returned nothing. Bremerhaven council motion on open source known only from search-engine snippets, therefore not recorded as an instrument."
+  },
+  {
+   "url": "https://web.archive.org/cdx/search/cdx",
+   "tried": "Internet Archive answered 'Temporarily Offline' on several CDX queries (rathaus.bremen.de patterns); retried later with partial success, so the list of archived Senate documents is incomplete."
+  }
+ ],
+ "verification_report": "2026-12-28: 8 instruments checked against the gazette/Amtsblatt/Drucksache/Senate texts (local copies of the documents; live *.bremen.de hosts return 403): 8 confirmed, 0 corrected at instrument level, 0 unverifiable. One correction in 'summary' (life-cycle costing belongs to the VVBesch, not to the Richtlinien 2013). Not verified: current consolidated status/amendments of the 2022 act, BremEGovG, VVBesch and Richtlinien (transparenz.bremen.de 403); status 'in-force' is loose for the policy items (Drs. 21/1225, 19/2037, Beschluss 21/189). open_questions and could_not_read left as written (not re-researched)."
+}

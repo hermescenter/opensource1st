@@ -1,0 +1,239 @@
+{
+ "country": "DE",
+ "unit": "Sachsen-Anhalt",
+ "consulted": "2026-12-27",
+ "instruments": [
+  {
+   "id": "DE-ST-ECKPUNKTE-DIGSOUV",
+   "title": "Ein Weg zu mehr digitaler Souveränität. Handlungsfähigkeit Sachsen-Anhalts stärken. Ein Eckpunktepapier",
+   "citation": "Eckpunktepapier, Stand 30 November 2026, Schriftführung: Staatssekretär für Digitales und CIO; presented by the Ministerium für Infrastruktur und Digitales after the cabinet meeting of 1 December 2026 (Pressemitteilung Nr. 610/2026 of the Staatskanzlei, https://stk.sachsen-anhalt.de/staatskanzlei-und-ministerium-fuer-kultur/2026/12/01/eckpunkte-fuer-mehr-digitale-souveraenitaet-vorgelegt-700535)",
+   "type": "policy",
+   "binding": "policy",
+   "status": "in-force",
+   "in_force_from": "2026-12-01",
+   "url": "https://demografie.sachsen-anhalt.de/fileadmin/Bibliothek/Politik_und_Verwaltung/MLV/Demografieportal/Parallelbetrieb-MID/261130_Eckpunkte_Souver%C3%A4nit%C3%A4t.pdf",
+   "provision": "25-page key-points paper without numbered articles (unnumbered 'Eckpunkte' plus a 'Roadmap'); it calls itself 'Handlungsempfehlung' and 'Handlungsauftrag', to be 'später in Maßnahmen, Zuständigkeiten und Vergabekriterien zu operationalisieren'. Addressees: 'die informationstechnischen Systeme der Landesverwaltung'; for 'Landkreise, Städte und Gemeinden' only an 'Orientierungsrahmen'. Vorbemerkungen: before introducing or changing solutions 'sollten geeignete Alternativen anhand nachvollziehbarer Qualitätskriterien geprüft werden' (betriebssystemunabhängige Nutzung, Interoperabilität, offene Standards und Schnittstellen, Datenportabilität, Datenschutz, Informationssicherheit, Betriebsstabilität, Notfallfähigkeit); 'Dabei sollte grundsätzlich auch die Nutzung von Open-Source-Software geprüft und im Sinne des Prinzips „Public Money, Public Code“ gefördert werden'; departments should describe needs 'technologie- und produktneutral'. Eckpunkt 'Öffentliche Beschaffung muss digitale Souveränität rechtssicher beschreibbar machen': criteria to be translated into award documents include open standards and interfaces, Datenportabilität, Betriebssystemunabhängigkeit, 'transparente Nutzungsrechte sowie die Möglichkeit eines Anbieter- oder Betriebswechsels', so that purchases do not create new 'Lock-in-Effekte'; the Land should develop 'Musterleistungsbeschreibungen, Vertrags- und Lizenzbausteine, Bewertungsmatrizen, Prüfschemata, Formblätter und Abnahmekriterien'. Eckpunkt 'Public Money – Public Code muss zur Vergabe- und Förderlogik werden': 'Open Source ist vorrangig zu prüfen und bei geeigneter Reife und Eignung grundsätzlich bevorzugt einzusetzen. Proprietäre Lösungen sollen nicht ohne nachvollziehbare Begründung gewählt werden'; where a proprietary purchase seems necessary it 'muss dokumentiert werden, warum keine geeignete, reife, sichere und wirtschaftlich betreibbare Open-Source-Lösung verfügbar ist'; 'Eine bloße Behauptung ... genügt nicht. Die Prüfung sollte auf einer dokumentierten Marktanalyse, nachvollziehbaren Bewertungskriterien und einer Wirtschaftlichkeitsbetrachtung beruhen', with 'ein landeseinheitliches Schema'; the Wirtschaftlichkeitsbetrachtung must include 'langfristige Kosten für Lizenzen, Anpassungen, Support, Datenmigration, Schnittstellen, Weiterentwicklung und einen möglichen Anbieterwechsel'. Publicly funded code: 'Was mit öffentlichen Mitteln beauftragt, angepasst oder weiterentwickelt wird, soll grundsätzlich auch für andere öffentliche Stellen nachnutzbar sein'; exceptions (Sicherheitsbelange, schutzwürdige Informationen, Rechte Dritter, gesetzliche Vorgaben) 'müssen jedoch nachvollziehbar begründet werden'; warns against 'Open-Source-Washing'. Proposes a 'landesweites Kompetenzzentrum oder ein verbindliches Fachnetzwerk für digitale Souveränität, Open Source und öffentliche IT'. Roadmap: 2026 central contact point in the Ministerium für Infrastruktur und Digitales; by 2028 the IT procurement path is realigned and 'die Nutzung von Open-Source-Software sowie offene Schnittstellen und Standards sollen verbindlich berücksichtigt werden' (roadmap table: open interfaces and standards become 'obligatorischer Standard'); by early 2029 all existing and planned applications assessed for digital sovereignty with a standardised procedure; by 2030 50 % of the proprietary products in use examined with plans for 'Ablösung, Öffnung' or reduction of dependency; by 2032 a 'souveräner Arbeitsplatz' across the unmittelbare Landesverwaltung and at least 50 % of annual software procurement spending contributing to the sovereignty goals. The paper is a ministry-level working basis: neither the paper nor the press release states a formal Kabinettsbeschluss, and no implementing Erlass, Verordnung or award template was found.",
+   "official_language": "de",
+   "consulted": "2026-12-27",
+   "level": "region",
+   "unit": "Sachsen-Anhalt",
+   "verified": {
+    "date": "2026-12-28",
+    "verdict": "confirmed",
+    "note": "PDF opened (25 pages, 'Stand: 30. November 2026'); all quoted passages, roadmap years (2028 procurement path, early 2029 assessment, 2030 50% proprietary products, 2032 sovereign workplace / 50% spend) and the Public Money - Public Code, Open-Source-Washing, Kompetenzzentrum passages found verbatim. Press release 610/2026 (01.12.2026, after cabinet meeting, presented by the Digitalministerin) opened; it does not state a cabinet decision, consistent with the file. Note: paper's own wording on code release is 'soll geprüft werden, ob ... zur Verfügung gestellt werden kann' in the explanatory text and 'soll grundsätzlich nachnutzbar sein' in the Eckpunkt."
+   }
+  },
+  {
+   "id": "DE-ST-EGOVG-LSA",
+   "title": "Gesetz zur Förderung der elektronischen Verwaltung im Land Sachsen-Anhalt (E-Government-Gesetz Sachsen-Anhalt - EGovG LSA)",
+   "citation": "Gesetz of 24 July 2019 (GVBl. LSA S. 200; date and page NOT verified in this check - the Drucksache read carries no promulgation data); amended i.a. on the basis of Gesetzentwurf LT-Drs. 8/1566 of 31 August 2022 and by the Gesetz zur Umsetzung des Onlinezugangsgesetzes (2026). Text read in the version of the Beschlussempfehlung of the Ausschuss für Inneres und Sport, LT-Drs. 7/4504 of 13 June 2019 (Gesetzentwurf LT-Drs. 7/1877)",
+   "type": "statute",
+   "binding": "binding",
+   "status": "in-force",
+   "in_force_from": "2019-07-31",
+   "url": "https://padoka.landtag.sachsen-anhalt.de/files/drs/wp7/drs/d4504vbe.pdf",
+   "provision": "No open-source, reuse or comparative-assessment clause: the words 'Open Source' and 'quelloffen' do not occur in the text read. Software-relevant provisions (section numbers as in LT-Drs. 7/4504; the promulgated law appears to be numbered one lower from here on - the ministry's own overview cites the CIO as § 13, standardisation as §§ 14 and 22, cooperation as §§ 21 and 23, the IT-Kooperationsrat as § 24): § 14 (CIO): the Beauftragte der Landesregierung für Informations- und Kommunikationstechnologie 'legt innerhalb der Landesregierung insbesondere die technischen, organisatorischen und haushalterischen Rahmenbedingungen für den Einsatz von Informations- und Kommunikationstechnik in der Landesverwaltung im Benehmen mit den obersten Landesbehörden fest'. § 15: where the IT-Planungsrat adopts 'fachunabhängige und fachübergreifende IT-Interoperabilitäts- oder IT-Sicherheitsstandards', 'so beschließt die Landesregierung über Art und Zeitpunkt der Umsetzung' within the unmittelbare Landesverwaltung. § 16: Verordnungsermächtigung for ICT use in the unmittelbare Landesverwaltung, including (Nr. 1) 'der Beschaffung informationstechnischer Geräte und der für ihren Betrieb erforderlichen systemnahen Programme'. § 22: Land and mittelbare Landesverwaltung cooperate on 'Planung, Errichtung und Betrieb der für ihre Aufgabenerfüllung benötigten informationstechnischen Systeme'; Abs. 4: for cross-body electronic procedures 'ist die notwendige Interoperabilität der eingesetzten Fachanwendungen sicherzustellen'. § 23 Einheitliche Standards: Abs. 1 Land and mittelbare Landesverwaltung agree on technische Standards ('Definition von Schnittstellen, die Festlegung von Datenschemata und von Daten- und Dateiformaten'), prozessuale Standards and Sicherheitsstandards; Abs. 2: 'Neben Standards aus Bundes- und Europarecht sind grundsätzlich verfügbare Standards aus der länderübergreifenden Zusammenarbeit sowie gesetzeskonforme Marktstandards zu nutzen'; Abs. 3: the Landesregierung may by Verordnung set standards for Fachverfahren and (Nr. 2) 'den Einsatz bestimmter Fachanwendungen vorzuschreiben, sofern die Interoperabilität ... nicht auf andere Weise sichergestellt werden kann'; Abs. 4: no financial extra burden for the mittelbare Landesverwaltung. § 25: IT-Kooperationsrat gives recommendations i.a. on uniform standards. The standards duty is about interoperability and 'Marktstandards', not about openness. In-force date 31 July 2019 from LT-Drs. 7/6184. The consolidated text on the official portal landesrecht.sachsen-anhalt.de could not be read (JavaScript-only), so later amendments to these sections were checked only through the 2022 bill (LT-Drs. 8/1566: changes to §§ 2, 9, 15, 16 ff. on secure access and user accounts) and the Interior Ministry's summary of the 2026 amendment (https://izg.sachsen-anhalt.de/fileadmin/Bibliothek/Schulung/_Workshop_25.06/Wesentliche_%C3%84nderungen_EGovG_LSA_2026.pdf: end of the Land citizen account, online services via the Landesportal, end-to-end digitalisation by Verordnung, additional IT components), neither of which adds a software-choice rule. [Verification 2026-12-28: LT-Drs. 7/4504 is a two-column synopsis (Gesetzentwurf | Beschlussempfehlung) with 28 sections (§ 28 Inkrafttreten: day after promulgation, § 9 one year later). Quoted wording of §§ 14, 15, 16 Nr. 1, 22, 23 Abs. 2 and 3 Nr. 2 confirmed there under exactly those numbers; the statement above that the promulgated law is numbered one lower is an unverified inference from secondary ministry material and must not be relied on. No 'Open Source'/'quelloffen' in the text. The § 14 CIO sentence in the committee column also adds a duty to report annually to the Landesregierung; the Gesetzentwurf column says 'in Abstimmung mit der Staatskanzlei ...'.]",
+   "official_language": "de",
+   "consulted": "2026-12-27",
+   "level": "region",
+   "unit": "Sachsen-Anhalt",
+   "verified": {
+    "date": "2026-12-28",
+    "verdict": "corrected",
+    "note": "Drs. 7/4504 opened; section numbers and quotes match the committee text. Not verifiable: GVBl. citation/date of the promulgated law, final section numbering (the claim 'one lower' is unsupported), later amendments (landesrecht portal is JavaScript-only; Wesentliche Änderungen 2026 PDF opened: no software-choice rule, confirms Verordnung powers for portal/accounts only). Flags added in citation and provision."
+   }
+  },
+  {
+   "id": "DE-ST-CYBERSTRAT-2026",
+   "title": "Cybersicherheitsstrategie Sachsen-Anhalt",
+   "citation": "Ministerium für Infrastruktur und Digitales, Stand Juni 2026; presented 7 July 2026 (Pressemitteilung 112/2026)",
+   "type": "policy",
+   "binding": "policy",
+   "status": "in-force",
+   "in_force_from": "2026-07-07",
+   "url": "https://izg.sachsen-anhalt.de/fileadmin/Bibliothek/Politik_und_Verwaltung/MLV/MID/Ministerium/Publikationen/Cybersicherheitsstrategie_Sachsen_Anhalt.pdf",
+   "provision": "Strategy adopted in the context of NIS-2 implementation; no article numbers. Defines for the Landesverwaltung: 'Digitale Aufgaben sollen dauerhaft rechtskonform, sicher und wirtschaftlich erfüllt werden können, ohne dabei irreversibel von einzelnen Anbietern, proprietären Technologien oder fremden Rechts- und Kontrollräumen abhängig zu sein. Dazu soll die Wechsel-, Prüf- und Steuerungsfähigkeit über Systeme, Daten und Betriebsmodelle jederzeit gewährleistet sein', and calls this 'ein bewusstes Management von Abhängigkeiten'. Procurement clause (ISMS section): 'Die öffentlichen Stellen der unmittelbaren Landesverwaltung stellen sicher, dass bei der Beschaffung und dem Betrieb von IKT-Produkten und IKT-Diensten die Sicherheitsanforderungen gegenüber Dienstleistern, Auftragnehmern und Unterauftragnehmern vertraglich verankert werden' (encryption standards, recognised certifications). Open source is not mentioned; no exit-clause template.",
+   "official_language": "de",
+   "consulted": "2026-12-27",
+   "level": "region",
+   "unit": "Sachsen-Anhalt",
+   "verified": {
+    "date": "2026-12-28",
+    "verdict": "confirmed",
+    "note": "PDF opened (19 pp., 'Stand: Juni 2026'); quotes on irreversible dependency, Wechsel-/Prüf-/Steuerungsfähigkeit, 'bewusstes Management von Abhängigkeiten' and the contractual-security clause found verbatim; no occurrence of 'Open Source'/'quelloffen' in the text. Not verified: Pressemitteilung 112/2026 and the 7 July 2026 presentation date (press release not opened); 'in-force' date therefore rests on that."
+   }
+  },
+  {
+   "id": "DE-ST-DIGITAL-2030",
+   "title": "Strategie „Sachsen-Anhalt Digital 2030“",
+   "citation": "Landesregierung Sachsen-Anhalt, Kabinettsfassung of 22 August 2023 (published by the Ministerium für Infrastruktur und Digitales, Redaktionsschluss August 2023); replaces the Digitale Agenda",
+   "type": "policy",
+   "binding": "policy",
+   "status": "in-force",
+   "in_force_from": "2023-08-22",
+   "url": "https://izg.sachsen-anhalt.de/fileadmin/Bibliothek/Politik_und_Verwaltung/MLV/MID/Ministerium/Publikationen/Sachsen-Anhalt-Digital-2030.pdf",
+   "provision": "Target document that, in its own words, 'richtet sich als Umsetzungsauftrag an die unmittelbare Landesverwaltung'. Open source appears only as a cross-cutting goal without a procurement rule: 'Querschnittsziele ... wie die Digitale Souveränität, ... IT-Sicherheit, Datenschutz, Barrierefreiheit, Ethik, Open Data sowie Open Source finden sich explizit in den strategischen Zielstellungen wieder' and 'werden in den einzelnen Zielstellungen konsequent mitbedacht' (glossary: 'Open Source - Software basierend auf öffentlichen Quelltexten zur freien Verfügung'). Themenfeld on IT: by 2030 'sichere, digital souveräne, wirtschaftliche Plattformen eingesetzt werden' and basic infrastructure 'weitestgehend bei öffentlichen IT-Dienstleistern zusammengeführt'. Themenfeld 4: 'Wir schließen uns der „Strategie zur Stärkung der Digitalen Souveränität für die IT der Öffentlichen Verwaltung“ des IT-Planungsrats an.' Organisational development includes 'die ressortübergreifende Zusammenarbeit und Nutzung von Softwarelösungen' and 'die Nachnutzung von Diensten nach dem Onlinezugangsgesetz (OZG)'. Measures and indicators sit in a separate internal document that is not published.",
+   "official_language": "de",
+   "consulted": "2026-12-27",
+   "level": "region",
+   "unit": "Sachsen-Anhalt",
+   "verified": {
+    "date": "2026-12-28",
+    "verdict": "confirmed",
+    "note": "PDF opened (41 pp.; 'Kabinettsfassung vom 22. August 2023', Redaktionsschluss August 2023); quotes on Querschnittsziele incl. Open Source, 'Umsetzungsauftrag an die unmittelbare Landesverwaltung', glossary entry, 'sichere, digital souveräne, wirtschaftliche Plattformen', 'weitestgehend bei öffentlichen IT-Dienstleistern', IT-Planungsrat sovereignty strategy, 'Nachnutzung von Diensten nach dem OZG' and the separate internal measures document found. Themenfeld 4 exists (Öffentliche IT-Sicherheit) and the IT-Planungsrat sentence sits in its IT-security text; 'replaces the Digitale Agenda' is not literal (document says the Digitale Agenda was 'weiterentwickelt'): treat as the author's wording."
+   }
+  },
+  {
+   "id": "DE-ST-KOAV-2021",
+   "title": "Koalitionsvertrag 2021 - 2026 „Wir gestalten Sachsen-Anhalt. Stark. Modern. Krisenfest. Gerecht.“ (CDU, SPD, FDP)",
+   "citation": "Koalitionsvertrag for the 8th Wahlperiode of the Landtag, concluded 13 September 2021; section 'Open Data-Strategie und Open Source' (lines 1257-1271) and higher-education section (line 2353)",
+   "type": "policy",
+   "binding": "policy",
+   "status": "repealed",
+   "in_force_from": "2021-09-13",
+   "url": "https://integrationsportal.sachsen-anhalt.de/fileadmin/Bibliothek/AGSA/Integrationsbeauftragte/210911_Finaler_Koalitionsvertrag.pdf",
+   "provision": "Political agreement, not law. Lines 1267-1271: 'Unser Ziel ist eine transparente und digital souveräne Verwaltung, die auf nachhaltige Technologien setzt. Dabei soll auch der Einsatz quelloffener Software (Open Source) in Betracht gezogen werden. Wir regen an, in allen geeigneten Bereichen, die Einführung von Open Source-Software einzuplanen. Wir setzen auf anwendungsfreundliche Open Source und schulen die Mitarbeiterinnen und Mitarbeiter in den Verwaltungen entsprechend.' Line 2353 (universities: software and learning-management systems): 'Open Source-Lösungen sollte ein Vorrang eingeräumt werden.' Lines 1523-1524 (health): 'Dazu benötigen wir offene Standards, Interoperabilität und Datensicherheit.' Status set to 'repealed' in the sense of expired: the agreement covered the 8th Wahlperiode, which ended with the Landtag election of 6 September 2026; whether a successor agreement exists and what it says on software was not established (see open_questions).",
+   "official_language": "de",
+   "consulted": "2026-12-27",
+   "level": "region",
+   "unit": "Sachsen-Anhalt",
+   "verified": {
+    "date": "2026-12-28",
+    "verdict": "confirmed",
+    "note": "PDF opened (210911_Finaler_Koalitionsvertrag.pdf, signed Magdeburg 13 September 2021 by CDU, SPD, FDP). Lines 1257-1271 (section 'Open Data-Strategie und Open Source'), 2353 and 1523-1525 verified verbatim. Status 'repealed' = expired with the 8th Wahlperiode, as the file explains; the Landtag election date and any successor agreement were not checked here."
+   }
+  },
+  {
+   "id": "DE-ST-IKT-STRATEGIE-2020",
+   "title": "Strategie „Sachsen-Anhalt digital 2020“ - Informations- und Kommunikationstechnologie als Grundlage gesellschaftlicher Entwicklung und staatlicher Modernisierung",
+   "citation": "IKT-Strategie des Landes, Endfassung of 11 October 2012 (Ministerium der Finanzen / CIO, with comments of the IKT-Beirat of 8 October 2012)",
+   "type": "policy",
+   "binding": "policy",
+   "status": "repealed",
+   "in_force_from": "2012-10-11",
+   "url": "https://verwaltungsmodernisierung.sachsen-anhalt.de/fileadmin/Bibliothek/Politik_und_Verwaltung/StK/Verwaltungsmodernisierung/Dokumente/IKT-Strategie2020.pdf",
+   "provision": "Historical frame, superseded by later strategies (status 'repealed' in that sense; no formal repeal act found). Standardisation section, 'Beispiele für Sachsen-Anhalt': 'a) Bereits im Jahr 2005 wurden Standards für den Einsatz von Microsoft-Produkten und deren Open-Source-Alternativen für die Landesverwaltung festgelegt, die 2008 durch die Festlegung von Höchst- und Mindeststandards erweitert worden sind. 2010 wurde der Standardsoftwarekatalog fortgeschrieben sowie Einsatzempfehlungen für Closed-Source- / Microsoft- und Open-Source-Produkte gegeben. b) Die festgelegten Standards sind für die Landesverwaltung verbindlich. Für Kommunen, Wirtschaft und Außenstehende dienen sie zur Orientierung.' Also calls for a central 'IKT-Beschaffungsmanagement' and 'Lizenzmanagement' and names 'Die Vermeidung von Abhängigkeiten' as a contribution to Wirtschaftlichkeit. The Standardsoftwarekatalog itself (2005/2008/2010) is cited here but was not found as a published document.",
+   "official_language": "de",
+   "consulted": "2026-12-27",
+   "level": "region",
+   "unit": "Sachsen-Anhalt",
+   "verified": {
+    "date": "2026-12-28",
+    "verdict": "confirmed",
+    "note": "PDF opened (47 pp., 'Status: Endfassung, Datum: 11.10.2012, mit Anmerkungen des IKT-Beirats vom 8.10.2012', Ministerium der Finanzen / CIO). Standards 2005/2008/2010 passage, 'verbindlich für die Landesverwaltung', IKT-Beschaffungsmanagement, Lizenzmanagement and 'Vermeidung von Abhängigkeiten' found. 'Repealed' = superseded, no formal act (as stated)."
+   }
+  },
+  {
+   "id": "DE-ST-LRH-JB-2024-T1",
+   "title": "Landesrechnungshof Sachsen-Anhalt, Jahresbericht 2024, Teil 1 - Denkschrift und Bemerkungen (restating § 7 Abs. 2 Landeshaushaltsordnung and VV Nr. 2 zu § 7 LHO)",
+   "citation": "Landesrechnungshof Sachsen-Anhalt, Jahresbericht 2024 Teil 1, Beitrag 3, no. 2 'Versäumte Wirtschaftlichkeitsuntersuchung'; LHO of 30 April 1991 (GVBl. LSA S. 35)",
+   "type": "audit",
+   "binding": "soft-law",
+   "status": "in-force",
+   "in_force_from": null,
+   "url": "https://lrh.sachsen-anhalt.de/fileadmin/Bibliothek/LRH/Berichte/2024/LRH_LSA_JB_2024_Teil_1.pdf",
+   "provision": "General budget rule, not software-specific, as restated by the audit office: 'Nach § 7 Abs. 2 LHO sind für alle finanzwirksamen Maßnahmen angemessene Wirtschaftlichkeitsuntersuchungen durchzuführen'; under VV Nr. 2 zu § 7 LHO they are required 'bei der Planung neuer Maßnahmen einschließlich der Änderung bereits laufender Maßnahmen, während der Durchführung und nach Abschluss', and 'Dabei ist die Ausgangslage zu analysieren, das Ziel zu formulieren und anhand von Lösungsmöglichkeiten die Auswirkungen auf den Haushalt sowie die Rahmenbedingungen gegenüberzustellen'. The audited case is a non-IT procurement of the Ministerium für Inneres und Sport where no documents showed 'dass alternative Methoden analysiert oder betrachtet wurden'; the court expects Wirtschaftlichkeitsuntersuchungen 'vor Vergaben sowie begleitend zum Gesamtprozess'. This is the only binding comparative-assessment duty identified that reaches software purchases of the Land; the statutory text of § 7 LHO and the VV-LHO were not read on the official portal (see could_not_read). No audit finding on open source, licence dependency or software reuse was found in the 2024 Teil 1 and 2025 Teil 1 reports (keyword search).",
+   "official_language": "de",
+   "consulted": "2026-12-27",
+   "level": "region",
+   "unit": "Sachsen-Anhalt",
+   "verified": {
+    "date": "2026-12-28",
+    "verdict": "confirmed",
+    "note": "Jahresbericht 2024 Teil 1 opened; section 'Versäumte Wirtschaftlichkeitsuntersuchung', the § 7 Abs. 2 LHO / VV Nr. 2 zu § 7 restatement and the quotes 'dass alternative Methoden analysiert...' and 'vor Vergaben sowie begleitend' found; case concerns a Laser/simulation weapons system procurement (non-IT) at the Ministerium für Inneres und Sport; no 'Open Source'/'quelloffen' in the report. Not verified: LHO text itself, the LHO date/GVBl. citation (30 April 1991, S. 35), the 2025 Teil 1 keyword claim; the 'Beitrag 3' numbering in the citation (the audit case appears on p. 19 of the report)."
+   }
+  },
+  {
+   "id": "DE-ST-LT-DRS-8-129",
+   "title": "Antwort der Landesregierung auf die Kleine Anfrage KA 8/77 „Umsetzung der Zusatzvereinbarung ‚IT-Administration‘ zum DigitalPakt Schule“",
+   "citation": "Landtag von Sachsen-Anhalt, Drucksache 8/129 of 2 September 2021 (answer prepared by the Ministerium für Bildung)",
+   "type": "other",
+   "binding": "soft-law",
+   "status": "in-force",
+   "in_force_from": "2021-09-02",
+   "url": "https://padoka.landtag.sachsen-anhalt.de/files/drs/wp8/drs/d0129dak.pdf",
+   "provision": "Parliamentary answer, no normative force; the only Landtag document with an open-source question that could be located. Frage 8 asked how the Land solution for school IT administration ensures 'Technologieoffenheit, DSGVO-Vorgaben, digitale Souveränität, Interoperabilität und der prioritäre Einsatz von Open-Source'; the government answered only that school authorities are bound by the 'Rahmenempfehlung zur IT-Ausstattung von Schulen' of the Land and that 'Die weiteren Themengebiete werden in die Realisierung des Pilotprojekts einbezogen' - no commitment to open-source priority. Frage 11: school authorities with their own solutions, including 'Open-Source-Lerngeräten und Open-Source-Diensten', 'können ihre bisherigen IT-Komplettlösungen weiter betreiben'.",
+   "official_language": "de",
+   "consulted": "2026-12-27",
+   "level": "region",
+   "unit": "Sachsen-Anhalt",
+   "verified": {
+    "date": "2026-12-28",
+    "verdict": "confirmed",
+    "note": "Drs. 8/129 opened (02.09.2021, KA 8/77, answer by Ministerium für Bildung); Fragen 8 and 11 and the answers quoted match; 'Rahmenempfehlung zur IT-Ausstattung von Schulen' published by the Ministerium der Finanzen. Parliamentary answer, non-binding."
+   }
+  },
+  {
+   "id": "DE-ST-HAL-DIGISTRAT",
+   "title": "Digitalisierungsstrategie der Stadtverwaltung Halle (Saale)",
+   "citation": "Stadt Halle (Saale), Digitalisierungsstrategie der Stadtverwaltung, Stand September 2024 (file dated 5 March 2025)",
+   "type": "policy",
+   "binding": "policy",
+   "status": "in-force",
+   "in_force_from": null,
+   "level": "city",
+   "url": "https://halle.de/fileadmin/Binaries/Digitalisierungsstrategie/Digitalisierungsstrategie050325.pdf",
+   "provision": "Internal administration strategy of one of the two largest cities of the Land; it contains no open-source, digital-sovereignty, lock-in or software-procurement rule (keyword search of the full text for 'Open Source', 'quelloffen', 'offene Standards', 'Souveränität', 'Lock-in': no hits). The only reuse statement is in the measure on digital services: 'Nachnutzung von Basisdiensten und EfA-Leistungen ... Wir verfolgen den Ansatz, möglichst viele Leistungen von Bundes- und Landesebene bzw. anderen Kommunen zu nutzen', and measure O-3 'Richtlinien und Standards' concerns internal process standards. Whether and when the Stadtrat adopted the document was not verified.",
+   "official_language": "de",
+   "consulted": "2026-12-27",
+   "unit": "Sachsen-Anhalt",
+   "verified": {
+    "date": "2026-12-28",
+    "verdict": "confirmed",
+    "note": "PDF opened (PDF metadata: created Sep 2024, modified 5 Mar 2025); full text has no hits for Open Source, quelloffen, offene Standards, Souveränität, Lock-in; quoted 'Nachnutzung von Basisdiensten und EfA-Leistungen' sentence and measure O-3 'Richtlinien und Standards' present. Stadtrat adoption not verified (as stated in the file); 'Stand September 2024' rests on PDF metadata only, no printed date found."
+   }
+  }
+ ],
+ "summary": "Sachsen-Anhalt has no statute, regulation or published administrative rule that gives open-source software priority or requires code paid with public money to be shared: the E-Government-Gesetz Sachsen-Anhalt (2019) only organises standardisation (IT-Planungsrat standards, interoperability of Fachanwendungen, 'gesetzeskonforme Marktstandards') and the CIO's power to set framework conditions, and the general duty to run a Wirtschaftlichkeitsuntersuchung with alternatives before any finance-relevant measure comes from § 7 Landeshaushaltsordnung. The first open-source-first wording is the key-points paper on digital sovereignty presented on 1 December 2026: open source 'ist vorrangig zu prüfen und bei geeigneter Reife und Eignung grundsätzlich bevorzugt einzusetzen', a proprietary choice must be documented with a market analysis and an economic assessment including licence, migration and vendor-change costs, and publicly funded code should be reusable by other public bodies ('Public Money – Public Code'). That paper is a policy working basis for the Landesverwaltung (orientation only for municipalities) with a roadmap to make these criteria binding in IT procurement by 2028; it is not yet operationalised in award rules. Earlier policy texts (coalition agreement 2021-2026, Strategie 'Sachsen-Anhalt Digital 2030', Cybersicherheitsstrategie 2026) mention open source or vendor independence only as goals; no city-level open-source rule was identified for Magdeburg or Halle (Saale).",
+ "practice": "No published comparative assessment, software catalogue or open-source audit of the Land was found. Evidence of practice is thin and indirect: (1) the 2012 IKT strategy reports that standards for proprietary office products 'und deren Open-Source-Alternativen' were set for the Landesverwaltung in 2005, extended in 2008, and that a 'Standardsoftwarekatalog' with recommendations for closed- and open-source products was updated in 2010 and was 'für die Landesverwaltung verbindlich' - the catalogue itself is not published; (2) the December 2026 key-points paper sets the first inventory duty (all applications assessed for digital sovereignty by early 2029, 50 % of proprietary products examined by 2030), which implies no such inventory exists yet; (3) the Land runs a competition and 'Open Source Pitch' event on digital sovereignty: the Landeshauptstadt Magdeburg reported on 22 June 2026 a first prize for an open-source school-server project of its Fachbereich Schule und Sport (https://magdeburg.de/index.php?FID=698.53416.1&ModID=255&object=tx%2C698.8856); (4) the Landesrechnungshof annual reports 2024 Teil 1 and 2025 Teil 1 repeatedly find missing Wirtschaftlichkeitsuntersuchungen under § 7 LHO, but none of the findings located concerns software choice, licences or open source; (5) in 2021 the government declined to commit to open-source priority for the Land school-IT solution (LT-Drs. 8/129). Searched without result: a Landtag resolution on open source, a Land open-source strategy, a published IT-Standards catalogue, a Verordnung on IT procurement under the EGovG LSA, a Stadtrat resolution on open source in Magdeburg, Halle (Saale) or Dessau-Roßlau. This is absence of evidence within the sources that could be read, not proof of absence.",
+ "open_questions": [
+  "Read the consolidated EGovG LSA on landesrecht.sachsen-anhalt.de (JavaScript-only portal) to confirm the final section numbers (§§ 13-15, 21-24) and whether the 2022 and 2026 amendments (Gesetz zur Umsetzung des Onlinezugangsgesetzes, adopted in 2026) touched the standards provisions; the Drucksache number and GVBl. citation of the 2026 act were not established.",
+  "Has the Landesregierung issued a Verordnung under the EGovG LSA on 'Beschaffung informationstechnischer Geräte und der für ihren Betrieb erforderlichen systemnahen Programme', or under the standards section prescribing 'bestimmte Fachanwendungen'? None was found by web search; the official portal could not be searched.",
+  "Is there a current IT-Standards catalogue, IT-Strategie or Runderlass of the CIO (successor of the 2005/2008/2010 Standardsoftwarekatalog) published in the MBl. LSA? Not found; possibly intranet-only.",
+  "Status of the Eckpunktepapier of 30 November 2026: was it noted or adopted by the cabinet, and will the government formed after the Landtag election of 6 September 2026 carry it into an Erlass, award templates ('landeseinheitliches Schema') or a coalition agreement? The successor coalition agreement was not located.",
+  "Dataport: Sachsen-Anhalt is a Trägerland of the Anstalt Dataport (accession by Staatsvertrag signed September 2013; Zustimmungsgesetz of the Land of 13 December 2013 according to secondary sources). The treaty text and the Land act could not be read at an official source in this session; check whether its § 3 mandate ('zentrale Dienstleisterin auf dem Gebiet der IT') or the Land's framework contracts constrain software choice.",
+  "Read § 7 LHO LSA and VV-LHO Nr. 2 zu § 7 on the official portal, and the Tariftreue- und Vergabegesetz Sachsen-Anhalt (2022, amended 2025, sub-threshold contracts) for any life-cycle-cost or technical-specification rule relevant to software.",
+  "Search the Landtag documentation (PADOKA, JavaScript-only) for Anträge and Beschlüsse on 'Open Source', 'digitale Souveränität' and 'Public Money Public Code' in the 7th, 8th and 9th Wahlperiode.",
+  "Check the Ratsinformationssysteme of Magdeburg (ratsinfo.magdeburg.de), Halle (Saale) and Dessau-Roßlau for council resolutions on open source, the Smart-City-Strategie of Halle (council decision planned for May 2023) and the mandate of the municipal IT companies and of the Kommunale IT-Union eG where it bears on software choice.",
+  "Locate the 'Rahmenempfehlung zur IT-Ausstattung von Schulen' of the Land (cited in LT-Drs. 8/129) and check whether it contains open-standard or open-source requirements for school authorities.",
+  "EGovG LSA: confirm GVBl. LSA citation (24 July 2019, S. 200) and final section numbering against the official consolidated text; the claim that promulgated sections are one lower than in LT-Drs. 7/4504 is unverified."
+ ],
+ "searched": [
+  "landesrecht.sachsen-anhalt.de (official legal database; JavaScript-only, document jlr-EGovGSTrahmen and REST endpoint tried)",
+  "padoka.landtag.sachsen-anhalt.de (Landtag documentation; search interface JavaScript-only; individual Drucksachen 7/4504, 7/6184, 8/129, 8/1566, 8/6313 opened as PDF)",
+  "landtag.sachsen-anhalt.de: Kommentierte Tagesordnung April 2026 (TOP 14 Onlinezugangsgesetz), August 2019",
+  "stk.sachsen-anhalt.de / lsaurl.de/DigSouv / demografie.sachsen-anhalt.de: Eckpunktepapier Digitale Souveränität and Pressemitteilung 610/2026",
+  "izg.sachsen-anhalt.de, mid.sachsen-anhalt.de, mi.sachsen-anhalt.de: Strategie Sachsen-Anhalt Digital 2030, Cybersicherheitsstrategie 2026, Wesentliche Änderungen EGovG LSA 2026, Zwischenbilanz press release of 13 June 2026",
+  "ozg.sachsen-anhalt.de: ministry overview poster of the EGovG LSA (2019)",
+  "verwaltungsmodernisierung.sachsen-anhalt.de: IKT-Strategie 'Sachsen-Anhalt digital 2020'",
+  "integrationsportal.sachsen-anhalt.de: Koalitionsvertrag 2021-2026",
+  "lrh.sachsen-anhalt.de: Jahresbericht 2024 Teil 1 and 2025 Teil 1 (keywords Open Source, quelloffen, Software, Lizenz, Dataport, Wirtschaftlichkeitsuntersuchung)",
+  "evergabe.sachsen-anhalt.de: Auftragswerteverordnung 2025 (opened; no software rule)",
+  "halle.de: Digitalisierungsstrategie der Stadtverwaltung; magdeburg.de: press release of 22 June 2026",
+  "Web search queries: 'Sachsen-Anhalt E-Government-Gesetz EGovG LSA Open Source offene Standards'; 'Landtag Sachsen-Anhalt Beschluss Open Source Software Landesverwaltung digitale Souveränität Drucksache'; 'Strategie Sachsen-Anhalt Digital 2030 Open Source digitale Souveränität'; 'Sachsen-Anhalt Eckpunktepapier digitale Souveränität Open-Source-Software vorrangig'; 'Koalitionsvertrag Sachsen-Anhalt 2021-2026 Open Source'; 'Koalitionsvertrag Sachsen-Anhalt 2026'; 'Sachsen-Anhalt Beitritt Dataport Staatsvertrag Zustimmungsgesetz'; 'IT-Strategie Land Sachsen-Anhalt Open Source offene Standards CIO'; 'Landesrechnungshof Sachsen-Anhalt IT Software Lizenzen Open Source'; 'Tariftreue- und Vergabegesetz Sachsen-Anhalt Wirtschaftlichkeit Lebenszykluskosten LHO § 7'; 'Magdeburg Stadtrat Beschluss Open Source / Public Money Public Code'; 'Halle (Saale) Stadtrat Beschluss Open Source Digitalstrategie'; 'Magdeburg / Halle / Dessau-Roßlau Smart City Strategie Open Source'"
+ ],
+ "could_not_read": [
+  {
+   "url": "https://www.landesrecht.sachsen-anhalt.de/bsst/document/jlr-EGovGSTrahmen",
+   "tried": "curl with browser User-Agent returns only the JavaScript application shell (3 kB); the portal's REST endpoint /jportal/wsrest/recherche3/init answers 'security_notAuthenticated'. No headless browser allowed in this session. Affects the consolidated EGovG LSA, the Landeshaushaltsordnung (§ 7) with VV-LHO, the Tariftreue- und Vergabegesetz and the Dataport-Staatsvertrag with its Zustimmungsgesetz. The EGovG text was read instead from the Landtag committee version (LT-Drs. 7/4504); unofficial copies (lexaris.de, umwelt-online.de) appeared in search results and were not used."
+  },
+  {
+   "url": "https://padoka.landtag.sachsen-anhalt.de/portal/browse.tt.html",
+   "tried": "Page loads (340 kB) but full-text and subject searches run only through JavaScript; a link-style query (?type=generic1&action=link&db=lsa.lissh&subject=open%20source&wp=8) returned the unfiltered start page. Landtag documents were therefore found only through web search."
+  },
+  {
+   "url": "https://www.gesetzblatt.bremen.de/fastmedia/218/2013-11-22-gesetzblatt-2013-nr-86-3-gesetz-dataport-sv.pdf",
+   "tried": "HTTP 403 with curl (browser User-Agent); also https://www.finanzen.bremen.de/sixcms/media.php/13/2013-06-25_MdS_Dataport_Beitritt_LSA.pdf (HTTP 403) and https://www.landtag.ltsh.de/infothek/wahl18/drucks/1000/drucksache-18-1012.pdf (HTTP 404). These are official publications of other Trägerländer of the Dataport-Staatsvertrag with the Sachsen-Anhalt accession; the treaty text was not read."
+  },
+  {
+   "url": "https://mf.sachsen-anhalt.de/fileadmin/Bibliothek/Politik_und_Verwaltung/MF/Dokumente/MF_Nachrichten/Dataport_28.02.14.pdf",
+   "tried": "HTTP 404 (ministry note on the Dataport accession); also https://mf.sachsen-anhalt.de/fileadmin/Bibliothek/Politik_und_Verwaltung/MF/Dokumente/Haushalt/HHPL_2020_2021/Einzelplan_19_Informations_und_Kommunikationstechnologie_IKT.pdf (HTTP 404)."
+  },
+  {
+   "url": "https://www.sachsen-anhalt.de/fileadmin/Bibliothek/Landesjournal/Politik_und_Verwaltung/Staatskanzlei/KoaV-Bericht__Ressorts_erledigt__2024-05-21.pdf",
+   "tried": "HTTP 404 (report on implementation of the coalition agreement by ministry, May 2024); not retried on other sachsen-anhalt.de hosts."
+  }
+ ],
+ "verification_report": "9/9 instruments checked on 2026-12-28: 8 confirmed, 1 corrected (EGovG LSA: GVBl. citation/date and final section numbering unverified, the 'numbered one lower' claim flagged as unsupported), 0 unverifiable. Not checked: practice items 3 (Magdeburg press release 22 June 2026) and 4 (LRH 2025 Teil 1), Pressemitteilung 112/2026, consolidated EGovG text and 2026 amendments, LHO text.",
+ "summary_check": "Summary and practice checked against the instruments: consistent with the verified texts. Unverified points: practice item (3) Magdeburg press release of 22 June 2026 and item (4) 2025 Teil 1 LRH report were not opened in this pass; the summary's 'adopted/not adopted' framing of the Eckpunkte is consistent with the press release (no Kabinettsbeschluss stated)."
+}

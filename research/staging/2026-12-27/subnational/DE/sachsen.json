@@ -1,0 +1,391 @@
+{
+ "country": "DE",
+ "unit": "Sachsen",
+ "consulted": "2026-12-27",
+ "instruments": [
+  {
+   "id": "DE-SN-OSS-STRATEGIE-2023",
+   "title": "Open Source-Strategie der Sächsischen Staatsverwaltung (Juni 2023)",
+   "citation": "Sächsische Staatskanzlei (Herausgeber), Open Source-Strategie der Sächsischen Staatsverwaltung, Redaktionsschluss Juni 2023, 82 pages (publikationen.sachsen.de, Artikel 42495)",
+   "type": "policy",
+   "binding": "policy",
+   "status": "in-force",
+   "in_force_from": null,
+   "url": "https://publikationen.sachsen.de/bdb/artikel/42495/documents/64617",
+   "official_language": "de",
+   "consulted": "2026-12-27",
+   "level": "region",
+   "unit": "Sachsen",
+   "provision": "Strategy paper of the State Chancellery for the state administration only (*Sächsische Staatsverwaltung*); horizon 'bis zum Jahr 2028' (ch. 3). It is not a legal norm and contains no open-source priority rule: it sets six goals with indicators. Ziel 1 (3.1): 'Durch die Ausrichtung auf Open Source-Lösungen wird die digitale Souveränität der Sächsischen Staatsverwaltung gestärkt. Unerwünschte Abhängigkeiten werden ermittelt und reduziert', measured inter alia by 'Die Relation von Open Source-Neubeauftragungen zu allen Neubeauftragungen'. Ziel 2 (3.2): 'Ein verbindlicher Umsetzungspfad einschließlich Priorisierung stellt den verstärkten Einsatz von Open Source-Lösungen in der Sächsischen Verwaltung sicher. Die Entscheidung über den Einsatz von IT-Lösungen erfolgt transparent und nachvollziehbar anhand von objektiven Kriterien.' Ziel 6 (3.6): framework conditions (procurement rules, standards, assessment criteria) are to be adapted. Ch. 4.1: the ten criteria of the Open Source Initiative define *Open Source* for the strategy. Ch. 7.2: procurement guidance is to be adapted 'um Open Source-Lösungen nicht zu benachteiligen', and 'Überlegungen zur Wirtschaftlichkeitsbetrachtung von Open Source-Lösungen' are to be made. Ch. 7.3: 'Entscheidungen im Rahmen von Softwarebeschaffungen sind durch die jeweils zuständige Stelle unter Nutzung der zentral erarbeiteten Konzepte und Werkzeuge eigenverantwortlich zu treffen ... Der Leitgedanke und die Ziele der Open Source-Strategie sind dabei zu berücksichtigen.' Ch. 10.2 and Anlagen 2-3: a comparative assessment method (*Bewertungsprozess*, *Produktvergleich*) for proprietary products, open-source solutions and in-house developments, based on ISO 25010 quality criteria plus the added criteria 'Strategie', 'Aufwand und Kosten' and 'Lizenz', in seven steps ending with 'Dokumentation der Entscheidung'; step 1 includes 'Prüfung auf bereits vorhandene oder tangierende Produktvergleiche'. The wording is permissive ('können die Bewertungskriterien herangezogen werden', 'empfiehlt sich'), and the paper states the cost criteria are no substitute for a *Wirtschaftlichkeitsbetrachtung (WiBe)*. Ch. 7: implementation is 'unter dem Vorbehalt der Mittelbereitstellung durch den Haushaltsgesetzgeber'. Ch. 11: monitoring, indicators and *Sachstandsberichte* still have to be set up. Ch. 5.1 quotes the 2019-2024 coalition agreement as political basis ('Offene Schnittstellen und Standards sollen die Grundpfeiler der sächsischen Softwareinfrastruktur bilden ... Die Verwendung von Open Source-Software in staatlichen Behörden werden wir ausbauen'). Municipalities are addressed only through exchange in the IT-Kooperationsrat. The document does not say which body adopted it or on what date; in_force_from is therefore left null.",
+   "verified": {
+    "date": "2026-12-28",
+    "verdict": "corrected",
+    "note": "Opened the PDF at the URL (HTTP 200 application/pdf, 82 pages, PDF creation date 28.6.2023) and read the text: publisher Sächsische Staatskanzlei (Referat 43), cover 'Juni 2023'; goals 3.1-3.6, Ziel 1/2 quotes, indicator quote, 7.2 and 7.3 quotes (7.2 wording 'vergaberechtliche Vorgaben und Empfehlungen ... um Open Source-Lösungen nicht zu benachteiligen' spans a line break), 10.2 (ISO 25010 plus Strategie/Aufwand und Kosten/Lizenz; 'sieben Schritte'; cost criteria no substitute for WiBe), Vorbehalt der Mittelbereitstellung, 5.1 coalition-agreement quotes, Kap. 11 Sachstandsberichte all match. CORRECTED the citation: the document states only 'Redaktionsschluss: Juni 2023' (no day) and no edition ('1. Auflage' not found), so '30.06.2023' and '1. Auflage' were removed. Adoption body/date still not stated (open question stays)."
+   }
+  },
+  {
+   "id": "DE-SN-LT-DRS-7-11086",
+   "title": "Beschluss des Sächsischen Landtags 'Digitale Souveränität in Sachsen sicherstellen – Open-Source-Strategie erarbeiten' (Drucksache 7/11086)",
+   "citation": "Sächsischer Landtag, Drs. 7/11086, Prioritätenantrag der Fraktionen CDU, BÜNDNIS 90/DIE GRÜNEN und SPD; adopted in the 60th sitting of the 7th electoral term, 10 November 2022 (Plenarprotokoll 7/60, Tagesordnungspunkt 3, pp. 4716 ff.)",
+   "type": "other",
+   "binding": "policy",
+   "status": "in-force",
+   "in_force_from": "2022-11-10",
+   "url": "https://www.landtag.sachsen.de/data/xml/sitzungskalender/Plenum_7-60.pdf",
+   "official_language": "de",
+   "consulted": "2026-12-27",
+   "level": "region",
+   "unit": "Sachsen",
+   "provision": "Parliamentary resolution (not a statute) asking the State Government to draw up an open-source strategy. Read in the official plenary record, not in the Drucksache itself (the Landtag document viewer returned an error, see could_not_read). The record shows the vote: 'Bei einigen Stimmenthaltungen und keinen Gegenstimmen ist die Drucksache somit beschlossen.' According to the speeches of the sponsoring groups in the record, the motion 'beauftragt die Verwaltung, die Exekutive, eine entsprechende Strategie zur Arbeit mit Open-Source-Software zu erstellen', with a *Kriterienkatalog* on where open source is sensible, support and training for staff, and 'ein Monitoring und eine Erfolgskontrolle'; an opposition speaker describes it as requiring a report on implementation 'alle zwei Jahre'. A sponsor states that where conventional products remain sensible or without alternative 'wird dies auch zukünftig möglich sein'. The exact numbered points of the resolution (I., II.1-5) were not read in the primary text.",
+   "verified": {
+    "date": "2026-12-28",
+    "verdict": "confirmed",
+    "note": "Re-opened the Landtag PDF Plenum_7-60.pdf (HTTP 200, 83 pp.): TOP 3 'Digitale Souveränität in Sachsen sicherstellen – Open-Source-Strategie erarbeiten', Drs. 7/11086, Prioritätenantrag CDU/GRÜNE/SPD, 60. Sitzung 10.11.2022, starts p. 4716; vote quote exact; CDU speaker quote ('beauftragt die Verwaltung, die Exekutive ...', Kriterienkatalog, 'Monitoring und eine Erfolgskontrolle', 'wird dies auch zukünftig möglich sein') and the 'alle zwei Jahre' remark (made by an AfD speaker, i.e. opposition) match. The Drucksache text itself remains unread (as stated in the file)."
+   }
+  },
+  {
+   "id": "DE-SN-EGOVG-9-12B",
+   "title": "Sächsisches E-Government-Gesetz (SächsEGovG), §§ 9, 10, 12a, 12b, 13, 14: Interoperabilität, Basiskomponenten, Optimierung von Verwaltungsabläufen, Einheitliche Standards",
+   "citation": "Sächsisches E-Government-Gesetz in der Fassung der Bekanntmachung vom 8. November 2019 (SächsGVBl. S. 718), zuletzt geändert durch Artikel 3 der Verordnung vom 25. November 2026 (SächsGVBl. S. 420); version shown as 'Fassung gültig ab: 23. Dezember 2026'",
+   "type": "statute",
+   "binding": "binding",
+   "status": "in-force",
+   "in_force_from": null,
+   "url": "https://www.revosax.sachsen.de/vorschrift/14070",
+   "official_language": "de",
+   "consulted": "2026-12-27",
+   "level": "region",
+   "unit": "Sachsen",
+   "provision": "The Act contains no open-source provision and no open-standards preference; the words do not occur. § 1 Abs. 1: applies to authorities of the Free State and to bodies under its supervision (*Träger der Selbstverwaltung*, i.e. including municipalities). § 9 (state authorities): IT systems must be designed, 'vorbehaltlich der Bereitstellung entsprechender Haushaltsmittel', so that 'ein medienbruchfreier Datenaustausch (Interoperabilität)' between them is possible. § 10 Abs. 1-2: *Basiskomponenten* are centrally provided e-government applications developed and run by the Staatskanzlei; state authorities 'sind verpflichtet, bei der Einführung neuer informationstechnischer Systeme und bei wesentlichen Änderungen ... die hierfür einsetzbaren Basiskomponenten zu nutzen' (a mandatory-reuse rule for central components), with exceptions granted by the Staatskanzlei on application (Abs. 2 Satz 3). § 12a Abs. 2-3: processes newly supported by IT are to be documented, analysed and optimised 'vor Einführung der informationstechnischen Systeme', unless this causes 'einen nicht vertretbaren wirtschaftlichen Mehraufwand'. § 12b: the State Government may lay down by *Rechtsverordnung* 'landesspezifische Standards' for interoperability (interfaces, data exchange schemas, data and file formats) and, 'sofern die Interoperabilität nicht auf andere Weise hergestellt werden kann', the use of specific e-government applications and IT systems. § 13: municipalities and other self-governing bodies must comply with interoperability and security standards made binding by the IT-Planungsrat. § 14: Basiskomponenten may be offered to them; § 12b ordinances apply to them for cross-level processes; the IT-Kooperationsrat and the self-governing bodies must be given an opportunity to comment (Stellungnahme) before an ordinance under § 12b is issued (§ 14 Abs. 4). The original Act dates from 9 July 2014; the entry-into-force date was not checked on the gazette page, so in_force_from is null.",
+   "verified": {
+    "date": "2026-12-28",
+    "verdict": "corrected",
+    "note": "Re-fetched revosax vorschrift/14070 on 2026-12-28: citation (Neufassung 8.11.2019, SächsGVBl. S. 718; last amended Art. 3 VO 25.11.2026, S. 420; Fassung gueltig ab 23.12.2026), §§ 1, 9, 10 (Abs. 1-2, Satz 3 exception), 12a Abs. 2-3, 12b, 13, 14 all match; no open-source/quelloffen/offene-Standards wording (grep 0). Correction: § 14 Abs. 4 gives the IT-Kooperationsrat and the Traeger der Selbstverwaltung an opportunity to comment before ordinances under § 12b (and § 10 Abs. 4 S. 3 with Nr. 1); it is a consultation, not a hearing duty on every ordinance. The Act's first parts entered into force 9 Aug 2014 (Neufassung preamble); in_force_from of the current wording left null."
+   }
+  },
+  {
+   "id": "DE-SN-EGOVG-17-18",
+   "title": "Sächsisches E-Government-Gesetz (SächsEGovG), § 17 Zentrale Einrichtungen des Freistaates Sachsen; § 18 IT-Kooperationsrat",
+   "citation": "SächsEGovG in der Fassung der Bekanntmachung vom 8. November 2019 (SächsGVBl. S. 718), §§ 17, 18",
+   "type": "statute",
+   "binding": "binding",
+   "status": "in-force",
+   "in_force_from": null,
+   "url": "https://www.revosax.sachsen.de/vorschrift/14070",
+   "official_language": "de",
+   "consulted": "2026-12-27",
+   "level": "region",
+   "unit": "Sachsen",
+   "provision": "§ 17 Abs. 1: the highest state authorities send representatives to a *Koordinierungsgremium* that takes cross-departmental decisions on IT and e-government; Satz 3: where budget consequences are to be expected, 'sollen vor der Entscheidung diese Folgen und die weiteren ... wesentlichen Auswirkungen in einer angemessenen Wirtschaftlichkeitsuntersuchung gemäß § 7 Absatz 2 der Sächsischen Haushaltsordnung ... dargestellt werden'. This is the only statutory link in Saxon e-government law between IT decisions and a prior economic assessment; it is a *Soll* rule addressed to the coordination body, not to each purchase. § 17 Abs. 2: the State Government appoints a *Beauftragter für Informationstechnologie des Freistaates Sachsen* (CIO), who coordinates strategy, represents Saxony in the IT-Planungsrat and must be involved in all legislation touching IT. § 18: the *IT-Kooperationsrat* (State, Sächsischer Städte- und Gemeindetag, Sächsischer Landkreistag, Sächsische Anstalt für Kommunale Datenverarbeitung) adopts *Empfehlungen* for municipalities and state authorities, inter alia on IT-Planungsrat decisions, on the IT and e-government strategy and on Basiskomponenten; these are recommendations, not binding acts.",
+   "verified": {
+    "date": "2026-12-28",
+    "verdict": "confirmed",
+    "note": "Re-fetched revosax 14070: § 17 Abs. 1 Satz 3 quote, Abs. 2 (CIO, IT-Planungsrat, Beteiligung), § 18 Abs. 2-3 (members, Empfehlungen Nr. 1-7, Abs. 3 Satz 2 applies § 17 Abs. 1 Satz 3 to IT-Kooperationsrat decisions too, unanimity Abs. 4) all match. The citation of § 7 Abs. 2 SaeHO inside the statute is to the 2018 version of the SaeHO, which does not affect the claim."
+   }
+  },
+  {
+   "id": "DE-SN-SAEHO-7",
+   "title": "Sächsische Haushaltsordnung (SäHO), § 7 Wirtschaftlichkeit und Sparsamkeit; § 55 Öffentliche Ausschreibung",
+   "citation": "Sächsische Haushaltsordnung in der Fassung der Bekanntmachung vom 10. April 2001 (SächsGVBl. S. 153), zuletzt geändert durch Artikel 1 des Gesetzes vom 27. Juni 2025 (SächsGVBl. S. 285); version 'Fassung gültig ab: 10. Juli 2025'",
+   "type": "statute",
+   "binding": "binding-central-only",
+   "status": "in-force",
+   "in_force_from": null,
+   "url": "https://www.revosax.sachsen.de/vorschrift/4270",
+   "official_language": "de",
+   "consulted": "2026-12-27",
+   "level": "region",
+   "unit": "Sachsen",
+   "provision": "General budget law of the State, not software-specific. § 7 Abs. 1: the principles of *Wirtschaftlichkeit und Sparsamkeit* govern drawing up and executing the budget. § 7 Abs. 2: 'Für alle finanzwirksamen Maßnahmen sind angemessene Wirtschaftlichkeitsuntersuchungen durchzuführen.' This is the binding legal basis for an economic assessment before any state software purchase or development; it does not name open source, reuse or exit costs. § 55 Abs. 1: contracts for supplies and services must be preceded by *öffentliche Ausschreibung* or *Beschränkte Ausschreibung mit Teilnahmewettbewerb* unless the nature of the transaction or special circumstances justify an exception. Entry-into-force date of § 7 Abs. 2 in its current wording not checked (null).",
+   "verified": {
+    "date": "2026-12-28",
+    "verdict": "confirmed",
+    "note": "Re-fetched revosax vorschrift/4270 on 2026-12-28: Vollzitat (10.4.2001, S. 153; last amended Art. 1 Ges. 27.6.2025, S. 285; Fassung gueltig ab 10.7.2025), § 7 Abs. 1 and Abs. 2 (exact quote) and § 55 Abs. 1 Satz 1 match. Not mentioned but relevant: § 7 Abs. 1 Satz 2 (task review incl. third-party provision) and § 34 Abs. 2 (adequate documents for larger procurements and development projects), not checked for software claims. No open-source wording in § 7/§ 55."
+   }
+  },
+  {
+   "id": "DE-SN-VWV-SAEHO-7",
+   "title": "Verwaltungsvorschriften des Sächsischen Staatsministeriums der Finanzen zur Sächsischen Haushaltsordnung (VwV-SäHO), Zu § 7, Nummern 9-12 Wirtschaftlichkeitsuntersuchungen",
+   "citation": "VwV-SäHO vom 11. Dezember 2025 (SächsABl. SDr. 2026 S. S 230), geändert durch Großbuchstabe A der Verwaltungsvorschrift vom 30. September 2026 (SächsABl. S. 781); version 'Fassung gültig ab: 1. Oktober 2026'",
+   "type": "regulation",
+   "binding": "binding-central-only",
+   "status": "in-force",
+   "in_force_from": null,
+   "url": "https://www.revosax.sachsen.de/vorschrift/21484",
+   "official_language": "de",
+   "consulted": "2026-12-27",
+   "level": "region",
+   "unit": "Sachsen",
+   "provision": "Administrative regulation binding the state administration. Zu § 7 Nr. 9.1: *Wirtschaftlichkeitsuntersuchungen* cover planning and execution of measures affecting state revenue or expenditure, including 'Beschaffungsmaßnahmen für die eigene Verwaltung'; 'das nach den Erfordernissen des Einzelfalles einfachste und am wenigsten aufwändige Verfahren' is to be used. Nr. 9.3: the advantages and disadvantages of a measure are to be quantified 'in einer zum Zwecke des Vergleichs geeigneten Form' or at least described verbally. Nr. 10.3: the task may be 'alternative (sich ausschließende) Maßnahmen zu untersuchen'. Nr. 11.3: the assessments are part of the budget documents under § 24. Nr. 12.1: the federal 'Arbeitsanleitung Einführung in die Wirtschaftlichkeitsuntersuchungen' (circular of the Federal Ministry of Finance of 12 January 2011) applies mutatis mutandis; the annex to § 7 lists as further reference the federal 'Konzept zur Durchführung von Wirtschaftlichkeitsbetrachtungen in der Bundesverwaltung, insbesondere beim Einsatz der IT (WiBe 5.0)'. No provision on open source, software reuse, lock-in or exit costs was found in the part on § 7 (keyword check of that part only; the full VwV of about 1.2 million characters was not read end to end).",
+   "verified": {
+    "date": "2026-12-28",
+    "verdict": "confirmed",
+    "note": "Re-fetched revosax vorschrift/21484 on 2026-12-28: Vollzitat (11.12.2025, SächsABl. SDr. 2026 S. S 230; changed by Großbuchstabe A VwV 30.9.2026, S. 781; gueltig ab 1.10.2026) matches. Zu § 7 Nr. 9.1 ('Beschaffungsmaßnahmen für die eigene Verwaltung', 'einfachste und am wenigsten aufwändige'), 9.3 (Vergleich quantifizieren/verbal), 10.3 b (alternative sich ausschliessende Massnahmen), 11.3 (Unterlagen nach § 24), 12.1 (BMF Rundschreiben 12.1.2011) and WiBe 5.0 in the annex all match. Nr. 11.1 asks for early involvement of the competent unit before an assessment starts (not quoted in the file). No open-source keyword check repeated beyond Nr. 9-12."
+   }
+  },
+  {
+   "id": "DE-SN-VWV-DIGIT",
+   "title": "VwV Digitale Transformation (VwV DigiT), replacing the VwV ITEG of 2011",
+   "citation": "Verwaltungsvorschrift der Sächsischen Staatsregierung zur Steuerung der digitalen Transformation (VwV Digitale Transformation – VwV DigiT) vom 8. Juli 2026 (SächsABl. 2026 Nr. 29, S. 594); 'Fassung gültig ab: 17. Juli 2026'",
+   "type": "regulation",
+   "binding": "binding-central-only",
+   "status": "in-force",
+   "in_force_from": "2026-07-17",
+   "url": "https://www.revosax.sachsen.de/vorschrift/21608",
+   "official_language": "de",
+   "consulted": "2026-12-27",
+   "level": "region",
+   "unit": "Sachsen",
+   "provision": "Governance rule for all ministries and their subordinate areas (Ziffer II Nr. 2; research, teaching and art institutions excluded, Nr. 3). Nr. 4: planning, coordination and steering of the digital transformation lies with the CIO. Nr. 6: the *CIO-Organisation* includes 'den zentralen IT-Dienstleister der Staatsverwaltung'. Nr. 7 a): the *Lenkungsausschuss Digitale Transformation (LA DigiT)* (state secretaries, two-thirds majority, CIO veto) 'trifft für die Staatsverwaltung verbindliche Beschlüsse zu politischen und strategischen Fragen'; Nr. 7 b): the *Arbeitskreis Digitale Transformation (AK DigiT)* decides technical questions, with the Sächsischer Rechnungshof and the central IT service provider as advisory members. Nr. 8-12: a *Steuerungsplan Digitale Transformation* lists 'wesentliche Digitalisierungsmaßnahmen' (centrally and uniformly provided services, as a rule for more than four authorities of different departments), prioritised 'nach einem vom Lenkungsausschuss ... zu beschließenden Bewertungssystem'; budget steering by the CIO-Organisation. Nr. 13: other departmental digitalisation measures and budgets remain with each ministry. Nr. 16: repeals the VwV ITEG of 7 September 2011 (SächsABl. S. 1300). The text contains no rule on open source, open standards, reuse or lock-in; it is relevant as the channel through which binding cross-departmental software decisions and standards can be taken.",
+   "verified": {
+    "date": "2026-12-28",
+    "verdict": "confirmed",
+    "note": "Re-fetched revosax vorschrift/21608 on 2026-12-28: title, date 8.7.2026, SächsABl. S. 594 (2026 Nr. 29), Fassung gueltig ab 17.7.2026, Ziffer II Nr. 2-3, III Nr. 4, 6 c), 7 a) aa)/dd) (two-thirds, CIO veto), 7 b) bb)/dd) (advisory members incl. Rechnungshof and central IT provider), IV-V Nr. 8-13 (Steuerungsplan, Bewertungssystem Nr. 10, Nr. 13 ressort autonomy) and VI Nr. 16 (repeals VwV ITEG 7.9.2011) all match; no open-source/standards/reuse wording. Note: Nr. 16 says the repealed VwV ITEG was last contained in the VwV of 2.12.2025 (SDr. S. S 206)."
+   }
+  },
+  {
+   "id": "DE-SN-VWV-SID",
+   "title": "VwV SID: Staatsbetrieb Sächsische Informatik Dienste (central IT service provider of the state administration)",
+   "citation": "Verwaltungsvorschrift der Sächsischen Staatsregierung über den Staatsbetrieb Sächsische Informatik Dienste (VwV SID) vom 5. April 2019 (SächsABl. S. 658), zuletzt enthalten in der Verwaltungsvorschrift vom 2. Dezember 2025 (SächsABl. SDr. S. S 206); 'Fassung gültig ab: 3. Mai 2019'",
+   "type": "regulation",
+   "binding": "binding-central-only",
+   "status": "in-force",
+   "in_force_from": "2019-05-03",
+   "url": "https://www.revosax.sachsen.de/vorschrift/18126",
+   "official_language": "de",
+   "consulted": "2026-12-27",
+   "level": "region",
+   "unit": "Sachsen",
+   "provision": "Ziffer II Nr. 1: the state enterprise is 'der zentrale IT-Dienstleister für die Staatsverwaltung', responsible for IT-Beratung, 'Vergabe von IT-Leistungen', infrastructure, and development and operation of cross-cutting and specialist IT procedures. Nr. 3: for services marked in the annexed *Positivliste*, authorities are obliged to offer the task to the enterprise and to take the service from it (*Andienungspflicht*, *Kontrahierungszwang*); the Positivliste includes EU-wide tenders for software licences and equipment. Nr. 4: for all other IT services authorities are free, 'unter Beachtung von § 7 der Sächsischen Haushaltsordnung', to commission the enterprise or act themselves (*Wahlleistungen*). Nr. 6-10: tax administration, justice, police, science institutions on the research network and the constitutional-protection office are exempt. Nr. 12: the enterprise may use third parties. The mandate says nothing on open source, reuse or a catalogue; software choice is shaped only through the in-house channel and the reference to § 7 SäHO. The text still refers to the LA ITEG, which the VwV DigiT of 2026 replaced.",
+   "verified": {
+    "date": "2026-12-28",
+    "verdict": "confirmed",
+    "note": "Re-fetched revosax vorschrift/18126 on 2026-12-28: Vollzitat (5.4.2019, SächsABl. S. 658; last contained in VwV 2.12.2025, SDr. S. S 206; gueltig ab 3.5.2019), Ziffer II Nr. 1 (a-h), 3 (Andienungspflicht/Kontrahierungszwang only for services marked with Kontrahierungszwang in the Positivliste), 4 (§ 7 SäHO, Wahlleistungen), 5 (LA ITEG), 6-10 exemptions, 12 (Dritte) and Positivliste entry 'EU-weite Vergaben zu Software-Lizenzen und Technik' match; no open-source wording. Minor precision: the Positivliste carries columns K1/K2/L, so not every listed service has Kontrahierungszwang."
+   }
+  },
+  {
+   "id": "DE-SN-SAKDG",
+   "title": "Gesetz über die Errichtung der Sächsischen Anstalt für kommunale Datenverarbeitung (SAKDG), §§ 1, 2, 4",
+   "citation": "SAKDG in der Fassung der Bekanntmachung vom 9. März 2018 (SächsGVBl. S. 128), geändert durch Artikel 3 des Gesetzes vom 23. Mai 2019 (SächsGVBl. S. 422); 'Fassung gültig ab: 22. Juni 2019'",
+   "type": "statute",
+   "binding": "binding",
+   "status": "in-force",
+   "in_force_from": null,
+   "url": "https://www.revosax.sachsen.de/vorschrift/3267",
+   "official_language": "de",
+   "consulted": "2026-12-27",
+   "level": "region",
+   "unit": "Sachsen",
+   "provision": "Municipal level. § 1: public administration in Saxony uses information technology 'zur rationellen und wirtschaftlichen Erledigung ihrer Aufgaben'. § 2: counties, towns, municipalities and their data-processing associations cooperate on IT. § 4 Abs. 1: the *Sächsische Anstalt für kommunale Datenverarbeitung (SAKD)*, a public-law institution, is the 'gemeinsame Beratungs- und Koordinierungsstelle für die Kommunen' and coordinates 'weitgehend einheitliche und flächendeckend verfügbare elektronische Verwaltungsleistungen der Kommunen'; 'Planungs-, Organisations-, Personal- und Finanzhoheit der Kommunen bleiben unberührt'. § 4 Abs. 2: its standards and recommendations for the municipal sector are published in the Sächsisches Amtsblatt. § 4 Abs. 3: it may issue certificates for IT products and procedures. § 4 Abs. 4: it 'tritt selbst nicht als Anbieter von Hardware, Software und Organisationslösungen auf'. So municipal software choice is coordinated by recommendation and certification, not by a binding reuse or open-source duty. The first version of the Act dates from 15 July 1994; in_force_from of the current wording not determined (null).",
+   "verified": {
+    "date": "2026-12-28",
+    "verdict": "confirmed",
+    "note": "Re-fetched revosax vorschrift/3267 on 2026-12-28: Vollzitat (Neufassung 9.3.2018, S. 128; changed Art. 3 Ges. 23.5.2019, S. 422; rechtsbereinigt Stand 22.6.2019), §§ 1, 2, 4 Abs. 1-4 (quotes exact; § 4 Abs. 1 Satz 2 coordination is 'unter dem Vorbehalt der Finanzierung nach § 10 Abs. 3') match; first Act 15.7.1994 in force 10.8.1994. No open-source wording. § 4 Abs. 5 (Kommunalarchiv) not mentioned in file, not relevant."
+   }
+  },
+  {
+   "id": "DE-SN-DIGITRANSF-2023",
+   "title": "Strategie zur digitalen Transformation der Sächsischen Staatsverwaltung, ch. 4.2 (Standards) and 8.3 (Digitale Souveränität stärken)",
+   "citation": "Sächsische Staatskanzlei, Strategie zur digitalen Transformation der Sächsischen Staatsverwaltung, adopted by the State Government in cabinet on 28 November 2023 (Medieninformation of the Staatskanzlei of 28.11.2023); horizon 2030",
+   "type": "policy",
+   "binding": "policy",
+   "status": "in-force",
+   "in_force_from": "2023-11-28",
+   "url": "https://publikationen.sachsen.de/bdb/artikel/43191/documents/65495",
+   "official_language": "de",
+   "consulted": "2026-12-27",
+   "level": "region",
+   "unit": "Sachsen",
+   "provision": "Cabinet strategy for the state administration. Ch. 8.3: 'Fokussiert wird auch ein vermehrter Einsatz von Open-Source-Software, um so die Wahlfreiheit, die Wiederverwendbarkeit sowie die flexible Anpassung von digitalen Lösungen zu fördern'. Strategic goal: 'Die Sächsische Staatsverwaltung hat für die geschäftskritischen Verwaltungsverfahren die Voraussetzungen zum Wechsel zwischen IT-Lösungen, IT-Komponenten und Anbietern geschaffen. Sie gestaltet ihre IT selbst und kann ihre Anforderungen und Bedarfe gegenüber Technologieanbietern artikulieren und durchsetzen.' Success criteria include that business-critical procedures are documented and prioritised and their '(technischen) Abhängigkeiten analysiert'. Ch. 4.2 announces binding uniform IT architecture standards set in a cross-departmental process. Ch. 3 names the Open Source-Strategie as a subject-specific strategy built on this document. Adoption date taken from the official press release https://www.medienservice.sachsen.de/medien/news/1071409 (opened 2026-12-27). Goals only; no procedure for individual purchases.",
+   "verified": {
+    "date": "2026-12-28",
+    "verdict": "confirmed",
+    "note": "Opened the PDF (HTTP 200, 51 pp.) and the press release medienservice 1071409 (2026-12-28): cabinet adoption on 28.11.2023, horizon 2030 confirmed in both. Ch. 8.3 quote (the PDF has a margin caption interleaved in the text extraction, wording otherwise exact), the strategic goal and criteria quotes (switching between solutions/providers; 'Abhängigkeiten analysiert'), ch. 4.2 (binding uniform IT architecture standards set in a cross-departmental process) and ch. 3 (Open Source-Strategie as follow-on document, p. 11) all match."
+   }
+  },
+  {
+   "id": "DE-SN-SRH-JB2025-09",
+   "title": "Sächsischer Rechnungshof, Jahresbericht 2025, Band I, Beitrag Nr. 9: Einführung einer einheitlichen Bewerbermanagementsoftware",
+   "citation": "Jahresbericht 2025 des Sächsischen Rechnungshofs, Band I, pp. 69 ff. (Einzelplan 02, Sächsische Staatskanzlei)",
+   "type": "audit",
+   "binding": "soft-law",
+   "status": "in-force",
+   "in_force_from": null,
+   "url": "https://www.rechnungshof.sachsen.de/JB2025-B1_Bewerbermanagementsoftware.pdf",
+   "official_language": "de",
+   "consulted": "2026-12-27",
+   "level": "region",
+   "unit": "Sachsen",
+   "provision": "Audit of a state software development project (2019-2022) that was terminated without a usable product. Rn. 9-12: the Court examined whether the principles of § 7 SäHO were observed before the project started; the Staatskanzlei stated that beyond the cabinet submission there was no economic assessment; 'Die dargestellten allgemeinen Ausführungen zu den Kosten, Folgekosten und Nutzen können eine Wirtschaftlichkeitsuntersuchung aus Sicht des SRH nicht ersetzen'; '§ 7 Abs. 2 SäHO ... wurde von der SK nicht beachtet.' Evidence that the duty of a prior economic assessment applies to software projects and is enforced only ex post by audit findings.",
+   "verified": {
+    "date": "2026-12-28",
+    "verdict": "confirmed",
+    "note": "Opened the PDF (HTTP 200, 4 pp., Jahresbericht 2025 Band I, p. 69 ff., Einzelplan 02): Beitrag title, Rn. 3-6 (contract 22.7.2021, terminated May 2022, no usable software, audit period 2019-2022), Rn. 9-12 incl. both quotes (Rn. 11 and 12) match. 'Enforced only ex post' is the file's inference from the audit finding, not stated by the Rechnungshof."
+   }
+  },
+  {
+   "id": "DE-SN-SRH-JB2018-I-06",
+   "title": "Sächsischer Rechnungshof, Jahresbericht 2018, Band I, Beitrag Nr. 06: Software-Lizenzmanagement in der sächsischen Staatsverwaltung",
+   "citation": "Jahresbericht 2018 des Sächsischen Rechnungshofs, Band I: Staatsverwaltung, pp. 99 ff.",
+   "type": "audit",
+   "binding": "soft-law",
+   "status": "in-force",
+   "in_force_from": null,
+   "url": "https://www.rechnungshof.sachsen.de/JB2018-I-06.pdf",
+   "official_language": "de",
+   "consulted": "2026-12-27",
+   "level": "region",
+   "unit": "Sachsen",
+   "provision": "Cross-cutting audit of software licence management. Headline findings: the state administration spent 'mindestens 71 Mio. €' on software licences; 'Den Behörden und Einrichtungen fehlen landeseinheitliche Vorgaben zur Etablierung eines wirksamen wie wirtschaftlichen Software-Lizenzmanagements'. Folgerungen Rn. 26-28: licence management along ISO/IEC 19770-1 is 'zwingend erforderlich'; the Staatskanzlei should draw up uniform rules with the finance ministry; 'Ein zentral betriebenes und behördenübergreifendes, reglementiertes Lizenzmanagement, einschließlich zentraler Beschaffung, ist zumindest bei Standardsoftware-Produkten anzustreben.' The report does not discuss open source.",
+   "verified": {
+    "date": "2026-12-28",
+    "verdict": "confirmed",
+    "note": "Opened the PDF (HTTP 200): Jahresbericht 2018 Band I, starts p. 99, Beitrag 06; headline (71 Mio. EUR; the quote is hyphenated 'Software- Lizenzmanagements' in the PDF), Rn. 25-29 match. Minor: Rn. 26 says 'in Anlehnung an die ISO-Norm 19770-1' (ISO/IEC 19770-1) 'zwingend erforderlich'. No open-source wording (0 hits). The 2018 findings may have been superseded by later steps; not checked."
+   }
+  },
+  {
+   "id": "DE-SN-DD-V0959-26",
+   "title": "Landeshauptstadt Dresden: Smart-City-Transferstrategie (Stadtratsbeschluss zu V0959/26)",
+   "citation": "Stadtrat der Landeshauptstadt Dresden, Beschlussausfertigung SR/028/2026, Sitzung am 17.12.2026, Beschluss zu V0959/26; Vorlage Nr. V0959/26 vom 20. Oktober 2026",
+   "type": "policy",
+   "binding": "policy",
+   "status": "in-force",
+   "in_force_from": "2026-12-17",
+   "url": "https://ratsinfo.dresden.de/vo0050.asp?__kvonr=30693",
+   "official_language": "de",
+   "consulted": "2026-12-27",
+   "level": "city",
+   "unit": "Sachsen",
+   "provision": "City council decision. Nr. 1: the council confirms the *Smart-City-Transferstrategie* (Anlage 1). Nr. 2: the mayor is instructed to examine, from the portfolio of 'über 600 Maßnahmen' created in the federal programme 'Modellprojekte Smart Cities', the solutions suitable for Dresden, 'Potentiale abzuschätzen und ... als kostenminimale Lösung in die Digitalprogramme der Geschäftsbereiche aufzunehmen' (title: 'Systematische Prüfung und Einführung kostenfrei nachnutzbarer Smart-City-Lösungen'). The reasoning of the Vorlage states that the federal programme 'unterliegt einem Open-Source-Gebot', that code is published on a portal of the federal funding ministry, that the smart-city team of the city's *Eigenbetrieb IT-Dienstleistungen* leads the search, and that 'Ohne zusätzliche Fördermittel wird der Transfer von Open-Source-Lösungen ... in den nächsten fünf Jahren die einzige Möglichkeit sein, neue digitale Anwendungen zu implementieren'; Dresden's own solutions are to be transferable to other municipalities. This is a reuse-first review duty for smart-city solutions, not a general open-source rule for city software purchasing. A general rule was rejected: the Greens' motion A0079/25 'Digitalstrategie für Dresden', with amendments proposing 'Bei der Beschaffung und Entwicklung von Softwarelösungen ist dem Einsatz von Open Source ... konsequent der Vorzug zu geben („Open Source First“)', publication of city-developed software as *Freie Software* and open source as an award criterion was rejected as a whole on 26.03.2026 ('Der Stadtrat lehnt den Antrag ab', Beschlussausfertigung SR/020/2026; the Open Source First wording is in the Greens' Ersetzungsantrag of 26.01.2026 and the FDP/Freie Bürger/PVP-Kooperation Ergänzungsantrag of 25.03.2026, and the documents read do not show separate votes on the amendments, https://ratsinfo.dresden.de/vo0050.asp?__kvonr=29086).",
+   "verified": {
+    "date": "2026-12-28",
+    "verdict": "corrected",
+    "note": "Opened ratsinfo pages kvonr=30693 (V0959/26) and kvonr=29086 (A0079/25, Antrag Bündnis 90/Die Grünen) and read the Beschlussausfertigungen and amendment texts. Confirmed: SR/028/2026 of 17.12.2026, Beschluss Nr. 1-3 (Nr. 2 quote exact), Vorlage date 20.10.2026, 'Open-Source-Gebot' of the federal programme, portal of the BMWSB, 600+ solutions, Eigenbetrieb IT-Dienstleistungen smart-city team, 'in den nächsten fünf Jahren die einzige Möglichkeit' (the original text reads 'Transfer von Open-Source-Lösungen in die Landeshauptstadt Dresden angesichts der aktuellen Haushaltslage', quote in file shortened with an ellipsis, acceptable). CORRECTED the March 2026 claim: the Beschlussausfertigung SR/020/2026 (26.03.2026) says only 'Der Stadtrat lehnt den Antrag ab' on A0079/25; the Open Source First text is in the Greens' Ersetzungsantrag of 26.01.2026 (point d) and the FDP/Freie Bürger/PVP-Kooperation Ergänzungsantrag of 25.03.2026; the documents do not show separate votes on the amendments, so the file now says the motion was rejected, not that the amendments were voted down individually. Note the file's instrument covers a city, not the Land."
+   }
+  }
+ ],
+ "summary": "Saxony has no statutory open-source priority, no 'public money, public code' rule and no statutory comparative-assessment duty specific to software: the Sächsisches E-Government-Gesetz regulates interoperability, mandatory use of centrally provided Basiskomponenten by state authorities and a power to set state standards, but never mentions open source. What binds a state authority before software is bought or built is the general budget rule of § 7 Abs. 2 SäHO (an appropriate Wirtschaftlichkeitsuntersuchung for every measure with financial effect), the in-house channel to the Staatsbetrieb Sächsische Informatik Dienste for listed services, and public tendering. On top of that sits policy only: the Open Source-Strategie der Sächsischen Staatsverwaltung (June 2023, requested by a Landtag resolution of 10 November 2022) sets goals to 2028 and offers a non-mandatory ISO 25010-based product comparison of proprietary, open-source and in-house options, and the cabinet's digital transformation strategy of 28 November 2023 aims at the ability to switch between solutions and suppliers. Municipalities are not bound by any of this; Dresden's council rejected in March 2026 the Greens' motion 'Digitalstrategie für Dresden', to which 'Open Source First' amendments had been tabled and adopted in December 2026 only a reuse-first review of federally funded open-source smart-city solutions.",
+ "practice": "No published product comparisons (Produktvergleiche) under chapter 10.2 of the Open Source-Strategie, no published 'verbindlicher Umsetzungspfad', no indicator values and no implementation report to the Landtag were found (searched: publikationen.sachsen.de, medienservice.sachsen.de, web search for an Umsetzungsbericht or Drucksache of the 8th electoral term; the Landtag document database EDAS could not be queried). No Saxon regional software catalogue for reuse between administrations was identified; the statutory reuse mechanism is the Basiskomponenten of § 10 SächsEGovG. Audit evidence exists and points to weak application of the general rules: the Sächsischer Rechnungshof found that a state software project was started without the Wirtschaftlichkeitsuntersuchung required by § 7 Abs. 2 SäHO (Jahresbericht 2025, Band I, Nr. 9), that uniform licence-management rules were missing with at least EUR 71 million spent on licences (Jahresbericht 2018, Band I, Nr. 06), and that IT and e-government had not been strategically steered since 2019 and the VwV ITEG was outdated (Jahresbericht 2023, Band I, Nr. 5, 'IT ohne Plan und Steuerung', https://www.rechnungshof.sachsen.de/JB2023_B1_ITEG-Planung.pdf); the VwV ITEG was then replaced by the VwV DigiT in July 2026. The cabinet's Modernisierungsagenda press release of 29 April 2026 names reducing dependence on market-dominating software and hardware suppliers 'bspw. durch den stärkeren Einsatz von Open Source Lösungen' as an aim (https://www.medienservice.sachsen.de/medien/news/1096785). The 2024-2029 coalition agreement mentions digital sovereignty only in connection with a data ecosystem and does not repeat the open-source commitment of the 2019-2024 agreement (keyword check of the official PDF). Dresden: in an answer of 7 December 2026 to a residents' question (EWA0052/26) the mayor states that office products of one proprietary vendor run on all office workstations, that no cloud services of that vendor are used and that 'Derzeit wird die Machbarkeit des flächendeckenden Einsatzes von Open-Source-Alternativprodukten im Eigenbetrieb IT-Dienstleistungen geprüft'; an answer of March 2026 (AF1183/25) says a feasibility study on open document formats is running and a full replacement of the proprietary office suite 'ist derzeit nicht geplant'. Leipzig and Chemnitz: no council decision on open source was found; the short version of Leipzig's Digitale Agenda (official PDF, 22 pages) showed no hit for open source, open standards, digital sovereignty or vendor dependence in a keyword check of the extracted text.",
+ "open_questions": [
+  "Who adopted the Open Source-Strategie of June 2023 and when (cabinet, Lenkungsausschuss IT und E-Government, or the Staatskanzlei alone)? The document itself is silent; no official press release on its adoption was found. This decides whether it binds the ministries as a cabinet decision.",
+  "Read the text of Landtag Drs. 7/11086 (points I and II) and any government report under it in EDAS; check whether the two-yearly implementation report mentioned in the debate was delivered in 2024/2025 and under which Drucksache number.",
+  "Has the 'verbindlicher Umsetzungspfad' of the Open Source-Strategie been adopted by the LA ITEG / LA DigiT, and has the Bewertungsprozess (Anlagen 2-3) been made mandatory by any internal instruction or by the Bewertungssystem under Nr. 10 VwV DigiT? Geschäftsordnung and decisions of the LA DigiT are not published on the sites searched.",
+  "Has any Rechtsverordnung under § 12b SächsEGovG (landesspezifische Standards, data and file formats) been issued, and does it prescribe open formats? Not searched systematically in REVOSax (its search form requires a session token).",
+  "Entry-into-force dates of the original SächsEGovG (Act of 9 July 2014) and of the 2019 amendments; current validity of the VwV SID after the VwV ITEG was repealed (it still refers to the LA ITEG).",
+  "Sächsisches Vergabegesetz of 14 February 2013 (https://www.revosax.sachsen.de/vorschrift/12749) was opened: it has general award rules (most economic offer, § 5) and nothing on software; a reform bill, if pending, was not researched.",
+  "Leipzig: the full Digitale Agenda (council paper VII-DS-07257, reported as adopted on 9 February 2023 with an amendment) and the 2026 council question on dependence on a proprietary vendor are known only from press reports; they must be read in the council information system (ratsinformation.leipzig.de) before any claim is recorded. Chemnitz: council information system not searched directly.",
+  "Mandates of the municipal IT companies and associations in Saxony (the Dresden Eigenbetrieb IT-Dienstleistungen, the Leipzig municipal IT company, the Zweckverband for municipal IT, the municipal OZG platform company) were not read; their statutes may contain reuse or sourcing rules.",
+  "Dresden: Anlage 1 of V0959/26 (the Transferstrategie itself) was not read in full, only the Vorlage and the Beschlussausfertigung; the Smart-City-Strategie V2076/23 was not opened."
+ ],
+ "searched": [
+  "revosax.sachsen.de (official Saxon law database): direct reading of vorschrift/14070 (SächsEGovG), 21608 (VwV DigiT), 12085 (VwV ITEG, redirects to 21608), 18126 (VwV SID), 4270 (SäHO), 21484 (VwV-SäHO), 3267 (SAKDG), 12749 (SächsVergabeG), 20897 (justice ministry IT regulation, keyword check: no open-source or economic-assessment content found)",
+  "publikationen.sachsen.de: Artikel 42495 (Open Source-Strategie, PDF read with pdftotext), Artikel 43191 (Strategie zur digitalen Transformation)",
+  "medienservice.sachsen.de: press releases 1071409 (28.11.2023), 1096785 (29.04.2026), 1086921 (06.05.2025, cybersecurity, not relevant); site search for 'Open Source-Strategie' returned no usable result list",
+  "landtag.sachsen.de: Plenarprotokoll 7/60 (PDF); edas.landtag.sachsen.de viewer for Drs. 7/11086 (failed)",
+  "staatsregierung.sachsen.de: Koalitionsvertrag 2024-2029 PDF, keyword check 'Open Source', 'digitale Souveränität', 'offene Standards'",
+  "rechnungshof.sachsen.de: JB2018-I-06, JB2023_B1_ITEG-Planung, JB2025-B1_Bewerbermanagementsoftware",
+  "ratsinfo.dresden.de: document search for 'Open Source' (25 hits listed), documents on V0959/26, A0079/25, AF1183/25, EWA0052/26",
+  "static.leipzig.de: Digitale Agenda Leipzig, Kurzfassung (PDF, keyword check)",
+  "Web searches: 'Open-Source-Strategie Freistaat Sachsen Staatsverwaltung Kabinett beschlossen'; 'Sächsischer Landtag Drucksache Open Source Public Money'; '7/11086 Digitale Souveränität Open Source'; 'Sachsen Open-Source-Strategie Umsetzungsbericht Landtag'; 'Koalitionsvertrag 2024 Sachsen Open Source'; 'Stadtrat Dresden Beschluss Open Source'; 'Stadtrat Leipzig Beschluss Open Source Public Money'; 'Chemnitz Stadtrat Beschluss Open Source'; 'Sächsischer Rechnungshof IT Software Lizenzen Open Source Wirtschaftlichkeitsuntersuchung'; revosax identifiers for SächsEGovG, VwV ITEG, VwV SID, SäHO, SächsVergabeG, SAKDG",
+  "interoperable-europe.ec.europa.eu (OSOR news on the Saxon strategy) used only as a lead to the Landtag Drucksache number, not as a source"
+ ],
+ "could_not_read": [
+  {
+   "url": "https://edas.landtag.sachsen.de/viewer.aspx?dok_nr=11086&dok_art=Drs&leg_per=7&pos_dok=0&dok_id=undefined",
+   "tried": "curl with browser User-Agent, with and without session cookies and referer: the frameset loads but the navigation frame returns 'Programmfehler ... Bitte beginnen Sie Ihre Recherche erneut'; guessed PDF names on ws.landtag.sachsen.de/images/7_Drs_11086_*.pdf returned HTTP 404. The resolution was therefore read only through Plenarprotokoll 7/60."
+  },
+  {
+   "url": "https://www.revosax.sachsen.de/suche",
+   "tried": "The REVOSax search is a POST form with an authenticity token; a GET query returned HTTP 404. Texts were opened by identifier instead, so a full-text search of Saxon law for 'Open Source' / 'quelloffen' was not performed."
+  },
+  {
+   "url": "https://www.medienservice.sachsen.de/medien/news?search[query]=Open+Source-Strategie",
+   "tried": "curl GET returned the portal start page without a result list; no press release on the adoption of the Open Source-Strategie could be located."
+  },
+  {
+   "url": "https://www.egovernment.sachsen.de/open-source.html",
+   "tried": "Guessed topic page, HTTP 404 (also https://www.digitales.sachsen.de/open-source-strategie.html, HTTP 404); the State's current web page on the strategy was not found."
+  },
+  {
+   "url": "https://ratsinformation.leipzig.de/",
+   "tried": "Not queried directly (form-based search); web searches restricted to the domain returned no document. Leipzig council papers are therefore unread."
+  }
+ ],
+ "verification_report": {
+  "date": "2026-12-28",
+  "task": "subv-DE-sachsen",
+  "status": "complete",
+  "items": [
+   {
+    "id": "DE-SN-OSS-STRATEGIE-2023",
+    "verdict": "corrected",
+    "note": "Opened the PDF at the URL (HTTP 200 application/pdf, 82 pages, PDF creation date 28.6.2023) and read the text: publisher Sächsische Staatskanzlei (Referat 43), cover 'Juni 2023'; goals 3.1-3.6, Ziel 1/2 quotes, indicator quote, 7.2 and 7.3 quotes (7.2 wording 'vergaberechtliche Vorgaben und Empfehlungen ... um Open Source-Lösungen nicht zu benachteiligen' spans a line break), 10.2 (ISO 25010 plus Strategie/Aufwand und Kosten/Lizenz; 'sieben Schritte'; cost criteria no substitute for WiBe), Vorbehalt der Mittelbereitstellung, 5.1 coalition-agreement quotes, Kap. 11 Sachstandsberichte all match. CORRECTED the citation: the document states only 'Redaktionsschluss: Juni 2023' (no day) and no edition ('1. Auflage' not found), so '30.06.2023' and '1. Auflage' were removed. Adoption body/date still not stated (open question stays)."
+   },
+   {
+    "id": "DE-SN-LT-DRS-7-11086",
+    "verdict": "confirmed",
+    "note": "Re-opened the Landtag PDF Plenum_7-60.pdf (HTTP 200, 83 pp.): TOP 3 'Digitale Souveränität in Sachsen sicherstellen – Open-Source-Strategie erarbeiten', Drs. 7/11086, Prioritätenantrag CDU/GRÜNE/SPD, 60. Sitzung 10.11.2022, starts p. 4716; vote quote exact; CDU speaker quote ('beauftragt die Verwaltung, die Exekutive ...', Kriterienkatalog, 'Monitoring und eine Erfolgskontrolle', 'wird dies auch zukünftig möglich sein') and the 'alle zwei Jahre' remark (made by an AfD speaker, i.e. opposition) match. The Drucksache text itself remains unread (as stated in the file)."
+   },
+   {
+    "id": "DE-SN-EGOVG-9-12B",
+    "verdict": "corrected",
+    "note": "Re-fetched revosax vorschrift/14070 on 2026-12-28: citation (Neufassung 8.11.2019, SächsGVBl. S. 718; last amended Art. 3 VO 25.11.2026, S. 420; Fassung gueltig ab 23.12.2026), §§ 1, 9, 10 (Abs. 1-2, Satz 3 exception), 12a Abs. 2-3, 12b, 13, 14 all match; no open-source/quelloffen/offene-Standards wording (grep 0). Correction: § 14 Abs. 4 gives the IT-Kooperationsrat and the Traeger der Selbstverwaltung an opportunity to comment before ordinances under § 12b (and § 10 Abs. 4 S. 3 with Nr. 1); it is a consultation, not a hearing duty on every ordinance. The Act's first parts entered into force 9 Aug 2014 (Neufassung preamble); in_force_from of the current wording left null."
+   },
+   {
+    "id": "DE-SN-EGOVG-17-18",
+    "verdict": "confirmed",
+    "note": "Re-fetched revosax 14070: § 17 Abs. 1 Satz 3 quote, Abs. 2 (CIO, IT-Planungsrat, Beteiligung), § 18 Abs. 2-3 (members, Empfehlungen Nr. 1-7, Abs. 3 Satz 2 applies § 17 Abs. 1 Satz 3 to IT-Kooperationsrat decisions too, unanimity Abs. 4) all match. The citation of § 7 Abs. 2 SaeHO inside the statute is to the 2018 version of the SaeHO, which does not affect the claim."
+   },
+   {
+    "id": "DE-SN-SAEHO-7",
+    "verdict": "confirmed",
+    "note": "Re-fetched revosax vorschrift/4270 on 2026-12-28: Vollzitat (10.4.2001, S. 153; last amended Art. 1 Ges. 27.6.2025, S. 285; Fassung gueltig ab 10.7.2025), § 7 Abs. 1 and Abs. 2 (exact quote) and § 55 Abs. 1 Satz 1 match. Not mentioned but relevant: § 7 Abs. 1 Satz 2 (task review incl. third-party provision) and § 34 Abs. 2 (adequate documents for larger procurements and development projects), not checked for software claims. No open-source wording in § 7/§ 55."
+   },
+   {
+    "id": "DE-SN-VWV-SAEHO-7",
+    "verdict": "confirmed",
+    "note": "Re-fetched revosax vorschrift/21484 on 2026-12-28: Vollzitat (11.12.2025, SächsABl. SDr. 2026 S. S 230; changed by Großbuchstabe A VwV 30.9.2026, S. 781; gueltig ab 1.10.2026) matches. Zu § 7 Nr. 9.1 ('Beschaffungsmaßnahmen für die eigene Verwaltung', 'einfachste und am wenigsten aufwändige'), 9.3 (Vergleich quantifizieren/verbal), 10.3 b (alternative sich ausschliessende Massnahmen), 11.3 (Unterlagen nach § 24), 12.1 (BMF Rundschreiben 12.1.2011) and WiBe 5.0 in the annex all match. Nr. 11.1 asks for early involvement of the competent unit before an assessment starts (not quoted in the file). No open-source keyword check repeated beyond Nr. 9-12."
+   },
+   {
+    "id": "DE-SN-VWV-DIGIT",
+    "verdict": "confirmed",
+    "note": "Re-fetched revosax vorschrift/21608 on 2026-12-28: title, date 8.7.2026, SächsABl. S. 594 (2026 Nr. 29), Fassung gueltig ab 17.7.2026, Ziffer II Nr. 2-3, III Nr. 4, 6 c), 7 a) aa)/dd) (two-thirds, CIO veto), 7 b) bb)/dd) (advisory members incl. Rechnungshof and central IT provider), IV-V Nr. 8-13 (Steuerungsplan, Bewertungssystem Nr. 10, Nr. 13 ressort autonomy) and VI Nr. 16 (repeals VwV ITEG 7.9.2011) all match; no open-source/standards/reuse wording. Note: Nr. 16 says the repealed VwV ITEG was last contained in the VwV of 2.12.2025 (SDr. S. S 206)."
+   },
+   {
+    "id": "DE-SN-VWV-SID",
+    "verdict": "confirmed",
+    "note": "Re-fetched revosax vorschrift/18126 on 2026-12-28: Vollzitat (5.4.2019, SächsABl. S. 658; last contained in VwV 2.12.2025, SDr. S. S 206; gueltig ab 3.5.2019), Ziffer II Nr. 1 (a-h), 3 (Andienungspflicht/Kontrahierungszwang only for services marked with Kontrahierungszwang in the Positivliste), 4 (§ 7 SäHO, Wahlleistungen), 5 (LA ITEG), 6-10 exemptions, 12 (Dritte) and Positivliste entry 'EU-weite Vergaben zu Software-Lizenzen und Technik' match; no open-source wording. Minor precision: the Positivliste carries columns K1/K2/L, so not every listed service has Kontrahierungszwang."
+   },
+   {
+    "id": "DE-SN-SAKDG",
+    "verdict": "confirmed",
+    "note": "Re-fetched revosax vorschrift/3267 on 2026-12-28: Vollzitat (Neufassung 9.3.2018, S. 128; changed Art. 3 Ges. 23.5.2019, S. 422; rechtsbereinigt Stand 22.6.2019), §§ 1, 2, 4 Abs. 1-4 (quotes exact; § 4 Abs. 1 Satz 2 coordination is 'unter dem Vorbehalt der Finanzierung nach § 10 Abs. 3') match; first Act 15.7.1994 in force 10.8.1994. No open-source wording. § 4 Abs. 5 (Kommunalarchiv) not mentioned in file, not relevant."
+   },
+   {
+    "id": "DE-SN-DIGITRANSF-2023",
+    "verdict": "confirmed",
+    "note": "Opened the PDF (HTTP 200, 51 pp.) and the press release medienservice 1071409 (2026-12-28): cabinet adoption on 28.11.2023, horizon 2030 confirmed in both. Ch. 8.3 quote (the PDF has a margin caption interleaved in the text extraction, wording otherwise exact), the strategic goal and criteria quotes (switching between solutions/providers; 'Abhängigkeiten analysiert'), ch. 4.2 (binding uniform IT architecture standards set in a cross-departmental process) and ch. 3 (Open Source-Strategie as follow-on document, p. 11) all match."
+   },
+   {
+    "id": "DE-SN-SRH-JB2025-09",
+    "verdict": "confirmed",
+    "note": "Opened the PDF (HTTP 200, 4 pp., Jahresbericht 2025 Band I, p. 69 ff., Einzelplan 02): Beitrag title, Rn. 3-6 (contract 22.7.2021, terminated May 2022, no usable software, audit period 2019-2022), Rn. 9-12 incl. both quotes (Rn. 11 and 12) match. 'Enforced only ex post' is the file's inference from the audit finding, not stated by the Rechnungshof."
+   },
+   {
+    "id": "DE-SN-SRH-JB2018-I-06",
+    "verdict": "confirmed",
+    "note": "Opened the PDF (HTTP 200): Jahresbericht 2018 Band I, starts p. 99, Beitrag 06; headline (71 Mio. EUR; the quote is hyphenated 'Software- Lizenzmanagements' in the PDF), Rn. 25-29 match. Minor: Rn. 26 says 'in Anlehnung an die ISO-Norm 19770-1' (ISO/IEC 19770-1) 'zwingend erforderlich'. No open-source wording (0 hits). The 2018 findings may have been superseded by later steps; not checked."
+   },
+   {
+    "id": "DE-SN-DD-V0959-26",
+    "verdict": "corrected",
+    "note": "Opened ratsinfo pages kvonr=30693 (V0959/26) and kvonr=29086 (A0079/25, Antrag Bündnis 90/Die Grünen) and read the Beschlussausfertigungen and amendment texts. Confirmed: SR/028/2026 of 17.12.2026, Beschluss Nr. 1-3 (Nr. 2 quote exact), Vorlage date 20.10.2026, 'Open-Source-Gebot' of the federal programme, portal of the BMWSB, 600+ solutions, Eigenbetrieb IT-Dienstleistungen smart-city team, 'in den nächsten fünf Jahren die einzige Möglichkeit' (the original text reads 'Transfer von Open-Source-Lösungen in die Landeshauptstadt Dresden angesichts der aktuellen Haushaltslage', quote in file shortened with an ellipsis, acceptable). CORRECTED the March 2026 claim: the Beschlussausfertigung SR/020/2026 (26.03.2026) says only 'Der Stadtrat lehnt den Antrag ab' on A0079/25; the Open Source First text is in the Greens' Ersetzungsantrag of 26.01.2026 (point d) and the FDP/Freie Bürger/PVP-Kooperation Ergänzungsantrag of 25.03.2026; the documents do not show separate votes on the amendments, so the file now says the motion was rejected, not that the amendments were voted down individually. Note the file's instrument covers a city, not the Land."
+   }
+  ],
+  "counts": {
+   "corrected": 3,
+   "confirmed": 10
+  },
+  "text": "Verified 2026-12-28, 13 instruments: 10 confirmed, 3 corrected, 0 unverifiable. Corrections: Open Source-Strategie citation ('30.06.2023' and '1. Auflage' not in the document, only 'Juni 2023'); SächsEGovG § 14 Abs. 4 (opportunity to comment, not a hearing duty); Dresden March 2026 vote (the whole motion A0079/25 was rejected; separate votes on the Open Source First amendments are not documented). All statutes and VwV re-fetched from revosax; PDFs (strategies, Landtag record, audit reports) and Dresden council documents read; practice claims on press release 1096785, JB2023 Nr. 5, Dresden EWA0052/26 and AF1183/25, coalition agreement 2024-2029 and Leipzig Kurzfassung checked against cached copies of the same documents. Not verified: Landtag Drs. 7/11086 text itself (EDAS unreadable), Anlage 1 of V0959/26, full text of VwV-SäHO beyond Zu § 7 Nr. 9-12, Leipzig and Chemnitz council papers, statements about the Open Source-Strategie adoption. The AF1183/25 answer expected the Office feasibility study results in Q3 2026; no follow-up was checked."
+ }
+}

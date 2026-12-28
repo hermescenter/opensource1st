@@ -1,0 +1,219 @@
+{
+ "country": "DE",
+ "unit": "Schleswig-Holstein",
+ "consulted": "2026-12-27",
+ "instruments": [
+  {
+   "id": "DE-SH-EGOVG-7",
+   "title": "E-Government-Gesetz Schleswig-Holstein (EGovG), § 7 Einsatz von offenen Standards und offener Software, nachhaltige IT",
+   "citation": "Gesetz zur elektronischen Verwaltung für Schleswig-Holstein (E-Government-Gesetz - EGovG) of 8 July 2009, § 7 as inserted by Art. 4 of the Digitalisierungsgesetz of 16 March 2022 (GVOBl. Schl.-H. S. 285); wording read in Landtag Drucksache 19/3635(neu) of 14 February 2022 (committee version, § 7 'unverändert' from the government bill Drs. 19/3267)",
+   "type": "statute",
+   "binding": "binding",
+   "status": "in-force",
+   "in_force_from": "2022-04-15",
+   "url": "https://www.landtag.ltsh.de/infothek/wahl19/drucks/03600/drucksache-19-03635.pdf",
+   "provision": "Abs. 1: 'Zur Gewährleistung einer weitreichenden Interoperabilität sollen neue Anwendungen und Technologien mit offenen Schnittstellen sowie offenen Standards ausgestattet und hierüber nutzbar gemacht werden. Neue Anwendungen und Technologien sollen möglichst abwärts kompatibel sein.' Abs. 2 (priority rule): 'Dort, wo es technisch möglich und wirtschaftlich ist, soll der Einsatz von Open-Source-Software vorrangig vor solcher Software erfolgen, deren Quellcode nicht öffentlich zugänglich ist und deren Lizenz die Verwendung, Weitergabe und Veränderung einschränkt sowie Anwendungen und Technologien eingesetzt werden, die über ihren gesamten Lebenszyklus nachhaltig sind.' Abs. 3 (publication duty): where *Landesbehörden* further develop an open-source software they use, or have it developed specifically for them, 'ist der weiterentwickelte Quellcode unter eine geeignete offene-Software- und Open-Source-Lizenz zu stellen und zu veröffentlichen, soweit keine sicherheitsrelevanten Aufgaben damit erfüllt werden und dies lizenzrechtlich zulässig ist'; not applicable to the *Landesrechnungshof* and the President of the Landtag, who may opt in. Character: a *Soll-Vorschrift* (directory 'shall as a rule') with two statutory conditions (*technisch möglich*, *wirtschaftlich*); no sanction, no documentation or comply-or-explain duty and no supervising body are written into § 7. Abs. 2 names no addressee; whether it reaches municipalities in self-government matters is not settled by the wording (the 2026 bill, see DE-SH-DIGIBESCHLG-9, 'clarifies' a limit to *Landesaufgaben*). Caveats on the reading: the promulgated text in GVOBl. Schl.-H. 2022 S. 285 and the consolidated text in the official Landesrecht database (gesetze-rechtsprechung.sh.juris.de, JavaScript application) could not be opened; the wording above is the one recommended for adoption in Drs. 19/3635(neu) and is identical to a non-official consolidated copy (lexaris.de) that also gives 15.04.2022 as the date in force (Art. 13: day after promulgation). The 2026 bill's memorandum refers to the rule as '§ 8 des alten EGovG', so a later renumbering is not excluded. The Landtag site answered HTTP 404 with the notice 'Aufgrund der aktuellen Einschränkungen bei der Nutzung der Website, ist es derzeit nicht möglich, alle Bereiche aufzurufen' on 2026-12-27; the PDF was read from the web.archive.org snapshot of this same official URL.",
+   "official_language": "de",
+   "consulted": "2026-12-27",
+   "level": "region",
+   "unit": "Schleswig-Holstein",
+   "verified": {
+    "date": "2026-12-28",
+    "verdict": "confirmed",
+    "note": "Wortlaut Abs. 1-3 and Art. 13 (day after promulgation) checked against Drs. 19/3635(neu) (Ausschussvorschlag column: § 7 'unverändert'), amending act date 16.03.2022 GVOBl. S. 285 confirmed by Drs. 20/4202 (Art. 3 and Art. 4 amending references). Non-official consolidated text (lexaris.de, Stand 09.06.2023) lists § 7 'Einsatz von offenen Standards und offener Software, nachhaltige IT' valid from 15.04.2022 with identical Abs. 2 wording. Official promulgated text and juris still unread; the in-force status today depends on the pending DigiBeschlG (not confirmed adopted). The 2026 memorandum's '§ 8 des alten EGovG' contradicts the § 7 numbering (the same memorandum also calls the automation rule § 8, which is § 8 in the 2022 text), so it looks like a memorandum slip, not a renumbering."
+   }
+  },
+  {
+   "id": "DE-SH-EGOVG-5",
+   "title": "EGovG Schleswig-Holstein, § 5 Abs. 1 Satz 4 (duty to examine open standards and open-source software in the technical solution strategy)",
+   "citation": "EGovG of 8 July 2009, § 5 Abs. 1 as amended by Art. 4 Nr. 5 of the Digitalisierungsgesetz of 16 March 2022 (GVOBl. Schl.-H. S. 285); amendment text read in Landtag Drucksache 19/3635(neu), committee column",
+   "type": "statute",
+   "binding": "binding",
+   "status": "in-force",
+   "in_force_from": "2022-04-15",
+   "url": "https://www.landtag.ltsh.de/infothek/wahl19/drucks/03600/drucksache-19-03635.pdf",
+   "provision": "New sentence 4 inserted in § 5 Abs. 1 (*Verwaltungsträgerübergreifende Prozessgestaltung*) on the committee's proposal, replacing the government's weaker wording: 'Die technische Lösungsstrategie hat die Realisierung auf Basis offener Standards sowie quelloffener Software zu prüfen.' This is a mandatory examination step ('hat ... zu prüfen') that precedes the choice of an IT solution when the competent *oberste Landesbehörde* analyses processes and develops a *Lösungsstrategie* for tasks of the Land carried out electronically; the same paragraph requires the strategy to take *Wirtschaftlichkeit* into account (sentence 3 as carried over into § 7 Abs. 1 of the 2026 bill, Drs. 20/4202). The unamended sentences 1-3 of the current § 5 were not read in an official consolidated text (juris database unreadable); no form or publication of the examination is prescribed in the text read. The Landtag site answered HTTP 404 with the notice 'Aufgrund der aktuellen Einschränkungen bei der Nutzung der Website, ist es derzeit nicht möglich, alle Bereiche aufzurufen' on 2026-12-27; the PDF was read from the web.archive.org snapshot of this same official URL.",
+   "official_language": "de",
+   "consulted": "2026-12-27",
+   "level": "region",
+   "unit": "Schleswig-Holstein",
+   "verified": {
+    "date": "2026-12-28",
+    "verdict": "confirmed",
+    "note": "Sentence 4 in the committee column of Drs. 19/3635(neu) Art. 4 Nr. 5 a) read verbatim; government bill instead only added 'offene Software, offene Standards,' to sentence 3. lexaris consolidated copy (non-official, 2023) shows the sentence in § 5 Abs. 1. Minor correction: 'sentence 3 as carried over into § 7 Abs. 1 of the 2026 bill' is right (Drs. 20/4202 § 7 Abs. 1 Satz 3-4)."
+   }
+  },
+  {
+   "id": "DE-SH-DIGIG-BEGR",
+   "title": "Government bill and explanatory memorandum for the Digitalisierungsgesetz, Begründung zu Art. 4 (EGovG) § 7",
+   "citation": "Schleswig-Holsteinischer Landtag, Drucksache 19/3267 of 8 September 2021 (Gesetzentwurf der Landesregierung)",
+   "type": "other",
+   "binding": "soft-law",
+   "status": "in-force",
+   "in_force_from": null,
+   "url": "https://www.landtag.ltsh.de/infothek/wahl19/drucks/03200/drucksache-19-03267.pdf",
+   "provision": "Legislative materials (interpretive aid, not binding). Zu § 7: General Begründung (not Zu § 7): the Open-Source-Grundsatz 'soll verankert werden, um die digitale Souveränität der Landesverwaltung dauerhaft sicherzustellen sowie Abhängigkeiten von einzelnen, großen Anbietern zu minimieren.' Zu § 7: Decision rule: 'soll die Nutzung von Open-Source-Software zukünftig die Regel sein. Bei zwei für die fachliche Aufgabenwahrnehmung gleich geeigneten Lösungen, wäre mithin die Open-Source-Lösung zu wählen.' Abs. 3 is described as covering both in-house developments and developments commissioned from third parties: 'Dieser Grundsatz des \"public money, public code\" stellt sicher, dass mit öffentlichen Mitteln finanzierte Entwicklungen nicht in den Besitz privater Unternehmen übergehen.' Cost section: 'Die Verstetigung des Open-Source-Grundsatzes erfolgt im Rahmen der regulären Vergabe und verursacht keine zusätzlichen Kosten'. Note the gap between memorandum and text: § 7 Abs. 3 as worded covers only further development of an open-source software already used, not every newly commissioned development. The Landtag site answered HTTP 404 with the notice 'Aufgrund der aktuellen Einschränkungen bei der Nutzung der Website, ist es derzeit nicht möglich, alle Bereiche aufzurufen' on 2026-12-27; the PDF was read from the web.archive.org snapshot of this same official URL.",
+   "official_language": "de",
+   "consulted": "2026-12-27",
+   "level": "region",
+   "unit": "Schleswig-Holstein",
+   "verified": {
+    "date": "2026-12-28",
+    "verdict": "corrected",
+    "note": "Quotes checked in Drs. 19/3267. The 'Open-Source-Grundsatz' sentence comes from the general Begründung (A), not from 'Zu § 7', and reads 'soll ... verankert werden, um ... Abhängigkeiten von einzelnen, großen Anbietern zu minimieren'; fixed. Other quotes (regel/gleich geeigneten, public money public code, cost sentence) verbatim; the Abs. 3 remark on third-party development is in the Begründung zu § 7 Abs. 3."
+   }
+  },
+  {
+   "id": "DE-SH-DIGIBESCHLG-9",
+   "title": "Bill: Digitalisierungsbeschleunigungsgesetz (DigiBeschlG), Art. 2 new EGovG SH, § 9 Offene Standards, Open-Source-Software und nachhaltige IT; § 7 Abs. 1; § 30 Abs. 4 Nr. 2 (OSPO)",
+   "citation": "Schleswig-Holsteinischer Landtag, Drucksache 20/4202 of 3 March 2026 (Gesetzentwurf der Landesregierung); Art. 3 repeals the EGovG of 8 July 2009",
+   "type": "statute",
+   "binding": "binding",
+   "status": "pending",
+   "in_force_from": null,
+   "url": "https://www.landtag.ltsh.de/infothek/wahl20/drucks/04200/drucksache-20-04202.pdf",
+   "provision": "Government bill introduced in the Landtag (state press release of 19.03.2026: 'in den Landtag eingebracht'); adoption and promulgation could not be confirmed on 2026-12-27 (no adoption notice among the state's digital-policy press items up to 16.12.2026; Landtag site restricted), so it is recorded as pending. Art. 2 replaces the 2009 EGovG. § 9 Abs. 2 turns the usage rule into a procurement rule and drops the conditions *technisch möglich und wirtschaftlich*: 'Bei der Anschaffung neuer Software für die Erledigung von Landesaufgaben soll Open-Source-Software vorrangig vor solcher Software beschafft werden, deren Quellcode nicht öffentlich zugänglich ist oder deren Lizenz die Verwendung, Weitergabe und Veränderung einschränkt.' Sentence 2: the duty 'gilt insbesondere nicht bei der Beteiligung an Kooperationsverbünden mit Behörden und anderen Stellen außerhalb des Landes', but the bodies must work there towards open source. § 9 Abs. 1: open interfaces and open standards for new applications 'für die Erledigung von Landesaufgaben', with state-wide requirements defined by the *oberste Landesbehörde* for cross-departmental IT. § 9 Abs. 3: publication duty as today plus 'Landesbehörden sollen die notwendigen Maßnahmen ergreifen, um eine Nachnutzung der Software zu ermöglichen' (reuse). § 9 Abs. 4: 'soll nachhaltige IT eingesetzt werden'. § 9 Abs. 5: Landesrechnungshof and Landtag President exempt, may opt in. § 7 Abs. 1 keeps the examination duty ('Die technische Lösungsstrategie hat die Realisierung auf Basis offener Standards sowie quelloffener Software zu prüfen') and the consideration of *Wirtschaftlichkeit und Nachhaltigkeit*. The authority for cross-departmental IT 'ist das Open Source Program Office für die Einführung und Entwicklung freier und offener Software in der Landesverwaltung gemäß § 9'. Begründung zu § 9: limited to *Landesaufgaben*, 'damit nicht für Selbstverwaltungsaufgaben'; which open-source licence applies is to be fixed 'untergesetzlich'. Art. 8: in force the day after promulgation (some sections later). Section numbers are those of the bill and may change. The Landtag site answered HTTP 404 with the notice 'Aufgrund der aktuellen Einschränkungen bei der Nutzung der Website, ist es derzeit nicht möglich, alle Bereiche aufzurufen' on 2026-12-27; the PDF was read from the web.archive.org snapshot of this same official URL.",
+   "official_language": "de",
+   "consulted": "2026-12-27",
+   "level": "region",
+   "unit": "Schleswig-Holstein",
+   "verified": {
+    "date": "2026-12-28",
+    "verdict": "confirmed",
+    "note": "Drs. 20/4202 of 03.03.2026 checked: Art. 3 repeals EGovG 2009, § 9 Abs. 1-5 wording, Satz 2 Kooperationsverbünde, Abs. 3 Nachnutzung, Art. 8 in force day after promulgation, OSPO in the authority provision, Begründung quotes ('damit nicht für Selbstverwaltungsaufgaben', 'untergesetzlich'). Discrepancy inside the bill: the Begründung zu § 9 describes an Absatz 6 (municipalities, Kreise and Ämter free to apply Abs. 1-4 in self-government matters), but the bill text of § 9 in the snapshot ends at Abs. 5; the municipal reach is therefore stated only in the memorandum. Adoption status remains unverified (web search found no adoption evidence; only a headline 'beschließt' of unclear meaning), so 'pending' stands."
+   }
+  },
+  {
+   "id": "DE-SH-LT-19-756",
+   "title": "Landtag motion 'Nutzung von Open-Source-Software'",
+   "citation": "Schleswig-Holsteinischer Landtag, Drucksache 19/756 of 1 June 2018 (Antrag der Fraktionen von CDU, BÜNDNIS 90/DIE GRÜNEN und FDP)",
+   "type": "policy",
+   "binding": "policy",
+   "status": "in-force",
+   "in_force_from": null,
+   "url": "https://www.landtag.ltsh.de/infothek/wahl19/drucks/00700/drucksache-19-00756.pdf",
+   "provision": "Parliamentary motion (political mandate to the government, no legal force). The Landtag 'bittet daher die Landesregierung, die Softwarestrategie vorausschauend fortzuführen ... und möglichst viele Verfahren bei wesentlichen Änderungen oder der Neuvergabe auf Open-Source-Software umzustellen. Dazu sind die entsprechenden Ausschreibungsbedingungen laufend zu prüfen und ggf. zu überarbeiten.' Selection criteria to remain 'Sicherheit, Wirtschaftlichkeit, Usability (Bedienbarkeit), Interoperabilität und Zukunftssicherheit'. The *Zentrales IT-Management* is asked to report by Q1 2020 'wie und in welchem Zeitfenster das Ziel der vollständigen Ablösung von Closed Source durch Open-Source-Software zu erreichen ist'. The Begründung stresses multi-vendor strategy and that 'im einzelnen Projekt die konkrete fachliche Anforderung sowie die Wirtschaftlichkeit einer Lösung eine zentrale Rolle spielen'. The plenary vote on the motion was not read (plenary minutes not opened); the government report Drs. 19/2056 treats it as the mandate of the legislature ('Auftrag des Landesgesetzgebers'). The Landtag site answered HTTP 404 with the notice 'Aufgrund der aktuellen Einschränkungen bei der Nutzung der Website, ist es derzeit nicht möglich, alle Bereiche aufzurufen' on 2026-12-27; the PDF was read from the web.archive.org snapshot of this same official URL.",
+   "official_language": "de",
+   "consulted": "2026-12-27",
+   "level": "region",
+   "unit": "Schleswig-Holstein",
+   "verified": {
+    "date": "2026-12-28",
+    "verdict": "confirmed",
+    "note": "Drs. 20/4202 of 03.03.2026 checked: Art. 3 repeals EGovG 2009, § 9 Abs. 1-5 wording, Satz 2 Kooperationsverbünde, Abs. 3 Nachnutzung, Art. 8 in force day after promulgation, OSPO in the authority provision, Begründung quotes ('damit nicht für Selbstverwaltungsaufgaben', 'untergesetzlich'). Discrepancy inside the bill: the Begründung zu § 9 describes an Absatz 6 (municipalities, Kreise and Ämter free to apply Abs. 1-4 in self-government matters), but the bill text of § 9 in the snapshot ends at Abs. 5; the municipal reach is therefore stated only in the memorandum. Adoption status remains unverified (web search found no adoption evidence; only a headline 'beschließt' of unclear meaning), so 'pending' stands."
+   }
+  },
+  {
+   "id": "DE-SH-LT-19-2056",
+   "title": "Government report to the Landtag 'Nutzung von Open-Source-Software'",
+   "citation": "Schleswig-Holsteinischer Landtag, Drucksache 19/2056 of 4 March 2020 (Bericht der Landesregierung zu Drucksache 19/756)",
+   "type": "policy",
+   "binding": "policy",
+   "status": "in-force",
+   "in_force_from": "2020-03-04",
+   "url": "https://www.landtag.ltsh.de/infothek/wahl19/drucks/02000/drucksache-19-02056.pdf",
+   "provision": "Report, not a rule; it documents the procurement practice and the plan. IT procurement of the Land is centralised at the multi-state public IT body: 'Die IT-Beschaffung der Träger Dataports und damit auch die IT-Beschaffung in der Landesverwaltung Schleswig-Holstein erfolgt zentral über Dataport', under a *Multi-Vendor-Strategie* applied 'im Rahmen von Marktanalysen und den sich anschließenden Vergaben'. On tenders: 'wurden die entsprechenden Ausschreibungsbedingungen überarbeitet. Neben der expliziten Anforderung und Bewertung von Open Source Software ändert sich hierbei auch vielfach der Fokus von Ausschreibungen' (from licence purchases to services for introducing and developing open-source software); 'Bei der Beschaffung ... wird bereits das Kriterium Open Source aufgeführt, soweit eine Software-Lösung auszuschreiben ist. In wie weit damit ein Alleinstellungsmerkmal gesetzt werden kann, wurde bereits in einem Schritt rechtlich bewertet.' Announcement, not found implemented in the texts read: 'Im Rahmen der Erarbeitung des Digitalisierungsgesetzes soll auch die Vergabeordnung daraufhin überprüft und angepasst werden, dass bei gleicher fachlicher Eignung und gleichem Preis quelloffene und grüne Software zu bevorzugen sind.' Economic reasoning is stated as a *Wirtschaftlichkeitshypothese* based on licence savings, with the end of vendor support on 14.10.2025 as the planning date for the office suite. Future development: 'soll im Kontext der Softwareentwicklung das Ziel einer quelloffenen Entwicklung verfolgt werden'. The Landtag site answered HTTP 404 with the notice 'Aufgrund der aktuellen Einschränkungen bei der Nutzung der Website, ist es derzeit nicht möglich, alle Bereiche aufzurufen' on 2026-12-27; the PDF was read from the web.archive.org snapshot of this same official URL.",
+   "official_language": "de",
+   "consulted": "2026-12-27",
+   "level": "region",
+   "unit": "Schleswig-Holstein",
+   "verified": {
+    "date": "2026-12-28",
+    "verdict": "confirmed",
+    "note": "Drs. 19/2056 of 04.03.2020 read (Bericht der Landesregierung zu 19/756): central Dataport procurement, Multi-Vendor strategy, revised tender conditions, 'Kriterium Open Source', legal assessment of Alleinstellungsmerkmal, and the announced Vergabeordnung preference 'bei gleicher fachlicher Eignung und gleichem Preis' verified verbatim. 14.10.2025 office-suite date verified."
+   }
+  },
+  {
+   "id": "DE-SH-OSS-STRAT-2024",
+   "title": "Die Open Innovation und Open Source Strategie des Landes Schleswig-Holstein",
+   "citation": "Staatskanzlei Schleswig-Holstein (Der Ministerpräsident), Version 1.00 of 20.11.2024 (PDF modified 26.11.2024; press release of 25.11.2024), strategy document itself",
+   "type": "policy",
+   "binding": "policy",
+   "status": "in-force",
+   "in_force_from": "2024-11-25",
+   "url": "https://www.schleswig-holstein.de/DE/landesregierung/themen/digitalisierung/linux-plus1/Service/Downloads/_dateien/open-source-strategie.pdf?__blob=publicationFile&v=3",
+   "provision": "Government strategy (policy, no legal force; complements the entry DE-SH-OSS in countries/DE.json, which records only the press release). Ch. 2.1: 'Schleswig-Holstein verfolgt somit den vordringlichen Einsatz von quelloffener und frei lizenzierter Software, um Abhängigkeiten der öffentlichen Verwaltung von einzelnen Softwareanbietern soweit wie möglich zu reduzieren'; aim 'möglichst viele Verfahren bei wesentlichen Änderungen oder der Neuvergabe auf OSS umzustellen'; steps the state reports to have undertaken since the National Action Plan include 'Entwicklung künftiger Fachverfahren unter offener Lizenz und Veröffentlichung des Quellcodes', the open document format and an open-source office suite as standard on administrative workplaces, and more open-source infrastructure in the data centre of the public IT body. Anchoring: digital sovereignty 'wurde in der Digitalstrategie verankert und vom Kabinett beschlossen', through 'eine vielfältige Anbieterlandschaft, offene Standards und das Nutzen von Open Source-Lösungen'. Ch. 2.2: an *Open Source Program Office (OSPO SH)* in the state administration mediating between the *Zentrales IT-Management* and other stakeholders, re-using existing expertise such as 'rechtliche Bewertung von Lizenzbedingungen'. Ch. 3.2.1: *Fachverfahren* are to be largely platform-independent, with standardised interfaces usable by several applications. On economics: 'Der Einsatz von OSS hat nicht das Ziel, Lizenzkosten zu eliminieren'; it names the *Lock-in-Effekt* as a cost driver. The strategy does not cite § 7 EGovG and prescribes no assessment template, exit clause or publication of assessments. The standard-software portfolio is 'über die betreffenden Gremien abgestimmt'.",
+   "official_language": "de",
+   "consulted": "2026-12-27",
+   "level": "region",
+   "unit": "Schleswig-Holstein",
+   "verified": {
+    "date": "2026-12-28",
+    "verdict": "corrected",
+    "note": "PDF downloaded and read. Quotes in ch. 2.1/2.2/3.2.1/4.1 verified. Corrections: (1) the PDF's own responsibility block gives 'Der Ministerpräsident / Staatskanzlei', Version 1.00, dated 20.11.2024 (26.11.2024 is only the PDF modification date); 'Referat 31' is not in the document and is removed. (2) The listed 'commitments' (open-licence Fachverfahren, ODF/LibreOffice pilot, more OSS infrastructure at the IT body's data centre) are presented in the document as steps the state government had already undertaken after the National Action Plan, not new commitments; wording adjusted. in_force_from 2024-11-25 is the press-release date, not stated in the PDF. The phrase 'über die betreffenden Gremien abgestimmt' refers to the workplace model line, not the whole standard-software portfolio."
+   }
+  },
+  {
+   "id": "DE-SH-DIGSTRAT-2026",
+   "title": "Digitalstrategie Schleswig-Holstein 2026 - Digitale Verwaltung. Gesellschaftliche Wirkung. (chapter A.1 Digitale Souveränität und offene Innovation)",
+   "citation": "Landesregierung Schleswig-Holstein, Digitalstrategie 2026 (PDF created 13 March 2026, 116 pages), published on the state transparency portal; the strategy states that its framing element, the 'Digitaler Kompass', was first adopted by the cabinet in December 2022 and developed further in 2024",
+   "type": "policy",
+   "binding": "policy",
+   "status": "in-force",
+   "in_force_from": null,
+   "url": "https://transparenz.schleswig-holstein.de/dataset/a3d36fe5-ac75-4802-820e-ca21155faa8e/resource/77348203-5e32-43de-b189-331b4f97bc4c/download/digitalstrategiesh2026.pdf",
+   "provision": "Government strategy (policy). A.1 targets: the data centre of the public IT body 'wird bis Ende 2030 digital souverän aufgestellt'; 'Die schrittweise Migration der Fachverfahren auf Open-Source-Basis wird unter Berücksichtigung der Wirtschaftlichkeit, der technischen Möglichkeit und des Beitrags zur Digitalen Souveränität bis Ende 2030 erreicht', with possible exceptions for procedures already in use across departments or built in inter-state development alliances; 'Bis Mitte 2027 wird das Open Source Program Office Schleswig-Holstein (OSPO SH) etabliert'; 'Bis Ende 2027 werden in der Landesverwaltung Schleswig-Holstein verbindliche vertragliche Grundlagen und organisatorische Richtlinien für offene Softwareentwicklung in mindestens zwei Verfahren geschaffen' - i.e. binding contract bases and organisational guidelines for open development are still to be created. The exact date of the cabinet decision on the 2026 edition was not found in the document.",
+   "official_language": "de",
+   "consulted": "2026-12-27",
+   "level": "region",
+   "unit": "Schleswig-Holstein",
+   "verified": {
+    "date": "2026-12-28",
+    "verdict": "corrected",
+    "note": "PDF (116 pages, created 13.03.2026) page 28 read: all A.1 quotes verified, incl. 'mindestens zwei Verfahren' and OSPO by mid-2027. Correction: the December 2022 cabinet decision (further developed 2024) refers to the 'Digitaler Kompass' (vision and guidelines framing the strategy), not to the Digitalstrategie as such; citation fixed. Date of cabinet decision on the 2026 edition still not found."
+   }
+  }
+ ],
+ "summary": "Schleswig-Holstein has a statutory open-source priority rule: under § 7 Abs. 2 of its E-Government-Gesetz (in force since April 2022) open-source software shall as a rule (*soll*) be used in preference to closed-source software wherever this is *technisch möglich und wirtschaftlich*, new applications shall have open interfaces and open standards (§ 7 Abs. 1), and code that state authorities develop further on top of open-source software must be published under an open-source licence (§ 7 Abs. 3). Before an IT solution is chosen for state tasks, § 5 Abs. 1 requires the technical solution strategy to examine implementation on open standards and open-source software (*hat ... zu prüfen*); neither rule prescribes a documented comparative assessment, a sanction or a supervising body. A government bill of March 2026 (Drs. 20/4202, recorded as pending) would recast the rule as a procurement priority for state tasks without the feasibility and economy conditions, add a reuse duty and give the Open Source Program Office a statutory basis. No city-level rule or council resolution on open source was identified for Kiel, Lübeck or Flensburg; this is a research gap, not proof of absence.",
+ "practice": "Application is documented by the government itself, not by published case-by-case assessments. The 2020 report to the Landtag (Drs. 19/2056) states that state IT procurement runs centrally through the multi-state public IT body, that tender conditions were revised to require and score open source, and that the criterion is listed whenever a software solution is tendered. A state press release of 04.12.2025 (opened) reports the open-source office suite as 'der verbindliche Standard für Büroanwendungen in den Ressorts und Behörden des Landes', in use on 'nahezu 80 Prozent' of workplaces outside the tax administration, the move of 'fast 44.000 E-Mail-Postfächern' to an open-source groupware, more than 15 million euros of licence costs saved against 9 million euros of one-off investment in 2026, and calls the path 'bereits jetzt wirtschaftlich'; the underlying *Wirtschaftlichkeitsuntersuchung* was not found published. The state's 2026 press list (opened, items to 16.12.2026) shows further migrations (telephony after an EU-wide award procedure, replacement of a desktop database product, Linux in the Staatskanzlei). No published register of § 5/§ 7 examinations, no regional software catalogue or code repository rule and no Landesrechnungshof audit of the open-source strategy were found (searched: Bemerkungen of the Landesrechnungshof via web search only, not opened one by one). City level: the Hansestadt Lübeck answered a council question on 29.03.2021 (VO/2020/08691-01, opened on luebeck.de) that software built with federal smart-city funding is released as open source and that 'Ob ein Projekt für den Open-Source-Ansatz geeignet ist, wird im jeweiligen Vorhaben analysiert und bewertet' - a case-by-case practice, not a rule. For Kiel and Flensburg only party documents and press reports surfaced, no council decision. [Verification 2026-12-28: the Lübeck council answer, the Kiel/Flensburg observations and the 2026 press-list items were not re-checked.]",
+ "open_questions": [
+  "Read the promulgated Digitalisierungsgesetz in GVOBl. Schl.-H. 2022 S. 285 and the current consolidated EGovG in the official Landesrecht database (JavaScript application, not readable with curl/WebFetch) to confirm the wording and numbering of §§ 5 and 7, the exact date in force (15.04.2022 comes from a non-official copy) and § 1 (scope: do §§ 5 and 7 bind municipalities, Kreise and other *Träger der öffentlichen Verwaltung*, or only the Land?). The 2026 bill's memorandum calls the open-source rule '§ 8 des alten EGovG': check for a renumbering after 2022.",
+  "Status of the Digitalisierungsbeschleunigungsgesetz (Landtag Drs. 20/4202): committee report, second reading, final wording of § 9 and GVOBl. citation. If adopted, DE-SH-EGOVG-7 and DE-SH-EGOVG-5 become repealed and the new §§ 7 and 9 replace them.",
+  "Was the announcement in Drs. 19/2056 implemented that the *Vergabeordnung* be adapted so that 'bei gleicher fachlicher Eignung und gleichem Preis quelloffene und grüne Software zu bevorzugen sind'? Check the Vergabegesetz Schleswig-Holstein (VGSH), the Schleswig-Holsteinische Vergabeverordnung and procurement circulars; none of these could be read in the official database.",
+  "Landeshaushaltsordnung § 7 and its Verwaltungsvorschriften (*Wirtschaftlichkeitsuntersuchungen*) are the general basis for an economic assessment before IT purchases; not read (official database unreadable). Is there an IT-specific instruction on how *wirtschaftlich* in § 7 Abs. 2 EGovG is to be assessed, and is any assessment for the workplace migration published?",
+  "Dataport-Staatsvertrag (consolidated text) and the statutes or user rules of the public IT body: do they contain software-choice, reuse or open-source provisions? Only the 2020 data-protection amendment bill (Drs. 19/1934) was opened, which does not bear on software choice.",
+  "Coalition agreement 2022-2027 and the December 2022/2024 editions of the Digitalstrategie: exact open-source wording and cabinet decision dates not read.",
+  "Landesrechnungshof Schleswig-Holstein: search the Bemerkungen 2021-2026 for audits of the open-source migration, licence management or central IT procurement.",
+  "Municipal level: search the council information systems of Kiel, Lübeck, Flensburg, Neumünster and Norderstedt directly for 'Open Source', 'Freie Software', 'digitale Souveränität'; check the municipal IT association (ITV.SH) statute and its establishing act for reuse or open-source mandates; check the updated Lübeck 'Digitale Strategie - Rahmenkonzept' (2020, updated 2023; the PDF URL found returned 404).",
+  "Is there a state code platform or catalogue rule implementing § 7 Abs. 3 (where is the published code, under which licence policy)? The 2026 bill leaves the licence choice to sub-statutory rules that were not found.",
+  "Verification 2026-12-28: why does Drs. 20/4202's Begründung call the current rule '§ 8 des alten EGovG' and describe a § 9 Abs. 6 that the bill text lacks? Check the final committee version and the promulgated text."
+ ],
+ "searched": [
+  "gesetze-rechtsprechung.sh.juris.de (official Landesrecht database): document and jlink URLs for EGovG SH § 7; public API init call",
+  "web.archive.org: CDX index and snapshots of the old juris portal pages for EGovG SH; snapshots of landtag.ltsh.de Drucksachen 19/756, 19/2056, 19/3267, 19/3635, 19/1934, 20/4202",
+  "landtag.ltsh.de/infothek (live): Drucksachen 19/2056 and 20/4202",
+  "schleswig-holstein.de: open-source strategy pages and PDF, press releases of 04.12.2025, 19.03.2026 and 02.07.2026, list of digital-policy press items 2026; guessed GVOBl 2022 PDF paths",
+  "verkuendungsportal.schleswig-holstein.de (home page)",
+  "transparenz.schleswig-holstein.de: Digitalstrategie Schleswig-Holstein 2026",
+  "kiel.de and luebeck.de council information systems (documents surfaced by web search)",
+  "Web search: 'EGovG Schleswig-Holstein § 7 Open Source quelloffen'; 'GVOBl Schl.-H. 2022 Digitalisierungsgesetz S. 285'; 'Digitalisierungsbeschleunigungsgesetz Schleswig-Holstein Drucksache 20/4202 beschlossen'; 'Landesrechnungshof Schleswig-Holstein Bemerkungen Open Source Wirtschaftlichkeitsuntersuchung'; 'Kiel Ratsversammlung Beschluss Open Source Public Money Public Code'; 'Kiel Digitale Strategie Open Source freie Software'; 'Lübeck Bürgerschaft Open Source / Flensburg Ratsversammlung Open Source / Norderstedt Neumünster'; 'Hansestadt Lübeck Digitale Strategie Open Source Vorlage'; 'Dataport Staatsvertrag Text § 3 Aufgaben'"
+ ],
+ "could_not_read": [
+  {
+   "url": "https://www.gesetze-rechtsprechung.sh.juris.de/bssh/document/jlr-EGovGSHrahmen",
+   "tried": "curl with browser User-Agent: HTTP 200 but only a 3 kB JavaScript shell without the law text; jlink URL (?quelle=jlink&query=EGovG+SH+§+7) redirects to the same shell; one call to the portal's own init endpoint returned 'security_notAuthenticated'; Wayback snapshots of the old portal (2022-10-29) contain only the navigation frame. Consequence: consolidated EGovG, VGSH, LHO and Dataport-Staatsvertrag not read in the official database."
+  },
+  {
+   "url": "https://www.landtag.ltsh.de/infothek/wahl19/drucks/02000/drucksache-19-02056.pdf",
+   "tried": "curl (twice) and WebFetch: HTTP 404 page stating 'Aufgrund der aktuellen Einschränkungen bei der Nutzung der Website, ist es derzeit nicht möglich, alle Bereiche aufzurufen'; same for drucksache-20-04202.pdf. All Landtag documents were therefore read from web.archive.org snapshots of the official URLs (e.g. 20/4202 snapshot of 2026-03-16), and the Landtag document database could not be used to check the status of Drs. 20/4202 or the plenary vote on Drs. 19/756."
+  },
+  {
+   "url": "https://verkuendungsportal.schleswig-holstein.de/",
+   "tried": "curl hung for more than 120 s without response; WebFetch timed out after 60 s. Guessed gazette paths on schleswig-holstein.de (/mm/downloads/MILIG/GVOBl/GVOBl_Schl-H_4|5|6_2022.pdf) returned 404; Wayback CDX query for 2022 gazette PDFs failed ('Temporarily Offline'). GVOBl. Schl.-H. 2022 S. 285 not read."
+  },
+  {
+   "url": "https://www.luebeck.de/files/stadtentwicklung/smart_city/DigitaleStrategie-RahmenkonzeptderHansestadtLu.pdf",
+   "tried": "curl: HTTP 404 (HTML error page)."
+  },
+  {
+   "url": "https://www.kiel.de/de/politik_verwaltung/ratsversammlung/infosystem/wicket/resource/org.apache.wicket.Application/doc824332.pdf",
+   "tried": "curl: HTTP 200 but not a PDF (pdftotext produced no text); same for doc1513821.pdf. Content unknown."
+  },
+  {
+   "url": "https://background.tagesspiegel.de/digitalisierung-und-ki/briefing/schleswig-holstein-beschliesst-beschleunigungsgesetz",
+   "tried": "WebFetch: HTTP 403. Secondary press item whose headline says the state 'beschließt' the acceleration act; not usable to establish adoption (could refer to the cabinet decision)."
+  }
+ ],
+ "verification_report": "Verified 2026-12-28 by adversarial pass. Counts: confirmed=5, corrected=3 of 8 instruments. Items 1-2 (EGovG § 7, § 5) confirmed against Drs. 19/3635(neu) and a non-official consolidated copy; official Landesrecht database and GVOBl. 2022 S. 285 still unread. Corrected: DE-SH-DIGIG-BEGR (quote location), DE-SH-OSS-STRAT-2024 (author/date, nature of listed steps), DE-SH-DIGSTRAT-2026 (Dec 2022 decision concerns the Digitaler Kompass). Bill 20/4202: memorandum describes a § 9 Abs. 6 (municipal freedom) that is absent from the bill text, and calls the rule '§ 8 des alten EGovG' while the 2022 text numbers it § 7; adoption of the bill unconfirmed (pending kept). Summary checked against instruments: consistent. Practice: press release of 04.12.2025 opened and figures (80 %, 44,000 mailboxes, 15 m EUR, 9 m EUR) confirmed; Drs. 19/2056 statements confirmed; Lübeck council answer VO/2020/08691-01, Kiel/Flensburg findings and the 2026 press list were not re-opened (not verified, unchanged). open_questions unchanged except as noted; the file looks complete rather than unfinished.",
+ "_rep_extra": " Items 1-2 (EGovG § 7, § 5) confirmed against Drs. 19/3635(neu) and a non-official consolidated copy; official Landesrecht database and GVOBl. 2022 S. 285 still unread. Corrected: DE-SH-DIGIG-BEGR (quote location), DE-SH-OSS-STRAT-2024 (author/date, nature of listed steps), DE-SH-DIGSTRAT-2026 (Dec 2022 decision concerns the Digitaler Kompass). Bill 20/4202: memorandum describes a § 9 Abs. 6 (municipal freedom) that is absent from the bill text, and calls the rule '§ 8 des alten EGovG' while the 2022 text numbers it § 7; adoption of the bill unconfirmed (pending kept). Summary checked against instruments: consistent. Practice: press release of 04.12.2025 opened and figures (80 %, 44,000 mailboxes, 15 m EUR, 9 m EUR) confirmed; Drs. 19/2056 statements confirmed; Lübeck council answer VO/2020/08691-01, Kiel/Flensburg findings and the 2026 press list were not re-opened (not verified, unchanged). open_questions unchanged except as noted; the file looks complete rather than unfinished."
+}

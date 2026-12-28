@@ -93,7 +93,7 @@ def country_page(c: dict, data: dict, en: dict, avail: list[str], modified: str,
     secs = "".join(f'<section id="{k}"><h2>{lab}</h2>{paras(c["analysis"][k])}</section>' for k, lab in SECTION_LABELS)
     ins_rows = "".join(
         f'<tr id="i-{e(i["id"])}"><td><a href="{e(i["url"])}" rel="noopener" hreflang="{e(i["official_language"])}">{md_inline(i["title"])}</a>'
-        f'<br><span class="small">{md_inline(i["citation"])}</span></td><td>{e(i["type"])}</td><td>{e(i["binding"])}</td>'
+        f'<br><span class="small">{md_inline(i["citation"])}</span>{("<br><span class=small>" + e(i.get("level") or "") + ": " + e(i["unit"]) + "</span>") if i.get("unit") else ""}</td><td>{e(i["type"])}</td><td>{e(i["binding"])}</td>'
         f'<td>{e(i["status"])}{(" · " + e(i["in_force_from"])) if i.get("in_force_from") else ""}</td><td>{paras(i["provision"])}</td></tr>'
         for i in c["instruments"])
     ins = ('<section id="instruments"><h2>Legal instruments</h2><div class="tw"><table class="ins"><thead><tr><th scope=col>Instrument</th>'

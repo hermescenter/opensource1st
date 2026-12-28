@@ -1,0 +1,71 @@
+{
+ "task": "subv-DE-niedersachsen",
+ "items": [
+  {
+   "id": "DE-NI-DV2030",
+   "status": "confirmed",
+   "note": "URL live (PDF). Sections 7.6 and 7.7 (pp. 40-42) re-read: all quoted sentences match verbatim; Version 1.0, 17.10.2023; adoption by Landesregierung on 17.10.2023 confirmed by Handlungsplan DVN. Provision accurately characterised as consider-alternatives policy with economic proviso."
+  },
+  {
+   "id": "DE-NI-HP-DVN-2024",
+   "status": "confirmed",
+   "note": "URL live. Handlungsplan dated 19.03.2024; Massnahme 30 (field Open Source), 28 and 29 (Digitale Souveraenitaet) and the B.5.5 text incl. Positionspapier announcement match. Note: B.5.5 repeats the strategy sentences with slight wording change ('anderen Anbietenden'), as 'repeats' in provision allows."
+  },
+  {
+   "id": "DE-NI-NDIG-12",
+   "status": "confirmed",
+   "note": "VORIS page (URL opens, HTTP 200) re-read: title, 'Vom 24. Oktober 2019 (Nds. GVBl. S. 291 - VORIS 20500)', in force 2.11.2019 (Red. Anm.: Art. 3, with Abs. 1 S.1 Nr. 6 from 18.4.2020 and Abs. 1-3 from 1.7.2021), version ab 02.11.2019 current. Text of section 12 Abs. 1-3, section 2 and section 3 Abs. 3-4 matches provision. Absence-of-open-source claim holds for the sections read (only 1, 2, 3, 12); remaining sections not re-read. The VORIS page header names the act 'Niedersaechsisches Informationssicherheitsgesetz' (display label only); Art. 1 attribution of the 2019 act not re-verified in the amending act itself."
+  },
+  {
+   "id": "DE-NI-ITN-BBO",
+   "status": "confirmed",
+   "note": "VORIS URL opens (200). Re-read section 1 Abs. 2-3, section 2 Abs. 3-4, section 4, Anlage Nr. 1, 2.3 and 4 (via the section pages the provision links): quotes match; RdErl. d. MI 44.06-02010-0100 of 31.1.2014 (Nds. MBl. S. 244), VORIS 20110, version ab 01.01.2014 current, Bezug Beschl. LReg 25.6.2013. Note: the 'Anlage' wording is 'zu section 1', and section 7 (Inkrafttreten) itself not re-read; the in_force_from 2014-01-01 rests on the VORIS version date. No open-source criterion seen in the sections read."
+  },
+  {
+   "id": "DE-NI-ITN-BA",
+   "status": "confirmed",
+   "note": "VORIS URL opens (200). Section 2 Abs. 1-3 quotes match verbatim; section 13 Abs. 1-2 (in force 15.9.2019; 2014 Betriebsanweisung out of force at end of 14.9.2019) matches; RdErl. d. MI of 10.9.2019, 44.12-01911, Nds. MBl. S. 1342, Bezug Beschl. LReg 25.6.2013 (Nds. MBl. S. 242) and RdErl. 31.1.2014 confirmed. The statement that the Landesbetrieb is set up under section 26 LHO (section 1 of the BA) was not re-read; remaining sections not read."
+  },
+  {
+   "id": "DE-NI-VVLHO-7",
+   "status": "corrected",
+   "note": "VORIS page re-read (Zu § 7 sections 1.3, 2.1.2, 2.2.2, 2.2.4 match quotes). Correction: current version date is ab 01.12.2022 (VORIS version history; earlier version 01.01.2004-30.11.2022), so in_force_from set to 2022-12-01 (date of the current version, not of first adoption) and the provision text updated; open question on the version date narrowed to the text of section 7 LHO. Title is 'Verwaltungsvorschriften zur Landeshaushaltsordnung (VV-LHO)', VORIS 64100: confirmed."
+  },
+  {
+   "id": "DE-NI-KI-RDERL",
+   "status": "confirmed",
+   "note": "VORIS URL opens (200). Title, Gem. RdErl. of 7.5.2026 (02806-0106-6291/2021, Nds. MBl. 2026 Nr. 256), VORIS 20500, version ab 07.05.2026 current, 'Ausser Kraft am 1. Januar 2030 durch Nummer 9', Nr. 2.1 exemptions, Nr. 2.2, 4.1.6, 4.1.7, 5.6 all match. Absence of an open-source preference holds for Nr. 2, 4, 5 and the table of contents; sections 3, 6-9 not re-read. The VORIS full-text-search statement was not re-run."
+  },
+  {
+   "id": "DE-NI-LT-19-5734",
+   "status": "confirmed",
+   "note": "PDF URL opens (200). Drs. 19/7118 of 24.4.2025 (Unterrichtung), motion Drs. 19/4266, Beschluss 6.11.2024 Drs. 19/5734 reprinted; Nr. 2 sentence on the open-source service portal matches verbatim; Nr. 4 (consolidation) matches; government answer 'Zu 2' covers Geschaeftsprozessmanagement, eAkte and Serviceportal. The Beschluss text itself (19/5734) was read only as reprinted in 19/7118."
+  },
+  {
+   "id": "DE-NI-LT-19-10435",
+   "status": "confirmed",
+   "note": "PDF URL opens (200). Drs. 19/10435 of 21.4.2026, SPD and Gruene motion; Nr. 1, 2, 3, 4, 6, 8 wording matches verbatim; steno report 19/90 (29.4.2026) lists TOP 29 'Erste Beratung' with Ausschussueberweisung. Status 'pending' as of the sources read; whether it was adopted later is open (already in open_questions, not re-searched)."
+  },
+  {
+   "id": "DE-NI-LRH-2026-IT",
+   "status": "confirmed",
+   "note": "PDF URL opens (200). Drs. 19/11410, Unterrichtung of 26.8.2026 transmitting the Beratende Aeusserung under section 88 Abs. 2 LHO with the stated title; the quoted sentence on open-source (p. 5-6) and the four recommendations (p. 16-17: Beschaffungs-Reihenfolge, Souveraenitaets-Garantie, Interoperabilitaets-Pruefung, Cloud-Eignung und Open-Source als Standard) match. The reference to Jahresbericht 2026 S. 165 ff. is footnote 17; that report was not retrieved (already in open_questions). 'status in-force' for an advisory statement only means published and current."
+  },
+  {
+   "id": "DE-NI-LT-19-10284",
+   "status": "confirmed",
+   "note": "PDF URL opens (200). Drs. 19/10284, Kleine Anfrage 19/9883 (received 20.2.2026), answer of the MI (Inneres, Sport und Digitalisierung) of 26.3.2026: Vorbemerkung, answers 8, 11, 14 and the 2026-2030 answer (Frage 17, 'Zu a') match the quotes. The provision anonymises the named vendor ('incumbent proprietary products'); the document itself concerns Microsoft licences (the official title says so)."
+  },
+  {
+   "id": "DE-NI-KOAV-2022",
+   "status": "confirmed",
+   "note": "PDF URL on the party site opens (200). Coalition agreement SPD/Gruene 2022-2027 for the 19th Wahlperiode; the Serviceportal sentence (open source, central software administration) and the Green-IT procurement sentence match; no other open-source/'quelloffen'/'offene Standards' hit in the text (Open Data/Open Access only). Source remains a party-site copy."
+  },
+  {
+   "id": "DE-NI-ITSTRAT-2016",
+   "status": "corrected",
+   "note": "URL opens (200), 'Digitale Verwaltung 2025', 02.09.2016; quote on Niedersachsen-Client/OSS and data-centre remark match (pp. around the 'Niedersachsen-Client' passage). Correction: status changed from 'repealed' to 'in-force' because no repeal act exists and the 2030 strategy says large parts remain valid (section 6 Ausgangssituation); provision wording adjusted."
+  }
+ ],
+ "summary": "Verified 2026-12-28 against live URLs (HTTP 200 for each, text re-read from the pages/PDFs, some from copies saved 27/12). 13 instruments: 11 confirmed, 2 corrected, 0 unverifiable. Corrections: DE-NI-VVLHO-7 (current version date 2022-12-01 added, in_force_from set); DE-NI-ITSTRAT-2016 (status changed repealed -> in-force: no repeal act, 2030 strategy says large parts still valid). Not re-checked: the VORIS full-text-search absence claims, NDIG sections other than 1, 2, 3, 12, BA section 1, Beschluss Drs. 19/5734 original (read as reprint in 19/7118), top-level summary/practice (checked against instruments: consistent; openCoDE mention and Hannover strategy absence confirmed), searched/could_not_read entries (not re-run). The file looked complete; no item was left unfinished."
+}

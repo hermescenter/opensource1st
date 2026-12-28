@@ -1,0 +1,233 @@
+{
+ "country": "DE",
+ "unit": "Rheinland-Pfalz",
+ "consulted": "2026-12-27",
+ "instruments": [
+  {
+   "id": "DE-RP-EGOVG-25-29",
+   "title": "E-Government-Gesetz Rheinland-Pfalz (EGovGRP), §§ 1, 2, 25-29 (Basisdienste, IT-Standards, IT-Steuerung, IT-Kooperationsrat)",
+   "citation": "Landesgesetz zur Förderung der elektronischen Verwaltung in Rheinland-Pfalz of 15 October 2020, GVBl. 2020 Nr. 39 (26 October 2020), S. 573-581, BS 206-1; amended by Art. 8 of the Vierzehntes Rechtsbereinigungsgesetz of 22 December 2025 (GVBl. 2025 Nr. 28, S. 737 ff.; changes to § 1 Abs. 2 Nr. 8 (wording of the Beauftragte names) and § 33 (updates the cited purchasing Verwaltungsvorschrift to 'Auftragswesen in Rheinland-Pfalz vom 18. August 2021, MinBl. S. 91'); no change to §§ 10, 25-29)",
+   "type": "statute",
+   "binding": "binding",
+   "status": "in-force",
+   "in_force_from": "2020-10-27",
+   "url": "https://gvbl.rlp.de/fileadmin/gvbl/2020/GVBl._Nr._39_vom_26.10.2020.pdf",
+   "provision": "The act contains no open-source clause, no 'public money, public code' rule and no duty to compare alternatives before software is bought or built; the words Open Source do not occur (full gazette text read). What it does contain: § 1 Abs. 1: applies to the *Behörden des Landes, der Gemeinden und Gemeindeverbände* and other public-law bodies under Land supervision; § 1 Abs. 2 excludes among others schools and *Hochschulen*, hospitals, the Landtag administration, the Rechnungshof and the Sparkassen. § 2: 'ein konsequenter Ausbau von Zentralisierung und Standardisierung der IT-Strukturen' within available budget. § 25 Abs. 1: Land authorities provide their electronic infrastructures on their own responsibility, 'sollen' coordinate them with the ministry in charge of central IT steering 'zur ... Förderung der Interoperabilität', and 'sollen bei Planung, Einrichtung und Betrieb von elektronischen Verwaltungsinfrastrukturen zusammenwirken und sich diese wechselseitig zur öffentlichen Aufgabenerfüllung überlassen' (a sharing rule for infrastructures, not a software-reuse duty). § 25 Abs. 2-4: the Land provides central *Basisdienste* (nine listed, e.g. *Nutzerkonto*, *Antrags- und Prozessplattform*, *elektronische Bezahlplattform*) which Land authorities must use to fulfil §§ 3-7 and 12 and which are offered to the other authorities 'zur kostenfreien Mitnutzung'; § 25 Abs. 5: a central support unit is set up in the *Landesbetrieb Daten und Information*. § 26: IT-Planungsrat decisions on 'IT-Interoperabilitäts- oder IT-Sicherheitsstandards' must be complied with by the authorities in the IT systems they use once the deadline set in the decision has passed. § 27 Abs. 3: the *Beauftragte der Landesregierung für Informationstechnik* draws up the E-Government and IT strategy, the *Leitlinien für den Einsatz der Informationstechnik* and the *Grundsätze zur Standardisierung im IT-Bereich* (adopted by the Ministerrat) and develops an IT 'an Wirtschaftlichkeit und Interoperabilität ausgerichtet'. § 27 Abs. 4: when an *IT-Fachverfahren* is newly developed or substantially changed, the competent Land authority 'hat ... die Vorgaben der oder des Beauftragten der Landesregierung für Informationstechnik einzuhalten' and must inform the CIO early. § 28: *IT-Kooperationsrat Rheinland-Pfalz* (Land and municipalities), unanimous recommendations, among others on 'landesspezifischen IT-Interoperabilitäts- und IT-Sicherheitsstandards' and on mutually shared infrastructures. § 29 Abs. 1 Nr. 4 and Abs. 3 Nr. 5: powers to regulate technical standards by *Rechtsverordnung* and to issue *Verwaltungsvorschriften* with central standards for 'IT-Strukturen, -Verfahren und -Normen'. § 31: evaluation report to the Landtag by 31 December 2026. § 34 Nr. 4: in force the day after promulgation. The consolidated version on landesrecht.rlp.de could not be read (JavaScript application); the only later amendment found is the one cited.",
+   "official_language": "de",
+   "consulted": "2026-12-27",
+   "level": "region",
+   "unit": "Rheinland-Pfalz",
+   "verified": {
+    "date": "2026-12-28",
+    "verdict": "corrected",
+    "note": "Gazette PDF re-read (GVBl. 2020 Nr. 39 S. 573-582). Every quoted provision (§§ 1, 2, 25 Abs. 1-5, 26, 27 Abs. 3-4, 28, 29 Abs. 1 Nr. 4, Abs. 3 Nr. 5, 31, 34 Nr. 4) confirmed; nine Basisdienste confirmed; no 'Open Source' in text. Amendment: Art. 8 of the 14th Rechtsbereinigungsgesetz (GVBl. 2025 Nr. 28 S. 739) confirmed, but the § 33 change is not merely editorial: it replaces the reference to the VV of 24 April 2014 with the VV Auftragswesen of 18 Aug 2021 (MinBl. S. 91); citation corrected. Consolidated text still unread (as stated)."
+   }
+  },
+  {
+   "id": "DE-RP-EGOVG-10",
+   "title": "E-Government-Gesetz Rheinland-Pfalz (EGovGRP), § 10 Optimierung von Verwaltungsabläufen",
+   "citation": "EGovGRP of 15 October 2020, GVBl. 2020 S. 573 (576), § 10 with § 34 Nr. 2",
+   "type": "statute",
+   "binding": "binding",
+   "status": "in-force",
+   "in_force_from": "2026-01-01",
+   "url": "https://gvbl.rlp.de/fileadmin/gvbl/2020/GVBl._Nr._39_vom_26.10.2020.pdf",
+   "provision": "§ 10 Abs. 1 Satz 3: 'Verwaltungsabläufe, die erstmals zu wesentlichen Teilen elektronisch unterstützt werden, sind vor Einführung der informationstechnischen Systeme unter Nutzung angemessener und fachlich anerkannter Methoden zu dokumentieren, zu analysieren und zu optimieren.' Abs. 2: this may be omitted where legal provisions or other compelling reasons stand in the way 'oder ein nicht vertretbarer wirtschaftlicher Aufwand verursacht wird'; 'Die Gründe für ein Absehen von den Maßnahmen sind zu dokumentieren.' Abs. 3: applies also to every substantial change of the processes or of the IT systems used. Addressees: *Behörden des Landes* only. This is a process-analysis duty before an IT system is introduced (with a documented comply-or-explain exception), not a comparison of software alternatives or licence models. § 34 Nr. 2 postponed its entry into force to 1 January 2026.",
+   "official_language": "de",
+   "consulted": "2026-12-27",
+   "level": "region",
+   "unit": "Rheinland-Pfalz",
+   "verified": {
+    "date": "2026-12-28",
+    "verdict": "confirmed",
+    "note": "§ 10 Abs. 1 Satz 3, Abs. 2, Abs. 3 quoted correctly against the gazette; § 34 Nr. 2 sets 1 Jan 2026; addressees Behörden des Landes confirmed."
+   }
+  },
+  {
+   "id": "DE-RP-ODG-9",
+   "title": "Offene-Daten-Gesetz Rheinland-Pfalz (ODGRP), § 9 Offene Gestaltung",
+   "citation": "Landesgesetz zur Bereitstellung offener Daten der Behörden des Landes Rheinland-Pfalz of 22 December 2025, GVBl. 2025 Nr. 28 (29 December 2025), S. 735-737",
+   "type": "statute",
+   "binding": "binding",
+   "status": "in-force",
+   "in_force_from": "2026-01-01",
+   "url": "https://gvbl.rlp.de/fileadmin/gvbl/2025/GVBl.Nr._28_vom_29.12.2025.pdf",
+   "provision": "§ 9: 'Die Behörden des Landes sollen die Anforderungen an die Bereitstellung von Daten im Sinne des § 4 Abs. 1 bereits frühzeitig berücksichtigen bei: 1. der Optimierung von Verwaltungsabläufen gemäß § 10 des E-Government-Gesetzes Rheinland-Pfalz ..., 2. dem Abschluss von vertraglichen Regelungen zur Erhebung oder Verarbeitung der Daten sowie 3. bei der Beschaffung von informationstechnischen Systemen für die Speicherung und Verarbeitung der Daten.' An open-data-by-design duty (*sollen*) that reaches IT procurement and contracts; it concerns data, not source code. § 1 Abs. 1: Land authorities only (municipalities may take part voluntarily). § 14: in force on the first day of the calendar month following promulgation.",
+   "official_language": "de",
+   "consulted": "2026-12-27",
+   "level": "region",
+   "unit": "Rheinland-Pfalz",
+   "verified": {
+    "date": "2026-12-28",
+    "verdict": "confirmed",
+    "note": "GVBl. 2025 Nr. 28 (29 Dec 2025): ODGRP of 22 Dec 2025, § 9 text exact, § 14 in force first day of month after promulgation = 1 Jan 2026; law ends on p. 737."
+   }
+  },
+  {
+   "id": "DE-RP-VV-BESCHAFFUNG-2024",
+   "title": "Verwaltungsvorschrift 'Öffentliches Beschaffungswesen in Rheinland-Pfalz' (central purchasing; Landesbetrieb Daten und Information as central purchasing body for ICT)",
+   "citation": "Verwaltungsvorschrift des Ministeriums für Wirtschaft, Verkehr, Landwirtschaft und Weinbau, des Ministeriums der Finanzen und des Ministeriums für Arbeit, Soziales, Transformation und Digitalisierung of 5 September 2024 (MWVLW 8106), MinBl. 2024 Nr. 13 (22 October 2024), S. 253-257",
+   "type": "guideline",
+   "binding": "binding-central-only",
+   "status": "in-force",
+   "in_force_from": "2024-10-23",
+   "url": "https://mwvlw.rlp.de/fileadmin/08/Startseite/Dateien/VV_OEffentliches_Beschaffungswesen.pdf",
+   "provision": "Internal administrative rule for the Land administration (Nr. 1); not applicable to the *Hochschulen* and to security-sensitive procurement. Nr. 3 and 3.2: central purchasing bodies exist at three *Landesbetriebe*; 'Dem LDI obliegt die Durchführung von Vergabeverfahren für Liefer- und Dienstleistungen nach der Unterschwellenvergabeordnung und der Vergabeverordnung für die Bereiche Informations- und Kommunikationstechnik'; the LDI also operates the *Vergabemarktplatz*, the *Vergabemanagementsystem* and the ordering platform *Kaufhaus des Landes (KdL-rlp)*. Nr. 4.1: the central bodies determine cross-departmental demand, 'harmonisieren die unterschiedlichen Bedarfe und standardisieren die Liefer- und Dienstleistungen'. Nr. 5.1: standard demand is bought through framework agreements observing 'die Grundsätze der Wirtschaftlichkeit und Sparsamkeit im Sinne des § 7 der Landeshaushaltsordnung'; a *Nutzerbeirat* of the ministries decides which demands are tendered centrally; authorities of the direct Land administration must cover their demand from these contracts and 'Die festgelegten Standards sind für die Bedarfsdeckung der Bedarfsträger ... verbindlich'. Nr. 5.2-5.5: exceptions (*Spezialbedarf* bought by the authority itself, with three months' notice to the central body above EU thresholds; urgent purchases; joint federal/Länder procedures; cases where central purchasing is uneconomic under § 7 LHO). Nr. 6: authorities must check that the need is 'unabweisbar' and 'Die Bedarfsbeschreibung ist hersteller-, artikel- und wettbewerbsneutral zu formulieren.' Nr. 2.2: municipalities and Land-owned entities may join by agreement (clarified by a ministry circular of March 2025 for bodies of the indirect Land administration). No provision on open source, open standards, source-code rights, reuse or exit; sustainability is the only qualitative purchasing goal named (Nr. 5.1). Nr. 9: in force the day after publication; replaces the VV of 24 April 2014 (MinBl. S. 48). Text read in the Ministerialblatt issue as distributed on the ministry's website.",
+   "official_language": "de",
+   "consulted": "2026-12-27",
+   "level": "region",
+   "unit": "Rheinland-Pfalz",
+   "verified": {
+    "date": "2026-12-28",
+    "verdict": "confirmed",
+    "note": "MinBl. 2024 Nr. 13 (22 Oct 2024) S. 253 re-read: VV of 5 Sept 2024 (MWVLW 8106); scope (Land administration, Hochschulen excluded), Nr. 3.2 LDI ICT, Nr. 5.1 Wirtschaftlichkeit/§ 7 LHO and binding standards, Nr. 5.2-5.5 exceptions (three months' notice), unabweisbar and vendor-neutral demand description (Bedarfsträger section), in-force next day and replacement of the VV of 24 Apr 2014 (as amended 18 Aug 2021) confirmed; no open-source text. Section numbering for the 'unabweisbar'/'wettbewerbsneutral' passage (cited as Nr. 6) and the March 2025 circular not re-checked."
+   }
+  },
+  {
+   "id": "DE-RP-KOAV-2026",
+   "title": "Koalitionsvertrag 2026-2031 between CDU and SPD Rheinland-Pfalz, chapter 'Digitalisierung', section 'Digitale Souveränität stärken' (lines 986-1018)",
+   "citation": "'Gemeinsame Verantwortung für ein starkes Rheinland-Pfalz. Koalitionsvertrag zwischen CDU und SPD Rheinland-Pfalz 2026-2031' (PDF dated 30 April 2026), lines 986-1018",
+   "type": "policy",
+   "binding": "policy",
+   "status": "in-force",
+   "in_force_from": null,
+   "url": "https://biotech.rlp.de/fileadmin/biotech/Downloads/rlp_Koalitionsvertrag_2026-2031.pdf",
+   "provision": "Political programme of the governing parties, not a legal rule. Lines 987-991: a *ressortübergreifende Strategie zur Digitalen Souveränität* is to become the basis for measures in the Land administration. Lines 992-997: 'Wir wollen die digitale Souveränität konsequent durch den ebenenübergreifenden Einsatz offener Schnittstellen, offener Standards und den gezielten Ausbau von Open-Source-Lösungen stärken. Open Source verstehen wir als strategisches Instrument ... und wollen sie bei der Auswahl und Entwicklung von IT-Systemen grundsätzlich bevorzugt berücksichtigen.' Lines 998-1003: cloud infrastructure to follow cross-Länder standards; European cloud providers 'wo es wirtschaftlich geboten und zulässig ist'. Lines 1004-1007: 'Im Bereich der IT-Arbeitsplätze streben wir die Ablösung von bestehenden proprietären IT-Arbeitsplatzlösungen an', open-source products to be advanced quickly, and the Land 'werden dem Zentrum für digitale Souveränität der Öffentlichen Verwaltung (ZenDiS) beitreten'. Lines 1008-1018: the LDI remains 'der zentrale IT-Dienstleister der Landesverwaltung'; IT development resources are to be bundled there. No implementing act (statute, Verwaltungsvorschrift or Ministerrat decision) giving effect to the 'grundsätzlich bevorzugt' formula was found. Copy read on a Land government subdomain (rlp.de); the date of signature was not verified.",
+   "official_language": "de",
+   "consulted": "2026-12-27",
+   "level": "region",
+   "unit": "Rheinland-Pfalz",
+   "verified": {
+    "date": "2026-12-28",
+    "verdict": "confirmed",
+    "note": "PDF re-read (101 pp., created 30 Apr 2026): section 'Digitale Souveränität stärken' (numbered lines 987-1007) and LDI paragraph (1008 ff.) match the quotes verbatim, incl. 'grundsätzlich bevorzugt berücksichtigen', ZenDiS accession and replacement of proprietary workplace solutions. Signature date and implementation still unverified, as stated."
+   }
+  },
+  {
+   "id": "DE-RP-DIGSTRAT-2026",
+   "title": "Digitalstrategie für das Land Rheinland-Pfalz 2026/2027 ('Wir vernetzen Land und Leute'), Handlungsfeld 'Zukunftsfähigkeit des Staates sicherstellen', pp. 51-53",
+   "citation": "Landesregierung Rheinland-Pfalz, Digitalstrategie für das Land Rheinland-Pfalz 2026/2027, published by the Ministerium für Arbeit, Soziales, Transformation und Digitalisierung (PDF created 11 December 2025), 89 pages",
+   "type": "policy",
+   "binding": "policy",
+   "status": "in-force",
+   "in_force_from": null,
+   "url": "https://mastd.rlp.de/fileadmin/06/Service/Publikationen/Digitalisierung/RLP_Digitalstrategie2026-2027_bf.pdf",
+   "provision": "Government strategy, self-binding at most. P. 51: 'Wir möchten die Verringerung bzw. einen bewussten Umgang mit den Abhängigkeiten zwischen der Verwaltung und privaten IT-Anbietern erreichen, u. a. durch die vorrangige Beschaffung von Open-Source-Lösungen sowie die Befähigung der Mitarbeitenden'; the Land will 'Kriterien und Prozesse für IT-Beschaffungen strategisch weiter[entwickeln]' and standardise the Land IT under a common *IT-Architekturrichtlinie*; the *rlp-Cloud 2.0* is described as 'eine eigene souveräne Cloud auf Basis von Open-Source-Technologie' operated by the LDI, alongside a proof of concept for a German hyperscaler cloud. P. 52 (milestones): a binding *Cloud-Governance* by end of 2026; 'Anforderungen für einen Betrieb von Fachanwendungen in der rlp-Cloud 2.0 sind definiert (Cloud-First-Policy) und werden für neu zu beschaffende oder neu zu entwickelnde Fachanwendungen bei Ausschreibungen berücksichtigt'; a *Cloud Center of Excellence* at the LDI by end of 2027. P. 53: 'Bis Anfang 2027 ist eine Analyse der Abhängigkeiten inkl. Risikoeinschätzung und Darstellung von Vor- und Nachteilen des Status Quo und möglicher Alternativen abgeschlossen'; by end of 2027 a proof of concept for the *Souveräner Arbeitsplatz* with 300 users. Governance chapter: the *IT-Ressortrunde* acts as *IT-Standardisierungsboard* of the Land administration. The strategy was issued before the 2026 change of government; whether the new government has confirmed it was not verified. The *IT-Architekturrichtlinie* and the purchasing criteria themselves were not found in published form.",
+   "official_language": "de",
+   "consulted": "2026-12-27",
+   "level": "region",
+   "unit": "Rheinland-Pfalz",
+   "verified": {
+    "date": "2026-12-28",
+    "verdict": "confirmed",
+    "note": "PDF re-read (89 pp., created 11 Dec 2025, publisher Ministerium für Arbeit, Soziales, Transformation und Digitalisierung): all quotes confirmed on pp. 51-53 (vorrangige Beschaffung von Open-Source-Lösungen, rlp-Cloud 2.0 on open-source technology, Cloud-Governance by end 2026, Cloud-First-Policy, Cloud CoE end 2027, dependency analysis by early 2027, Souveräner Arbeitsplatz PoC with 300 users, IT-Ressortrunde as IT-Standardisierungsboard). Whether the new government confirmed it remains unverified."
+   }
+  },
+  {
+   "id": "DE-RP-LT-18-3251",
+   "title": "Answer of the Land government to the Kleine Anfrage 'Digitale Souveränität: Einsatz von Open-Source-Software'",
+   "citation": "Landtag Rheinland-Pfalz, Drucksache 18/3251 of 17 May 2022 (answer of the Ministerium für Arbeit, Soziales, Transformation und Digitalisierung to Drucksache 18/3058)",
+   "type": "other",
+   "binding": "policy",
+   "status": "in-force",
+   "in_force_from": null,
+   "url": "https://dokumente.landtag.rlp.de/landtag/drucksachen/3251-18.pdf",
+   "provision": "Parliamentary answer (statement of government position and facts, not a rule). Zu 1: of about 570 standard applications in the Land administration 'sind rund 130 Anwendungen Open-Source. Dies entspricht rund 22 Prozent' (up to 50 per cent in individual authorities). Zu 2: 'Daneben empfiehlt es sich, grundsätzlich bei der Einführung neuer Software Open-Source-Lösungen mit zu betrachten und vorrangig einzusetzen. Dies gilt für Anwendungen im Serverbereich, im Bereich der Betriebssysteme oder der Büro-Software. Hierbei sind fachliche, technische, sicherheitstechnische und wirtschaftliche Faktoren zu berücksichtigen ... Die Wirtschaftlichkeit ist insbesondere in den Fällen umfänglich zu prüfen, in denen Anwendungen stark mit anderen Anwendungen verknüpft sind.' Zu 3-4: implementation is tied to the IT-Planungsrat's 'Strategie zur Stärkung der Digitalen Souveränität für die IT der Öffentlichen Verwaltung' (Beschluss 2021/09): the *Souveräner Arbeitsplatz*, the *Deutsche Verwaltungscloud* and the federal open-source code platform, on which the justice department had published two applications (*EGVP-Adressbuch*, *EGVP-Enterprise-Receiver*). Zu 5: open source is welcomed 'in allen Bereichen, in denen dies technisch möglich, sinnvoll und wirtschaftlich ist'; the cost of dissolving dependencies must be included 'in der Überprüfung der Wirtschaftlichkeit'. The wording is a recommendation ('empfiehlt es sich'); no instruction to the authorities is cited. The Landtag document server timed out from the research host; the document was read in the Internet Archive capture of this official URL (capture of 13 December 2026).",
+   "official_language": "de",
+   "consulted": "2026-12-27",
+   "level": "region",
+   "unit": "Rheinland-Pfalz",
+   "verified": {
+    "date": "2026-12-28",
+    "verdict": "confirmed",
+    "note": "Read via web.archive.org (direct curl to dokumente.landtag.rlp.de timed out, HTTP 000): Drucksache 18/3251 of 17.05.2022, answer to Drucksache 18/3058; about 570 standard applications, about 130 open source = 22 per cent, up to 50 per cent in individual authorities, 'empfiehlt es sich ... mit zu betrachten und vorrangig einzusetzen', EGVP applications, Wirtschaftlichkeit passages all confirmed. Zu-number attributions (Zu 1, 2, 3-4, 5) not individually re-checked."
+   }
+  },
+  {
+   "id": "DE-RP-LT-18-5031",
+   "title": "Entschließungsantrag 'Querschnittsaufgabe Digitalisierung weiterhin kraftvoll und sicher vorantreiben' (budget 2023/2024)",
+   "citation": "Landtag Rheinland-Pfalz, Drucksache 18/5031 of 16 December 2022, motion for a resolution of the parliamentary groups SPD, BÜNDNIS 90/DIE GRÜNEN and FDP on the Landeshaushaltsgesetz 2023/2024 (Drucksache 18/4300)",
+   "type": "other",
+   "binding": "policy",
+   "status": "pending",
+   "in_force_from": null,
+   "url": "https://dokumente.landtag.rlp.de/landtag/drucksachen/5031-18.pdf",
+   "provision": "Part II ('Der Landtag begrüßt'), indent: 'dass die Nutzung von Open-Source-Lösungen verstärkt wird – für mehr digitale Souveränität in unserem Land'. A statement of support, with no instruction on procurement; Part III (requests to the government) does not mention open source. Tabled by the then governing majority; the vote (plenary record) was not read, hence status 'pending' in the sense of 'adoption not verified'. Read in the Internet Archive capture of this official URL (capture of 14 December 2026) because the Landtag document server timed out.",
+   "official_language": "de",
+   "consulted": "2026-12-27",
+   "level": "region",
+   "unit": "Rheinland-Pfalz",
+   "verified": {
+    "date": "2026-12-28",
+    "verdict": "confirmed",
+    "note": "Read via web.archive.org (direct access not tried again): Drucksache 18/5031 of 16.12.2022 (zu Drs. 18/4300), motion of SPD, BÜNDNIS 90/DIE GRÜNEN and FDP. Part II 'Der Landtag begrüßt' contains the open-source indent verbatim; Part III has no open-source item. Content confirmed; adoption of the motion not checked, so status 'pending' remains a placeholder."
+   }
+  },
+  {
+   "id": "DE-RP-KOAV-2021",
+   "title": "Koalitionsvertrag 2021-2026 (SPD, BÜNDNIS 90/DIE GRÜNEN, FDP), section 'Open Source' (pp. 96-97)",
+   "citation": "'Zukunftsvertrag Rheinland-Pfalz – 2021 bis 2026. Koalition des Aufbruchs und der Zukunftschancen', coalition agreement of SPD, BÜNDNIS 90/DIE GRÜNEN and FDP, pp. 96-97",
+   "type": "policy",
+   "binding": "policy",
+   "status": "repealed",
+   "in_force_from": null,
+   "url": "https://biotech.rlp.de/fileadmin/biotech/Downloads/rlp_Koalitionsvertrag2021-2026.pdf",
+   "provision": "Expired political programme of the previous government (legislative period ended 2026), kept for history. 'Unser Ziel ist eine transparente und digital souveräne Verwaltung ... Dem Einsatz quelloffener Software (Open Source) kommt dabei eine Schlüsselfunktion zu. Um dieses Ziel zu erreichen, muss der Fokus der Ausschreibungen in allen geeigneten Bereichen auf der Einführung und Weiterentwicklung von Open Source-Software liegen.' Staff training on open source; at the same time the coalition wanted to keep access to 'marktübliche und perfomante kommerzielle Software'. The status 'repealed' is used for 'superseded by the 2026-2031 agreement'. Copy read on a Land government subdomain (rlp.de).",
+   "official_language": "de",
+   "consulted": "2026-12-27",
+   "level": "region",
+   "unit": "Rheinland-Pfalz",
+   "verified": {
+    "date": "2026-12-28",
+    "verdict": "confirmed",
+    "note": "PDF re-read (190 pp.): section 'Open Source' quoted correctly (spans pp. 95/96-97 of the PDF; quote and the caveat on commercial software confirmed). Note: status 'repealed' is a schema stand-in for 'expired/superseded'; the document is a political programme, not a legal act."
+   }
+  }
+ ],
+ "summary": "Rheinland-Pfalz has no statutory open-source priority, no 'public money, public code' rule and no software-specific comparative assessment duty: the E-Government-Gesetz Rheinland-Pfalz of 2020 (read in full in the gazette) does not mention open source. What binds before software is bought or built is indirect: IT-Planungsrat interoperability standards (§ 26 EGovGRP), the CIO's requirements for new or substantially changed *IT-Fachverfahren* (§ 27 Abs. 4), a duty to document, analyse and optimise the process before an IT system is introduced (§ 10, in force since 1 January 2026, comply or document), open-data-by-design in IT procurement (§ 9 ODGRP, since 1 January 2026), the general economy rule of § 7 LHO, and central ICT purchasing through the Landesbetrieb Daten und Information with vendor-neutral demand descriptions (Verwaltungsvorschrift of 5 September 2024). Open-source preference exists only as policy: the Digitalstrategie 2026/2027 ('vorrangige Beschaffung von Open-Source-Lösungen', Cloud-First-Policy for new Fachanwendungen) and the CDU/SPD coalition agreement 2026-2031 (open source 'grundsätzlich bevorzugt berücksichtigen', replacing proprietary workplace solutions, joining ZenDiS). No city-level rule could be verified in an official source; a 2023 joint council motion in Mainz for an open-source priority was found only on a party website.",
+ "practice": "Published evidence of application is thin. (1) Drucksache 18/3251 (May 2022): about 130 of about 570 standard applications of the Land administration (22 per cent) were open source; the justice department had published two applications on the federal open-source code platform. (2) Vorlage 18/3479 (speaking note of the digital ministry for the Landtag committee on digitalisation, 9 February 2023, on the CDU motion 'Digitale Souveränität in Rheinland-Pfalz sicherstellen', Vorlage 18/3081; https://dokumente.landtag.rlp.de/landtag/vorlagen/3479-V-18.pdf, read via the Internet Archive): the Land took part in piloting that platform, signed the Länder declaration of intent on the *Souveräner Arbeitsplatz* and committed to contribute on file sharing, learning management and video conferencing; no Land-specific rule is mentioned. (3) Digitalstrategie 2026/2027 and its 2025 evaluation report (https://mastd.rlp.de/fileadmin/digital-rlp/Digitalstrategie/Dokumente/RLP_digital_evaluation_2025.pdf): the rlp-Cloud 2.0 is being built by the LDI on open-source technology; the dependency analysis with comparison of alternatives is due only in early 2027, i.e. it does not yet exist. (4) No published software assessments (Wirtschaftlichkeitsuntersuchungen comparing open-source and proprietary options), no Land software catalogue or reuse register, and no Rechnungshof report on open source or lock-in were found (searched: rechnungshof.rlp.de via web search for Jahresberichte with 'Software', 'Lizenzen', 'Open Source'; only reports on the E-Akte 2021 and on an ERP system at another Landesbetrieb 2022 surfaced and were not read). (5) The government declaration of 16 June 2026 (https://www.rlp.de/fileadmin/02/Ministerpraesident/20260616_Regierungserklaerung_Gordon_Schnieder.pdf) contains no mention of open source (full-text search of the PDF). (6) Mainz: the city's digital strategy 'mainzDIGITAL' and its progress report of April 2025 (mainz.de) contain no open-source or sovereignty commitment; the report only names one open-source application as a possible basis for a citizen-service app. Absence of evidence, not evidence of absence.",
+ "open_questions": [
+  "Consolidated text of the EGovGRP and of the Landeshaushaltsordnung (§ 7 LHO, Wirtschaftlichkeitsuntersuchungen, and its Verwaltungsvorschriften) on landesrecht.rlp.de could not be read (JavaScript application; the JSON API answers 'security_notAuthenticated'). Verify in a browser that no amendment after the Vierzehntes Rechtsbereinigungsgesetz of 22 December 2025 added an open-source or open-standards clause, and quote § 7 LHO and VV-LHO from the official database.",
+  "Mainz (level city): a joint motion of the council groups BÜNDNIS 90/DIE GRÜNEN, SPD and FDP 'Digitale Souveränität stärken - Vorrang für Open-Source-Software' (headed 'Sitzung des Stadtrates am 11. Oktober 2023'; seven points: tenders oriented to open standards and interoperability, an award-criterion bonus for open-source products, an obligation to set out open-source alternatives and a migration path in every committee paper on software purchases or licence renewals, selection processes that keep a later switch possible, anchoring in the digital strategy, regular reporting, a sovereign workplace concept) was found only on a party website (https://spd-mainz.de/wp-content/uploads/2023-10-17_Antrag_Open_Source.pdf, secondary). It is not on the agendas of the council sessions of 11 October 2023 and 29 November 2023 in the official council information system (bi.mainz.de), whose full-text search returned an error. Find the Vorlage number, the session and the vote; if adopted it is the only city rule in the Land with a pre-purchase comparison duty.",
+  "Has the Land actually joined ZenDiS and adopted the 'ressortübergreifende Strategie zur Digitalen Souveränität' announced in the 2026-2031 coalition agreement? No Ministerrat decision, press release or Landtag paper of the 19th legislative period was found.",
+  "The Leitlinien für den Einsatz der Informationstechnik, the Grundsätze zur Standardisierung im IT-Bereich (§ 27 Abs. 3 EGovGRP), the IT-Architekturrichtlinie, the Cloud-First-Policy requirements and the 'Kriterien und Prozesse für IT-Beschaffungen' named in the Digitalstrategie 2026/2027 were not found in published form; ask the ministry in charge of digitalisation or search the Ministerialblatt (no online index was found; individual MinBl. issues are hosted on scattered rlp.de sites).",
+  "Landesgesetz über die Errichtung des Landesbetriebs Daten und Information of 16 December 2002 (GVBl. S. 496), amended by § 32 EGovGRP: the statutory mandate of the LDI was not read (the online gazette archive starts in 2004; legal database unreadable). Check whether Land authorities are obliged to use the LDI and whether the announced conversion into a 'Landesbetrieb Digitales' has been enacted.",
+  "Evaluation report on the EGovGRP due to the Landtag by 31 December 2026 (§ 31): not found; it may contain statements on standards and software choice.",
+  "Adoption of the resolution in Drucksache 18/5031 and the fate of the CDU motion Vorlage 18/3081 were not checked in the plenary and committee records (Landtag document server timed out).",
+  "Ludwigshafen, Koblenz, Trier and Kaiserslautern: web searches found no council resolution or strategy on open source; their council information systems were not searched directly."
+ ],
+ "searched": [
+  "gvbl.rlp.de (official gazette archive): GVBl. 2020 Nr. 39 (EGovGRP, full text), GVBl. 2025 Nr. 28 (ODGRP, Vierzehntes Rechtsbereinigungsgesetz), archive index pages 2020-2025",
+  "landesrecht.rlp.de (official legal database): document jlr-EGovGRPrahmen and permalink; not readable without JavaScript",
+  "dokumente.landtag.rlp.de (Landtag documents; reachable only through web.archive.org captures): Drucksachen 18/3251, 18/5031, 18/2775, 18/13151, Vorlage 18/3479",
+  "mwvlw.rlp.de: VV Öffentliches Beschaffungswesen (MinBl. 2024 S. 253), circular of March 2025, introductory letter of 31 August 2021 to the VV Öffentliches Auftragswesen",
+  "mastd.rlp.de / digital.rlp.de: Digitalstrategie 2026/2027, evaluation report 2025, 'RLP digital 2023 kompakt' (no open-source passage found by full-text search)",
+  "rlp.de / biotech.rlp.de: coalition agreements 2021-2026 and 2026-2031, government declaration of 16 June 2026, Gesamtbilanz der Landesregierung 2021-2026 (no open-source passage)",
+  "upload-tpp.rlp.de (transparency platform): cabinet note on the EGovGRP draft",
+  "bi.mainz.de (Mainz council information system): calendar October-December 2023, agendas of the Stadtrat sessions of 11 October and 29 November 2023 and of the Haupt- und Personalausschuss of 22 November 2023, full-text search (error); mainz.de: mainzDIGITAL strategy and Sachstandsbericht April 2025",
+  "Web search queries: 'E-Government-Gesetz Rheinland-Pfalz EGovGRP offene Standards Open Source'; 'Rheinland-Pfalz Open Source Strategie Landesverwaltung digitale Souveränität Landtag Antrag Drucksache'; 'Koalitionsvertrag Rheinland-Pfalz 2026 Open Source digitale Souveränität'; 'Verwaltungsvorschrift Öffentliches Auftragswesen/Beschaffungswesen Rheinland-Pfalz Landesbetrieb Daten und Information'; 'Rechnungshof Rheinland-Pfalz Jahresbericht IT Software Lizenzen Open Source'; 'Rheinland-Pfalz ZenDiS Beitritt 2026 openDesk Souveräner Arbeitsplatz Ministerrat'; 'Landtag Rheinland-Pfalz 19. Wahlperiode Open Source digitale Souveränität'; 'Stadtrat Mainz / Ludwigshafen / Koblenz / Trier / Kaiserslautern Open Source Antrag Beschluss Public Money Public Code'; 'Mainz Stadtrat Digitale Souveränität stärken Vorrang für Open-Source-Software'"
+ ],
+ "could_not_read": [
+  {
+   "url": "https://landesrecht.rlp.de/bsrp/document/jlr-EGovGRPrahmen",
+   "tried": "curl with browser User-Agent returns only the JavaScript application shell; permalink https://landesrecht.rlp.de/perma?d=jlr-EGovGRPrahmen redirects to the same shell; POST to /jportal/wsrest/recherche3/init answers 'security_notAuthenticated'. No headless browser used (session rule). The promulgated text was read in the gazette instead; the same blocks § 7 LHO and the LDI-Errichtungsgesetz."
+  },
+  {
+   "url": "https://dokumente.landtag.rlp.de/landtag/drucksachen/3251-18.pdf",
+   "tried": "curl (timeout, HTTP 000) and WebFetch (timeout 60 s) for every document on dokumente.landtag.rlp.de (3251-18, 5031-18, 13151-18, vorlagen/3479-V-18); read instead through web.archive.org captures of the same official URLs dated 13-14 December 2026. Plenary records with the votes were not attempted."
+  },
+  {
+   "url": "https://bi.mainz.de/suchen01.php?smcrecherche=7020",
+   "tried": "POST of the full-text search form (keyword 'Open-Source-Software') returns 'ERROR 2131'; the document list vo0040.php returns no results; the motion was not on the agendas of the sessions opened (si0057.php?__ksinr=4104, 4105, 4124). Official copy of the Mainz open-source motion therefore not found; only the party-site copy was read."
+  },
+  {
+   "url": "https://gvbl.rlp.de/online-archiv",
+   "tried": "The online gazette archive starts in 2004 (and has no index page for 2020; issue links for 2020 were found on the page /online-archiv/2022-1), so the Landesgesetz über die Errichtung des Landesbetriebs Daten und Information of 16 December 2002 (GVBl. S. 496) is not available there."
+  },
+  {
+   "url": "https://bibliothek.mainz.de/www.mainz.de/medien/internet/downloads/mainzDIGITAL-Sachstandsbericht_April-2025.pdf",
+   "tried": "HTTP 404; the same report was read at https://www.mainz.de/medien/internet/downloads/mainzDIGITAL-Sachstandsbericht_April-2025.pdf."
+  }
+ ],
+ "verification_report": "2026-12-28: 9/9 instruments checked against the sources (gazette PDFs, Ministerialblatt, coalition agreements, Digitalstrategie, Landtag papers via web.archive.org). confirmed 8, corrected 1, unverifiable 0. Only correction: the description of Art. 8 of the 14th Rechtsbereinigungsgesetz (the § 33 EGovGRP change updates the cited purchasing VV, not merely editorial); the file's other claims matched. Not re-checked: the 'practice' items not tied to an instrument (Vorlage 18/3479, evaluation report 2025, government declaration, Mainz material), the March 2025 ministry circular, plenary votes, signature date of the 2026 coalition agreement. Consolidated texts on landesrecht.rlp.de remain unread, as the file already states."
+}

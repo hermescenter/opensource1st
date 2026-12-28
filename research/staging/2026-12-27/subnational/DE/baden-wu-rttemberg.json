@@ -1,0 +1,385 @@
+{
+ "country": "DE",
+ "unit": "Baden-Württemberg",
+ "consulted": "2026-12-27",
+ "instruments": [
+  {
+   "id": "DE-BW-EGOVG",
+   "title": "E-Government-Gesetz Baden-Württemberg (EGovG BW), §§ 1, 15, 17, 19, 21, 23, 24",
+   "citation": "Gesetz zur Förderung der elektronischen Verwaltung des Landes Baden-Württemberg of 17 December 2015 (GBl. 2015 S. 1191); version read: consolidated text as of 2 January 2023 (last change then: Art. 3 of the Act of 4 February 2021, GBl. S. 182, 190); later amended in 2025 (see DE-BW-BITBWG-2025 and DE-BW-EGOVG-AEND-2025)",
+   "type": "statute",
+   "binding": "binding",
+   "status": "in-force",
+   "in_force_from": "2016-01-01",
+   "url": "https://www.landesrecht-bw.de/perma?a=EGovG_BW",
+   "official_language": "de",
+   "consulted": "2026-12-27",
+   "provision": "No open-source clause and no duty to compare alternatives before buying software. What the Act does contain: § 1(1) scope = *Behörden des Landes, der Gemeinden und Gemeindeverbände* and other public-law bodies under Land supervision (§ 1(3) excludes e.g. public schools, hospitals and the tax administration altogether; § 1(2) only disapplies the Land-only rules for e.g. district offices and state universities). § 15(1): Land, municipalities and other bodies may let each other use *E-Government-Dienste* (*zur Nutzung überlassen*); § 15(2): Land authorities meet their § 2(1)-(2) and § 3(1)-(2) duties through the *Dienstleistungsportal des Landes* and use its central services; § 15(3): municipalities and other bodies meet only their § 3(1) duties through the portal, and the Land makes the portal available for the rest. § 17: IT interoperability and IT security standards adopted as binding by the *IT-Planungsrat* must be complied with by the authorities in the systems they use, after the deadline set in the decision. § 19(1)-(2): the *Beauftragte/r der Landesregierung für Informationstechnologie* (CIO) is responsible for the E-Government and IT strategy; planning of the IT implementation of Land projects requires the CIO's *Einvernehmen*. § 21 Nr. 1: the *IT-Rat Baden-Württemberg* adopts, on the CIO's proposal, the *IT-Standards des Landes*. § 23(3) Nr. 3-4: the *IT-Kooperationsrat* (Land, municipal associations, Komm.ONE) is involved in shared E-Government infrastructures and Land-specific interoperability standards. § 24(2): the *IT-Standards des Landes* are issued by the Innenministerium as a *Verwaltungsvorschrift* in agreement with the IT-Rat (see DE-BW-VWV-IT-STANDARDS). Reading note: the official portal landesrecht-bw.de serves the text only through JavaScript; the text was read from the Internet Archive capture of the official portal's full-text view dated 2 January 2023 (web.archive.org/web/20230102143849/https://www.landesrecht-bw.de/jportal/?quelle=jlink&query=EGovG+BW&psml=bsbawueprod.psml&max=true&aiz=true). Section numbers after the 2025 amendment were not re-checked against a consolidated version.",
+   "level": "region",
+   "unit": "Baden-Württemberg",
+   "verified": {
+    "date": "2026-12-28",
+    "verdict": "corrected",
+    "note": "Re-read the archived consolidated text (2 Jan 2023) and checked live perma URL (redirects to official portal). Section numbers 1,15,17,19(1)-(2),21 Nr.1,23(3) Nr.3-4,24(2) confirmed. Corrected: exclusions in section 1(2) apply only to Land-only rules (not a full exclusion of universities); section 1(3) excludes schools and tax administration entirely; 15(2) binds Land authorities to the portal for sections 2-3 duties, 15(3) binds municipalities only for section 3(1) while the Land provides the portal for the rest. Post-2025 section numbers not re-checked (as stated)."
+   }
+  },
+  {
+   "id": "DE-BW-EGOVG-AEND-2025",
+   "title": "Gesetz zur Änderung des E-Government-Gesetzes Baden-Württemberg und weiterer Vorschriften (government bill; new §§ 15, 15a-15e EGovG BW)",
+   "citation": "Gesetzentwurf der Landesregierung, Landtag von Baden-Württemberg, Drucksache 17/9654 of 14 October 2025; adopted in second reading at the 136th plenary sitting on 3 December 2025 (committee recommendation Drucksache 17/9899; amendment motion Drucksache 17/9986 rejected); Gesetzblatt reference not located",
+   "type": "statute",
+   "binding": "binding",
+   "status": "in-force",
+   "in_force_from": "2026-01-01",
+   "url": "https://www.landtag-bw.de/resource/blob/600084/09566c83412b9942eb6c452728212624/17_9654_D.pdf",
+   "official_language": "de",
+   "consulted": "2026-12-27",
+   "provision": "The bill as tabled contains NO open-source provision, although the opinion of the *Normenkontrollrat Baden-Württemberg* printed in the same document (p. 40) states: 'Der Vorrang von Open-Source-Software wird gesetzlich verankert.' A full-text search of the bill and of the consultation draft of 9 July 2025 (Beteiligungsportal) finds no such clause, so the federal § 16a EGovG priority was not carried into Land law by this bill. Relevant content of the bill: new § 15e(1): authorities (including municipalities) are obliged to use the *Landesonlinedienste* provided by the Land, starting one year after a service is designated; exemption for an authority that already offers an equivalent online service on the Land portal whose permanent operation is secured, decided by the Innenministerium on application; § 15e(3): designation by *Rechtsverordnung*. New § 15(6): the Landesregierung may by *Rechtsverordnung* make further portal components mandatory and regulate *Interoperabilitäts- und Informationssicherheitsstandards*. The explanatory memorandum refers to the *VwV IT-Standards* for details and the NKR recommends checking whether that VwV needs to be adapted and whether *Nachnutzung* of IT applications by municipalities should be considered there. Art. 3: Art. 1 enters into force on 1 January 2026. Caveat: adoption is taken from the Landtag's list of decisions of the 136th sitting (https://www.landtag-bw.de/resource/blob/608800/d3cbd1adae0b7ce454400ae18ed0af16/2025-12-03_136_Plenarsitzung.pdf: 'angenommen in 2. Beratung'); the committee recommendation 17/9899 (HTTP 404 at the URL found) and the promulgated text were not read, so changes made in committee cannot be excluded.",
+   "level": "region",
+   "unit": "Baden-Württemberg",
+   "verified": {
+    "date": "2026-12-28",
+    "verdict": "confirmed",
+    "note": "Re-read Drucksache 17/9654 (live URL OK, 14.10.2025): new 15e(1)-(3) as described incl. exemption and one-year start; 15(6) Verordnungsermacht for portal components and interoperability/security standards; Art. 3 Art.1 in force 1 Jan 2026; NKR sentence 'Der Vorrang von Open-Source-Software wird gesetzlich verankert' on p.40, no OSS clause in the bill text (grep). Adoption in 2nd reading confirmed in the Landtag decision list of the 136th sitting (3 Dec 2025), which cites 17/9899. Gesetzblatt reference still not located; committee changes not read."
+   }
+  },
+  {
+   "id": "DE-BW-EGOVG-OSS-ENTWURF-2025",
+   "title": "Opposition bill to amend the EGovG BW with an open-source preference for central services (not government policy)",
+   "citation": "Gesetzentwurf einer Oppositionsfraktion, Landtag von Baden-Württemberg, Drucksache 17/8871 of 21 May 2025, Art. 1 (amendment of § 15 EGovG BW: new letter d in the regulation-making power)",
+   "type": "other",
+   "binding": "policy",
+   "status": "pending",
+   "in_force_from": null,
+   "url": "https://www.landtag-bw.de/resource/blob/575076/42a35fce83e6e6a761b95d3c0490fa96/17_8871_D.pdf",
+   "official_language": "de",
+   "consulted": "2026-12-27",
+   "provision": "Would have empowered the Landesregierung to provide by regulation 'dass, sofern es technisch möglich und wirtschaftlich sinnvoll ist, Open-Source-Software zur Entwicklung zentraler Dienste und IT-Komponenten bevorzugt eingesetzt wird, anstatt Software zu verwenden, deren Quellcode nicht öffentlich zugänglich ist oder die Lizenz Einschränkungen bei der Nutzung, Weitergabe oder Veränderung mit sich bringt' (wording modelled on the federal § 16a EGovG). Scope limited to central services and IT components of the Land portal, conditional on technical feasibility and economic sense. Outcome not verified in the Landtag documentation; no such clause appears in the government bill adopted on 3 December 2025, and bills not concluded lapsed with the end of the 17th legislative term in 2026. Recorded as an important proposal, not as law; status 'pending' is used only because the schema has no value for 'not adopted / lapsed'.",
+   "level": "region",
+   "unit": "Baden-Württemberg",
+   "verified": {
+    "date": "2026-12-28",
+    "verdict": "confirmed",
+    "note": "Re-read Drucksache 17/8871 (live URL OK): bill of an opposition group dated 21.5.2025; the new letter d (Art. 1 no. 3 j) cc) bbb), in the Verordnungsermaechtigung of para. 11 renumbered) contains the quoted wording verbatim. Outcome/lapse is the agent's inference, not verified; status 'pending' used as explained."
+   }
+  },
+  {
+   "id": "DE-BW-VWV-IT-STANDARDS",
+   "title": "Verwaltungsvorschrift des Ministeriums für Inneres, Digitalisierung und Migration über IT-Standards des Landes (VwV IT-Standards), Nr. 1.2, 1.3, 3.8, 3.9, 3.14, 3.15, 5.4, 5.9, 9, 10",
+   "citation": "VwV IT-Standards of 15 November 2019, Az. 5-0272.1/34, issued under § 21 Nr. 1 in conjunction with § 24(2) EGovG BW; in force 1 January 2020, expires 31 December 2026 (Nr. 10.2)",
+   "type": "regulation",
+   "binding": "binding-central-only",
+   "status": "in-force",
+   "in_force_from": "2020-01-01",
+   "url": "https://media.frag-den-staat.de/files/foi/540862/VwVIT-Standards2020.pdf",
+   "official_language": "de",
+   "consulted": "2026-12-27",
+   "provision": "SOURCE CAVEAT: the URL is a copy of the administrative regulation released under a freedom-of-information request and hosted on a non-official site; the official publication (Gemeinsames Amtsblatt / landesrecht-bw.de) could not be opened. Its existence and legal basis are confirmed by official texts read (§ 24(2) EGovG BW; Landtag Drucksache 17/9654). Content of the copy: Nr. 1.2: applies to all projects of the Land administration involving *Neuentwicklung von Anwendungssystemen*, redesign, or *Beschaffung und Integration neuer IT-Systeme*; mandatory for all project roles; not applicable to procedures defined in inter-Land associations; reasoned exceptions for federal/EU requirements and cooperation with Bund, Länder, municipalities. Nr. 1.3: binds all bodies of the direct Land administration including courts, except the Rechnungshof and the tax administration, and also the legally independent bodies under § 2(2) Nr. 4-7 BITBWG; municipalities are not bound. Nr. 3.8 *Vermeidung von Herstellerabhängigkeiten*: technology use is to be designed so that dependencies on manufacturers are minimised; *soweit möglich* open standards or industry standards are to be used and tight coupling to proprietary systems avoided; for custom development by external contractors 'ist darauf hinzuwirken, dass der zugehörige Quelltext der Landesverwaltung möglichst unter einer von der OSI anerkannten OpenSource-Lizenz für die weitere Entwicklung und Nutzung zur Verfügung steht'; manufacturer-specific functions should be encapsulated; for applications it must in principle be ensured that a change of supplier is possible with reasonable effort (*Wechsel des angebotsstellenden Unternehmens mit vertretbarem Aufwand*). Nr. 3.9: interoperability through standardised protocols, recognised Internet standards. Nr. 3.14: use established standard libraries; avoid modifying libraries under open-source licences. Nr. 3.15: architecture decisions are taken on the basis of a transparent *Wirtschaftlichkeitsbetrachtung* covering functional benefit, life cycle and role in the Land's application landscape. Nr. 5.4: third-party developments for which the Land holds source-code usage rights follow the Land's *Entwicklungslinien*. Nr. 5.9: where available, open rather than proprietary exchange formats and standards (fully published specification, free or reasonably priced, usable without restriction). Nr. 9 and Anlage 2: planning, application and execution of IT projects must follow Anlage 2. Nr. 10.1: not applicable to systems productive on 1 January 2019 unless substantially changed. Nr. 10.2: expires on 31 December 2026; a successor regulation was not identified. No general open-source priority and no explicit obligation to compare open-source, reuse and proprietary options.",
+   "level": "region",
+   "unit": "Baden-Württemberg",
+   "verified": {
+    "date": "2026-12-28",
+    "verdict": "corrected",
+    "note": "Re-read the FOI copy (live URL OK; unofficial host, caveat kept). Nr. 1.2, 1.3, 3.8 (quote verbatim), 3.9, 3.14, 3.15, 5.4, 5.9, 10.1, 10.2 confirmed. Corrections: Nr. 1.3 also covers the legally independent bodies under section 2(2) Nr. 4-7 BITBWG and the legal basis is section 24(2) variant 2; Nr. 1.2 does not apply to procedures defined in inter-Land associations; Nr. 9 / Anlage 2 concern planning, application and execution of IT projects. Status: in force on 28 Dec 2026 but expires in 3 days (31 Dec 2026); successor not identified."
+   }
+  },
+  {
+   "id": "DE-BW-BITBWG-2025",
+   "title": "Gesetz über die IT Baden-Württemberg (BITBW-Gesetz - BITBWG), §§ 1-3, 6 as amended in 2025",
+   "citation": "Errichtungsgesetz BITBW of 12 May 2015 (GBl. S. 326), renamed and amended by the Gesetz zur Änderung des Errichtungsgesetzes BITBW, Gesetzesbeschluss des Landtags of 15 October 2025, Drucksache 17/9662; Art. 6: in force with effect from 30 June 2025",
+   "type": "statute",
+   "binding": "binding",
+   "status": "in-force",
+   "in_force_from": "2025-06-30",
+   "url": "https://www.landtag-bw.de/resource/blob/600608/5fe8e573082d51d93a83d93b4fedd248/17_9662_D.pdf",
+   "official_language": "de",
+   "consulted": "2026-12-27",
+   "provision": "Mandate of the Land's in-house IT provider. § 1(1)-(2): *IT Baden-Württemberg (BITBW)* is a *Landesoberbehörde* under the Innenministerium, run as a *Landesbetrieb*. § 2(1) Nr. 3: statutory task of BITBW is the *Beschaffung von nicht fachspezifischen Geräten, Programmen und Lizenzen der Informationstechnik* for the bodies named in § 2(3), i.e. central purchasing of non-specialised software and licences. § 2(3): the Landeszentrum für Datenverarbeitung (tax-independent procedures), the other bodies of the direct Land administration, the courts, the Führungsakademie and the Landesanstalt für Umwelt are entitled and obliged (*berechtigt und verpflichtet*) to use BITBW's paid IT services under § 2(2); § 2(4) gives other Land bodies only a right of use; this does not apply to development and maintenance of *Fachverfahren* (the transitional duty in the former § 7 was repealed) nor where services are provided elsewhere under federal/EU requirements or cooperation with other governments. § 3(1): the Innenministerium may allow exceptions where BITBW cannot deliver or it is not expedient. § 6: details by *Verwaltungsvorschrift*. The Act centralises who buys and operates standard software but contains no criterion on what kind of software (open source, reuse, lock-in) BITBW must prefer.",
+   "level": "region",
+   "unit": "Baden-Württemberg",
+   "verified": {
+    "date": "2026-12-28",
+    "verdict": "corrected",
+    "note": "Re-read Gesetzesbeschluss 17/9662 (live URL OK; resolved Landtag decision of 15.10.2025, Art. 6 effect from 30.6.2025). Sections 1(1)-(2), 2(1) Nr.3, 2(3), 3(1), 6 confirmed. Corrections: the duty in 2(3) is a duty to use BITBW's paid IT services (2(2)), with an exclusion for Fachverfahren development and for federal/EU/cooperation cases; 2(4) gives only a right of use to other Land bodies. Not verified: promulgation in the Gesetzblatt (the source is a Landtag decision, not the Gesetzblatt text), so 'in-force' rests on the Art. 6 clause only."
+   }
+  },
+  {
+   "id": "DE-BW-ADVZG",
+   "title": "Gesetz über die Zusammenarbeit bei der automatisierten Datenverarbeitung (ADV-Zusammenarbeitsgesetz - ADVZG): mandate of the municipal IT provider Komm.ONE",
+   "citation": "ADVZG, recast in 2018 (statute text not read; summary by the Ministerium des Inneren, für Digitalisierung und Kommunen)",
+   "type": "statute",
+   "binding": "binding",
+   "status": "in-force",
+   "in_force_from": null,
+   "url": "https://im.baden-wuerttemberg.de/de/digitalisierung/e-government/rechtliche-grundlagen-des-e-governments/advzg",
+   "official_language": "de",
+   "consulted": "2026-12-27",
+   "provision": "According to the ministry's official description (article numbers not verified because the statute at https://www.landesrecht-bw.de/bsbw/document/jlr-ADVGBW2018V1G2 could not be rendered): the 2018 recast merged three regional municipal data-processing associations and the *Datenzentrale Baden-Württemberg* into Komm.ONE, an *Anstalt des öffentlichen Rechts* carried by the *Zweckverband 4IT* and the Land. Its central task is 'das Beschaffen, Entwickeln und Betreiben von Verfahren der automatisierten Datenverarbeitung' for municipal bodies, their associations and undertakings. No software-selection criteria (open source, reuse, exit) are mentioned in the description. Whether the statute itself contains any is an open question.",
+   "level": "region",
+   "unit": "Baden-Württemberg",
+   "verified": {
+    "date": "2026-12-28",
+    "verdict": "confirmed",
+    "note": "Live ministry page opened (200): 2018 recast, merger of three regional Zweckverbaende and Datenzentrale into Komm.ONE AoeR, carried by Zweckverband 4IT and the Land, central task wording matches verbatim. Statute text itself not read (Wayback has no capture of landesrecht-bw JS page); article numbers not verified, as the entry already says. Ministry's current name in the page header differs ('Inneres, Digitalisierung und Europa'), citation uses the earlier name."
+   }
+  },
+  {
+   "id": "DE-BW-KOAV-2026",
+   "title": "Koalitionsvertrag 2026-2031 'Aus Verantwortung fürs Land', chapter 12 Digitalisierung",
+   "citation": "Draft (Entwurf) of the Koalitionsvertrag zwischen BÜNDNIS 90/DIE GRÜNEN Baden-Württemberg und CDU Baden-Württemberg, published 6 May 2026 (date from file name; party conferences to vote on 9 May 2026; final text not compared), pp. 135-139 (sections on Landes-IT, Rechenzentrumsstrategie und Landes-Cloud, BW-Stack, Digitale Souveränität und Resilienz, Beschaffungswesen und Vergaberecht)",
+   "type": "policy",
+   "binding": "policy",
+   "status": "in-force",
+   "in_force_from": null,
+   "url": "https://www.baden-wuerttemberg.de/fileadmin/redaktion/dateien/PDF/260506_Koalitionsvertrag_GrueneBW_CDUBW_2026-2031.pdf",
+   "official_language": "de",
+   "consulted": "2026-12-27",
+   "provision": "Political programme (draft text), not law. Explicitly technology-neutral rather than open-source-first: guiding principles are *Technologieoffenheit und Souveränität*; a comprehensive *Strategie zur digitalen Souveränität* with 'klare, praxistaugliche Kriterien für den Einsatz von Technologien in der Landesverwaltung' is to be developed on a risk-based approach. 'Dazu setzen wir diejenige Software ein, die im Hinblick auf Sicherheit, Leistung, Innovations- und Wechselfähigkeit sowie Wirtschaftlichkeit den größten Mehrwert bietet. Open-Source-Lösungen ... werden dort gezielt berücksichtigt, wo dies sinnvoll ist und gleichzeitig unnötige Abhängigkeiten reduziert werden. Gleichzeitig sind leistungsfähige proprietäre Softwarelösungen ein relevanter Bestandteil ...'. Data-centre strategy: 'konsequent auf offene Standards und Interoperabilität' to avoid *Vendor-Lock-in*; hybrid *BW-Cloud*. *BW-Stack*: central base components provided as binding for Land and municipalities; architecture rules so that new IT projects are 'interoperabel, wiederverwendbar und nachhaltig'. Procurement: 'Digitale Souveränität soll als zentrales Vergabekriterium verankert werden'. Organisation: data-centre operations consolidated under BITBW by 2028, BITBW to become an *Anstalt des öffentlichen Rechts* by 2027, EGovG BW to be recast 'am dänischen Modell' oriented, closer cooperation with Komm.ONE. None of these announcements was found implemented in a legal text as of the consultation date.",
+   "level": "region",
+   "unit": "Baden-Württemberg",
+   "verified": {
+    "date": "2026-12-28",
+    "verdict": "corrected",
+    "note": "Live PDF opened (200). Quotes on technology openness / open source / procurement criterion, BW-Stack, BITBW AoeR by 2027, consolidation by 2028, EGovG recast on the Danish model, data-centre strategy and lock-in all confirmed verbatim in the text. Corrected: the document read is explicitly an *Entwurf* (draft) to be discussed and voted on at the party conferences on 9 May 2026; the '6 May 2026' date comes only from the file name (260506); the final signed agreement was not compared. Chapter 12 runs from p.134 (table of contents) with text pp.135-139. 'in-force' is not meaningful for a political programme."
+   }
+  },
+  {
+   "id": "DE-BW-IT-STRATEGIE-2025",
+   "title": "IT-Strategie der Landesverwaltung Baden-Württemberg (2025) and ministry statement 'Digitale Souveränität'",
+   "citation": "Ministerium des Inneren, für Digitalisierung und Kommunen, brochure 'IT-Strategie' (17 pp.; undated, file name 20250901, PDF metadata April 2025); ministry web pages 'IT-Strategie des Landes' and 'Digitale Souveränität' (https://im.baden-wuerttemberg.de/de/digitalisierung/e-government/digitale-souveraenitaet)",
+   "type": "policy",
+   "binding": "binding-central-only",
+   "status": "in-force",
+   "in_force_from": null,
+   "url": "https://im.baden-wuerttemberg.de/fileadmin/redaktion/m-im/intern/dateien/publikationen/20250901_IT-Strategieflyer.pdf",
+   "official_language": "de",
+   "consulted": "2026-12-27",
+   "provision": "The ministry states that the IT strategy's goals, standards and fields of action 'sind für die gesamte Landesverwaltung verbindlich' (internal binding effect; the CIO is responsible for it under § 19(1) EGovG BW). The 2025 brochure does not contain the words 'Open Source' at all (full-text search). Its fields of action: *Cloud-Strategie* (BITBW to become a cloud provider; orientation on the *Deutsche Verwaltungscloud-Strategie*; sensitive data stay in the own data centre), standardisation and modernisation of *Fachverfahren*, IT governance ('Einheitliche Standards und Schnittstellen'; sourcing 'ohne die digitale Souveränität zu gefährden'), cooperation, modern workplace. The ministry page 'Digitale Souveränität' adds: product interchangeability through standards and alternative solutions; the administration will ensure it can take product decisions independently at any time; 'Dual-Sourcing-Strategie' in important areas to balance suppliers. The IT-Rat approved a *Zielbild und Strategie zur digitalen Souveränität des Landes* in January 2024 aiming at reducing manufacturer dependencies (known only through the Rechnungshof's Denkschrift 2024 Beitrag Nr. 9 and Jahresbericht 2025 Beiträge Nr. 5 and 10; the IT-Rat document itself was not found published).",
+   "level": "region",
+   "unit": "Baden-Württemberg",
+   "verified": {
+    "date": "2026-12-28",
+    "verdict": "corrected",
+    "note": "Live PDF and ministry pages opened. 'für die gesamte Landesverwaltung verbindlich' (IT-Strategie page), Dual-Sourcing and product-independence wording (Digitale Souveränität page), no 'Open Source' in the brochure (0 hits in extracted text), sourcing quote and cloud section confirmed. Corrected: the PDF has 17 pages (not 24) and no printed date; 'September 2025' comes from the file name (20250901), PDF metadata says April 2025. IT-Rat Jan 2024 statement confirmed through Rechnungshof Denkschrift 2024 Beitrag 9 text."
+   }
+  },
+  {
+   "id": "DE-BW-CLOUD-STN-2025",
+   "title": "Government statement on the cloud strategy of the Land administration (preference for open-source solutions and open standards)",
+   "citation": "Stellungnahme des Ministeriums des Inneren, für Digitalisierung und Kommunen of 15 August 2025 on a parliamentary motion, Landtag von Baden-Württemberg, Drucksache 17/9179, answers to Nr. 1 and following",
+   "type": "other",
+   "binding": "policy",
+   "status": "in-force",
+   "in_force_from": null,
+   "url": "https://www.landtag-bw.de/resource/blob/584956/7b9fcaf1f4775f0b2f4658dc01232e61/17_9179_D.pdf",
+   "official_language": "de",
+   "consulted": "2026-12-27",
+   "provision": "Official description of the cloud strategy (answer 1 stresses the central role of Delos Cloud, a Microsoft offering with German operating structures, or comparable offers; BITBW works mainly with STACKIT on open-source based IaaS/PaaS and runs BW-Share on Nextcloud): the aim is maximum control over data, applications and infrastructure; 'Dies wird durch die bevorzugte Nutzung von Open Source-Lösungen, offenen Standards sowie von Anbietern und Hosting-Standorten erreicht, die deutschem oder europäischem Recht unterliegen' and are thus independent of extraterritorial legal orders. Digital sovereignty includes the ability to take technology decisions independently and to minimise dependencies on single suppliers. For 'sovereign cloud' offers it must be checked case by case whether sovereignty is also guaranteed technically, 'zum Beispiel durch den Einsatz von Open Source-Komponenten und praktikable Möglichkeiten zur Datenextraktion aus der Cloud' (an exit criterion). At the same time a hyperscaler-based national offer is named as an alternative 'to be examined' for the Land administration. Statement to parliament, not a binding rule; refers for more detail to Drucksache 17/4201 (not read).",
+   "level": "region",
+   "unit": "Baden-Württemberg",
+   "verified": {
+    "date": "2026-12-28",
+    "verdict": "corrected",
+    "note": "Live PDF opened. Motion dated 21.7.2025, statement letter of 15 Aug 2025, quotes in answer 1 and the sovereign-cloud criterion (open-source components, data extraction) confirmed verbatim; reference to Drucksache 17/4201 confirmed. Context added: answer 1 opens by saying the Delos Cloud (a Microsoft offering with German operating structures) or comparable offers play a central role in the cloud strategy, so the open-source preference sits alongside a proprietary hyperscale-based option, and BITBW cooperates mainly with STACKIT on open-source based IaaS/PaaS and uses Nextcloud for BW-Share. Not verified: that the cloud strategy itself is unpublished (inference)."
+   }
+  },
+  {
+   "id": "DE-BW-LT-16-3498",
+   "title": "Government answer on standards for procurement, development and operation of software in the Land administration (2018)",
+   "citation": "Antwort des Ministeriums für Inneres, Digitalisierung und Migration of 6 March 2018 on a Kleine Anfrage, Landtag von Baden-Württemberg, Drucksache 16/3498, answers 2, 3, 6, 7, 9",
+   "type": "other",
+   "binding": "policy",
+   "status": "in-force",
+   "in_force_from": null,
+   "url": "https://www.landtag-bw.de/resource/blob/239800/bd68f3f6b1a7e0ed46ed38e22935be9f/16_3498_D.pdf",
+   "official_language": "de",
+   "consulted": "2026-12-27",
+   "provision": "Authoritative description of practice, still the only published government statement found on how tenders treat open source. Answer 6: new software is subject to guidelines aiming at standardisation and *Austauschbarkeit einzelner IT-Komponenten und Produkte*; the *Architekturrichtlinien des Landes* lay down the *Vermeidung von Herstellerabhängigkeiten*; dependencies can arise with proprietary and open-source products alike; non-functional requirements such as *Wirtschaftlichkeit, Zukunftsfähigkeit, Robustheit, Sicherheit* apply equally to both and 'sind in die Bewertung der Alternativen einzubeziehen'. Answer 7: tenders are product-neutral; 'Es erfolgt daher bei Ausschreibungen grundsätzlich keine ausdrückliche Anforderung von Open-Source-Produkten'; open-source systems have an advantage when they meet the requirements at lower total cost with sufficient support; in individual IT-service tenders open-source software is expressly required. Answer 3: ratio of open-source to proprietary office workplaces about one to four (about 16,000 tax-office clients vs about 64,000). Answer 2 states that no general comparable cost values exist but gives two cost comparisons made by ministries (OpenOffice vs MS Office in a land-consolidation system, about EUR 150,000 per year; Finance 2016 comparison for about 16,000 workplaces, about EUR 3.5m one-off plus annual support). Answer 9: source code is shared among partners in inter-Länder cooperations.",
+   "level": "region",
+   "unit": "Baden-Württemberg",
+   "verified": {
+    "date": "2026-12-28",
+    "verdict": "confirmed",
+    "note": "Live PDF opened. Letter of 6 March 2018 (Drucksache dated 7.2.2018), answers 2 (two ministry cost comparisons: OpenOffice in a land-consolidation system about EUR 150,000 p.a. avoided licence cost; Finance 2016 comparison for about 16,000 MS Office licences about EUR 3.5m one-off), 3, 6, 7, 9 and all quotes confirmed verbatim. Nuance: the 1:4 ratio excludes tax administration and universities from the proprietary count; answer 2 also says no generally comparable cost values exist. 'Only published statement found' is the agent's search claim, not verifiable here."
+   }
+  },
+  {
+   "id": "DE-BW-DIGITAL-LAEND-2022",
+   "title": "Digitalisierungsstrategie digital.LÄND (2022) and predecessor digital@bw (2017)",
+   "citation": "Digitalisierungsstrategie der Landesregierung Baden-Württemberg 'digital.LÄND', 2022, section on digital sovereignty; predecessor 'digital@bw', July 2017, section 'Chancen von Open Source nutzen' (https://stm.baden-wuerttemberg.de/fileadmin/redaktion/dateien/PDF/Digitalisierungsstrategie-BW.pdf)",
+   "type": "policy",
+   "binding": "policy",
+   "status": "in-force",
+   "in_force_from": null,
+   "url": "https://digital-laend.de/digitalisierungsstrategie2022.pdf",
+   "official_language": "de",
+   "consulted": "2026-12-27",
+   "provision": "digital.LÄND (2022): to strengthen the digital sovereignty of the administration, Komm.ONE and the Innenministerium take part, with the Bund and another Land, in building 'einer Open Source-Plattform für Bund, Länder und Kommunen'; 'Durch den Einsatz von Open Source ... soll die Abhängigkeit von einzelnen großen Softwareunternehmen reduziert werden.' No procurement rule. digital@bw (2017): 'Open Source bietet ebenso wie freie Standards und offene Formate große Chancen für ein herstellerunabhängiges Software-Ökosystem'; refers to the then coalition agreement's aim 'die IT-Beschaffung des Landes in Richtung Open Source weiterzuentwickeln' (quoted in Landtag Drucksache 16/3498 as: 'Wir werden die E-Government-Richtlinien und das Beschaffungswesen des Landes bei der IT-Beschaffung in Richtung Open Source weiterentwickeln'). No legal act implementing that aim was identified.",
+   "level": "region",
+   "unit": "Baden-Württemberg",
+   "verified": {
+    "date": "2026-12-28",
+    "verdict": "confirmed",
+    "note": "Both PDFs opened (2022 URL redirects to wp-content copy, 200; 2017 stm URL 200, imprint July 2017). digital.LAEND: Komm.ONE and the ministry take part, with the Bund and Nordrhein-Westfalen, in an open-source platform, and the sentence on reduced dependence are verbatim. digital@bw: 'Chancen von Open Source nutzen' and the coalition-aim wording (in the moodle passage, p.39 area) confirmed. The 2017 quote of the coalition aim in Drucksache 16/3498 confirmed. Note: 'another Land' is Nordrhein-Westfalen."
+   }
+  },
+  {
+   "id": "DE-BW-RH-2022-6",
+   "title": "Rechnungshof Baden-Württemberg, Denkschrift 2022, Beitrag Nr. 6 'Landes-IT zwischen Cloud und digitaler Souveränität'",
+   "citation": "Rechnungshof Baden-Württemberg, Denkschrift 2022, Beitrag Nr. 6 (Landtagsdrucksache 17/3306); read: official press release of 18 July 2022",
+   "type": "audit",
+   "binding": "soft-law",
+   "status": "in-force",
+   "in_force_from": null,
+   "url": "https://rechnungshof.baden-wuerttemberg.de/fileadmin/Pressemitteilungen/03_PM_Landes-IT_Cloud_und_digitale_Souveraenitaet.pdf",
+   "official_language": "de",
+   "consulted": "2026-12-27",
+   "provision": "Audit recommendation (press release read; full Beitrag not located at a working URL). The Land 'sollte ... stärker auf Open-Source-Software setzen': office communication of the Land administration, including the *Standardarbeitsplatz* on about 75,000 workplaces, relies heavily on one vendor whose on-premises support ends in October 2025 with successors cloud-only; dependencies on IT suppliers should be reduced 'im Sinne einer Digitalen Souveränität'; conversion of the standard workplace to open-source software 'kommt ... in Betracht'; the Land needs quickly a concept for a sovereign, data-protection-compliant standard workplace including integrated *Fachverfahren*. Cites the 2021 declaration of intent of federal and Länder CIOs (including Baden-Württemberg) on a sovereign workplace via the open-source platform.",
+   "level": "region",
+   "unit": "Baden-Württemberg",
+   "verified": {
+    "date": "2026-12-28",
+    "verdict": "confirmed",
+    "note": "Live press release (18.07.2022) opened: 'stärker auf Open-Source-Software setzen', about 75,000 workplaces, support ending Oct 2025 with cloud-only successors, 'Digitalen Souveränität', conversion 'kommt ... in Betracht', autumn 2021 CIO declaration quote all confirmed. Title 'Landes-IT zwischen Cloud und digitaler Souveränität' and Drucksache 17/3306 are not in the press release but are confirmed by citations in the Rechnungshof's 2025 reports (Beitrag Nr. 5 and 10 texts). Full Beitrag not read."
+   }
+  },
+  {
+   "id": "DE-BW-RH-2025-10",
+   "title": "Rechnungshof Baden-Württemberg, Jahresbericht 2025, Beitrag Nr. 10 'IT-Arbeitsplätze in der Steuerverwaltung'",
+   "citation": "Rechnungshof Baden-Württemberg, Jahresbericht 2025, Beitrag Nr. 10 (Landtagsdrucksache 17/9210), section 10.2.2 'Open-Source-Produkte'",
+   "type": "audit",
+   "binding": "soft-law",
+   "status": "in-force",
+   "in_force_from": null,
+   "url": "https://rechnungshof.baden-wuerttemberg.de/fileadmin/Denkschriften/Jahresbericht_2025/Jahresbericht_2025_-_Beitrag_Nr._10.pdf",
+   "official_language": "de",
+   "consulted": "2026-12-27",
+   "provision": "Audit evidence of application. The *Landeszentrum für Datenverarbeitung* modernised about 20,500 tax-administration workplaces mainly with open-source products, including an open-source operating system on thin clients, reaching 'einen hohen Grad an digitaler Souveränität'; the Rechnungshof recommends feeding this experience into the Land's standard workplace. Section 10.2.2: the IT-Rat in January 2024 spoke in favour of reducing manufacturer dependencies, 'Künftig sollen vermehrt Lösungen auf Basis von Open-Source einbezogen werden'; the Land administration is examining alternatives for the 'IT-Arbeitsplatz der Zukunft', but *Fachverfahren* often depend on integrated proprietary solutions, which hampers open-source use. The Innenministerium agrees in principle but says the tax workplace cannot simply be transferred to the general administration.",
+   "level": "region",
+   "unit": "Baden-Württemberg",
+   "verified": {
+    "date": "2026-12-28",
+    "verdict": "confirmed",
+    "note": "Live PDF opened. Drucksache 17/9210, about 20,500 tax workplaces modernised with open-source products, open-source OS on thin clients, 'hohen Grad an digitaler Souveraenitaet', recommendation 10.3.1, section 10.2.2 quotes on IT-Rat January 2024, 'IT-Arbeitsplatz der Zukunft', Fachverfahren dependency and ministry reply (not simply transferable) all confirmed."
+   }
+  },
+  {
+   "id": "DE-BW-KA-2019-0605",
+   "title": "Stadt Karlsruhe: council motion 'Vorrang für Open-Source-Lösungen bei der Stadtverwaltung' (not adopted; referred)",
+   "citation": "Gemeinderat Karlsruhe, 66. Plenarsitzung, 16 July 2019, TOP 10, Vorlage 2019/0605 (motion by a council group), Niederschrift",
+   "type": "other",
+   "binding": "policy",
+   "status": "pending",
+   "in_force_from": "2019-07-16",
+   "url": "https://web1.karlsruhe.de/ris/oparl/bodies/0001/downloadfiles/00610695.pdf",
+   "official_language": "de",
+   "consulted": "2026-12-27",
+   "provision": "The motion asked that as many procedures as possible be converted to open source on substantial changes or new awards, by means of a points bonus (*Punktezuschlag*) in tenders. Decision recorded: 'Weiterbehandlung in der IT-Kommission', 'keine Abstimmung'. The administration's written reply (not read) was critical; the chair pointed to maintenance and service costs over the life cycle that have to be compared in a tender. No adopted open-source priority rule for the city was found afterwards. Status 'pending' is used because the schema has no value for 'referred, not adopted'.",
+   "level": "city",
+   "unit": "Baden-Württemberg",
+   "verified": {
+    "date": "2026-12-28",
+    "verdict": "confirmed",
+    "note": "Live PDF (Niederschrift, 66. Plenarsitzung, 16 July 2019) opened: TOP 10, Vorlage 2019/0605, motion by a council group (Gruene) for priority of open-source solutions, decision 'Weiterbehandlung in der IT-Kommission', 'keine Abstimmung'; chair cites life-cycle maintenance and service costs to be compared in a tender; the proposer notes dissent with the administration's reply. The written reply itself was not read; the 'Punktezuschlag' is in the minutes. 'No later adopted rule found' is the agent's negative search result, not verified."
+   }
+  },
+  {
+   "id": "DE-BW-KA-2025-0505",
+   "title": "Stadt Karlsruhe: council decision on office licences 2026-2029 with comparison of variants and an openDesk test project",
+   "citation": "Gemeinderat Karlsruhe, 13. Plenarsitzung, 29 July 2025, TOP 7, Beschlussvorlage 2025/0505 (Amt für Informationstechnik und Digitalisierung) and Niederschrift (https://web1.karlsruhe.de/ris/oparl/bodies/0001/downloadfiles/a/00669479.pdf)",
+   "type": "other",
+   "binding": "policy",
+   "status": "in-force",
+   "in_force_from": "2025-07-29",
+   "url": "https://web1.karlsruhe.de/ris/oparl/bodies/0001/downloadfiles/a/00667405.pdf",
+   "official_language": "de",
+   "consulted": "2026-12-27",
+   "provision": "Published example of a pre-purchase comparison at city level. The Vorlage compares three (Microsoft) licensing variants over four years (on-premises about EUR 5.45 million; two cloud variants about EUR 13.3 and 20.2 million) after a preliminary study, and records that most municipal *Fachanwendungen* obtained through Komm.ONE require compatibility with the incumbent office suite. Decision: on-premises variant, adopted 39:3. The IT office additionally started a project to test the *openDesk* suite of the Zentrum für Digitale Souveränität (ZenDiS) and 'evaluiert ... regelmäßig die Alltagstauglichkeit' of such products; 'Sichere und verlässliche digitale Infrastrukturen ... sollten sinnvollerweise auf souveränen, möglichst unabhängigen Softwarelieferketten aufbauen.' An AfD amendment (shorten the contract term, orally amended to three years instead of four, and mandate the IT office to find an open-source variant) was rejected 3:38; in the debate the Bürgermeister said the IT office continuously checks open-source alternatives to the Microsoft products and reports to the IT-Kommission, and that no alternative approved for the Fachverfahren yet exists. Related: Beschlussvorlage 2026/0431 (July 2026, online participation platform, https://web1.karlsruhe.de/ris/oparl/bodies/0001/downloadfiles/00679040.pdf) compares proprietary and open-source-based options and states that if two products of comparable features and price emerge in the award procedure 'ist das Open-Source-Produkt präferiert auszuwählen' (outcome of the vote not read). A budget motion of 20 November 2025 (DHH/2025/1703) asked for a post for digital sovereignty (outcome not read).",
+   "level": "city",
+   "unit": "Baden-Württemberg",
+   "verified": {
+    "date": "2026-12-28",
+    "verdict": "corrected",
+    "note": "Live Vorlage PDF opened (200) and cached Niederschrift (URL in citation answers 200). Vorlage 2025/0505: on-premise total EUR 5,450,921.59 gross, cloud variants EUR 13,298,296.91 and 20,196,798.12 over 4 years, Fachanwendungen via Komm.ONE need compatibility with the incumbent suite, openDesk/ZenDiS test project and quoted sentences confirmed; vote 39:3 and amendment rejected 3:38 confirmed. Corrections: the amendment was by the AfD group and was orally changed to a 3-year term (not 2) plus a mandate for the IT office to find an open-source variant; the 'continuous check' statement was made by the Buergermeister in the debate, and the Vorlage itself says the IT office 'evaluiert regelmaessig die Alltagstauglichkeit'. The compared variants are Microsoft licensing variants. Related Vorlage 2026/0431 (14.07.2026 committee, 28.07.2026 Gemeinderat) quote confirmed ('ist das Open-Source-Produkt praeferiert auszuwaehlen') and the same Vorlage states the open-source question is 'nachrangig'; DHH/2025/1703 (20.11.2025, 'Eine Stelle fuer digitale Souveraenitaet', filed by the Gruene group) confirmed to exist; outcomes not read."
+   }
+  },
+  {
+   "id": "DE-BW-S-DIGISTRAT-2025",
+   "title": "Landeshauptstadt Stuttgart: Fortschreibung der Digitalisierungsstrategie 'Einfach. Gemeinsam. Digital.' (2025)",
+   "citation": "Landeshauptstadt Stuttgart, Digitalisierungsstrategie, Fortschreibung 2025 (30 pp., PDF dated October/November 2025); continuation of the 2019 strategy 'Digital MoveS' (GRDrs 388/2019, not verified)",
+   "type": "policy",
+   "binding": "policy",
+   "status": "in-force",
+   "in_force_from": null,
+   "url": "https://www.stuttgart.de/medien/ibs/digitalisierungsstrategie-landeshauptstadt-stuttgart-2025.pdf",
+   "official_language": "de",
+   "consulted": "2026-12-27",
+   "provision": "The capital's strategy contains no open-source rule: the words 'Open Source' and 'quelloffen' do not occur (full-text search). It sets digital sovereignty as a goal for the IT architecture: critical systems and data sovereignty stay within the administration's sphere of influence and 'Abhängigkeiten von einzelnen Anbietern' are to be minimised; a governance model monitors compliance with standards and the safeguarding of digital sovereignty; in parallel 'Sourcing-Kriterien' are to be defined and integrated bindingly into procurement procedures (content of the criteria not stated). No council resolution on open source, 'public money, public code' or software reuse was found for Stuttgart; the form of adoption of the 2025 update by the Gemeinderat was not verified.",
+   "level": "city",
+   "unit": "Baden-Württemberg",
+   "verified": {
+    "date": "2026-12-28",
+    "verdict": "corrected",
+    "note": "Live PDF opened (200, 30 pages, dated OKTOBER 2025, vision 'Einfach. Gemeinsam. Digital.', strategy model 'Digital MoveS'). No hit for 'Open Source'/'Open-Source'/'quelloffen' in the extracted text (multi-column layout, so a missed hit cannot be fully excluded). Digital sovereignty wording ('kritische Systeme und Datenhoheit im Einflussbereich der Verwaltung', 'Abhaengigkeiten von einzelnen Anbietern minimiert', governance model) confirmed. Added: the same measure states that sourcing criteria are to be defined and made binding in procurement procedures (not further specified). Not verified: the 2019 predecessor reference 'GRDrs 388/2019' (the cached download of that document is not a valid PDF) and the form of Gemeinderat adoption."
+   }
+  }
+ ],
+ "summary": "Baden-Württemberg has no statutory open-source priority and no legal duty to compare open-source, reuse and proprietary options before software is bought or built: the E-Government-Gesetz Baden-Württemberg (2015, amended with effect from 1 January 2026) regulates IT governance, binding interoperability standards and mandatory use of central Land online services, but the federal § 16a EGovG preference was not copied (an opposition bill with such a clause was tabled in 2025; the government bill adopted on 3 December 2025 has none, although the regulatory-control council's opinion printed with it says it does). The operative rules sit in an internal administrative regulation binding only the direct Land administration, the VwV IT-Standards of 15 November 2019 (expiring 31 December 2026; read from a non-official copy): minimise vendor dependency, use open standards and open exchange formats where possible, work towards custom-developed source code being available to the Land under an OSI-approved licence, keep a change of supplier feasible, and base architecture decisions on a transparent Wirtschaftlichkeitsbetrachtung. Non-specialised software and licences are bought centrally by the in-house provider BITBW (BITBW-Gesetz § 2), and the draft 2026-2031 coalition agreement (text read is the draft put to the party conferences of 9 May 2026) is explicitly technology-neutral (open source 'where sensible', digital sovereignty to become an award criterion, open standards against lock-in). At city level only Karlsruhe documents were found (a 2019 open-source-priority motion referred without a vote; a 2025 licence decision with a published variant comparison and an openDesk test); Stuttgart's 2025 digital strategy aims at reducing supplier dependency without mentioning open source.",
+ "practice": "Evidence of application exists but no published register of assessments. (1) Audit: the Rechnungshof recommended in Denkschrift 2022 Beitrag Nr. 6 that the Land rely more on open-source software for its standard workplace (about 75,000 seats) and, in Jahresbericht 2025 Beitrag Nr. 10, documented that the tax administration's roughly 20,500 workplaces run mainly on open-source products; Denkschrift 2024 Beitrag Nr. 9 criticises an externally operated specialised IT solution of a Land forestry body as incompatible with the digital-sovereignty goals affirmed by the IT-Rat in January 2024. (2) Parliament: the 2018 government answer (Drucksache 16/3498) lists open-source software in use by department, gives two ministry cost comparisons, states that tenders are product-neutral and generally do not require open source, and puts the ratio of open-source to proprietary office workplaces at about 1:4; the 2025 statement in Drucksache 17/9179 describes a hybrid cloud built by BITBW on open-source technologies and a file-sharing service on an open-source basis, alongside examination of a hyperscaler-based national cloud offer; Drucksache 17/7146 describes the service-bw components and the OZG-Hub as open-source-based in-house developments whose source code the Land owns and shares with other Länder. (3) Reuse: on 23 July 2025 the Land released its AI assistant F13 as open-source software for reuse by Bund, Länder and municipalities (press release of the Land government). (4) Cities: Karlsruhe published a three-variant licence cost comparison (Vorlage 2025/0505) and an open-source vs proprietary comparison for a participation platform (Vorlage 2026/0431). Not found: a regional software catalogue or reuse repository of Baden-Württemberg, published Wirtschaftlichkeitsbetrachtungen under Nr. 3.15 VwV IT-Standards, any statistics on compliance with Nr. 3.8, or any decision of a procurement review body of the Land on open-source requirements (searched: web search on Landtag, ministry, Rechnungshof and city council sites; the Land legal database could not be searched).",
+ "open_questions": [
+  "The official legal database landesrecht-bw.de renders only with JavaScript (the backend answers 'security_notAuthenticated' to direct requests), so the current consolidated EGovG BW, BITBWG, ADVZG, Landeshaushaltsordnung (§ 7 Wirtschaftlichkeitsuntersuchungen) and the Land procurement regulation (VwV Beschaffung) were not read there; EGovG BW was read from an Internet Archive capture of the official portal dated 2 January 2023. Re-read all five in a browser and confirm section numbers after the 2025 amendments.",
+  "VwV IT-Standards of 15 November 2019 expires on 31 December 2026 (Nr. 10.2). Find the official GABl. publication and establish whether a successor or extension has been issued for 1 January 2027 and whether Nr. 3.8 (vendor independence, OSI-licensed source code) survives; the text relied on here is a copy released under a freedom-of-information request on a non-official host.",
+  "The Normenkontrollrat Baden-Württemberg opinion printed in Drucksache 17/9654 (p. 40) says 'Der Vorrang von Open-Source-Software wird gesetzlich verankert', but neither the bill nor the consultation draft of 9 July 2025 contains such a clause. Find out whether an earlier internal draft had an open-source priority that was dropped, and read the committee recommendation (Drucksache 17/9899), the rejected amendment (Drucksache 17/9986) and the promulgated act in the Gesetzblatt to confirm the final wording.",
+  "Outcome of the opposition bill Drucksache 17/8871 (open-source preference for central services) was not verified in the Landtag documentation.",
+  "The IT-Rat's 'Zielbild und Strategie zur digitalen Souveränität des Landes' (January 2024), the Land's cloud strategy, the document 'IT-Architekturrichtlinie und IT-Standards des Landes Baden-Württemberg' (referred to in Nr. 1.4 VwV IT-Standards) and the VwV IT-Organisation were not found published; request or locate them. Drucksache 17/4201 (digital sovereignty, cited in 17/9179) was not read.",
+  "Full text of Rechnungshof Denkschrift 2022 Beitrag Nr. 6 (Landtagsdrucksache 17/3306) and the Landtag's resolution on it (Finanzausschuss, plenary 10 November 2022) were not read; only the press release was. Check whether the Landtag adopted a resolution asking the government to use more open source.",
+  "Whether the announcements of the 2026-2031 coalition agreement (digital sovereignty as award criterion, sovereignty strategy with criteria for technology use, recast of the EGovG BW, BITBW as Anstalt des öffentlichen Rechts) have produced any draft or cabinet decision by the end of 2026 was not established.",
+  "Cities: council information systems of Stuttgart, Mannheim, Freiburg im Breisgau, Heidelberg and Ulm were not searched directly (only web search, which returned nothing on open-source resolutions). Check each Ratsinformationssystem for 'Open Source', 'digitale Souveränität', 'openDesk'; verify the outcome of the Karlsruhe IT-Kommission follow-up to Vorlage 2019/0605, of Vorlage 2026/0431 and of budget motion DHH/2025/1703.",
+  "Komm.ONE: its statutes (Anstaltssatzung) and any open-source or reuse policy of the municipal IT provider were not researched; ADVZG article numbers on its tasks are unverified.",
+  "Sector rules outside the EGovG scope (schools, universities, police, justice IT) were not researched, e.g. guidance of the Kultusministerium or the data-protection authority on cloud office suites in schools.",
+  "Verification 2026-12-28: compare the final signed 2026-2031 coalition agreement with the draft read (DE-BW-KOAV-2026); locate the Gesetzblatt promulgation of the BITBW-Gesetz amendment (Gesetzesbeschluss 17/9662, effect from 30 June 2025) and of the EGovG BW amendment; confirm the 2019 Stuttgart strategy reference GRDrs 388/2019 (cached download was not a valid PDF)."
+ ],
+ "searched": [
+  "landesrecht-bw.de (document jlr-EGovGBWrahmen; REST backend /jportal/wsrest/recherche3/init) - not readable without JavaScript",
+  "web.archive.org CDX index for landesrecht-bw.de/jportal (EGovG BW captures found; ADVZG, LHO, BITBWG lookups failed, service temporarily offline)",
+  "landtag-bw.de Drucksachen and plenary documents: 16/3498, 17/513, 17/3413, 17/4018, 17/7146, 17/8513, 17/8871, 17/8974, 17/9179, 17/9497, 17/9654, 17/9662, 17/9983, 17/10253, decisions list of the 136th sitting (3 December 2025), GBl. 2026 Nr. 19",
+  "beteiligungsportal.baden-wuerttemberg.de: consultation drafts 250709 (EGovG) and 250502 (BITBWG)",
+  "im.baden-wuerttemberg.de: pages E-Government, IT-Strategie des Landes, Digitale Souveränität, Rechtliche Grundlagen des E-Governments, E-Government-Gesetz, ADVZG; IT-Strategie brochure 09/2025; older IT-Strategie Eckpunkte brochure",
+  "baden-wuerttemberg.de: Koalitionsvertrag 2026-2031 PDF; press release on F13 open source (23 July 2025)",
+  "stm.baden-wuerttemberg.de digital@bw (2017) and digital-laend.de digital.LÄND (2022) strategy PDFs",
+  "rechnungshof.baden-wuerttemberg.de: Denkschrift 2022 press release on Beitrag 6; Denkschrift 2024 Beitrag 9; Jahresbericht 2025 Beiträge 5 and 10",
+  "web1.karlsruhe.de council information system documents (2019/0605 minutes, 2025/0505 Vorlage and minutes, 2026/0431, DHH/2025/1703); stuttgart.de digital strategy 2025; domino1.stuttgart.de GRDrs 427/2024 and 234/2021 (not relevant)",
+  "Web searches (German): 'Baden-Württemberg Open Source Landesverwaltung EGovG BW IT-Standards'; 'VwV IT-Standards Baden-Württemberg Open Source Architekturrichtlinien'; 'E-Government-Gesetz Baden-Württemberg Änderung 2025 Open Source Vorrang'; 'Gesetzblatt Baden-Württemberg 2025 Gesetz zur Änderung des E-Government-Gesetzes'; 'Rechnungshof Baden-Württemberg Denkschrift 2022 Beitrag 6 Landes-IT Cloud digitale Souveränität'; 'Koalitionsvertrag Baden-Württemberg 2026 Open Source digitale Souveränität'; 'digital.LÄND Open Source Cloud-Strategie Landesverwaltung'; 'Stuttgart Gemeinderat Open Source Strategie Beschluss'; 'Mannheim Freiburg Heidelberg Ulm Gemeinderat Open Source Public Money Public Code'"
+ ],
+ "could_not_read": [
+  {
+   "url": "https://www.landesrecht-bw.de/bsbw/document/jlr-EGovGBWrahmen",
+   "tried": "curl with browser User-Agent returns only a JavaScript application shell; POST to /jportal/wsrest/recherche3/init returns 'security_wrongDomain' / 'security_notAuthenticated'; no headless browser allowed in this session. Read instead from an Internet Archive capture of the official portal (2 January 2023)."
+  },
+  {
+   "url": "https://www.landesrecht-bw.de/bsbw/document/jlr-ADVGBW2018V1G2",
+   "tried": "Same JavaScript-only portal; Internet Archive lookup for the old jportal URL returned 'not archived' and then connection failures (service temporarily offline). Only the ministry's summary page was read."
+  },
+  {
+   "url": "https://www.landesrecht-bw.de/ (Landeshaushaltsordnung § 7; BITBWG consolidated; VwV IT-Standards official version; VwV Beschaffung)",
+   "tried": "Not reachable for the same reason; Internet Archive CDX queries returned empty results or 'Temporarily Offline'. BITBWG was read from the Landtag's Gesetzesbeschluss; VwV IT-Standards from a freedom-of-information copy on a non-official host."
+  },
+  {
+   "url": "https://www.landtag-bw.de/resource/blob/606114/726e6efff4549a40a5d04a57c411c41f/17_9899.pdf",
+   "tried": "curl, two attempts: HTTP 404 (committee recommendation on Drucksache 17/9654)."
+  },
+  {
+   "url": "https://www.landtag-bw.de/resource/blob/602014/729f656ea813e1649122588b6527bd71/17_9605.pdf",
+   "tried": "curl: HTTP 404."
+  },
+  {
+   "url": "https://rechnungshof.baden-wuerttemberg.de/fileadmin/Denkschriften/Denkschrift_2022/Denkschrift_2022_-_Beitrag_Nr._6.pdf",
+   "tried": "Three guessed file-name variants following the pattern of the 2024/2025 reports: HTTP 404; web search did not return the Beitrag PDF. Press release read instead."
+  },
+  {
+   "url": "https://www.stuttgart.de/service/digitalisierung/strategie-fuer-eine-digitale-stadtverwaltung.php.media/387445/Gemeinderatsdrucksache-388_2019.pdf",
+   "tried": "curl: HTTP 404 (GRDrs 388/2019, Stuttgart digital strategy 2019)."
+  }
+ ],
+ "verification_report": "Adversarial check 2026-12-28 of 16 instruments, all 16 URLs answered HTTP 200 and were read (EGovG BW via the archived consolidated text of 2 Jan 2023 plus live redirect check). Verdicts: confirmed 8, corrected 8. No instrument was unverifiable and no claim had to be moved out, but 8 were corrected: EGOVG (scope/exclusions and para 15(2)-(3) wording), VWV-IT-STANDARDS (scope in Nr. 1.2/1.3, Nr. 9 wording; expires 31 Dec 2026), BITBWG-2025 (who is obliged to use BITBW services; source is a Landtag decision, promulgation unverified), KOAV-2026 (text is a draft, date from file name), IT-STRATEGIE-2025 (17 pages not 24, undated brochure), CLOUD-STN-2025 (context of Delos Cloud added), KA-2025-0505 (AfD amendment content, 3-year term, speaker), S-DIGISTRAT-2025 (sourcing criteria added; GRDrs 388/2019 unverified). Summary and practice checked against the sources: consistent; practice items (Drucksachen 17/7146, 17/9179, Denkschrift 2024 Beitrag 9, F13 press release of 23.07.2025) confirmed. Limits: EGovG section numbers after the 2025 amendment, landesrecht-bw consolidated texts and the Gesetzblatt remain unread."
+}

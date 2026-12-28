@@ -1,0 +1,310 @@
+{
+ "country": "DE",
+ "unit": "Niedersachsen",
+ "consulted": "2026-12-27",
+ "instruments": [
+  {
+   "id": "DE-NI-DV2030",
+   "title": "Digitale Verwaltung 2030 - Strategie zur digitalen Transformation der Verwaltung des Landes Niedersachsen, Abschnitte 7.6 (Digitale Souveränität) and 7.7 (Open Source)",
+   "citation": "Strategy document, Version 1.0 of 17 October 2023, adopted by the Landesregierung on 17 October 2023 (adoption date as stated in the Handlungsplan DVN of 19 March 2024); published by the Niedersächsisches Ministerium für Inneres und Sport",
+   "type": "policy",
+   "binding": "policy",
+   "status": "in-force",
+   "in_force_from": "2023-10-17",
+   "url": "https://www.mi.niedersachsen.de/download/200570",
+   "official_language": "de",
+   "consulted": "2026-12-27",
+   "provision": "Government strategy, not a legal norm. Abschnitt 7.6: 'im Rahmen der Software-Beschaffung und -Erstellung [sind] vergaberechtskonform immer auch mögliche Open-Source-basierte Alternativen zu berücksichtigen, soweit diese wirtschaftlich darstellbar sind'; cooperation with private providers is conditional among others on 'die Garantie einer Unabhängigkeit für den Fall eines Anbieterwechsels'; 'Grundlage bilden dabei offene Standards beim Einsatz von Hardware und Software. Diese sind durch das IT-Architekturmanagement zu erarbeiten'; 'Bei der Beschaffung von Software bei Herstellern, die kein Open Source anbieten, ist ein sogenannter Lock-in-Effekt möglichst zu vermeiden. Es soll darauf geachtet werden, dass ein Wechsel zu einem anderen Anbieter nicht durch hohe Wechselkosten unwirtschaftlich wird.' Abschnitt 7.7: exclusive use of open-source products is 'keine realistische Option'; in the modernisation of Fachverfahren attention is to be paid to whether suitable open-source components can be used, and 'Die Förderung dieser Projekte mit zentralen Mitteln ist an dieser Rahmenbedingung auszurichten'; in-house development of open-source software is 'nicht unbedingt vorrangiges Ziel'; in procurement it will be examined more closely 'ob bei gleicher Eignung Open-Source-Produkte nicht insgesamt wirtschaftlicher betrieben werden können'. This is a consider-alternatives and avoid-lock-in policy with an economic-viability proviso, not an open-source priority rule. The strategy also lists reuse and participation in development communities among the ways of sparing resources (section on cooperation) and states that the 2016 IT strategy remains largely valid.",
+   "level": "region",
+   "unit": "Niedersachsen",
+   "verified": {
+    "date": "2026-12-28",
+    "verdict": "confirmed",
+    "note": "URL live (PDF). Sections 7.6 and 7.7 (pp. 40-42) re-read: all quoted sentences match verbatim; Version 1.0, 17.10.2023; adoption by Landesregierung on 17.10.2023 confirmed by Handlungsplan DVN. Provision accurately characterised as consider-alternatives policy with economic proviso."
+   }
+  },
+  {
+   "id": "DE-NI-HP-DVN-2024",
+   "title": "Handlungsplan Digitale Verwaltung Niedersachsen, Maßnahme #30 (Open Source - Modernisierung Fachverfahren) and section on Digitale Souveränität",
+   "citation": "Handlungsplan Digitale Verwaltung Niedersachsen of 19 March 2024, Niedersächsisches Ministerium für Inneres und Sport (implementation plan of the strategy Digitale Verwaltung 2030)",
+   "type": "policy",
+   "binding": "policy",
+   "status": "in-force",
+   "in_force_from": "2024-03-19",
+   "url": "https://www.mi.niedersachsen.de/download/136894/Handlungsplan_Digitale_Verwaltung_und_Justiz.pdf",
+   "official_language": "de",
+   "consulted": "2026-12-27",
+   "provision": "Implementation plan, not a legal norm. Measure table, field 'Open Source', Maßnahme 30 'Modernisierung Fachverfahren': 'Zentrale Förderung der Modernisierung von Fachverfahren vorrangig bei Nutzung von Open Source-Lösungen' (central funding goes by priority to modernisation projects that use open-source solutions). The text repeats the sentences of Abschnitt 7.6 of the strategy (open-source alternatives to be considered 'soweit diese wirtschaftlich darstellbar sind'; open standards to be worked out by the IT-Architekturmanagement; lock-in to be avoided 'möglichst') and announces a 'Positionspapier' with 'konkreten Handlungsempfehlungen zur Umsetzung der digitalen Souveränität', from which 'Entscheidungsvorschläge' are to be derived. Measures 28 and 29 (field 'Digitale Souveränität'): build-up of internal IT staff to reduce critical dependencies; support of nationwide sovereignty initiatives. The URL still carries the file name of the earlier 'Handlungsplan Digitale Verwaltung und Justiz' but serves the 2024 plan.",
+   "level": "region",
+   "unit": "Niedersachsen",
+   "verified": {
+    "date": "2026-12-28",
+    "verdict": "confirmed",
+    "note": "URL live. Handlungsplan dated 19.03.2024; Massnahme 30 (field Open Source), 28 and 29 (Digitale Souveraenitaet) and the B.5.5 text incl. Positionspapier announcement match. Note: B.5.5 repeats the strategy sentences with slight wording change ('anderen Anbietenden'), as 'repeats' in provision allows."
+   }
+  },
+  {
+   "id": "DE-NI-NDIG-12",
+   "title": "Niedersächsisches Gesetz über digitale Verwaltung und Informationssicherheit (NDIG), § 12 Basisdienste (with §§ 1, 2, 3)",
+   "citation": "NDIG of 24 October 2019 (Nds. GVBl. S. 291), VORIS 20500; Art. 1 of the Gesetz zur Förderung und zum Schutz der digitalen Verwaltung in Niedersachsen und zur Änderung des Niedersächsischen Beamtengesetzes",
+   "type": "statute",
+   "binding": "binding",
+   "status": "in-force",
+   "in_force_from": "2019-11-02",
+   "url": "https://voris.wolterskluwer-online.de/browse/document/c4b492b6-6323-3e7e-ba49-41ae27f61776",
+   "official_language": "de",
+   "consulted": "2026-12-27",
+   "provision": "The Land e-government act contains no open-source, open-standards or reuse clause: the table of contents (§§ 1-30) and §§ 1, 2, 3 and 12 were read in the official VORIS database, and a VORIS full-text search for 'Open Source', 'Open-Source', 'quelloffen' and 'digitale Souveränität' returned no statute, regulation or circular. What the act does contain on software choice is a mandatory-use rule for shared components: § 12 Abs. 1 Satz 1 obliges the ministry responsible for central IT steering to provide *Basisdienste* (user accounts and electronic access, eID, portal, online services, e-payment, e-invoicing, e-file); § 12 Abs. 2 Satz 1: 'Jede Behörde des Landes hat ihre Verpflichtungen ... mit den nach Absatz 1 Sätze 1 und 2 bereitgestellten Basisdiensten zu erfüllen'; a deviation (another Basisdienst or a *fachbezogenes informationstechnisches Verfahren*) needs the *Einvernehmen* of the IT-Bevollmächtigte(r) der Landesregierung, which 'kann nur verweigert werden, wenn die Zweckmäßigkeit oder Wirtschaftlichkeit ... nicht erkennbar ist' (Abs. 2 Sätze 2-3; same test in Abs. 1 Satz 4 for additional Basisdienste). § 12 Abs. 3: municipalities and other supervised public-law bodies must use the Basisdienste for user accounts, portal information/forms and georeferencing, the first two groups free of charge. § 2: the Landesregierung appoints an *IT-Bevollmächtigte(r)* who coordinates the Land's use of IT. § 3 Abs. 3-4 exclude among others universities, schools, the justice ministry's portfolio, tax administration under the Abgabenordnung, Landtag administration, Landesrechnungshof and Vergabekammer from Part 2. In force 2 November 2019; § 12 Abs. 1-3 from 1 July 2021 (§ 12 Abs. 1 Satz 1 Nr. 6 from 18 April 2020), per the VORIS editorial note on Art. 3 of the 2019 act. VORIS shows the version of 2 November 2019 as the current one for §§ 1, 2, 3 and 12.",
+   "level": "region",
+   "unit": "Niedersachsen",
+   "verified": {
+    "date": "2026-12-28",
+    "verdict": "confirmed",
+    "note": "VORIS page (URL opens, HTTP 200) re-read: title, 'Vom 24. Oktober 2019 (Nds. GVBl. S. 291 - VORIS 20500)', in force 2.11.2019 (Red. Anm.: Art. 3, with Abs. 1 S.1 Nr. 6 from 18.4.2020 and Abs. 1-3 from 1.7.2021), version ab 02.11.2019 current. Text of section 12 Abs. 1-3, section 2 and section 3 Abs. 3-4 matches provision. Absence-of-open-source claim holds for the sections read (only 1, 2, 3, 12); remaining sections not re-read. The VORIS page header names the act 'Niedersaechsisches Informationssicherheitsgesetz' (display label only); Art. 1 attribution of the 2019 act not re-verified in the amending act itself."
+   }
+  },
+  {
+   "id": "DE-NI-ITN-BBO",
+   "title": "Benutzungs- und Beschaffungsordnung für IT.Niedersachsen, § 1 (Kontrahierungsverpflichtung), § 2, § 4 and Anlage",
+   "citation": "RdErl. d. MI v. 31 January 2014 - 44.06-02010-0100 - (Nds. MBl. S. 244), VORIS 20110",
+   "type": "other",
+   "binding": "binding-central-only",
+   "status": "in-force",
+   "in_force_from": "2014-01-01",
+   "url": "https://voris.wolterskluwer-online.de/browse/document/8d13a2ef-5fd4-3d3d-b5c2-de094dff2d3b",
+   "official_language": "de",
+   "consulted": "2026-12-27",
+   "provision": "Ministerial circular (*Verwaltungsvorschrift*) binding the direct Land administration. § 1 Abs. 2: all Dienststellen of the *unmittelbare Landesverwaltung* 'sind grundsätzlich verpflichtet, sämtliche Waren (z. B. Hard- und Software) und Dienstleistungen aus dem Bereich der Informationstechnik und Telekommunikationstechnologie über IT.Niedersachsen zu beschaffen (Kontrahierungsverpflichtung)'. § 1 Abs. 3 exempts universities, Landeskrankenhäuser, Staatstheater, LRH, Landtag, Verfassungsschutz and bodies using other procurement structures through inter-Länder or federal cooperation. § 2 Abs. 3: the relationship between internal clients and IT.Niedersachsen is 'ein von vergaberechtlichen Vorschriften freies, verwaltungsinternes Benutzungsverhältnis'; § 2 Abs. 4: standard products are listed in the *Leistungs- und Entgeltverzeichnis* (Produktkatalog, Web-Shop). § 4: IT.Niedersachsen must observe the cross-departmental requirements of the *Niedersächsischer IT-Planungsrat* 'u. a. in Bezug auf Informationssicherheit, IT-Architektur und Produktstandards' and maintains *Technologiepläne* so that departments have the planning certainty needed for the *Gebot der Wirtschaftlichkeit (§ 7 Abs. 1 LHO)*. Anlage Nr. 1: standardisation and harmonisation of hardware and software; Nr. 2.3: self-procurement may be released where central procurement is 'nachweislich als unwirtschaftlich eingestuft'; Nr. 4 lists exempt specialised goods. No open-source, open-standards or exit criterion appears in the circular. VORIS shows the version in force from 1 January 2014 as current. Further sections: https://voris.wolterskluwer-online.de/browse/document/e73ca675-9a45-3a8a-89f3-1fd85e68dfa0 (§ 4), .../c6175e40-74f5-3bdc-8285-97e5df7a29c8 (§ 2), .../5463b83b-56e4-3421-8720-4c1b23a38585 (Anlage).",
+   "level": "region",
+   "unit": "Niedersachsen",
+   "verified": {
+    "date": "2026-12-28",
+    "verdict": "confirmed",
+    "note": "VORIS URL opens (200). Re-read section 1 Abs. 2-3, section 2 Abs. 3-4, section 4, Anlage Nr. 1, 2.3 and 4 (via the section pages the provision links): quotes match; RdErl. d. MI 44.06-02010-0100 of 31.1.2014 (Nds. MBl. S. 244), VORIS 20110, version ab 01.01.2014 current, Bezug Beschl. LReg 25.6.2013. Note: the 'Anlage' wording is 'zu section 1', and section 7 (Inkrafttreten) itself not re-read; the in_force_from 2014-01-01 rests on the VORIS version date. No open-source criterion seen in the sections read."
+   }
+  },
+  {
+   "id": "DE-NI-ITN-BA",
+   "title": "Betriebsanweisung für IT.Niedersachsen (IT.N), § 2 Aufgaben",
+   "citation": "RdErl. d. MI v. 10 September 2019 - 44.12-01911 - (Nds. MBl. S. 1342), VORIS 20110; replaces the Betriebsanweisung of 31 January 2014 (Nds. MBl. S. 243)",
+   "type": "other",
+   "binding": "binding-central-only",
+   "status": "in-force",
+   "in_force_from": "2019-09-15",
+   "url": "https://voris.wolterskluwer-online.de/browse/document/69928725-8f9b-32e6-9f5b-fe3a331ffdb2",
+   "official_language": "de",
+   "consulted": "2026-12-27",
+   "provision": "Mandate of the Land's in-house IT provider, a *Landesbetrieb* under § 26 LHO set up by Beschluss der Landesregierung of 25 June 2013 (Nds. MBl. S. 242). § 2 Abs. 1: IT.Niedersachsen is 'der zentrale IT-Dienstleister der niedersächsischen Landesverwaltung'. § 2 Abs. 2: tasks include advising the Land administration on all ICT questions, 'Entwicklung und Betrieb von Lösungen und Fachverfahren', IT projects, operation of the central infrastructure, data centres and IT workplaces. § 2 Abs. 3: 'IT.Niedersachsen obliegt die zentrale Beschaffung von Waren und Dienstleistungen der Informationstechnik und Telekommunikationstechnologie, insbesondere Hard- und Software sowie IT-Dienstleistungen.' § 13: in force 15 September 2019; the 2014 Betriebsanweisung expired on 14 September 2019. The mandate says nothing on open source, reuse or licence models; software choice is therefore channelled through one central buyer whose criteria are set by policy (strategy 2030) and by general budget and procurement law.",
+   "level": "region",
+   "unit": "Niedersachsen",
+   "verified": {
+    "date": "2026-12-28",
+    "verdict": "confirmed",
+    "note": "VORIS URL opens (200). Section 2 Abs. 1-3 quotes match verbatim; section 13 Abs. 1-2 (in force 15.9.2019; 2014 Betriebsanweisung out of force at end of 14.9.2019) matches; RdErl. d. MI of 10.9.2019, 44.12-01911, Nds. MBl. S. 1342, Bezug Beschl. LReg 25.6.2013 (Nds. MBl. S. 242) and RdErl. 31.1.2014 confirmed. The statement that the Landesbetrieb is set up under section 26 LHO (section 1 of the BA) was not re-read; remaining sections not read."
+   }
+  },
+  {
+   "id": "DE-NI-VVLHO-7",
+   "title": "Verwaltungsvorschriften zur Landeshaushaltsordnung (VV-LHO), Zu § 7 - Wirtschaftlichkeit und Wirtschaftlichkeitsuntersuchungen",
+   "citation": "VV-LHO, VORIS 64100, Abschnitt 'Zu § 7' (administrative provisions to § 7 Niedersächsische Landeshaushaltsordnung)",
+   "type": "other",
+   "binding": "binding-central-only",
+   "status": "in-force",
+   "in_force_from": "2022-12-01",
+   "url": "https://voris.wolterskluwer-online.de/browse/document/ee25a339-90dc-3dca-bb8a-435f51ab3f3e",
+   "official_language": "de",
+   "consulted": "2026-12-27",
+   "provision": "General budget rule, not software-specific; it is the only binding comparative-assessment duty identified for Land software projects. Nr. 1.3: the *Grundsatz der Wirtschaftlichkeit* applies to all measures affecting the Land budget, expressly including 'Beschaffungen für den eigenen Verwaltungsbereich'. Nr. 2.1.2: *Wirtschaftlichkeitsuntersuchungen* are to be carried out 'bei der Planung neuer Maßnahmen einschließlich der Änderung bereits laufender Maßnahmen' and as accompanying and final *Erfolgskontrolle*. Nr. 2.2.2: they must at least cover the starting position and need for action, objectives, 'relevante Lösungsmöglichkeiten und deren Nutzen und Kosten (einschließlich Folgekosten), auch soweit sie nicht in Geld auszudrücken sind', budget effects, suitability of each option, time plan and criteria for the Erfolgskontrolle. Nr. 2.2.4: where a choice exists between purchase, rent, leasing and similar contracts, the most economical contract type must be examined before conclusion. No mention of open source, reuse or exit costs. VORIS shows the version ab 01.12.2022 as current (previous version 01.01.2004-30.11.2022); the text of § 7 LHO itself was not retrieved (see open_questions).",
+   "level": "region",
+   "unit": "Niedersachsen",
+   "verified": {
+    "date": "2026-12-28",
+    "verdict": "corrected",
+    "note": "VORIS page re-read (Zu § 7 sections 1.3, 2.1.2, 2.2.2, 2.2.4 match quotes). Correction: current version date is ab 01.12.2022 (VORIS version history; earlier version 01.01.2004-30.11.2022), so in_force_from set to 2022-12-01 (date of the current version, not of first adoption) and the provision text updated; open question on the version date narrowed to the text of section 7 LHO. Title is 'Verwaltungsvorschriften zur Landeshaushaltsordnung (VV-LHO)', VORIS 64100: confirmed."
+   }
+  },
+  {
+   "id": "DE-NI-KI-RDERL",
+   "title": "Umgang mit KI-Systemen in der niedersächsischen Landesverwaltung (KI-RdErl.), Nr. 2, 4.1.7 and 5",
+   "citation": "Gem. RdErl. d. MI, d. StK u. d. übr. Min. v. 7 May 2026 - 02806-0106-6291/2021 - (Nds. MBl. 2026 Nr. 256), VORIS 20500; expires 1 January 2030 (Nr. 9)",
+   "type": "other",
+   "binding": "binding-central-only",
+   "status": "in-force",
+   "in_force_from": "2026-05-07",
+   "url": "https://voris.wolterskluwer-online.de/browse/document/80b90279-48cd-37c7-8617-d39d0c586d9b",
+   "official_language": "de",
+   "consulted": "2026-12-27",
+   "provision": "Joint ministerial circular for the direct Land administration (Nr. 2.1; exempt among others Landtag, LRH, justice ministry portfolio, scientific institutions, police in law-enforcement processing). Nr. 4.1.7 *Interoperabilität und Standardisierung*: when AI systems are integrated into existing infrastructure 'muss die Interoperabilität und Einhaltung von Standards sichergestellt werden', in particular the *IT-Architekturrahmenkonzept* and the *IT-Architekturfestlegungen des Niedersächsischen IT-Architekturmanagements* (available only on the Land intranet). Nr. 4.1.6 requires weighing whether an AI system is needed at all or another solution can be used. Nr. 2.2: the rules must be secured by contract with external providers. Nr. 5.6: use of input data for training in systems not operated in-house is to be prevented where technically possible. In the sections read (Nr. 2, 4, 5 and the table of contents) there is no open-source or open-model preference; VORIS full-text search for 'Open Source' did not return this circular.",
+   "level": "region",
+   "unit": "Niedersachsen",
+   "verified": {
+    "date": "2026-12-28",
+    "verdict": "confirmed",
+    "note": "VORIS URL opens (200). Title, Gem. RdErl. of 7.5.2026 (02806-0106-6291/2021, Nds. MBl. 2026 Nr. 256), VORIS 20500, version ab 07.05.2026 current, 'Ausser Kraft am 1. Januar 2030 durch Nummer 9', Nr. 2.1 exemptions, Nr. 2.2, 4.1.6, 4.1.7, 5.6 all match. Absence of an open-source preference holds for Nr. 2, 4, 5 and the table of contents; sections 3, 6-9 not re-read. The VORIS full-text-search statement was not re-run."
+   }
+  },
+  {
+   "id": "DE-NI-LT-19-5734",
+   "title": "Entschließung des Landtages 'Umfassende Maßnahmen zur Digitalisierung der Verwaltung weiter konsequent vorantreiben - IT-Strukturen konsolidieren und Cybersicherheit stärken!', Nr. 2",
+   "citation": "Beschluss des Niedersächsischen Landtages of 6 November 2024, Drs. 19/5734 (motion SPD and Bündnis 90/Die Grünen, Drs. 19/4266); reprinted with the Antwort der Landesregierung of 22 April 2025 in Unterrichtung Drs. 19/7118 of 24 April 2025",
+   "type": "other",
+   "binding": "policy",
+   "status": "in-force",
+   "in_force_from": "2024-11-06",
+   "url": "https://www.landtag-niedersachsen.de/drucksachen/drucksachen_19_07500/07001-07500/19-07118.pdf",
+   "official_language": "de",
+   "consulted": "2026-12-27",
+   "provision": "Parliamentary resolution (political request to the government, not law). Nr. 2: the Landtag asks the Landesregierung to optimise processes through digitalisation; 'Angestrebt wird ein einheitliches Serviceportal mit allen EfA-Leistungen, das mit einem offenen Quellcode (Open Source) und zentraler Softwareverwaltung arbeitet.' Nr. 4 asks to continue the consolidation of IT structures. The open-source wording is confined to the service portal and mirrors the 2022-2027 coalition agreement; it sets no general rule for software purchases. The government's answer to Nr. 2 in the same Drucksache reports on Geschäftsprozessmanagement, the eAkte roll-out and the Serviceportal Niedersachsen.",
+   "level": "region",
+   "unit": "Niedersachsen",
+   "verified": {
+    "date": "2026-12-28",
+    "verdict": "confirmed",
+    "note": "PDF URL opens (200). Drs. 19/7118 of 24.4.2025 (Unterrichtung), motion Drs. 19/4266, Beschluss 6.11.2024 Drs. 19/5734 reprinted; Nr. 2 sentence on the open-source service portal matches verbatim; Nr. 4 (consolidation) matches; government answer 'Zu 2' covers Geschaeftsprozessmanagement, eAkte and Serviceportal. The Beschluss text itself (19/5734) was read only as reprinted in 19/7118."
+   }
+  },
+  {
+   "id": "DE-NI-LT-19-10435",
+   "title": "Antrag 'Digitale Verwaltung - transparent, unabhängig, effizient und modern!' (draft Entschließung), Nr. 2, 3, 4 and 6",
+   "citation": "Niedersächsischer Landtag, Drs. 19/10435 of 21 April 2026, motion of the Fraktion der SPD and the Fraktion Bündnis 90/Die Grünen; first reading in the 90th plenary sitting on 29 April 2026 (Stenografischer Bericht, TOP 29, Ausschussüberweisung)",
+   "type": "other",
+   "binding": "policy",
+   "status": "pending",
+   "in_force_from": null,
+   "url": "https://www.landtag-niedersachsen.de/drucksachen/drucksachen_19_12500/10001-10500/19-10435.pdf",
+   "official_language": "de",
+   "consulted": "2026-12-27",
+   "provision": "Pending motion of the two governing groups; no adopted resolution was found. The Landtag would ask the Landesregierung: Nr. 1 to develop a strategy for a 'souveräne Verwaltung' that takes up the Deutschland-Stack; Nr. 2 'systematisch zu prüfen, ob anstatt der bislang proprietären Software auch gleichwertige Open-Source-Produkte eingesetzt werden können, die vor allem unter Wirtschaftlichkeits- und Sicherheitsaspekten vergleichbar sind'; Nr. 3 'durch Anpassung der Ausschreibungssystematik im Auftrag des Landes entwickelte Quellcodes im Nachgang vollständig zu erwerben, um die so erworbenen Produkte souverän weiterentwickeln zu können und Abhängigkeiten gezielt zu reduzieren'; Nr. 4 to make already developed services available to the Bund, other Länder and municipalities 'über einen digitalen Marktplatz' under the 'Once-Only' principle and to ensure 'dass auch Weiterentwicklungen auf Grundlage von Open-Source-Leistungen wieder zur Verfügung gestellt werden'; Nr. 6 to give priority to European solutions in future software-service awards 'im Rahmen der rechtlichen Möglichkeiten'; Nr. 8 pilots with 'komplett souveränen PCs'. If adopted this would be the first Landtag text in Niedersachsen asking for a systematic open-source comparison and for acquisition of source code of commissioned software; it would still be a political request, not a statutory duty. The stenographic report (https://www.landtag-niedersachsen.de/parlamentsdokumente/steno/19_wp/endber090.pdf) lists the item with 'Ausschussüberweisung'.",
+   "level": "region",
+   "unit": "Niedersachsen",
+   "verified": {
+    "date": "2026-12-28",
+    "verdict": "confirmed",
+    "note": "PDF URL opens (200). Drs. 19/10435 of 21.4.2026, SPD and Gruene motion; Nr. 1, 2, 3, 4, 6, 8 wording matches verbatim; steno report 19/90 (29.4.2026) lists TOP 29 'Erste Beratung' with Ausschussueberweisung. Status 'pending' as of the sources read; whether it was adopted later is open (already in open_questions, not re-searched)."
+   }
+  },
+  {
+   "id": "DE-NI-LRH-2026-IT",
+   "title": "Landesrechnungshof, Beratende Äußerung gemäß § 88 Abs. 2 LHO: 'IT der Niedersächsischen Landesverwaltung: Steuerbar, verbindlich, kooperationsfähig?'",
+   "citation": "Niedersächsischer Landesrechnungshof, advisory statement under § 88 Abs. 2 LHO, transmitted to the Landtag as Unterrichtung Drs. 19/11410 of 26 August 2026",
+   "type": "audit",
+   "binding": "soft-law",
+   "status": "in-force",
+   "in_force_from": "2026-08-26",
+   "url": "https://www.landtag-niedersachsen.de/drucksachen/drucksachen_19_12500/11001-11500/19-11410.pdf",
+   "official_language": "de",
+   "consulted": "2026-12-27",
+   "provision": "Audit-institution recommendation, not binding. The LRH quotes the strategy's aim not to fall into dependence on market-leading IT companies, agrees with it, but 'sieht jedoch aktuell wenig Ansätze der Landesregierung, diese Abhängigkeiten z. B. durch einen verstärkten Einsatz von Open-Source-Software zu reduzieren'. For the target architecture it recommends that the following be made binding: 'Beschaffungs-Reihenfolge (Prioritäten-Prüfung)': proof that no existing federal solution (priority 1) or inter-Länder cooperation (priority 2) is available before own developments are financed; 'Souveränitäts-Garantie': 'Jede Vergabe muss verbindliche Beendigungs-/Ausstiegsstrategien und die Einhaltung offener Schnittstellenstandards (z. B. \"D-Stack\"-Kompatibilität) enthalten, um zukünftige Abhängigkeiten von Anbietern zu verhindern'; 'Interoperabilitäts-Prüfung': standards introduced in the administration for data exchange are mandatory; 'Cloud-Eignung und Open-Source als Standard: Investitionen in neue Fachverfahren sollten nur erfolgen, wenn sie modular, für den Betrieb in der Deutschen Verwaltungscloud (DVC) und als Open-Source-Lösung konzipiert sind.' It refers to the LRH Jahresbericht 2026, S. 165 ff. ('Gefährliche Abhängigkeit ...'), which was not retrieved.",
+   "level": "region",
+   "unit": "Niedersachsen",
+   "verified": {
+    "date": "2026-12-28",
+    "verdict": "confirmed",
+    "note": "PDF URL opens (200). Drs. 19/11410, Unterrichtung of 26.8.2026 transmitting the Beratende Aeusserung under section 88 Abs. 2 LHO with the stated title; the quoted sentence on open-source (p. 5-6) and the four recommendations (p. 16-17: Beschaffungs-Reihenfolge, Souveraenitaets-Garantie, Interoperabilitaets-Pruefung, Cloud-Eignung und Open-Source als Standard) match. The reference to Jahresbericht 2026 S. 165 ff. is footnote 17; that report was not retrieved (already in open_questions). 'status in-force' for an advisory statement only means published and current."
+   }
+  },
+  {
+   "id": "DE-NI-LT-19-10284",
+   "title": "Antwort der Landesregierung auf die Kleine Anfrage 'Microsoft-Lizenzen - wie ist der Stand der Implementierung und der Kosten für die niedersächsische Landesverwaltung und deren weitere Planung?'",
+   "citation": "Niedersächsischer Landtag, Drs. 19/10284; answer of the Niedersächsisches Ministerium für Inneres, Sport und Digitalisierung on behalf of the Landesregierung of 26 March 2026 (question Drs. 19/9883)",
+   "type": "other",
+   "binding": "policy",
+   "status": "in-force",
+   "in_force_from": "2026-03-26",
+   "url": "https://www.landtag-niedersachsen.de/drucksachen/drucksachen_19_12500/10001-10500/19-10284.pdf",
+   "official_language": "de",
+   "consulted": "2026-12-27",
+   "provision": "Official government statement of current practice (no normative force). Vorbemerkung: 'werden im Rahmen der Software-Beschaffung und Erstellung vergaberechtskonform immer auch Open-Source-basierte Alternativen berücksichtigt, soweit diese mit den vorhandenen Systemen kompatibel und wirtschaftlich darstellbar sind'. Answer 8: 'In mehreren Ressorts wurden Wirtschaftlichkeitsuntersuchungen im Sinne von Total-Cost-of-Ownership-Vergleichen' between the incumbent proprietary products and alternatives, in particular open-source solutions, were carried out; some showed no clear advantage either way, others an advantage for the incumbent products because of integration, operation and compatibility with Fachverfahren. Answer 11: 'Ein landesweit einheitlicher und verbindlicher Zeit- oder Migrationsplan zur vollständigen Ablösung einzelner Anbieter besteht nicht'; tenders are oriented 'grundsätzlich an funktionalen Anforderungen', product-specific requirements are avoided where possible, lots are used; 'Open-Source-Lösungen werden regelmäßig geprüft und eingesetzt, sofern sie den fachlichen und technischen Anforderungen entsprechen sowie wirtschaftlich darstellbar sind'; exit capability is pursued through 'offene Standards, offene Schnittstellen und standardisierte Datenformate'. Answer 14: jointly developed software is not always published as open source, but the source code of many developments is available to the participating Länder for reuse. Answer on 2026-2030 planning: new acquisitions of the incumbent vendor's products 'sollen nur dort erfolgen, wo keine funktional gleichwertigen Alternativen - insbesondere Open-Source-Lösungen - zur Verfügung stehen'; 'Konkrete Meilensteine lassen sich derzeit nicht prognostizieren'.",
+   "level": "region",
+   "unit": "Niedersachsen",
+   "verified": {
+    "date": "2026-12-28",
+    "verdict": "confirmed",
+    "note": "PDF URL opens (200). Drs. 19/10284, Kleine Anfrage 19/9883 (received 20.2.2026), answer of the MI (Inneres, Sport und Digitalisierung) of 26.3.2026: Vorbemerkung, answers 8, 11, 14 and the 2026-2030 answer (Frage 17, 'Zu a') match the quotes. The provision anonymises the named vendor ('incumbent proprietary products'); the document itself concerns Microsoft licences (the official title says so)."
+   }
+  },
+  {
+   "id": "DE-NI-KOAV-2022",
+   "title": "Koalitionsvertrag 2022-2027 'Sicher in Zeiten des Wandels - Niedersachsen zukunftsfest und solidarisch gestalten', passage on the Serviceportal",
+   "citation": "Coalition agreement between SPD Landesverband Niedersachsen and Bündnis 90/Die Grünen Niedersachsen for the 19th legislative period (2022-2027)",
+   "type": "policy",
+   "binding": "policy",
+   "status": "in-force",
+   "in_force_from": null,
+   "url": "https://gruene-niedersachsen.de/wp-content/uploads/sites/1/2024/11/Koalitionsvertrag-Sicher-in-Zeiten-des-Wandels-2022-2027.pdf",
+   "official_language": "de",
+   "consulted": "2026-12-27",
+   "provision": "Political agreement of the governing parties, read on the website of one signatory party (no publication on a Land government site was located). Administrative-digitalisation chapter: the coalition will ensure 'dass ein einheitliches Serviceportal mit allen EfA-Leistungen zur Verfügung steht, das mit einem offenen Quellcode (Open Source) und zentraler Softwareverwaltung arbeitet'; the procurement strategy for IT is to be re-aligned 'unter dem Aspekt des Klima- und Ressourcenschutzes' (Green-IT). A full-text search of the document for 'Open Source', 'quelloffen' and 'offene Standards' found no general open-source preference for the administration's software.",
+   "level": "region",
+   "unit": "Niedersachsen",
+   "verified": {
+    "date": "2026-12-28",
+    "verdict": "confirmed",
+    "note": "PDF URL on the party site opens (200). Coalition agreement SPD/Gruene 2022-2027 for the 19th Wahlperiode; the Serviceportal sentence (open source, central software administration) and the Green-IT procurement sentence match; no other open-source/'quelloffen'/'offene Standards' hit in the text (Open Data/Open Access only). Source remains a party-site copy."
+   }
+  },
+  {
+   "id": "DE-NI-ITSTRAT-2016",
+   "title": "Digitale Verwaltung 2025 - IT-Strategie des Landes Niedersachsen (predecessor strategy)",
+   "citation": "IT-Strategie des Landes Niedersachsen 'Digitale Verwaltung 2025' of 2 September 2016",
+   "type": "policy",
+   "binding": "policy",
+   "status": "in-force",
+   "in_force_from": "2016-09-02",
+   "url": "https://www.niedersachsen.de/download/112582",
+   "official_language": "de",
+   "consulted": "2026-12-27",
+   "provision": "Predecessor of the 2030 strategy, kept for history. The only open-source passage found: 'Mit dem \"Niedersachsen-Client\" wird auch der verstärkte Einsatz von Open Source Software (OSS) auf den IT-Arbeitsplätzen unterstützt', with the remark that OSS plays a still more important role in the Land's data centres. No assessment or preference rule. Succeeded by the strategy of 17 October 2023 as the main strategy, but not formally repealed: the 2023 strategy itself states that large parts of the 2016 strategy 'sind nach wie vor gültig' (status therefore set to in-force, not repealed).",
+   "level": "region",
+   "unit": "Niedersachsen",
+   "verified": {
+    "date": "2026-12-28",
+    "verdict": "corrected",
+    "note": "URL opens (200), 'Digitale Verwaltung 2025', 02.09.2016; quote on Niedersachsen-Client/OSS and data-centre remark match (pp. around the 'Niedersachsen-Client' passage). Correction: status changed from 'repealed' to 'in-force' because no repeal act exists and the 2030 strategy says large parts remain valid (section 6 Ausgangssituation); provision wording adjusted."
+   }
+  }
+ ],
+ "summary": "Niedersachsen has no statutory open-source priority or 'public money, public code' rule: its e-government act (NDIG of 24 October 2019) contains no open-source, open-standards or reuse clause, only a duty to use the centrally provided Basisdienste (§ 12). The operative rule is policy: the government strategy 'Digitale Verwaltung 2030' (adopted 17 October 2023, Abschnitte 7.6-7.7) requires that open-source alternatives always be considered in software procurement and development 'soweit diese wirtschaftlich darstellbar sind', that lock-in be avoided 'möglichst' and that central modernisation funding favour open-source-based Fachverfahren (Handlungsplan DVN 2024, Maßnahme 30). Binding instruments are the general economic-assessment duty of the budget rules (VV zu § 7 LHO: Wirtschaftlichkeitsuntersuchung comparing the relevant options) and the 2014 circular obliging the direct Land administration to buy all hardware and software through the in-house provider IT.Niedersachsen. A motion of the governing groups (Landtag Drs. 19/10435, April 2026, referred to committee) would ask for a systematic open-source comparison, acquisition of source code of commissioned software and a reuse marketplace; no adopted version was found, and no rule or strategy of their own was identified for Hannover or the other large cities.",
+ "practice": "Evidence of application exists but no published assessments were found. The Landesregierung told the Landtag on 26 March 2026 (Drs. 19/10284) that several departments had carried out Wirtschaftlichkeitsuntersuchungen as total-cost-of-ownership comparisons between the incumbent proprietary products and open-source alternatives, with mixed results, that open-source solutions are 'regelmäßig geprüft', and that there is no binding Land-wide migration plan or milestone; the comparisons themselves are not published. The Landesrechnungshof (Beratende Äußerung of August 2026, Drs. 19/11410) found 'wenig Ansätze' of the government to reduce dependencies through more open-source software and recommended binding exit strategies in every award and open source as the standard for new Fachverfahren. Reuse happens through inter-Länder development cooperations whose source code is shared among participating Länder (Drs. 19/10284, answer 14) and through the federal openCoDE platform named in the strategy; no Land software catalogue or reuse register of Niedersachsen was found. The 'Positionspapier' on digital sovereignty announced in the Handlungsplan DVN 2024 and the IT-Architekturrahmenkonzept referred to in the KI-RdErl. were not found in public (the latter is linked only on the Land intranet). City level: the Verwaltungsstrategie zur Digitalisierung of the Landeshauptstadt Hannover (hannover.de) contains no mention of open source, open standards or digital sovereignty on full-text search; a web search found no council resolution on open source for Hannover, Oldenburg, Osnabrück, Göttingen or Wolfsburg; for Braunschweig a 2025 council question on 'Digitale Souveränität ausbauen' and the administration's reply were located by search but could not be opened.",
+ "open_questions": [
+  "Was Landtag motion Drs. 19/10435 ('Digitale Verwaltung - transparent, unabhängig, effizient und modern!') adopted after the committee referral, and in which wording? Check the Landtag document system (NILAS) for a Beschlussempfehlung and Beschluss.",
+  "Text of § 7 Niedersächsische Landeshaushaltsordnung (LHO): only the VV section was read (VORIS version ab 01.12.2022 is current for the VV); a VORIS search for the LHO paragraph by name returned no hit.",
+  "Has the NDIG been amended since 2019 in sections not read here (§§ 4-11, 13-30)? VORIS shows 2 November 2019 as the current version for §§ 1, 2, 3 and 12; the full amendment history was not checked.",
+  "The IT-Architekturrahmenkonzept and IT-Architekturfestlegungen of the Niedersächsisches IT-Architekturmanagement, and the product standards of the Niedersächsischer IT-Planungsrat (§ 4 Benutzungs- und Beschaffungsordnung IT.N): are they published, and do they contain open-standards or open-source requirements binding purchases? Only an intranet link was found.",
+  "Was the 'Positionspapier' on digital sovereignty announced in the Handlungsplan DVN of 19 March 2024 ever adopted or published?",
+  "LRH Jahresbericht 2026, S. 165 ff. ('Gefährliche Abhängigkeit ...') and the LRH Positionspapier 'Notwendige Steuerungsinstrumente' of 15 October 2024: read for findings on vendor dependency and software procurement (the 2024 paper was downloaded and contains no mention of open source; the Jahresbericht was not retrieved).",
+  "Niedersächsisches Tariftreue- und Vergabegesetz (NTVergG) and Niedersächsische Wertgrenzenverordnung: confirm that they contain no software-specific or open-source criterion (not read in this session).",
+  "City level: search the council information systems of Hannover, Braunschweig, Oldenburg, Osnabrück, Göttingen and Wolfsburg directly for 'Open Source', 'freie Software', 'digitale Souveränität'; the Braunschweig documents (council question of June 2025 and reply of July 2025, 2021 item on e-government and open source) sit behind an access check and were not read. Also check the municipal IT cooperatives and associations (organisation level) for statutes or strategies on software reuse.",
+  "Whether the Landtag resolution of 6 November 2024 (Drs. 19/5734) has led to a service portal actually published as open source: no repository or publication was looked for."
+ ],
+ "searched": [
+  "voris.wolterskluwer-online.de (official NI-VORIS database): full-text searches 'NDIG', 'NDIG Basisdienste', '\"Open Source\"', '\"Open-Source\"', 'quelloffen', '\"offene Standards\"', '\"digitale Souveränität\"', '\"IT.Niedersachsen\"', 'Landesbetrieb IT.Niedersachsen Betriebsanweisung', 'KI-RdErl.', 'VV-LHO Zu § 7', 'Landeshaushaltsordnung § 7', 'IT-Strategie Landesverwaltung Beschluss Landesregierung', 'Wirtschaftlichkeitsbetrachtung IT'. Result for the open-source terms: only court and Vergabekammer decisions and one unrelated regulation (§ 2 TbVO for 'offene Standards'); no statute or circular.",
+  "mi.niedersachsen.de: Strategie Digitale Verwaltung 2030 (download/200570), Handlungsplan DVN 2024 (download/136894), Leitfaden NDIG (download/156653, no open-source mention), Cybersicherheitsstrategie (download/212851, no open-source mention), IT-Symposium presentation (download/222652)",
+  "niedersachsen.de: IT-Strategie 2016 (download/112582); Nds. MBl. Nr. 11/2014 (download/85385) with the 2014 Betriebsanweisung and Benutzungs- und Beschaffungsordnung of IT.Niedersachsen",
+  "stk.niedersachsen.de: Digitalisierungsfahrplan (download/215414; open-source mentions only for individual funded projects)",
+  "landtag-niedersachsen.de: Drs. 19/10284, 19/10435, 19/7118, 19/11410, 19/10607, 18/4900, 18/8609; Stenografischer Bericht 19/90",
+  "lrh.niedersachsen.de: Beratende Äußerung Verwaltungsdigitalisierung (download/165736), Positionspapier 2024 (download/211457)",
+  "gruene-niedersachsen.de: Koalitionsvertrag 2022-2027 (party signatory copy)",
+  "hannover.de: Verwaltungsstrategie zur Digitalisierung der Landeshauptstadt Hannover (content/download/729113), full-text search for open source / souverän / offene Standards; goettingen.de list of council motions (no hit)",
+  "Web search queries: 'Niedersächsisches Gesetz über digitale Verwaltung und Informationssicherheit NDIG Open Source offene Standards'; 'Niedersachsen Open Source Strategie Landesverwaltung Landtag Entschließung digitale Souveränität IT.Niedersachsen'; 'IT.Niedersachsen Landesbetrieb Runderlass Betriebsanweisung Kontrahierungsverpflichtung'; 'Niedersachsen Positionspapier digitale Souveränität Landesverwaltung'; 'Drucksache 19/10435 Beschlussempfehlung'; 'Koalitionsvertrag Niedersachsen 2022-2027 Open Source'; 'Landeshauptstadt Hannover Rat Beschluss Open Source'; 'Oldenburg Osnabrück Göttingen Wolfsburg Braunschweig Rat Beschluss Open Source Public Money Public Code'"
+ ],
+ "could_not_read": [
+  {
+   "url": "https://ratsinfo.braunschweig.de/integration/wicket/resource/org.apache.wicket.Application/doc1781708.pdf",
+   "tried": "curl with browser User-Agent on 2026-12-27; redirects to ratsinfo.braunschweig.sitzung-online.de and returns an HTML page 'Zugriff prüfen' with an automated access challenge (ALTCHA) instead of the PDF; not solved. Same result for doc1784189.pdf and doc1781683.pdf (council question 'Digitale Souveränität ausbauen', June 2025, and the administration's Stellungnahme of 1 July 2025). web.archive.org availability API answered 503 ('Temporarily Offline')."
+  },
+  {
+   "url": "https://www.oldenburg.de/fileadmin/oldenburg/Benutzer/Dateien/01_Buero_des_Oberbuergermeisters/011_Stabstelle_Digitalisierung/Digitalisierung/Digitalisierungsstrategie_final.pdf",
+   "tried": "curl with browser User-Agent on 2026-12-27: HTTP 404 (URL from a search result for the Digitalisierungsstrategie of the Stadt Oldenburg, November 2023); no alternative location searched."
+  },
+  {
+   "url": "https://www.lrh.niedersachsen.de/ (Jahresbericht 2026, S. 165 ff.)",
+   "tried": "Not located: cited in footnote 17 of Drs. 19/11410; no direct URL found in the searches run and none guessed."
+  },
+  {
+   "url": "https://intra.cio.niedersachsen.de/live/index.php?intranet_id=511425&_psmand=170",
+   "tried": "Not attempted: Land intranet link given in Nr. 4.1.7 KI-RdErl. for the IT-Architekturrahmenkonzept; internal network only."
+  }
+ ],
+ "verification_report": "Verified 2026-12-28 against live URLs (HTTP 200 for each, text re-read from the pages/PDFs, some from copies saved 27/12). 13 instruments: 11 confirmed, 2 corrected, 0 unverifiable. Corrections: DE-NI-VVLHO-7 (current version date 2022-12-01 added, in_force_from set); DE-NI-ITSTRAT-2016 (status changed repealed -> in-force: no repeal act, 2030 strategy says large parts still valid). Not re-checked: the VORIS full-text-search absence claims, NDIG sections other than 1, 2, 3, 12, BA section 1, Beschluss Drs. 19/5734 original (read as reprint in 19/7118), top-level summary/practice (checked against instruments: consistent; openCoDE mention and Hannover strategy absence confirmed), searched/could_not_read entries (not re-run). The file looked complete; no item was left unfinished."
+}
