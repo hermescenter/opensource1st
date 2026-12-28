@@ -2,76 +2,244 @@
   "code": "CY",
   "name": "Cyprus",
   "status": "agent-draft",
-  "last_verified": "2026-12-05",
+  "last_verified": "2026-12-27",
   "categories": [
     "E"
   ],
-  "summary": "No software-specific pre-procurement rule (comparative assessment, reuse, OSS priority or prior ICT approval) has been identified for Cyprus. The framework found is general: Law 73(I)/2016 on public procurement and the Deputy Ministry of Research, Innovation and Digital Policy as digital-policy coordinator, with the EU OSOR 2024 report stating that national digital and eGovernment strategies make no explicit reference to open source. This is a research gap, not a negative finding: the primary legal texts could not be opened.",
+  "summary": "Cyprus has no statute that orders a comparative assessment of software, an open-source priority or a reuse check before purchase. The general rule is Law 73(I)/2016 (art. 37: preliminary market consultation is optional). What exists is central ICT governance: the Cloud Policy published by the Deputy Ministry of Research, Innovation and Digital Policy in April 2026 (G-Cloud as default, total cost of ownership and portability as mandatory selection criteria, exit clauses, exemptions approved centrally) and the national interoperability framework eGIF v2.0 (reuse of existing government components \"examined by priority\"; open standards). A prior-approval gate for ICT projects of EUR 300,000 and above existed from 2015 to June 2020; what replaced it was not found. The Audit Office has twice criticised supplier dependence and missing cost analyses in ICT contracts (2020, 2026).",
   "existing_entry_check": {
-    "verdict": "uncertain",
-    "notes": "The row's content (Law 73(I)/2016; central IT governance may apply; no software-specific comparison verified) is consistent with the secondary evidence found (no OSS policy identified by the 2024 OSOR report), but cylaw.org and other official portals returned HTTP 403, so no primary text was read and nothing could be verified or refuted.",
-    "proposed_text": null
+    "verdict": "corrected",
+    "notes": "Checked on 2026-12-27 against the consolidated Law 73(I)/2016 (CyLaw text, read through an Internet Archive snapshot of 2026-07-13 because cylaw.org blocks this client; the Competent Authority's own 'consolidated edition' file only points to CyLaw), the Cloud Policy and eGIF v2.0 on gov.cy, and two Audit Office special reports. The row is right that the procurement law is general and that no software-specific comparison duty exists in it, but 'central IT governance may also apply' can now be made concrete: the 2026 Cloud Policy and the eGIF contain pre-purchase criteria (total cost of ownership, portability, exit plan, reuse examined by priority). None of them sets an open-source priority or a published comparative assessment. The 'force' cell ('Open research question') could become 'Government policy (central administration)'; the category (E) is left unchanged for the human reviewer, who may consider whether the Cloud Policy exemption mechanism justifies C or D. Caveats: the Council of Ministers decision approving the Cloud Policy was not opened (date known from a press report only), and the current ICT project approval procedure after the abolition of the eGovernment Board in June 2020 was not found.",
+    "proposed_text": "Law 73(I)/2016, art. 37: market consultation optional. Cloud Policy (2026): G-Cloud by default, total cost of ownership and portability criteria, exit clauses, central exemptions. Interoperability framework eGIF: reuse of government components examined first, open standards. No open-source priority or software comparison duty identified."
   },
   "instruments": [
     {
       "id": "CY-73-2016",
       "title": "Ο περί της Ρύθμισης των Διαδικασιών Σύναψης Δημοσίων Συμβάσεων και για Συναφή Θέματα Νόμος του 2016 (Public Procurement Procedures Regulation Law)",
-      "citation": "Law 73(I)/2016, as amended",
+      "citation": "Law 73(I)/2016, Official Gazette Suppl. I(I) No. 4565 of 28.4.2016, as amended by Laws 205(I)/2020, 74(I)/2022 and 113(I)/2025",
       "type": "statute",
       "binding": "binding",
       "status": "in-force",
-      "in_force_from": null,
-      "url": "https://www.cylaw.org/nomoi/enop/non-ind/2016_1_73/full.html",
+      "in_force_from": "2016-04-28",
+      "url": "https://publicprocurement.gov.cy/monades/armodia-arxh-dhmosiwn-symbasewn/rythmistiko-plaisio/nomo8etiko-plaisio/",
       "official_language": "el",
-      "consulted": "2026-12-05",
-      "provision": "Transposes Directive 2014/24/EU. Title confirmed from search results only; the CyLaw page returned 403 and the text was not read. A secondary listing mentions amendments 205(I)/2020, 74(I)/2022 and 113(I)/2025 (unverified). Articles on preliminary market consultation and technical specifications were not identified."
+      "consulted": "2026-12-27",
+      "provision": "Transposes Directive 2014/24/EU. Art. 37 (*Προκαταρκτικές διαβουλεύσεις της αγοράς*, preliminary market consultations): before launching a procedure, contracting authorities may (*δύνανται*) consult the market and may seek or accept advice from independent experts, authorities or market participants, provided competition is not distorted; this is optional, as in art. 40 of the Directive. Art. 38: prior involvement of candidates, with measures recorded in the individual report of art. 84. Art. 39 (*Τεχνικές προδιαγραφές*, technical specifications): specifications must give equal access and not create unjustified obstacles to competition (39(2)) and may state whether a transfer of intellectual property rights will be required (39(1)(α), second proviso). Arts. 40-41: labels, test reports. Art. 67: award criteria; art. 68: life-cycle costing (*κοστολόγηση του κύκλου ζωής*). Art. 29: negotiated procedure without prior publication, including absence of competition for technical reasons or exclusive rights, only where no reasonable alternative or substitute exists and the absence of competition is not the result of an artificial narrowing of the contract. Art. 72: contract modifications, including additional supplies or services where a change of contractor is impossible for interchangeability or interoperability reasons, capped at 50 % of the original value. Art. 84: written individual report per procedure. Art. 2: the Competent Authority for Public Procurement (*Αρμόδια Αρχή Δημοσίων Συμβάσεων*) is the Treasury of the Republic. Art. 95(1): in force on publication. The law contains no provision specific to software. Text read: consolidated CyLaw version (unofficial consolidation by the Cyprus Bar Association, to which the Competent Authority's own 'consolidated edition' document refers) via Internet Archive snapshot of 13.7.2026; Gazette number and date from an archived scan of the Gazette. The amending laws were not opened separately; the CyLaw margin notes show no amendment to arts. 37-39."
+    },
+    {
+      "id": "CY-CLOUD-POLICY-2026",
+      "title": "Cloud Policy (Πολιτική Νέφους) of the Republic of Cyprus, with the supplementary documents 'G-Cloud Strategy & Architecture' and 'Cloud Controls and Governance'",
+      "citation": "Deputy Ministry of Research, Innovation and Digital Policy, Cloud Policy, final version 0.3 of 10.2.2026, published on gov.cy on 3.4.2026 as 'Παράρτημα Ι'",
+      "type": "policy",
+      "binding": "binding-central-only",
+      "status": "in-force",
+      "in_force_from": null,
+      "url": "https://www.gov.cy/dmrid/documents/cloud-policy/",
+      "official_language": "en",
+      "consulted": "2026-12-27",
+      "provision": "Applies to all government entities that procure, deploy or manage cloud services (IaaS, PaaS, SaaS). Section 3.1: for the core public service (ministries, departments, courts, independent authorities) it 'shall be followed with immediate effect'; local authorities and health entities 'near future'; semi-governmental bodies, universities and state-owned enterprises are only invited to adopt it. Police, defence, intelligence and classified systems are exempt (3.1, 3.2). Key principles (1.2): Cloud First on the Government Cloud (G-Cloud) as default platform, alternatives only when 'explicitly justified and granted an exemption' by the Cloud Technical Design Committee; data in the EU, in Cyprus for sensitive workloads; 'Openness' (open standards and interoperability 'to avoid vendor lock-in', open technologies, 'Design for Openness first'); multi-cloud and 'Design for Portability'. Section 5.1, mandatory selection criteria: security, data sovereignty, performance, interoperability and portability (open APIs, migration 'without proprietary restrictions'), cost effectiveness ('Government Entities must evaluate the total cost of ownership (TCO)'), sustainability. Section 5.2: procurement through the central G-Cloud framework first; provider selection justifications, risk assessments and contract terms retained for audit; EU Data Act model contractual terms where feasible. Section 5.3: only providers approved by the Deputy Ministry; existing government contracts must be used unless the Deputy Ministry approves an exemption on a 'sufficient rationale'. Section 5.4: every cloud contract must contain enforceable exit provisions, a documented Exit Plan, export in machine-readable non-proprietary formats, and penalties for breach of exit obligations. Section 11: annual review; non-compliance may lead to corrective actions or escalation. The policy does not mention open-source software and does not require the assessment to be published. Legal force: the document calls its rules 'binding'; a press report states that the Council of Ministers approved it in March 2026, but the decision itself (number, date) was not found on an official page, so the date of entry into force is left empty."
+    },
+    {
+      "id": "CY-EGIF-2",
+      "title": "Cyprus National Interoperability Framework (eGIF), version 2.0",
+      "citation": "Department of Information Technology Services, Cyprus National Interoperability Framework (eGIF) v2.0, 13 July 2017 (republished on gov.cy 20.8.2025)",
+      "type": "guideline",
+      "binding": "soft-law",
+      "status": "in-force",
+      "in_force_from": null,
+      "url": "https://www.gov.cy/dmrid-dits/documents/cyprus-egovernment-interoperability-framework/",
+      "official_language": "en",
+      "consulted": "2026-12-27",
+      "provision": "Principle 8 'Reusability': the reuse of existing functionality components that conform to the eGIF and are available at least within the Cyprus Government 'shall be examined by priority when developing eGovernment information systems and services'; where open source software is used, organisations should share experience with the developer communities; data portability is 'of paramount importance'. Principle 10 'Open standards and technologies': open source software is 'a reasonable alternative to commercial-off-the-shelf products' where strong communities exist; eGovernment 'must avoid becoming dependent upon a specific software or hardware monopoly'. Section 6.7, Recommendation 15: organisations 'shall investigate the possibility of reusing existing government-wide services' (identity management, payments, signatures, data warehouse). Section 10.1: for systems bought through public procurement an interoperability study should be part of the contractor's obligations. Section 11.1: adoption of the eGIF 'is mandatory for all government organisations' for new and upgraded systems, but the same section only 'suggests' that it become mandatory after a trial period; section 11.2: conformance to be checked at design (tender documents), implementation and final acceptance. The act that formally adopted the framework (Council of Ministers decision or circular) was not found, so it is recorded as soft law. No comparative assessment of alternatives and no priority for open source is required."
     },
     {
       "id": "CY-14-2020",
-      "title": "Law establishing the Deputy Ministry of Research, Innovation and Digital Policy",
-      "citation": "Law 14(I)/2020",
+      "title": "Ο περί της Ίδρυσης Υφυπουργείου Έρευνας, Καινοτομίας και Ψηφιακής Πολιτικής και Διορισμού Υφυπουργού Έρευνας, Καινοτομίας και Ψηφιακής Πολιτικής παρά τω Προέδρω και Συναφών Θεμάτων Νόμος του 2020 (Law establishing the Deputy Ministry of Research, Innovation and Digital Policy)",
+      "citation": "Law 14(I)/2020, as amended by Law 95(I)/2023",
       "type": "statute",
       "binding": "binding",
       "status": "in-force",
-      "in_force_from": "2020-02-01",
-      "url": "https://interoperable-europe.ec.europa.eu/sites/default/files/inline-files/OSS%20Country%20Intelligence%20Report%20Cyprus%202024.pdf",
+      "in_force_from": "2020-03-01",
+      "url": "https://www.cylaw.org/nomoi/enop/non-ind/2020_1_14/full.html",
       "official_language": "el",
-      "consulted": "2026-12-05",
-      "provision": "Known only via the OSOR 2024 report (URL is that secondary report): created the Deputy Ministry (DMRID) in February 2020 with responsibility for designing and implementing the National Digital Policy and Strategy. The law itself was not opened and the in_force_from date is approximate (month of creation per the report)."
+      "consulted": "2026-12-27",
+      "provision": "Art. 3: establishes the Deputy Ministry with competence for (α) national digital policy and strategy and (γ) national policy on ICT and eGovernment in the public service. Art. 4(2): the Department of Information Technology Services (*Τμήμα Υπηρεσιών Πληροφορικής*) and the Department of Electronic Communications are transferred to it from 1 March 2020 and keep their competences. Art. 6(3)(δ): the Deputy Minister may issue circulars and general instructions. Art. 12: the Council of Ministers may make regulations. Art. 14: in force on 1 March 2020 (the earlier entry said 1 February). The law contains no rule on software purchasing. Text read: CyLaw consolidated version via Internet Archive snapshot of 23.5.2024 (cylaw.org returns HTTP 403 to this client); the Official Gazette text was not opened and amendments after that snapshot were not checked."
+    },
+    {
+      "id": "CY-CM-78837-2015",
+      "title": "Council of Ministers Decision establishing the eGovernment Board (Συμβούλιο Ηλεκτρονικής Διακυβέρνησης, ΣΗΔ)",
+      "citation": "Απόφαση Υπουργικού Συμβουλίου αρ. 78.837, 13.5.2015; Board abolished by Council of Ministers decision of 10.6.2020",
+      "type": "decree",
+      "binding": "binding-central-only",
+      "status": "repealed",
+      "in_force_from": "2015-05-13",
+      "url": "https://www.gov.cy/media/sites/12/2024/08/2020-07-24-%CE%94%CE%B9%CE%B1%CF%87%CE%B5%CE%B9%CF%81%CE%B9%CF%83%CF%84%CE%B9%CE%BA%CF%8C%CF%82-%CE%88%CE%BB%CE%B5%CE%B3%CF%87%CE%BF%CF%82-%CE%94%CE%B9%CE%B1%CE%B4%CE%B9%CE%BA%CE%B1%CF%83%CE%B9%CF%8E%CE%BD-%CE%A3%CF%8D%CE%BD%CE%B1%CF%88%CE%B7%CF%82-%CE%BA%CE%B1%CE%B9-%CE%94%CE%B9%CE%B1%CF%87%CE%B5%CE%AF%CF%81%CE%B9%CF%83%CE%B7%CF%82-%CE%A3%CF%85%CE%BC%CE%B2%CE%AC%CF%83%CE%B5%CF%89%CE%BD-%CE%A0%CE%BB%CE%B7%CF%81%CE%BF%CF%86%CE%BF%CF%81%CE%B9%CE%BA%CE%AE%CF%82.pdf",
+      "official_language": "el",
+      "consulted": "2026-12-27",
+      "provision": "Known only as reproduced in Audit Office Special Report ΤΥΠ/01/2020 (the URL is that report; the decision itself is not published on a page found). Terms of reference of the Board: ICT and eGovernment projects of EUR 300,000 and above had to be submitted to it for approval and could be implemented only after that approval, on the basis of a three-year action plan (report, Annex 2.1 and section on project value). By Council of Ministers decision of 10.6.2020 the Board was abolished and its competences transferred to the Deputy Ministry (report, pp. 31-32). The procedure that now governs approval of ICT projects was not found. The same annex describes the internal project life cycle of the Department of Information Technology Services, including standard STD-902 on cost-benefit analysis (mandatory, recommended or omitted depending on budget bands of EUR 5 million and EUR 50 million, EU co-financing and social value)."
+    },
+    {
+      "id": "CY-AUDIT-TYP-01-2020",
+      "title": "Διαχειριστικός Έλεγχος Διαδικασιών Σύναψης και Διαχείρισης Συμβάσεων Πληροφορικής (Management audit of the award and management of ICT contracts)",
+      "citation": "Audit Office of the Republic of Cyprus, Special Report ΤΥΠ/01/2020, 24 July 2020",
+      "type": "audit",
+      "binding": "soft-law",
+      "status": "in-force",
+      "in_force_from": "2020-07-24",
+      "url": "https://www.gov.cy/media/sites/12/2024/08/2020-07-24-%CE%94%CE%B9%CE%B1%CF%87%CE%B5%CE%B9%CF%81%CE%B9%CF%83%CF%84%CE%B9%CE%BA%CF%8C%CF%82-%CE%88%CE%BB%CE%B5%CE%B3%CF%87%CE%BF%CF%82-%CE%94%CE%B9%CE%B1%CE%B4%CE%B9%CE%BA%CE%B1%CF%83%CE%B9%CF%8E%CE%BD-%CE%A3%CF%8D%CE%BD%CE%B1%CF%88%CE%B7%CF%82-%CE%BA%CE%B1%CE%B9-%CE%94%CE%B9%CE%B1%CF%87%CE%B5%CE%AF%CF%81%CE%B9%CF%83%CE%B7%CF%82-%CE%A3%CF%85%CE%BC%CE%B2%CE%AC%CF%83%CE%B5%CF%89%CE%BD-%CE%A0%CE%BB%CE%B7%CF%81%CE%BF%CF%86%CE%BF%CF%81%CE%B9%CE%BA%CE%AE%CF%82.pdf",
+      "official_language": "el",
+      "consulted": "2026-12-27",
+      "provision": "Audit of the Department of Information Technology Services (June 2018 to January 2020). Findings: upgrades, extensions and additional services are regularly awarded directly to the original contractor without competition, which leaves the State in a weak negotiating position 'because of its dependence on the contractor'; about 78 % of follow-on contracts by number and 94 % by value (EUR 115 million) went to the original contractor; the negotiated procedure is 'abused'; cost-benefit studies, market research and comparison of alternatives were missing in the cases sampled; the eGovernment Board approved projects without prior comparative evaluation and prioritisation. Recommendations: adopt standards that ensure open technologies and communication protocols, security and interoperability; when technical reasons are invoked for a negotiated procedure, document them objectively and compare all possible scenarios, having regard to the strict conditions of art. 29(2)(β)(ii) of Law 73(I)/2016; compute project value over the whole expected life for approval and for cost-benefit thresholds; set contract duration on the expected life of the system. The Department's management replied that open technologies are not always appropriate."
+    },
+    {
+      "id": "CY-AUDIT-EE-EY-07-2026",
+      "title": "Έλεγχος του Έργου «Ψηφιακός Πολίτης» (Audit of the 'Digital Citizen' project)",
+      "citation": "Audit Office of the Republic of Cyprus, Special Report ΕΕ-ΕΥ 07/2026, 24 February 2026",
+      "type": "audit",
+      "binding": "soft-law",
+      "status": "in-force",
+      "in_force_from": "2026-02-24",
+      "url": "https://www.gov.cy/media/sites/12/2026/02/%CE%95%CE%B9%CE%B4%CE%B9%CE%BA%CE%AE-%CE%88%CE%BA%CE%B8%CE%B5%CF%83%CE%B7-%CE%95%CE%95-%CE%95%CE%A5-07_2026.pdf",
+      "official_language": "el",
+      "consulted": "2026-12-27",
+      "provision": "Audited body: the Deputy Ministry. The application was obtained through an inter-State agreement instead of a tender. Findings (sections 1.1.5, 1.2, 1.2.1, 1.6): interoperability was used as a reason to stay outside public procurement procedures although it could have been a term or criterion of an open tender; no cost estimate or detailed costing existed when the contract (EUR 1.7 million in total, of which up to EUR 1.5 million paid by Cyprus) was signed; future extension and maintenance depend on the same third parties. Positive note: the contract obliges delivery of the source code (*πηγαίος κώδικας*) to the Deputy Ministry on termination or expiry, so that later tenders can give all operators equal access to the code. Recommendations (section 4): exemptions from procurement procedures only under strict conditions and with full documentation; a cost-benefit study for interim solutions; reduce dependence on specific contractors and use open tenders unless other procedures are fully justified. The audited body's reply letters are reproduced verbatim in Annex III (the report does not summarise them as a disagreement)."
     }
   ],
   "analysis": {
-    "scope_and_addressees": "Law 73(I)/2016 binds contracting authorities generally. DMRID coordinates digital transformation of the public sector; the role of the Department of Information Technology Services (DITS) in approving or reviewing ICT projects was not verified.",
-    "core_obligation": "Not identified. No rule requiring a comparative assessment, reuse check, OSS priority or prior ICT approval for software was found in the sources available.",
-    "binding_force": "Unknown for any ICT-governance instrument. Law 73(I)/2016 is binding law; DMRID strategies are policy.",
-    "justification_and_exceptions": "Not identified; no exemption or comply-or-explain mechanism for software was found in the sources available.",
-    "oversight_and_enforcement": "DMRID as policy maker; procurement oversight bodies (e.g. the Authority for the Supervision and Review of Public Procurement, review mechanisms) were not researched.",
-    "interplay_with_procurement_law": "Directive 2014/24/EU transposition by Law 73(I)/2016 is assumed to cover market consultation and technical specifications, but article numbers were not read and are not asserted.",
-    "regional_and_local_level": "Not researched; no local or regional rule on software evaluation was identified.",
-    "practice_and_evidence": "The 2024 OSOR report finds modest maturation of OSS use since 2020, no explicit reference to OSS in the digital strategy, eGovernment strategy or Public Administration Reform, a 2022 National Policy for Open Science Practices (encouraging release of OSS by researchers), and an open data portal built on OSS. These are secondary, and not pre-procurement rules."
+    "scope_and_addressees": "Law 73(I)/2016 binds all contracting authorities (central government, local authorities, bodies governed by public law). The Cloud Policy binds the core public service (ministries, departments, courts, independent authorities) with immediate effect; local authorities and health entities are announced for the 'near future'; semi-governmental bodies, universities and state-owned enterprises are only invited to follow it; police, defence, intelligence and classified systems are exempt (Cloud Policy 3.1-3.2). The eGIF addresses 'all government organisations'.\n\nCentral ICT is concentrated: under Law 14(I)/2020 the Deputy Ministry of Research, Innovation and Digital Policy sets ICT and eGovernment policy for the public service, and its Department of Information Technology Services is the government body responsible for ICT in the public sector, running the tenders for ICT projects intended for the government departments and managing the resulting contracts (Audit Office report ΤΥΠ/01/2020, sections 1-2).",
+    "core_obligation": "No statute orders a comparative assessment of software alternatives, an open-source priority or a reuse check before a purchase. The steps found are scattered over policy documents:\n\n(1) Cloud and SaaS: G-Cloud is the default; the entity must assess a service against mandatory criteria that include total cost of ownership and interoperability/portability, use existing government contracts and centrally approved providers, and include exit provisions and an Exit Plan in the contract (Cloud Policy 1.2, 5.1-5.4). (2) New or upgraded information systems: reuse of existing government components is to be examined by priority, and conformance with the eGIF standards is to be written into the tender documents (eGIF principle 8, sections 6.7, 10.1, 11). (3) Internal project life cycle of the Department of Information Technology Services: a feasibility or cost-benefit study depending on budget bands (standard STD-902, known from the 2020 audit report and referred to in 'Cloud Controls and Governance' as FS903 Feasibility Study under STD-105). (4) Market consultation is optional (Law 73(I)/2016, art. 37).\n\nA prior-approval gate for ICT projects of EUR 300,000 and above operated from May 2015 to June 2020 (eGovernment Board); the competence passed to the Deputy Ministry and the present procedure was not identified.",
+    "binding_force": "Law 73(I)/2016 and Law 14(I)/2020 are binding statutes. The Cloud Policy is a government policy that describes its own rules as binding for the core public service; its approval by the Council of Ministers in March 2026 is reported by the press only (the Deputy Ministry's strategic plan calls it the national cloud policy without citing a decision), and the decision was not opened. The eGIF calls itself mandatory, yet the act adopting it was not found; it is treated here as soft law. Audit Office recommendations are not binding.\n\nConsequences of non-compliance are administrative only: corrective actions, escalation or reassessment of the cloud arrangement (Cloud Policy 11.2); a system should not go live unless eGIF conformance is shown (eGIF 11.2). No sanction or nullity rule was found.",
+    "justification_and_exceptions": "Cloud Policy: deployment outside G-Cloud needs an explicit justification and an exemption from the Cloud Technical Design Committee (1.2); not using an existing government contract needs a 'sufficient rationale' and approval by the Deputy Ministry (5.3); provider selection justifications and risk assessments are kept for audit (5.2), not published. 'Design for Openness' may be set aside only where it cannot meet security and privacy requirements (1.2). Security, defence and classified systems are outside the policy (3.2).\n\nProcurement law: direct award to the incumbent for technical reasons or exclusive rights is allowed only where no reasonable alternative or substitute exists and the lack of competition is not artificial (Law 73(I)/2016, art. 29); the reasons go into the individual report (art. 84). There is no comply-or-explain rule for choosing proprietary software over open-source software.",
+    "oversight_and_enforcement": "The Deputy Ministry formulates and enforces the Cloud Policy (Cloud Policy 2.2); exemptions go to the Cloud Technical Design Committee (Cloud Policy 1.2), and the supplementary 'Cloud Controls and Governance' document places a Cloud Center of Excellence, with an Architecture Board, inside the Deputy Ministry. The Treasury is the Competent Authority for Public Procurement and issues circulars; none of the circulars listed on its site on 2026-12-27 (ΓΛ/ΑΑΔΣ 053 to 119, ΚΕΑΑ 01 to 21) concerns software or ICT purchasing. Review of award decisions lies with the Tender Review Authority under the review-procedures law 104(I)/2010 (listed on the Treasury's legislative framework page; its text was not opened in this cycle), with further recourse to the courts.\n\nThe Audit Office is the body that has actually examined the pre-purchase stage of ICT contracts: Special Report ΤΥΠ/01/2020 (direct follow-on awards, missing cost-benefit studies and comparison of alternatives, recommendation to use open technologies and protocols) and Special Report ΕΕ-ΕΥ 07/2026 (no cost estimate, interoperability used to avoid a tender, dependence on the supplier; source-code delivery clause noted as positive). See the audit observatory file for Cyprus for the wider list of audit cases. No decision of the Tender Review Authority, court, ombudsman or competition authority applying these rules to a software choice was found; the Authority's decision database could not be reached.",
+    "interplay_with_procurement_law": "Art. 40 of Directive 2014/24/EU is transposed by art. 37 of Law 73(I)/2016 with the same optional wording; art. 41 by art. 38; art. 42 by art. 39; arts. 67-68 by arts. 67-68 (award criteria, life-cycle costing); art. 84 by art. 84. The Cloud Policy links to procurement by requiring central frameworks, documented selection, total cost of ownership in evaluation and exit clauses in contracts (5.2, 5.4); the eGIF asks that conformance and an interoperability study be written into tender documents (10.1, 11.2). The Audit Office reads art. 29 strictly against lock-in based direct awards.",
+    "regional_and_local_level": "Cyprus is a unitary state without regions; the sub-national level consists of municipalities and communities. No municipal rule, strategy or council resolution on open source, software reuse or pre-purchase software evaluation was identified (web searches in Greek on 2026-12-27 for the four largest municipalities with 'ανοικτού κώδικα' / 'ανοικτό λογισμικό'; municipal websites were not crawled one by one, so this is a research gap, not a negative finding). Local authorities are contracting authorities under Law 73(I)/2016, and the Cloud Policy announces its extension to municipalities and community councils 'in the near future' (3.1).",
+    "practice_and_evidence": "No published comparative assessment of software alternatives and no published justification for not reusing an existing solution was found. What is published: award decisions of the tender board of the Deputy Ministry and of the Department of Information Technology Services by year (2019-2026) on gov.cy; the individual files were not opened. The Cloud Policy keeps selection justifications for audit only.\n\nEvidence on practice comes from the Audit Office: in 2020, 94 % by value of follow-on ICT contracts went to the original contractor and cost-benefit studies or market research were absent in the sampled cases; in 2026 the Digital Citizen application was contracted without a cost estimate. The 2024 report of the EU Open Source Observatory (secondary) notes that many Cypriot digital strategy reports do not explicitly address open source (it lists a few sectoral documents that do, such as the space strategy); this is consistent with what was read here: the Cloud Policy, the Deputy Ministry's strategic plan and the Treasury circular list do not mention open-source software, and the eGIF mentions it only as a reasonable alternative. A catalogue of reusable government software was not found; the eGIF names shared services (government gateway, data warehouse) rather than a catalogue."
   },
   "open_questions": [
-    "Open Law 73(I)/2016 on CyLaw/Government Gazette (e.g. from a browser) and identify market consultation, technical specification and award provisions, plus Council of Ministers regulations (KDP 138/2016).",
-    "Identify DITS and DMRID instruments governing ICT project approval, interoperability framework and any government-wide IT standards or circulars.",
-    "Check Treasury (mof.gov.cy) circulars and Auditor General reports on ICT procurement.",
-    "Search for 2025-2026 digital strategy updates and any OSS/open-standards commitment."
+    "Council of Ministers decision approving the Cloud Policy (reported as March 2026): number, date and text not found. Tried: the Cloud Policy page and PDF on gov.cy (no reference to the decision), web searches in Greek and English; the Council of Ministers decision database was not located. Needed to fix in_force_from and the binding status.",
+    "Current approval procedure for ICT projects after the eGovernment Board was abolished on 10.6.2020: which body approves, above which value, and whether a cost-benefit or alternatives analysis is required. Leads: standards STD-105 (IT project life cycle), STD-902 and FS903 of the Department of Information Technology Services and the new Enterprise Architecture Office named in the Deputy Ministry's strategic plan; none of these documents is published on the pages opened. The documents list of the Deputy Ministry beyond page 1 (gov.cy/dmrid/documents/page/2/ to /4/) returned HTTP 403 (Azure WAF JavaScript challenge) and needs a browser.",
+    "Digital Strategy Cyprus 2020-2026 (revised 2026, https://www.gov.cy/app/uploads/sites/13/2026/03/Digital-Strategy-Cyprus-2020-2026.pdf): downloaded, 20 pages, image-only PDF with no text layer; needs OCR to check for open-source, reuse or lock-in commitments.",
+    "Act that formally adopted the eGIF v2.0 as mandatory (Council of Ministers decision or circular): not found; the text itself only 'suggests' mandatory status after a trial period.",
+    "Official Gazette texts: cylaw.org returns HTTP 403 (Cloudflare) to this client, and the Competent Authority's 'consolidated edition' PDF of Law 73(I)/2016 only links to CyLaw. Laws 73(I)/2016 and 14(I)/2020 were read as CyLaw consolidations through Internet Archive snapshots (13.7.2026 and 23.5.2024). Amending Laws 205(I)/2020, 74(I)/2022, 113(I)/2025 and 95(I)/2023 were not opened, and any amendment after the snapshot dates was not checked.",
+    "Case law: the Tender Review Authority site (tra.gov.cy) did not respond or returned 404, and CyLaw case-law search is blocked; search its decisions and the Administrative Court for software technical specifications, brand references and art. 29 direct awards in ICT.",
+    "Follow-up of the Audit Office recommendations of 2020 and 2026 (open technologies, comparison of scenarios, whole-life cost): no follow-up report found; see the audit observatory gap findings for Cyprus.",
+    "Treasury circular ΓΛ/ΑΑΔΣ 101 (tender preparation, 30.6.2017; file name on the site dated 5.1.26) is a scanned file with an imperfect text layer; a keyword search found no ICT-specific passage, but a full reading needs OCR. KDP 138/2016 (contract management regulations, consolidated 2016-2025) was listed but not opened.",
+    "Municipal level: check the websites of the large municipalities and the Union of Cyprus Municipalities for ICT strategies, and watch for the extension of the Cloud Policy to local authorities."
   ],
-  "confidence": "low",
+  "confidence": "medium",
   "sources": [],
   "new_sources": [
     {
       "id": "CY1",
       "type": "Legislation",
-      "title": "Law 73(I)/2016 - Public Procurement Procedures Regulation Law (CyLaw)",
+      "title": "Law 73(I)/2016 - Public Procurement Procedures Regulation Law, consolidated text (CyLaw, unofficial consolidation; live site returns 403, read via Internet Archive snapshot of 2026-07-13)",
       "url": "https://www.cylaw.org/nomoi/enop/non-ind/2016_1_73/full.html",
-      "consulted": "2026-12-05"
+      "consulted": "2026-12-27"
     },
     {
       "id": "CY2",
       "type": "Secondary",
       "title": "EU OSOR - Open Source Software Country Intelligence Report: Cyprus 2024",
       "url": "https://interoperable-europe.ec.europa.eu/sites/default/files/inline-files/OSS%20Country%20Intelligence%20Report%20Cyprus%202024.pdf",
-      "consulted": "2026-12-05"
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "CY3",
+      "type": "Legislation",
+      "title": "Treasury, Public Procurement Directorate - Νομοθετικό Πλαίσιο (legislative framework page; its 'consolidated edition' of Law 73(I)/2016 points to CyLaw)",
+      "url": "https://publicprocurement.gov.cy/monades/armodia-arxh-dhmosiwn-symbasewn/rythmistiko-plaisio/nomo8etiko-plaisio/",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "CY4",
+      "type": "Legislation",
+      "title": "Law 73(I)/2016 as published in the Official Gazette, Suppl. I(I) No. 4565, 28.4.2016 (scan hosted by CyLaw, read via Internet Archive snapshot of 2024-11-25)",
+      "url": "https://web.archive.org/web/20241125225039/https://cylaw.org/nomoi/arith/2016_1_073.pdf",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "CY5",
+      "type": "Policy",
+      "title": "Deputy Ministry of Research, Innovation and Digital Policy - Cloud Policy (page, 3.4.2026)",
+      "url": "https://www.gov.cy/dmrid/documents/cloud-policy/",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "CY6",
+      "type": "Policy",
+      "title": "Cloud Policy, final version 0.3 of 10.2.2026 (PDF, 'Παράρτημα Ι')",
+      "url": "https://www.gov.cy/media/sites/13/2026/04/%CE%A0%CE%B1%CF%81%CE%AC%CF%81%CF%84%CE%B7%CE%BC%CE%B1-%CE%99.pdf",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "CY7",
+      "type": "Policy",
+      "title": "Cloud Controls and Governance (supplementary document to the Cloud Policy)",
+      "url": "https://www.gov.cy/media/sites/13/2026/04/Cloud-Controls-and-Governance-Final-1.docx",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "CY8",
+      "type": "Policy",
+      "title": "G-Cloud Strategy & Architecture (supplementary document to the Cloud Policy)",
+      "url": "https://www.gov.cy/media/sites/13/2026/04/Cloud-Strategy-Architecture-Final-1.docx",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "CY9",
+      "type": "Guidance",
+      "title": "Cyprus National Interoperability Framework (eGIF) v2.0, 13 July 2017 (PDF)",
+      "url": "https://www.gov.cy/media/sites/14/2025/08/Cyprus-eGovernment-Interoperability-Framework_new-EIF_v2.0-To-Publish.pdf",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "CY10",
+      "type": "Legislation",
+      "title": "Law 14(I)/2020 establishing the Deputy Ministry, consolidated text (CyLaw; read via Internet Archive snapshot of 2024-05-23)",
+      "url": "https://www.cylaw.org/nomoi/enop/non-ind/2020_1_14/full.html",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "CY11",
+      "type": "Audit",
+      "title": "Audit Office - Special Report ΤΥΠ/01/2020, management audit of ICT contract award and management, 24.7.2020",
+      "url": "https://www.gov.cy/media/sites/12/2024/08/2020-07-24-%CE%94%CE%B9%CE%B1%CF%87%CE%B5%CE%B9%CF%81%CE%B9%CF%83%CF%84%CE%B9%CE%BA%CF%8C%CF%82-%CE%88%CE%BB%CE%B5%CE%B3%CF%87%CE%BF%CF%82-%CE%94%CE%B9%CE%B1%CE%B4%CE%B9%CE%BA%CE%B1%CF%83%CE%B9%CF%8E%CE%BD-%CE%A3%CF%8D%CE%BD%CE%B1%CF%88%CE%B7%CF%82-%CE%BA%CE%B1%CE%B9-%CE%94%CE%B9%CE%B1%CF%87%CE%B5%CE%AF%CF%81%CE%B9%CF%83%CE%B7%CF%82-%CE%A3%CF%85%CE%BC%CE%B2%CE%AC%CF%83%CE%B5%CF%89%CE%BD-%CE%A0%CE%BB%CE%B7%CF%81%CE%BF%CF%86%CE%BF%CF%81%CE%B9%CE%BA%CE%AE%CF%82.pdf",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "CY12",
+      "type": "Audit",
+      "title": "Audit Office - Special Report ΕΕ-ΕΥ 07/2026, audit of the 'Digital Citizen' project, 24.2.2026",
+      "url": "https://www.gov.cy/media/sites/12/2026/02/%CE%95%CE%B9%CE%B4%CE%B9%CE%BA%CE%AE-%CE%88%CE%BA%CE%B8%CE%B5%CF%83%CE%B7-%CE%95%CE%95-%CE%95%CE%A5-07_2026.pdf",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "CY13",
+      "type": "Guidance",
+      "title": "Treasury, Public Procurement Directorate - list of circulars (ΓΛ/ΑΑΔΣ and ΚΕΑΑ)",
+      "url": "https://publicprocurement.gov.cy/monades/armodia-arxh-dhmosiwn-symbasewn/rythmistiko-plaisio/egkyklioi/",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "CY14",
+      "type": "Policy",
+      "title": "Deputy Ministry - Strategic Plan (page 'Στρατηγικό Σχέδιο 2027-2029' dated 29.6.2026; the attached Word file is named 'Στρατηγικό Σχέδιο 2026 2028_25062026'): national cloud policy, G-Cloud, Enterprise Architecture Office",
+      "url": "https://www.gov.cy/dmrid/documents/stratigiko-schedio-2027-2029/",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "CY15",
+      "type": "Practice",
+      "title": "Deputy Ministry - published award decisions of the tender board (Αποφάσεις Συμβουλίου Προσφορών)",
+      "url": "https://www.gov.cy/dmrid/apofaseis-symvoylioy-prosforon/",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "CY16",
+      "type": "News",
+      "title": "Press report on the Cloud Policy and its approval by the Council of Ministers in March 2026 (secondary)",
+      "url": "https://cyprus-mail.com/2026/09/22/cloud-technology-becomes-routine-as-cyprus-targets-strategic-resilience",
+      "consulted": "2026-12-27"
     }
   ]
 }

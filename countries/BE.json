@@ -2,52 +2,196 @@
   "code": "BE",
   "name": "Belgium",
   "status": "agent-draft",
-  "last_verified": "2026-12-05",
+  "last_verified": "2026-12-27",
   "categories": [
     "E"
   ],
-  "summary": "No binding Belgian rule requiring a comparative assessment, reuse check, open-source priority or prior ICT approval before software procurement was identified; ordinary procurement law (Act of 17 June 2016) applies. This is a research gap, not a negative finding: federal (BOSA), Flemish (Digitaal Vlaanderen), Walloon and Brussels instruments were not read in primary text. A 2026 OSOR report is reported by search snippets to say there is no dedicated federal OSS framework.",
+  "summary": "No binding federal rule requiring a comparative assessment, a reuse check or an open-source priority before software procurement was found in the primary texts read on 27 December 2026. The Act of 17 June 2016 only offers an optional preliminary market consultation (art. 51), vendor-neutral technical specifications (art. 53) and a strict test for single-supplier awards (art. 42). Software-specific material is policy: a Council of Ministers decision of 25 June 2004 for federal public services (open standards, ownership and source code of custom-made software, total cost of ownership, avoiding dependence on a proprietary platform), whose current application is unverified. Since 23 January 2024 the federal open-data act treats source code held by federal bodies as a reusable administrative document. Federal cloud-policy decisions of 2023-2024 (reported as comply-or-explain) could not be read. Regions are researched separately.",
   "existing_entry_check": {
-    "verdict": "uncertain",
-    "notes": "The Act of 17 June 2016 on public procurement exists (consolidated text in force from 17 February 2026 per Procurelex, a private site; Dutch, French and German texts are authentic). The claim that no nationwide software-specific rule exists could not be tested against primary texts; only secondary search snippets (OSOR 2026) support it. Regional rules remain unread.",
-    "proposed_text": null
+    "verdict": "corrected",
+    "notes": "Checked on Justel (official consolidation, updated to 16-02-2026): the Act of 17 June 2016 exists, title 2 entered into force on 30 June 2017, and arts. 51-53 transpose arts. 40-42 of Directive 2014/24/EU without any software-specific duty. The statement 'no nationwide software-specific preliminary comparison identified' is confirmed for federal legislation and royal decrees read (procurement act, execution rules, federal purchasing decree, budget-control decree). The row can be made more precise: a federal policy decision of 2004 and the 2024 source-code clause of the open-data act exist. Category E and the 'force' label are left for the human reviewer; the proposed text does not claim a binding rule. Regional rules are outside this pass.",
+    "proposed_text": "Act of 17 June 2016 (arts. 51-53): optional market consultation, neutral specifications; no binding comparison, reuse or open-source duty found in federal law. 2004 Council of Ministers policy for federal services: open standards, ownership and source code of custom software, TCO, avoid proprietary lock-in. Since 2024 source code held by federal bodies is a reusable administrative document (open-data act of 4 May 2016, art. 2, 2°). Regions under separate review."
   },
   "instruments": [
     {
       "id": "BE-PPA-2016",
-      "title": "Act of 17 June 2016 on public procurement (Wet van 17 juni 2016 inzake overheidsopdrachten / loi du 17 juin 2016 relative aux marchés publics)",
-      "citation": "Act of 17 June 2016, ELI 2016021053",
+      "title": "Act of 17 June 2016 on public procurement (loi du 17 juin 2016 relative aux marchés publics / wet van 17 juni 2016 inzake overheidsopdrachten), arts. 30-31, 42, 51-53, 58, 81-82, 164",
+      "citation": "Loi du 17 juin 2016, Moniteur belge 14 July 2016, numac 2016021053",
       "type": "statute",
       "binding": "binding",
       "status": "in-force",
+      "in_force_from": "2017-06-30",
+      "url": "https://www.ejustice.just.fgov.be/eli/loi/2016/06/17/2016021053/justel",
+      "official_language": "fr",
+      "consulted": "2026-12-27",
+      "provision": "Read in the Justel consolidation (French text, updated to 16-02-2026). Art. 51 *consultations préalables du marché*: before launching a procedure the contracting authority *may* consult the market, including independent experts, public or private bodies and market players, provided competition is not distorted (optional; transposes art. 40 of Directive 2014/24/EU). Art. 52: measures when a tenderer took part in the preparation, recorded under art. 164 above the EU thresholds. Art. 53: technical specifications give equal access, are written as performance or functional requirements or by reference to standards with *ou équivalent*; § 1 allows them to state whether a transfer of intellectual-property rights is required; § 4 forbids naming a make, source, process, trade mark, patent or type that favours or eliminates certain undertakings or products, except where the subject-matter cannot otherwise be described (then with *ou équivalent*) or where justified by the subject-matter. Art. 42 § 1, 1°, d): negotiated procedure without prior publication for technical reasons or exclusive rights (including intellectual property) only where no reasonable alternative or substitute exists and the absence of competition is not the result of an artificial narrowing of the contract; art. 42 § 1, 4°, b): additional supplies from the original supplier where a change would cause incompatibility or disproportionate technical difficulties, as a rule for no more than three years. Art. 58: division into lots must be considered above the threshold, reasons for not dividing recorded. Arts. 81-82: award on the most economically advantageous tender, optionally by life-cycle cost. Arts. 30-31: in-house and public-public cooperation exclusions. Art. 164: written record of the procedure. No provision on software, open source, reuse or comparative assessment. Entry into force: art. 193 leaves the date to the King; for title 2 it is 30 June 2017 (royal decree of 18 April 2017, art. 131, as noted in Justel). The amending act of 10 February 2026 (in force 17-02-2026) touches arts. 1, 49 and 131 and inserts an annex on trans-European transport network projects only (Justel footnotes, re-checked 28-12-2026)."
+    },
+    {
+      "id": "BE-PSI-2016",
+      "title": "Act of 4 May 2016 on open data and the re-use of public sector information (loi relative aux données ouvertes et à la réutilisation des informations du secteur public), arts. 2, 3, 5, 6/1, 9",
+      "citation": "Loi du 4 mai 2016, Moniteur belge 3 June 2016, numac 2016009236, as amended by the acts of 25 December 2023 and 24 July 2026",
+      "type": "statute",
+      "binding": "binding-central-only",
+      "status": "in-force",
+      "in_force_from": "2016-06-03",
+      "url": "https://www.ejustice.just.fgov.be/eli/loi/2016/05/04/2016009236/justel",
+      "official_language": "fr",
+      "consulted": "2026-12-27",
+      "provision": "Read in the Justel consolidation (updated to 01-10-2026). Art. 2, 2°: *document administratif* is information and data held by a public body in any form; since 23 January 2024 (act of 25 December 2023) *les codes sources des programmes informatiques et les algorithmes* are also administrative documents. Addressees (art. 2, 1°): the federal State, public-law legal persons depending on it, bodies governed by public law financed or controlled by them and their associations, federal administrative authorities and the strategic bodies of the federal government (non-federal administrative authorities only where federal rules limit re-use). Art. 5 § 1: re-use is free of charge and unconditional, unless conditions are set by licence under art. 5 § 1/1 and art. 6/1 (art. 6/1 last amended by the act of 24 July 2026, in force 11-10-2026). Art. 3 § 2 excludes, among others, documents in which third parties hold the intellectual-property rights and documents that access rules keep closed (security, defence, public order). Art. 9: documents are made available in existing form, as far as possible in open, machine-readable formats meeting open formal standards. This is a re-use regime for code the federal body already holds and owns; it contains no duty to publish all software as open source and no duty to consider open source or existing public code before buying."
+    },
+    {
+      "id": "BE-CM-2004",
+      "title": "Council of Ministers decision of 25 June 2004, 'Standards et logiciels': directives and recommendations to the federal public services on open standards, application software and custom-made free software",
+      "citation": "Conseil des Ministres du 25 juin 2004, press release 'Standards et logiciels' (published by the Chancellery of the Prime Minister)",
+      "type": "policy",
+      "binding": "policy",
+      "status": "in-force",
       "in_force_from": null,
-      "url": "https://procurelex.be/en/act",
-      "official_language": "en",
-      "consulted": "2026-12-05",
-      "provision": "General transposition of Directive 2014/24/EU: 5 titles, 209 articles. Read only via Procurelex unofficial English consolidation (private site); the official Moniteur belge/Justel text was not opened. No software-specific provision was examined. Original entry-into-force date not verified."
+      "url": "https://web.archive.org/web/20230826032103/https://news.belgium.be/fr/node/1436/pdf",
+      "official_language": "fr",
+      "consulted": "2026-12-27",
+      "provision": "Only the official press release was read, in the Internet Archive capture of 26-08-2023 of news.belgium.be/fr/node/1436/pdf (the live page answers HTTP 403 to this server); the directives themselves were not found. For new ICT systems the federal public services (*SPF*) use only open standards and/or open specifications for data formats and communication protocols in archiving, exchange and communication, with a planned migration for existing applications. Federal administrations hold the property rights in all *logiciel fait sur mesure*, which is delivered in source code and without licence fee, and may make it available to other public services as *logiciel libre*. When awarding ICT contracts, criteria such as *Total Cost of Ownership* remain the basis; when buying ICT products and services the federal services 'will endeavour to avoid dependence on a proprietary platform'. Government policy addressed to federal public services, not a statute or royal decree; no sanction. Status caveat: no later revocation was found, but whether it is still applied in 2026 is not verified."
+    },
+    {
+      "id": "BE-RGE-2013",
+      "title": "Royal Decree of 14 January 2013 laying down the general rules for the performance of public contracts, arts. 19-22 (intellectual-property rights)",
+      "citation": "Arrêté royal du 14 janvier 2013 établissant les règles générales d'exécution des marchés publics, numac 2013021005",
+      "type": "regulation",
+      "binding": "binding",
+      "status": "in-force",
+      "in_force_from": "2013-07-01",
+      "url": "https://www.ejustice.just.fgov.be/eli/arrete/2013/01/14/2013021005/justel",
+      "official_language": "fr",
+      "consulted": "2026-12-27",
+      "provision": "Read in the Justel consolidation (updated to 16-09-2024). Art. 19 § 1: unless the contract documents say otherwise, the contracting entity does *not* acquire the intellectual-property rights created, developed or used in performing the contract (designs, distinctive signs and domain names excepted); it receives a licence for the modes of exploitation it lists in the contract documents. Art. 19 § 2: such rights cannot be invoked against the buyer for the use of the results. Art. 20: no acquisition of methods and know-how by default, but the contractor communicates, on the buyer's request, the know-how needed to use the deliverable. Art. 22: sub-licensing as provided in the contract documents. Consequence for software: ownership of custom code, source-code delivery and the right to share with other administrations exist only if the buyer writes them into the tender documents; this default points the other way from the 2004 Council of Ministers policy."
+    },
+    {
+      "id": "BE-AR-PASS-2017",
+      "title": "Royal Decree of 18 April 2017 on the award of public contracts in the classic sectors",
+      "citation": "Arrêté royal du 18 avril 2017 relatif à la passation des marchés publics dans les secteurs classiques, numac 2017020322",
+      "type": "regulation",
+      "binding": "binding",
+      "status": "in-force",
+      "in_force_from": "2017-06-30",
+      "url": "https://www.ejustice.just.fgov.be/eli/arrete/2017/04/18/2017020322/justel",
+      "official_language": "fr",
+      "consulted": "2026-12-27",
+      "provision": "Opened on Justel (consolidation updated to 14-01-2026): header, in-force date (30 June 2017) and the commencement rule confirmed; its art. 131 brings title 2 of the 2016 Act into force on 30 June 2017. The decree was not read article by article for this pass; no software-specific provision is claimed from it."
+    },
+    {
+      "id": "BE-AR-CENTR-2023",
+      "title": "Royal Decree of 21 July 2023 on centralised federal public contracts within the federal purchasing policy, arts. 1-2, 4, 6-10",
+      "citation": "Arrêté royal du 21 juillet 2023 relatif aux marchés publics fédéraux centralisés dans le cadre de la politique fédérale d'achats, Moniteur belge 12 September 2023, numac 2023044347",
+      "type": "regulation",
+      "binding": "binding-central-only",
+      "status": "in-force",
+      "in_force_from": "2023-09-22",
+      "url": "https://www.ejustice.just.fgov.be/eli/arrete/2023/07/21/2023044347/justel",
+      "official_language": "fr",
+      "consulted": "2026-12-27",
+      "provision": "Read on Justel. Federal public services, programming services, the federal police and Defence are *participants actifs* that take part in the federal purchasing policy obligatorily (art. 1, 3°, a), in common contracts steered by the strategic federal purchasing network (*CSAF*) and the Procurement service centre of FPS BOSA; each keeps a central purchasing function and a multi-annual plan of common needs (arts. 6-7); the federal purchasing policy is proposed by the coordinators and approved by the Council of Ministers (art. 8); an active participant that does not wish to join a given common contract must give its reasons to the Procurement service centre (art. 10 § 3). Art. 2, 4° excludes IT contracts that are not listed in annexes 2-3 and for which a specific management and coordination structure for centralised contracts exists; the Report to the King names that structure as *G-Cloud* and defines IT as hardware, software and services. The decree organises demand aggregation; it contains no comparative-assessment, reuse or open-source rule. It repealed the Royal Decree of 22 December 2017 with the same title (numac 2017014404, shown as *abrogé* on Justel with effect 22-09-2023)."
+    },
+    {
+      "id": "BE-AR-CTRL-2022",
+      "title": "Royal Decree of 20 May 2022 on administrative, budgetary and management control, arts. 14-19",
+      "citation": "Arrêté royal du 20 mai 2022 relatif au contrôle administratif, budgétaire et de gestion, Moniteur belge 10 June 2022, numac 2022041447",
+      "type": "regulation",
+      "binding": "binding-central-only",
+      "status": "in-force",
+      "in_force_from": "2022-06-20",
+      "url": "https://www.ejustice.just.fgov.be/eli/arrete/2022/05/20/2022041447/justel",
+      "official_language": "fr",
+      "consulted": "2026-12-27",
+      "provision": "Read on Justel. Art. 19 § 1: federal contracts above set values need the prior opinion (*avis préalable*) of the Inspector of Finance, e.g. open or restricted procedure EUR 250,000 supplies / EUR 200,000 services; competitive procedure with negotiation EUR 125,000 / 100,000; negotiated procedure without prior publication EUR 30,000 (all excl. VAT). § 3: orders under a framework agreement above EUR 30,000 (supplies/services); § 5: framework agreements always. § 4 (joint contracts above the § 1 thresholds) requires the opinion of each participating entity's inspector on the need of the service and budgetary feasibility; § 1, 2° covers the competitive procedure with negotiation and the direct negotiated procedure with prior publication; § 1, 4°: other procedures EUR 100,000. Art. 14: inspectors may recommend efficiency gains and savings. This is the general ex-ante financial gate for federal spending. It is not ICT-specific and does not prescribe a comparison of software alternatives; no central ICT body with a veto or gate-review power over software purchases was found in the texts read."
+    },
+    {
+      "id": "BE-REMEDIES-2013",
+      "title": "Act of 17 June 2013 on the statement of reasons, information and remedies in public procurement and concessions, arts. 4, 14-15, 24",
+      "citation": "Loi du 17 juin 2013 relative à la motivation, à l'information et aux voies de recours en matière de marchés publics, de certains marchés de travaux, de fournitures et de services et de concessions, numac 2013203640",
+      "type": "statute",
+      "binding": "binding",
+      "status": "in-force",
+      "in_force_from": "2013-07-01",
+      "url": "https://www.ejustice.just.fgov.be/eli/loi/2013/06/17/2013203640/justel",
+      "official_language": "fr",
+      "consulted": "2026-12-27",
+      "provision": "Read on Justel (consolidation updated to 20-01-2026). Art. 4: a reasoned decision is required, among others, when the authority uses the negotiated procedure without prior publication and when it awards a contract. Art. 14: the review body may annul decisions, expressly including discriminatory technical, economic and financial specifications; art. 15: suspension. Art. 24: the review body is the Council of State (*Conseil d'État / Raad van State*) for administrative authorities and the ordinary courts otherwise. This is the enforcement route for vendor-specific software specifications and unjustified single-supplier awards. Entry into force 1 July 2013 as shown in the Justel header."
     }
   ],
   "analysis": {
-    "scope_and_addressees": "The 2016 Act applies to federal, regional and local contracting authorities; public procurement is a federal competence applied by regions with some flexibility (secondary source).",
-    "core_obligation": "Not identified: no software-specific pre-procurement duty found. General rules on technical specifications and market consultation apply but were not read.",
-    "binding_force": "Only general procurement law identified. BOSA and regional strategies on open source are policy at most (unverified).",
-    "justification_and_exceptions": "Not identified; no comply-or-explain or exemption mechanism specific to software was found (research gap).",
-    "oversight_and_enforcement": "Not identified for software. BOSA offers framework agreements and procurement advice (secondary).",
-    "interplay_with_procurement_law": "The Act and its Royal Decrees transpose Directive 2014/24/EU; Arts. 40-42 and 67-68 equivalents were not located in this pass.",
-    "regional_and_local_level": "Secondary sources say Flanders and Wallonia have their own open-source approaches with weak coordination, and that a Walloon pooling body supplies OSS to local administrations. Brussels not researched. None verified.",
-    "practice_and_evidence": "BOSA is reported as publisher of open-source code (e.g. OpenFed, eID middleware) and at federal level no dedicated OSS framework exists (OSOR 2026, via search snippet; PDF could not be parsed)."
+    "scope_and_addressees": "The Act of 17 June 2016 binds all contracting authorities: the State, Regions, Communities, local authorities and bodies governed by public law (art. 2, 1°). The Act is a federal statute that also binds regional, community and local contracting authorities (art. 2, 1°, b); the Regions and Communities add their own ICT governance (researched separately). The constitutional allocation of procurement competence was not checked in a primary text in this pass.\n\nThe software-relevant federal instruments have a narrower reach: the Council of Ministers decision of 25 June 2004 addresses the federal public services (*SPF/FOD*); the open-data act of 4 May 2016 covers the federal State, bodies depending on it and federal administrative authorities; the federal purchasing decree of 21 July 2023 obliges federal public services, programming services, the federal police and Defence, with social-security institutions and other federal bodies as voluntary participants; the control decree of 20 May 2022 applies to the federal services under the budget act of 22 May 2003.",
+    "core_obligation": "Not identified as a binding duty. No federal statute or royal decree read requires a contracting authority to compare alternatives (reuse of existing public software, open source, in-house development, off-the-shelf purchase) before procuring software. What the law gives is: an optional market consultation (Act of 2016, art. 51); the duty to write vendor-neutral specifications (art. 53); a reasoned decision and a strict no-reasonable-alternative test before a single-supplier negotiated procedure (art. 42 § 1, 1°, d); Act of 2013, art. 4); and, for federal services, the prior opinion of the Inspector of Finance above the thresholds of art. 19 of the 2022 decree.\n\nAt policy level the 2004 Council of Ministers decision tells federal public services to use open standards for new ICT systems, to obtain ownership and source code of custom-made software, to keep total cost of ownership as an award basis and to try to avoid dependence on a proprietary platform. It is not a sequence of pre-procurement steps and sets no documentation duty.",
+    "binding_force": "Binding law: the procurement act of 2016, the remedies act of 2013, the performance decree of 2013, the federal purchasing decree of 2023, the control decree of 2022 and the open-data act of 2016. None of them contains a software-specific pre-procurement rule.\n\nPolicy only: the 2004 decision (press release read; the underlying directives not found; present-day application unverified). No sanction attaches to it. Note that the default rule of the performance decree (art. 19: the buyer does not acquire intellectual-property rights unless the contract documents say so) means the 2004 ownership policy only takes effect if each tender writes it in.\n\nUnverified leads (search-engine snippets of Council of Ministers press releases that could not be opened): a federal cloud policy approved in principle on 1 December 2023 and followed up on 17 May 2024, said to bind federal institutions on a comply-or-explain basis, and the decision of 10 July 2026 to create a federal digital agency inside FPS BOSA. They are recorded in open_questions and not relied on.",
+    "justification_and_exceptions": "No software-specific comply-or-explain mechanism was found in a text that could be read. General justification duties: naming a make, trade mark or process in specifications is allowed only when the subject-matter cannot otherwise be described (with *ou équivalent*) or is justified by the subject-matter (art. 53 § 4); exclusive-rights and technical-reasons awards require that no reasonable alternative exists and that the lack of competition was not artificially created (art. 42 § 1, 1°, d); additional supplies from the original supplier are limited as a rule to three years (art. 42 § 1, 4°, b); above the federal EU threshold, the main reasons for not dividing into lots are recorded (art. 58 § 1).\n\nThe federal purchasing decree excludes strategic, confidential or secret contracts and IT contracts coordinated through G-Cloud (art. 2). The open-data act excludes code in which third parties hold the intellectual-property rights and documents closed for security, defence or public order (art. 3 § 2).",
+    "oversight_and_enforcement": "Judicial review: the Council of State (administrative authorities) or the ordinary courts may suspend and annul award decisions and discriminatory technical specifications (Act of 17 June 2013, arts. 14-15, 24). No Council of State judgment on vendor-specific software specifications or software lock-in was found by web search on 27-12-2026; the Council of State's own case-law database was not queried, so this is a research gap.\n\nEx-ante financial control: Inspector of Finance (Royal Decree of 20 May 2022, art. 19), general and not ICT-specific. No central body with an ICT gate-review or veto over software purchases was found in the texts read.\n\nExternal audit: the Court of Audit (*Cour des comptes / Rekenhof*). Its website serves a bot challenge to this server, so no report was re-opened today; the project's audit observatory (audit/data, checked 2026-12-24 through another route) records the synthesis of federal procurement audits 2023-2024 (IT orders of the railway IT subsidiary: direct awards, insufficient competition, repeated extensions), the 2016 report on federal IT staffing needs, the 2009 report on in-house IT associations, and the 2026 report on the federal police i-Police programme (standard versus custom software, unused licences). The 2016 report is recorded there as recommending that recourse to a tender be justified by a defined need and its benefit compared with internal resources, considering shared options: an audit recommendation, not a legal rule. None is reported there as applying a comparative-assessment or open-source rule. These are the project's own records, not re-read in the primary reports today. No competition-authority or ombudsman decision on the subject was found.",
+    "interplay_with_procurement_law": "Directive 2014/24/EU is transposed by the Act of 17 June 2016 and its royal decrees. Art. 40 (preliminary market consultation) is art. 51 of the Act, optional; art. 41 (prior involvement of candidates) is art. 52; art. 42 (technical specifications) is art. 53; arts. 67-68 (award criteria, life-cycle costing) are arts. 81-82; art. 32(2)(b) and (3)(b) (exclusive rights, additional deliveries) are art. 42 § 1, 1°, d) and 4°, b); art. 12 (in-house, public-public cooperation) is arts. 30-31, exclusions that can cover public IT associations working for their member administrations (whether and how they are used for that purpose was not checked in primary sources in this pass).\n\nIntellectual property in the deliverable is governed by the performance decree of 14 January 2013 (arts. 19-22) and by art. 53 § 1 of the Act, which lets the specifications state whether a transfer of rights is required. Exit, reversibility or interoperability clauses are not prescribed by any text read; they depend on the contract documents.",
+    "regional_and_local_level": "Not researched in this pass (other agents cover Flanders, Wallonia, Brussels and the Communities). Kept from the previous version and from the OSOR Belgium report 2026 (secondary source, read in full today): the Regions and the Wallonia-Brussels Federation each have a digital agency; open source has appeared in past regional and community coalition agreements rather than in decrees; a Walloon inter-municipal body that designs its services as open source counts almost 100% of Walloon municipalities among its members (the same report's summary gives 90% coverage); a Flemish agency publishes the code it develops for local authorities. None of this was verified against primary regional texts here.",
+    "practice_and_evidence": "No published comparative assessment or non-reuse justification by a Belgian federal body was found, and no federal rule requires one to be published. Searched on 27-12-2026: web searches in French and Dutch for federal open-source, reuse, cloud and digital-sovereignty policy and for audit and case-law material; the FPS BOSA website and the Court of Audit website returned a bot challenge and the federal press-release site HTTP 403, so their content was not searched directly; the e-Procurement tender portal was not searched. Absence of evidence, not evidence of absence.\n\nReuse in practice is voluntary: the ICT ReUse portal (ict-reuse.be, opened today) describes itself as an initiative of the Belgian social-security institutions offering a catalogue of reusable components and invites public bodies to join; it states no obligation and no legal basis. G-Cloud (gcloud.belgium.be, opened today) presents itself as a shared hybrid cloud of federal services, social-security institutions and public ICT organisations steered by a Cloud Governance Board, each institution deciding itself whether and when to join.\n\nOSOR Belgium report 2026 (secondary, state of play April 2026): at federal level there 'does not appear to be' a mandate for any particular type of software, and no comprehensive national open-source policy appears to exist; the source-code clause of the open-data act is described as an open-by-default rule whose uptake is limited by capacity and low awareness; the report does not mention the 2004 Council of Ministers decision."
   },
   "open_questions": [
-    "Read the official Act (ejustice.just.fgov.be ELI 2016021053) and Royal Decrees of 18 April 2017 for technical specifications and market consultation.",
-    "Obtain the OSOR Belgium 2026 report text and verify claims on federal/regional OSS policy.",
-    "Research BOSA / Digital Vlaanderen / Digital Wallonia / Paradigm (Brussels) ICT governance, interoperability and open source decisions, including any prior-approval rules for regional ICT projects.",
-    "Check federal Council of Ministers decisions on open source (Fedict era) and any Open Data/OSS provisions."
+    "Federal cloud policy: Council of Ministers press releases of 1 December 2023 and 17 May 2024 (https://news.belgium.be/fr/node/35160/pdf and https://news.belgium.be/fr/node/37306/pdf) are reported by search snippets to adopt a public and/or sovereign cloud policy with deviations justified on a 'comply or explain' basis and a transversal cloud adoption plan due by 30 September 2025. Tried 27-12-2026: curl with browser User-Agent and WebFetch (HTTP 403 Access Denied), Internet Archive availability API (no capture; the Archive was intermittently offline). Needs a browser or another network; then find the policy text itself and whether the 2025 plan was adopted.",
+    "Federal digital agency: press release of the Council of Ministers of 10 July 2026 (https://news.belgium.be/fr/node/44619/pdf), reported to create an agency inside FPS BOSA with a Digital Strategic Board and seven pillars including digital components. Same access failure (HTTP 403, no archive capture). Check whether it gets a legal basis and any power over ICT purchasing or reuse of components.",
+    "Federal purchasing policy 2025-2029 (Council of Ministers of 23 December 2025, https://news.belgium.be/fr/node/42185/pdf) and a reported federal contract for licences and support of open-source software via the FPS BOSA central purchasing body (https://news.belgium.be/fr/node/42167/pdf): not opened (HTTP 403). Read both and check for software or open-source criteria.",
+    "2004 Council of Ministers decision: find the text of the directives and recommendations themselves (Fedict white paper of 2004, the list of open standards adopted afterwards) and establish whether they were confirmed, replaced or abandoned; FPS BOSA pages return a bot challenge (https://bosa.belgium.be/fr/themes/administration-numerique tried by WebFetch).",
+    "Parliament: the Chamber sites (www.dekamer.be / www.lachambre.be) timed out or refused the connection from this server (curl 40 s timeout; WebFetch ECONNREFUSED). Unread leads: DOC 52 0384/001 (2007-2008 bill on free software in federal administrations, apparently not adopted), DOC 56 0854/038 and DOC 56 1280/038 (digitalisation policy notes 2025 and 2026), DOC 56 0548/001 (hearing on the Court of Audit report on the digitalisation of Justice).",
+    "Case law: query the Council of State database (raadvst-consetat.be) for judgments on art. 53 § 4 and art. 42 § 1, 1°, d) of the 2016 Act (and their predecessors) in software and licence contracts; only general web searches were run, with no relevant result.",
+    "Court of Audit: ccrek.be returns a bot challenge to this server (curl on https://www.ccrek.be/sites/default/files/Docs/2025_03_MarPubAdmFed.pdf returned an HTML challenge page). The reports listed in the audit observatory should be read for any finding on missing needs analysis or alternatives in software purchases, and cited here with page numbers.",
+    "Check the annexes 2-3 of the Royal Decree of 21 July 2023 (purchasing domains, published on the FPS BOSA site) and the G-Cloud governance documents for any rule on software licences, reuse or exit clauses in common ICT contracts.",
+    "Search the e-Procurement portal for federal software tenders to see whether market consultations (art. 51) and open-standard, source-code or exit clauses are used in practice."
   ],
-  "confidence": "low",
+  "confidence": "medium",
   "sources": [
-    "BE1",
     "EU4",
-    "EU5"
+    "EU5",
+    "BE2",
+    "BE3",
+    "BE4",
+    "BE5",
+    "BE6",
+    "BE7"
   ],
-  "new_sources": []
+  "new_sources": [
+    {
+      "id": "BE2",
+      "type": "Report",
+      "title": "OSOR, Open Source Software Country Intelligence Report - Belgium 2026 (European Commission, DG DIGIT; secondary source)",
+      "url": "https://interoperable-europe.ec.europa.eu/sites/default/files/inline-files/belgium-osor-country-report-2026.v5.docx.pdf",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "BE3",
+      "type": "Legislation",
+      "title": "Loi du 17 juin 2016 relative aux marchés publics - Justel consolidated text",
+      "url": "https://www.ejustice.just.fgov.be/eli/loi/2016/06/17/2016021053/justel",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "BE4",
+      "type": "Legislation",
+      "title": "Loi du 4 mai 2016 relative aux données ouvertes et à la réutilisation des informations du secteur public - Justel consolidated text",
+      "url": "https://www.ejustice.just.fgov.be/eli/loi/2016/05/04/2016009236/justel",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "BE5",
+      "type": "Policy",
+      "title": "Conseil des Ministres du 25 juin 2004, 'Standards et logiciels' (official press release, Internet Archive capture of news.belgium.be)",
+      "url": "https://web.archive.org/web/20230826032103/https://news.belgium.be/fr/node/1436/pdf",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "BE6",
+      "type": "Catalogue",
+      "title": "ICT ReUse - catalogue of reusable software components of the Belgian social-security institutions",
+      "url": "https://www.ict-reuse.be/fr",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "BE7",
+      "type": "Official website",
+      "title": "G-Cloud - shared cloud of the Belgian federal public sector",
+      "url": "https://www.gcloud.belgium.be/fr/home",
+      "consulted": "2026-12-27"
+    }
+  ]
 }

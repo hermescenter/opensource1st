@@ -2,63 +2,223 @@
   "code": "CZ",
   "name": "Czechia",
   "status": "agent-draft",
-  "last_verified": "2026-12-05",
+  "last_verified": "2026-12-27",
   "categories": [
     "B",
     "C"
   ],
-  "summary": "Under Act 365/2000 Sb., public authorities must submit programmes, investment intents and projects for designated information systems (určené informační systémy) to the Digital and Information Agency (Digitální a informační agentura, DIA) and may carry them out only after its favourable statement or a favourable Government decision; breach counts as a breach of budgetary discipline. Before acquiring or changing any public-administration system they must also assess economic advantageousness of operation. No rule on software ownership, source code or open-source priority was found in the Act or in the procurement law read.",
+  "summary": "Act 365/2000 Sb. makes a favourable statement of the Digital and Information Agency (Digitální a informační agentura, DIA; in practice its Chief Architect section, OHA) or a favourable Government decision a condition for carrying out programmes, investment intents and projects for designated information systems (určené informační systémy); proceeding without it is a breach of budgetary discipline. The implementing Decree 360/2023 Sb. (in force 1 July 2024) adds, for every public-administration body, an economic assessment with the total-cost-of-ownership method, a duty to evaluate reusable eGovernment open-source components and existing systems, and publication of the source code created in a project. For bodies bound by Government resolutions, the Information Concept of the Czech Republic (2025 update) contains an open-source comply-or-explain rule (Z16) and a source-code and licence-rights rule (Z17), and Government Resolution 589/2026 (14 September 2026) adds registration and prioritisation of every ICT and AI intent and review of ICT contracts (with narrow exemptions and no general threshold) by the Presidium of the Government Council for the Information Society before tendering. The Government resolutions were read through DIA's official pages, not in the resolution texts; no published comparative assessments were found.",
   "existing_entry_check": {
     "verdict": "corrected",
-    "notes": "Confirmed in substance: the Agentura gives statements on programme documentation, investment intents and projects of určené informační systémy (§4, §5(2)). The current text of the Act (version 41, from 1 November 2026) names only the Agentura (DIA) and not the Chief Architect (OHA); OHA is a unit of DIA per DIA guidance seen in search results only. The entry omits §5c(3) (breach of budgetary discipline) and the Government's decision role (§3).",
-    "proposed_text": "Act 365/2000 §5(2): bodies must submit programmes, investment intents and projects for designated IT systems to the Digital and Information Agency (DIA, Chief Architect unit) and proceed only after a favourable statement or Government decision; breach is a breach of budgetary discipline."
+    "notes": "The row is correct on the DIA/OHA gate but incomplete. Checked on the official e-Sbírka text (version in force from 1 November 2026): the statute names only the Agentura; OHA is the DIA section that performs the task (DIA page CZ2, reopened). Missing from the row: (a) the sanction, §5c(3), breach of budgetary discipline, and the Government's deciding role, §3; (b) Decree 360/2023 Sb.: TCO-based economic assessment (§§28-30), evaluation of reusable components with 'otevřený zdrojový kód eGovernmentu' (§7(f)), comparison of solution variants including existing systems (§17), publication of project source code (§18(2)(c)); (c) for central bodies, the Information Concept principles Z16 (open source, comply-or-explain) and Z17 (source code and licence rights), and Government Resolution 589/2026 (pre-tender review of ICT contracts, no general threshold). The previous version of this file said that no rule on source code or open source was found: that was wrong. Whether the categories should change (an open-source comply-or-explain rule now exists for central bodies, and a reuse-evaluation duty in a decree) is for the human reviewer; note also that data.json lists cats [\"C\"] while this file has [\"B\",\"C\"]. Items (c) rest on DIA's official pages because odok.gov.cz was under maintenance on 27 December 2026.",
+    "proposed_text": "Act 365/2000 §5(2): designated IT systems need a favourable DIA (Chief Architect) statement or Government decision before programmes, investment intents and projects proceed. Decree 360/2023: TCO-based economic assessment, check of reusable eGovernment open-source components, publication of project source code. Central bodies: Information Concept open-source comply-or-explain (Z16); Resolution 589/2026 pre-tender review of ICT contracts."
   },
   "instruments": [
     {
       "id": "CZ-365-2000",
-      "title": "Zákon o informačních systémech veřejné správy, §§2, 3, 4, 5, 5a, 5c",
-      "citation": "Zákon č. 365/2000 Sb., current version 41 effective 1 November 2026 (read on zakonyprolidi.cz, not the official e-Sbírka)",
+      "title": "Zákon o informačních systémech veřejné správy, §§1, 2, 3, 3a, 4, 5, 5a, 5c, 6k-6o",
+      "citation": "Zákon č. 365/2000 Sb., consolidated text in force from 1 November 2026 (last amendment: zákon č. 197/2026 Sb.), read on the official e-Sbírka",
       "type": "statute",
       "binding": "binding",
       "status": "in-force",
       "in_force_from": "2000-10-23",
-      "url": "https://www.zakonyprolidi.cz/cs/2000-365",
+      "url": "https://e-sbirka.gov.cz/sb/2000/365/2026-11-01",
       "official_language": "cs",
-      "consulted": "2026-12-05",
-      "provision": "§2(v): určený informační systém = public-administration system that uses or provides reference-interface services, is linked to such a system, or is meant to serve natural or legal persons with at least 5,000 identified users a year. §3: the Government decides on programmes, investment intents and projects of designated systems where the Agentura gives an unfavourable statement (for projects, those run by state bodies or state legal persons). §4(1)(b), (2)(b), (2)(g): the Agentura gives statements on programme documentation, investment intents and projects, weighing the submitter's interests, architecture, technical, economic and project aspects, data handling, user experience and the needs of public administration; §4(2)(h) assesses compliance of systems with ICT law and the information concepts. §5(1): bodies choose technical and software means for their systems (except where Government resolutions bind them to a product with set properties). §5(2)(b), (f), (g): submission duties, and carrying out programmes, investment intents and projects only after a favourable statement or favourable Government decision. §5(2)(j)-(k): hodnocení ekonomické výhodnosti of operation of managed systems and before acquiring, changing architecture or developing a system. §5a: Information Concept of the Czech Republic and each body's own concept, with attestation of long-term management. §5c(3): realising such programmes, intents or projects without the required favourable statement or Government decision is a breach of budgetary discipline (porušení rozpočtové kázně)."
+      "consulted": "2026-12-27",
+      "provision": "§1(1): applies to information systems managed by state bodies, bodies of territorial self-governing units and state legal persons (orgán veřejné správy); §1(2)-(4) exclude classified, intelligence, defence, police, central-bank and most internal operating systems. §2(1)(v): určený informační systém = system that uses or provides reference-interface services, is linked to such a system, or serves natural or legal persons with at least 5,000 users a year using guaranteed-identity access. §2(2)(f): architektonická změna. §3(b)-(d): the Government decides on programmes, investment intents and (for state bodies and state legal persons) projects where the Agentura's statement is unfavourable; §3a(2)(c): the Government Council for the Information Society (RVIS) brings the matter to the Government if the body disagrees. §4(1)(b), §4(2)(b), (g): the Agentura gives statements, having regard to the submitter's legitimate interests, architecture, technical, economic and project aspects, work with data, user experience and the proper performance of public administration; §4(2)(h): it assesses compliance with ICT legislation, the body's information concept and, for bodies bound by Government resolutions, the Information Concept of the Czech Republic and other ICT resolutions. §5(1): bodies select their own technical and software means, except bodies bound by Government resolutions where the Information Concept presumes a product with given properties. §5(2)(b), (f), (g): submission duties and carrying out only after a favourable statement or Government decision; projects of systems serving only self-government competence are sent for information. §5(2)(c), (i): service starts only after the Agentura confirms the system matches the approved project. §5(2)(j), (k): hodnocení ekonomické výhodnosti of the way systems are operated, and before acquisition, architectural change or development. §5a: Information Concept of the Czech Republic (5 years, approved by the Government) and each body's own concept, sent to the Agentura within 3 months; attestation, not required of municipalities with only basic delegated competence (§5a(4)). §5c(1)-(2): remedial measures, deadline up to 6 months; §5c(3): realisation without the required favourable statement or Government decision is porušení rozpočtové kázně (breach of budgetary discipline). §6k-§6o: cloud computing may be used only if it meets §6n and is provided by the state cloud provider or under an offer entered in the DIA cloud catalogue, or within in-house (vertical or horizontal) cooperation or a general exemption under procurement law (§6l(1)(a)-(c)); a demand entered in the catalogue must be accompanied by an economic assessment (§6o(4)). The Act contains no provision on open-source software or software licences."
+    },
+    {
+      "id": "CZ-V360-2023",
+      "title": "Vyhláška o dlouhodobém řízení informačních systémů veřejné správy, §§2, 4, 7, 8, 16-18, 21, 28-30 and annex",
+      "citation": "Vyhláška č. 360/2023 Sb. of 7 December 2023, issued by the Digitální a informační agentura under §12 of Act 365/2000; text in force from 1 July 2024, no amendments recorded on e-Sbírka",
+      "type": "regulation",
+      "binding": "binding",
+      "status": "in-force",
+      "in_force_from": "2024-07-01",
+      "url": "https://e-sbirka.gov.cz/sb/2023/360/2024-07-01",
+      "official_language": "cs",
+      "consulted": "2026-12-27",
+      "provision": "§2(g): otevřený zdrojový kód eGovernmentu = source code of a component intended for further use by another public-administration body. §4(4): the body publishes its information concept online. §7(f): in acquiring and changing systems the body 'vyhodnocuje využitelnost existujících řešení a komponent s otevřeným zdrojovým kódem eGovernmentu' (evaluates the usability of existing solutions and components with eGovernment open source code). §8(1)(f): it evaluates the use of central shared services of other bodies. §16(1)(b): an investment intent is prepared and, for a designated system, the DIA favourable statement obtained. §17(1)(b), (f): the business owner evaluates and approves the solution from submitted variants and has a feasibility study prepared to assess possible variants; §17(2)(a): the technical owner submits variants, assessing the possible use of existing information systems; §17(1)(e), (2)(d): a plan for ending operation is prepared at the planning stage. §18(2)(c): the technical owner ensures 'zveřejnění zdrojového kódu vytvořeného během projektu' (publication of source code created during the project) to the extent it cannot be misused to disrupt or destroy the system; §18(3): multi-component projects are split into partial deliveries. §21(2): data export at end of life preferably in an open format. §28: economic assessment consists of regular evaluations with the total-cost-of-ownership method (described in the annex) and economy/efficiency/effectiveness indicators; own operation is compared with other ways of operation. §29(1): assessment before an architectural change and before a change of the contract with the operator; §29(2): it takes into account own staff capacity 'za účelem snížení závislosti na dodavatelích' (to reduce dependence on suppliers). §30: a preliminary TCO assessment uses offers in the cloud catalogue; if the cloud variant is more advantageous the body uses it. §31(1): concepts and operating documentation must meet the decree within 4 years of commencement. §32 repeals Decree 529/2006 Sb. The decree does not say where source code is published and does not require publication of the assessments."
+    },
+    {
+      "id": "CZ-IKCR-2025",
+      "title": "Informační koncepce České republiky (IKČR), architectural principles and ICT management rules Z11, Z16, Z17",
+      "citation": "Information Concept of the Czech Republic under §5a(1) of Act 365/2000; current text approved by usnesení vlády č. 810 of 22 October 2025 according to DIA; read on DIA's official architecture portal archi.gov.cz (the resolution PDF on odok.gov.cz could not be opened on 27 December 2026)",
+      "type": "policy",
+      "binding": "binding-central-only",
+      "status": "in-force",
+      "in_force_from": "2025-10-22",
+      "url": "https://archi.gov.cz/ikcr",
+      "official_language": "cs",
+      "consulted": "2026-12-27",
+      "provision": "Binding on all subjects governed by Government resolutions and those subordinate to them; for others the page calls its application desirable ('žádoucí'). Z16 'Využívání otevřeného software a standardů': the state uses open software and open standards to prevent high long-term costs and risks; the system manager uses existing open projects or leaves new source code open and reusable and publishes it under appropriate licences, 'anebo pro konkrétní část kódu poskytne přesvědčivé vysvětlení, proč to nelze provést' (or gives a convincing explanation, for the specific part of the code, why this cannot be done); where open code is not possible or suitable, Z17 applies. Z17 'Podpora vyváženého partnerství s dodavateli': the manager must always hold the source code, detailed documentation, licence rights and its own ability to decide, so that the system can be modified and managed through third parties independent of the original supplier. Z11: every project needs a business-case investment intent with CBA and TCO. Z9: internal competences are kept to stay independent of suppliers. Architectural principles: 'Otevřená řešení' (custom-built services and components, including extensions of packaged software, are created in a form and under a licence allowing sharing and publication in the state catalogue of standard and shared solutions with a link to the open source repository); 'Standardizace' (DIA keeps a catalogue of reusable solutions and their code; when designing a new or substantially changed system the body demonstrably assesses the use of shared components and services in the catalogue or proves the necessity of new custom development); 'Datová suverenita a nezávislost' (contractual ownership of all data, configurable parameters and source codes); technological neutrality preferring widespread open standards. The detailed change log on the page lists the addition of principles P18 Datová suverenita a nezávislost, P19 Otevřená řešení and P20 Metriky digitálních služeb under version v2022."
+    },
+    {
+      "id": "CZ-UV589-2026",
+      "title": "Usnesení vlády k řízení výdajů v oblasti informačních a komunikačních technologií a umělé inteligence",
+      "citation": "Usnesení vlády of 14 September 2026 č. 589, with annex (Zásady); read only through DIA's official explanatory page (state as at 23 October 2026, with DIA FAQ of 21 October 2026); the resolution text on odok.gov.cz could not be opened on 27 December 2026",
+      "type": "policy",
+      "binding": "binding-central-only",
+      "status": "in-force",
+      "in_force_from": "2026-09-14",
+      "url": "https://archi.gov.cz/znalostni_baze:uv589",
+      "official_language": "cs",
+      "consulted": "2026-12-27",
+      "provision": "According to DIA: valid and effective from adoption, no general transition period. Addressees: central administrative authorities and organisational units of the state and legal persons for which they act as founder (zřizovatel); state enterprises and state-controlled companies are not submitters. Every ICT and AI intent must have a record in a single register kept by DIA's Programme Office and a registered priority (P1 Government priority, P2 legal obligation with a deadline, P3 assigned by the RVIS Presidium on scored criteria that include shared eGovernment elements, replacement of duplicates and reusability); without it the intent may not be started or financed from the state budget or EU funds; running intents must be reported by 14 March 2027. Every ICT contract (all procedures, including small contracts, in-house cooperation, contract changes and framework call-offs) is submitted to the RVIS Presidium before the tender starts or the contract is signed; there is no general financial threshold. Minimum file: way of setting the estimated value (price survey, benchmark, expert opinion, preliminary market consultation under §33 of Act 134/2016, comparison of variants and with the current performance, information on the current supplier), tender documentation, draft contract including licences and rights to results, data portability and exit strategy. The Government deals with the contract (annex Art. 7) if the Presidium's opinion is negative and the submitter insists, if the estimated value exceeds CZK 30 million excluding VAT, or if the contract creates or extends dependence on a single supplier for more than 8 years; until the Government decides the tender may not start. If the Presidium adopts no opinion within 20 working days the submitter may proceed (annex Art. 4(4)); an opinion is valid 12 months. The Presidium's opinion does not replace the DIA statement, the contracting authority's decision or the procedure under Act 134/2016, and the OHA statement does not replace the Presidium review."
+    },
+    {
+      "id": "CZ-UV86-2020",
+      "title": "Usnesení vlády o uložení povinností informovat Digitální a informační agenturu v souvislosti s výdaji v oblasti ICT, with Základní zásady",
+      "citation": "Usnesení vlády of 27 January 2020 č. 86, amended by resolutions 1139/2020, 831/2022, 231/2023 and 947/2024 (amendment chain confirmed on an archived copy of the odok.cz record of 18 January 2025); consolidated wording read in the document published by DIA; the annex (Základní zásady) was not read",
+      "type": "policy",
+      "binding": "binding-central-only",
+      "status": "in-force",
+      "in_force_from": "2020-01-27",
+      "url": "https://archi.gov.cz/uvod_schvalovani",
+      "official_language": "cs",
+      "consulted": "2026-12-27",
+      "provision": "Point II/1: members of the Government and heads of other central administrative authorities inform DIA (a) of intents to spend on the acquisition or technical improvement of a designated information system or on related items, and (b) of all other digitalisation or ICT spending intents with an estimated value above CZK 20 million. The duty is met by receiving a favourable opinion (souhlasné stanovisko) for (a) and a statement (vyjádření) for (b). DIA 'uveřejní souhrnné informace o záměrech' (publishes summary information on the intents) on its website. The resolution also repeals the 2015 principles (annex 2 of Resolution 889/2015, spending above CZK 6 million a year). Per DIA, the duty also covers organisations founded by or within the remit of the central authority, and a favourable OHA opinion is a mandatory annex for ICT projects financed from the Integrated Regional Operational Programme 2021-2027, which reaches regions and municipalities."
+    },
+    {
+      "id": "CZ-UV867-2022",
+      "title": "Pravidla, zásady a způsob pořizování, správy a užívání programových prostředků",
+      "citation": "Annex to usnesení vlády of 19 October 2022 č. 867; read as reproduced on DIA's official architecture portal (the resolution text on odok.gov.cz could not be opened on 27 December 2026; commencement date not verified)",
+      "type": "policy",
+      "binding": "binding-central-only",
+      "status": "in-force",
+      "in_force_from": null,
+      "url": "https://archi.gov.cz/znalostni_baze:sprava_programovych_prostredku",
+      "official_language": "cs",
+      "consulted": "2026-12-27",
+      "provision": "Addressees: ministries, other central administrative authorities, state organisations and legal persons managing state property founded by or within the remit of a central authority, and subordinate organisational units; recommended to territorial self-governing units. Before acquiring software the body carries out: an assessment of the use of licence agreements it already holds; an assessment of the options for meeting the need, considering functionalities available on the market, licence conditions, operating costs including licence management; a risk assessment over the whole life cycle 'se zvláštním zřetelem na minimalizaci rizika vzniku či posílení závislosti na dodavateli' (with special regard to minimising the risk of creating or strengthening dependence on the supplier); a cyber-security risk assessment; and a check of compliance with standards. Freely distributable software and employee works need a documented verification of rights and security before installation. The rules do not mention open-source priority."
     },
     {
       "id": "CZ-134-2016",
-      "title": "Zákon o zadávání veřejných zakázek, §§33, 36, 89-90",
-      "citation": "Zákon č. 134/2016 Sb., version 17 valid 3 April 2025 to 31 December 2026",
+      "title": "Zákon o zadávání veřejných zakázek, §§33, 36, 63, 89-90",
+      "citation": "Zákon č. 134/2016 Sb., version in force 3 April 2025 to 31 December 2026 (last amendment 69/2025 Sb.); a future version from 1 January 2027 (amendments 469/2024 Sb. and 215/2026 Sb.) is published on e-Sbírka and leaves §§33, 36, 63, 89 and 90 unchanged",
       "type": "statute",
       "binding": "binding",
       "status": "in-force",
       "in_force_from": "2016-10-01",
-      "url": "https://www.zakonyprolidi.cz/cs/2016-134",
+      "url": "https://e-sbirka.gov.cz/sb/2016/134/2025-04-03",
       "official_language": "cs",
-      "consulted": "2026-12-05",
-      "provision": "§33: the contracting authority may hold preliminary market consultations (předběžné tržní konzultace) to prepare the tender conditions, provided competition is not distorted. §36(1): tender conditions must not give unjustified advantage to particular suppliers. §89: technical conditions defined by performance/function, standards or labels; references to specific suppliers, products, patents or trademarks are barred unless justified, and where permitted require an 'or equivalent' option. §90: order of preference for standards, including ICT technical specifications under Regulation 1025/2012."
+      "consulted": "2026-12-27",
+      "provision": "§33: the contracting authority is entitled (not obliged) to hold předběžné tržní konzultace (preliminary market consultations) with experts or suppliers to prepare the tender conditions and inform suppliers, if competition is not distorted. §36(1): tender conditions must not give certain suppliers an unjustified competitive advantage or create unjustified obstacles to competition; §36(4): information resulting from a preliminary market consultation is marked in the tender documentation with the persons who took part. §63(3)(b)-(c): negotiated procedure without publication where only one supplier can perform for technical reasons or to protect exclusive rights including intellectual property; §63(4): only if no other reasonable solution can be used and the authority did not set the tender conditions with the aim of excluding competition. §89(1): technical conditions by performance or function, standards or labels; §89(5)-(6): no reference to particular suppliers, products, patents or trade marks unless justified, and then with an equivalent solution allowed. §90(1)(c): ICT technical specifications under Arts. 13-14 of Regulation (EU) 1025/2012 in the order of standards; §90(3) equivalents."
+    },
+    {
+      "id": "CZ-12-2020",
+      "title": "Zákon o právu na digitální služby, §2a",
+      "citation": "Zákon č. 12/2020 Sb., consolidated text in force from 1 November 2026 (last amendment 197/2026 Sb.)",
+      "type": "statute",
+      "binding": "binding",
+      "status": "in-force",
+      "in_force_from": "2020-02-01",
+      "url": "https://e-sbirka.gov.cz/sb/2020/12/2026-11-01",
+      "official_language": "cs",
+      "consulted": "2026-12-27",
+      "provision": "§2a(1)-(3): establishes the Digitální a informační agentura, seated in Prague, as the central administrative authority for electronic identification and trust services and for public-administration information systems; it coordinates digital services and information technologies."
+    },
+    {
+      "id": "CZ-NSS-8AS314-2021",
+      "title": "Nejvyšší správní soud, judgment on attributable exclusivity and the negotiated procedure without publication (tax information system)",
+      "citation": "Rozsudek Nejvyššího správního soudu of 6 February 2025, čj. 8 As 314/2021-123, published as No. 4678/2025 Sb. NSS (issue 5/2025); follows the Court of Justice judgment of 9 January 2025, C-578/23",
+      "type": "case-law",
+      "binding": "binding",
+      "status": "in-force",
+      "in_force_from": "2025-02-06",
+      "url": "https://sbirka.nssoud.cz/cz/verejne-zakazky-jednaci-rizeni-bez-uverejneni-pricitatelnost-ochrany-vyhradnich-prav-trvani-stavu-exkluzivity.p5031.html",
+      "official_language": "cs",
+      "consulted": "2026-12-27",
+      "provision": "Headnote (on §23(4)(a) of the former Act 137/2006): a contracting authority cannot justify the negotiated procedure without publication by the protection of exclusive rights if the reason for that protection is attributable to it; attribution is assessed on the circumstances of the original contract and of the whole period up to the choice of procedure. The exclusivity is attributable if creating it was not necessary to achieve the result of the contract, or if the authority had real and financially reasonable means to end it. Where the exclusivity was created before any national rule prevented it, its maintenance counts against the authority only from the time such a rule took effect and reasonable means to end it existed. Facts: the competition authority (ÚOHS) fined the tax administration CZK 500,000 (decision of 9 October 2017, confirmed 22 December 2017) for follow-on contracts on a tax information system built under a 1992 contract that left copyright exclusivity with the supplier."
+    },
+    {
+      "id": "CZ-NSS-1AS256-2015",
+      "title": "Nejvyšší správní soud, judgment on self-inflicted exclusivity through licence terms (city card system)",
+      "citation": "Rozsudek Nejvyššího správního soudu of 12 May 2016, čj. 1 As 256/2015-95, published as No. 3436/2016 Sb. NSS (issue 9/2016)",
+      "type": "case-law",
+      "binding": "binding",
+      "status": "in-force",
+      "in_force_from": "2016-05-12",
+      "url": "https://sbirka.nssoud.cz/cz/verejne-zakazky-zadani-verejne-zakazky-v-jednacim-rizeni-bez-uverejneni-ochrana-vyhradnich-prav-odpovednost-za-spravni-delikt.p3412.html",
+      "official_language": "cs",
+      "consulted": "2026-12-27",
+      "provision": "Headnote: the rule that the negotiated procedure without publication cannot be used where the contracting authority itself caused the exclusivity applies fully where the follow-on contract is concluded by a legal person wholly controlled by that authority. Facts: ÚOHS (decision of 4 April 2012, confirmed 27 September 2013) fined the capital city CZK 600,000 and a company it controls CZK 500,000 for follow-on contracts awarded without competition; the licence did not include source code and barred giving the software to third parties; the court located the obstacle in the licence terms agreed by the city, not in technical impossibility (para. 70 of the published extract)."
+    },
+    {
+      "id": "CZ-NKU-24-26",
+      "title": "Nejvyšší kontrolní úřad, Kontrolní závěr 24/26: IT support for visa services and other consular activities",
+      "citation": "NKÚ, kontrolní závěr z kontrolní akce č. 24/26; audit carried out November 2024 to July 2025, audited period 2016 to 31 January 2025",
+      "type": "audit",
+      "binding": "soft-law",
+      "status": "in-force",
+      "in_force_from": null,
+      "url": "https://www.nku.cz/assets/kon-zavery/k24026.pdf",
+      "official_language": "cs",
+      "consulted": "2026-12-27",
+      "provision": "Point 4.14: the supplier is the exclusive owner of the source code of the passport information system; the ministry 'je tedy ve stavu vendor lock-in'; after a new support contract of 29 July 2022 the average annual support price rose from CZK 1,156,716 to CZK 15,347,458, which the auditors assessed as the result of the lock-in. Point 4.15: the contract was extended in 2024 in breach of the Public Procurement Act. Points 4.19-4.20: the purpose of the OHA opinion is described; the ministry did not notify trial operation, did not submit operating documentation to OHA and carried out a project without a favourable OHA opinion, spending CZK 116,405,183 contrary to the law."
+    },
+    {
+      "id": "CZ-NKU-23-05",
+      "title": "Nejvyšší kontrolní úřad, Kontrolní závěr 23/05: system of basic registers",
+      "citation": "NKÚ, kontrolní závěr z kontrolní akce č. 23/05 (audit plan 2023)",
+      "type": "audit",
+      "binding": "soft-law",
+      "status": "in-force",
+      "in_force_from": null,
+      "url": "https://www.nku.cz/assets/kon-zavery/K23005.pdf",
+      "official_language": "cs",
+      "consulted": "2026-12-27",
+      "provision": "Point 1.5: operation of the basic registers was secured by repeatedly concluded contracts with the original suppliers; the audited bodies awarded contracts in procedures with limited competition or without a procedure and became dependent on a particular supplier (vendor lock-in); NKÚ assessed the long-lasting situation as a risk to the economy of the funds spent each year on operating the registers (average CZK 220 million a year in 2015-2023). The summary infographic states '4 z 5 registrů ve vendor lock-in'; point 4.19 repeats the lock-in finding for two of the audited bodies."
+    },
+    {
+      "id": "CZ-NKU-DIGI-2026",
+      "title": "Nejvyšší kontrolní úřad, II. souhrnná zpráva o digitalizaci veřejné správy ČR",
+      "citation": "NKÚ, second summary report on the digitalisation of public administration (PDF metadata: created 22 January 2026; publication date on the NKÚ website not verified)",
+      "type": "audit",
+      "binding": "soft-law",
+      "status": "in-force",
+      "in_force_from": null,
+      "url": "https://www.nku.cz/assets/publikace-a-dokumenty/ostatni-publikace/souhrnna-zprava-digitalizace-verejne-spravy-2026.pdf",
+      "official_language": "cs",
+      "consulted": "2026-12-27",
+      "provision": "States that although DIA (the Chief Architect department) assesses projects for compliance with the principles of the Information Concept from the start, 'nedaří se jí s ohledem na nastavenou působnost zamezit financování projektů' that do not meet 'technologická čistota' and conflict with those principles, because undesirable changes are often adopted during project realisation outside DIA's decision-making influence. Cites the legacy tax information system as a typical vendor lock-in case (audits 18/07 and 23/23) and, within its barriers (B1-B7, none titled supplier dependence as such), points to suppliers' knowledge advantage and to growing dependence on contractors."
+    },
+    {
+      "id": "CZ-DIA-VENDORLOCK",
+      "title": "DIA guidance: Anti Vendor lock-in, disadvantageous clauses in ICT supply contracts",
+      "citation": "Digitální a informační agentura, knowledge base of the National Architecture of eGovernment (undated wiki page)",
+      "type": "guideline",
+      "binding": "soft-law",
+      "status": "in-force",
+      "in_force_from": null,
+      "url": "https://archi.gov.cz/znalostni_baze:vendorlock",
+      "official_language": "cs",
+      "consulted": "2026-12-27",
+      "provision": "Auxiliary checklist of typical disadvantageous clauses: licence not transferable or sub-licensable; user barred from modifying the product or having a third party maintain it; no access to technical documentation or to source code; non-exclusive licence for custom-built software; licence not covering updates; missing 'exit strategie' guaranteeing full migration of data to a successor product whoever supplies it. The page states that it does not replace legal analysis of a contract."
     }
   ],
   "analysis": {
-    "scope_and_addressees": "Orgány veřejné správy (state bodies, regions, municipalities and other public authorities in §1) for public-administration information systems. The strongest gate applies to designated systems (§2(v)), meaning those tied to the reference interface or serving at least 5,000 authenticated users a year. Self-government-only systems of territorial units are submitted for information only (§5(2)(f)), and some duties apply only to state bodies or delegated competence.",
-    "core_obligation": "Before a programme, investment intent or project for a designated system is carried out, the body submits it to DIA for a statement (vyjádření) and proceeds only if the statement is favourable or the Government decides so. Separately, any acquisition or architectural change requires an economic-advantageousness assessment of operation (§5(2)(k)); bodies also keep an information concept and operating documentation, attested by an accredited centre (§5a).",
-    "binding_force": "Binding statute. Implementation without a required favourable statement or decision is a breach of budgetary discipline (§5c(3)); the Agentura can impose remedial measures with deadlines up to 6 months (§5c(1)-(2)) and fines for misdemeanours (§4(2)(e)).",
-    "justification_and_exceptions": "The Agentura's statement is not a comply-or-explain mechanism: an unfavourable statement sends the matter to the Government, and the Government Council for the Information Society brings a body's disagreement to it (§3a(2)(c)). Exemptions are in §1(4) (operating systems) and §5(2)(i) (self-government-only competence); their full scope was not examined.",
-    "oversight_and_enforcement": "DIA (Digitální a informační agentura) gives statements, inspects compliance (§4(2)(a)), publishes methodological guidance in its bulletin and manages accreditation and attestation. The Government decides where DIA disagrees. DIA guidance seen in search results (not opened) distinguishes when an architecture-change project needs the OHA statement.",
-    "interplay_with_procurement_law": "Act 134/2016 §33 allows preliminary market consultations, §36 prohibits unjustified competitive advantage, §89 limits brand references and requires equivalence, which transposes the Directive 2014/24/EU provisions on preliminary market consultation and technical specifications (Arts. 40-42). The Act 365/2000 gate and the procurement rules are separate; nothing read links a DIA statement to a comparative assessment of alternatives or to open source.",
-    "regional_and_local_level": "Regions and municipalities are public authorities under the Act; for systems serving only their own competence (výlučně samostatná působnost) projects are sent to DIA for information only, and some duties do not apply to municipalities exercising only basic delegated competence (§5a(4)).",
-    "practice_and_evidence": "DIA application forms and guidance exist on portal.gov.cz and dia.gov.cz (CZ1 and CZ2 not reopened in this run). Published DIA statements, NKÚ audit reports and the Digital Czechia programme documents were not reviewed. No Czech rule on software ownership or licence terms in public contracts was identified; this is a research gap."
+    "scope_and_addressees": "Act 365/2000 and Decree 360/2023 bind every orgán veřejné správy: state bodies, bodies of regions and municipalities, and state legal persons (§1(1), §2(2)(e) of the Act). Excluded are classified, intelligence, defence, police and central-bank systems and most internal operating systems (§1(2)-(4)). The ex-ante gate covers only designated systems (§2(1)(v): reference-interface use or link, or at least 5,000 identified users a year).\n\nA second layer binds only the central state administration: the Information Concept (IKČR) binds subjects governed by Government resolutions; Resolution 86/2020 binds members of the Government and heads of central authorities including their organisations; Resolution 589/2026 binds central authorities and bodies for which they act as founder, not state enterprises or state-controlled companies; the 2022 software rules (Resolution 867/2022) bind central bodies and are recommended to territorial units.",
+    "core_obligation": "Statutory gate: programme documentation, investment intents and projects for designated systems are submitted to DIA and carried out only after a favourable statement or a favourable Government decision (§5(2)(b), (f), (g)); the service starts only after DIA confirms that the system matches the approved project (§5(2)(i)).\n\nBefore acquisition, architectural change or development every body assesses the economic advantageousness of operation (§5(2)(k)) with the TCO method of Decree 360/2023 (§§28-29), has variants prepared and a feasibility study made (§17), assesses the use of existing systems (§17(2)(a)), evaluates reusable components with eGovernment open source code (§7(f)) and central shared services (§8(1)(f)), and publishes the source code created in the project unless it could be misused (§18(2)(c)).\n\nCentral bodies in addition: use existing open projects or keep new code open, or explain why not (IKČR Z16); hold source code, documentation and licence rights (Z17); demonstrably assess shared components in the DIA catalogue or prove the need for custom development (principle Standardizace); assess existing licences, market options and supplier-dependence risk before buying software (Resolution 867/2022); inform DIA of ICT spending (Resolution 86/2020); and, since 14 September 2026, register each ICT or AI intent with a priority and submit each ICT contract to the RVIS Presidium before tendering (Resolution 589/2026, as described by DIA).",
+    "binding_force": "The Act and the Decree are binding law. Carrying out a programme, investment intent or project without the required favourable statement or Government decision is a breach of budgetary discipline (§5c(3)); DIA imposes remedial measures (§5c(1)-(2)) and penalties for offences under §7 (§4(2)(e)). No specific sanction for omitting the §7(f) reuse evaluation or the §18(2)(c) source publication was identified in the Decree; they fall under DIA's general control power (§4(2)(a)).\n\nThe Information Concept and the Government resolutions are internal acts of the executive: binding on the central administration, not on self-governing regions and municipalities. DIA assesses compliance with the Information Concept for bodies bound by Government resolutions (§4(2)(h)). Under Resolution 589/2026, per DIA, an intent without a registered priority cannot be started or financed.",
+    "justification_and_exceptions": "The statutory gate is approval-based, not comply-or-explain: an unfavourable DIA statement can be overcome only by the Government (§3, §3a(2)(c)). DIA states that in its statements it grants temporary, conditional exceptions from Information Concept principles with compensating conditions.\n\nComply-or-explain appears in the Information Concept: under Z16 the manager gives 'a convincing explanation' for the specific part of the code that cannot be opened, and under the Standardizace principle proves the necessity of custom development. The Decree's source-publication duty is limited to code that cannot be misused to disrupt or destroy the system. What a valid explanation must contain, and to whom it is addressed, was not found in the texts read; the binding methodology Metody řízení ICT that elaborates Z16 and Z17 was not read.\n\nResolution 589/2026, per DIA, exempts from contract review end-user devices, consumables, certificates and standard telecom services where no acquisition or architectural change of a system is involved, and has a special regime for the Ministry of Defence.",
+    "oversight_and_enforcement": "DIA (statute: Agentura; operationally the Chief Architect section, OHA) gives the statements, controls compliance, keeps the cloud catalogue and issues methodological guidance. The Government decides on escalation. Since September 2026 the RVIS Presidium reviews ICT contracts of central bodies, with DIA's Programme Office keeping the register (per DIA, if the Presidium gives no opinion within 20 working days the submitter may proceed); contracts above CZK 30 million, or creating single-supplier dependence for more than 8 years, go to the Government.\n\nThe competition authority (ÚOHS) and the administrative courts sanction follow-on awards without competition where the buyer itself created the supplier's exclusivity: NSS 1 As 256/2015 (2016, city card system, licence without source code) and NSS 8 As 314/2021 (2025, tax information system, after CJEU C-578/23). The Supreme Audit Office (NKÚ) reports lock-in and missing OHA opinions: audit 24/26 (supplier-owned source code, support price from CZK 1.16 million to 15.35 million a year; a project of CZK 116.4 million without a favourable OHA opinion), audit 23/05 (basic registers), and its second summary report on digitalisation, which says DIA cannot prevent the financing of projects that conflict with the Information Concept principles once changes are made during realisation.",
+    "interplay_with_procurement_law": "Act 134/2016 transposes Directive 2014/24/EU: §33 makes preliminary market consultation optional (Art. 40), §36(4) requires its results and participants to be disclosed in the tender documentation (Art. 41), §§89-90 govern technical specifications, brand references and equivalence (Art. 42), and §63(3)-(4) limits the negotiated procedure without publication for technical reasons or exclusive rights (Art. 32). The version in force from 1 January 2027 leaves these sections unchanged.\n\nNo software-specific rule was identified in the sections of the procurement act read. The link is made from the ICT side: Decree 360/2023 places variant comparison and the reuse evaluation in the planning phase before procurement; Resolution 589/2026 (per DIA) requires the pre-tender file to show how the estimated value was set, naming the §33 market consultation and comparison of variants among the means, and to include licences, rights to results, data portability and exit strategy in the draft contract. Case law on self-inflicted exclusivity gives contracting authorities a procurement-law reason to secure source code and licence rights in the first contract.",
+    "regional_and_local_level": "Czechia is a unitary state; procurement and ICT obligations are set by national law (Acts 134/2016 and 365/2000), and no regional or municipal rule-making on these matters was identified. They are bound by Act 365/2000 and Decree 360/2023 as public-administration bodies, but projects of systems serving only self-government competence go to DIA for information only (§5(2)(f)) and attestation does not apply to municipalities with basic delegated competence (§5a(4)). The Information Concept and the Government resolutions do not bind them; per DIA, the OHA opinion reaches them mainly as a condition of EU-funded (IROP) projects.\n\nNo regional or city instrument with its own open-source, reuse or pre-purchase evaluation rule was identified. Read: the information concept of the statutory city of Olomouc (version 2.0, 2023), which only restates the national principle on open software with the remark 'used where suitable', and an information concept of the Liberec Regional Office dated 18 January 2011 (outdated; no mention of open source). Not read: documents of the capital city of Prague (host eba.praha.eu did not resolve), an alleged decision of the Prague 3 district to publish its own software as open source (a lead not traced to any source read; the OSOR report only says a subsidy tool was first deployed at Prague 3 City Hall in 2013), and the concepts of the other regions. The secondary OSOR country report 2026 describes open-source practice led by the municipal association Otevřená města and by Prague's city data platform, not rules.",
+    "practice_and_evidence": "A state code repository exists: the Portál otevřeného kódu at code.gov.cz, run by DIA with the association Otevřená města and labelled as in pilot operation; on 27 December 2026 its public API listed 32 public projects, the newest created in January 2026. The Decree does not say where code under §18(2)(c) must be published, so this count is not a measure of compliance with that duty; how many bodies publish elsewhere was not established.\n\nNo published comparative assessment, §7(f) reuse evaluation, TCO assessment or Z16 explanation of a named body was found. Searched: DIA's architecture portal (approval pages, knowledge base), web searches for published OHA opinions and for assessments, NKÚ reports. Resolution 86/2020 requires DIA to publish summary information on spending intents; that publication was not located. Individual DIA statements are handled in the ISDŘ system, which was not explored (no login). NKÚ evidence (audits 24/26, 23/05 and the 2026 summary report) shows continuing lock-in and at least one project carried out without the required opinion. Absence of published assessments is a research gap, not proof that they are not made."
   },
   "open_questions": [
-    "Open the official e-Sbírka text of Act 365/2000 and confirm §§3, 4, 5, 5c and the 1 November 2026 version.",
-    "Reopen existing sources CZ1 and CZ2 and read DIA guidance on when an OHA statement is required; check whether the planned 1 July 2025 amendment mentioned in DIA guidance was adopted.",
-    "Read Government Resolution 629/2018 (Digitální Česko), Information Concept of the Czech Republic, and Resolution 810/2025 on the concept Digitální ekonomika a společnost for rules on reuse, cloud and open source.",
-    "Search for Czech rules on source code and licence terms in public ICT contracts (e.g. DIA model contract terms, Act 134/2016 Arts. on intellectual property, NKÚ audits of ICT contracts, the 2025 ICT expense review resolution).",
-    "Read §§6k-6q of Act 365/2000 on cloud computing for any cloud-first or comparison duty."
+    "Read the primary texts of the Government resolutions on odok.gov.cz, which was under planned maintenance on 27 December 2026 (announced back on 28 December): 589/2026 with its annex Zásady, 810/2025 (Information Concept; confirm the approval date, version number and exact wording of Z16, Z17 and the principles), 86/2020 annex Základní zásady and amendment 947/2024, 867/2022 (commencement and addressees), 83/2025 (ICT expenditure review), 208/2017. Tried: odok.cz and odok.gov.cz (maintenance page), apps.odok.cz (same), Internet Archive (no copy of 589/2026; a 2025 copy of the 86/2020 record only). Until then these instruments rest on DIA's official pages.",
+    "www.e-sbirka.cz reset the connection from this server (curl error 35); the same official database answered at e-sbirka.gov.cz through its public JSON interface, which is what was read. A human should confirm the cited provisions in the browser view.",
+    "The earlier version of this file described Resolution 810/2025 as a concept 'Digitální ekonomika a společnost'; DIA's page says 810/2025 of 22 October 2025 approved the current Information Concept. Confirm on odok which is right.",
+    "Read Metody řízení ICT veřejné správy ČR (binding methodical instruction to the Information Concept) for the content of a valid Z16 explanation and the contract clauses required by Z17; find out whether the 'státní katalog standardních a sdílených řešení' of the Information Concept is code.gov.cz or a separate catalogue.",
+    "Practice: locate DIA's published summary information on spending intents (Resolution 86/2020, point II), any statistics of OHA statements (favourable/unfavourable) and any published body-level TCO or reuse evaluation. Not found by search on 27 December 2026.",
+    "Acts 218/2025 Sb. and 265/2025 Sb. amended Act 365/2000; only the consolidated text was read. DIA mentions a further amendment in preparation (mandatory use of the ISDŘ system): check the legislative database when odok is back.",
+    "Not read: cloud decrees implementing §§6i-6z of Act 365/2000; NKÚ audits 18/07 and 23/23 and the interactive annex of the 2026 summary report (and its publication date); ÚOHS decisions behind the two NSS judgments (uohs.gov.cz collection); the full NSS judgment texts beyond the published collection entries.",
+    "Sub-national: read the Prague documents when eba.praha.eu resolves (digital strategy theses; any council resolution on open source), check whether the Prague 3 district ever decided to publish its software as open source (verify-CZ, 28 December 2026: no source for this lead was found in the documents read, including the OSOR report), and read the information concepts of the remaining regions and statutory cities (published under §4(4) of Decree 360/2023).",
+    "Human decision: data.json lists categories [\"C\"] for CZ while this file has [\"B\",\"C\"]; the new findings (open-source comply-or-explain for central bodies, reuse-evaluation duty in a decree) may justify a different set."
   ],
-  "confidence": "low",
+  "confidence": "medium",
   "sources": [
     "CZ1",
     "CZ2"
@@ -67,16 +227,177 @@
     {
       "id": "CZ3",
       "type": "Legislation",
-      "title": "Zákon č. 365/2000 Sb. o informačních systémech veřejné správy (current text, zakonyprolidi.cz)",
+      "title": "Zákon č. 365/2000 Sb. o informačních systémech veřejné správy (current text, zakonyprolidi.cz, unofficial copy used only for comparison)",
       "url": "https://www.zakonyprolidi.cz/cs/2000-365",
-      "consulted": "2026-12-05"
+      "consulted": "2026-12-27"
     },
     {
       "id": "CZ4",
       "type": "Legislation",
-      "title": "Zákon č. 134/2016 Sb. o zadávání veřejných zakázek (current text, zakonyprolidi.cz)",
+      "title": "Zákon č. 134/2016 Sb. o zadávání veřejných zakázek (current text, zakonyprolidi.cz, unofficial copy)",
       "url": "https://www.zakonyprolidi.cz/cs/2016-134",
       "consulted": "2026-12-05"
+    },
+    {
+      "id": "CZ5",
+      "type": "Legislation",
+      "title": "Zákon č. 365/2000 Sb., official consolidated text in force from 1 November 2026 (e-Sbírka)",
+      "url": "https://e-sbirka.gov.cz/sb/2000/365/2026-11-01",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "CZ6",
+      "type": "Legislation",
+      "title": "Vyhláška č. 360/2023 Sb., o dlouhodobém řízení informačních systémů veřejné správy (e-Sbírka)",
+      "url": "https://e-sbirka.gov.cz/sb/2023/360/2024-07-01",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "CZ7",
+      "type": "Legislation",
+      "title": "Zákon č. 134/2016 Sb., o zadávání veřejných zakázek, official text in force 3 April 2025 to 31 December 2026 (e-Sbírka)",
+      "url": "https://e-sbirka.gov.cz/sb/2016/134/2025-04-03",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "CZ8",
+      "type": "Legislation",
+      "title": "Zákon č. 134/2016 Sb., future version in force from 1 January 2027 (e-Sbírka)",
+      "url": "https://e-sbirka.gov.cz/sb/2016/134/2027-01-01",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "CZ9",
+      "type": "Legislation",
+      "title": "Zákon č. 12/2020 Sb., o právu na digitální služby (e-Sbírka)",
+      "url": "https://e-sbirka.gov.cz/sb/2020/12/2026-11-01",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "CZ10",
+      "type": "Legislation",
+      "title": "Zákon č. 197/2026 Sb. (amends §3a(1) of Act 365/2000 from 1 November 2026) (e-Sbírka)",
+      "url": "https://e-sbirka.gov.cz/sb/2026/197",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "CZ11",
+      "type": "Policy",
+      "title": "Informační koncepce ČR, text published by DIA on the National Architecture portal",
+      "url": "https://archi.gov.cz/ikcr",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "CZ12",
+      "type": "Guidance",
+      "title": "DIA: Řízení výdajů v oblasti ICT a AI podle usnesení vlády č. 589/2026 (explanatory page, state 23 October 2026)",
+      "url": "https://archi.gov.cz/znalostni_baze:uv589",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "CZ13",
+      "type": "Guidance",
+      "title": "DIA: Informace ke schvalování projektů eGovernmentu (who must ask OHA for an opinion)",
+      "url": "https://archi.gov.cz/uvod_schvalovani",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "CZ14",
+      "type": "Policy",
+      "title": "Usnesení vlády č. 86/2020, consolidated wording published by DIA (DOCX)",
+      "url": "https://archi.gov.cz/_media/dokumenty:usneseni_2020_86_konsolidovane.docx",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "CZ15",
+      "type": "Policy",
+      "title": "Usnesení vlády č. 86/2020, record on odok.cz (archived copy of 18 January 2025, Internet Archive; shows the amendment chain)",
+      "url": "https://web.archive.org/web/20250118181712/https://odok.cz/portal/zvlady/usneseni/2020/86/",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "CZ16",
+      "type": "Policy",
+      "title": "DIA: Pravidla, zásady a způsob pořizování, správy a užívání programových prostředků (annex to Government Resolution 867/2022)",
+      "url": "https://archi.gov.cz/znalostni_baze:sprava_programovych_prostredku",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "CZ17",
+      "type": "Guidance",
+      "title": "DIA: Anti Vendor lock-in, nevýhodná ujednání ve smlouvách na dodávku ICT produktů",
+      "url": "https://archi.gov.cz/znalostni_baze:vendorlock",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "CZ18",
+      "type": "Guidance",
+      "title": "DIA: Otevřený zdrojový kód (definition and security recommendation for open software development)",
+      "url": "https://archi.gov.cz/znalostni_baze:otevreny_zdrojovy_kod",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "CZ19",
+      "type": "Case law",
+      "title": "Nejvyšší správní soud, 8 As 314/2021-123 of 6 February 2025 (Sbírka rozhodnutí NSS 5/2025)",
+      "url": "https://sbirka.nssoud.cz/cz/verejne-zakazky-jednaci-rizeni-bez-uverejneni-pricitatelnost-ochrany-vyhradnich-prav-trvani-stavu-exkluzivity.p5031.html",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "CZ20",
+      "type": "Case law",
+      "title": "Nejvyšší správní soud, 1 As 256/2015-95 of 12 May 2016 (Sbírka rozhodnutí NSS 9/2016)",
+      "url": "https://sbirka.nssoud.cz/cz/verejne-zakazky-zadani-verejne-zakazky-v-jednacim-rizeni-bez-uverejneni-ochrana-vyhradnich-prav-odpovednost-za-spravni-delikt.p3412.html",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "CZ21",
+      "type": "Audit",
+      "title": "NKÚ, kontrolní závěr 24/26 (visa and consular IT systems)",
+      "url": "https://www.nku.cz/assets/kon-zavery/k24026.pdf",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "CZ22",
+      "type": "Audit",
+      "title": "NKÚ, kontrolní závěr 23/05 (basic registers)",
+      "url": "https://www.nku.cz/assets/kon-zavery/K23005.pdf",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "CZ23",
+      "type": "Audit",
+      "title": "NKÚ, II. souhrnná zpráva o digitalizaci veřejné správy ČR",
+      "url": "https://www.nku.cz/assets/publikace-a-dokumenty/ostatni-publikace/souhrnna-zprava-digitalizace-verejne-spravy-2026.pdf",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "CZ24",
+      "type": "Practice",
+      "title": "Portál otevřeného kódu (state code repository, pilot operation, DIA and Otevřená města)",
+      "url": "https://code.gov.cz/explore",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "CZ25",
+      "type": "Secondary",
+      "title": "OSOR country report Czechia 2026 (European Commission, secondary source, used for leads only)",
+      "url": "https://interoperable-europe.ec.europa.eu/sites/default/files/inline-files/2026_osor-country-report_czechia.pdf",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "CZ26",
+      "type": "Sub-national",
+      "title": "Informační koncepce Statutárního města Olomouce, version 2.0 (2023)",
+      "url": "https://olomouc.eu/administrace/repository/gallery/articles/24_/24763/informacni-koncepce-smol.pdf",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "CZ27",
+      "type": "Sub-national",
+      "title": "Informační koncepce Krajského úřadu Libereckého kraje, dated 18 January 2011 (outdated; document served by kraj-lbc.cz)",
+      "url": "https://kraj-lbc.cz/getFile/id:509016/lastUpdateDate:null",
+      "consulted": "2026-12-27"
     }
   ]
 }
