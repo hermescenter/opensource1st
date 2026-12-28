@@ -1,0 +1,400 @@
+{
+  "code": "CH",
+  "name": "Switzerland",
+  "status": "agent-draft",
+  "last_verified": "2026-12-27",
+  "categories": [
+    "D",
+    "C",
+    "B"
+  ],
+  "summary": "Switzerland has no federal rule requiring a comparative assessment, a reuse-first check or an open-source preference before software is bought: federal guidance says buyers remain free to choose open-source or proprietary licences and must treat and evaluate both equally. What is binding is a 'public code' release duty (EMBAG Art. 9, in force 1 January 2024): source code of software developed by or for federal authorities must be published under an open-source licence unless third-party rights or security reasons prevent it, so every federal software tender has to provide for publication. Around it sit governance rules for the federal administration: make-or-buy decisions based on market analyses (DigiV Art. 9), a documented digital-sovereignty assessment in new ICT projects from 2026 (directive W012) and the HERMES study with evaluated solution options. Procurement law permits market surveys (BöB Art. 14(3)), and since BGE 150 II 105 (a cantonal software case) an authority whose direct award rests on the absence of an adequate alternative must prove that absence if the award is challenged. Cantons are not bound by the federal rules; Bern has a conditional release rule of its own.",
+  "existing_entry_check": {
+    "verdict": "uncertain",
+    "notes": "new jurisdiction, no matrix row yet",
+    "proposed_text": "EMBAG Art. 9: federal authorities must publish as open source the software they develop or commission; no preference when buying licences, OSS and proprietary evaluated equally. DigiV Art. 9: make-or-buy decided on market analyses; directive W012 requires a documented digital-sovereignty check in new federal ICT projects from 2026."
+  },
+  "instruments": [
+    {
+      "id": "CH-EMBAG-9",
+      "title": "Federal Act on the Use of Electronic Means to Carry Out Official Tasks (EMBAG), Arts. 2, 9, 11-13",
+      "citation": "Bundesgesetz vom 17. März 2023 über den Einsatz elektronischer Mittel zur Erfüllung von Behördenaufgaben (EMBAG), SR 172.019, AS 2023 682 (consolidated text as of 1 May 2025)",
+      "type": "statute",
+      "binding": "binding-central-only",
+      "status": "in-force",
+      "in_force_from": "2024-01-01",
+      "url": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2023/682/20250501/de/pdf-a/fedlex-data-admin-ch-eli-cc-2023-682-20250501-de-pdf-a.pdf",
+      "official_language": "de",
+      "consulted": "2026-12-27",
+      "provision": "Art. 2: applies to the central federal administration (para. 1) and to decentralised units, with exceptions set by the Federal Council (para. 2, in force 1 May 2025); Parliament's services, federal courts and the Office of the Attorney General may opt in by agreement (para. 3). Art. 9(1) (*Open Source Software*): the federal authorities subject to the Act 'legen den Quellcode von Software offen, die sie zur Erfüllung ihrer Aufgaben entwickeln oder entwickeln lassen' (disclose the source code of software they develop or have developed for their tasks), 'es sei denn die Rechte Dritter oder sicherheitsrelevante Gründe würden dies ausschliessen oder einschränken'. Art. 9(2): they allow anyone to use, further develop and redistribute the software and charge no licence fees. Art. 9(3)-(4): rights granted by private-law licences, internationally established licence texts where possible and sensible, liability excluded as far as legally possible. Art. 9(5)-(6): authorities may provide complementary services (integration, maintenance, security, support) against cost-covering fees. Art. 11: the Federal Chancellery may order central provision of ICT means and oblige authorities to use them. Art. 12: the Chancellery may declare interoperability standards binding, orienting itself on internationally established open standards; 'Die Standards werden bei der Beschaffung berücksichtigt' (para. 3). Art. 13: authorities ensure data exchange through electronic interfaces unless overriding security or economic reasons oppose. Art. 9 regulates release of software developed by or for the Confederation; it contains no rule on which software to buy and no comparative-assessment duty. The version applicable from 1 January 2027 was also read (https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2023/682/20270101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2023-682-20270101-de-pdf-a.pdf): Art. 9 is unchanged; only Art. 17 (start-up funding for digitalisation projects of high public interest) is repealed by the Entlastungspaket 2027 (AS 2026 393)."
+    },
+    {
+      "id": "CH-DIGIV",
+      "title": "Digitalisation Ordinance (DigiV), Arts. 3, 5, 9, 11, 40, 42-44, 46, Annex 1",
+      "citation": "Verordnung vom 2. April 2025 über die digitalen Dienste und die digitale Transformation in der Bundesverwaltung (Digitalisierungsverordnung, DigiV), SR 172.019.1, AS 2025 235 (as of 1 February 2026)",
+      "type": "regulation",
+      "binding": "binding-central-only",
+      "status": "in-force",
+      "in_force_from": "2025-05-01",
+      "url": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2025/235/20260201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2025-235-20260201-de-pdf-a-1.pdf",
+      "official_language": "de",
+      "consulted": "2026-12-27",
+      "provision": "Replaces both the 2023 EMBAG ordinance and the 2020 ordinance on digital transformation and ICT steering (VDTI), repealed by Annex 2. Art. 9(1): departments and the Federal Chancellery decide 'gestützt auf Marktanalysen und unter Berücksichtigung der Grundsätze der Zweckmässigkeit, Interoperabilität, Wirtschaftlichkeit und Sicherheit, ob eine Leistung intern erbracht oder extern beschafft werden soll' (on the basis of market analyses and the principles of fitness for purpose, interoperability, economy and security, whether a service is provided internally or procured externally). Art. 3(1): software developed by decentralised units falls outside EMBAG Art. 9 if developed without federal funding or in the context of research; Annex 1 exempts three decentralised units from Arts. 9 and 10 EMBAG. Art. 5: mission-critical ICT of the armed forces is largely excluded. Art. 11: the DTI sector of the Chancellery may provide ICT means centrally and the Federal Chancellor may oblige central units to use them. Arts. 35-37: key projects (Schlüsselprojekte) are designated by the Federal Chancellor on a proposal of the DTI sector, which reports on them regularly to the conference of secretaries-general; corrective measures may be proposed to the Federal Council. Art. 40: the DTI sector may issue directives (*Weisungen*) on sub-strategies, processes, enterprise architecture, standards (products, interfaces, technologies indispensable for interoperability, economy or security), central ICT means, portfolio management and controlling; it decides on deviations (para. 3). Art. 42: disputes are decided by the Federal Chancellor after hearing the conference of secretaries-general. Art. 43: ICT budgeting is decentralised; departments inform the DTI sector of running and planned projects, applications and infrastructures; the DTI sector ensures cross-departmental control. Art. 44: centrally allocated funds. Art. 46: departments, the Chancellery and the DTI sector may propose audits to the Swiss Federal Audit Office. No central prior approval of individual software purchases is provided."
+    },
+    {
+      "id": "CH-W012",
+      "title": "Directive W012, Digital Sovereignty of the Federal Administration, version 1.0",
+      "citation": "Bundeskanzlei, Bereich DTI, Weisung W012 V1.0 «Digitale Souveränität in der Bundesverwaltung», decision of 10 December 2025, based on Art. 40 DigiV (French version read; German is the original language)",
+      "type": "policy",
+      "binding": "binding-central-only",
+      "status": "in-force",
+      "in_force_from": "2026-01-01",
+      "url": "https://www.bk.admin.ch/dam/fr/sd-web/Z7xSim0OsT7w/W012%20V1.0%20Digitale%20Souver%C3%A4nit%C3%A4t%20in%20der%20Bundesverwaltung_FR.pdf",
+      "official_language": "fr",
+      "consulted": "2026-12-27",
+      "provision": "Addressed to the central federal administration; binding on all subordinate administrative units, which 'DOIVENT' (MUST) assess and take digital sovereignty into account in all relevant ICT projects (section 3). Two-dimensional model: technology layers (layer 7 = software and SaaS, including the choice of application and its dependence on proprietary components) and reference values, the first being 'indépendance et contrôle' (avoid or deliberately reduce dependence on particular suppliers, technologies and proprietary solutions; at least keep the ability to verify how digital resources work) balanced against 'coûts et rentabilité'. Guiding questions include whether the product can be replaced in good time and how the administration can run the application itself or change supplier. Section 3.1: assessment is carried out through organisation-specific checkpoints in HERMES project management, recorded in the checklists of each phase. Section 3.3: results MUST be documented; where an assessment reveals risks or dependencies of major political or strategic significance, it is RECOMMENDED that the project sponsor (*mandant*) inform the 'conseil TNI' (the French text's name for the federal council on digital transformation and ICT steering; equated here with the DigiV *Digitalisierungsrat*, not checked against the German original), which MAY hold a discussion. Annex E: deviations from MUST provisions need a written request approved by the DTI sector; deviations from SHOULD provisions must be justified in writing. Applies to ICT projects launched from 1 January 2026; not retroactive."
+    },
+    {
+      "id": "CH-EM002",
+      "title": "Strategic Guideline on Open Source Software in the Federal Administration (Em002), version 2.0",
+      "citation": "Bundeskanzlei, Bereich DTI, Em002 Strategischer Leitfaden Open Source Software in der Bundesverwaltung, V2.0, approved 9 December 2025 (replaces V1.1 of 25 February 2025)",
+      "type": "guideline",
+      "binding": "soft-law",
+      "status": "in-force",
+      "in_force_from": null,
+      "url": "https://www.bk.admin.ch/dam/de/sd-web/Xk7DEGdpfJd2/Em002_Strategischer_Leitfaden_OSS%5B1%5D.pdf",
+      "official_language": "de",
+      "consulted": "2026-12-27",
+      "provision": "Status 'Empfehlung zur Bundesinformatik' (recommendation). Section 1.2: since the first federal OSS strategy of 2005 the main principle has been equal treatment of OSS and closed-source software in procurement. Section 3: 'Bei der Verwendung ist Open Source Software gleichwertig zu proprietärer Software zu behandeln und zu evaluieren' (in use, OSS is to be treated and evaluated on an equal footing with proprietary software); when developing software, release as open source is in principle mandatory under Art. 9 EMBAG; administrative units are themselves responsible for compliance, 'es gibt keine zentrale Verantwortlichkeit' (no central responsibility); there is currently no common federal platform for publishing source code; OSS is treated like proprietary software under procurement law, and OSS without licence fees can in principle be downloaded and used without a tender, while paid services (support, engineering) must be procured. Section 5: nine measures, including building OSS know-how in procurement bodies, joint procurement of services, and (measure 7) creating an overview of OSS used, released and co-developed, which the guideline says does not yet exist."
+    },
+    {
+      "id": "CH-EM002-1",
+      "title": "Practice Guideline on Open Source Software in the Federal Administration (Em002-1), version 2.0",
+      "citation": "Bundeskanzlei, Bereich DTI, Em002-1 Praxis-Leitfaden Open Source Software in der Bundesverwaltung, V2.0, approved 9 December 2025",
+      "type": "guideline",
+      "binding": "soft-law",
+      "status": "in-force",
+      "in_force_from": null,
+      "url": "https://www.bk.admin.ch/dam/de/sd-web/xbzqvghQkxus/Em002-1_Praxis_Leitfaden_OSS%5B1%5D.pdf",
+      "official_language": "de",
+      "consulted": "2026-12-27",
+      "provision": "Recommendation. Operational companion to Em002: constellations of OSS use, chapter 7 on finding and analysing OSS solutions before use or procurement (the resulting data are a basis for decisions on using or procuring OSS; the starting point 'sollte' be a minimal list of requirements and, where appropriate, a market analysis), chapter 6 on procuring OSS, with references to the procurement leaflet of the federal procurement competence centre, the KBB documents 'Muster Kriterien – Beschaffung EMBAG und Open Source' and 'Mustertexte Vertrag – Softwareentwicklung', the BBL guide 'Wegleitung Open Source in der Beschaffung' and the 'Checkliste Integral-Ausnahme Art. 9 EMBAG' (both on the BBL intranet, federal network only). Replaces V1.1 of 25 February 2025. Read by keyword and section headings only, not in full."
+    },
+    {
+      "id": "CH-EM002-7",
+      "title": "Strategic Aspects of Procurement and Open Source Software (Em002-7), version 2.0",
+      "citation": "Bundeskanzlei, Bereich DTI, Em002-7 Strategische Aspekte zu Beschaffung und Open Source Software, V2.0, approved 9 December 2025 (new document)",
+      "type": "guideline",
+      "binding": "soft-law",
+      "status": "in-force",
+      "in_force_from": null,
+      "url": "https://www.bk.admin.ch/dam/de/sd-web/fHAXfW6Xy33w/Em002-7_Strategische_Aspekte_zu_Beschaffung_und_OSS%5B1%5D.pdf",
+      "official_language": "de",
+      "consulted": "2026-12-27",
+      "provision": "Recommendation. Chapter 1: pure use of free OSS without licence fees is generally not a procurement; paid added-value services must be procured; when procuring software it is generally permissible to state OSS as a condition, for example for data sovereignty or easier compliance with Art. 9 EMBAG, provided the market is not excessively restricted. Chapter 3: software tenders should require open standards and disclosed interfaces to support switching and minimise lock-in; eCH standards are as a rule to be complied with as binding by federal authorities ('In der Regel ... verbindlich einzuhalten'). Chapter 4: the costs of operation, maintenance and further development should always be considered in procurement as total cost of ownership (TCO). Section 5.2: before a procurement where Art. 9 EMBAG is relevant, the unit should have roughly completed the OSS checklists, taken the basic copyleft/permissive licence decision, and searched for possible open-source alternatives or base projects 'im Sinne einer Marktforschung / Marktabklärung'. Art. 9 EMBAG must also be considered for pre-existing software and SaaS if it is to be adapted or further developed for the Confederation. Read in the sections cited, not in full."
+    },
+    {
+      "id": "CH-KBB-MB",
+      "title": "Leaflet: Procurement of Software and Art. 9 EMBAG",
+      "citation": "Bundesamt für Bauten und Logistik (BBL), Kompetenzzentrum Beschaffungswesen Bund (KBB), Merkblatt «Beschaffung von Software und Art. 9 EMBAG», as of 11 June 2025",
+      "type": "guideline",
+      "binding": "soft-law",
+      "status": "in-force",
+      "in_force_from": null,
+      "url": "https://www.bk.admin.ch/dam/en/sd-web/Ngq45sz2vjci/oss_merkblatt_kbb_beschaffung_artikel9_embag.pdf",
+      "official_language": "de",
+      "consulted": "2026-12-27",
+      "provision": "States that the Act 'enthält keine Vorschrift über den Kauf von Lizenzen vorbestehender Software: Die Bedarfsstellen sind weiterhin frei im Entscheid, ob sie Open-Source- oder aber proprietäre Software beschaffen' (no rule on buying licences of pre-existing software; requesting units remain free to choose OSS or proprietary). Requiring an open-source licence would normally be permissible because of its advantages (notably lower long-term vendor dependence), whereas restricting a tender to proprietary licences 'wäre kaum begründbar' (could hardly be justified). The Art. 9 duties arise whatever licence type is bought as soon as development work is done by or for the Confederation, including individual additions to purchased proprietary software; configuration is to be distinguished from development, but the Act has no definition and the Chancellery uses a very broad notion of software (libraries, plug-ins, scripts, macros, infrastructure as code). Hence every software procurement must provide for Art. 9 at tender stage. Only two narrowly interpreted exceptions: public security interests durably, concretely and materially endangered, and subsisting third-party rights actually infringed; publication effort and expected benefit are irrelevant (Parliament removed such considerations); milder measures (separating, modularising or delaying publication of critical parts) must be examined first. Before publishing the tender a basic copyleft/permissive decision is needed; the tender must allocate publication and handling of security reports; contractual precautions beyond the federal general terms are recommended."
+    },
+    {
+      "id": "CH-BOEB",
+      "title": "Federal Act on Public Procurement (BöB), Arts. 2, 14, 21, 29, 30",
+      "citation": "Bundesgesetz vom 21. Juni 2019 über das öffentliche Beschaffungswesen (BöB), SR 172.056.1, AS 2020 641 (as of 1 January 2026)",
+      "type": "statute",
+      "binding": "binding",
+      "status": "in-force",
+      "in_force_from": "2021-01-01",
+      "url": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/126/20260101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2020-126-20260101-de-pdf-a.pdf",
+      "official_language": "de",
+      "consulted": "2026-12-27",
+      "provision": "The preamble states that the Act implements the 2012 Protocol amending the WTO Government Procurement Agreement, Arts. 3 and 8 of the Agreement of 21 June 1999 between Switzerland and the European Community on certain aspects of government procurement, Art. 3 of Annex R of the EFTA Convention and other international market-access agreements; it is not a transposition of Directive 2014/24/EU. Art. 14(3): 'Eine der öffentlichen Ausschreibung vorgelagerte Marktabklärung durch die Auftraggeberin führt nicht zur Vorbefassung der angefragten Anbieterinnen. Die Auftraggeberin gibt die Ergebnisse der Marktabklärung in den Ausschreibungsunterlagen bekannt' (a market survey before the tender does not make the consulted suppliers pre-involved; the results must be disclosed in the tender documents). Art. 14(1)-(2): suppliers involved in preparation are excluded if their advantage cannot be offset (passing on all essential information, naming those involved, extending deadlines). Art. 21(2)(c): direct award where, for technical or artistic particularities or protection of intellectual property, only one supplier comes into question 'und es gibt keine angemessene Alternative'; (e): direct award where a change of supplier for replacement, supplement or extension of services already provided is not possible for economic or technical reasons or would cause considerable difficulties or substantial additional costs. Art. 21(4): documentation of each such award with a statement of the circumstances justifying it. Art. 21(5): contracts may not be described with the intention that only one supplier comes into question from the outset. Art. 29(1): award criteria may include life-cycle costs. Art. 30(2)-(3): technical specifications based on international standards where possible; brands, patents, copyrights or specific origins inadmissible unless no other sufficiently precise description exists and 'oder gleichwertig' is added."
+    },
+    {
+      "id": "CH-VOEB",
+      "title": "Ordinance on Public Procurement (VöB), Arts. 7, 10, 24",
+      "citation": "Verordnung vom 12. Februar 2020 über das öffentliche Beschaffungswesen (VöB), SR 172.056.11, AS 2020 691 (as of 1 September 2023)",
+      "type": "regulation",
+      "binding": "binding",
+      "status": "in-force",
+      "in_force_from": "2021-01-01",
+      "url": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/127/20230901/de/pdf-a/fedlex-data-admin-ch-eli-cc-2020-127-20230901-de-pdf-a-1.pdf",
+      "official_language": "de",
+      "consulted": "2026-12-27",
+      "provision": "Art. 7: requirements are described as fully and clearly as necessary, or alternatively only the objective of the procurement is set (functional description). Art. 10: opening and evaluation of tenders documented so as to be traceable. Art. 24: where competition is lacking and the contract value reaches CHF 1 million, the contracting authority may agree a right to inspect the supplier's price calculation, with a price audit by the internal audit or the Swiss Federal Audit Office. No software-specific provision."
+    },
+    {
+      "id": "CH-BGE-150-II-105",
+      "title": "Federal Supreme Court, BGE 150 II 105 (judgment 2C_50/2022 of 6 November 2023)",
+      "citation": "Bundesgericht, II. öffentlich-rechtliche Abteilung, BGE 150 II 105, 2C_50/2022, 6 November 2023",
+      "type": "case-law",
+      "binding": "binding",
+      "status": "in-force",
+      "in_force_from": "2023-11-06",
+      "url": "https://relevancy.bger.ch/cgi-bin/JumpCGI?id=BGE_150_II_105",
+      "official_language": "fr",
+      "consulted": "2026-12-27",
+      "provision": "Direct award (gré à gré, 45.9 million francs, published on simap.ch on 5 May 2021) by the canton of Vaud for a new version of a business application for road-traffic offices, justified by the absence of an adequate alternative. Headnote: standing to challenge a direct award requires the undertaking to make plausible that it is willing and able to submit a tender for the subject-matter of the contract (confirmed); 'Demgegenüber ist es Sache der Vergabebehörde, das Fehlen einer angemessenen Alternative nachzuweisen, wenn die freihändige Vergabe darauf beruht (Änderung der Rechtsprechung; E. 5.5-5.10)' (it is for the contracting authority to prove the absence of an adequate alternative: change of case law). The annulment of the direct award for lack of such proof was upheld (E. 6). The Court states that the rule of BGE 137 II 313 was never confirmed and is no longer in line with the transparency and competition aims of procurement law (E. 5.9). The case was decided under the former Vaud procurement rules (Art. 8(1)(c) aRLMP-VD); the headnote also cites Art. XIII(1)(b) GPA 2012 and Art. 21(2)(c) BöB and IVöB 2019, and E. 5.10 extends the burden-of-proof rule expressly to the current Art. 21(2)(c) BöB and IVöB 2019. The Court abandons the earlier case law 'partiellement' (in part: standing still requires a plausible potential supplier). E. 5.9.3 refers to the GPA 2012 and to Art. 32(1) of Directive 2014/24/EU as inspiration for Swiss law."
+    },
+    {
+      "id": "CH-BGE-137-II-313",
+      "title": "Federal Supreme Court, BGE 137 II 313 (judgment 2C_783/2010 of 11 March 2011)",
+      "citation": "Bundesgericht, II. öffentlich-rechtliche Abteilung, BGE 137 II 313, 2C_783/2010, 11 March 2011",
+      "type": "case-law",
+      "binding": "binding",
+      "status": "repealed",
+      "in_force_from": "2011-03-11",
+      "url": "https://relevancy.bger.ch/cgi-bin/JumpCGI?id=BGE_137_II_313",
+      "official_language": "de",
+      "consulted": "2026-12-27",
+      "provision": "Direct award of 23 February 2009 by the federal procurement office for the extension of licences for the standard federal workplace and applications built on it, maintenance and support, justified by technical particularities and intellectual-property protection with no adequate alternative. Eighteen open-source software suppliers appealed to the Federal Administrative Court; seven withdrew and the court declined to hear the remaining eleven for lack of standing, which the Federal Supreme Court upheld. Headnote: an appeal against a direct award is admissible within the scope of the procurement act; standing belongs only to potential suppliers of the subject-matter as defined by the contracting authority; the appellants had neither concretely offered an alternative product nor shown its functional and economic equivalence (E. 3.6). The headnote also states that this examination was no impermissible reversal of the burden of proof (E. 3.5). BGE 150 II 105 abandoned this case law in part ('partiellement'), on the burden of proof; the standing requirement was confirmed. Status 'repealed' is used here only to mark that it is superseded on that point."
+    },
+    {
+      "id": "CH-HERMES-STUDY",
+      "title": "HERMES project management method, task 'Prepare study' (initiation phase)",
+      "citation": "Bundeskanzlei, HERMES Online, task 'Prepare study' / «Studie erarbeiten» (English page read)",
+      "type": "guideline",
+      "binding": "soft-law",
+      "status": "in-force",
+      "in_force_from": null,
+      "url": "https://hermes.admin.ch/en/project-management/tasks/prepare-study.html",
+      "official_language": "en",
+      "consulted": "2026-12-27",
+      "provision": "The study sets objectives, defines rough requirements and establishes and evaluates solution options so that the decision on next steps can be made and documented. 'Typical options include customized development on the one hand and the procurement of a solution available on the market on the other.' Findings from the market environment arising from the procurement analysis, prepared in parallel, are used; evaluation criteria and their weighting are defined; 'The evaluation is comprehensibly documented'. The page does not mention open source or reuse of existing public-sector solutions. The page opened does not describe HERMES's legal status (a description of HERMES as an open standard of the federal administration is not on this page and was not verified); the directive making its use mandatory for federal ICT projects was not opened in this pass, so the binding value is recorded as soft-law here (W012 section 3.1 presupposes HERMES checklists in federal ICT projects)."
+    },
+    {
+      "id": "CH-BR-DIGSOV-2025",
+      "title": "Federal Council report 'Digital Sovereignty of Switzerland' (postulate 22.4411)",
+      "citation": "Der Bundesrat, Digitale Souveränität der Schweiz, Bericht des Bundesrates in Erfüllung des Postulats 22.4411 Z'graggen vom 14.12.2022, Bern, 26 November 2025",
+      "type": "policy",
+      "binding": "policy",
+      "status": "in-force",
+      "in_force_from": null,
+      "url": "https://cms.news.admin.ch/fileservice/sdweb-docs-prod-nsbcch-files/files/2025/11/26/271b6aa0-8b5c-4ce8-b6ef-7f2443b0d86d.pdf",
+      "official_language": "de",
+      "consulted": "2026-12-27",
+      "provision": "Lists promotion of open-source software among measures already taken: use and release of OSS can reduce vendor dependence; Art. 9 EMBAG means software developed by or for the Confederation is in principle published under an open-source licence, allowing a market of service providers for individual developments; the Chancellery began in 2024 a feasibility study on OSS for federal office automation as a fallback for sensitive data. Describes the hybrid multi-cloud strategy adopted on 11 December 2020. Gives vendor lock-in as an example of risk and finds that risks arising from the use of digital resources are 'bis anhin nicht systematisch und vollumfänglich erfasst' (not yet recorded systematically and fully). Read in the passages on OSS, cloud and lock-in, not in full."
+    },
+    {
+      "id": "CH-EFK-25790",
+      "title": "Swiss Federal Audit Office, synthesis report on federal ICT audits",
+      "citation": "Eidgenössische Finanzkontrolle (EFK), Informations- und Kommunikationstechnologie des Bundes, Synthesebericht zu den Prüfungen der EFK, EFK-25790, 23 May 2025",
+      "type": "audit",
+      "binding": "policy",
+      "status": "in-force",
+      "in_force_from": null,
+      "url": "https://www.efk.admin.ch/wp-content/uploads/publikationen/berichte/wirtschaft_und_verwaltung/informatikprojekte/25790/25790be-br-synthesebericht-ikt-bund-v04-pdf-002.pdf",
+      "official_language": "de",
+      "consulted": "2026-12-27",
+      "provision": "Synthesis of the audit office's federal ICT audits. A keyword search of the full text (open source, Hersteller, lock-in, freihändig, Wiederverwendung, Mehrfachnutzung) returned no passage on open-source software, on pre-purchase comparison of software or on compliance with Art. 9 EMBAG. Passages that are relevant: the report names as a cause of cost problems the 'fehlende Fokus auf die IKT-Kosten über den gesamten Lebenszyklus bei Beschaffungen' (lack of focus on life-cycle ICT costs in procurement): without a requirement in the tender, suppliers offer and negotiate only investment costs and may recoup low prices through higher running licence costs; it reports that the audit office's 2024 audit of the federal identity and access management solution found considerable progress in reducing dependence on the supplier; and it notes that under EMBAG Arts. 12-13 the Confederation can impose binding standards only within the federal administration. Other hits on 'Abhängigkeit' concern dependence on external consultants and project interdependencies. Absence of an OSS passage is absence of evidence in this report, not a finding that no audit exists."
+    },
+    {
+      "id": "CH-IVOEB-2019",
+      "title": "Intercantonal Agreement on Public Procurement (IVöB 2019), Arts. 14, 21, 30",
+      "citation": "Interkantonale Vereinbarung über das öffentliche Beschaffungswesen (IVöB) vom 15. November 2019, text published by the Conference of Cantonal Directors of Public Works, Planning and Environment (BPUK)",
+      "type": "statute",
+      "binding": "binding",
+      "status": "in-force",
+      "in_force_from": null,
+      "url": "https://www.bpuk.ch/fileadmin/Dokumente/bpuk/public/de/konkordate/ivoeb/ivoeb_2019/D_IVoeB2019.pdf",
+      "official_language": "de",
+      "consulted": "2026-12-27",
+      "provision": "Cantonal and communal counterpart of the BöB, harmonised with it. Art. 14(3): a market survey before the tender does not create pre-involvement and its results are disclosed in the tender documents (same wording as BöB). Art. 21(2)(c) and (e): same direct-award grounds (only one supplier and no adequate alternative; change of supplier not possible or substantially more costly). Art. 30: technical specifications as in the BöB. Art. 65: it enters into force once two cantons have acceded; for cantons that have not acceded the agreement of 15 March 2001 continues to apply. The list of acceding cantons and dates was not checked. The date of the agreement (15 November 2019) does not appear in the text of the PDF opened and rests on the file name and common citation only. No software-specific provision.",
+      "level": "region"
+    },
+    {
+      "id": "CH-BE-DVG-26",
+      "title": "Canton of Bern, Act on Digital Administration (DVG), Art. 26",
+      "citation": "Kanton Bern, Gesetz vom 7. März 2022 über die digitale Verwaltung (DVG), BSG 109.1",
+      "type": "statute",
+      "binding": "binding",
+      "status": "in-force",
+      "in_force_from": "2023-03-01",
+      "url": "https://www.belex.sites.be.ch/api/de/texts_of_law/109.1",
+      "official_language": "de",
+      "consulted": "2026-12-27",
+      "provision": "Art. 26(1) (*Open-Source-Software und Open Data*): 'Die Behörden veröffentlichen Software oder andere Immaterialgüter unter einer Lizenz, welche die kostenlose Nutzung, Weitergabe und Veränderung durch alle erlaubt, wenn a ein wesentliches öffentliches oder privates Interesse besteht und b der mit der Veröffentlichung verbundene Aufwand verhältnismässig ist' (authorities publish software or other intangible assets under a licence allowing free use, redistribution and modification by all where there is a substantial public or private interest and the effort is proportionate). Art. 26(2): the licence may exclude liability and impose share-alike. Art. 26(4): special legislation (data protection, information security, secrecy) reserved. Art. 4: 'Behörden' covers cantonal authorities, municipal authorities and bodies entrusted with public tasks of canton and municipalities. Adopted 7 March 2022, in force 1 March 2023 (RRB 22/2023); the current version is in force since 1 September 2026 after an amendment of 3 December 2025 (BAG 26-046) that repealed Title 5 (Arts. 27-30) and changed Art. 31(2)(b); according to the official change table Art. 26 was not amended. A conditional release rule, narrower than Art. 9 EMBAG; no rule on preferring or comparing OSS when buying was found in the Act (text read through the official portal's JSON interface; canonical page https://www.belex.sites.be.ch/app/de/texts_of_law/109.1).",
+      "level": "region"
+    },
+    {
+      "id": "CH-ZH-RRB-439-2026",
+      "title": "Canton of Zurich, Government Council decision 439/2026 (consultation; draft OSS provisions)",
+      "citation": "Regierungsrat des Kantons Zürich, RRB Nr. 439/2026 vom 15. April 2026 (Totalrevision der Verordnung über die Information und den Datenschutz and related ordinances, authorisation of consultation)",
+      "type": "other",
+      "binding": "policy",
+      "status": "pending",
+      "in_force_from": null,
+      "url": "https://www.notes.zh.ch/sk/VNL/vnl.nsf/vw-alldocuments/54E17D70F143D5BFC1258DE80046F292/$File/RRB%20Nr.%20439_2026%20vom%2015.%20April%202026.pdf",
+      "official_language": "de",
+      "consulted": "2026-12-27",
+      "provision": "Authorises a consultation and states that two new provisions on open-source software are to be inserted in the ordinance on the organisation of the Government Council and the cantonal administration (VOG RR, LS 172.11), following the government's position on motion KR-Nr. 391/2024 'Open-Source für den Kanton Zürich analog Art. 9 EMBAG'. The wording of the two draft provisions is not in the decision and was not read; adoption was not confirmed (two VOG RR amendments of 21 October 2026 that were opened do not mention open source).",
+      "level": "region"
+    }
+  ],
+  "analysis": {
+    "scope_and_addressees": "The EMBAG applies to the central federal administration and, since 1 May 2025, to decentralised federal units with exceptions set by the Federal Council (Art. 2; DigiV Art. 3 and Annex 1 exempt software developed without federal funding or in research, and three named units, from Art. 9). Parliament's services, the federal courts and the Office of the Attorney General are covered only if they opt in. Mission-critical ICT of the armed forces is largely outside the DigiV (Art. 5). Directive W012 binds the central federal administration only.\n\nFederal procurement law (BöB/VöB) binds federal contracting authorities; cantons and municipalities apply the Intercantonal Agreement (IVöB 2019, or the 2001 agreement in cantons that have not acceded) and their own digital-administration laws. Neither the EMBAG nor the DigiV binds cantons or municipalities in their software purchasing.",
+    "core_obligation": "No Swiss federal rule was identified that requires a comparative assessment of software alternatives, a reuse-first check or a preference for open source before buying software. The procurement leaflet of the federal procurement competence centre says so in terms: the EMBAG has no rule on buying licences of pre-existing software and requesting units remain free to choose open-source or proprietary software (CH-KBB-MB); the Chancellery's guideline asks for equal treatment and equal evaluation of both (CH-EM002).\n\nWhat exists is (1) a statutory release duty: source code of software that federal authorities develop or have developed must be published under an open-source licence, free of charge, unless third-party rights or security reasons exclude or restrict this (EMBAG Art. 9), which in practice forces every software tender to provide for publication (CH-KBB-MB); (2) a make-or-buy rule: departments and the Chancellery decide on the basis of market analyses and the principles of fitness for purpose, interoperability, economy and security whether a service is provided internally or procured (DigiV Art. 9); (3) from 1 January 2026, a documented digital-sovereignty assessment in all relevant new ICT projects, covering dependence on suppliers and proprietary solutions and replaceability (CH-W012); (4) the HERMES study, which establishes and evaluates solution options, typically custom development versus a market solution, with documented evaluation (CH-HERMES-STUDY). Recommendations add a search for open-source alternatives as part of market research where Art. 9 is relevant, open standards and disclosed interfaces in software tenders, and total cost of ownership (CH-EM002-7).",
+    "binding_force": "EMBAG Art. 9 and DigiV Art. 9 are binding federal law for the federal administration; no sanction or nullity consequence is attached in the texts read, and the Chancellery's guideline states that each administrative unit is itself responsible for compliance and that there is no central responsibility (CH-EM002). W012 is a binding directive under DigiV Art. 40 for the central administration; deviations from MUST provisions need written approval by the Chancellery's DTI sector. The OSS guidelines Em002, Em002-1 and Em002-7 and the procurement leaflet are recommendations. Standards declared binding under EMBAG Art. 12 must be taken into account in procurement (Art. 12(3)); which standards have been declared binding was not checked.",
+    "justification_and_exceptions": "Art. 9 EMBAG has two exceptions, third-party rights and security-relevant reasons, which the procurement leaflet says are to be interpreted narrowly: the publication effort and the expected benefit to third parties are irrelevant, milder measures (separating or delaying critical modules) must be considered first, and a whole project falling under an exception is 'hardly conceivable' (CH-KBB-MB). DigiV Art. 3 adds exemptions for decentralised units (no federal funding; research).\n\nIn procurement law, the justification that matters for software is the direct award: Art. 21(2)(c) and (e) BöB allow it only where no adequate alternative exists or a change of supplier is not possible or substantially more costly, with a documented statement of the circumstances (Art. 21(4)) and a prohibition on tailoring the contract to one supplier (Art. 21(5)). Since BGE 150 II 105 the contracting authority must prove the absence of an adequate alternative.",
+    "oversight_and_enforcement": "No body approves individual software purchases in advance. The DTI sector of the Federal Chancellery issues directives and decides on deviations (DigiV Art. 40), receives information on departments' projects, applications and infrastructures and ensures cross-departmental control (Art. 43); key projects are designated and monitored (Arts. 35-37); the Swiss Federal Audit Office may be asked to audit digitalisation and ICT use (Art. 46). Under W012 the project sponsor is recommended to inform the federal council on digital transformation and ICT steering (named 'conseil TNI' in the French text read) where risks or dependencies are of major political or strategic significance.\n\nJudicial control runs through procurement appeals. In BGE 137 II 313 (2011) open-source suppliers challenging a direct award of workplace software licences were denied standing because they had not shown an equivalent alternative; in BGE 150 II 105 (2023) the Federal Supreme Court partly abandoned that case law and placed the burden of proving the absence of an adequate alternative on the contracting authority, upholding the annulment of a direct award for a public-sector business application. No audit report specifically on open-source software or on compliance with Art. 9 EMBAG was identified; the audit office's 2025 ICT synthesis report contains no such passage, although it criticises the lack of life-cycle cost focus in ICT procurement (CH-EFK-25790).",
+    "interplay_with_procurement_law": "Switzerland is neither an EU nor an EEA state and does not transpose Directive 2014/24/EU. The BöB implements the revised WTO Government Procurement Agreement of 2012 and the procurement provisions of the 1999 bilateral agreement with the European Community and of the EFTA Convention (preamble), and the Federal Supreme Court notes that Swiss law takes inspiration from international and European procurement law (BGE 150 II 105, E. 5.9.3). Functional equivalents of Arts. 40-42 of the Directive: preliminary market consultation is permitted, not required, by Art. 14(3) BöB / IVöB (*Marktabklärung*), with the specific duty to disclose its results in the tender documents; prior involvement of candidates is handled by Art. 14(1)-(2) (offsetting measures, exclusion as last resort); technical specifications follow Art. 30 (international standards first, no brands or copyrights without 'or equivalent'). Life-cycle costs are a permitted award criterion (Art. 29(1)).\n\nThe OSS guidance connects the two regimes: OSS and proprietary software are equal under procurement law; using licence-fee-free OSS is generally not a procurement while paid services are; requiring OSS in a tender is generally permissible if the market is not excessively restricted; publication duties under Art. 9 EMBAG must be built into tender documents and contracts (CH-EM002, CH-EM002-7, CH-KBB-MB).",
+    "regional_and_local_level": "Cantons and municipalities procure under the Intercantonal Agreement (IVöB 2019) where their canton has acceded to it, and otherwise under the 2001 agreement (IVöB 2019 Art. 65(2); accession status not checked); the 2019 agreement mirrors the BöB on market surveys, direct awards and technical specifications and has no software-specific rule. Canton of Bern: Art. 26 DVG (in force 1 March 2023) requires cantonal and municipal authorities to publish software under a free licence where there is a substantial public or private interest and the effort is proportionate, a conditional release rule narrower than the federal one; no purchasing preference found. Canton of Zurich: the government announced in April 2026 two draft open-source provisions for its organisation ordinance (VOG RR) in response to a motion modelled on Art. 9 EMBAG; the wording and adoption were not verified.\n\nThe other 24 cantons were not researched in this pass. A reported 2026 motion in the canton of St. Gallen on publishing cantonally funded source code could not be verified on an official source (see open questions).",
+    "practice_and_evidence": "Evidence of practice is mostly programmatic. The Chancellery's 2025 guideline acknowledges that there is no common federal platform for publishing source code, that each authority must choose its own repository, and that no overview exists of open-source software used, released or co-developed by the federal administration (creating one is a planned measure). The Federal Council's November 2025 report on digital sovereignty cites the promotion of OSS and Art. 9 EMBAG as measures to reduce vendor dependence, mentions a feasibility study on OSS for federal office automation, and finds that risks from the use of digital resources, including vendor lock-in, are not yet recorded systematically.\n\nThe Federal Audit Office's 2025 ICT synthesis report identifies the lack of attention to life-cycle costs in ICT procurement (only investment costs offered and negotiated, later recouped through licence costs) as a cause of cost problems, and reports progress in reducing supplier dependence for one central federal application (CH-EFK-25790). No published comparative assessments, no statistics on Art. 9 releases or on use of its exceptions, and no audit findings specifically on software pre-purchase comparison or on open source were found. This is absence of evidence in the sources opened, not a negative finding."
+  },
+  "open_questions": [
+    "Read the BBL guide «Wegleitung Open Source in der Beschaffung» and the «Checkliste Integral-Ausnahme Art. 9 EMBAG»: both are referenced in Em002/Em002-7 only with federal intranet links (intranet.bbl.admin.ch) and a perimap.admin.ch download link that was not tried; check whether a public copy exists.",
+    "Read Em002-2 «Anleitung zur Veröffentlichung von Open Source Software» (definition of software, exceptions procedure, tools for finding OSS alternatives); not opened in this pass. Em002-1 and Em002-7 were read only in the cited sections.",
+    "Establish the binding basis for HERMES in the federal administration and read directive W007 (projects and portfolio, 15 April 2025): the indexed URL https://www.bk.admin.ch/dam/bk/de/dokumente/dti/Vorgaben/WeisungendesDelegiertenDTI/w007weisung.pdf.download.pdf/w007weisung.pdf returned HTTP 404 (curl, browser User-Agent) after the Chancellery site migration. The same 404 occurred for the old paths of W012 (German), AR010 Cloud-Prinzipien and W010 Architekturprinzipien; W012 was read only in its French version (German is the original).",
+    "Cloud policy not read: Cloud-Strategie der Bundesverwaltung of 11 December 2020, cloud principles AR010 and the Swiss Government Cloud programme are known only from the Federal Council report; check whether they contain exit, portability or lock-in requirements binding on purchases.",
+    "Federal general terms and conditions for ICT contracts (AGB des Bundes) and the model contract texts for software development: check clauses on source-code delivery, rights, escrow and exit; not opened.",
+    "The Federal Council dispatch on the EMBAG (BBl 2022 804) and the parliamentary history of Art. 9 (removal of effort/benefit considerations, per the KBB leaflet) were not read; www.parlament.ch returned HTTP 403 to curl and WebFetch for the report copy at https://www.parlament.ch/centers/eparl/curia/2022/20224411/Bericht%20BR%20D.pdf (the report itself was read on cms.news.admin.ch).",
+    "www.admin.ch press releases returned HTTP 403 to curl (Access Denied); the release of 26 November 2025 was read through WebFetch only as a summary. The release of 12 December 2025 on the sovereignty guidelines (https://www.admin.ch/de/newnsb/JxuzVHViGShum_f1h_WDu) was not opened.",
+    "Canton of Zurich: obtain the consultation draft of the two VOG RR open-source provisions and check in the official collection (LS 172.11) whether they were adopted after the consultation that, according to a municipal document seen only in search results, ended on 24 August 2026.",
+    "Canton of St. Gallen: the motion document at https://www.ratsinfo.sg.ch/media/documents/published/3de60112-9c4c-4ec2-8b34-0697e36f3e4d.pdf timed out (curl, 60 s); verify the motion, the vote and any resulting bill on the official council site.",
+    "Other cantons and cities (24 cantons not researched; Geneva, Vaud, Basel-Stadt, city of Bern, city of Zurich are the usual candidates for OSS or digital-sovereignty rules): survey cantonal law collections. Also the Bern implementing ordinance (DVV, BSG 109.111). (Verification 28/12: the DVG amendment of 3 December 2025, in force 1 September 2026, does not touch Art. 26 according to the BELEX change table.)",
+    "IVöB 2019: check accession status per canton and the date each canton applies it; the agreement was read on the BPUK site, not in a cantonal official collection.",
+    "Case law: search the Federal Administrative Court database for decisions on direct awards of software after BGE 150 II 105 and on the federal public-cloud tender; search the audit office's publications for audits of Art. 9 EMBAG implementation, software licence management or direct awards in ICT (only the 2025 ICT synthesis report was searched).",
+    "Which standards has the Federal Chancellery declared binding under Art. 12 EMBAG, and is the statement in Em002-7 that eCH standards are 'as a rule' binding for federal authorities backed by a formal decision?",
+    "Figures: number of repositories published under Art. 9 EMBAG, number of invoked exceptions, and status of the planned overview of OSS in the federal administration (Em002 measure 7).",
+    "Verification 28/12: check the German original of directive W012 (only the French version is reachable) for the exact name of the body to be informed under section 3.3 ('conseil TNI' in French) and confirm it is the DigiV Digitalisierungsrat; check the date of the IVöB 2019 (15 November 2019) in an official cantonal collection, since the BPUK PDF text does not show it."
+  ],
+  "confidence": "medium",
+  "sources": [],
+  "new_sources": [
+    {
+      "id": "CH1",
+      "type": "Legislation",
+      "title": "EMBAG, SR 172.019, consolidated text as of 1 May 2025 (Fedlex PDF)",
+      "url": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2023/682/20250501/de/pdf-a/fedlex-data-admin-ch-eli-cc-2023-682-20250501-de-pdf-a.pdf",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "CH2",
+      "type": "Legislation",
+      "title": "EMBAG, SR 172.019, version applicable from 1 January 2027 (Fedlex PDF)",
+      "url": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2023/682/20270101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2023-682-20270101-de-pdf-a.pdf",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "CH3",
+      "type": "Legislation",
+      "title": "Digitalisierungsverordnung (DigiV), SR 172.019.1, as of 1 February 2026 (Fedlex PDF)",
+      "url": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2025/235/20260201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2025-235-20260201-de-pdf-a-1.pdf",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "CH4",
+      "type": "Legislation",
+      "title": "Bundesgesetz über das öffentliche Beschaffungswesen (BöB), SR 172.056.1, as of 1 January 2026 (Fedlex PDF)",
+      "url": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/126/20260101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2020-126-20260101-de-pdf-a.pdf",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "CH5",
+      "type": "Legislation",
+      "title": "Verordnung über das öffentliche Beschaffungswesen (VöB), SR 172.056.11, as of 1 September 2023 (Fedlex PDF)",
+      "url": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/127/20230901/de/pdf-a/fedlex-data-admin-ch-eli-cc-2020-127-20230901-de-pdf-a-1.pdf",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "CH6",
+      "type": "Policy",
+      "title": "Federal Chancellery, Directive W012 V1.0 Digital Sovereignty of the Federal Administration (French version)",
+      "url": "https://www.bk.admin.ch/dam/fr/sd-web/Z7xSim0OsT7w/W012%20V1.0%20Digitale%20Souver%C3%A4nit%C3%A4t%20in%20der%20Bundesverwaltung_FR.pdf",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "CH7",
+      "type": "Guidance",
+      "title": "Federal Chancellery, Em002 Strategischer Leitfaden Open Source Software in der Bundesverwaltung, V2.0, 9 December 2025",
+      "url": "https://www.bk.admin.ch/dam/de/sd-web/Xk7DEGdpfJd2/Em002_Strategischer_Leitfaden_OSS%5B1%5D.pdf",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "CH8",
+      "type": "Guidance",
+      "title": "Federal Chancellery, Em002-1 Praxis-Leitfaden Open Source Software in der Bundesverwaltung, V2.0, 9 December 2025",
+      "url": "https://www.bk.admin.ch/dam/de/sd-web/xbzqvghQkxus/Em002-1_Praxis_Leitfaden_OSS%5B1%5D.pdf",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "CH9",
+      "type": "Guidance",
+      "title": "Federal Chancellery, Em002-7 Strategische Aspekte zu Beschaffung und Open Source Software, V2.0, 9 December 2025",
+      "url": "https://www.bk.admin.ch/dam/de/sd-web/fHAXfW6Xy33w/Em002-7_Strategische_Aspekte_zu_Beschaffung_und_OSS%5B1%5D.pdf",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "CH10",
+      "type": "Guidance",
+      "title": "BBL / KBB, Merkblatt Beschaffung von Software und Art. 9 EMBAG, 11 June 2025",
+      "url": "https://www.bk.admin.ch/dam/en/sd-web/Ngq45sz2vjci/oss_merkblatt_kbb_beschaffung_artikel9_embag.pdf",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "CH11",
+      "type": "Case law",
+      "title": "Federal Supreme Court, BGE 150 II 105 (2C_50/2022, 6 November 2023)",
+      "url": "https://relevancy.bger.ch/cgi-bin/JumpCGI?id=BGE_150_II_105",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "CH12",
+      "type": "Case law",
+      "title": "Federal Supreme Court, BGE 137 II 313 (2C_783/2010, 11 March 2011)",
+      "url": "https://relevancy.bger.ch/cgi-bin/JumpCGI?id=BGE_137_II_313",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "CH13",
+      "type": "Guidance",
+      "title": "HERMES Online, task 'Prepare study'",
+      "url": "https://hermes.admin.ch/en/project-management/tasks/prepare-study.html",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "CH14",
+      "type": "Policy",
+      "title": "Federal Council, Digitale Souveränität der Schweiz, report in fulfilment of postulate 22.4411, 26 November 2025",
+      "url": "https://cms.news.admin.ch/fileservice/sdweb-docs-prod-nsbcch-files/files/2025/11/26/271b6aa0-8b5c-4ce8-b6ef-7f2443b0d86d.pdf",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "CH15",
+      "type": "Audit",
+      "title": "Swiss Federal Audit Office, Synthesebericht IKT des Bundes, EFK-25790, 23 May 2025",
+      "url": "https://www.efk.admin.ch/wp-content/uploads/publikationen/berichte/wirtschaft_und_verwaltung/informatikprojekte/25790/25790be-br-synthesebericht-ikt-bund-v04-pdf-002.pdf",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "CH16",
+      "type": "Legislation",
+      "title": "Interkantonale Vereinbarung über das öffentliche Beschaffungswesen (IVöB 2019), BPUK text",
+      "url": "https://www.bpuk.ch/fileadmin/Dokumente/bpuk/public/de/konkordate/ivoeb/ivoeb_2019/D_IVoeB2019.pdf",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "CH17",
+      "type": "Legislation",
+      "title": "Canton of Bern, Gesetz über die digitale Verwaltung (DVG), BSG 109.1 (BELEX, JSON interface of the official portal)",
+      "url": "https://www.belex.sites.be.ch/api/de/texts_of_law/109.1",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "CH18",
+      "type": "Policy",
+      "title": "Canton of Zurich, Regierungsratsbeschluss Nr. 439/2026 of 15 April 2026",
+      "url": "https://www.notes.zh.ch/sk/VNL/vnl.nsf/vw-alldocuments/54E17D70F143D5BFC1258DE80046F292/$File/RRB%20Nr.%20439_2026%20vom%2015.%20April%202026.pdf",
+      "consulted": "2026-12-27"
+    }
+  ]
+}

@@ -2,75 +2,160 @@
   "code": "MT",
   "name": "Malta",
   "status": "agent-draft",
-  "last_verified": "2026-12-05",
+  "last_verified": "2026-12-27",
   "categories": [
     "A",
     "D"
   ],
-  "summary": "Malta has a dedicated government ICT policy on open source: MITA's GMICT P 0097 Open Source Software Policy (version 3.0, effective 18 July 2019) expects Public Administration bodies to actively consider and pursue OSS that is cost-effective and non-disruptive and to promote reuse. It is a policy issued under the GMICT framework, not a statute, and the PDF could not be opened in this run, so the reuse and justification clauses of the existing entry are unverified. The Public Procurement Regulations (S.L. 601.03) transpose Directive 2014/24/EU without a specific OSS rule found.",
+  "summary": "Malta has no statute on open source or software reuse, but a set of government ICT policies (GMICT) kept by MITA, the central ICT agency. The Open Source Software Policy GMICT P 0097 v3.0 (effective 18 July 2019, text read) says Public Administration organisations 'shall actively consider and pursue' cost-effective, non-disruptive OSS, counting total cost of ownership, support, exit and transition costs, and 'shall first consider reusing' OSS already established in the Public Administration, giving reasons for non-reuse 'whenever requested'. The Enterprise Architecture Policy GMICT P 0067 v4.0 (effective 8 January 2026) adds reuse of existing ICT assets 'to the maximum extent possible', data export and a documented exit strategy for every solution. The Public Procurement Regulations (S.L. 601.03) transpose Directive 2014/24/EU and contain no software-specific rule. No published reuse justification or comparative assessment was found.",
   "existing_entry_check": {
-    "verdict": "uncertain",
-    "notes": "Existence, title, number, version (3.0), effective date (18 July 2019) and the core 'actively consider and pursue cost-effective, non-disruptive OSS' clause are corroborated by a search-result extract of the policy and the 2020 EU OSOR report. The row's elements on lifecycle costs, consideration of existing reusable public-sector OSS and 'reasons for non-reuse when requested' could not be verified because mita.gov.mt returned HTTP 403 for the PDF (including via archive). Note the OSOR report only mentions publication under EUPL for reuse.",
+    "verdict": "confirmed",
+    "notes": "The policy text was read on 2026-12-27 (Internet Archive capture of 12 December 2026 of the official MITA file; the live file returns HTTP 403 to this client). Every element of the row is in the text: statement 1 (actively consider and pursue OSS; all direct and indirect costs including total cost of ownership, support, exit and transition costs), statement 8 (first consider reusing OSS already well established within the Public Administration; 'adequate reasons to justify the lack of such re-use whenever requested and where applicable'). 'Lifecycle costs' in the row is a fair paraphrase of statement 1. The row could also mention GMICT P 0067 v4.0 (2026): reuse of existing ICT assets, exit strategy; this is an addition for the human reviewer to consider, not a correction.",
     "proposed_text": null
   },
   "instruments": [
     {
       "id": "MT-GMICT-P0097",
       "title": "GMICT P 0097 Open Source Software Policy, v3.0",
-      "citation": "MITA, Government of Malta ICT Policies framework (GMICT), effective 18 July 2019",
+      "citation": "Government of Malta ICT Policies (GMICT), reference GMICT P 0097, version 3.0, published and effective 18 July 2019; issuing authority: Malta Information Technology Agency (MITA)",
       "type": "policy",
       "binding": "policy",
       "status": "in-force",
       "in_force_from": "2019-07-18",
       "url": "https://mita.gov.mt/wp-content/uploads/2025/10/GMICT_P_0097_Open_Source_Software.pdf",
       "official_language": "en",
-      "consulted": "2026-12-05",
-      "provision": "Scope: acquisition of OSS and adoption of related open-source business models throughout the Public Administration. Per a search extract and the OSOR report: Public Administration organisations are to actively consider and pursue OSS that is cost-effective and non-disruptive; government OSS is to be published under the EUPL to encourage reuse. The PDF itself (403) was NOT read; clause numbers, deviation procedure and lifecycle-cost language are unverified."
+      "consulted": "2026-12-27",
+      "provision": "Four pages, 12 numbered statements, read in full (Internet Archive capture 20261212075509 of this URL; live URL 403). Scope: acquisition of OSS and adoption of open-source business models throughout the Public Administration. Adoption: (1) organisations 'shall actively consider and pursue the adoption of OSS that is cost-effective and non-disruptive'; 'all direct and indirect costs, including total cost of ownership, support, exit and transitions costs' count in the cost-effectiveness calculation; (2) for software with no up-front cost, organisations 'shall consider such software that is in line with the Free Software Definition' (patches, updates and software under commercial agreements excluded); (4) solutions built on OSS are considered 'on the same merits as other solutions'; (5) solution providers shall consider OSS. Procurement: (6) OSS is procured under the Public Procurement Regulations; (7) support arrangements must be in place. Reuse: (8) when an organisation needs to procure software 'it shall first consider reusing OSS solutions that are already well established within the Public Administration' with the same or similar functions, and 'shall provide adequate reasons to justify the lack of such re-use whenever requested and where applicable'; (9) seek reuse of OSS on the European Commission's Joinup platform. Distribution: (10) organisations 'shall consider' distributing code they own as open source, case by case. Licensing: (11) OSI-approved licences accepted; (12) Government OSS is distributed under the EUPL. Deviations: where compliance is not technically possible or cost-effective, this is 'assessed and reported as risks'; breaches go to the respective CIO office. No documented comparative assessment, no publication duty and no sanction in the text."
+    },
+    {
+      "id": "MT-GMICT-P0067",
+      "title": "GMICT P 0067 Enterprise Architecture Policy for Interoperability and Reuse, v4.0",
+      "citation": "GMICT P 0067, version 4.0, published and effective 8 January 2026; issuing authority: Principal Permanent Secretary",
+      "type": "policy",
+      "binding": "policy",
+      "status": "in-force",
+      "in_force_from": "2026-01-08",
+      "url": "https://mita.gov.mt/wp-content/uploads/2026/03/GMICT_P_0067_EnterpriseArchitecture.pdf",
+      "official_language": "en",
+      "consulted": "2026-12-27",
+      "provision": "Six pages, 20 statements, read in full (Internet Archive capture 20261219212116 of this URL; live URL 403). Scope: 'the build, upgrade/refresh, procurement and deployment of all ICT Solutions within the Public Administration'. (2) Solutions share data through open standards, for example APIs. (3) 'Existing reusable ICT assets, solutions or functionality owned by and/or in operation within the Public Administration shall be discoverable and interoperable, and shared and reused to the maximum extent possible'. (4) Solutions must be able to export their schema and data. (5) 'All Solutions shall have a documented technology roadmap and exit strategy'. (6) It is 'recommended' to refer to the policy in invitations to tender and contracts. (7) To be read with the EIF, the National Interoperability Framework, Regulation (EU) 2024/903, the Data Act and others. (8) MITA ('the Agent') is national competent authority and single point of contact for the Interoperable Europe Act and supports interoperability assessments. (9) MITA's Chief Technology Officer directs enterprise architecture. (10) Solution owners keep the architecture documentation of their critical services and give a copy to MITA on request 'as part of any architecture assessment required'. (12) Reuse of solutions on the Interoperable Europe Portal. Deviations are reported as risks to be assessed under the 'Deviation from GMICT Policy Procedure' (the policy gives no reference number; MITA lists it as GMICT R 0004; not read). Version 3.0 (9 December 2019) replaced the earlier ICT Solutions, Enterprise Architecture and Interoperability and Open Specifications policies and removed the Solutions Architecture Assessment Procedure (MITA announcements page)."
+    },
+    {
+      "id": "MT-GMICT-P0121",
+      "title": "GMICT P 0121 Centralised Digital Enabling Services Policy (v4.0 read; later versions not read)",
+      "citation": "GMICT P 0121, version 4.0, published and effective 10 June 2020, issued by MITA; superseded by version 5.0 published on 13 September 2024 (MITA announcements page). The status 'in-force' refers to the policy; the date is that of v4.0, the version read, which is no longer the current one",
+      "type": "policy",
+      "binding": "policy",
+      "status": "in-force",
+      "in_force_from": "2020-06-10",
+      "url": "https://web.archive.org/web/20250420185856/https://mita.gov.mt/wp-content/uploads/2020/07/GMICT_P_0121_Centralised_Digital_Enabling_Services.pdf",
+      "official_language": "en",
+      "consulted": "2026-12-27",
+      "provision": "Version 4.0 read in full on an Internet Archive capture of the official MITA file; the date is that of v4.0. (1) 'Preference shall be given' to the centralised services provided through MITA: cloud services including the Hybrid Cloud Platform, the Government Payment Gateway, notifications, video streaming. (2) Organisations may mandate these services in tenders and contracts. (3) Alternative services may be used if the central ones do not fit; the contract should then consider, among others, interoperability, vendor lock-in, exit strategy, data location and retrieval, value for money; for systems hosted on MITA infrastructure 'the system owner shall be required to justify the use of alternative services'. MITA announced v5.0 on 13 September 2024 together with a new Cloud Services Policy GMICT P 0124 v1.0; a search index lists a v6 file of 2026. Neither later version nor GMICT P 0124 could be opened, so the wording now in force is unverified."
     },
     {
       "id": "MT-SL601.03",
       "title": "Public Procurement Regulations (transposing Directive 2014/24/EU)",
-      "citation": "S.L. 601.03 (L.N. 352 of 2016, as amended, e.g. L.N. 196 of 2020)",
+      "citation": "S.L. 601.03; L.N. 352 of 2016, as amended up to L.N. 47 and L.N. 110 of 2025 (consolidated text on legislation.mt, point in time 27 June 2025)",
       "type": "regulation",
       "binding": "binding",
       "status": "in-force",
-      "in_force_from": "2016-09-01",
+      "in_force_from": "2016-10-28",
       "url": "https://legislation.mt/eli/sl/601.3/eng",
       "official_language": "en",
-      "consulted": "2026-12-05",
-      "provision": "The legislation.mt page loads but the text is rendered client-side and could not be read. From secondary extracts (not primary text): preliminary market consultation is provided for in Reg. 47 (permissive), technical specifications in Regs. 52-55 including Reg. 53(6) equal access; L.N. 196 of 2020 (official gazette copy opened) amends thresholds and review-board timing but does not address software. The in_force_from date is unverified."
+      "consulted": "2026-12-27",
+      "provision": "Consolidated PDF (171 pages) read on legislation.mt. Reg. 1(2): transposes Directive 2014/24/EU. Reg. 47 Preliminary Market Consultations: before launching a procedure contracting authorities 'may conduct market consultations' and may seek advice from independent experts, authorities or market participants, provided competition is not distorted (optional; reg. 105 repeats it for departmental tenders). Reg. 59: prior involvement of candidates. Reg. 53: technical specifications; (3) may state whether transfer of intellectual property rights is required; (6) equal access; (7) performance or functional requirements or standards 'or equivalent'; (8) no reference to a specific make, source, trade mark or patent unless justified by the subject-matter, and then with 'or equivalent'. Regs. 151(b), 153(b) and 154(b) (works, supplies and services respectively): negotiated procedure without prior publication for technical reasons or exclusive rights only where 'no reasonable alternative or substitute exists'. Reg. 240: life-cycle costing (optional award method). Regs. 21-22 and Schedule 4: the Department of Contracts and MITA are the central purchasing bodies. Reg. 104: Local Councils follow the regulations made under the Local Government Act (Cap. 363). The words 'software' and 'open source' do not occur in the regulations. The date 28 October 2016 is the one printed under the title of the consolidated text; L.N. 352 of 2016 itself was not opened."
+    },
+    {
+      "id": "MT-CAP595",
+      "title": "Public Administration Act, arts. 15 and 28",
+      "citation": "Cap. 595; Act III of 2019, as amended up to L.N. 35 and L.N. 146 of 2026 (consolidated text on legislation.mt)",
+      "type": "statute",
+      "binding": "binding",
+      "status": "in-force",
+      "in_force_from": "2019-03-01",
+      "url": "https://legislation.mt/eli/cap/595/eng",
+      "official_language": "en",
+      "consulted": "2026-12-27",
+      "provision": "Art. 15: the Principal Permanent Secretary 'may issue directives on any matter relating to the organisation and management of the public service'; public officers 'shall comply' and those who do not are liable to disciplinary proceedings (art. 15(2)); directives may be codified in manuals (art. 15(4)). Art. 28: directives may also be issued to government agencies. The Act does not mention ICT policies or software. It is cited here because GMICT P 0067 v4.0 names the Principal Permanent Secretary as issuing authority and the GMICT Vocabulary defines 'Public Administration' by reference to this Act; neither policy text says that it is a directive under art. 15, so this link is not established. Read: consolidated PDF at legislation.mt/eli/cap/595/eng/pdf."
+    },
+    {
+      "id": "MT-MITA-STRATEGY-2024",
+      "title": "MITA Strategy 2024-2026",
+      "citation": "Malta Information Technology Agency, published December 2023",
+      "type": "policy",
+      "binding": "policy",
+      "status": "in-force",
+      "in_force_from": "2024-01-01",
+      "url": "https://digitalskills.mdia.gov.mt/wp-content/uploads/2023/12/MITA-Strategy-2024-2026.pdf",
+      "official_language": "en",
+      "consulted": "2026-12-27",
+      "provision": "56 pages, read on a copy hosted by the Malta Digital Innovation Authority (the MITA site returns 403). Guiding principles: 'avoid vendor lock-in and enable flexibility to migrate between service providers'; 'adopt technology-agnostic and cloud-native architectures'; design solutions that 'share and re-use software, services and data'. Section 5.3 Contracting and Sourcing: build on MITA's central purchasing body function; 'methods to mitigate vendor lock-in, dominant positions and vendor concentration shall be taken into consideration'; action D 3.3.1 'conduct market research and consultation'; explore innovation procurement and pre-commercial procurement. The words 'open source' do not occur in the document. The start date is the first day of the strategy period, not a legal commencement."
+    },
+    {
+      "id": "MT-MALTA-DIGITALI",
+      "title": "Malta Diġitali, national digital strategy 2022-2027",
+      "citation": "Government of Malta, November 2022",
+      "type": "policy",
+      "binding": "policy",
+      "status": "in-force",
+      "in_force_from": null,
+      "url": "https://www.maltadigitali.mt/wp-content/uploads/2022/11/Malta-Digitali-Layout-of-document_Nov2022_v1_for-web-5.pdf",
+      "official_language": "en",
+      "consulted": "2026-12-27",
+      "provision": "Successor of Digital Malta 2014-2020. Full-text search of the PDF on the strategy's own site: no occurrence of 'open source', 'open standard', 'lock-in', 'procure' or 'sovereign'. It contains the Once-Only Principle (measure 31) and data sharing and reuse. The equal-consideration principle of the 2014 strategy was not carried over into this text. Keyword search only; the document was not read page by page."
     },
     {
       "id": "MT-DM2014",
-      "title": "Digital Malta National Digital Strategy 2014-2020",
-      "citation": "Office of the Prime Minister, 2014",
+      "title": "Digital Malta, National Digital Strategy 2014-2020",
+      "citation": "Government of Malta, version 1.0, publication date 24 March 2014 (printed on the document)",
       "type": "policy",
       "binding": "policy",
       "status": "repealed",
-      "in_force_from": "2014-01-01",
-      "url": "https://interoperable-europe.ec.europa.eu/sites/default/files/inline-files/OSS%20Country%20Intelligence%20Report_MT.pdf",
+      "in_force_from": "2014-03-24",
+      "url": "https://www.itu.int/en/ITU-D/Cybersecurity/Documents/National_Strategies_Repository/Malta_2014_Digital%20Malta%202014%20-%202020.pdf",
       "official_language": "en",
-      "consulted": "2026-12-05",
-      "provision": "Known only via the OSOR 2020 report (secondary; URL is that report): the strategy set the principle of giving equal consideration to OSS and proprietary solutions when procuring new software. Status (superseded by later strategy) and exact text unverified."
+      "consulted": "2026-12-27",
+      "provision": "Expired strategy (period ended 2020; replaced by Malta Diġitali 2022-2027). Government action: 'Equal consideration will be given to open source and closed source software', next to the adoption of open standards. Read on the copy in the ITU national strategies repository (a copy of the government document on an international organisation's site, not the Maltese official host, which was not found). The date is the publication date printed on the document (24 March 2014); a strategy has no legal commencement."
+    },
+    {
+      "id": "MT-NAO-ITLC-2020",
+      "title": "National Audit Office, Information Technology Audit: ICT across Local Councils (2020) and Follow-Up (December 2023)",
+      "citation": "National Audit Office (Malta), February 2020, section 2.6 Procurement of Software; follow-up report December 2023, sections 2.6.1-2.6.3",
+      "type": "audit",
+      "binding": "soft-law",
+      "status": "in-force",
+      "in_force_from": null,
+      "url": "https://nao.gov.mt/wp-content/uploads/2022/07/ITLC2020.pdf",
+      "official_language": "en",
+      "consulted": "2026-12-24",
+      "provision": "Not opened in this run (nao.gov.mt returns 403 to this client and no archive copy exists). Read on 2026-12-24 by the project's audit observatory run, which holds the details (audit/data/jurisdictions/MT.json). As recorded there: councils bought software without requirements analysis, some permit systems were specified directly with the supplier, and the NAO recommended centralised procurement of licences, a licence inventory and a structured software life cycle; the 2023 follow-up (https://nao.gov.mt/wp-content/uploads/2024/02/ITLCfollowupDec2023.pdf) rates this partially implemented and notes that most councils use the licences provided by MITA under the government contract. Neither report compares open-source alternatives or refers to GMICT P 0097. Audit recommendations, not rules."
     }
   ],
   "analysis": {
-    "scope_and_addressees": "GMICT P 0097 applies to the Public Administration, with MITA (Malta Information Technology Agency) as the central ICT body issuing GMICT policies. Exact coverage of public entities and companies outside core government is unverified.",
-    "core_obligation": "Bodies are expected to actively consider OSS, on cost-effectiveness and non-disruption, when acquiring software, and to publish their own solutions under the EUPL to support reuse. Whether a documented comparative assessment or reuse search is mandatory is not verified.",
-    "binding_force": "Policy within the GMICT framework (not statute). Compliance mechanisms and consequences were not identified.",
-    "justification_and_exceptions": "The existing matrix text refers to reasons for non-reuse being given on request; this could not be confirmed from the policy text. Not identified otherwise.",
-    "oversight_and_enforcement": "MITA is the policy owner and central driver of government ICT. No published compliance reviews or National Audit Office reports on OSS were identified.",
-    "interplay_with_procurement_law": "The Public Procurement Regulations (S.L. 601.03) transpose Directive 2014/24/EU; per secondary sources, market consultation is permissive and the technical-specification rules follow the Directive. How GMICT P 0097 is reflected in tender documents (via the Department of Contracts or MITA) was not researched.",
-    "regional_and_local_level": "Local councils and regional bodies were not researched; whether the GMICT policies bind them is unknown.",
-    "practice_and_evidence": "The 2020 OSOR report says the 2014-2020 strategy and 2019 policy raised awareness and uptake; no systematic data on assessments was found. Digital Malta successor strategy and MITA 2025-26 activity were not researched."
+    "scope_and_addressees": "The GMICT policies 'apply to all the Public Administration' (MITA policies page). The GMICT Vocabulary (GMICT X 0003, v16.0 of 6 August 2025) defines Public Administration as the Government of Malta 'including its ministries and departments, and the agencies, government entities, commissions and boards referred to in the Public Administration Act'; 'Entity' covers authorities, corporations, agencies and commercial public-sector entities with a government majority shareholding that are not listed, and 'Entities also comprise Foundations and Local Councils'. GMICT P 0097 covers the acquisition of OSS; GMICT P 0067 covers the build, upgrade, procurement and deployment of all ICT solutions. No value threshold appears in either text.\n\nThe Public Procurement Regulations bind all contracting authorities; MITA and the Department of Contracts are the two central purchasing bodies (Schedule 4).",
+    "core_obligation": "Before procuring software a Public Administration organisation: (a) 'shall actively consider and pursue' OSS that is cost-effective and non-disruptive, counting total cost of ownership, support, exit and transition costs (P 0097, statement 1); (b) 'shall first consider reusing' OSS already well established within the Public Administration (statement 8) and seeks to reuse OSS available through the Commission's Joinup platform (statement 9); (c) treats solutions built on OSS 'on the same merits as other solutions' (statement 4). Under P 0067 v4.0 existing public ICT assets are to be 'shared and reused to the maximum extent possible', every solution needs a data and schema export capability and 'a documented technology roadmap and exit strategy'.\n\nThe texts do not prescribe a written comparative assessment, a template, a catalogue to search or a moment in the procurement file where the consideration is recorded. For cloud and central services, P 0121 (v4.0 of 2020 read; superseded in 2024 by v5.0, not read) gave preference to the services provided through MITA and asked the owner of a system hosted on MITA infrastructure to justify an alternative; whether v5.0 keeps this wording is not verified.",
+    "binding_force": "Government ICT policy, not legislation. The statements are written with 'shall', but P 0097 is issued by MITA and P 0067 v4.0 by the Principal Permanent Secretary; no statute, legal notice or published directive giving them legal force was found. The Public Administration Act (Cap. 595, art. 15) lets the Principal Permanent Secretary issue directives that public officers must follow under disciplinary sanction, but neither policy says it is such a directive. Consequence of non-compliance in the policies themselves: breaches 'shall be brought to the attention of the respective CIO office' for corrective action. No financial or contractual sanction.",
+    "justification_and_exceptions": "Comply-or-explain on request only: the organisation 'shall provide adequate reasons to justify the lack of such re-use whenever requested and where applicable' (P 0097, statement 8). The text does not say who may request, nor that reasons are written or published. General escape clause in each of the three GMICT policies read (P 0097, P 0067, P 0121 v4.0): where compliance is not technically possible or cost-effective, the case is 'assessed and reported as risks'; P 0067 v4.0 refers to a 'Deviation from GMICT Policy Procedure' (GMICT R 0004), which could not be read. P 0097 statement 2 excludes patches, updates and software under commercial agreements from the free-software test. No security or defence exemption is written in P 0097.",
+    "oversight_and_enforcement": "MITA maintains the GMICT framework, is national competent authority for the Interoperable Europe Act and may ask solution owners for architecture documentation 'as part of any architecture assessment required' (P 0067, statements 8 and 10). The Vocabulary defines an 'Assessor' as 'a trusted role that has the mandate by Government to enforce the provisions of established GMICT Policy' (also called GMICT Compliance function); which body holds this role and how it works is not in the texts read. The MITA announcement of 9 December 2019 says the earlier Software Installation Request and Assessment form, the Corporate Desktop Software List and the Solutions Architecture Assessment Procedure were repealed or removed. No ex-ante approval of ICT purchases by a central body was identified; this is a gap in the research, not a finding of absence.\n\nAudit: the National Audit Office carries out IT audits (local councils 2020 and follow-up 2023, IT asset management across ministries 2021 and others; see the project's audit observatory). As recorded there, a title search of the NAO catalogue found no report comparing vendors or open alternatives; whether any audit tested compliance with P 0097 is not recorded (the reports could not be re-opened on 2026-12-28: HTTP 403). Review of procurement decisions lies with the Public Contracts Review Board and the Court of Appeal; no decision applying the OSS or reuse policy was found, and the Board's decisions could not be opened from this client.",
+    "interplay_with_procurement_law": "P 0097 statement 6 sends OSS acquisition through the Public Procurement Regulations. S.L. 601.03 transposes art. 40 of Directive 2014/24/EU in reg. 47 (and reg. 105): market consultation is optional ('may'). Reg. 53 transposes art. 42: functional or standards-based specifications, no brand or source references without 'or equivalent', and the option to require transfer of intellectual property rights (reg. 53(3)). Regs. 153(b) (supplies) and 154(b) (services) limit direct awards for technical reasons or exclusive rights to cases with 'no reasonable alternative or substitute'. Reg. 240 allows life-cycle costing. Nothing in the regulations refers to the GMICT policies; P 0067 only 'recommends' citing it in tenders and contracts. Whether Department of Contracts circulars or procurement policy notes address ICT or software could not be checked (contracts.gov.mt blocked).",
+    "regional_and_local_level": "Malta is a unitary state without regions with legislative power; local government consists of local councils and regional councils under the Local Government Act (Cap. 363), 68 and five according to the NAO audit recorded by the audit observatory. The national GMICT policies reach them through the Vocabulary ('Entities also comprise Foundations and Local Councils'). For procurement, reg. 104 of S.L. 601.03 refers local councils to regulations under the Local Government Act, which were not read.\n\nNo rule, strategy or resolution on open source, reuse or pre-purchase software evaluation adopted by a local council, a regional council or for Gozo was found. Searched on 2026-12-27: web search for local council, regional council and Gozo with 'open source software', policy, strategy, resolution; the NAO local-council audits as recorded by the audit observatory. This is absence of evidence from a limited search, not proof of absence.",
+    "practice_and_evidence": "No published reuse justification, comparative assessment or TCO comparison under P 0097 was found, and the policy does not require publication. No public government source-code repository or catalogue of reusable Public Administration software was found (web search only), although P 0097 statement 12 fixes the EUPL for distributed government code. The 2020 EU OSOR country report (secondary) says the 2019 policy 'broadened the scope of the Digital Malta Strategy' and lists awareness, training and university initiatives, but gives no data on how the policy is applied in software purchasing. The current national strategy Malta Diġitali 2022-2027 does not mention open source or procurement; the MITA Strategy 2024-2026 speaks of avoiding vendor lock-in and of market research and consultation, without mentioning open source.\n\nAudit evidence recorded by the audit observatory points the other way for local councils: software bought without requirements analysis (2020) and, by 2023, use by the majority of councils of the proprietary office licences supplied centrally through MITA under the government contract, with no comparison of alternatives in the reports."
   },
   "open_questions": [
-    "Obtain GMICT P 0097 v3.0 PDF (browser/ MITA contact) and verify clauses, deviation procedure, reuse and lifecycle cost wording; check whether a newer version supersedes it.",
-    "Read S.L. 601.03 on legislation.mt (consolidated, Regs. 47, 52-55) and confirm in-force date and amendments through 2026.",
-    "Identify the current national digital strategy and any MITA or Department of Contracts guidance on OSS in tenders.",
-    "Check whether other GMICT policies (e.g. enterprise architecture, open standards) add pre-procurement duties."
+    "GMICT P 0124 Cloud Services Policy v1.0 (announced 13 September 2024; a search index shows a 'Cloud First Strategy' and a 'selection and procurement' section): not read. Tried https://mita.gov.mt/wp-content/uploads/2025/10/GMICT_P_0124_Cloud.pdf with curl and WebFetch (HTTP 403, Cloudflare); Internet Archive has no capture of that URL and its capture of the 2024/10 URL returns error 530. Needs a browser.",
+    "GMICT P 0121 Centralised Digital Enabling Services: only v4.0 (2020) was read. v5.0 (13 September 2024) and a file named v6 under /wp-content/uploads/2026/03/ were not opened (403, no archive capture). Confirm the wording now in force on preference for central services, lock-in and exit.",
+    "GMICT R 0004 Deviation from GMICT Policy Procedure (https://mita.gov.mt/wp-content/uploads/2024/09/GMICT_R_0004_GMICT_Policy_Deviation.pdf): 403 and no archive capture. Read it to learn who assesses deviations, and which body is the 'Assessor' / GMICT Compliance function. Vocabulary v17.0 (2026) also not opened; v16.0 was read.",
+    "Legal basis of the GMICT framework: find the instrument that mandates MITA to keep the policies and makes them applicable to the whole Public Administration (MITA's establishment order, an OPM circular or a directive under art. 15 of Cap. 595). OPM Circular No. 5/2014 on procurement of computers, cited by the Workstation Policy, was not found online.",
+    "Prior approval of ICT spending: no central gate review or ex-ante opinion on ICT projects was identified. Check OPM and Ministry for Finance circulars and the role of ministry CIO offices and of MITA as central purchasing body.",
+    "Department of Contracts circulars and Procurement Policy Notes (contracts.gov.mt, including the 2026 background notes): HTTP 403 with curl and WebFetch, no archive capture. Check whether any covers ICT or software purchases, market consultation or vetting of ICT specifications.",
+    "Public Contracts Review Board decisions (pcrb.gov.mt, 403): software-related cases indexed by search engines (for example cases 2207 and 2208 of 2026, 2129 of 2025, 1632 of 2021) were not read; check for reasoning on brand-specific specifications, 'or equivalent', licences or lock-in, and any Court of Appeal judgment.",
+    "National Audit Office reports (nao.gov.mt, 403 from this client): re-read from a browser the IT audits already held by the audit observatory and look for any audit of the government-wide software licence agreement managed by MITA.",
+    "S.L. 601.03: the latest consolidation on legislation.mt is the point-in-time version of 27 June 2025. Check whether a 2026 legal notice amended the regulations (a Department of Contracts circular of 2026 on thresholds was indexed but not opened) and open L.N. 352 of 2016 to confirm the commencement date.",
+    "Local level: read the procurement regulations under the Local Government Act (Cap. 363) and check whether the Local Government Division issued ICT or software guidance to councils.",
+    "Malta Digital Decade Strategic Roadmap (2026 revision, economy.gov.mt, 403) and the Public Administration Data Strategy 2023-2027: not read; check for commitments on open source, sovereignty or cloud that bind purchasing."
   ],
-  "confidence": "low",
+  "confidence": "medium",
   "sources": [
     "MT1"
   ],
@@ -78,16 +163,16 @@
     {
       "id": "MT2",
       "type": "Legislation",
-      "title": "Public Procurement Regulations, S.L. 601.03 (legislation.mt)",
+      "title": "Public Procurement Regulations, S.L. 601.03 (legislation.mt; consolidated PDF at /eli/sl/601.3/eng/pdf)",
       "url": "https://legislation.mt/eli/sl/601.3/eng",
-      "consulted": "2026-12-05"
+      "consulted": "2026-12-27"
     },
     {
       "id": "MT3",
       "type": "Secondary",
       "title": "EU OSOR - Open Source Software Country Intelligence Report: Malta (2020)",
       "url": "https://interoperable-europe.ec.europa.eu/sites/default/files/inline-files/OSS%20Country%20Intelligence%20Report_MT.pdf",
-      "consulted": "2026-12-05"
+      "consulted": "2026-12-27"
     },
     {
       "id": "MT4",
@@ -95,6 +180,104 @@
       "title": "L.N. 196 of 2020 - Various Provisions relating to Public Procurement (Amendment) Regulations (FAOLEX copy)",
       "url": "https://faolex.fao.org/docs/pdf/mlt201841.pdf",
       "consulted": "2026-12-05"
+    },
+    {
+      "id": "MT5",
+      "type": "Policy",
+      "title": "GMICT P 0097 Open Source Software Policy v3.0 - Internet Archive capture of 12 December 2026 of the official MITA file (the copy actually read)",
+      "url": "https://web.archive.org/web/20261212075509/https://mita.gov.mt/wp-content/uploads/2025/10/GMICT_P_0097_Open_Source_Software.pdf",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "MT6",
+      "type": "Policy",
+      "title": "GMICT P 0067 Enterprise Architecture Policy for Interoperability and Reuse v4.0 (official MITA file; read on the Internet Archive capture of 19 December 2026)",
+      "url": "https://web.archive.org/web/20261219212116/https://mita.gov.mt/wp-content/uploads/2026/03/GMICT_P_0067_EnterpriseArchitecture.pdf",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "MT7",
+      "type": "Policy",
+      "title": "GMICT P 0121 Centralised Digital Enabling Services Policy v4.0 (Internet Archive capture of the official MITA file)",
+      "url": "https://web.archive.org/web/20250420185856/https://mita.gov.mt/wp-content/uploads/2020/07/GMICT_P_0121_Centralised_Digital_Enabling_Services.pdf",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "MT8",
+      "type": "Policy",
+      "title": "GMICT X 0003 Vocabulary v16.0, 6 August 2025 (Internet Archive capture of the official MITA file)",
+      "url": "https://web.archive.org/web/20250909154556/https://mita.gov.mt/wp-content/uploads/2025/08/GMICT_X_0003_Vocabulary_v16.pdf",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "MT9",
+      "type": "Official page",
+      "title": "MITA - GMICT Policies (list of policies in force; Internet Archive capture of 14 August 2025)",
+      "url": "https://web.archive.org/web/20250814163159/https://mita.gov.mt/portfolio/ict-policy-and-strategy/gmict-policies/",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "MT10",
+      "type": "Official page",
+      "title": "MITA - GMICT Announcements and Awareness (publication history of the policies; Internet Archive capture of 9 August 2025)",
+      "url": "https://web.archive.org/web/20250809215146/https://mita.gov.mt/portfolio/ict-policy-and-strategy/gmict-policies/gmict-awareness-announcements/",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "MT11",
+      "type": "Legislation",
+      "title": "Public Administration Act, Cap. 595 (legislation.mt)",
+      "url": "https://legislation.mt/eli/cap/595/eng",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "MT12",
+      "type": "Legislation",
+      "title": "L.N. 110 of 2025 - Public Procurement (Amendment of Schedules) Regulations, 2025, Government Gazette No. 21,460 of 27 June 2025 (legislation.mt record)",
+      "url": "https://legislation.mt/eli/ln/2025/110/eng",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "MT13",
+      "type": "Policy",
+      "title": "MITA Strategy 2024-2026 (copy hosted by the Malta Digital Innovation Authority)",
+      "url": "https://digitalskills.mdia.gov.mt/wp-content/uploads/2023/12/MITA-Strategy-2024-2026.pdf",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "MT14",
+      "type": "Policy",
+      "title": "Malta Diġitali 2022-2027 (strategy website and PDF)",
+      "url": "https://www.maltadigitali.mt/wp-content/uploads/2022/11/Malta-Digitali-Layout-of-document_Nov2022_v1_for-web-5.pdf",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "MT15",
+      "type": "Policy",
+      "title": "Digital Malta, National Digital Strategy 2014-2020 (copy in the ITU national strategies repository)",
+      "url": "https://www.itu.int/en/ITU-D/Cybersecurity/Documents/National_Strategies_Repository/Malta_2014_Digital%20Malta%202014%20-%202020.pdf",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "MT16",
+      "type": "Secondary",
+      "title": "European Commission, Digital Public Administration Factsheet 2024: Malta (NIFO)",
+      "url": "https://interoperable-europe.ec.europa.eu/sites/default/files/inline-files/NIFO_2024%20DPAF_Malta_vFinal.pdf",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "MT17",
+      "type": "Audit",
+      "title": "National Audit Office (Malta), IT Audit: ICT across Local Councils, 2020 (read by the audit observatory run on 2026-12-24; not opened on 2026-12-27)",
+      "url": "https://nao.gov.mt/wp-content/uploads/2022/07/ITLC2020.pdf",
+      "consulted": "2026-12-24"
+    },
+    {
+      "id": "MT18",
+      "type": "Audit",
+      "title": "National Audit Office (Malta), Follow-Up on the 2020 IT Audit: ICT across Local Councils, December 2023 (read by the audit observatory run on 2026-12-24; not opened on 2026-12-27)",
+      "url": "https://nao.gov.mt/wp-content/uploads/2024/02/ITLCfollowupDec2023.pdf",
+      "consulted": "2026-12-24"
     }
   ]
 }

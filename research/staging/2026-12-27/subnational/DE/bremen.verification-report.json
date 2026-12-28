@@ -1,0 +1,51 @@
+{
+ "task": "subv-DE-bremen",
+ "items": [
+  {
+   "id": "DE-HB-DIGSOUVG",
+   "status": "confirmed",
+   "note": "Gazette PDF (Brem.GBl. 2022 Nr. 79 S. 420, 26 Jul 2022; local copy of the gazette file) opened: title, 'Vom 12. Juli 2022', § 1 Abs. 1-3 and § 2 (1 Jan 2023) match verbatim. Drs. 20/1527 (5 Jul 2022) opened: VVBesch background and UStG § 2b Abs. 3 Nr. 1 'Ausschlussbestimmung' present; Beschlussprotokoll 38. Sitzung Nr. 20/782 confirms adoption in first and second reading. Live gazette host returns 403 to this server. Not verified: later amendments / current consolidated status."
+  },
+  {
+   "id": "DE-HB-EGOVG-15-16",
+   "status": "confirmed",
+   "note": "Gazette 2018 Nr. 21 (verkuendet 21 Mar 2018, S. 44) opened: § 1 Abs. 1, § 14 Abs. 2, § 15, § 16, § 18 Abs. 1 (day after promulgation; Abs. 2 has later dates only for § 4 Abs. 2) match; 18 sections; no open-source clause. Drs. 19/1413 (28 Nov 2017) opened: draft § 13 (with budget reservation) became § 15; memorandum quote on open standards exact. Not verified: post-2018 amendments / consolidated text."
+  },
+  {
+   "id": "DE-HB-VVBESCH",
+   "status": "confirmed",
+   "note": "Senate file (Vorlage 6 May 2019, 'In der Senatssitzung am 14. Mai 2019 beschlossene Fassung') opened: § 3 Abs. 1 (Dataport), § 3 Abs. 2 Nr. 6 (herstellerneutrale Standards), § 7 Abs. 1-2, § 14 Abs. 2 (Rundschreiben 05/2013, 06/2013, Richtlinien), § 15 (1 Jun 2019, replaces BremBeschO of 6 Sep 1994), Anlage 1 (Dataport: IT-Produkte, Hardware, Software, Mobilfunk) all match; no open-source clause. Not verified: whether a later version is in force."
+  },
+  {
+   "id": "DE-HB-RILI-IT-2013",
+   "status": "confirmed",
+   "note": "Amtsblatt 2013 Nr. 130 (19 Jun 2013, S. 487-489) opened: signed 14 May 2013 by the Senatorin fuer Finanzen; Erster Abschnitt Abs. 1-2, Zweiter Abschnitt scope (IT-Programme, EVB-IT-Erstellung), Dritter Abschnitt Abs. 1-2, 4, 5 match; replaces TuI-Regelwerk I.5; no entry-into-force clause; nothing on open source. Not verified: whether still current (VVBesch 2019 refers to it)."
+  },
+  {
+   "id": "DE-HB-DRS-21-1225",
+   "status": "confirmed",
+   "note": "Drs. 21/1225 (10 Jun 2025, zu Drs. 21/1160 of 29 Apr 2025, CDU) opened: Antworten 1, 3, 4, 7, 9, 10 match the quotes (openDesk to be re-examined 'bis zum Jahr 2029', Uebergangsloesung, Public Money Public Code 'nach Moeglichkeit', reuse check by the Senator fuer Finanzen as CIO, Abteilung 4, no statutory priority planned, 'wo moeglich und wirtschaftlich sinnvoll'); annex table of IT services present. Status 'in-force' is loose for a Senate answer (no rule)."
+  },
+  {
+   "id": "DE-HB-BB-21-189",
+   "status": "confirmed",
+   "note": "Beschlussprotokoll 21. WP 11. Sitzung (17-18 Apr 2024) opened: Nr. 21/189 on Drs. 21/183 (27 Nov 2023), CDU amendment Drs. 21/238 rejected, point 7 verbatim; motion Drs. 21/183 has the same point 7. Vote day within the session not stated in the protocol (as already noted). Status 'in-force' is loose for a political resolution."
+  },
+  {
+   "id": "DE-HB-SENAT-2020-DIGSOUV",
+   "status": "confirmed",
+   "note": "Senate file opened: Vorlage 14 Oct 2020, 'In der Senatssitzung am 27. Oktober 2020 beschlossene Fassung'; quote on IT-Strategie and 'maximaler Einfluss', Eckpunktepapier of 31.03.2020, Dataport open-source collaboration platform match; Beschluss G.1 approves the agreement 'dem Grunde nach' and asks for re-submission before signing (G.2). Not verified: final signing."
+  },
+  {
+   "id": "DE-HB-DRS-19-2037",
+   "status": "confirmed",
+   "note": "Drs. 19/2037 (12 Feb 2019, zu Drs. 19/1970, FDP Grosse Anfrage) opened: the 'Ziel der IT-Strategie' sentence is in answer 2 (not later); answer 6 ('nur in Einzelfaellen', no separate evaluation) and answer 18 b (xFlow Suite; open source not excluded, no open-source bidder) match. Status 'in-force' is loose for a Senate answer."
+  }
+ ],
+ "summary_correction": "summary: life-cycle costing attributed to VVBesch only",
+ "counts": {
+  "confirmed": 8,
+  "corrected": 0,
+  "unverifiable": 0
+ }
+}

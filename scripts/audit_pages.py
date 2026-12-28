@@ -195,9 +195,28 @@ def src_check(s: dict) -> str:
 
 def candidates_html(j: dict) -> str:
     cs = j["os1st"].get("new_case_candidates") or []
-    if not cs:
+    out = f'<h3>Precedents added by this project\'s review ({len(cs)})</h3>{added_list(cs)}' if cs else ""
+    return out + pending_html(j)
+
+
+def pending_html(j: dict) -> str:
+    """Regional audit findings found and verified by agents, not yet accepted by the maintainer (audit/review/pending_case_candidates.jsonl)."""
+    ps = j["os1st"].get("pending_case_candidates") or []
+    if not ps:
         return ""
-    return f'<h3>Precedents added by this project\'s review ({len(cs)})</h3>{added_list(cs)}'
+    bodies = j["os1st"].get("regional_bodies") or []
+    bl = "".join(f'<li>{link(b.get("website"), b.get("body"))} <span class="meta">{link(b.get("publications_url"), "reports")} · {e(b.get("candidates") or 0)} candidates</span>'
+                 f'<p>{e(b.get("mandate_note") or "")}</p></li>' for b in bodies)
+    li = "".join(f'<li>{link(c.get("url"), c.get("title"))} <span class="meta">{e(c.get("body") or "")} · {e(c.get("year") or "")} · '
+                 f'open-source comparison in the text: {e(c.get("oss_comparison_in_text") or "not assessed")} · second check {e((c.get("verification") or {}).get("date") or "")}: '
+                 f'{e((c.get("verification") or {}).get("verdict") or "")}</span><p>{em(c.get("summary_en") or "")}</p></li>'
+                 for c in sorted(ps, key=lambda c: (c.get("body") or "", -(c.get("year") or 0))))
+    return (f'<h3 id="pending">Regional audit findings awaiting the maintainer\'s decision ({len(ps)})</h3>'
+            f'<p class="note">Found by research agents on 2026-12-27 in the published reports of {len(bodies)} regional audit offices and checked against the primary text by a second agent on 2026-12-28. '
+            f'Not reviewed by a person, not accepted as precedents, and not counted in the figures of this observatory. A finding about an IT project is not a finding about a product: '
+            f'most of these texts do not mention open source at all.</p>'
+            + (f'<details><summary>Regional audit offices covered ({len(bodies)})</summary><ul class="refs">{bl}</ul></details>' if bodies else "")
+            + f'<details><summary>Candidate findings ({len(ps)})</summary><ul class="refs">{li}</ul></details>')
 
 
 def added_list(cs: list[dict]) -> str:
@@ -224,7 +243,7 @@ def write_api(out: Path) -> None:
     juris = [json.loads(f.read_text("utf-8")) for f in sorted((DATA / "jurisdictions").glob("*.json"))]
     (d / "jurisdictions.json").write_text(json.dumps(juris, ensure_ascii=False), "utf-8")
     for name in ("institutions", "audit_cases", "sources", "research", "rechecks", "source_registry", "source_links", "backlog",
-                 "source_checks", "case_reviews", "gap_findings", "resolutions", "new_case_candidates"):
+                 "source_checks", "case_reviews", "gap_findings", "resolutions", "new_case_candidates", "pending_case_candidates", "regional_bodies"):
         (d / f"{name}.json").write_text(json.dumps(rj(f"{name}.jsonl"), ensure_ascii=False), "utf-8")
     (d / "methodology.json").write_text((DATA / "methodology.json").read_text("utf-8"), "utf-8")
     for f in sorted((DATA / "i18n").glob("*.json")) if (DATA / "i18n").exists() else []:

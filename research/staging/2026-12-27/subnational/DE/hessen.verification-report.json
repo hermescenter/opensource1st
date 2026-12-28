@@ -1,0 +1,66 @@
+{
+ "task": "subv-DE-hessen",
+ "items": [
+  {
+   "id": "DE-HE-HEGOVG-14",
+   "status": "confirmed",
+   "note": "Opened 2018 GVBl. Nr. 21 (S. 570) and 2023 GVBl. Nr. 6 (S. 78): citation, dates, §§ 13-17 content, Art. 1 2018 (Satz 4 of § 14 Abs. 1), 2023 amendment of § 13 (CIO), new § 18 (digitaltaugliche Normen) and expiry moved 2028->2030 (now § 20 Abs. 2) all match. No open-source/open-standard wording in either text. Post-2023 amendments not checked."
+  },
+  {
+   "id": "DE-HE-DVVERBUNDG",
+   "status": "confirmed",
+   "note": "Opened HDSIG compilation (Stand April 2023): DV-VerbundG Fassung 4.4.2007, last amendment Art. 2 Ges. 11.12.2019 (GVBl. S. 416), §§ 1-4 text, pp. 133-134, expiry 31.12.2029 all match; no open-source wording. Secondary compilation by state authority, not gazette; in_force_from 1989-01-01 matches § 4. Later amendments not checked."
+  },
+  {
+   "id": "DE-HE-DVH41",
+   "status": "confirmed",
+   "note": "Opened PDF: Impressum = Hessische Staatskanzlei / Ministerin fuer Digitale Strategie und Entwicklung, Stand Dezember 2023. Open Source item on p. 35 (ch. 7 Technische Umsetzung), ch. 6 pp. 24-25, reuse sentence p. 31 (ch. 7 Dimensionen), ch. 8 Steckbrief pp. 42-44 incl. quoted lines and fn. 13: all quotes exact. Whether the strategy was later replaced was not checked; no 'OSS first' document found by this check (not searched)."
+  },
+  {
+   "id": "DE-HE-MULTICLOUD-2026",
+   "status": "confirmed",
+   "note": "Opened PDF (23 pp.): Impressum Hessisches Ministerium fuer Digitalisierung und Innovation, Stand August 2026 (1. Auflage). Quotes verified: ch. 3 (Technologiesouveraenitaet, Cloud-Arbeitsplaetze project), ch. 4.3 Cloud-First, ch. 5 (p. 12) 'fuer alle Ressorts ... verbindlich', Kabinettsausschuss, review every 3 years, ch. 6 Beschaffung (p. 17), Exit-Plan/Exit-Drills/SLAs/C5+ISO 27001 (p. 18), OAuth2/OIDC/XOeV/OCI/Open-Source-Komponenten (p. 19), BaSiS and HMdI Richtlinie referenced (p. 18). Municipalities not bound: strategy text addresses Landesverwaltung ministries only (inference, consistent). Legal form not stated in document (as claimed)."
+  },
+  {
+   "id": "DE-HE-KOAV-2024",
+   "status": "corrected",
+   "note": "Opened PDF (201 pp.): p. 57 section title and both quotes exact; 'Open-Source' occurs once in the whole text (full-text grep). Corrected citation: the document carries no place or signing date, so 'Wiesbaden, 18 Dec 2023' could not be verified and was removed."
+  },
+  {
+   "id": "DE-HE-LT-21-621",
+   "status": "corrected",
+   "note": "Opened PDF: Drs. 21/621 of 10.9.2024 (answer signed 31.8.2024), Kleine Anfrage by AfD, answer by Ministerin fuer Digitalisierung und Innovation in agreement with ministries; quotes Q1, Q2, Q5, Q6, Q8 exact; practice examples (HessenPC, Schulportal video conference, Linux servers, Hessen3C) match. Corrected: 'no change is planned' for Q3-4 was not stated in the answer (replaced by 'announces no change'); added Q9 statement."
+  },
+  {
+   "id": "DE-HE-LT-20-10466",
+   "status": "confirmed",
+   "note": "Opened Drs. 20/10466 (31.1.2023, FDP) and the committee stenographic record DDA 20/36 of 8.2.2023: quoted items 1, 3, 4, 5/6 exact (motion has two items numbered 3); committee Beschluss 'lehnt den Antrag ... ab' with CDU/GRUENE against AfD/FDP, SPD/LINKE abstaining, and the minister's 'OSS first' statement match. Caveat: only the committee rejection was read; the plenary vote was not verified, so 'never adopted' rests on the committee outcome."
+  },
+  {
+   "id": "DE-HE-LT-21-3101",
+   "status": "corrected",
+   "note": "Opened Drs. 21/3101 (25.11.2025, AfD, 'Plenum'): items 4, 6, 7, 8, the OZG paragraph in the reasoning and the 'Kleine Anfrage 21/2536' reference match. Corrected the closing sentence: Drs. 21/621 does not say procurement law 'leaves no room' for an origin preference; it says bidders from any EU state must be treated equally. Outcome of the motion and OZG § 4 Abs. 3 wording still unverified."
+  },
+  {
+   "id": "DE-HE-HRH-LEITSAETZE-2023",
+   "status": "confirmed",
+   "note": "Opened PDF (14 pp. incl. Erlaeuterungen): Hessischer Rechnungshof, Darmstadt 12.9.2023, Az. IN 9 05 02, agreed with finance ministry; HZD named as central provider; quotes (Wirtschaftlichkeitsuntersuchung nach § 7 LHO, Vergleich mit privaten Anbietern, 'soll ... nicht angeboten werden', Kontrahierungszwang, Leitfaden) found. No mention of software/open source. § 7 LHO and Leitfaden not read (as stated)."
+  },
+  {
+   "id": "DE-HE-FFM-NR664",
+   "status": "corrected",
+   "note": "Opened PARLIS Beschlussausfertigung § 3438 (22.6.2023, NR 664 of 10.5.2023, GRUENE/SPD/FDP/Volt): resolution text, public-code and transparency parts exact. Opened B 208 (27.5.2024): 'gleichermassen in Erwaegung gezogen', tie-break wording, Kat 1/central vs departmental, centralisation rejected, security objection to publishing software list match. Corrected: the vote list 'GRUENE, CDU, SPD, FDP, LINKE, AfD, Volt, FRAKTION' for the 2023 resolution is not in the document (it is the committee vote on B 208 of 8.7.2024) and was removed; § 4943 is a committee decision, not plenary; F 1816/2023 not re-checked (marked)."
+  },
+  {
+   "id": "DE-HE-DA-VISION-2030",
+   "status": "confirmed",
+   "note": "Opened PDF (8 pp.): Sofortmassnahme #1 quotes exact (no duty to use OSS; evaluation weighing; 10 % 'Open Source' criterion 'wird ... einfuehren'; 'Weg aus der Abhaengigkeit'); paper says immediate measures to be voted via Magistratsvorlagen; document undated, refers to events of 2023 (Behoerdenspiegel Sept 2023). Status 'pending' appropriate. Not checked: claim about the 2020 Digitalstadt strategy and any later decision."
+  },
+  {
+   "id": "DE-HE-KS-PMPC-2020",
+   "status": "corrected",
+   "note": "Opened the 1-page Beschlussempfehlung: Vorlage 101.18.1330, 6.2.2020, Ausschuss fuer Finanzen, Wirtschaft und Grundsatzfragen, amended text (Magistrat 'gebeten zu pruefen') and vote (CDU, B90/Gruene, AfD(1), Linke, FDP+FW+Piraten for; SPD, AfD(1) against) match. Corrected citation: motion date 16 May 2019 is not on this document and was marked unverified. Plenary decision not found (status pending kept)."
+  }
+ ],
+ "verification_report": "2026-12-28, 12 instruments opened and checked against the official documents: 7 confirmed, 5 corrected, 0 unverifiable. Corrections: Koalitionsvertrag citation (date/place not in document); Drs. 21/621 and 21/3101 (statements about procurement law overstated); Frankfurt resolution (vote list not in source, committee vs plenary, F 1816/2023 flagged); Kassel motion date unverified. Summary sentence on Wiesbaden softened. Not verified: practice claims on Drs. 21/2536, Rechnungshof reports; post-2023 amendments to HEGovG and DV-VerbundG."
+}

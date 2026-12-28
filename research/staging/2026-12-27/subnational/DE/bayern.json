@@ -1,0 +1,420 @@
+{
+  "country": "DE",
+  "unit": "Bayern",
+  "consulted": "2026-12-27",
+  "instruments": [
+    {
+      "id": "DE-BY-BAYDIG-3",
+      "title": "Bayerisches Digitalgesetz (BayDiG), Art. 3 Digitale Entscheidungsfähigkeit des Freistaates Bayern (Abs. 4: offene Software, offene Austauschstandards)",
+      "citation": "Gesetz über die Digitalisierung im Freistaat Bayern (Bayerisches Digitalgesetz – BayDiG) vom 22. Juli 2022 (GVBl. S. 374, BayRS 206-1-D), zuletzt geändert durch § 45 des Gesetzes vom 26. März 2026 (GVBl. S. 75); version shown as 'Text gilt ab: 01.04.2026'",
+      "type": "statute",
+      "binding": "binding-central-only",
+      "status": "in-force",
+      "in_force_from": "2022-08-01",
+      "url": "https://www.gesetze-bayern.de/Content/Document/BayDiG/true",
+      "official_language": "de",
+      "consulted": "2026-12-27",
+      "level": "region",
+      "unit": "Bayern",
+      "provision": "Art. 3 Abs. 4 Satz 1: 'Die Behörden des Freistaates Bayern sollen bei Neuanschaffungen offene Software verwenden und offene Austauschstandards nutzen, soweit dies wirtschaftlich und zweckmäßig ist.' Satz 2: 'Den Gemeindeverbänden und Gemeinden sowie den sonstigen Körperschaften des öffentlichen Rechts wird die Verwendung offener Software im Sinne des Satzes 1 empfohlen.' So the rule is a *Soll-Vorschrift* for state authorities only, limited to new acquisitions (*Neuanschaffungen*) and conditioned on *wirtschaftlich und zweckmäßig*; for municipalities and other public-law bodies it is a statutory recommendation (*empfohlen*), not a duty. The statute does not define *offene Software*, prescribes no documented assessment, no comply-or-explain record and no oversight body. Art. 3 Abs. 5: state authorities 'sollen bei Neuanschaffungen von Software die Gebrauchstauglichkeit, das Benutzererlebnis und die Benutzerfreundlichkeit berücksichtigen sowie Nutzersicht und Wirtschaftlichkeit gleichrangig behandeln'. Art. 3 Abs. 1: the State's 'eigenständige digitale Entscheidungs- und Handlungsfähigkeit' is to be secured; the State maintains its own data centres, networks and 'geeignete Cloud-Dienste'. Art. 1 Abs. 4: the federal E-Government-Gesetz applies in Bavaria 'nur beim Vollzug von Bundesrecht im Auftrag des Bundes'. Art. 59 Abs. 1: in force 1 August 2022. In a written answer of 13 Sept 2024 (Drs. 19/3076, question 8.b) the State Government calls Art. 3 Abs. 4 Satz 1 'den gesetzlichen Rahmen zum Einsatz von Open-Source-Software' for state authorities.",
+      "verified": {
+        "date": "2026-12-28",
+        "verdict": "confirmed",
+        "note": "Art. 3 Abs. 4 S.1/2, Abs. 5, Abs. 1 and Art. 59 Abs. 1 quoted verbatim against gesetze-bayern.de ('Text gilt ab: 01.04.2026'; Vollzitat: zuletzt geaendert durch § 45 des Gesetzes vom 26. Maerz 2026, GVBl. S. 75). Art. 1 Abs. 4 says 'das E-Government-Gesetz' (not specified as federal in the text). Drs. 19/3076 statement checked separately under its own item."
+      }
+    },
+    {
+      "id": "DE-BY-BAYDIG-51",
+      "title": "Bayerisches Digitalgesetz (BayDiG), Art. 51 Standardisierungsbeschlüsse; Art. 37 Basisdienste und zentrale Dienste; Art. 50 Kommunaler Digitalpakt",
+      "citation": "BayDiG vom 22. Juli 2022 (GVBl. S. 374), Art. 37, 50, 51",
+      "type": "statute",
+      "binding": "binding",
+      "status": "in-force",
+      "in_force_from": "2022-08-01",
+      "url": "https://www.gesetze-bayern.de/Content/Document/BayDiG/true",
+      "official_language": "de",
+      "consulted": "2026-12-27",
+      "level": "region",
+      "unit": "Bayern",
+      "provision": "Art. 51 Abs. 1: the Staatsministerium für Digitales, after hearing the *Kommunaler Digitalpakt* and in agreement with the Staatsministerium der Finanzen und für Heimat and the competent ministries, 'legt ... IT-Standards für die im Freistaat Bayern übergreifend eingesetzten informationstechnischen Systeme fest'. Art. 51 Abs. 2: the 'fachunabhängige und fachübergreifende IT-Interoperabilitäts- oder IT-Sicherheitsstandards' adopted by the IT-Planungsrat under the IT-Staatsvertrag apply to the authorities within Art. 1 Abs. 2 (state, municipalities and other supervised public-law bodies). Art. 37 Abs. 1-3: the State is to provide shared digital infrastructures (*Basisdienste*) and may provide *zentrale Dienste*; their use 'kann den Behörden ... verbindlich vorgegeben werden' (Abs. 3 Satz 3). Art. 37 Abs. 5: services of other Länder for *Nachnutzung* under the Onlinezugangsgesetz are made available through the Staatsministerium für Digitales after release by the competent ministry. Art. 50 Abs. 4 Nr. 7: the Kommunaler Digitalpakt may unanimously issue recommendations on 'landesspezifischen IT-Interoperabilitäts- und IT-Sicherheitsstandards'. These are interoperability and shared-service rules; none of them requires an open-source or reuse check before a purchase.",
+      "verified": {
+        "date": "2026-12-28",
+        "verdict": "confirmed",
+        "note": "Art. 51 Abs. 1-2, Art. 37 Abs. 1-3 and 5, Art. 50 Abs. 4 Nr. 7 verified in the BayDiG text; paraphrase accurate. Art. 51 Abs. 2 refers to Behoerden 'im Sinne des Art. 1 Abs. 2'."
+      }
+    },
+    {
+      "id": "DE-BY-BAYDIG-40",
+      "title": "Bayerisches Digitalgesetz (BayDiG), Art. 39 Bayernserver (state data centres); Art. 52-53 BayKommun; Art. 55a Gemeinsam finanzierte Dienste",
+      "citation": "BayDiG vom 22. Juli 2022 (GVBl. S. 374), Art. 39, 52, 53, 55a",
+      "type": "statute",
+      "binding": "binding",
+      "status": "in-force",
+      "in_force_from": "2022-08-01",
+      "url": "https://www.gesetze-bayern.de/Content/Document/BayDiG/true",
+      "official_language": "de",
+      "consulted": "2026-12-27",
+      "level": "region",
+      "unit": "Bayern",
+      "provision": "Art. 39 Abs. 2: the state administration operates, under the Staatsministerium der Finanzen und für Heimat, a central data centre as service provider for the state administration and specialised courts and a specialised data centre for tax administration and justice (*Bayernserver*). Art. 39 Abs. 3 Satz 2: tasks include observing IT developments (Nr. 1), operating IT infrastructure (Nr. 2), 'die Entwicklung und den Betrieb ressortübergreifender digitaler Verwaltungsverfahren' (Nr. 3), advising the state administration on planning, development and use of digital procedures (Nr. 5); municipalities and the Landtag may use the data centres by agreement (Satz 4). Art. 52-53: *BayKommun*, a public-law institution jointly carried by the State, municipalities, counties and districts, is 'Kompetenzzentrum für die Bereitstellung digitaler Verwaltungsleistungen ... auf kommunaler Ebene', primarily for 'Einer für Alle' services (transport of EfA services of other Länder to Bavarian municipalities, coordination of IT service providers, roll-out, advice). Art. 55a: State and municipalities jointly finance technical solutions for administrative digitalisation (State bears half of acquisition, development and operating costs). The mandate of the in-house providers contains no rule on licence model, source-code publication or preference between open-source and proprietary software.",
+      "verified": {
+        "date": "2026-12-28",
+        "verdict": "corrected",
+        "note": "Bayernserver is Art. 39 (not Art. 40); Art. 40 is 'Staatlich verfuegbare Netze'. Paragraph numbers inside Art. 39 (Abs. 2 data centres, Abs. 3 S.2 Nr. 1-6 tasks, S.4 use by Landtag/municipalities) match; Art. 52, 53, 55a verified. Title, citation and provision corrected."
+      }
+    },
+    {
+      "id": "DE-BY-BAYHO-7",
+      "title": "Bayerische Haushaltsordnung (BayHO), Art. 7 Wirtschaftlichkeit und Sparsamkeit, Kosten- und Leistungsrechnung",
+      "citation": "Haushaltsordnung des Freistaates Bayern (BayHO) in der Fassung vom 8. Dezember 1971; version shown as 'Text gilt ab: 01.08.2025'",
+      "type": "statute",
+      "binding": "binding-central-only",
+      "status": "in-force",
+      "in_force_from": null,
+      "url": "https://www.gesetze-bayern.de/Content/Document/BayHO-7",
+      "official_language": "de",
+      "consulted": "2026-12-27",
+      "level": "region",
+      "unit": "Bayern",
+      "provision": "Art. 7 Abs. 1 Satz 1: 'Bei Aufstellung und Ausführung des Haushaltsplans sind die Grundsätze der Wirtschaftlichkeit und Sparsamkeit zu beachten.' Abs. 2 Satz 1: 'Für geeignete Maßnahmen von erheblicher finanzieller Bedeutung sind Nutzen-Kosten-Untersuchungen anzustellen.' General budget-law duty of the State, not software-specific; it is the legal basis of the economic comparison that the State Government says precedes software purchases (see DE-BY-LT-18-12196) and the yardstick behind 'soweit dies wirtschaftlich ... ist' in Art. 3 Abs. 4 BayDiG. In-force date of the original provision not checked.",
+      "verified": {
+        "date": "2026-12-28",
+        "verdict": "confirmed",
+        "note": "Art. 7 Abs. 1 S.1, Abs. 2 S.1 quoted verbatim; text version 'Text gilt ab 01.08.2025', Fassung 08.12.1971. Omitted: Abs. 1 S.2 (make-or-buy test for non-state providers) and Abs. 3 (Kosten- und Leistungsrechnung); not a contradiction."
+      }
+    },
+    {
+      "id": "DE-BY-VVBAYHO-7",
+      "title": "Verwaltungsvorschriften zur Bayerischen Haushaltsordnung (VV-BayHO), VV zu Art. 7 BayHO",
+      "citation": "VV-BayHO, Fassung vom 5. Juli 1973; version shown as 'Text gilt ab: 01.06.2026'",
+      "type": "guideline",
+      "binding": "binding-central-only",
+      "status": "in-force",
+      "in_force_from": null,
+      "url": "https://www.gesetze-bayern.de/Content/Document/VVBayHO-NN7",
+      "official_language": "de",
+      "consulted": "2026-12-27",
+      "level": "region",
+      "unit": "Bayern",
+      "provision": "Nr. 2.1 zu Art. 7: for all state measures 'die günstigste Relation zwischen dem verfolgten Zweck und den einzusetzenden Mitteln' is to be sought. Nr. 3: when planning new measures, objectives, costs 'einschließlich der Folgekosten', budget effects, benefit and timetable are to be examined; 'dabei sind möglichst auch alternative Lösungsmöglichkeiten aufzuzeigen', and it must be checked whether the measure can be carried out more effectively or cheaply by extending an existing facility inside or outside the department (avoidance of duplication). Nrn. 10-13: *Nutzen-Kosten-Untersuchungen* (Kosten-Nutzen-Analysen, Kostenwirksamkeitsanalysen) for measures of considerable financial significance. General administrative regulation binding the state administration; no software-specific content, no mention of open source or reuse of existing software.",
+      "verified": {
+        "date": "2026-12-28",
+        "verdict": "confirmed",
+        "note": "Bekanntmachung of 5 July 1973, Az. 11 - H 1008/1 - 34 646 (FMBl. S. 259), 'Text gilt ab 01.06.2026'. Nr. 2.1, Nr. 3 (alternatives, extension of existing facility, avoidance of duplication) verbatim; NKU are described in Nrn. 10-13 (Kosten-Nutzen-Analysen and Kostenwirksamkeitsanalysen in Nr. 10.3), the file's 'Nrn. 10-11' is a slight understatement."
+      }
+    },
+    {
+      "id": "DE-BY-IKTSRBEK",
+      "title": "Standards und Richtlinien für die Informations- und Kommunikationstechnik in der bayerischen Verwaltung (IKT-Standards-Richtlinien-Bekanntmachung – IKTSRBek)",
+      "citation": "Gemeinsame Bekanntmachung des Bayerischen Staatsministeriums für Digitales und des Bayerischen Staatsministeriums der Finanzen und für Heimat vom 11. Mai 2020, Az. StMD-B5-4011-2-1-6 (BayMBl. Nr. 294), geändert durch Bekanntmachung vom 4. Mai 2023 (BayMBl. Nr. 278); Bayern.Recht shows 'Gesamtvorschrift gilt bis: 30.12.2026'",
+      "type": "guideline",
+      "binding": "binding-central-only",
+      "status": "in-force",
+      "in_force_from": "2020-06-01",
+      "url": "https://www.gesetze-bayern.de/Content/Document/BayVV_2003_4_D_11173/true",
+      "official_language": "de",
+      "consulted": "2026-12-27",
+      "level": "region",
+      "unit": "Bayern",
+      "provision": "Still applicable on the day of consultation; repealed with effect from 31 December 2026 by BayMBl. 2026 Nr. 601 (see DE-BY-IKTSRS). Nr. 1: 'Die Staatskanzlei und die Geschäftsbereiche verwirklichen ihre Vorhaben der Informations- und Kommunikationstechnik (IKT-Vorhaben) im Einklang mit den nachfolgenden Standards und Richtlinien.' Nr. 1.1 lists the binding *IKT-Standards* for authorities, court and university administrations of the State (BayITS-01 Definitionen, BayITS-02 Austausch von Dokumenten, BayITS-07 Betriebssystem für Server, BayITS-08 Datenbanksystem, BayITS-11 Standardarbeitsplatz und mobile Endgeräte, BayITS-20 Interoperabilität zwischen E-Akten-/Dokumentenmanagement- und Langzeitarchivierungssystemen, and others). Nr. 1.2 lists binding general *IKT-Richtlinien*, among them BayITR-01 'Richtlinie für die Anzeige von IKT-Vorhaben', BayITR-02 'Durchführung von IKT-Projekten', BayITR-07 'Wirtschaftlichkeitsrechnungen im IKT-Bereich' and BayITR-08 'Anwendung der Ergänzenden Vertragsbedingungen für die Beschaffung von IT-Dienstleistungen (EVB-IT)'. Nr. 2: the standards and guidelines themselves are published only 'im Bayerischen Behördennetz in der Datenbank Bayern.Recht'; their text is not publicly accessible and was not read. The public Bekanntmachung contains only the list; it says nothing itself on open source. According to the State Government (Drs. 18/16599, answer 3.2, 30 July 2021) the standards and guidelines regulate 'Wirtschaftlichkeit, Total Cost of Ownership, Sicherheit, möglichst weitgehende Unterstützung herstellerunabhängiger Standards, dokumentierte Schnittstellen und Formate'.",
+      "verified": {
+        "date": "2026-12-28",
+        "verdict": "corrected",
+        "note": "Citation, BayMBl. Nr. 294, change of 4 May 2023 (BayMBl. Nr. 278, via BayMBl. 2026 Nr. 601), Nr. 1.1/1.2 lists, Nr. 2 (publication only in Behoerdennetz), in force 1 June 2020 (replacing IuKSR of 10 Dec 2004) and Gesamtvorschrift 'gilt bis 30.12.2026' verified; Drs. 18/16599 answer 3.2 quote verified. Corrected status: on 2026-12-28 it is still in force; repeal takes effect only on 31 Dec 2026, so status 'repealed' was premature."
+      }
+    },
+    {
+      "id": "DE-BY-IKTSRS",
+      "title": "Aufhebung der IKT-Standards-Richtlinien-Bekanntmachung; IKT-Standards-Richtlinien-Schreiben (IKTSRS)",
+      "citation": "Gemeinsame Bekanntmachung des Bayerischen Staatsministeriums für Digitales und des Bayerischen Staatsministeriums der Finanzen und für Heimat vom 7. Dezember 2026, Az. StMD-Z3-0503-2-3 (BayMBl. 2026 Nr. 601 vom 23. Dezember 2026)",
+      "type": "guideline",
+      "binding": "binding-central-only",
+      "status": "not-yet-in-force",
+      "in_force_from": "2026-12-31",
+      "url": "https://www.verkuendung-bayern.de/files/baymbl/2026/601/baymbl-2026-601.pdf",
+      "official_language": "de",
+      "consulted": "2026-12-27",
+      "level": "region",
+      "unit": "Bayern",
+      "provision": "Nr. 1 Satz 1: the binding standards and guidelines listed in the IKTSRBek 'werden im Sinne der Übersichtlichkeit und Nutzerfreundlichkeit unverändert in einem Schreiben (IKT-Standards-Richtlinien-Schreiben – IKTSRS) zusammengeführt und in der Datenbank BAYERN.RECHT behördenintern zum Abruf bereitgestellt'. Satz 2: the joint Bekanntmachung is repealed. Nr. 2: in force 31 December 2026. Effect: from that date even the list of binding state IT standards (BayITS) and IT guidelines (BayITR, including the one on economic-efficiency calculations and the one on EVB-IT) is no longer in a published instrument; the content is said to continue unchanged in an internal letter that is not public.",
+      "verified": {
+        "date": "2026-12-28",
+        "verdict": "confirmed",
+        "note": "BayMBl. 2026 Nr. 601 of 23 Dec 2026 (Bekanntmachung of 7 Dec 2026, Az. StMD-Z3-0503-2-3): Nr. 1 S.1/2 and Nr. 2 (in force 31 Dec 2026) match; not yet in force on 2026-12-28."
+      }
+    },
+    {
+      "id": "DE-BY-LT-18-12196",
+      "title": "Antwort der Staatsregierung auf die Schriftliche Anfrage 'Open Source in der Verwaltungsdigitalisierung' (Bayerischer Landtag, Drucksache 18/12196)",
+      "citation": "Bayerischer Landtag, Drs. 18/12196 vom 28.05.2021; Antwort des Staatsministeriums für Digitales unter Einbindung aller Ressorts sowie der Staatskanzlei vom 28.12.2020",
+      "type": "other",
+      "binding": "policy",
+      "status": "in-force",
+      "in_force_from": null,
+      "url": "https://www.bayern.landtag.de/www/ElanTextAblage_WP18/Drucksachen/Schriftliche%20Anfragen/18_0012196.pdf",
+      "official_language": "de",
+      "consulted": "2026-12-27",
+      "level": "region",
+      "unit": "Bayern",
+      "provision": "Government statement of its own practice and internal rules, predating the BayDiG. Answer 4: purchases follow 'Wirtschaftlichkeit und Sparsamkeit' and procurement law; open-source software is not excluded but must compete with closed-source products; in the *Bedarfsermittlung* before a tender 'werden Open-Source-Anwendungen ebenfalls in die Überlegungen mit einbezogen'; 'Im Ergebnis wird im Vorfeld der Beschaffung eine Wirtschaftlichkeitsbetrachtung vorgenommen' comparing licence fees with costs over the lifetime (operation, maintenance, troubleshooting). Larger procurements and in-house developments run as *Systemerstellungsprojekt* with a *Lastenheft*; 'Sofern sowohl kommerzielle als auch OSS-Lösungen das Anforderungsprofil auch hinsichtlich der Wirtschaftlichkeit erfüllen, ist bereits seit der IT-Strategie von 2004 die OSS-Lösung zu bevorzugen' (a tie-break preference; the 2004 IT strategy itself was not found in published form). Answer 2: in-house developments are not generally under an open-source licence; reuse is decided case by case; under the IT guideline on EVB-IT 'ist die bayerische Staatsverwaltung verpflichtet, die EVB-IT-Verträge zu verwenden'; as a rule source-code rights stay with the contracting authority. Answer 1.2: the BayernServer offers for operating systems, databases and middleware 'sowohl mindestens ein OSS-Produkt als auch ein Closed-Source-Software-Produkt als Standard'. Answer 5: for municipalities the choice is part of *kommunale Selbstverwaltung*; the State can only recommend. Answer 6: Bavaria signed the federal-Länder administrative agreement on 'Einer für alle/viele' under which source code should where possible be made available as open source.",
+      "verified": {
+        "date": "2026-12-28",
+        "verdict": "confirmed",
+        "note": "Drs. 18/12196 (Anfrage of 25.11.2020, Drucksache date 28.05.2021, answer dated 28.12.2020) read; answers 1.2, 2, 4, 5, 6 match quotes and paraphrase (Answer 4 also states 'Sofern sich ... eine OSS-Loesung als wirtschaftlichste Loesung herausstellt, wird diese beschafft'). The 2004 IT strategy tie-break is only asserted by the Government, as the file says."
+      }
+    },
+    {
+      "id": "DE-BY-DIGITALPLAN",
+      "title": "Digitalplan Bayern – Zukunftsstrategie für unsere Heimat (chapter 'Digitale Souveränität')",
+      "citation": "Bayerische Staatsregierung, Digitalplan Bayern, presented by government declaration of 22 March 2023; adopted under Art. 15 Abs. 1 BayDiG according to the Staatsregierung",
+      "type": "policy",
+      "binding": "policy",
+      "status": "in-force",
+      "in_force_from": null,
+      "url": "https://www.bayern.de/wp-content/uploads/2023/03/Digitalplan-Bayern.pdf",
+      "official_language": "de",
+      "consulted": "2026-12-27",
+      "level": "region",
+      "unit": "Bayern",
+      "provision": "Chapter 'Digitale Souveränität' (pp. 48-49 of the PDF): 'Eine ausgewogene Anwendung von Open Source und proprietärer Software ist gelebte Praxis in der staatlichen IT.' 'Die verstärkte Entwicklung und Förderung von Open-Source-Lösungen eröffnen die Möglichkeit, Abhängigkeiten beim Einsatz von Software abzubauen und Lock-in-Effekte von einzelnen Anbietern zu vermeiden. Bei öffentlichen Ausschreibungen werden wir daher gezielt auch Open-Source-Lösungen fordern und fördern.' Cloud section: state software is developed 'Cloud-ready' and 'wo technologisch und wirtschaftlich sinnvoll, als Open Source veröffentlicht. Dies vereinfacht die Anpassung und Nachnutzung von bereits entwickelten Softwarekomponenten.' Strategy document with a list of measures; political commitment, not a legal duty, and without a procedure or reporting duty for individual purchases. The exact date and form of the cabinet decision were not verified on an official page.",
+      "verified": {
+        "date": "2026-12-28",
+        "verdict": "confirmed",
+        "note": "Quotes verified in the PDF: 'ausgewogene Anwendung' and 'gezielt auch Open-Source-Loesungen fordern und foerdern' on printed pp. 48-49 (PDF spread 25-26); cloud/open-source publication sentence on printed pp. 90-91 (PDF spread 46), 'Stand: Maerz 2023'. Presentation on 22.03.2023 by Regierungserklaerung and adoption under Art. 15 Abs. 1 BayDiG confirmed by Landtag Drs. 18/29090 (question and answer of 22.05.2023). Whether the plan has since been updated (Art. 15 requires regular updating) was not checked."
+      }
+    },
+    {
+      "id": "DE-BY-ORH-2020-11",
+      "title": "Bayerischer Oberster Rechnungshof, Ergänzungsband zum Jahresbericht 2020, TNr. 11 'Softwarelizenzmanagement in der Staatsverwaltung' (press summary)",
+      "citation": "ORH, Ergänzungsband zum Jahresbericht 2020 – Kurzfassungen/Medieninformationen, 30.04.2020, TNr. 11",
+      "type": "audit",
+      "binding": "soft-law",
+      "status": "in-force",
+      "in_force_from": null,
+      "url": "https://www.orh.bayern.de/mam/berichte/jahresberichte/archiv/orh-bericht_2020_kurzfassungen.pdf",
+      "official_language": "de",
+      "consulted": "2026-12-27",
+      "level": "region",
+      "unit": "Bayern",
+      "provision": "Audit finding: the State spent about EUR 176 million a year on software and 'hat aber keinen Gesamtüberblick, welche Nutzungsrechte, also welche Softwarelizenzen er damit eigentlich erworben hat'. The ORH recommends 'ein zentrales Softwarevertrags- und Lizenzmanagement mit einer Zentralstelle für Softwareverträge'. 'Schon 2005 hatte der Ministerrat die Einführung und Umsetzung eines solchen Softwarevertrags- und Lizenzmanagements in der IuK-Landesstrategie für alle Behörden des Freistaates verbindlich beschlossen'; disagreement between ministries has prevented it. The summary does not address open source or pre-purchase comparison; only the press summary was read, not the full TNr. 11.",
+      "verified": {
+        "date": "2026-12-28",
+        "verdict": "corrected",
+        "note": "Quotes verified (176 Mio. EUR, Zentralstelle recommendation, 2005 Ministerrat decision in IuK-Landesstrategie, 'Uneinigkeit der Ressorts'). Correction: the document is the 'Ergänzungsband zum Jahresbericht 2020' (press summaries), München 30.04.2020, TNr. 11, not the Jahresbericht itself."
+      }
+    },
+    {
+      "id": "DE-BY-LT-19-12618",
+      "title": "Antrag 'Digitale Souveränität statt digitaler Abhängigkeit – Abhängigkeiten offenlegen, verbindliche Strategie für Bayern vorlegen!' (Bayerischer Landtag, Drucksache 19/12618) and the rejected motions Drs. 19/9694 and 19/9712",
+      "citation": "Bayerischer Landtag, Drs. 19/12618 vom 24.06.2026 (Antrag, SPD); earlier: Dringlichkeitsantrag Drs. 19/9694 (SPD, 27.01.2026), rejected by Beschluss Drs. 19/9785 of 28.01.2026; Dringlichkeitsantrag Drs. 19/9712 (BÜNDNIS 90/DIE GRÜNEN, 28.01.2026), rejected in the 68th plenary sitting of 28.01.2026",
+      "type": "other",
+      "binding": "policy",
+      "status": "pending",
+      "in_force_from": null,
+      "url": "https://www.bayern.landtag.de/www/ElanTextAblage_WP19/Drucksachen/Basisdrucksachen/0000009500/0000009777.pdf",
+      "official_language": "de",
+      "consulted": "2026-12-27",
+      "level": "region",
+      "unit": "Bayern",
+      "provision": "Parliamentary motions, not law. Drs. 19/12618 asks the State Government for a report within three months on dependency of state and municipal administration on individual, in particular non-European, IT providers (contract and licence costs 2020-2025), the procurement and budget-law basis of the purchase of one vendor's products, and then 'eine ressortübergreifende, verbindliche Strategie zur Erreichung digitaler Souveränität' including 'den Einsatz offener Standards und quelloffener Lösungen' and 'ein Ausstiegs- und Migrationsszenario'; the outcome of this motion was not found (status recorded as pending, unverified). Drs. 19/9694 demanded suspension of new long-term contracts with the incumbent office-software vendor until 'eine vollständige und nachvollziehbare Wirtschaftlichkeitsuntersuchung (Total Cost of Ownership)' was presented to the Landtag, accession to the Zentrum für Digitale Souveränität (ZenDiS), ODF as binding document standard and a migration plan 'Souveräner Arbeitsplatz Bayern 2030'; rejected by roll-call vote (44 yes, 117 no, 1 abstention; Drs. 19/9785). Drs. 19/9712 demanded, before any such agreement, 'eine ergebnisoffene, nachvollziehbare und vergleichende Prüfung möglicher Alternativen ... mit einer Bevorzugung von offener Software und offenen Austauschstandards im Sinne von Art. 3 Abs. 4 Bayerisches Digitalgesetz'; rejected (for: SPD, Grüne; against: CSU, FREIE WÄHLER, AfD) per plenary minutes of 28.01.2026. Budget amendments for a new title 'Förderung für die Entwicklung von Open Source Software' (EUR 1 million per year) were tabled for 2024/2025 (Drs. 19/830) and 2026/2027 (Drs. 19/10617); their outcome was not verified on an official page.",
+      "verified": {
+        "date": "2026-12-28",
+        "verdict": "confirmed",
+        "note": "Drs. 19/12618 (24.06.2026, SPD Antrag) read incl. asks quoted; Drs. 19/9694 (27.01.2026) content and Beschluss Drs. 19/9785 (28.01.2026, Ablehnung) verified; roll call 44 yes / 117 no / 1 abstention verified in plenary minutes (68th sitting, 28.01.2026); Drs. 19/9712 (28.01.2026, Gruene) text and rejection by hand vote (SPD, Gruene for; CSU, FW, AfD against) verified; budget motions Drs. 19/830 (21.03.2024, 2024/2025) and 19/10617 (19.02.2026, 2026/2027), EUR 1.0 million per year, verified as tabled. Outcome of 19/12618 not verified (pending stays). Note: the file's URL points to the 19/12618 document."
+      }
+    },
+    {
+      "id": "DE-BY-AKDB-SATZUNG",
+      "title": "Satzung der Anstalt für Kommunale Datenverarbeitung in Bayern (AKDB), § 2 (mandate of the municipal in-house IT provider)",
+      "citation": "Bekanntmachung des Bayerischen Staatsministeriums des Innern vom 2. Oktober 2007, Az. IB3-0046.1-0 (AllMBl. S. 511), zuletzt geändert durch Bekanntmachung vom 14. April 2026 (BayMBl. Nr. 167); legal basis: Verordnung über die AKDB vom 26. Mai 1971 (GVBl S. 202); version shown as 'Text gilt ab: 30.04.2026'",
+      "type": "other",
+      "binding": "binding",
+      "status": "in-force",
+      "in_force_from": null,
+      "url": "https://www.gesetze-bayern.de/Content/Document/BayVwV101445/true",
+      "official_language": "de",
+      "consulted": "2026-12-27",
+      "level": "region",
+      "unit": "Bayern",
+      "provision": "§ 1 Abs. 1-3: the four Bavarian municipal associations (Gemeindetag, Städtetag, Landkreistag, Bezirketag) operate a non-profit *Anstalt des öffentlichen Rechts* with self-administration, supervised by the Staatsministerium des Innern. § 2 Abs. 1: its task is, for municipal bodies, the State or third parties, 'Verfahren der Informations- und Kommunikationstechnologie (IuK) zu entwickeln, zu erwerben, zu warten, zu pflegen und zur Verfügung zu stellen' and to select, procure and operate the necessary installations. § 2 Abs. 2: it advises its customers, 'insbesondere bei der Anwendung von Verfahren, der Beschaffung, dem Betrieb und dem wirtschaftlichen Einsatz von IuK-Anlagen', and is to observe the market. § 2 Abs. 3: it is to coordinate municipal IT development and ensure cooperation and data exchange. The statute contains no rule on open source, source-code publication, reuse or a comparison of alternatives, and no obligation of municipalities to use the AKDB (use is voluntary; the State Government stated in Drs. 18/12196 that software choice is part of municipal self-government).",
+      "verified": {
+        "date": "2026-12-28",
+        "verdict": "confirmed",
+        "note": "Satzung read: Text gilt ab 30.04.2026; Vollzitat (AllMBl. S. 511, last amended by Bekanntmachung of 14 April 2026, BayMBl. Nr. 167); §1 Abs. 1-3, §2 Abs. 1-3 verified; no open-source/reuse rule in the text."
+      }
+    },
+    {
+      "id": "DE-BY-M-OSS-2021",
+      "title": "Landeshauptstadt München, Stadtratsbeschluss 'Öffentlich finanzierte Software öffentlich zugänglich machen / Neue Software im Open Source-Kontext entwickeln!'",
+      "citation": "Landeshauptstadt München, Vollversammlung des Stadtrats vom 5. Mai 2021, TOP A 23 (öffentlich); Sitzungsvorlage Nr. 20-26 / V 01522 (IT-Referat; IT-Ausschuss 21.04.2021); Anträge Nr. 14-20 / A 06474 and Nr. 14-20 / A 00566 (the Sitzungsvorlage cover prints Nr. 20-26 / A 00566)",
+      "type": "policy",
+      "binding": "binding",
+      "status": "in-force",
+      "in_force_from": "2021-05-05",
+      "url": "https://risi.muenchen.de/risi/dokument/v/6596679",
+      "official_language": "de",
+      "consulted": "2026-12-27",
+      "level": "city",
+      "unit": "Bayern",
+      "provision": "Council resolution binding the city administration (not a by-law). Nr. 1: 'Die LHM realisiert selbst entwickelte Software unter Berücksichtigung aller relevanten und rechtlichen Faktoren als Open Source Lösungen und beschafft priorisiert Open Source Lösungen, wo immer technisch und finanziell sinnvoll.' Nr. 2 (comply-or-explain): 'Falls eine Software-Eigenentwicklung nicht als Open Source Projekt erfolgt, wird dies künftig bei jedem Stadtratsbeschluss zur IT-Projektgenehmigung begründet.' Nr. 3: software solutions used by the city are made available to the public 'sofern keine rechtlichen, technischen oder wirtschaftlichen Hinderungsgründe vorliegen'. Nr. 4-5: contribution rules and a training concept. Nr. 6: the city promotes the approach 'Öffentlich finanzierte Software öffentlich zugänglich machen' in the municipal associations. Nr. 7: the city cannot itself create statutory rules requiring publication of publicly financed software; 'Von einer offiziellen Unterstützung der Kampagne „Public Money? Public Code!“ der Free Software Foundation Europe (FSFE) wird daher abgesehen.' The plenary text is stricter than the committee proposal in V 01522 (https://risi.muenchen.de/risi/dokument/v/6533228), which did not yet contain the procurement priority in Nr. 1.",
+      "verified": {
+        "date": "2026-12-28",
+        "verdict": "corrected",
+        "note": "Beschlussseite TOP A 23 of 5 May 2021 Nr. 1-7 verified verbatim; Sitzungsvorlage 20-26 / V 01522 and IT-Ausschuss 21.04.2021 verified; committee proposal indeed lacks the procurement priority and Nr. 4-5. Corrected the Antrag number: the plenary Beschlussseite prints Nr. 14-20 / A 00566 (the Vorlage cover prints Nr. 20-26 / A 00566, an inconsistency in the source)."
+      }
+    },
+    {
+      "id": "DE-BY-M-ITSTRAT-2020",
+      "title": "Landeshauptstadt München, Stadtratsbeschluss zur strategischen Ausrichtung der IT (IT-Strategie), strategisches Ziel 6",
+      "citation": "Landeshauptstadt München, Vollversammlung des Stadtrats vom 19. November 2020, TOP B 5 (Beschlussseite); Sitzungsvorlage number not shown on the decision page",
+      "type": "policy",
+      "binding": "binding",
+      "status": "in-force",
+      "in_force_from": "2020-11-19",
+      "url": "https://risi.muenchen.de/risi/dokument/v/6344672",
+      "official_language": "de",
+      "consulted": "2026-12-27",
+      "level": "city",
+      "unit": "Bayern",
+      "provision": "Nr. 1: the council approves the strategic orientation of the city's IT with its guidelines and strategic goals, including guideline 6 'Die IT sorgt dafür, dass die Risiken für die digitale Souveränität der LHM beherrschbar bleiben' and strategic goal 6: 'Die IT der LHM setzt priorisiert Open Source-Lösungen ein, wenn wirtschaftlich und technologisch oder strategisch sinnvoll.' Nr. 2: progress is reported regularly in the updating of the strategy. Priority rule with an economic/technological/strategic reservation; no documented assessment procedure in the resolution itself.",
+      "verified": {
+        "date": "2026-12-28",
+        "verdict": "confirmed",
+        "note": "Beschlussseite TOP B 5 of 19.11.2020: Nr. 1 incl. Leitlinie 6 and strategisches Ziel 6 quoted verbatim; Nr. 2 (regular reporting) verified."
+      }
+    },
+    {
+      "id": "DE-BY-M-BKPV-2021",
+      "title": "Landeshauptstadt München, Stadtratsbeschluss zur Stellungnahme des IT-Referats zum Prüfungsbericht des Bayerischen Kommunalen Prüfungsverbands 2019",
+      "citation": "Landeshauptstadt München, Vollversammlung des Stadtrats vom 25. November 2021, TOP B 59 (after IT-Ausschuss vom 10. November 2021, TOP 5)",
+      "type": "policy",
+      "binding": "binding",
+      "status": "in-force",
+      "in_force_from": "2021-11-25",
+      "url": "https://risi.muenchen.de/risi/dokument/v/6930773",
+      "official_language": "de",
+      "consulted": "2026-12-27",
+      "level": "city",
+      "unit": "Bayern",
+      "provision": "Nr. 2: 'Das IT-Referat wird gebeten, bei der Durchführung von IT-Projekten und insbesondere bei der Beschaffung von IT-Hard- und -Software nach Möglichkeit darauf zu achten und darauf hinzuwirken, dass die funktionalen und nicht-funktionalen Anforderungen einen Einsatz von marktüblichen Standard-Lösungen bzw. von kostengünstigen Open-Source-Software-Eigenentwicklungen erlauben bzw. nicht ausschließen.' Nr. 3: measures to be given measurable criteria and reported to the council half-yearly. A rule on how requirements are written (requirements must not exclude standard or open-source solutions), adopted in response to an audit by the Bayerischer Kommunaler Prüfungsverband; the audit report itself was not read. Committee version: https://risi.muenchen.de/risi/dokument/v/6901417.",
+      "verified": {
+        "date": "2026-12-28",
+        "verdict": "confirmed",
+        "note": "Beschlussseite TOP B 59 of 25.11.2021 Nr. 2 and 3 verbatim; committee version IT-Ausschuss 10.11.2021 TOP 5 (risi 6901417) has the same text. BKPV report itself not read, as the file says."
+      }
+    },
+    {
+      "id": "DE-BY-M-OSPO-2023",
+      "title": "Landeshauptstadt München, Beschluss 'Open Source Hub und Open Source Sabbatical etablieren' (Open Source Program Office)",
+      "citation": "Landeshauptstadt München, IT-Ausschuss vom 15. Februar 2023, Sitzungsvorlage Nr. 20-26 / V 08681 (IT-Referat); Anträge Nr. 20-26 / A 00565 and A 00567",
+      "type": "policy",
+      "binding": "binding",
+      "status": "in-force",
+      "in_force_from": "2023-02-15",
+      "url": "https://risi.muenchen.de/risi/dokument/v/7546873",
+      "official_language": "de",
+      "consulted": "2026-12-27",
+      "level": "city",
+      "unit": "Bayern",
+      "provision": "Antrag der Referentin Nr. 1: 'Das IT-Referat wird beauftragt, den Open-Source-Hub aufzubauen.' Nr. 2: two pilot projects for an Open-Source-Sabbatical. Nr. 5: subject to *Beschlussvollzugskontrolle*. The proposal states that both the IT strategy and the digitalisation strategy provide for 'die Priorisierung von Open Source Lösungen' and creates a permanent team within the municipal IT provider it@M that bundles know-how, licensing questions and the publication of the city's own developments ('public money – public code'). The city's open-source portal (https://opensource.muenchen.de/de/ospo.html) confirms that the Open Source Program Office was founded on this basis. Only the proposal document was read; the signed decision page was not opened.",
+      "verified": {
+        "date": "2026-12-28",
+        "verdict": "confirmed",
+        "note": "Sitzungsvorlage 20-26 / V 08681 (IT-Ausschuss 15.02.2023) read: Antrag der Referentin Nr. 1, 2, 5 and the Zusammenfassung ('Priorisierung von Open Source Loesungen') verified; Antraege A 00565 / A 00567 correct. opensource.muenchen.de/de/ospo.html opened 2026-12-28 and states the OSPO was founded as a team within it@M on the basis of the Stadtratsantrag of 2023-02-15."
+      }
+    },
+    {
+      "id": "DE-BY-M-DIGSTRAT-2026",
+      "title": "Landeshauptstadt München, 'Gemeinwohlorientierte Digitalisierung für München: Digitalisierungsstrategie der Landeshauptstadt München 2026', Nr. 3.4 Digitale Souveränität",
+      "citation": "Landeshauptstadt München, Sitzungsvorlage Nr. 26-32 / V 01537 (IT-Referat), IT-Ausschuss vom 11. November 2026 (Vorberatung); final decision reserved to the Vollversammlung",
+      "type": "policy",
+      "binding": "policy",
+      "status": "pending",
+      "in_force_from": null,
+      "url": "https://risi.muenchen.de/risi/dokument/v/10028210",
+      "official_language": "de",
+      "consulted": "2026-12-27",
+      "level": "city",
+      "unit": "Bayern",
+      "provision": "Nr. 3.4 strategic goals: 'Ein stadtweites Souveränitätsmanagement macht Abhängigkeiten transparent und verankert digitale Souveränität über verbindliche Kriterien in Architektur-, Beschaffungs- und Technologieentscheidungen.' 'Bei Auswahl, Nutzung und Weiterentwicklung digitaler Technologien setzen wir gezielt auf Open-Source-Software, offene Standards und souveräne Lösungen, um Abhängigkeiten zu begrenzen und langfristige Wechselmöglichkeiten zu erhalten.' The city 'priorisiert im Rahmen unserer Möglichkeiten europäische Lösungen' and takes part in joint procurement. Antrag Nr. 2: annual report to the council from 2027. Status recorded as pending because only the committee proposal of 11.11.2026 was read; the plenary decision was not opened (the city's open-source portal already cites the strategy as setting these goals).",
+      "verified": {
+        "date": "2026-12-28",
+        "verdict": "confirmed",
+        "note": "Sitzungsvorlage 26-32 / V 01537 (IT-Ausschuss 11.11.2026, 'VB' = Vorberatung; 'Ueber den Beratungsgegenstand wird durch die Vollversammlung endgueltig beschlossen'): Nr. 3.4 quotes, Antrag Nr. 2 (annual information from 2027) verified. Status 'pending' correct as far as the document goes; the plenary decision was not looked up."
+      }
+    },
+    {
+      "id": "DE-BY-M-KOAV-2026",
+      "title": "München, Koalitionsvereinbarung für die Stadtratsperiode 2026–2032 ('Aufbruch und Erneuerung. Zusammenhalt und Verlässlichkeit. Für München.'), section 'Digitalisierung, die den Alltag erleichtert'",
+      "citation": "Koalitionsvereinbarung 2026–2032 between the mayor, the parties DIE GRÜNEN, SPD, FDP, Rosa Liste, the Stadtverband der Freien Wähler and the council groups Die Grünen – Rosa Liste, SPD and FDP FREIE WÄHLER; printed pp. 20-21 (PDF pp. 21-22)",
+      "type": "policy",
+      "binding": "policy",
+      "status": "in-force",
+      "in_force_from": null,
+      "url": "https://www.gruene-muenchen.de/wp-content/uploads/2026/06/Koalitionsvereinbarung-fuer-die-Stadtratsperiode-2026–2032.pdf",
+      "official_language": "de",
+      "consulted": "2026-12-27",
+      "level": "city",
+      "unit": "Bayern",
+      "provision": "'Open Source ist Normalfall in der Beschaffung und Entwicklung. Eigenentwicklungen der Stadt veröffentlichen wir quelloffen („Public money, public code“).' 'In Kernverwaltung und Bildungs-IT folgen wir dem Prinzip der digitalen Souveränität. Abhängigkeiten von einzelnen Software-Herstellern und Consulting-Agenturen bauen wir schrittweise ab zugunsten bewährter freier und offener Software, offener Standards, offener Schnittstellen sowie Kooperationen auf Bundes-, Landes- und kommunaler Ebene nach dem EfA-Prinzip'. Political agreement between council majority parties, not a council resolution and not legally binding; read from the copy published by one of the signatory parties (no copy on a city website was found), date of signature not verified.",
+      "verified": {
+        "date": "2026-12-28",
+        "verdict": "corrected",
+        "note": "Quotes verified verbatim, parties and groups as in the file's citation. Page correction: the passages are on printed pp. 20-21, which are PDF pages 21-22. Signature date and whether the agreement is also on a city site not checked."
+      }
+    }
+  ],
+  "summary": "Bavaria has a statutory open-source clause, but a soft one: under Art. 3 Abs. 4 Bayerisches Digitalgesetz (in force 1 August 2022) state authorities 'sollen bei Neuanschaffungen offene Software verwenden und offene Austauschstandards nutzen, soweit dies wirtschaftlich und zweckmäßig ist', while for municipalities and other public-law bodies this is only recommended. No published text prescribes how the check is done or documented: the general budget rule (Art. 7 BayHO and its administrative regulation: economic efficiency, alternatives, cost-benefit studies for significant measures) applies, and the binding state IT standards and guidelines (BayITS/BayITR, including one on economic-efficiency calculations and one on mandatory EVB-IT contracts) are accessible only inside the administration and from 31 December 2026 are no longer even listed in a published notice. The State Government describes its practice as an economic comparison before purchase with a tie-break preference for open source 'seit der IT-Strategie von 2004' and a 'balanced mix' of open-source and proprietary software; motions for a binding comparative assessment and migration plan were rejected by the Landtag on 28 January 2026. At city level, München has the most concrete rules: council resolutions of 2020 and 2021 give priority to open-source solutions in procurement 'wo immer technisch und finanziell sinnvoll', require the city's own developments to be open source and require a justification in every IT project approval when they are not; no own rule was identified for Nürnberg or Augsburg (research gap, not proof of absence).",
+  "practice": "State level: no published assessments, no register of Art. 3 Abs. 4 BayDiG decisions and no state software catalogue or code repository were found. Evidence of application comes only from government answers in the Landtag: Drs. 18/5507 (7 Feb 2020, https://www.bayern.landtag.de/www/ElanTextAblage_WP18/Drucksachen/Schriftliche%20Anfragen/18_0005507.pdf): 'In der Regel wird vor Neubeschaffungen geprüft, ob es Open-Source-Alternativen gibt und ob deren Einsatz wirtschaftlich und sinnvoll ist'; open-source share estimated by ministries at up to about 10 percent, in specialised procedures of some ministries up to 75 percent; an overarching open-source strategy was 'being examined'. Drs. 18/12196 (answer of 28 Dec 2020): economic comparison before procurement, tie-break preference for open source, data centres offer at least one open-source and one closed-source product for operating systems, databases and middleware. Drs. 19/3076 (13 Sept 2024, https://www.bayern.landtag.de/www/ElanTextAblage_WP19/Drucksachen/Schriftliche%20Anfragen/19_0003076.pdf): the State keeps no figures on spending on open-source software ('entsprechende Angaben werden insoweit nicht aufgezeichnet'). Drs. 19/6862 (30 June 2025): aim to avoid 'Software-Monokulturen' and reach 'ein gesundes Nebeneinander von Open Source Software (OSS) und proprietärer Software unter Einbeziehung von Wirtschaftlichkeitsaspekten'. Drs. 19/9179 (answer of 1 Dec 2025, https://www.bayern.landtag.de/www/ElanTextAblage_WP19/Drucksachen/Schriftliche%20Anfragen/19_0009179.pdf): asked whether a *Wirtschaftlichkeitsuntersuchung* compared the incumbent vendor's model with open-source alternatives, the Finance Ministry answered that no decision had been taken and the overall needs and cost assessment was still outstanding; products of that vendor are bought through a reseller contract tendered EU-wide in 2023 that refers to federal framework conditions; no minutes of the 'Zukunftskommission #Digitales Bayern 5.0' document an examination of alternatives ('Keine'); exit strategy and digital-sovereignty effects were still to be clarified. Drs. 19/10008 (16 March 2026): no ten-year TCO comparison with an open-source strategy exists ('Es liegen keine Erkenntnisse im Sinne der Fragestellung vor'). Plenary minutes of 28 Jan 2026 (https://www.bayern.landtag.de/www/ElanTextAblage_WP19/Protokolle/19%20Wahlperiode%20Kopie/19%20WP%20Plenum%20Kopie/068/068_PL_010_gemeinsamer_aufruf-9694.pdf): the Finance Minister described 'einen ausgewogenen Mix aus Open-Source-Software, Standard-Software und selbstentwickelten Systemen' and said the ministry was not negotiating new large contracts. The ORH (annual report 2020, TNr. 11) found that the State had no overall view of its software licences. A pilot 'Souveräner Arbeitsplatz' in the Staatsministerium für Digitales (up to 40 workplaces) is mentioned in Drs. 19/12618; no official ministry page on it was read. Municipal level: München publishes its open-source practice at https://opensource.muenchen.de/ (principles citing the 2021 resolution, Art. 3 Abs. 4 BayDiG and § 4 OZG; a *Nutzbarkeitsanalyse* checklist that every free-software component must pass before use: licence, code review, security, documentation; all in-house developments published under an open-source licence from the start; an Open Source Program Office within it@M since 2023) and reports reuse by other public bodies in a reply of the IT-Referat of 1 Dec 2023 (https://risi.muenchen.de/risi/dokument/v/8146941). Whether IT project approvals actually contain the justification required by Nr. 2 of the 2021 resolution was not checked.",
+  "open_questions": [
+    "Text of the internal state IT standards and guidelines (BayITS-01 to -21, BayITR-01 to -09, in particular BayITR-02 'Durchführung von IKT-Projekten', BayITR-07 'Wirtschaftlichkeitsrechnungen im IKT-Bereich', BayITR-08 EVB-IT): published only in the Bayerisches Behördennetz; from 31 Dec 2026 merged into the internal IKT-Standards-Richtlinien-Schreiben (IKTSRS). Do they contain an explicit open-source or reuse check? A request to the Staatsministerium für Digitales or a Landtag question would be needed.",
+    "The 'IT-Strategie von 2004' / 'IuK-Landesstrategie' (Ministerrat 2005) with the open-source tie-break preference cited in Drs. 18/12196: no published text found; is it still in force and has it been replaced by a current state IT strategy?",
+    "Explanatory memorandum (Begründung zu Art. 3 Abs. 4) of the BayDiG bill, Landtag Drs. 18/19572: not retrieved; needed to establish what 'offene Software' means and how 'wirtschaftlich und zweckmäßig' is to be assessed. Art. 3 Abs. 4 has not been the subject of any court decision identified (not searched in case-law databases).",
+    "Outcome of Landtag motion Drs. 19/12618 (24 June 2026) and of the budget amendments Drs. 19/830 and Drs. 19/10617 on an open-source funding title: not verified.",
+    "Whether a statutory basis for the announced 'zentraler kommunaler IT-Dienstleister' (Zukunftskommission #Digitales Bayern 5.0) exists or is pending, and what it says on software choice; only the announcement and questions in the Landtag were seen.",
+    "München: Sitzungsvorlage number of the IT strategy resolution of 19 Nov 2020; plenary adoption of the Digitalisierungsstrategie 2026 (V 01537); whether IT project approvals contain the comply-or-explain justification; the audit report of the Bayerischer Kommunaler Prüfungsverband 2019 behind the resolution of 25 Nov 2021.",
+    "Nürnberg, Augsburg, Regensburg, Ingolstadt, Würzburg, Fürth, Erlangen: only web searches were run, no council information system was searched directly; no own open-source or software-assessment rule was identified. Nürnberg's digital strategy (council decision of October 2019 according to a search snippet) was not opened.",
+    "Coalition agreement CSU/FREIE WÄHLER 2023-2028 ('Freiheit und Stabilität'): not opened; whether it contains an open-source commitment is unverified.",
+    "Art. 1 Abs. 4 BayDiG limits the federal EGovG in Bavaria to execution of federal law on behalf of the Bund; this supports the reading that § 16a EGovG does not reach Bavarian authorities in ordinary administration, but the point was not researched in commentary or case law."
+  ],
+  "searched": [
+    "gesetze-bayern.de (BAYERN.RECHT): BayDiG full text; BayHO Art. 7; VV-BayHO zu Art. 7; IKTSRBek (BayVV_2003_4_D_11173); AKDB-Satzung (BayVwV101445)",
+    "verkuendung-bayern.de: BayMBl. 2026 Nr. 601 (Aufhebung der IKTSRBek)",
+    "bayern.landtag.de (documents found via web search): Drs. 18/5507, 18/12196, 18/16599, 18/19552 (question 71), 18/22922, 18/29090, 19/830, 19/3076, 19/6862, 19/9179, 19/9192 (question 28), 19/9404 (question 51), 19/9694, 19/9712, 19/9785, 19/10008, 19/10041, 19/10617, 19/12618; plenary minutes 68th sitting 28.01.2026",
+    "bayern.de: Digitalplan Bayern (PDF); idee.bayern.de: brochure 'Zentrale IT-Dienste' of the state IT service centre",
+    "orh.bayern.de: Jahresbericht 2020 Kurzfassungen (TNr. 11); Jahresbericht 2026 (keyword search open source / Lizenz: nothing relevant)",
+    "risi.muenchen.de (Ratsinformationssystem München): documents 6344672, 6533228, 6596679, 6901417, 6930773, 6976084, 7546873, 8146941, 8386485, 8403804, 10028210; opensource.muenchen.de (principles, use, usability analysis, in-house development, OSPO)",
+    "Web searches: 'Bayern Open Source Staatsregierung Landtag Drucksache offene Software Art. 3 Abs. 4 BayDiG'; 'BayITR BayITS IT-Richtlinien bayerische Staatsverwaltung EVB-IT'; 'Digitalplan Bayern Open Source'; 'München Stadtrat Beschluss Public Money Public Code'; 'Nürnberg OR Augsburg OR Regensburg Stadtrat Beschluss Open Source Strategie'; 'Stadt Nürnberg Digitalisierungsstrategie Open Source'; 'Bayerischer Oberster Rechnungshof Softwarelizenzen'; 'Bayerischer Landtag Antrag 2026 digitale Souveränität Open Source'; 'IKTSRBek 2026 Neufassung'; 'München Koalitionsvertrag 2026 Open Source'; 'Koalitionsvertrag CSU Freie Wähler 2023-2028 Open Source'; 'VV-BayHO Zu Art. 7'; 'AKDB Satzung; zentraler kommunaler IT-Dienstleister Bayern'; 'Staatsministerium für Digitales souveräner Arbeitsplatz 2026'"
+  ],
+  "could_not_read": [
+    {
+      "url": "Bayern.Recht im Bayerischen Behördennetz (BayITS-01 … BayITS-21, BayITR-01 … BayITR-09, IKTSRS)",
+      "tried": "Not on the public internet: IKTSRBek Nr. 2 and BayMBl. 2026 Nr. 601 state that the texts are provided only inside the authorities' network. Only the public list of titles was read."
+    },
+    {
+      "url": "https://www.stmd.bayern.de/wp-content/uploads/2022/01/Entwurf_Digitalgesetz.pdf",
+      "tried": "curl with browser User-Agent: HTTP 404. Landtag copy of the bill Drs. 18/19572 not located: https://www1.bayern.landtag.de/lisp/dokanz?ID=77820 returned HTTP 503; guessed file names under ElanTextAblage_WP18/Drucksachen/Basisdrucksachen/0000012000/ returned 404 or other documents. web.archive.org not tried."
+    },
+    {
+      "url": "https://orh.bayern.de/mam/aktuelles/medieninformationen/aktuell/20-11_-_softwarelizenzmanagement_in_der_staatsverwaltung.pdf",
+      "tried": "curl on orh.bayern.de and www.orh.bayern.de: HTTP 404. The same press summary was read in the Kurzfassungen PDF of the 2020 annual report; the full text of TNr. 11 was not read."
+    },
+    {
+      "url": "https://www.bayern.landtag.de/www/ElanTextAblage_WP19/Drucksachen/Folgedrucksachen/0000006500/0000006698.pdf",
+      "tried": "Guessed location of the Landtag decision on Drs. 19/9712: HTTP 404. The rejection was instead read in the plenary minutes of 28.01.2026."
+    },
+    {
+      "url": "https://www.bayern.de/pdf/printpdf.php?id=193934",
+      "tried": "curl: HTTP 200 but empty page body (also ids 167202 and 180743); possible government press releases on digital sovereignty, content unknown."
+    },
+    {
+      "url": "https://idee.bayern.de/digitalisierung/zukunftskommission%5CAktuelle_Ergebnisse_Zukunftskommission.pdf",
+      "tried": "curl: HTTP 200, 54 kB, but pdftotext produced no text file (not a readable PDF as delivered); results of the Zukunftskommission #Digitales Bayern 5.0 not read."
+    },
+    {
+      "url": "https://www.csu.de/common/download/Koalitionsvertrag_2023_Freiheit_und_Stabilitaet.pdf",
+      "tried": "Not opened (party-hosted document, found only as a search lead); content on open source unverified."
+    }
+  ],
+  "verification_report": "Checked 2026-12-28: all 18 instruments have a verdict (confirmed 13, corrected 5, unverifiable 0). Corrections: BayDiG Bayernserver is Art. 39 not Art. 40; IKTSRBek status is still in force on 2026-12-28 (repeal effective 31 Dec 2026); ORH item is the Ergaenzungsband zum Jahresbericht 2020; Munich OSS resolution Antrag number 14-20 / A 00566; Munich coalition agreement printed pp. 20-21 = PDF pp. 21-22; VV-BayHO NKU in Nrn. 10-13. Summary and practice checked against the instruments and the cached Landtag answers (Drs. 18/5507, 19/3076, 19/6862, 19/9179, 19/10008, plenary minutes 28.01.2026): no contradictions found. Not verified: outcome of Drs. 19/12618, plenary decision on the Munich 2026 digital strategy, later updates of the Digitalplan, content of the internal BayITS/BayITR texts, practice claims about opensource.muenchen.de (Nutzbarkeitsanalyse) and the 2023 IT-Referat reply (risi 8146941) were not re-read. The file is complete as far as inspected; its open_questions and could_not_read lists remain valid."
+}

@@ -1,0 +1,61 @@
+{
+ "task": "subv-DE-nordrhein-westfalen",
+ "items": [
+  {
+   "id": "DE-NW-LT-18-17139",
+   "status": "confirmed",
+   "note": "Opened Drucksache 18/17139 (16.12.2025, CDU/SPD/Grüne Entschließungsantrag zum InfoSiG NRW): all quoted passages exact. Plenarprotokoll 18/113 p. 147: accepted by CDU, Grüne, SPD, FDP; AfD abstained; no opposition. In-force date 2025-12-17 = adoption date."
+  },
+  {
+   "id": "DE-NW-EGOVG",
+   "status": "corrected",
+   "note": "Opened consolidated PDF (valid from 17.7.2025; Ausfertigung 8.7.2016). §§ 1 Abs. 2, 20, 21 Abs. 4 Nr. 4, 22 Abs. 1-3 (Nr. 6), 24 Abs. 1-2, 26 Abs. 1 confirmed; last amendment GV. NRW. 2025 S. 618 confirmed. Correction: § 4 Abs. 3 says files sent to citizens/businesses 'sollen' use 'offene und standardisierte Dateiformate' (open file formats, not open source); added to provision."
+  },
+  {
+   "id": "DE-NW-LHO-7",
+   "status": "confirmed",
+   "note": "Opened recht.nrw.de page (Gültig ab 1.4.2026 bis 31.12.2026) and the 1.1.-31.3.2026 PDF: § 7 Abs. 1-2 verbatim; citation OK. MB.NRW 2026 Nr. 94 opened: 4th amendment of VV LHO of 6.6.2022 (MBl. NRW. S. 445) by Runderlass MF of 10.4.2026, published 21.4.2026; the amendment text seen concerns §§ 70-87 (not § 7); VV zu § 7 content still unread. Note: a separate Runderlass 'Hinweise zur Durchführung von Wirtschaftlichkeitsuntersuchungen' (MBl. NRW. 2021 S. 15) exists on recht.nrw.de and was not read."
+  },
+  {
+   "id": "DE-NW-ITNRW-SATZUNG",
+   "status": "confirmed",
+   "note": "Opened recht.nrw.de PDF (Ausfertigung/gültig ab 1.3.2021; MBl. NRW. 2021 S. 48): § 1 (Landesbetrieb under § 14a LOG + § 26 LHO), § 2 Nr. 1, 2, 6, 8 d/g, § 8 Abs. 2, § 9 (refers § 22 Abs. 3 Nr. 6, Abs. 1-2 EGovG) all as stated; no 'Open Source'/'Interoperabilität' in text."
+  },
+  {
+   "id": "DE-NW-DNRW-6",
+   "status": "confirmed",
+   "note": "Opened recht.nrw.de PDF (Ausfertigung 25.10.2016, Fassung gültig ab 19.2.2022, no end date): § 1 Abs. 1 (errichtet zum 1.1.2017), § 6 Abs. 1-4 as quoted; no open-source/Quellcode wording. 'In-house style without tender' is the file's own inference from the public-law contract basis, not statutory wording."
+  },
+  {
+   "id": "DE-NW-KOAV-2022",
+   "status": "confirmed",
+   "note": "Wayback capture (28.11.2023 redirect of /web/2023/) reachable HTTP 200; live URL 404 re-checked 28.12.2026. Text (PDF created 23.6.2022) opened: lines 3698-3704, 3715-3717, 3719-3724 and 2831-2833 match quotes exactly (Quellcode/OpenSource sentence is about LOGINEO). Source is a secondary (party-site) copy, not government site; provision notes this."
+  },
+  {
+   "id": "DE-NW-LT-18-5407",
+   "status": "corrected",
+   "note": "Opened Drucksache 18/5407 (15.8.2023, CDU/Grüne Antrag) and PlBPr 18/39 (23.8.2023): all quotes exact; referral with votes of all groups confirmed. Correction: referral was to the Ausschuss für Bauen, Wohnen und Digitalisierung (federführend) AND the Ausschuss für Heimat und Kommunales; added. Final committee vote still not verified (status pending kept)."
+  },
+  {
+   "id": "DE-NW-OSS-PLATTFORM-2021",
+   "status": "confirmed",
+   "note": "Opened land.nrw.de press release (16.3.2021, MWIDE): wording on Austauschplattform, BMI + Baden-Württemberg cooperation, minister quote and 'digitale Souveränität' match. The page text was complete (the earlier 'truncated' remark was unnecessary); current status of an NRW platform instance remains unestablished."
+  },
+  {
+   "id": "DE-NW-DO-MEMO-2021",
+   "status": "corrected",
+   "note": "Opened Drucksache 18828-20-E5 (dated 19.1.2021, groups Grüne, CDU, Die Linke+, SPD; APOD 28.1.2021) and Vorlage 21874-21: Nr. 4 bullet quote, 'digitale Souveränität ... obligatorisch' and Roadmap bullet exact. Correction: the claimed council decision date 11.2.2021 appears in none of the documents read; in_force_from set to null, citation and provision reworded (Ratsbeschluss on 18828-20 + E5 is confirmed by 21874-21, date unverified). The motion mainly mandates a Roadmap; the OSS line is one of its 2025 objectives."
+  },
+  {
+   "id": "DE-NW-DO-KOORD-2022",
+   "status": "confirmed",
+   "note": "Opened Vorlage 23758-22 (11.11.2022; Rat 15.12.2022 Beschluss): Beschlussvorschlag (1 Planstelle E 13), Begründung (memorandum, Potenzialanalyse 25185-22, OSS strategy with standardised criteria), task list quotes and 'Public Money - Public Code' all match. Only a proposal; council vote not verified (in_force_from null; status in-force rests on an unverified adoption)."
+  },
+  {
+   "id": "DE-NW-DO-DSS-2026",
+   "status": "confirmed",
+   "note": "Opened dortmund.de newsroom reports (2.10.2026: Rat on 1 October, unanimous, strategy for digital sovereignty, open standards/interfaces/open source 'berücksichtigt'; 11.9.2026 announcement: criterion in procurement, OSS 'weiterhin infrage', 'verbindlichen Orientierungsrahmen') - all quotes exact. Strategy text and Drucksache number not read (as the file says); the 'binding' framing is the city's own press wording."
+  }
+ ],
+ "summary": "2026-12-28, task subv-DE-nordrhein-westfalen. 11 instruments checked against the official texts (Landtag PDFs, recht.nrw.de consolidated texts, land.nrw, Dortmund council documents and newsroom, Wayback copy of the coalition agreement): confirmed 8, corrected 3, unverifiable 0. Corrections: EGovG § 4 Abs. 3 (open file formats) added to provision; Drucksache 18/5407 was also co-referred to the Ausschuss für Heimat und Kommunales; Dortmund memorandum council-decision date 11.2.2021 not found in any source, in_force_from set to null. Summary and practice checked against Drucksachen 17/2830, 18/4350, 18/17139, 18/17822: consistent. Not verified: committee outcome of 18/5407, adoption of Dortmund 23758-22, text of the 2026 Dortmund strategy, VV zu § 7 LHO. File is complete for the instruments it contains; coverage of other cities and Land circulars remains open (see open_questions)."
+}

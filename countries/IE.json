@@ -2,55 +2,42 @@
   "code": "IE",
   "name": "Ireland",
   "status": "agent-draft",
-  "last_verified": "2026-12-05",
+  "last_verified": "2026-12-27",
   "categories": [
     "C"
   ],
-  "summary": "Ireland has no statute or circular identified that requires a comparative assessment, reuse check or open-source priority before buying software. What exists is a prior-approval gate: under Circular 14/2021 digital and ICT initiatives of Civil and Public Service bodies are reviewed by the Digital Government Oversight Unit (DGOU) in the Office of the Government CIO before procurement, and the predecessor Circular 02/16 also required prior approval for ICT spend of EUR 25,000 or more and use of build-to-share and centrally established frameworks unless exempted. The text of Circular 14/2021 itself could not be opened, so its exact tests remain unverified.",
+  "summary": "No Irish statute, regulation or circular was identified that requires a comparative assessment of proprietary and open-source options, a reuse search or an open-source priority before buying software; a ministerial reply of 8 December 2026 to a direct parliamentary question on the point cited no such rule. What exists is a prior-approval gate: under Circular 14/2021 (applies from 1 July 2021, supersedes Circular 02/2016) every new digital or ICT initiative above EUR 25,000, and any initiative departing from Government strategy or central shared services and frameworks, needs specific approval from the Digital Government Oversight Unit (DGOU) before procurement documents are published, with costs assessed on a total cost of ownership basis and Peer Review above EUR 2 million. Preliminary market consultation is optional (Reg. 40 of S.I. 284/2016) and encouraged by circular and guidelines; lock-in and exit are addressed only in non-binding 2025 cloud guidance.",
   "existing_entry_check": {
     "verdict": "confirmed",
-    "notes": "Circular 14/2021 exists (gov.ie page: published and effective 18 August 2021, Department of Public Expenditure, NDP Delivery and Reform) and the OGCIO page confirms DGOU review of new digital and ICT initiatives with online (eDGOU) submission by each body's liaison officer. The row's claim of 'evaluation and governance review' is consistent with the OGCIO description (fit with government policy and strategies, governance for delivery) but the circular text was not read, so 'evaluation' of alternatives, reuse or OSS is not verified; nothing found says it requires them. Minor discrepancy: the OGCIO page says the circular applies from 1 July 2021, the gov.ie circular page says effective 18 August 2021.",
+    "notes": "The full text of Circular 14/2021 (ref. DPE 034/010/2021, PDF on assets.gov.ie) was read on 2026-12-27. The row is accurate: Part 1 sets up DGOU oversight and section 5 lists the 'DGOU Evaluation Criteria' (strategy alignment, engagement with OGCIO on Build to Share and common platforms, quality of the business case and value for money, commonalities with other bodies, governance and risk); Part 2 is the governance-focused Peer Review. The evaluation is of strategic fit, business case and governance, not a comparison of proprietary and open-source options: the circular does not mention open source. The date discrepancy is resolved: the circular 'applies from 1 July 2021' (Part 1, s. 2) and was published on gov.ie on 18 August 2021. A reviewer may wish to add the EUR 25,000 threshold, the total-cost-of-ownership rule (s. 6) and 'before publication of any procurement documents' to the row, but no correction is required.",
     "proposed_text": null
   },
   "instruments": [
     {
       "id": "IE-C14-2021",
       "title": "Circular 14/2021 - Arrangements for Oversight of Digital and ICT-related Initiatives in the Civil and Public Service",
-      "citation": "DPENDR Circular 14/2021, 18 August 2021",
+      "citation": "Department of Public Expenditure and Reform, Circular 14/2021 (ref. DPE 034/010/2021); applies from 1 July 2021, published 18 August 2021",
       "type": "policy",
       "binding": "binding-central-only",
       "status": "in-force",
-      "in_force_from": "2021-08-18",
+      "in_force_from": "2021-07-01",
       "url": "https://www.gov.ie/en/department-of-public-expenditure-infrastructure-public-service-reform-and-digitalisation/circulars/142021-arrangements-for-oversight-of-digital-and-ict-related-initiatives-in-the-civil-and-public-service/",
       "official_language": "en",
-      "consulted": "2026-12-05",
-      "provision": "Revised arrangements for oversight of digital, IT and telecommunications projects, initiatives, systems and infrastructures in the Civil and Public Service. Only the landing page (title, date, one-line description, via a web-archive copy) was read; the circular PDF could not be opened. Its thresholds, tests and any reuse/OSS content are therefore not verified."
+      "consulted": "2026-12-27",
+      "provision": "Full text read (PDF: https://assets.gov.ie/static/documents/142021.pdf). Supersedes Circular 02/2016. Part 1, s. 2: applies from 1 July 2021 to all digital and ICT initiatives funded by voted or otherwise centrally administered funds; covers vote-holding or centrally funded Public Service Bodies and non-commercial state bodies with an annual administrative budget of EUR 5 million or more and annual digital/ICT expenditure of EUR 100,000 or more; smaller non-commercial agencies are overseen by the parent Department. S. 3: each body nominates a DGOU Liaison Officer (Principal Officer level or higher). S. 4: Start and End of Year submissions via the eDGOU system; s. 4.2: 'specific approval' must be sought for all new initiatives that may exceed EUR 25,000 (excluding VAT and internal staff costs), for any initiative that proposes not to follow a current strategy or policy (including not using designated initiatives or infrastructures, centralised shared or managed services, data-sharing enablers, procurement toolkits or frameworks) irrespective of amount, and for significant variations; requests must be submitted 'prior to any government decision, the publication of any procurement documents, or otherwise committing to the project'; 'retrospective approval ... will not be considered'; the business case is requested in most cases; above EUR 2 million only approval in principle is given, subject to Peer Review. S. 5 'DGOU Evaluation Criteria': strategy alignment, engagement with OGCIO on 'Build to Share' and common platforms, quality of the business case and value for money, 'commonalities' with other organisations, compliance with circulars including use of central procurement frameworks, governance and capacity. S. 6: costs calculated 'on a total cost of ownership basis' over the contract lifetime or five years. S. 1: failure to apply the circular may lead to specific approval arrangements; non-compliance with conditions may lead to sanction being revoked. Part 2: Peer Review, DGOU-managed for projects of EUR 5 million or more (5-year or lifetime cost), self-managed between EUR 2 and 5 million, with milestones including 'Procurement Stage (Pre Go to Market)'. The circular does not mention open source, licences, reuse of code, lock-in or exit."
     },
     {
       "id": "IE-OGCIO-DGOU",
       "title": "OGCIO - Digital Oversight (DGOU) page",
-      "citation": "Office of the Government Chief Information Officer, gov.ie/ogcio.gov.ie",
+      "citation": "Office of the Government Chief Information Officer, ogcio.gov.ie (published 14 July 2021, last update 31 May 2024)",
       "type": "guideline",
       "binding": "soft-law",
       "status": "in-force",
       "in_force_from": null,
       "url": "https://www.ogcio.gov.ie/en/corporate-pages/policy/digital-oversight/",
       "official_language": "en",
-      "consulted": "2026-12-05",
-      "provision": "DGOU reviews new digital and ICT initiatives proposed by Civil and Public Service bodies under Circular 14/21 (page states it applies from 1 July 2021), checking fit with government policy and strategies and that governance supports delivery. Each body has a liaison officer; requests go through the online eDGOU system. Peer Review applies to initiatives of significant scale, risk or strategic importance, aligned with the Public Spending Code. The page gives no numeric thresholds and does not mention open source or reuse."
-    },
-    {
-      "id": "IE-C02-2016",
-      "title": "Circular 02/16 - Arrangements for Digital and ICT-related Expenditure in the Civil and Public Service",
-      "citation": "DPER Circular 02/16, 21 April 2016",
-      "type": "policy",
-      "binding": "binding-central-only",
-      "status": "in-force",
-      "in_force_from": "2016-01-01",
-      "url": "https://circulars.gov.ie/pdf/circular/per/2016/02.pdf",
-      "official_language": "en",
-      "consulted": "2026-12-05",
-      "provision": "Applied from 1 January 2016 to ICT spend from Voted Funds; superseded DoF Circulars 2/09 and 2/11. Para 5: prior specific approval each year for new ICT expenditure or initiatives that may exceed EUR 25,000, and for any spend, irrespective of amount, that does not follow a current strategy or policy, including not using designated initiatives, centralised shared or managed services, data-sharing enablers or procurement toolkits/frameworks; requests must precede the procurement and retrospective approval is not granted. Sourcing arrangements require using centrally established frameworks or build-to-share applications unless formally exempted, and OGP leading or advising on commercial aspects. Whether Circular 14/2021 formally replaced it was not confirmed (status is therefore shown as in-force provisionally)."
+      "consulted": "2026-12-27",
+      "provision": "Re-opened 2026-12-27, unchanged: DGOU oversees new digital/ICT initiatives of Civil and Public Service bodies under Circular 14/21, 'which applies from 1 July 2021', to ensure alignment with Government policy and good governance; Peer Review for initiatives of significant scale, risk or strategic importance; requests for approval are made online via eDGOU by each body's liaison officer. No thresholds, no mention of open source or reuse. The OGCIO publications list (27 items) contains no DGOU decisions, statistics or templates."
     },
     {
       "id": "IE-SI284-2016",
@@ -62,41 +49,228 @@
       "in_force_from": "2016-04-18",
       "url": "https://www.irishstatutebook.ie/eli/2016/si/284/made/en/print",
       "official_language": "en",
-      "consulted": "2026-12-05",
-      "provision": "Made to give effect to Directive 2014/24/EU; deemed in operation from 18 April 2016 (Reg. 1(2)). Reg. 40: contracting authority 'may' conduct preliminary market consultations (permissive, with safeguards in Reg. 41 on prior involvement). Reg. 42: technical specifications lay down required characteristics; may specify whether transfer of IPR is required (42(3)); equal access, no unjustified obstacles to competition (42(6)); formulated by performance/functional terms or by reference to standards (42(7)). Reg. 67(2): most economically advantageous tender on price or cost using a cost-effectiveness approach incl. life-cycle costing; Reg. 68 life-cycle costing. 'Made' version read; later amendments were not checked."
+      "consulted": "2026-12-27",
+      "provision": "Re-opened 2026-12-27. Gives effect to Directive 2014/24/EU; deemed in operation from 18 April 2016 (Reg. 1(2)). Reg. 40(1): before commencing a procurement procedure a contracting authority 'may conduct market consultations' (permissive); Reg. 41 safeguards on prior involvement of candidates. Reg. 42: technical specifications (equal access, no unjustified obstacles to competition, performance/functional terms or standards; may address transfer of intellectual property rights). Reg. 67: award on the most economically advantageous tender, identified on price or cost using a cost-effectiveness approach including life-cycle costing; Reg. 68: life-cycle costing. Amendment check: the Irish Statute Book chronological table of 2016 statutory instruments (updated to 14 December 2026) lists only S.I. No. 203 of 2017 as amending S.I. 284/2016, and only Regs. 57(1), (2), (7), 72(4) and 76(4); Regs. 40-42 and 67-68 are unamended. No Irish procurement Act has replaced the regulations."
+    },
+    {
+      "id": "IE-C05-2023",
+      "title": "Circular 05/2023 - Initiatives to assist SMEs in Public Procurement, s. 3.1 (Preliminary Market Consultations)",
+      "citation": "Department of Public Expenditure, NDP Delivery and Reform, Circular 05/2023, 28 March 2023 (replaces Circular 10/2014)",
+      "type": "policy",
+      "binding": "binding-central-only",
+      "status": "in-force",
+      "in_force_from": "2023-03-28",
+      "url": "https://www.gov.ie/en/department-of-public-expenditure-infrastructure-public-service-reform-and-digitalisation/circulars/circular-05-2023-initiatives-to-assist-smes-in-public-procurement/",
+      "official_language": "en",
+      "consulted": "2026-12-27",
+      "provision": "Full text read (PDF: https://assets.gov.ie/static/documents/circular-05-2023-initiatives-to-assist-smes-in-public-procurement.pdf). 'Applies to all public sector bodies from date of publication.' S. 3.1: contracting authorities 'may wish to consider, on a case-by-case basis, undertaking preliminary market consultations prior to tendering' to understand the range of goods and services available, market developments, commercial models, the competitive landscape and SME capabilities; consultations may be one-to-one or by a Request for Information on eTenders; records must be kept and information given must be made available to all potential tenderers. Permissive: no duty to consult, no software-specific content."
+    },
+    {
+      "id": "IE-OGP-GUIDELINES-2023",
+      "title": "Public Procurement Guidelines for Goods and Services, Version 3 (paras 67-72, 87-88)",
+      "citation": "Office of Government Procurement, Version 3 issued October 2023 (gov.ie page last updated 15 April 2025)",
+      "type": "guideline",
+      "binding": "soft-law",
+      "status": "in-force",
+      "in_force_from": null,
+      "url": "https://www.gov.ie/en/office-of-government-procurement/publications/public-procurement-guidelines-for-goods-and-services/",
+      "official_language": "en",
+      "consulted": "2026-12-27",
+      "provision": "Read (PDF: https://assets.gov.ie/static/documents/OGP_Public_Procurement_Guidelines_2023_WEB.pdf). Para 67: the contracting authority 'should first establish if there is a clear business need ... by making a business case'. Para 68: authorities should check whether OGP has an existing or planned central arrangement and, if it is not used, 'document the reasons why as set out in Circular 16/2013'. Paras 69-72: the 2016 Regulations 'explicitly allow' preliminary market consultation; the process and information received 'should be clearly recorded in writing' and the pre-market phase must not extend into the tender. Paras 87-88: contracts above EUR 25,000 awarded without a competitive process are reported annually to the Comptroller and Auditor General under Circular 40/2002. The guidelines still list Circular 02/2016 among ICT circulars and do not cite Circular 14/2021; they contain nothing on open source or software reuse. The OGP page 'Preliminary Market Consultations' (last updated 4 February 2026) states: 'There is no legal requirement for a PMC to be carried out for every procurement.'"
+    },
+    {
+      "id": "IE-C16-2013",
+      "title": "Circular 16/13 - Revision of arrangements concerning the use of Central Contracts put in place by the National Procurement Service",
+      "citation": "Department of Public Expenditure and Reform, Circular 16/13, 28 September 2013 (replaces Circular 06/12)",
+      "type": "policy",
+      "binding": "binding-central-only",
+      "status": "in-force",
+      "in_force_from": "2013-09-28",
+      "url": "https://circulars.gov.ie/pdf/circular/per/2013/16.pdf",
+      "official_language": "en",
+      "consulted": "2026-12-27",
+      "provision": "Full text read. Para 2: 'it is Government policy that public bodies, where possible, should make use of all such central arrangements'. Para 4: 'Where public bodies do not utilise central procurement frameworks they should be in a position to provide a value for money justification', which must take into account the full cost of running a competition. A comply-or-explain rule on the use of central frameworks (including ICT frameworks), not on software choice. Treated as in force because the 2023 OGP Guidelines (para 68) still rely on it."
+    },
+    {
+      "id": "IE-CLOUD-ADVICE-2025",
+      "title": "Cloud Computing Advice Note - 2025 Update",
+      "citation": "Office of the Government Chief Information Officer, V 1.0, original October 2019, last updated May 2025 (published 21 May 2025)",
+      "type": "guideline",
+      "binding": "soft-law",
+      "status": "in-force",
+      "in_force_from": "2025-05-21",
+      "url": "https://www.gov.ie/en/department-of-public-expenditure-infrastructure-public-service-reform-and-digitalisation/publications/cloud-computing-advice-note-2025/",
+      "official_language": "en",
+      "consulted": "2026-12-27",
+      "provision": "Read (PDF: https://assets.gov.ie/static/documents/Cloud_Computing_Advice_Note_2025_-_PDF.pdf). S. 4: public service organisations 'should take a cloud-first approach' for all new systems; cloud-first 'does not mean cloud-only'; each organisation should have a cloud strategy and cloud operating model. S. 5: 'the decisions reached to use or not use cloud for particular applications or systems (with supporting business case and/or reasons) should be documented and retained'; s. 5.1: solutions are to be assessed 'in a total cost of ownership value for money context' with a risk-based assessment. Governance section: an 'exit strategy' covering change of provider, data at the provider being left and continuity while switching. Advice, not a mandate; the note does not mention open source."
+    },
+    {
+      "id": "IE-OGP-CLOUD-2025",
+      "title": "Cloud Services Procurement Guidance Note - 2025 Update",
+      "citation": "Office of Government Procurement, first issued February 2021, last updated May 2025 (gov.ie page published 21 May 2025)",
+      "type": "guideline",
+      "binding": "soft-law",
+      "status": "in-force",
+      "in_force_from": "2025-05-21",
+      "url": "https://www.gov.ie/en/office-of-government-procurement/publications/cloud-services-procurement-guidance-note-2025-update/",
+      "official_language": "en",
+      "consulted": "2026-12-27",
+      "provision": "Read (PDF: https://assets.gov.ie/static/documents/OGP_Cloud_Services_Procurement_Guidance_Note_-_May_2025.pdf). S. 2.4 'Pre-Market Engagement': public service bodies 'are encouraged to engage with the market prior to drafting their tender documentation', most transparently by publishing a Pre-Market Consultation on eTenders, whose output informs the solution assessment. Commercial section: bodies 'should also consider the potential effect of lock-in to a specific CSP' and weigh long-term discounts against 'commercial lock-in'. CCT.5 'Contract Termination and Exit Management': an exit management plan agreed and reviewed with the provider; the sample contract includes clause 27 'Exit Management' (exit assistance period, exit services without additional charges, data return and deletion) and a contractual and commercial checklist. High-level guidance and templates, not binding; open source appears only incidentally (components in PaaS)."
     },
     {
       "id": "IE-CG2030",
-      "title": "Connecting Government 2030 - A Digital and ICT Strategy for Ireland's Public Service (2022)",
-      "citation": "Government of Ireland, 2022",
+      "title": "Connecting Government 2030 - A Digital and ICT Strategy for Ireland's Public Service",
+      "citation": "Government of Ireland / Department of Public Expenditure and Reform, March 2022",
       "type": "policy",
       "binding": "policy",
       "status": "in-force",
       "in_force_from": null,
-      "url": "https://interoperable-europe.ec.europa.eu/sites/default/files/inline-files/OSS%20Country%20Intelligence%20Report%20Ireland%202024_0.pdf",
+      "url": "https://www.gov.ie/en/department-of-public-expenditure-infrastructure-public-service-reform-and-digitalisation/publications/connecting-government-2030-a-digital-and-ict-strategy-for-irelands-public-service/",
       "official_language": "en",
-      "consulted": "2026-12-05",
-      "provision": "Known only through the EU Open Source Observatory country report (secondary source): the strategy replaces the Public Service ICT Strategy (2015) and eGovernment Strategy 2017-2030, and is the only element of Irish digital-government strategy that refers directly to open source, in the context of GovStack and digital building blocks 'embracing an open-source approach'. The strategy text itself was not opened; the URL given is the secondary report."
+      "consulted": "2026-12-27",
+      "provision": "Strategy text read (PDF: https://assets.gov.ie/static/documents/connecting-government-2030-a-digital-and-ict-strategy-for-irelands-public-service-e7a3.pdf). Replaces the Public Service ICT Strategy and the eGovernment Strategy 2017-2020 (OGCIO strategies page). The single reference to open source: supports will include 'a standard ecosystem of digital building blocks embracing an open-source approach, as appropriate; and using innovation procurement in the sourcing of digital solutions'. The strategy 'will continue to develop the Build to Share programme' (shared infrastructure and common applications provided centrally by OGCIO) and commits to 'seek to develop procurement solutions, which fully comply with EU legislation, to enable easier access for new market entrants'. No obligation on buyers; no reuse or comparative-assessment rule."
+    },
+    {
+      "id": "IE-DIGITAL-AI-2030",
+      "title": "Digital Ireland - Connecting our People, Securing our Future (National Digital and AI Strategy 2030)",
+      "citation": "Government of Ireland / Department of the Taoiseach, 18 February 2026",
+      "type": "policy",
+      "binding": "policy",
+      "status": "in-force",
+      "in_force_from": "2026-02-18",
+      "url": "https://www.gov.ie/en/department-of-the-taoiseach/campaigns/digital-ireland-connecting-our-people-securing-our-future/",
+      "official_language": "en",
+      "consulted": "2026-12-27",
+      "provision": "Full report searched (PDF: https://assets.gov.ie/static/documents/5e511b3a/National_Digital_and_AI_Strategy_2030.pdf). Target: 100% of key public services digitalised and 90% consumed online by 2030. 'Procuring AI in the Public Service': engagement with public bodies and the AI market 'to determine the feasibility of establishing a central procurement arrangement', building on the cloud procurement guidance note; bodies procuring AI systems 'will be encouraged' to integrate security, resilience and data protection at design stage. Notes that Ireland signed the Declaration for European Digital Sovereignty (November 2025) and (footnote 5) that, in line with the D9+ Ministerial Declaration of March 2025, it 'has supported calls for increasing the EU's digital competitiveness and tech sovereignty in an open manner'. The report contains no occurrence of 'open source' or 'open-source' and no lock-in, reuse or pre-purchase evaluation rule for software."
+    },
+    {
+      "id": "IE-NPPS-2026",
+      "title": "Procuring for Our Future: National Public Procurement Strategy 2026-2030",
+      "citation": "Office of Government Procurement / Department of Public Expenditure, Infrastructure, Public Service Reform and Digitalisation, published 5 August 2026",
+      "type": "policy",
+      "binding": "policy",
+      "status": "in-force",
+      "in_force_from": "2026-08-05",
+      "url": "https://www.gov.ie/en/office-of-government-procurement/publications/procuring-for-our-future-national-public-procurement-strategy-2026-2030/",
+      "official_language": "en",
+      "consulted": "2026-12-27",
+      "provision": "Strategy read (PDF: https://assets.gov.ie/static/documents/621ffc7d/20260805_National_Public_Procurement_Strategy_2026-2030_WEB_3.pdf). Ireland's first national procurement strategy, aimed at all public service bodies, 51 actions under five pillars. Action A1.10: the Department to develop supports for public buyers on 'preliminary market engagement and feedback', commencing Q1 2027, by end of Q2 2027. The strategy has no action on open source, software reuse, lock-in or digital sovereignty; it states that the OGP will draft any national legislation arising from the revision of the EU procurement directives."
+    },
+    {
+      "id": "IE-PQ-2026-12-08",
+      "title": "Dáil Éireann, Written Answers, Questions Nos. 282-284 [86877/26, 86876/26, 86875/26] - Departmental Contracts",
+      "citation": "Dáil Éireann Official Report, written answers of 8 December 2026, Minister for Public Expenditure, Infrastructure, Public Service Reform and Digitalisation",
+      "type": "other",
+      "binding": "policy",
+      "status": "in-force",
+      "in_force_from": null,
+      "url": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-12-08/writtens/mul@/main.xml",
+      "official_language": "en",
+      "consulted": "2026-12-27",
+      "provision": "Official record read (Oireachtas open data, section dbsect_265). Question 282 asked 'whether any procurement rule requires public bodies to assess whether existing open-source software or recognised digital public goods meet their needs before tendering for a new digital system; and to specify the rule or confirm that no such requirement exists'. The grouped reply names no such rule: it states that the EU framework 'expressly permits preliminary market consultation', that developers of open-source solutions may take part in market engagement where a contracting authority conducts it, that 'responsibility for identifying requirements and conducting preliminary market engagement rests with individual contracting authorities', that neither the Department nor the OGP operates a centralised route to demonstrate digital tools before specifications are set and that there are 'currently no plans' to establish one. Question 281 (spending on open-source software 2020-2026 and examples of good open-source procurement) received a deferred reply under Standing Order 52(1)(b). A parliamentary reply is evidence of the Government's position, not a source of law."
+    },
+    {
+      "id": "IE-PQ-2026-10-06",
+      "title": "Dáil Éireann, Written Answers, Questions Nos. 164 and 166 [70044/26, 70040/26] - Departmental Policies",
+      "citation": "Dáil Éireann Official Report, written answers of 6 October 2026, Minister for Public Expenditure, Infrastructure, Public Service Reform and Digitalisation",
+      "type": "other",
+      "binding": "policy",
+      "status": "in-force",
+      "in_force_from": null,
+      "url": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-06/writtens/mul@/main.xml",
+      "official_language": "en",
+      "consulted": "2026-12-27",
+      "provision": "Official record read (sections dbsect_158 and dbsect_160). Asked whether future ICT procurement frameworks will include explicit evaluation criteria on European providers, open-source solutions, interoperability, vendor lock-in and cloud sovereignty, the Minister replied that the OGP runs 11 central ICT arrangements, that 'the Office of Government Procurement does not set IT policy or strategy which are the responsibilities of individual IT units, including whether open-source solutions may or may not be suitable', that 'interoperability requirements are incorporated into Office of Government Procurement tenders where appropriate' and that lock-in and data sovereignty are addressed in the Cloud Services Procurement Guidance Note. Question 164: Ireland engages with the EU Technological Sovereignty Package of 3 June 2026 (including the EU Open Source Strategy) and keeps policy and guidance under review; no national measure announced. Question 165 (classification of workloads needing EU hosting or enhanced exit provisions): deferred reply."
+    },
+    {
+      "id": "IE-DAIL-2026-07-07",
+      "title": "Dáil Éireann, Priority Question No. 2 [51706/26] - Public Procurement Contracts (central framework for renewal of a single vendor's software licences)",
+      "citation": "Dáil Éireann Official Report, debate of 7 July 2026, Minister of State at the Department of Public Expenditure, Infrastructure, Public Service Reform and Digitalisation",
+      "type": "other",
+      "binding": "policy",
+      "status": "in-force",
+      "in_force_from": null,
+      "url": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-07-07/debate/mul@/main.xml",
+      "official_language": "en",
+      "consulted": "2026-12-27",
+      "provision": "Official record read (section dbsect_24). On the tender for a new central framework for renewal of one vendor's software licences and associated services (estimated value EUR 750 million to EUR 1 billion, as stated by the questioner citing an earlier ministerial reply): 'All framework agreements commence with a pre-market engagement'; the tender was prepared over eight months with a structured pre-market consultation; 'matters of concern were raised by an interested party' and 'the OGP determined it was prudent to cancel the competition'; the existing framework runs to September 2027 and a new tender is intended 'as early as is feasible'. Asked twice in supplementary questions whether open-source or European alternatives had been examined, the Minister of State did not say that they had, answering that 'the framework is only for the renewal of [the vendor's] licences' and presupposes an existing agreement. Evidence of practice: this renewal framework was scoped on the installed base, and the record describes no comparison of alternatives (an inference from one debate, not a general finding)."
+    },
+    {
+      "id": "IE-CAG-V9-2023",
+      "title": "Appropriation Account 2023 - Vote 9 Office of the Revenue Commissioners (statement on internal financial control: non-compliance with procurement rules)",
+      "citation": "Comptroller and Auditor General, Appropriation Accounts 2023, published 2024",
+      "type": "audit",
+      "binding": "soft-law",
+      "status": "in-force",
+      "in_force_from": null,
+      "url": "https://www.audit.gov.ie/en/find-report/publications/2024/vote-9-office-of-the-revenue-commissioners.pdf",
+      "official_language": "en",
+      "consulted": "2026-12-27",
+      "provision": "Read. The Accounting Officer's statement, published in the audited account, reports 68 non-competitive contracts in the annual Circular 40/2002 return and lists among non-compliant contracts 'one contract for the provision of software licences with a value of EUR 37,507 ... deemed non-compliant as a direct award to a supplier', with a formal procurement process promised for the renewal. This is a self-declaration within audited accounts, not a finding of the Comptroller and Auditor General on software choice. It illustrates the only systematic ex-post disclosure channel: the Circular 40/2002 return on non-competitive awards above EUR 25,000. Further audit-side material is in the project's audit observatory (audit/data/jurisdictions/IE.json)."
+    },
+    {
+      "id": "IE-IG-2023",
+      "title": "Infrastructure Guidelines (replacing the Public Spending Code capital appraisal requirements)",
+      "citation": "Department of Public Expenditure, NDP Delivery and Reform, collection published 21 December 2023 (page last updated 23 December 2026)",
+      "type": "guideline",
+      "binding": "binding-central-only",
+      "status": "in-force",
+      "in_force_from": null,
+      "url": "https://www.gov.ie/en/department-of-public-expenditure-infrastructure-public-service-reform-and-digitalisation/collections/infrastructure-guidelines/",
+      "official_language": "en",
+      "consulted": "2026-12-27",
+      "provision": "Collection page read; the guideline PDFs were not read. The Infrastructure Guidelines set the value-for-money rules for evaluation, planning and management of public investment projects and 'replace the Public Spending Code requirements for capital expenditure' (December 2019 guide); they apply to all public bodies and bodies receiving Exchequer capital funding. Relevance: Circular 14/2021 states that it 'complements the requirements of the Public Spending Code' and does not alter them, so ICT investments that count as capital expenditure may also be subject to the appraisal stages of these guidelines (an inference: the guideline PDFs were not read). The page notes that Circular 08/2026 (February 2026) changed the major-project requirements and thresholds. Whether those stages contain anything specific to software was not checked."
+    },
+    {
+      "id": "IE-LG-DIGITAL-2030",
+      "title": "Digital Local Government: Working for Everyone - Ireland's Local Government Digital and ICT Strategy 2030",
+      "citation": "County and City Management Association (named on the cover; the Local Government Management Agency is named in the text as an implementing body), undated web edition (localgov.ie file path dated 2024-09; action timeline starts January 2024)",
+      "type": "policy",
+      "binding": "policy",
+      "status": "in-force",
+      "in_force_from": null,
+      "url": "https://localgov.ie/sites/default/files/2024-09/digital-ict-strategy_2024_2030_web_final-compressed.pdf",
+      "official_language": "en",
+      "consulted": "2026-12-27",
+      "provision": "Read. Sector-wide strategy for the city and county councils (not a rule of any single authority). Commitments 30, 31, 34 and 38: 'share solutions across local government by putting in place digital and ICT capabilities that can be reused', seek the best commercial agreements as a sector, 'share and reuse technology' with the wider public service, and continue shared services and shared technology. Case study 'Build to Share': an approach to developing digital systems, governance structures and 'a way of showcasing solutions that local authorities can use if they wish to'. Voluntary; the text contains no occurrence of 'open source', no approval gate and no pre-purchase evaluation duty.",
+      "level": "local"
+    },
+    {
+      "id": "IE-C02-2016",
+      "title": "Circular 02/16 - Arrangements for Digital and ICT-related Expenditure in the Civil and Public Service",
+      "citation": "DPER Circular 02/16, 21 April 2016",
+      "type": "policy",
+      "binding": "binding-central-only",
+      "status": "repealed",
+      "in_force_from": "2016-01-01",
+      "url": "https://circulars.gov.ie/pdf/circular/per/2016/02.pdf",
+      "official_language": "en",
+      "consulted": "2026-12-27",
+      "provision": "Re-opened 2026-12-27 (PDF still served). Superseded: Circular 14/2021 states 'This Circular supersedes Department of Public Expenditure and Reform Circular 02/2016'. Applied from 1 January 2016; itself superseded Department of Finance Circulars 2/09 and 2/11. It required prior approval for ICT expenditure of EUR 25,000 or more and use of centrally established frameworks or a 'build to share application unless an exemption has been formally given'. The 2021 circular kept the EUR 25,000 threshold and turned the build-to-share and framework rules into approval triggers and evaluation criteria."
     }
   ],
   "analysis": {
-    "scope_and_addressees": "Circular 14/2021 is addressed to the Civil and Public Service (departments, offices and, via their parents, state bodies). The 2016 predecessor covered all ICT spend from Voted Funds by vote-holders and by non-commercial state agencies with administrative budget of EUR 5m or more and ICT spend of EUR 100,000 or more, with parent departments overseeing smaller bodies. The scope and thresholds of the 2021 circular were not verified.",
-    "core_obligation": "Before commencing a procurement or committing spend, a body must obtain approval for the digital/ICT initiative through its liaison officer and the DGOU (eDGOU). Under the 2016 circular, approval was also needed for any initiative that did not use designated shared services, build-to-share applications or central frameworks. No step requiring a comparison of proprietary and open-source options, or a reuse search of other public bodies' software, was identified in the texts read.",
-    "binding_force": "Circulars are Department of Public Expenditure instruments binding within central government administration (not statute); non-compliance is a matter of Accounting Officer accountability and withheld approval, not a legal sanction under procurement law. Connecting Government 2030 is policy. S.I. 284/2016 is binding law but contains no OSS or reuse rule.",
-    "justification_and_exceptions": "The 2016 circular states that retrospective approval will not be granted and that formal exemption is needed to depart from central frameworks or build-to-share. Exception and justification content of the 2021 circular is not verified.",
-    "oversight_and_enforcement": "DGOU in the OGCIO (DPENDR) reviews and approves; Peer Review for large or risky initiatives; Office of the Comptroller and Auditor General and internal audit may review submissions (2016 circular). OGP leads or advises on commercial aspects of ICT procurement under the 2016 circular. No published DGOU decisions were found.",
-    "interplay_with_procurement_law": "S.I. 284/2016 transposes Directive 2014/24/EU: market consultation is optional (Reg. 40), technical specifications must be non-discriminatory and may address IPR transfer (Reg. 42), and life-cycle costing is available in award (Regs. 67-68). The circular gate operates upstream of and alongside these rules; no link between them on OSS was found. Amendments to the 2016 regulations since 'made' were not checked (a new procurement act reform may also be relevant).",
-    "regional_and_local_level": "Local authorities and the wider public sector are covered by the circular only to the extent the circular reaches them; sector-specific arrangements (e.g. local government shared services) were not researched.",
-    "practice_and_evidence": "The EU OSOR 2024 report notes growth in OSS use since 2019 and that Ireland has no formal national OSS policy (per a secondary summary); published DGOU assessments were not found. Evidence of application is thus absent, not negative."
+    "scope_and_addressees": "Circular 14/2021 applies to all digital and ICT initiatives funded by voted or otherwise centrally administered funds: all vote-holding or centrally funded Public Service Bodies, and non-commercial state bodies with an annual administrative budget of EUR 5 million or more and annual digital/ICT expenditure of EUR 100,000 or more; for smaller non-commercial agencies the parent Department must organise oversight (Part 1, s. 2). Commercial state bodies are outside its scope, as a ministerial reply of 7 July 2026 confirmed for the national railway company. Local authorities are not named and are not vote holders.\n\nThe procurement rules (S.I. 284/2016) bind every contracting authority; Circular 05/2023 applies to all public sector bodies; the OGP Guidelines and the 2025 cloud notes address all public service bodies as guidance.",
+    "core_obligation": "Before 'any government decision, the publication of any procurement documents, or otherwise committing to the project', a body in scope must obtain DGOU 'specific approval' through its liaison officer and the eDGOU system for (a) every new digital or ICT initiative that may exceed EUR 25,000 excluding VAT and internal staff costs, (b) any initiative, whatever its cost, that will not follow Government strategy or will not use designated infrastructures, centralised shared or managed services, data-sharing enablers or central procurement frameworks, and (c) significant variations (Circular 14/2021, s. 4.2). A business case is normally requested; costs must be calculated on a total cost of ownership basis over the contract lifetime or five years (s. 6). Projects above EUR 2 million get approval in principle only and enter Peer Review, DGOU-managed from EUR 5 million (Part 2).\n\nThe DGOU criteria include engagement with OGCIO on Build to Share and common platforms and 'commonalities' with other organisations (s. 5), which is a shared-service and reuse-of-central-platforms test. No text read requires a comparison of proprietary and open-source options, a search of other bodies' software, or publication of code. Under procurement guidance a business case comes first and central OGP arrangements must be checked (OGP Guidelines paras 67-68); market consultation is optional.",
+    "binding_force": "The oversight gate rests on a departmental circular, binding inside the central administration through the Accounting Officer system, not on statute. Its consequences are administrative: 'specific approval arrangements' for a non-compliant body and revocation of sanction where conditions or the Peer Review are not respected (Circular 14/2021, s. 1). Circular 16/13 and Circular 05/2023 have the same nature. S.I. 284/2016 is binding law (the separate review-procedure regulations were not examined) but contains no open-source, reuse or evaluation rule. The cloud advice and cloud procurement notes, the OGP Guidelines and the three strategies (Connecting Government 2030, Digital Ireland 2026, National Public Procurement Strategy 2026-2030) are guidance or policy.",
+    "justification_and_exceptions": "Specific approval is not required for existing projects approved when new, or for recurring business-as-usual expenditure that maintains existing services (s. 4.2), so licence and support renewals of installed systems would normally fall outside a fresh DGOU evaluation (an inference from the text; DGOU practice is not public); s. 6 only asks bodies to compare the total cost of ownership of an upgrade or replacement with continued maintenance and to return to the market 'as appropriate'. Retrospective approval is excluded. Departures from the Peer Review need Accounting Officer approval and notification to internal audit (Part 2, s. 4).\n\nTwo comply-or-explain rules exist, neither on open source: a body that does not use a central procurement framework must be able to give a value-for-money justification (Circular 16/13, para 4; OGP Guidelines para 68), and a proposal not to use central shared services needs DGOU approval whatever its value. The 2025 cloud advice note asks that decisions to use or not use cloud be documented and retained with the business case or reasons.",
+    "oversight_and_enforcement": "The DGOU in the Office of the Government Chief Information Officer (now in the Department of Public Expenditure, Infrastructure, Public Service Reform and Digitalisation) evaluates and approves, and may consult the Department's expenditure divisions; Peer Review Groups give a red/amber/green opinion at milestones including the pre-market procurement stage. The Office of Government Procurement issues guidance and central frameworks but, by the Minister's statement of 6 October 2026, 'does not set IT policy or strategy', which is left to each body's IT unit, 'including whether open-source solutions may or may not be suitable'. The Comptroller and Auditor General receives the annual Circular 40/2002 returns on non-competitive awards above EUR 25,000 and audits the accounts in which non-compliant contracts are declared.\n\nNo published DGOU decision, statistic or template was found, and no judgment of the Irish courts or decision of the competition authority applying these rules to software choice was identified (searches of 27 December 2026; absence of evidence, not a negative finding).",
+    "interplay_with_procurement_law": "S.I. 284/2016 gives effect to Directive 2014/24/EU in wording close to the Directive: Reg. 40 makes preliminary market consultation optional ('may'), Reg. 41 guards against distortion, Reg. 42 governs technical specifications and Regs. 67-68 allow life-cycle costing; the only amendment since 2016 (S.I. 203/2017) does not touch these provisions. Circular 05/2023 s. 3.1 and the OGP Guidelines (paras 69-72) encourage consultation case by case, and the OGP states that there is no legal requirement to hold one. The 2026 procurement strategy only plans buyer supports on preliminary market engagement by mid-2027.\n\nThe DGOU gate sits upstream: approval must precede publication of procurement documents, and the circular's total-cost-of-ownership rule mirrors life-cycle costing at award stage. Lock-in and exit are treated only in the non-binding OGP cloud procurement note (lock-in considerations, exit management plan, sample exit clause). No instrument links the approval gate to an open-source or reuse test.",
+    "regional_and_local_level": "Ireland is a unitary state without regions holding legislative powers; the sub-national tier is 31 city and county councils. No council-level rule, strategy or resolution on open source, software reuse or pre-purchase software evaluation was identified (web searches on 27 December 2026 for Dublin, Cork and other councils and for the local-government sector; council minutes were not searched systematically).\n\nThe sector has a common, voluntary strategy, 'Digital Local Government: Working for Everyone' (Local Government Digital and ICT Strategy 2030), which commits councils to share and reuse solutions and describes a sectoral Build to Share model 'that local authorities can use if they wish to'; it does not mention open source and creates no approval gate. Circular 14/2021 does not name local authorities; whether any of their centrally funded ICT projects go through the DGOU was not established. A secondary source (the 2024 OSOR country report) reports an open-source web content platform developed by a partnership of councils in Ireland and the United Kingdom and used by councils in both countries; this was not verified on official pages.",
+    "practice_and_evidence": "Comparative assessments and non-reuse or non-open-source justifications are not published: DGOU submissions, business cases and approvals are internal (eDGOU), and nothing on the OGCIO or gov.ie pages opened contains them. What is published is (a) pre-market consultations on eTenders, for example the OGP consultation on AI systems, governance and training announced on 17 February 2026, and (b) declarations of non-competitive or non-compliant contracts in audited accounts, for example a EUR 37,507 direct award of software licences in the 2023 account of Vote 9.\n\nParliamentary records of 2026 show the practice. On 7 July 2026 the Minister of State told the Dáil that the tender for a new central framework for renewal of one vendor's software licences had been cancelled after an interested party raised concerns, and did not indicate that alternatives had been examined: the framework 'is only for the renewal' of existing licences. On 8 December 2026 a question asking the Minister to specify any rule requiring an open-source assessment before tendering, or to confirm that none exists, was answered without naming any such rule, by reference to optional preliminary market consultation and to proportionate selection criteria (Circular 05/2023); a question on departmental open-source spending received a deferred reply. A secondary source (EU Open Source Observatory country report 2024, prepared for the Commission by an external contractor) refers to 'the lack of formal recognition of OSS as a digital priority in Ireland'; the primary texts read are consistent with that."
   },
   "open_questions": [
-    "Obtain and read the PDF of Circular 14/2021 (circulars.gov.ie or gov.ie download) to verify scope, thresholds, any comparative/reuse/shared-service test, exceptions and whether it supersedes Circular 02/16.",
-    "Resolve date discrepancy: 1 July 2021 (OGCIO) vs 18 August 2021 (gov.ie).",
-    "Check amendments to S.I. 284/2016 and any new public procurement legislation in 2025-2026.",
-    "Read Connecting Government 2030 and any Build to Share / reuse guidance on OGCIO pages; check OGP ICT frameworks and the Public Spending Code for options-appraisal rules.",
-    "Confirm current department name (DPENDR) and whether DGOU published guidance or decisions."
+    "Circular 14/2021: the eDGOU templates, the 'further guidance' on Peer Review announced in Part 2 s. 4 and the 'specific project categories' notified to liaison officers are not public; they would show whether reuse, open-source or exit questions are asked in practice. Tried: OGCIO digital-oversight and publications pages, gov.ie search. Next step: a records request to the Department or a parliamentary reply.",
+    "Deferred replies to Dáil Questions No. 281 of 8 December 2026 (departmental spending on open-source software; examples of open-source procurement) and No. 165 of 6 October 2026 (classification of workloads needing EU hosting or enhanced exit provisions) were not found in the official record; check the Oireachtas record for the replies when issued.",
+    "oireachtas.ie debate pages returned HTTP 405 with a CAPTCHA on 2026-12-27; the official record was read instead through the Oireachtas open data XML (data.oireachtas.ie) and the questions API. The human-readable pages (e.g. https://www.oireachtas.ie/en/debates/question/2026-12-08/282/) need a browser check.",
+    "Circular 40/2002 (non-competitive awards above EUR 25,000 reported to the Comptroller and Auditor General) was read only as described in the OGP Guidelines paras 87-88 and in the 2023 Vote 9 account; open the circular text itself.",
+    "Infrastructure Guidelines: only the collection page was read. Check the business-case and options-appraisal guides for ICT or software-specific content, and whether a separate rule covers current (non-capital) ICT expenditure.",
+    "Local level: verify on official council or sector pages the reported shared use of an open-source web platform by councils, and whether any council (Dublin City, Cork City, others) has adopted an open-source or reuse policy; council minutes were not searched. Establish whether local-authority ICT projects funded centrally fall under Circular 14/2021.",
+    "Case law and decisions: no Irish court judgment or competition-authority decision on software technical specifications, brand-specific licence tenders or the DGOU gate was found by web search; a search of courts.ie judgments was not possible within this session's limits.",
+    "Follow the re-issue of the cancelled central framework tender for software-licence renewals (current framework runs to September 2027), the national legislation announced for the revised EU procurement directives, and the buyer supports on preliminary market engagement due by Q2 2027 (National Public Procurement Strategy, action A1.10).",
+    "Health sector and other large buyers have their own digital governance; not researched."
   ],
-  "confidence": "low",
+  "confidence": "medium",
   "sources": [
     "IE1",
     "IE2"
@@ -107,21 +281,182 @@
       "type": "Legislation",
       "title": "S.I. No. 284/2016 - European Union (Award of Public Authority Contracts) Regulations 2016",
       "url": "https://www.irishstatutebook.ie/eli/2016/si/284/made/en/print",
-      "consulted": "2026-12-05"
+      "consulted": "2026-12-27"
     },
     {
       "id": "IE4",
       "type": "Circular",
-      "title": "DPER Circular 02/16 - Arrangements for Digital and ICT-related Expenditure",
+      "title": "DPER Circular 02/16 - Arrangements for Digital and ICT-related Expenditure (superseded by Circular 14/2021)",
       "url": "https://circulars.gov.ie/pdf/circular/per/2016/02.pdf",
-      "consulted": "2026-12-05"
+      "consulted": "2026-12-27"
     },
     {
       "id": "IE5",
       "type": "Secondary",
       "title": "EU OSOR - Open Source Software Country Intelligence Report: Ireland 2024",
       "url": "https://interoperable-europe.ec.europa.eu/sites/default/files/inline-files/OSS%20Country%20Intelligence%20Report%20Ireland%202024_0.pdf",
-      "consulted": "2026-12-05"
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "IE6",
+      "type": "Circular",
+      "title": "Circular 14/2021 - full text (PDF, ref. DPE 034/010/2021)",
+      "url": "https://assets.gov.ie/static/documents/142021.pdf",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "IE7",
+      "type": "Legislation",
+      "title": "Irish Statute Book - Chronological table of statutory instruments 2016, Nos. 251-300 (amendments to S.I. 284/2016; updated to 14 December 2026)",
+      "url": "https://www.irishstatutebook.ie/isbc/si2016_251-300.html",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "IE8",
+      "type": "Circular",
+      "title": "Circular 05/2023 - Initiatives to assist SMEs in Public Procurement (PDF)",
+      "url": "https://assets.gov.ie/static/documents/circular-05-2023-initiatives-to-assist-smes-in-public-procurement.pdf",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "IE9",
+      "type": "Guidance",
+      "title": "OGP - Public Procurement Guidelines for Goods and Services, Version 3, October 2023 (PDF)",
+      "url": "https://assets.gov.ie/static/documents/OGP_Public_Procurement_Guidelines_2023_WEB.pdf",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "IE10",
+      "type": "Guidance",
+      "title": "OGP - Preliminary Market Consultations (page, last updated 4 February 2026)",
+      "url": "https://www.gov.ie/en/office-of-government-procurement/publications/preliminary-market-consultations/",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "IE11",
+      "type": "Circular",
+      "title": "Circular 16/13 - Use of Central Contracts put in place by the National Procurement Service",
+      "url": "https://circulars.gov.ie/pdf/circular/per/2013/16.pdf",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "IE12",
+      "type": "Guidance",
+      "title": "OGCIO - Cloud Computing Advice Note, 2025 Update (PDF)",
+      "url": "https://assets.gov.ie/static/documents/Cloud_Computing_Advice_Note_2025_-_PDF.pdf",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "IE13",
+      "type": "Guidance",
+      "title": "OGP - Cloud Services Procurement Guidance Note, May 2025 (PDF)",
+      "url": "https://assets.gov.ie/static/documents/OGP_Cloud_Services_Procurement_Guidance_Note_-_May_2025.pdf",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "IE14",
+      "type": "Strategy",
+      "title": "Connecting Government 2030: A Digital and ICT Strategy for Ireland's Public Service (PDF, March 2022)",
+      "url": "https://assets.gov.ie/static/documents/connecting-government-2030-a-digital-and-ict-strategy-for-irelands-public-service-e7a3.pdf",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "IE15",
+      "type": "Strategy",
+      "title": "Digital Ireland - National Digital and AI Strategy 2030 (PDF, 18 February 2026)",
+      "url": "https://assets.gov.ie/static/documents/5e511b3a/National_Digital_and_AI_Strategy_2030.pdf",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "IE16",
+      "type": "Strategy",
+      "title": "Procuring for Our Future: National Public Procurement Strategy 2026-2030 (PDF, 5 August 2026)",
+      "url": "https://assets.gov.ie/static/documents/621ffc7d/20260805_National_Public_Procurement_Strategy_2026-2030_WEB_3.pdf",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "IE17",
+      "type": "Parliamentary record",
+      "title": "Dáil Éireann, written answers 8 December 2026, Questions 281-284 (Oireachtas open data XML)",
+      "url": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-12-08/writtens/mul@/main.xml",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "IE18",
+      "type": "Parliamentary record",
+      "title": "Dáil Éireann, written answers 6 October 2026, Questions 164-166 (Oireachtas open data XML)",
+      "url": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-06/writtens/mul@/main.xml",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "IE19",
+      "type": "Parliamentary record",
+      "title": "Dáil Éireann, debate 7 July 2026, Priority Question 2 (Oireachtas open data XML)",
+      "url": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-07-07/debate/mul@/main.xml",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "IE20",
+      "type": "Parliamentary record",
+      "title": "Dáil Éireann, written answers 7 July 2026, Question 206 (scope of Circular 14/2021; Oireachtas open data XML)",
+      "url": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-07-07/writtens/mul@/main.xml",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "IE21",
+      "type": "Audit",
+      "title": "Comptroller and Auditor General - Appropriation Account 2023, Vote 9 Office of the Revenue Commissioners",
+      "url": "https://www.audit.gov.ie/en/find-report/publications/2024/vote-9-office-of-the-revenue-commissioners.pdf",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "IE22",
+      "type": "Guidance",
+      "title": "Infrastructure Guidelines (collection page)",
+      "url": "https://www.gov.ie/en/department-of-public-expenditure-infrastructure-public-service-reform-and-digitalisation/collections/infrastructure-guidelines/",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "IE23",
+      "type": "Strategy",
+      "title": "Digital Local Government: Working for Everyone - Local Government Digital and ICT Strategy 2030",
+      "url": "https://localgov.ie/sites/default/files/2024-09/digital-ict-strategy_2024_2030_web_final-compressed.pdf",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "IE24",
+      "type": "Official page",
+      "title": "OGCIO - Build to Share (page, last update 30 July 2025)",
+      "url": "https://www.ogcio.gov.ie/en/corporate-pages/policy/build-to-share/",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "IE25",
+      "type": "Official page",
+      "title": "OGCIO - Strategies (page, last update 31 May 2024)",
+      "url": "https://www.ogcio.gov.ie/en/corporate-pages/policy/strategies/",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "IE26",
+      "type": "Press release",
+      "title": "Minister of State welcomes Pre Market Engagement on AI Systems, Governance, and Training (17 February 2026)",
+      "url": "https://www.gov.ie/en/department-of-public-expenditure-infrastructure-public-service-reform-and-digitalisation/press-releases/minister-of-state-welcomes-pre-market-engagement-on-ai-systems-governance-and-training-to-support-future-public-service-digitalisation/",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "IE27",
+      "type": "Press release",
+      "title": "Ireland signs Declaration for European Digital Sovereignty (18 November 2025)",
+      "url": "https://www.gov.ie/en/department-of-enterprise-tourism-and-employment/press-releases/ireland-signs-declaration-for-european-digital-sovereignty/",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "IE28",
+      "type": "Official page",
+      "title": "Cloud Computing Resources (gov.ie, 21 May 2025)",
+      "url": "https://www.gov.ie/en/department-of-public-expenditure-infrastructure-public-service-reform-and-digitalisation/publications/cloud-computing-resources/",
+      "consulted": "2026-12-27"
     }
   ]
 }

@@ -1,0 +1,293 @@
+{
+ "country": "DE",
+ "unit": "Hamburg",
+ "consulted": "2026-12-27",
+ "instruments": [
+  {
+   "id": "DE-HH-VWDIG-9",
+   "title": "Hamburgisches Verwaltungsdigitalisierungsgesetz (HmbVwDiG), § 9 Open Source",
+   "citation": "Art. 1 of the Gesetz für die Digitale Verwaltung der Freien und Hansestadt Hamburg und zur Änderung weiterer Gesetze of 19 November 2024, HmbGVBl. 2024 Nr. 33 (29 November 2024), S. 575-578",
+   "type": "statute",
+   "binding": "binding",
+   "status": "in-force",
+   "in_force_from": "2024-11-30",
+   "url": "https://www.luewu.de/wp-content/uploads/2025/08/GVBL_HH_2024-33.pdf",
+   "provision": "§ 9, two sentences: 'Bei der Einführung neuer informationstechnischer Lösungen für die Abwicklung von Verwaltungsaufgaben durch Behörden im Sinne des § 2 Absatz 1 Satz 1 wird Open-Source-Software als solche mindestens gleichwertig mit Software, deren Quellcode nicht öffentlich zugänglich ist oder deren Lizenz die Verwendung, Weitergabe und Veränderung einschränkt, in die Auswahl aufgenommen. Die Berücksichtigung anderer Wertungskriterien bleibt unberührt.' This is an equal-consideration rule (*mindestens gleichwertig*), not a priority rule as in the federal § 16a EGovG. Addressees: only the *Behörden der Freien und Hansestadt Hamburg* (§ 2 Abs. 1 Satz 1), not the supervised public-law legal persons of § 2 Abs. 1 Satz 2; § 2 Abs. 2 excludes among others the Rechnungshof, schools, the police in its enforcement tasks, prosecution, the Vergabekammern and most Anstalten and Stiftungen. Text read in the gazette issue as distributed by the gazette's printer and publisher (imprint: 'Herausgegeben von der Behörde für Justiz und Verbraucherschutz ... Druck, Verlag und Ausgabestelle Lütcke & Wulff'); the consolidated version on landesrecht-hamburg.de could not be read (JavaScript application), so later amendments are not excluded. The Mantelgesetz has no entry-into-force article; 30 November 2024 is inferred from the day after promulgation and from the transitional rule it inserts as § 95a HmbVwVfG ('vor dem 30. November 2024 begonnenen ... Verwaltungsverfahren').",
+   "official_language": "de",
+   "consulted": "2026-12-27",
+   "level": "region",
+   "unit": "Hamburg",
+   "verified": {
+    "date": "2026-12-28",
+    "verdict": "corrected",
+    "note": "Re-read HmbGVBl. 2024 Nr. 33 (29.11.2024) myself: Art. 1 HmbVwDiG, § 9 text quoted verbatim and correct (S. 577); § 2 Abs. 1 Satz 1/2 and Abs. 2 exclusions (Rechnungshof, Schulen/Prüfungen, Staatsanwaltschaften, Polizei vollzugspolizeilich, Vergabekammern, Anstalten/Stiftungen except HPA, Stadtreinigung, Friedhoefe, Studierendenwerk) correct. Mantelgesetz has no in-force clause for Art. 1; 30.11.2024 inferred from § 95a HmbVwVfG (confirmed). Corrected page range: Art. 1 runs S. 575-578 (not 575-577). Amendments since promulgation not verifiable (consolidated database unreadable)."
+   }
+  },
+  {
+   "id": "DE-HH-VWDIG-BEGR",
+   "title": "Senate bill and explanatory memorandum for the HmbVwDiG ('Digitalisierungspaket 2024'), Begründung zu § 9",
+   "citation": "Mitteilung des Senats an die Bürgerschaft, Bürgerschaft der Freien und Hansestadt Hamburg, Drucksache 22/15763 of 9 July 2024",
+   "type": "other",
+   "binding": "soft-law",
+   "status": "in-force",
+   "in_force_from": null,
+   "url": "https://www.buergerschaft-hh.de/parldok/dokument/87927",
+   "provision": "Legislative materials (not binding, interpretive aid). Zu § 9: the authorities of the *Kernverwaltung* are to consider software with open source code 'als mindestens gleichwertig im Beschaffungsvorgang'; the rule ensures that open-source solutions 'nicht deshalb außer Betracht bleiben, weil es sich um Open Source handelt'; no licence type is prescribed. It takes up the Senate's *Hybrid-Strategie* (Drs. 22/8827) and the 2020 coalition agreement, and refers to § 4 Abs. 3 OZG. 'Da kein Vorrangverhältnis besteht, erfolgt die Auswahlentscheidung weiterhin auf der Grundlage von weiteren Bewertungskriterien' (technical feasibility, *Wirtschaftlichkeit*, accessibility, usability, data protection, information security). No duty to migrate existing solutions (*Bestandsschutz*). In-house open-source development, possibly with the Dataport *Trägerländer*, is called useful in selected fields but is not prescribed. '§ 9 ist auch dann anzuwenden, wenn kein Vergabeverfahren durchgeführt wird.' The overview part of the Drucksache still numbers the provision as § 8 (and shared infrastructure as § 13).",
+   "official_language": "de",
+   "consulted": "2026-12-27",
+   "level": "region",
+   "unit": "Hamburg",
+   "verified": {
+    "date": "2026-12-28",
+    "verdict": "confirmed",
+    "note": "Drs. 22/15763 of 09.07.24 (Mitteilung des Senats, Digitalisierungspaket 2024) opened at the cited URL (38 pages): Zu § 9 quotes (mindestens gleichwertig im Beschaffungsvorgang, nicht deshalb außer Betracht, kein Vorrangverhältnis, Bestandsschutz, no licence type, in-house development, § 4 Abs. 3 OZG, Hybrid-Strategie Drs. 22/8827, Koalitionsvertrag 2020, § 9 also applies without Vergabeverfahren) all verified; overview part numbers it § 8 and shared infrastructure § 13 (verified). Zu § 8 Abs. 4 Wirtschaftlichkeit und Sparsamkeit verified. Pages 1-24 cited."
+   }
+  },
+  {
+   "id": "DE-HH-VWDIG-8-14",
+   "title": "Hamburgisches Verwaltungsdigitalisierungsgesetz (HmbVwDiG), § 8 (Ende-zu-Ende-Digitalisierung, föderale Mitnutzung) and § 14 (Gemeinsam genutzte Infrastrukturen und Komponenten)",
+   "citation": "Art. 1 of the Act of 19 November 2024, HmbGVBl. 2024 Nr. 33, S. 576-578",
+   "type": "statute",
+   "binding": "binding",
+   "status": "in-force",
+   "in_force_from": "2024-11-30",
+   "url": "https://www.luewu.de/wp-content/uploads/2025/08/GVBL_HH_2024-33.pdf",
+   "provision": "§ 8 Abs. 1 Satz 2: the authority responsible for information technology may set, by *Verwaltungsvorschrift*, the standards for transmitting electronic files and documents. § 8 Abs. 2: when new IT solutions are introduced, services offered electronically are to be handled fully electronically ('Ende-zu-Ende'); such systems 'sollen einen medienbruchfreien Datenaustausch mit anderen Behörden und Gerichten ermöglichen'. § 8 Abs. 3: paras 1-2 bind only the authorities of § 2 Abs. 1 Satz 1 and do not apply where legal provisions conflict, where it is technically impossible, or where the Senate finds by resolution in the individual case 'die Unwirtschaftlichkeit oder das Vorliegen sonstiger wichtiger Gründe'. § 8 Abs. 4 (reuse by design): IT systems developed on behalf of those authorities 'sollen für eine Mitnutzung durch Behörden von Bund, Ländern und Kommunen geeignet sein'; cost reimbursement is left to the individual case. § 14: the IT authority may provide IT infrastructures and components centrally for shared use (Abs. 1) and may lay down general rules for their use by *Verwaltungsvorschrift* (Abs. 2). The memorandum (Drs. 22/15763, zu § 8 Abs. 4) adds that the principles of *Wirtschaftlichkeit und Sparsamkeit* remain unaffected. No duty to search a catalogue or to reuse existing software before buying was found in the Act.",
+   "official_language": "de",
+   "consulted": "2026-12-27",
+   "level": "region",
+   "unit": "Hamburg",
+   "verified": {
+    "date": "2026-12-28",
+    "verdict": "confirmed",
+    "note": "HmbGVBl. 2024 Nr. 33 S. 576-578 re-read: § 8 Abs. 1-4 and § 14 Abs. 1-2 match the summary (Abs. 3 exceptions, Senate Beschluss, Abs. 4 Mitnutzung, Kostenerstattung im Einzelfall). Memorandum remark on Wirtschaftlichkeit (Drs. 22/15763) not re-checked here. Later amendments not verifiable."
+   }
+  },
+  {
+   "id": "DE-HH-ITSG",
+   "title": "Gesetz zur Gewährleistung der digitalen Souveränität der Freien und Hansestadt Hamburg (Hamburgisches IT-Souveränitätsgesetz – HmbITSG)",
+   "citation": "Act of 20 December 2022, HmbGVBl. 2023 Nr. 1 (10 January 2023), S. 2-3",
+   "type": "statute",
+   "binding": "binding",
+   "status": "in-force",
+   "in_force_from": "2023-01-11",
+   "url": "https://www.luewu.de/wp-content/uploads/2025/08/GVBL_HH_2023-1.pdf",
+   "provision": "Three sections and an annex. § 1: purpose is to guarantee 'die digitale Souveränität der öffentlichen Verwaltung' and thereby its capacity to act; data-protection law and § 74 Landeshaushaltsordnung remain unaffected. § 2: definitions of *Fachverfahren*, *Fachanwendung* and *IT-Betrieb* (running a data-centre infrastructure including 'systemnaher Software'). § 3: contracts of Hamburg's *Behörden und Ämter* for the *IT-Betrieb* of the Fachverfahren and Fachanwendungen listed in the annex, 'deren Einsatz für die Ausübung hoheitlicher Aufgaben unverzichtbar ist', are to be awarded exclusively to public-law legal persons that meet the conditions of § 108 GWB in relation to the contracting body, unless operated by state bodies themselves; this does not apply to operation within cooperations with other Länder, the Federation or the EU. The annex lists fields (justice, internal security, elections, statistics, residents' registration, schools, personnel, among others). The Act governs who may operate sensitive systems (an operations and hosting rule); it contains no rule on open-source software, licences or source code. No entry-into-force clause in the text read; 11 January 2023 is the day after promulgation (inferred). Later amendments not checked in the consolidated database (unreadable). The Digitalstrategie 2025 refers to the Act as a limit on moving Fachverfahren to the cloud.",
+   "official_language": "de",
+   "consulted": "2026-12-27",
+   "level": "region",
+   "unit": "Hamburg",
+   "verified": {
+    "date": "2026-12-28",
+    "verdict": "confirmed",
+    "note": "HmbGVBl. 2023 Nr. 1 (10.1.2023) S. 2-3 re-read: Act of 20.12.2022, §§ 1-3 and Anlage match provision text; no open-source content; no in-force clause (11.1.2023 inferred). Amendments and the Digitalstrategie cross-reference not checked here."
+   }
+  },
+  {
+   "id": "DE-HH-BUE-22-6622",
+   "title": "Bürgerschaft resolution 'Vorteile von Open Source und quelloffener Software nutzen und den verstärkten Einsatz in Hamburg sichtbar machen' and the Senate's first progress report (Hybrid-Strategie)",
+   "citation": "Bürgerschaftliches Ersuchen of 15 December 2021 (Drs. 22/6622), reproduced with the Senate report in Drucksache 22/8827 of 8 July 2022",
+   "type": "policy",
+   "binding": "policy",
+   "status": "in-force",
+   "in_force_from": "2021-12-15",
+   "url": "https://www.buergerschaft-hh.de/parldok/dokument/22/art/Drucksache/num/8827",
+   "provision": "The Bürgerschaft requested the Senate (1) to continue Hamburg's engagement in *quelloffene Software* and open-source software in all parts of the administration, (2) to report yearly from 2022 on development, use and sharing of open-source software with other administrations, (3) to examine initiating or joining suitable platforms for passing on open-source software. Senate report (Anlage 2): 'Die FHH verfolgt dabei eine Hybrid-Strategie. Der Einsatz von Open-Source- und nicht quelloffener, lizenzpflichtiger Software soll sich sinnvoll ergänzen.' Vorbemerkung: whether open source is procured is decided in the individual case 'anhand der Vergabeprozesse, die sicherstellen, dass kein Lizenztyp benachteiligt wird'; tenders mainly assess functional requirements, costs, usability and accessibility, and costs are assessed as 'Vollkosten über einen längeren Nutzungszeitraum (in der Regel 10 Jahre)'. Sharing is framed as passing software on within the administrations of Federation and Länder (reference to the *Kieler Beschlüsse* of 1979 taken up in Hamburg's budget resolution); external publication of code is described as also carrying risks. A parliamentary request is politically, not legally, binding on the Senate.",
+   "official_language": "de",
+   "consulted": "2026-12-27",
+   "level": "region",
+   "unit": "Hamburg",
+   "verified": {
+    "date": "2026-12-28",
+    "verdict": "confirmed",
+    "note": "Drs. 22/8827 of 08.07.22 (Unterrichtung durch die Präsidentin) opened at the cited URL: resolution of 15.12.2021 (Drs. 22/6622) points 1-3 as stated (plus a 4th point: report by 30.06.2022); Vorbemerkung quotes (no Lizenztyp benachteiligt, Vollkosten in der Regel 10 Jahre, Kieler Beschlüsse 1979, risks of external code publication) and the Hybrid-Strategie quote (in Anlage 2) verified. Figures cited in practice (about 40 % operating systems, 70 % middleware, 20 % databases, 146 open-source client products, xPlanBox on gitlab.opencode.de) verified in the same document."
+   }
+  },
+  {
+   "id": "DE-HH-BUE-23-3892",
+   "title": "Bürgerschaft resolution 'Digitale Souveränität und Resilienz der Hamburger Verwaltung – Strategische Prüfung der Einführung von openDesk in die öffentliche Verwaltung'",
+   "citation": "Antrag of the GRÜNE and SPD parliamentary groups, Drucksache 23/3892 of 22 April 2026; adopted by the Bürgerschaft on 6 May 2026 (vorläufiges Beschlussprotokoll, item 41)",
+   "type": "policy",
+   "binding": "policy",
+   "status": "in-force",
+   "in_force_from": "2026-05-06",
+   "url": "https://www.buergerschaft-hh.de/parldok/dokument/23/art/Drucksache/num/3892",
+   "provision": "The Senate is requested (1) to evaluate Schleswig-Holstein's experience with migrating licensed office and mail components to an open-source alternative and its transferability; (2) to carry out 'eine Vergleichsprüfung der Kosten' of the software now used under existing contracts against the expected introduction and operating costs of the open-source suite when operated by Dataport, 'Gesamtkosten über mindestens fünf Jahre (Total Cost of Ownership)'; (3) to draw up a *Bedarfsanalyse* (problems solved, risks, benefits, suitable areas, technical, organisational and legal preconditions, training and change-management needs, functional gaps); (4) to run 'einen kontrollierten Feldversuch (Proof of Concept)' in one area of the administration; (5) to report to the Bürgerschaft by 1 December 2026. The reasoning names lock-in ('langfristige Lock-in-Effekte zu vermeiden'), open standards and *Wechselfähigkeit*, and states that the motion does not aim at an immediate system change. Adopted, per the provisional minutes (https://www.hamburgische-buergerschaft.de/resource/blob/1173058/798c450510bafe0cbff6d79e1b6a2ca6/23-vorl-beschlussprotokoll-06-05-2026-data.pdf), 'mehrheitlich mit den Stimmen der SPD, GRÜNEN, CDU und Linken gegen die Stimmen der AfD'. The product is named here only because it is the subject of the resolution. The Senate's report due on 1 December 2026 was not found.",
+   "official_language": "de",
+   "consulted": "2026-12-27",
+   "level": "region",
+   "unit": "Hamburg",
+   "verified": {
+    "date": "2026-12-28",
+    "verdict": "confirmed",
+    "note": "Drs. 23/3892 of 22.04.26 opened: Antrag of GRÜNE and SPD groups, title and points 1-5 (Schleswig-Holstein evaluation, 5-year TCO comparison, Bedarfsanalyse, PoC, report by 01.12.2026) match; lock-in and Wechselfähigkeit wording and the statement that the motion is not aimed at an immediate switch verified. Provisional Beschlussprotokoll of 6 May 2026 opened: item 41 (Drs. 3892) adopted mehrheitlich with votes of SPD, GRÜNE, CDU and Linke against AfD. Minor: point 5 asks for a report on the state of the examination and progress of the Bedarfsanalyse (not a final report). Follow-up report not checked."
+   }
+  },
+  {
+   "id": "DE-HH-KOAV-2025",
+   "title": "Koalitionsvertrag 2025 (SPD and GRÜNE), chapter 'Finanzen und Verwaltung': open source and digital sovereignty",
+   "citation": "Koalitionsvertrag über die Zusammenarbeit in der 23. Legislaturperiode der Hamburgischen Bürgerschaft, 2025, as published on the Senate's website",
+   "type": "policy",
+   "binding": "policy",
+   "status": "in-force",
+   "in_force_from": null,
+   "url": "https://www.hamburg.de/politik-und-verwaltung/senat/senatsthemen/koalitionsvertrag-2025/finanzen-und-verwaltung-1055584",
+   "provision": "'Öffentlich finanzierte Software sollte, wo möglich, als Open Source transparent entwickelt und öffentlich zugänglich gemacht werden. Viele Unternehmen sind indes auf die Vermarktung ihres geistigen Eigentums durch lizenzgeschützte Software angewiesen. Es werden Initiativen entwickelt, die für die öffentliche Verwaltung als Kundin auch hier mit Open Source vergleichbare Transparenz herstellt.' And: 'Darüber hinaus fördern wir Open Source, eine stärkere Unabhängigkeit von Herstellern außerhalb Europas'. A 'public money, public code' statement of intent in *sollte, wo möglich* form; political programme, no legal effect; the same chapter places all projects of the agreement 'unter Finanzierungsvorbehalt'. The date of signature is not shown on the page read.",
+   "official_language": "de",
+   "consulted": "2026-12-27",
+   "level": "region",
+   "unit": "Hamburg",
+   "verified": {
+    "date": "2026-12-28",
+    "verdict": "confirmed",
+    "note": "Page on hamburg.de opened (HTTP 200): both quotes verbatim (Öffentlich finanzierte Software sollte, wo möglich, als Open Source ...; Darüber hinaus fördern wir Open Source ...) and the Finanzierungsvorbehalt sentence found. Note: the second quote sits in the digital/AI paragraph (KI-Forschung, LLMoin). Page shows no signature date and no formal title; the citation title (23. Legislaturperiode) is the file author's descriptive citation, not read on the page."
+   }
+  },
+  {
+   "id": "DE-HH-KOAV-2020",
+   "title": "Koalitionsvertrag 2020 (SPD and GRÜNE), section 'Digitale Souveränität des Staates stärken'",
+   "citation": "Koalitionsvertrag über die Zusammenarbeit in der 22. Legislaturperiode der Hamburgischen Bürgerschaft, 2020, p. 158 of the PDF",
+   "type": "policy",
+   "binding": "policy",
+   "status": "repealed",
+   "in_force_from": null,
+   "url": "https://www.spd-hamburg.de/fileadmin-hamburg/user_upload/KoalitionsvertragSPDGruene2020.pdf",
+   "provision": "Superseded programme of the 2020-2025 term, kept because the HmbVwDiG memorandum cites it as a source of § 9. 'Deshalb wird die FHH künftig verstärkt auch auf den Einsatz von Open-Source-Produkten setzen'; as many newly developed Fachanwendungen as possible are to be 'quelloffen und zwischen Verwaltungen weitergabefähig'. Commitments: to make 'alle für Anwendungen fachlich jeweils einschlägigen offenen Schnittstellen zum Gegenstand der fachlichen Vorgaben für die zu beschaffende bzw. zu entwickelnde Software'; to design award procedures so that all business models ('Open-Source-Angebote und Lizenzmodelle') are 'gleichwertig behandelt'; to examine own open-source development in selected fields with the Dataport Trägerländer; to examine whether access to source code for the city can be made binding by law or through award procedures. Read in the copy published by one of the two contracting parties (a coalition agreement is a party document); no copy on an official government page was located for 2020.",
+   "official_language": "de",
+   "consulted": "2026-12-27",
+   "level": "region",
+   "unit": "Hamburg",
+   "verified": {
+    "date": "2026-12-28",
+    "verdict": "confirmed",
+    "note": "PDF opened from spd-hamburg.de (HTTP 200): section Digitale Souveränität des Staates stärken is on PDF page 158 (printed page 159); all quoted phrases and the five commitments verified verbatim; cover confirms 22. Legislaturperiode, SPD Landesorganisation Hamburg and GRÜNE. Status repealed is a reasonable description (superseded by the 2025 agreement); a coalition agreement has no formal in-force status."
+   }
+  },
+  {
+   "id": "DE-HH-DIGSTRAT-2025",
+   "title": "Digitalstrategie für Hamburg (2025)",
+   "citation": "Senatskanzlei – Amt für IT und Digitalisierung, Digitalstrategie für Hamburg, Stand: Januar 2025",
+   "type": "policy",
+   "binding": "policy",
+   "status": "in-force",
+   "in_force_from": null,
+   "url": "https://epub.sub.uni-hamburg.de/epub/volltexte/2025/182385/pdf/pdf_digitalstrategie_2025_data.pdf",
+   "provision": "Contains no open-source preference and no comparative-assessment duty. Relevant statements: solutions developed by Hamburg 'werden ... grundsätzlich cloudfähig und für die Nachnutzung optimiert erstellt' (cooperation under *Einer-für-Alle/Einer-für-Viele* and within the Dataport-Trägerland-Verbund); data processing and exchange are based 'möglichst auf herstellerunabhängigen und offenen Standards'; 'Standards für die Entwicklung und den Einkauf von Fachverfahrenssoftware werden weiterentwickelt und sukzessive implementiert', with special weight on 'Interoperabilität, Modularität und Nachnutzung'; Fachverfahren must comply with *Softwaregrundsätze* to be defined in a forthcoming central IT-Strategie (Ziel DV4.3, chapter 3.3.2); Fachverfahren are moved to the cloud where possible under the IT-Souveränitätsgesetz. The phrase 'open source' occurs only in descriptions of individual products. The direct URL of the state library's deposit copy returned HTTP 403; the text was read in the Internet Archive capture of that same URL; the page on the city portal was not located.",
+   "official_language": "de",
+   "consulted": "2026-12-27",
+   "level": "region",
+   "unit": "Hamburg",
+   "verified": {
+    "date": "2026-12-28",
+    "verdict": "confirmed",
+    "note": "Direct URL returns HTTP 403 (reproduced); read the web.archive.org capture of the same URL (51-page PDF, pdftotext): Stand Januar 2025, Amt für IT und Digitalisierung der Senatskanzlei; quotes on cloud-capable and Nachnutzung-optimised solutions, vendor-independent open standards, Standards für Entwicklung und Einkauf von Fachverfahrenssoftware (Interoperabilität, Modularität, Nachnutzung), Softwaregrundsätze in the forthcoming IT-Strategie (Ziel DV4.3, Kap. 3.3.2) and the Cloud-Überführung of Fachverfahren under the Hamburger IT-Souveränitätsgesetz all verified. Open Source appears only in product descriptions (SUB Folio, MasterPortal): verified."
+   }
+  },
+  {
+   "id": "DE-HH-DATAPORT-STV",
+   "title": "Staatsvertrag über die Errichtung von 'Dataport' als rechtsfähige Anstalt des öffentlichen Rechts (Dataport-Staatsvertrag), § 3 Aufgaben",
+   "citation": "Staatsvertrag of 27 August 2003 between Schleswig-Holstein and the Freie und Hansestadt Hamburg; Hamburg consent act of 30 December 2003, HmbGVBl. 2003 Nr. 53, S. 590 ff.; later amended (accession of further Länder), amendments not read",
+   "type": "statute",
+   "binding": "binding",
+   "status": "in-force",
+   "in_force_from": "2004-01-01",
+   "url": "https://www.luewu.de/wp-content/uploads/2025/07/GVBL_HH_2003-53.pdf",
+   "provision": "Original 2003 text: § 3 Abs. 1: 'Dataport unterstützt die öffentlichen Verwaltungen in den Ländern der Träger, einschließlich der Kommunalverwaltungen, durch Informations- und Kommunikationstechniken, insbesondere als zentrale IuK-Dienstleisterin des Landes Schleswig-Holstein und der Freien und Hansestadt Hamburg.' § 3 Abs. 2: Dataport may use third parties, found companies and take holdings. § 6: the Verwaltungsrat decides fundamental matters. § 13: §§ 1-87 and 106-109 of the Schleswig-Holstein Landeshaushaltsordnung do not apply to the Anstalt, with exceptions (§ 65 Abs. 1-5, § 68 Abs. 1, § 69); § 11: run 'nach kaufmännischen Grundsätzen und wirtschaftlichen Gesichtspunkten'. The mandate is technology-neutral: nothing in the text read obliges Dataport or its customers to prefer, assess or publish open-source software. The Rechnungshof (Jahresbericht 2026, Tz. 158) cites § 11 of the treaty in its current version: Dataport is run 'nach kaufmännischen Grundsätzen und wirtschaftlichen Gesichtspunkten'. Only the original 2003 version was read; the consolidated version (several amending treaties, different Träger) could not be opened on landesrecht-hamburg.de. The treaty enters into force on deposit of the last ratification instrument, at the earliest on 1 January 2004 (§ 23 of the treaty); Art. 3 of the Hamburg consent act requires the actual date to be announced in the gazette (announcement not read, so the exact date is not verified). § 2 Abs. 4 only sets 1 January 2004 as the Stichtag for the transfer of assets.",
+   "official_language": "de",
+   "consulted": "2026-12-27",
+   "level": "region",
+   "unit": "Hamburg",
+   "verified": {
+    "date": "2026-12-28",
+    "verdict": "corrected",
+    "note": "Original 2003 text re-read in HmbGVBl. 2003 Nr. 53 (S. 590-): § 3 Abs. 1-2, § 6, § 13 correct; § 11 of the original treaty already says kaufmännische Grundsätze. Error fixed: entry into force rests on § 23 (last ratification, not before 1.1.2004) and the announcement under Art. 3 of the consent act, not on § 2 Abs. 4 (which is the asset-transfer Stichtag). Amended versions not verifiable. Rechnungshof citation of § 11 not re-checked here (see DE-HH-RH-2026). Note: in the source the Eichdirektion Nord treaty precedes in the same issue; do not confuse (its entry-into-force is § 20)."
+   }
+  },
+  {
+   "id": "DE-HH-RH-2026",
+   "title": "Rechnungshof der Freien und Hansestadt Hamburg, Jahresbericht 2026, 'Bilanzanalyse Dataport 2024' (programme Phoenix)",
+   "citation": "Rechnungshof der Freien und Hansestadt Hamburg, Jahresbericht 2026, Tz. 144-173",
+   "type": "audit",
+   "binding": "soft-law",
+   "status": "in-force",
+   "in_force_from": null,
+   "url": "https://www.hamburg.de/resource/blob/1136702/fea817cea7e98dd41c12b1573eb18107/jahresbericht-2026-pdf-data.pdf",
+   "provision": "Audit of the in-house IT provider. Dataport closed 2024 with a loss of EUR 28.9 million; equity fell to EUR 72.3 million (ratio 9.9 %). Main cause: the programme running since 2019 'zur Entwicklung eines auf Open-Source-Software basierenden IT-Arbeitsplatzes', which had caused costs of more than EUR 140 million and was assessed in 2024 as 'wirtschaftlich nicht tragfähig'. Tz. 157: shortly before the June 2024 Verwaltungsrat meeting the board had still declared the business case viable; a further EUR 100 million would have been needed to continue; the programme 'unter realistischen Annahmen von Beginn an nicht wirtschaftlich geplant worden war'. Tz. 159: the Rechnungshof criticised that Dataport 'die finanziellen Aufwände und Risiken ... gravierend unterschätzte' and demanded adequate cost and risk management. The finding concerns economic planning, steering and risk management of a development programme, not the legal admissibility of open-source software.",
+   "official_language": "de",
+   "consulted": "2026-12-27",
+   "level": "region",
+   "unit": "Hamburg",
+   "verified": {
+    "date": "2026-12-28",
+    "verdict": "confirmed",
+    "note": "Jahresbericht 2026 PDF opened (HTTP 200): summary box and Tz. 144, 157-159 verified (loss EUR 28.9m, equity EUR 72.3m, ratio 9.9 %, Phoenix more than EUR 140m, assessed 2024 as wirtschaftlich nicht tragfähig, business case assurance weeks before the June 2024 Verwaltungsrat, further EUR 100m, not planned economically from the start, Tz. 158 cites § 11 Dataport-Staatsvertrag: kaufmännische Grundsätze und wirtschaftliche Gesichtspunkte, Tz. 159 criticism). Also confirmed: the Dataport-Staatsvertrag § 11 quoted there exists in the 2003 text."
+   }
+  },
+  {
+   "id": "DE-HH-RH-2009",
+   "title": "Rechnungshof der Freien und Hansestadt Hamburg, Jahresbericht 2009, 'Einsatz von Open Source Software'",
+   "citation": "Rechnungshof der Freien und Hansestadt Hamburg, Jahresbericht 2009 of 8 January 2009, Tz. 629-635",
+   "type": "audit",
+   "binding": "soft-law",
+   "status": "in-force",
+   "in_force_from": null,
+   "url": "https://epub.sub.uni-hamburg.de/epub/volltexte/2011/8497/pdf/jahresbericht_rechnungshof_2009.pdf",
+   "provision": "Historical audit finding on comparative assessment. Headline: 'Die Vorteilhaftigkeit der derzeit eingesetzten Software ist turnusmäßig zu überprüfen. Bei der Weiterentwicklung der IT-Strategie sollte die Unabhängigkeit von Herstellern und Plattformen angestrebt werden.' Tz. 630: at the time, use of open-source products was allowed under the *IuK-Architektur-Richtlinie* only with an exemption from the Finanzbehörde; of about 3,500 software products run for the city only 13 were open source. Tz. 632-633: before renewing the enterprise licence agreement in 2006 the Finanzbehörde prepared a *Wirtschaftlichkeitsuntersuchung* comparing only a full proprietary with a full open-source equipment; the Rechnungshof objected that differentiated approaches were left out. Tz. 634-635: standardisation 'darf jedoch nicht zu vermeidbaren Abhängigkeiten führen'; the IT strategy should be reviewed before the next contract renewal. The Finanzbehörde replied that the choice between licence-free and licensed software must be made case by case 'unter wirtschaftlichen Gesichtspunkten und einer Vollkostenbetrachtung'. The IuK-Architektur-Richtlinie itself was not found and its present status is unknown. The direct URL of the state library's deposit copy returned HTTP 403; text read in the Internet Archive capture of that URL; the Rechnungshof's own page lists annual reports only from 2011.",
+   "official_language": "de",
+   "consulted": "2026-12-27",
+   "level": "region",
+   "unit": "Hamburg",
+   "verified": {
+    "date": "2026-12-28",
+    "verdict": "confirmed",
+    "note": "Direct host returns 403 (as noted in the file); read the web.archive.org capture of the same URL (258-page PDF): Jahresbericht 2009 dated Hamburg, 8 January 2009; chapter Einsatz von Open Source Software Tz. 629-635 verified: headline, Tz. 630 (IuK-Architektur-Richtlinie, Ausnahmegenehmigung der Finanzbehoerde, 13 OSS of about 3,500 products), Tz. 631-633 (MEA 2006, Wirtschaftlichkeitsuntersuchung comparing only two full variants, Rechnungshof objection), Tz. 634-635 (no avoidable dependencies, Finanzbehoerde reply on Einzelfall und Vollkostenbetrachtung). Status of the IuK-Architektur-Richtlinie remains unknown."
+   }
+  }
+ ],
+ "summary": "Hamburg has a statutory equal-consideration rule, not an open-source priority: under § 9 HmbVwDiG (in force since 30 November 2024) the authorities of the city-state must, when introducing new IT solutions, include open-source software in the selection as 'mindestens gleichwertig' with closed or restrictively licensed software, while all other award criteria (economy, security, accessibility) stay untouched; the memorandum says expressly that there is no 'Vorrangverhältnis' and that the rule also applies where no award procedure takes place. § 8 Abs. 4 adds that systems developed for the authorities should be fit for shared use by other administrations, and the HmbITSG of 2022 reserves the operation of listed sensitive systems to public-law in-house providers (a hosting rule, not a software rule). No statutory duty of a documented comparative assessment, of catalogue search or reuse, of code publication, or of exit and lock-in clauses was identified; these appear only as policy (Senate 'Hybrid-Strategie' with full-cost assessment over about ten years, coalition agreement 2025: publicly financed software 'sollte, wo möglich' be open source) and as a 2026 Bürgerschaft request for a five-year total-cost comparison and a proof of concept for an open-source office suite. Hamburg is a city-state without municipalities, so there is no separate city level.",
+ "practice": "Evidence of application exists but no published per-procurement assessments were found. (1) The Senate's progress report of 2022 (Drs. 22/8827), requested yearly by the Bürgerschaft, lists products and states that about 40 % of operating systems, 70 % of middleware and 20 % of database systems in the Dataport data centre ran on open source and that 146 open-source client products were in use; later yearly reports (2023-2026) were not located. (2) The same report lists software developed by Hamburg bodies and shared with other administrations (geodata portal software, participation software, planning-standard tools), one of them with a repository on the public administration's code platform (gitlab.opencode.de); no Hamburg-specific software catalogue was found. (3) Audit: the Rechnungshof's Jahresbericht 2026 documents the failure of Dataport's open-source workplace programme (more than EUR 140 million, judged not economically viable in 2024) as a failure of planning and risk management; the Jahresbericht 2009 had already criticised an incomplete Wirtschaftlichkeitsuntersuchung before a licence renewal and asked for periodic review and vendor independence. (4) No published decision, court ruling or Vergabekammer decision applying § 9 HmbVwDiG was found, and no Verwaltungsvorschrift under §§ 8 or 14 HmbVwDiG. Searched: parliament database, city portal, Rechnungshof pages, web search for the terms listed under 'searched'.",
+ "open_questions": [
+  "Consolidated texts on landesrecht-hamburg.de (HmbVwDiG, HmbITSG, Dataport-Staatsvertrag, Landeshaushaltsordnung, Hamburgisches Vergabegesetz, Hamburgisches Transparenzgesetz) could not be read: the portal is a JavaScript application and its data interface answered 'security_notAuthenticated'. Check in a browser whether § 9 HmbVwDiG and the HmbITSG have been amended since promulgation.",
+  "Landeshaushaltsordnung Hamburg § 7 (Wirtschaftlichkeit) and the Verwaltungsvorschriften on Wirtschaftlichkeitsuntersuchungen for IT projects were not opened; they are the likely legal basis of the 'Vollkosten' assessment the Senate describes. The Hamburgisches Vergabegesetz and the Beschaffungsordnung/HmbVgRL were not checked for software-specific clauses.",
+  "Senate report to the Bürgerschaft on Drs. 23/3892 (due 1 December 2026: total-cost comparison, needs analysis, proof of concept) was not found; check the parliament database for the follow-up Drucksache.",
+  "Yearly open-source progress reports after Drs. 22/8827 (2023, 2024, 2025, 2026) and the earlier Drs. 21/15623 and the original motion Drs. 22/6622 were not opened.",
+  "The central IT-Strategie announced in the Digitalstrategie 2025 (with 'Softwaregrundsätze' and 'Standards für die Entwicklung und den Einkauf von Fachverfahrenssoftware') was not found; it may contain binding internal rules on open standards, interfaces and exit. Same for the present status of the IuK-Architektur-Richtlinie mentioned in the Rechnungshof's 2009 report.",
+  "Whether any Verwaltungsvorschrift has been issued under § 8 Abs. 1 Satz 2 or § 14 Abs. 2 HmbVwDiG, and whether guidance on applying § 9 (documentation of the equal consideration) exists, is unknown.",
+  "Current version of the Dataport-Staatsvertrag (§ 3 tasks, § 11 economic principles) and the Dataport Satzung were not read; whether Dataport's own strategy or Verwaltungsrat resolutions bind its customers' software choice is not established.",
+  "§ 2 Abs. 1 Satz 2 HmbVwDiG bodies (supervised public-law legal persons), the Bezirksämter as part of the single city administration, and public companies: scope of § 9 for them was read only from the wording; no commentary or case law found.",
+  "Entry-into-force dates of the HmbVwDiG (30 November 2024) and the HmbITSG (11 January 2023) are inferred from the promulgation dates, not read from an explicit clause or from the consolidated database.",
+  "Exact date of entry into force of the Dataport-Staatsvertrag as announced in the HmbGVBl. (Art. 3 of the consent act of 30.12.2003) was not read; verifier could not confirm that 1 January 2004 is the actual date."
+ ],
+ "searched": [
+  "landesrecht-hamburg.de (official consolidated law database): direct document URL and data interface, not readable",
+  "luewu.de (printer and publisher of the Hamburgisches Gesetz- und Verordnungsblatt): HmbGVBl. 2024 Nr. 33, 2023 Nr. 1, 2003 Nr. 53",
+  "buergerschaft-hh.de/parldok (parliament database): Drs. 23/3892, 22/15763, 22/8827 by number",
+  "hamburgische-buergerschaft.de: vorläufiges Beschlussprotokoll 6 May 2026",
+  "hamburg.de: Koalitionsvertrag 2025 chapter 'Finanzen und Verwaltung'; press release of 6 September 2022 on the IT-Souveränitätsgesetz; Rechnungshof Jahresberichte 2025 and 2026 and the list of annual reports",
+  "epub.sub.uni-hamburg.de (state library deposit copies) via web.archive.org: Digitalstrategie 2025, Rechnungshof Jahresbericht 2009",
+  "Web search: 'Hamburg Bürgerschaft Drucksache Open Source Software Verwaltung Public Money Public Code'; 'Hamburgisches Verwaltungsdigitalisierungsgesetz offene Standards Open Source'; 'Hamburgisches IT-Souveränitätsgesetz HmbGVBl'; 'Hamburg IT-Strategie Open Source Dataport Staatsvertrag digitale Souveränität'; 'Hamburg Koalitionsvertrag 2025 Open Source'; 'Hamburg Koalitionsvertrag 2020 Public Money Public Code'; 'Rechnungshof Hamburg Jahresbericht IT Open Source Wirtschaftlichkeitsuntersuchung'; 'Dataport-Staatsvertrag § 3 Aufgaben'; 'Hamburg Standards für die Entwicklung und den Einkauf von Fachverfahrenssoftware IT-Architekturrichtlinie'; 'Hamburg Senat Schriftliche Kleine Anfrage Open Source openDesk 2026'; 'Senat Bericht openDesk Prüfung 23/3892'"
+ ],
+ "could_not_read": [
+  {
+   "url": "https://www.landesrecht-hamburg.de/bsha/document/jlr-VwDiGHArahmen",
+   "tried": "curl with browser User-Agent returns only the JavaScript shell of the portal (HTTP 200, 3.4 kB, no legal text); POST to /jportal/wsrest/recherche3/init answered HTTP 500 'security_notAuthenticated'. No headless browser used (session rule). Applies to all consolidated Hamburg laws on this portal."
+  },
+  {
+   "url": "https://epub.sub.uni-hamburg.de/epub/volltexte/2025/182385/pdf/pdf_digitalstrategie_2025_data.pdf",
+   "tried": "curl with browser User-Agent: HTTP 403. Read instead in the web.archive.org capture of the same URL (51-page PDF, pdftotext)."
+  },
+  {
+   "url": "https://epub.sub.uni-hamburg.de/epub/volltexte/2011/8497/pdf/jahresbericht_rechnungshof_2009.pdf",
+   "tried": "Not fetched directly after the 403 on the same host; read in the web.archive.org capture of the same URL (258-page PDF, pdftotext)."
+  },
+  {
+   "url": "https://www.hamburg.de/politik-und-verwaltung/behoerden/senatskanzlei/themen/digitalisierung/digitalstrategie",
+   "tried": "Guessed city-portal address for the Digitalstrategie: HTTP 404; the official page of the strategy on hamburg.de was not located."
+  },
+  {
+   "url": "https://www.buergerschaft-hh.de/parldok/",
+   "tried": "Full-text search of the parliament database is a JavaScript application; only documents addressable by number or id were fetched, so a systematic search for further open-source Drucksachen (yearly reports, Senate report on 23/3892, written questions) was not possible."
+  }
+ ],
+ "verification_report": "Verified 2026-12-28: all 12 instruments re-opened at their URLs (gazette PDFs; Drucksachen 22/15763, 22/8827, 23/3892 and the Beschlussprotokoll of 6 May 2026; Koalitionsvertraege 2020 and 2025; Digitalstrategie, Rechnungshof Jahresbericht 2009 via web.archive.org after HTTP 403; Rechnungshof Jahresbericht 2026). Verdicts: confirmed 10, corrected 2, unverifiable 0. Corrections: (1) HmbVwDiG Art. 1 spans HmbGVBl. 2024 Nr. 33 S. 575-578, not 575-577; (2) Dataport-Staatsvertrag entry into force rests on § 23 of the treaty (last ratification, not before 1.1.2004) plus gazette announcement under Art. 3 of the consent act, not on § 2 Abs. 4 (asset-transfer Stichtag); § 13 LHO wording made precise. Summary and practice checked against the instruments: no discrepancy found. Not verifiable: later amendments of HmbVwDiG, HmbITSG and the Dataport-Staatsvertrag (consolidated portal unreadable, already in open_questions); actual entry-into-force date of the Dataport treaty (announcement not read); Senate report due 1.12.2026. The file appears complete."
+}

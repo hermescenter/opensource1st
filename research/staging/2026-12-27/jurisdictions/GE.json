@@ -1,0 +1,206 @@
+{
+ "code": "GE",
+ "name": "Georgia",
+ "status": "agent-draft",
+ "last_verified": "2026-12-28",
+ "categories": [
+  "B",
+  "D"
+ ],
+ "summary": "Georgia has no software-specific rule on comparative assessment, reuse or open-source priority that this research could identify. What binds every public buyer is general procurement law: market research (ბაზრის კვლევა) is mandatory before each tender and each direct award, since 1 January 2026 through a notice in the market research module of the electronic procurement system plus at least one other method, and a direct award based on exclusive rights or continuity with the original supplier must first be agreed with the State Procurement Agency. On the digital side, the Law on the Unified State Registry of Information requires administrative bodies to notify new or changed information systems to the Digital Governance Agency after the fact and states a principle of technological neutrality; the Agency sets standards and may issue recommendations but does not approve purchases. The 2023 Law on Public Procurement, written to approximate EU procurement law under the Association Agreement, will not apply in its main part until 1 January 2030.",
+ "existing_entry_check": {
+  "verdict": "uncertain",
+  "notes": "new jurisdiction, no matrix row yet",
+  "proposed_text": "Procurement law (2005 Law, Art. 8¹; Order No. 78/2025) requires market research before every tender and direct award, published in the e-procurement system; direct awards for exclusive rights need the procurement agency's agreement. No software-specific comparison, reuse or open-source rule identified; information systems are notified to the Digital Governance Agency after creation, under a technological-neutrality principle."
+ },
+ "instruments": [
+  {
+   "id": "GE-PPL-2005-ART8-1",
+   "title": "Law of Georgia on Public Procurement (2005), Article 8¹ – Market research",
+   "citation": "„სახელმწიფო შესყიდვების შესახებ“ საქართველოს კანონი, No. 1388 of 20 April 2005, Art. 8¹ and Art. 9 (consolidated; Art. 8¹ carries the amendment note Law No. 1056 of 12 November 2025)",
+   "type": "statute",
+   "binding": "binding",
+   "status": "in-force",
+   "in_force_from": "2006-01-01",
+   "url": "https://matsne.gov.ge/en/document/view/31252",
+   "official_language": "ka",
+   "consulted": "2026-12-27",
+   "provision": "Art. 8¹(1): a contracting authority 'shall carry out market research to prepare for public procurement' (*ბაზრის კვლევა*); it may turn to an independent expert, an organisation and/or a potential supplier for advice and information, and must ensure that the use of that advice does not defeat the purposes of Art. 2. Art. 8¹(2): primary market research is also required to draw up the annual procurement plan. Art. 8¹(3): the procedure is set by order of the Chairperson of the State Procurement Agency. Art. 8¹(4): market research before a consolidated tender, under a Government act. Art. 8¹(5): not applicable to the cases of Art. 1(4). Art. 9: planning takes into account, among others, the results of market research carried out to identify potential suppliers and acceptable contract terms. The consolidated text is headed 'Invalid from 1 January 2030' (replaced by the 2023 Law). Read in the official English consolidated version marked final; the Georgian final version was downloaded but only spot-checked. The amendment history of Art. 8¹ (whether Law No. 1056 inserted or reworded it) was not traced."
+  },
+  {
+   "id": "GE-SPA-ORDER-78-2025",
+   "title": "Rule on market research by contracting authorities (Order No. 78 of the Chairperson of the State Procurement Agency)",
+   "citation": "სახელმწიფო შესყიდვების სააგენტოს თავმჯდომარის ბრძანება №78, 30 December 2025, „შემსყიდველი ორგანიზაციის მიერ ბაზრის კვლევის განხორციელების წესის დამტკიცების შესახებ“ (registration code 040170050.57.069.016226)",
+   "type": "regulation",
+   "binding": "binding",
+   "status": "in-force",
+   "in_force_from": "2026-01-01",
+   "url": "https://matsne.gov.ge/ka/document/view/6727186",
+   "official_language": "ka",
+   "consulted": "2026-12-27",
+   "provision": "Initial version read (the consolidated version is behind the portal's paywall; seven amending orders are listed, Nos. 80, 81, 92, 95, 96, 97 and 113 of 2026, not read). Art. 1(2): market research is carried out before each electronic tender or design contest is announced and before each simplified-procurement contract is concluded (or the decision is submitted for agreement in the SMP module). Art. 1(3): primary market research before the annual plan. Art. 1(5): the request put to potential suppliers must be worded identically. Art. 1(6): an external expert may be hired if in-house capacity is missing. Art. 3(2): the subject of the research may be the technical, performance and/or functional specifications, the estimated value, delivery terms, the characteristics and concentration of the relevant market, the identification of potential suppliers. Art. 4(1)-(2): the research is done by publishing a market research notice in the *MRS* module of the unified electronic procurement system, together with at least one other method (Art. 4(4): contact with at least two potential suppliers, analysis of information published by at least two potential suppliers, analysis of data in the system, at least two earlier tenders for similar objects, the manufacturer, or an 'open-door day' meeting with a written record). Art. 4(5): other methods allowed, among others, below GEL 5,000 and for simplified procurement on the grounds of Art. 10¹(3) „ა“, „გ“, „ვ“, „ზ“ or „ლ“ of the Law, i.e. (a), (c), (f), (g) and (k) in the English lettering of the 2005 Law (exclusive rights, continuity with the original supplier, representation expenses, payment of charges set by a normative act, repatriation of remains), and on further grounds under conditions (warranty-period vehicle maintenance, urgency once agreed or published, repeat purchases after a recent tender, diplomatic missions, electoral administration). Art. 9: the research is successful if at least two potential suppliers meet the request; results are valid for three months; the minutes approving the tender conditions must refer to the research. Art. 10(2): unsuccessful market research is not a ground for simplified procurement. Nothing software-specific."
+  },
+  {
+   "id": "GE-PPL-2005-ART10-1-12-1",
+   "title": "Law of Georgia on Public Procurement (2005), Articles 10¹ and 12¹ – simplified procurement and technical specifications",
+   "citation": "„სახელმწიფო შესყიდვების შესახებ“ საქართველოს კანონი, No. 1388 of 20 April 2005, Art. 10¹(3)(a), (c), (3³), Art. 7(2)(b¹), Art. 12¹(6)",
+   "type": "statute",
+   "binding": "binding",
+   "status": "in-force",
+   "in_force_from": "2006-01-01",
+   "url": "https://matsne.gov.ge/en/document/view/31252",
+   "official_language": "ka",
+   "consulted": "2026-12-27",
+   "provision": "Art. 10¹(3)(a): simplified procurement (direct award) is allowed where supply is 'an exclusive right of only one person and there is no reasonable alternative to substitute a procurement object'; it is not an exclusive right if another person within the country (estimated value up to GEL 2,000,000 for goods and services, GEL 4,000,000 for works) or within reasonable territorial boundaries abroad (above those values) can supply the same. Art. 10¹(3)(c): direct award to the original supplier to prevent deterioration of quality or to ensure further operation of an object already procured, unless the value exceeds that of the initial procurement. Art. 10¹(3³) and Art. 7(2)(b¹): before procuring, the contracting authority must agree with the State Procurement Agency, through the electronic system, decisions on simplified procurement under Art. 10¹(3)(a), (c) or (d) (and (b) below the EU thresholds); the application is public and interested parties may comment. Art. 12¹(6): specifications must conform to international, European or Georgian standards; preference for a general description of performance and functional specifications; 'It shall be inadmissible to indicate a trademark, patent, model, source of origin or manufacturer' unless there is no other way of describing the object precisely, in which case 'similar' or 'equivalent' is added."
+  },
+  {
+   "id": "GE-PPL-2023",
+   "title": "Law of Georgia on Public Procurement (2023), Articles 33, 46, 49, 99, 100",
+   "citation": "„საჯარო შესყიდვების შესახებ“ საქართველოს კანონი, No. 2549-XIმს-Xმპ of 9 February 2023 (published 27 February 2023), as amended, last by Laws of 10, 23 and 25 June 2026",
+   "type": "statute",
+   "binding": "binding",
+   "status": "not-yet-in-force",
+   "in_force_from": "2030-01-01",
+   "url": "https://matsne.gov.ge/ka/document/view/5714621",
+   "official_language": "ka",
+   "consulted": "2026-12-27",
+   "provision": "Art. 100 (Georgian final consolidated text, as amended by Law No. 1687 of 10 June 2026): Arts. 1-15, 16(2)-(11) and 17-96 enter into force on 1 January 2030; Art. 16(1) and (12) on 1 January 2032; only the transitional part applies since publication. Art. 99: the Law applies to procurements announced from 1 January 2030. Substantive articles read in the official English consolidated version of 10 June 2026 (https://matsne.gov.ge/en/document/view/5714621). Art. 46: 'A contracting authority shall conduct market research to prepare public procurement', may consult an individual expert, organisation and/or economic operator, and must ensure the principles of Art. 2 are not violated; primary market research for the annual plan; procedure by order of the Agency's Chairperson. Art. 49: specifications of procurement objects: performance/functional specifications preferred (para. 6); standards in the order international, regional, interstate, Georgian, each with 'or equivalent' (para. 5(b)); no trademark, patent, model, process, origin or manufacturer except where unavoidable, with 'or equivalent' (para. 7); equivalent solutions cannot be rejected if the bidder proves equivalence (para. 8); 'The procurement conditions may include the condition on whether or not it is required to transfer the intellectual property related to a procurement object' (para. 3). Art. 33(1)(b.b), (b.c), (e), (2), (3): negotiation without prior publication for technical reasons or exclusive (including intellectual property) rights only 'if there are no other appropriate alternatives' and the authority has not itself narrowed competition; additional deliveries from the original supplier where a change would cause incompatibility or disproportionate technical difficulties, for at most 3 years and not above the initial value; consent of the Agency required, on a public application open to comments."
+  },
+  {
+   "id": "GE-USRI-2011",
+   "title": "Law of Georgia on the Unified State Registry of Information",
+   "citation": "„ინფორმაციის ერთიანი სახელმწიფო რეესტრის შესახებ“ საქართველოს კანონი, No. 4634-Iს of 5 May 2011, as amended by Law No. 6300 of 12 June 2020",
+   "type": "statute",
+   "binding": "binding",
+   "status": "in-force",
+   "in_force_from": "2011-06-01",
+   "url": "https://matsne.gov.ge/ka/document/view/1338521",
+   "official_language": "ka",
+   "consulted": "2026-12-27",
+   "provision": "Read in the Georgian final consolidated version and in the official English translation of the initial version (https://matsne.gov.ge/en/document/view/1338521; the English text still names the former Data Exchange Agency). Art. 1: the Law supports a unified state registry of registries, databases, services and information systems of the public sector and the compatibility of information 'by observing the principle of technological neutrality' (*ტექნოლოგიური ნეიტრალიტეტის პრინციპი*), defined in Art. 2(m) (Georgian lettering) as 'not giving unjustified preference to a particular technology when equal resources are available'. Art. 2: registry subject = an administrative body, or a medical or authorised educational institution. Art. 3: the Registry is a unified catalogue of databases, registries, services and information systems, kept by the Digital Governance Agency (*ციფრული მმართველობის სააგენტო*), which coordinates uniform standards and gives recommendations on establishing, altering, expanding, combining and closing down systems. Art. 4: written notification to the Agency within 30 days AFTER a database, registry, service or information system is established (first use by users), and for substantial alterations. Art. 5: content of the notification (purpose, business process, technical standards applied, data protection). Art. 7: notification 30 days BEFORE closing down, destroying, archiving or transferring a system. Art. 9: the Agency may recommend that a registry subject refrain from establishing, altering or combining a system if it would obstruct other systems or breaches the standards; for failure to notify, a written warning, then a letter to the head of the body. State-secret information excluded (Art. 3(7)). No prior approval, no comparison duty, no fines."
+  },
+  {
+   "id": "GE-DGA-LAW-2020",
+   "title": "Law of Georgia on the Legal Entity under Public Law called the Digital Governance Agency",
+   "citation": "„საჯარო სამართლის იურიდიული პირის − ციფრული მმართველობის სააგენტოს შესახებ“ საქართველოს კანონი, No. 6297-IIს of 12 June 2020, as amended by Law No. 404 of 2 April 2025",
+   "type": "statute",
+   "binding": "binding",
+   "status": "in-force",
+   "in_force_from": null,
+   "url": "https://matsne.gov.ge/ka/document/view/4893222",
+   "official_language": "ka",
+   "consulted": "2026-12-27",
+   "provision": "Art. 6(1) (Georgian final consolidated version; English translation of the initial version at https://matsne.gov.ge/en/document/view/4893222): the Agency, under the Ministry of Justice, develops the unified state policy and strategy on digital governance; develops and introduces standards (f); a uniform standard for creating and providing electronic services (g); manages the unified data exchange system and sets its data exchange standard (h, i); develops the interoperability framework for electronic data and services (j); keeps the Unified State Registry of Information and coordinates the uniform standard for databases, registries, services and information systems (k); introduces and monitors the unified state 'cloud system' (o); ensures and supports the introduction of ICT in public institutions and private-law entities (u); and, on the basis of agreements with public institutions and private-law entities, optimises their business processes and designs, introduces, develops and supports software (w). Art. 6(2): it may provide services to other administrative bodies under agreements. No power to approve or veto other bodies' ICT purchases was found in Art. 6. Entry into force (Art. 15, checked 28/12/2026): Arts. 1-12 and 14 on the 15th day after publication on 26 June 2020, the rest on publication; the exact calendar date is left null because the day-counting convention was not confirmed. Registration code 040030000.05.001.019891."
+  },
+  {
+   "id": "GE-EU-AA-2014",
+   "title": "EU-Georgia Association Agreement, Title IV Chapter 8 (Public procurement, Arts. 141-149) and Annex XVI",
+   "citation": "Association Agreement between the European Union and the European Atomic Energy Community and their Member States, of the one part, and Georgia, of the other part, OJ L 261, 30.8.2014, CELEX 22014A0830(02)",
+   "type": "other",
+   "binding": "binding",
+   "status": "in-force",
+   "in_force_from": null,
+   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:22014A0830(02)",
+   "official_language": "en",
+   "consulted": "2026-12-27",
+   "provision": "Read from the Internet Archive capture of 19 December 2024 of the official EUR-Lex HTML page (EUR-Lex itself answered HTTP 202 with an empty body to curl and an empty page to the fetch tool). Art. 146: Georgia 'shall ensure that its legislation on public procurement will be gradually approximated to the Union's public procurement acquis', in the phases of Annex XVI-B. Annex XVI-B: phase 2 (five years after entry into force): basic elements of Directive 2004/18/EC and of Directive 89/665/EEC; phase 4 (seven years): other elements of Directive 2004/18/EC; phases 3 and 5: utilities. Annex XVI-C (basic, mandatory elements, phase 2) includes 'Article 23 Technical specifications'. The Agreement is drafted against Directive 2004/18/EC, which had no article on preliminary market consultation; Art. 146(2) says due account is taken of modifications of the Union acquis. Georgia therefore approximates, it does not transpose, Directive 2014/24/EU. Entry-into-force date of the Agreement not re-verified in the text opened."
+  },
+  {
+   "id": "GE-AJ-IT-SERVICE-2017",
+   "level": "region",
+   "title": "Autonomous Republic of Adjara: decree creating the LEPL Information Technologies Service and approving its statute",
+   "citation": "აჭარის ავტონომიური რესპუბლიკის მთავრობის დადგენილება №12, 17 May 2017, „საჯარო სამართლის იურიდიული პირის – ინფორმაციული ტექნოლოგიების სამსახურის შექმნისა და დებულების დამტკიცების შესახებ“",
+   "type": "decree",
+   "binding": "binding",
+   "status": "in-force",
+   "in_force_from": null,
+   "url": "https://matsne.gov.ge/ka/document/view/3673856",
+   "official_language": "ka",
+   "consulted": "2026-12-27",
+   "provision": "Initial version read (consolidated version behind the portal's paywall; later versions dated 11 September 2017 and 31 July 2018 are listed and were not read, so the current wording and status are not confirmed). Statute, Art. 2(2): for the executive bodies of the Autonomous Republic the Service provides the information systems in use and defines the need for and standards of technical equipment (e); tests new software products and introduces them (g); creates, introduces, develops and maintains specialised software (k); and advises the bodies when they procure computer and other digital equipment, supplies the technical tender characteristics and checks delivered equipment against the tender documentation (n). A shared in-house IT service and an advisory role in equipment procurement; no comparison, reuse or open-source rule. Verification 28/12/2026: the decree states it takes effect on the entry into force of the Adjara law amending the Autonomous Republic's 2017 budget (date not traced, so in_force_from stays null); the later versions are amending decrees of 11 September 2017 and No. 14 of 31 July 2018."
+  }
+ ],
+ "analysis": {
+  "scope_and_addressees": "The procurement rules bind every 'contracting authority' under the 2005 Law on Public Procurement (GE-PPL-2005-ART8-1), central and local alike. Procurement related to state secrets is outside the Law altogether (Art. 1(2)); procurement run under the procedures of the international financial institutions listed in Art. 1(4) is outside the market research duty (Art. 8¹(5)). The definition of contracting authority and the list of exclusions were not analysed in detail for this draft.\n\nThe Law on the Unified State Registry of Information (GE-USRI-2011) binds 'registry subjects': administrative bodies and medical or authorised educational institutions that create or change data. Information classified as a state secret is excluded.\n\nThe Digital Governance Agency (GE-DGA-LAW-2020), a legal entity under public law within the Ministry of Justice, is the standard-setting and coordinating body; it is not a purchasing gatekeeper.",
+  "core_obligation": "Before buying anything, software included, a contracting authority must carry out market research (Art. 8¹ of the 2005 Law). Under Order No. 78/2025 (GE-SPA-ORDER-78-2025) this happens before each electronic tender or contest is announced and before each simplified-procurement contract: a market research notice is published in the MRS module of the unified electronic procurement system and at least one further method is used (for example contact with at least two potential suppliers, or analysis of at least two earlier tenders). The research may cover the technical and functional specifications, the estimated value, the structure of the market and the identification of suppliers; it counts as successful when at least two potential suppliers respond, and it is valid for three months. This is a market and price sounding, not a comparison between solution types (reuse, open source, proprietary, in-house development): no such comparison is prescribed.\n\nAfter a system is in use, the body notifies it to the Digital Governance Agency within 30 days for entry in the Unified State Registry of Information, with a description of purpose, business process, technical standards and data protection (GE-USRI-2011, Arts. 4-5). The duty arises after creation, not before purchase.\n\nNo duty to check a catalogue of existing public software before buying, no open-source preference and no 'public money, public code' rule were identified.",
+  "binding_force": "The market research duty is binding statute plus a normative order of the Chairperson of the State Procurement Agency. The order links the result to the procedure: the estimated value of a tender may not exceed what the research supports, the minutes approving the tender conditions refer to it, and failed market research does not justify a direct award (Order No. 78, Arts. 3, 9, 10). Sanctions for skipping it were not researched.\n\nThe Unified State Registry law is binding, but its enforcement mechanism is soft: recommendations, a written warning, then a letter to the head of the body (Art. 9). The principle of technological neutrality is a stated aim and a defined term of that law, not a procedure with its own remedy.",
+  "justification_and_exceptions": "Market research: lighter methods are allowed below GEL 5,000, for direct awards on certain grounds (including exclusive rights and continuity with the original supplier), for repeat purchases of an identical object after a recent tender, and for some special bodies (Order No. 78, Art. 4(5)); construction works have their own regime (Art. 3(3)-(4)).\n\nDirect award for exclusive rights (2005 Law, Art. 10¹(3)(a)) is narrowed by statute: there is no exclusive right if another person in the country, or above GEL 2,000,000 within reasonable territorial boundaries abroad, can supply the same object, and there must be no reasonable alternative. Direct award to the original supplier to keep an object operating is capped at the value of the initial procurement (Art. 10¹(3)(c)). Both need prior agreement with the State Procurement Agency (GE-PPL-2005-ART10-1-12-1). These are the provisions under which a lock-in argument for software would have to be made and tested.",
+  "oversight_and_enforcement": "The State Procurement Agency agrees or refuses direct awards on the grounds above and runs the electronic system in which market research notices are published; procurement disputes may be reviewed by the Public Procurement-related Dispute Resolution Council and by a court (2005 Law, Art. 23(1)); whether and how an Agency refusal of a direct award can be challenged was not analysed. The Digital Governance Agency keeps the registry of information systems and may recommend that a body refrain from creating or changing a system that would obstruct others or breach its standards (GE-USRI-2011, Art. 9).\n\nCase law and audit findings: not identified. The State Audit Office site could not be searched usefully (see open questions), and no Dispute Resolution Council decision on software specifications or software direct awards was located. This is a research gap, not a finding that none exist.",
+  "interplay_with_procurement_law": "Georgia is not an EU or EEA member; it approximates EU procurement law under Chapter 8 and Annex XVI of the Association Agreement (GE-EU-AA-2014), which is drafted against Directive 2004/18/EC and makes technical specifications (Art. 23 of that Directive) a mandatory phase-2 element. Preliminary market consultation is not in the Agreement's annexes because the 2004 Directive had none.\n\nThe current 2005 Law already contains the functional equivalents: Art. 8¹ (market research, with permission to consult experts and potential suppliers provided the purposes of the Law are not undermined, compare Directive 2014/24/EU Art. 40, but mandatory rather than optional) and Art. 12¹(6) (standards-based or functional specifications, no trademarks or manufacturers except with 'similar' or 'equivalent', compare Art. 42). No rule matching Art. 41 (prior involvement of candidates) was identified in the 2005 Law.\n\nThe 2023 Law (GE-PPL-2023) is the approximation instrument proper: Art. 46 (market research, mandatory), Art. 49 (specifications, with an express option to require transfer of intellectual property, para. 3) and Art. 33 (negotiation without prior publication for technical reasons or exclusive rights only where no appropriate alternative exists and with the Agency's consent). Its main body was postponed again in June 2026 and applies to procurements announced from 1 January 2030.",
+  "regional_and_local_level": "Georgia is a unitary state with two autonomous republics. Procurement law and the registry law are national and apply to regional and municipal bodies. In the Autonomous Republic of Adjara a 2017 government decree set up a shared Information Technologies Service that provides information systems to Adjara's executive bodies, builds and maintains specialised software and advises them on technical characteristics when they procure digital equipment (GE-AJ-IT-SERVICE-2017, initial version only). No Adjara rule on software comparison, reuse or open source was identified. Municipal rules (Tbilisi and others) and the bodies of the Autonomous Republic of Abkhazia were not researched.",
+  "practice_and_evidence": "Evidence of application is absent from this draft. The market research module is new (in force 1 January 2026) and its notices are public in the electronic procurement system, which was not queried. The Digital Governance Agency has a statutory mandate to build software for other public bodies under agreements and to run a unified state cloud system (GE-DGA-LAW-2020, Art. 6(1)(w), (o)), which points to in-house provision as a practical alternative to the market, but no figures, catalogue of reusable public software or published assessments were found. No government open-source policy was found in web searches in Georgian and English; the national digital strategies for 2025-2030 could not be opened and may contain relevant commitments."
+ },
+ "open_questions": [
+  "Order No. 78/2025: only the initial version (31 December 2025) is free on matsne.gov.ge; the consolidated text is behind the portal's paywall. Seven amending orders of 2026 (Nos. 80, 81, 92, 95, 96, 97, 113) were not read; they may have changed the scope or the methods. Read them one by one (each amending order is itself free).",
+  "Art. 8¹ of the 2005 Law: trace its history (inserted or reworded by Law No. 1056 of 12 November 2025?) and the date the mandatory MRS-module route started; identify the sanction for omitting market research (Administrative Offences Code not read).",
+  "Government Decree No. 49 of 21 February 2025 (Strategy for the development of the digital economy and information society 2025-2030, with 2025-2027 action plan): known only from a later decree citing it; the text was not found on matsne.gov.ge (the document at /ka/document/view/6481543 turned out to be an unrelated decree; the portal search did not return it). A separate 'Digital governance strategy 2025-2030' is mentioned in a National Bank document but was not located. Check both for open-source, reuse, cloud or interoperability commitments.",
+  "State Audit Office (sao.ge): TLS chain error for curl and the fetch tool ('unable to get local issuer certificate'); with certificate verification disabled the home page loads but the report list is filled by script and the keyword search returned nothing usable. No IT or software-procurement audit was read. A 2025 audit-group document on digital health hosted at web-api.parliament.ge returned HTTP 403. A 2016 performance audit of the e-procurement system is known only from a copy on a foreign audit institution's site (not cited).",
+  "Dispute Resolution Council decisions on software (brand-specific specifications, 'or equivalent', direct awards for exclusive rights): not searched in the procurement system; web search found none.",
+  "State Procurement Agency practice on agreeing direct awards for software licences and maintenance (Art. 10¹(3)(a) and (c)): the SMP module is public but was not queried; the subordinate rule on simplified procurement was not read.",
+  "Digital Governance Agency secondary acts: the interoperability framework, the uniform standards for information systems and any rules on the unified state cloud (Art. 6(1)(g), (j), (k), (o) of the Agency law) were not found on matsne.gov.ge; the Agency's own website was not opened. The Law on Information Security and its minimum-requirements orders were not read.",
+  "Association Agreement: read through an Internet Archive capture of the EUR-Lex page (19 December 2024) because EUR-Lex returned an empty response; re-read on the live site, confirm the entry-into-force date and check whether Annex XVI has been updated to Directive 2014/24/EU by an Association Council or Committee decision.",
+  "Law on Public Procurement 2023: substantive articles were read in the English consolidated version of 10 June 2026; the Georgian final version includes amendments of 23 and 25 June 2026 that were not compared article by article.",
+  "Adjara decree No. 12/2017: later versions (11 September 2017, 31 July 2018) and current status not read. Municipal level (Tbilisi City Hall IT rules) not researched.",
+  "Contract-level exit and lock-in clauses: no standard ICT contract terms or central guidance on source-code ownership, data portability or exit were found; ask the State Procurement Agency and the Digital Governance Agency whether any exist."
+ ],
+ "confidence": "medium",
+ "sources": [],
+ "new_sources": [
+  {
+   "id": "GE1",
+   "type": "Legislation",
+   "title": "Law of Georgia on Public Procurement, No. 1388 of 20 April 2005, consolidated version (Legislative Herald of Georgia, matsne.gov.ge)",
+   "url": "https://matsne.gov.ge/en/document/view/31252",
+   "consulted": "2026-12-27"
+  },
+  {
+   "id": "GE2",
+   "type": "Regulation",
+   "title": "Order No. 78 of 30 December 2025 of the Chairperson of the State Procurement Agency approving the Rule on market research by contracting authorities, initial version (matsne.gov.ge)",
+   "url": "https://matsne.gov.ge/ka/document/view/6727186",
+   "consulted": "2026-12-27"
+  },
+  {
+   "id": "GE3",
+   "type": "Legislation",
+   "title": "Law of Georgia on Public Procurement, No. 2549-XIმს-Xმპ of 9 February 2023, Georgian final consolidated version (matsne.gov.ge)",
+   "url": "https://matsne.gov.ge/ka/document/view/5714621",
+   "consulted": "2026-12-27"
+  },
+  {
+   "id": "GE4",
+   "type": "Legislation",
+   "title": "Law of Georgia on Public Procurement (2023), official English consolidated version of 10 June 2026 (matsne.gov.ge)",
+   "url": "https://matsne.gov.ge/en/document/view/5714621",
+   "consulted": "2026-12-27"
+  },
+  {
+   "id": "GE5",
+   "type": "Legislation",
+   "title": "Law of Georgia on the Unified State Registry of Information, No. 4634-Iს of 5 May 2011, Georgian final consolidated version (matsne.gov.ge)",
+   "url": "https://matsne.gov.ge/ka/document/view/1338521",
+   "consulted": "2026-12-27"
+  },
+  {
+   "id": "GE6",
+   "type": "Legislation",
+   "title": "Law of Georgia on the Legal Entity under Public Law called the Digital Governance Agency, No. 6297-IIს of 12 June 2020, Georgian final consolidated version (matsne.gov.ge)",
+   "url": "https://matsne.gov.ge/ka/document/view/4893222",
+   "consulted": "2026-12-27"
+  },
+  {
+   "id": "GE7",
+   "type": "Legislation",
+   "title": "EU-Georgia Association Agreement, OJ L 261, 30.8.2014, Chapter 8 and Annex XVI (EUR-Lex; read through the Internet Archive capture of 19 December 2024)",
+   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:22014A0830(02)",
+   "consulted": "2026-12-27"
+  },
+  {
+   "id": "GE8",
+   "type": "Regulation",
+   "title": "Government of the Autonomous Republic of Adjara, Decree No. 12 of 17 May 2017 on the LEPL Information Technologies Service, initial version (matsne.gov.ge)",
+   "url": "https://matsne.gov.ge/ka/document/view/3673856",
+   "consulted": "2026-12-27"
+  }
+ ]
+}

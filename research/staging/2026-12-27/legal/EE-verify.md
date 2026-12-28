@@ -1,0 +1,62 @@
+# Estonia (EE) — adversarial verification of countries/EE.json, 2026-12-28
+
+Task `verify-EE` (issue #24). Model: Claude Opus (Claude Code agent). Files written: `countries/EE.json`, this report.
+Method: every URL re-requested with curl (browser User-Agent, >=5 s per host); article text checked against the official texts (Riigi Teataja public API, official PDFs) downloaded by the research pass on 2026-12-27 under `scratchpad/ultra/legal-EE/dl/`, re-fetched where needed.
+
+## Instruments
+
+| id | URL opened | verdict | note |
+|---|---|---|---|
+| EE-AVTS-43 | yes (portal page is a JS shell; text via official RT API /akt/130062026010/txt, identical to the research download) | confirmed | Title, adoption 15.11.2000 (RT I 2000, 92, 597), Chapter 5^1 in force 01.01.2008, consolidated RT I, 30.06.2026, 10 (01.12-31.12.2026) all match. §§ 43^1(1), 43^2(2), 43^3(1)-(4), 43^7(1)-(2), 43^9(3), 44, 45(1) p 3 say what is claimed. Chapter 6^1 (liability) read now: only § 54^1 (incorrect public information / disclosure of internal information), so not applicable to missing coordination; added to binding_force, open question trimmed. |
+| EE-RIHA-58 | yes (RT API /akt/129122024015/txt) | corrected | Citation, adoption 28.02.2008 nr 58, RT I 2008, 12, 84, in force 08.03.2008, current consolidated RT I, 29.12.2024, 15 confirmed; §§ 4(5), 5(1) p 7, 6(1),(4), 7(1),(2),(5),(7),(8),(11), 8(2), 9(1),(2),(4), 10, 13(3) confirmed verbatim. Corrected: 'Read in full (§§ 1-13)' (the regulation has §§ 1-35); added § 6(3)/§ 18(2) p 5 (documentation must describe the database's architecture), which also falsifies the claim in existing_entry_check that 'architecture' is not a term of the regulation. |
+| EE-RHS | yes (RT API /akt/103072026007/txt) | corrected | Adoption 14.06.2017, RT I, 01.07.2017, 1, in force 01.09.2017, consolidated RT I, 03.07.2026, 7 (01.11-31.12.2026) confirmed; §§ 2(2), 3 p 5, 10(1)-(4), 85(6) (RT I, 05.05.2022, 2, in force 01.06.2022), 86, 88(6)-(7) confirmed; no mention of open source, RIHA or reuse confirmed by text search. Corrected: the claim that § 85(6) applies 'without a separate threshold' is wrong: it applies in full only in Chapter 2 procedures (§ 15(2)); in the simplified procedure § 85 applies unless the documents provide otherwise (§ 125(5), from 01.11.2026); below EUR 50,000 (§ 14(1) p 1) the procedures do not apply. |
+| EE-RVS-2021 | yes (RT API: amending act 122052021002 and consolidated RVS 111072026028) | confirmed | Amending act adopted 12.05.2021, RT I, 22.05.2021, 2, in force 01.06.2021; consolidated RT I, 11.07.2026, 28 (01.10-31.12.2026). Chapter 3 Division 2 heading, §§ 28^1(1)-(2), 28^2(1)-(3), 28^3(1)-(4), 28^4(1)-(2), § 3(3) and § 14(4) say what is claimed. 'May, not must' reading confirmed (no duty to publish in the text). |
+| EE-VV-PILV-2024 | yes (RT API /akt/104092026023/txt) | confirmed | Regulation No. 1 of 03.01.2024, RT I, 09.01.2024, 25, in force 12.01.2024; amended 31.08.2026 (RT I, 04.09.2026, 16, in force 07.09.2026); consolidated RT I, 04.09.2026, 23; legal basis AvTS § 43(3) and KüTS § 7(5) p 3. §§ 1(1),(3), 2(1),(4),(7),(8), 3(1),(4), 5(1)-(2) confirmed. Minor: the written form is § 3(2), not § 3(1); § 1(3) also excludes clouds of international organisations (not material). |
+| EE-RIA-RIHA | yes (ria.ee PDF, 200, same file as research download) | confirmed | 'KINNITATUD Riigi Infosüsteemi Ameti peadirektori 05.07.2018 käskkirjaga nr 1.1-2/18-081' on page 1; pts 1.1, 2.2, 2.4, 2.6, 2.7, 3.1, 3.2, 3.4, 4.1 confirmed. Whether it was replaced remains open (stated in the file). |
+| EE-KOOSTOIME-2023 | yes (portal page and juhend page 200; docx text from the research download, linked from the juhend page) | corrected | Pts 1, 1.2 ('juhendmaterjal'; 'kokkulepe, millest kõik osapooled ... juhinduda võiksid'), 2.2.2, 2.2.3 ('tuleb võimalusel eelistada vabavaralist avatud lähtekoodiga tarkvara', partneri-lukustus, copyright, integration layer), 5.1.1, 5.3.5, review every two years: all confirmed. Corrected: 'document dated 02.04.2023' — the date appears only in the file name (uploaded 2023-09); the document says only '2023' and that the web version is slightly updated. Added pt 1.1 (conformity with sub-documents where tenders require conformity with the framework). |
+| EE-TARKVARA-2012 | yes (digiriik.eesti.ee PDF 200; archive page lists it as 'vananenud') | corrected | Order 12-0106 of 19.03.2012, PEAB/PEAKS keywords, pts 4.1, 4.3 ('muude tingimuste võrdsuse korral eelistatakse avatud lähtekoodiga tarkvara'), 4.6, 4.7-4.8, 4.10 (EUPL), 5.1 confirmed. Omission corrected: its pt 2.2 called compliance 'kohustuslik' for communication between state and local information systems and the framework binding as an agreement; recorded, classification soft-law kept (internal käskkiri, superseded); a human reviewer may revisit. |
+| EE-DIGI-2030 | yes (mkm.ee PDF 200) | confirmed | Principles: 'Oleme tehnoloogianeutraalsed ... eelistame avatud standardeid ja neil põhinevaid lahendusi'; 'Taaskasutame häid lahendusi ja jagame omi'; expected result on publishing taxpayer-funded software as open source (three conditions) and the activity on reuse-amplifying architecture principles confirmed (p. 29). Government approval 23.12.2021 confirmed only through the 2023 framework pt 1.2, as the file says. |
+| EE-IKT-REFORM-2026 | yes (justdigi.ee announcement and reform page 200; valitsus.ee agenda 200; consolidation report PDF 200) | corrected | 10 to 6 IT centres, base services incl. licence management to RIA, Diginõukogu, chief IT architect, no new duplicating IT units, RIK to Riigi Digikeskus and RIT merged into RIA on 01.01.2027 (agenda item 9), 'viimati uuendatud 11.11.2026', report passage on ministerial regulation vs statute (report dated September 2026): confirmed. Omission corrected: the announcement states a duplication ban for new systems ('ei ole enam lubatud') and that the chief architect steers away from single-supplier closed technologies; added, marked as announcement-only (the approved document was not opened). |
+| EE-RK-2025 | yes (riigikontroll.ee page 200) | confirmed | Date 22.09.2025, no central view at the ministry, EUR 418 m 2019-2024, investments 45 to 83 m, admin costs 38 to 77 m, staff costs 40 to 97 m confirmed. |
+| EE-RK-2019 | yes (riigikontroll.ee PDF 200) | confirmed | 'Riigikontrolli aruanne Riigikogule, Tallinn, 5. september 2019'; nine developments in eight ministries; five effective (EHR, KOTKAS I, MATS, RHR, RIHA), four failed (ETIS2, e-Täitur, SKAIS2, UUSIS); 'suletud lähtekood' among technology risks confirmed. |
+| EE-HK-3-11-2614 | yes (RT court-decision API, PDF 200) | corrected | Court, date 13.12.2011, case number, outcome (action upheld, documents to be brought into line with RHS § 33), reasoning on § 33(7) confirmed. Corrected: the subject was server hardware and its maintenance, not software; analysis said 'annulling' — the court ordered the documents brought into line; added that compatibility with the existing system and avoiding licence changes were not accepted. No company or product named in the file. Appeal still unchecked (open question kept). |
+
+## Sources (sources + new_sources)
+
+| id | URL opened | verdict | note |
+|---|---|---|---|
+| EE1 | yes (ria.ee RIHA page 200) | confirmed | Existing data.json source; RIA page on RIHA and RIHAKE, scope (state, local government, public-law and private persons performing public functions) as used. |
+| EE2 | yes (interoperable-europe.ec.europa.eu 200) | confirmed | In data.json for the matrix row; not used by this file (sources lists only EE1). |
+| EE3 | yes | confirmed | = EE-RIA-RIHA. |
+| EE4 | yes (OSOR news 02/07/2021, 200) | confirmed (secondary) | Labelled Secondary. Note: it overstates the law ('all software ... should be made available'); the file correctly relies on the primary text (decision, no duty). |
+| EE5 | yes | confirmed | = EE-RK-2019. |
+| EE6-EE11 | yes (via RT API; portal URLs return a JS shell) | confirmed | = EE-AVTS-43, EE-RIHA-58, EE-RHS, RVS consolidated, EE-RVS-2021, EE-VV-PILV-2024. |
+| EE12, EE13 | yes | corrected / corrected | = EE-KOOSTOIME-2023, EE-TARKVARA-2012. |
+| EE14 | yes | confirmed | = EE-DIGI-2030. |
+| EE15, EE16, EE17, EE24 | yes | corrected | = EE-IKT-REFORM-2026 (announcement, reform page, 17.12.2026 agenda, consolidation final report dated September 2026). |
+| EE18 | yes | confirmed | = EE-RK-2025. |
+| EE19 | yes | corrected | = EE-HK-3-11-2614. |
+| EE20 | yes (fin.ee PDF 200, same file) | confirmed | Version list ends 03.12.2024; Q12 repeats the life-cycle rule for 'tarkvara arendusteenuste hankimisel'; refers to RHS § 10 market research for the estimated value. |
+| EE21 | yes (GitLab API 200) | confirmed | Most recent public project created 2026-12-02; x-total 567 (header recorded on 2026-12-27). Inference corrected in practice_and_evidence (see below). |
+| EE22 | yes (ria.ee PDF 200) | confirmed | Pt 1.1: RIA offers koodivaramu.eesti.ee as the platform for publishing and reusing state software source code. |
+| EE23 | yes (OSOR archived news 17/02/2016, 200) | corrected (secondary) | Pilot March 2014 (3 schools, 2 kindergartens), 4,000 of 6,000 workstations by September 2015, mostly dual-boot; the file's 'moved ... from 2014' was overstated and is reworded. Remains secondary. |
+
+## Analysis claims corrected
+
+1. **scope_and_addressees** — 'RHS § 85(6) applies to any procurement of software solutions without a separate threshold': wrong. It applies in full at or above EU thresholds (§ 15(2)); in the simplified procedure (from EUR 50,000 for supplies/services) § 85 applies unless the documents provide otherwise (§ 125(5), from 01.11.2026); below EUR 50,000 the procedures do not apply (§§ 14-15). Same note added to EE-RHS.
+2. **existing_entry_check.notes** — "'architecture' is not a term of the regulation": wrong; RIHA Regulation § 6(3) with § 18(2) p 5 requires the documentation to describe the database's architecture (it is not a § 5 principle). Reworded; verdict 'corrected' and proposed_text unchanged.
+3. **binding_force** — 'Whether AvTS Chapter 6^1 covers these breaches was not read': now read; § 54^1 covers only incorrect public information / disclosure of internal information, so no fine for missing coordination. Open question trimmed accordingly.
+4. **summary** and **core_obligation** — 'check what already exists' rule 'only' in the interoperability framework: incomplete; the Government's ICT-reform decisions of 16.07.2026 announce a ban on duplicating existing central solutions (policy, known from the ministry's announcement only). Added with that caveat.
+5. **oversight_and_enforcement** — 3-11-2614 'annulling brand-specific specifications in an ICT procurement': overstated; the court upheld the action and ordered the documents brought into line; subject was server hardware and maintenance.
+6. **practice_and_evidence** — 567 koodivaramu projects 'show that publication under RVS §§ 28^1-28^2 happens in practice': unsupported inference; reworded to 'public bodies publish code', legal basis of the publications not established.
+7. **regional_and_local_level** — Tallinn 'moved school workstations to open-source desktop software from 2014': overstated against the secondary source; reworded (pilot 2014, 4,000/6,000 by 2015, mostly dual-boot).
+8. Provision-level fixes: EE-RIHA-58 'Read in full (§§ 1-13)' (the regulation has §§ 1-35); EE-VV-PILV-2024 written form is § 3(2); EE-KOOSTOIME-2023 date only from the file name.
+
+Not changed: `categories` (C, D), `status` (agent-draft), `confidence` (medium: binding claims rest on primary texts; the reform principles and the Tallinn practice rest on announcements or secondary sources and are labelled as such). No vendor or product promoted: the court case is described without naming the parties' products; the only organisation names are public bodies. Absences are worded as search gaps. `python3 scripts/check_countries.py`: 0 problems; JSON validated.
+
+## Could not verify
+
+- That the 2023 koostoimeraamistik was formally established by the minister (RIHA Regulation § 5(1) p 7): no act found; open question kept.
+- The Government-approved ICT-reform document of 16.07.2026 itself (only the announcement read).
+- Whether judgment 3-11-2614 was appealed; whether the 2018 RIA procedure has been replaced.
+- Nothing else unverifiable: every URL in the file returned HTTP 200 on 2026-12-28, and the Riigi Teataja texts fetched again were byte-identical to the research pass downloads.

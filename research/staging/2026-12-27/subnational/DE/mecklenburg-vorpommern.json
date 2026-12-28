@@ -1,0 +1,198 @@
+{
+ "country": "DE",
+ "unit": "Mecklenburg-Vorpommern",
+ "consulted": "2026-12-27",
+ "instruments": [
+  {
+   "id": "DE-MV-RAHMENSTRATEGIE-2026",
+   "title": "Rahmenstrategie Digitalisierung und IT Mecklenburg-Vorpommern, Handlungsgrundsätze 7-10 (Open Source, Architektur, 'Public Money? Public Code!', Cloud)",
+   "citation": "Ministerium für Finanzen und Digitalisierung Mecklenburg-Vorpommern, Rahmenstrategie Digitalisierung und IT Mecklenburg-Vorpommern, Stand 30. Juli 2026; adopted by the Landesregierung in the cabinet meeting of 4 August 2026 (press release of the same day)",
+   "type": "policy",
+   "binding": "policy",
+   "status": "in-force",
+   "in_force_from": "2026-08-04",
+   "url": "https://land-mv.de/sites/default/files/2026-08/Rahmenstrategie.pdf",
+   "provision": "Cabinet strategy for the Land administration up to 2030 with 43 measures. *Handlungsgrundsatz 7*: 'Wir verstärken deutlich die Nutzung von Open-Source-Produkten'; reasons given are *Wechselmöglichkeit* (avoiding 'Vendor Lock-Ins'), *Gestaltungsfähigkeit*, influence on suppliers, control over data; 'Wir streben an, Open-Source-Produkte, die sich im Einsatz für die Verwaltung bereits bewährt haben, nachzunutzen und zu integrieren ... Wir bewerten bestehende Abhängigkeiten von Software-Anbietern und prüfen den Wechsel von bestehender proprietärer Software zu Open-Source-Anwendungen.' *Handlungsgrundsatz 8*: architecture target based on *Interoperabilität, Modularisierung und Offenheit*, with an *IT-Portfoliomanagement* inventory and interoperability with federal/IT-Planungsrat/EU requirements to allow 'kostenreduzierende Nachnutzung von bestehenden Lösungen'. *Handlungsgrundsatz 9*: 'Wir verändern die öffentliche IT-Beschaffung nach dem Leitsatz „Public Money? Public Code!“' - IT procurement is to follow the architecture rules, bundle demand and take the requirements of IT-Planungsrat Beschluss 2024/11 on digital sovereignty into account 'risikoorientiert in Vergabe und Vertragsgestaltung'; 'Der Leitsatz besagt, dass öffentlich beschaffter Code unter freier Lizenz wie Open CoDE zur Verfügung gestellt werden muss. Ausnahmen sind überprüfbar zu begründen'; clear criteria are to prevent 'Open-Washing'; federal public marketplaces are a cornerstone for avoiding duplicate purchases. *Handlungsgrundsatz 10*: cloud use is assessed in procurement with the EU 'Cloud Sovereignty Framework'; three pillars (local data centres; sovereign public cloud with 'Migrationsfähigkeit zu anderen Clouds ... von Beginn an berücksichtigt'; a joint cloud infrastructure of Bund, Länder and municipalities). The security chapter lists '(1) Vorrang für Open-Source-Produkte' among the principles. Indicators (Tabelle 1): ratio of open-source subscription costs to proprietary licence costs; ratio of software procurements to contributions of the Land on openCoDE. Measures include no. 25 'Arbeitsplattform M-V: Roadmap OpenDesk' (2026) and no. 18 'Digital souveränes Rechenzentrum der DVZ M-V GmbH: Betriebskonzept' (2026). Legal character: a cabinet decision, not a statute or regulation; the text describes itself as giving 'klare Vorgaben, die in allen nachgeordneten Behörden und Ressorts umgesetzt werden müssen' and as a 'rechtlich bindenden Rahmen für die strategische Ausgestaltung der digitalen Verwaltung'. No procedure, threshold, approval body or sanction for the open-source and public-code principles is laid down in the document; it addresses the Land administration, not the municipalities.",
+   "official_language": "de",
+   "consulted": "2026-12-27",
+   "level": "region",
+   "unit": "Mecklenburg-Vorpommern",
+   "verified": {
+    "date": "2026-12-28",
+    "verdict": "confirmed",
+    "note": "URL opens (PDF, HTTP 200); Stand 30 Juli 2026; HG 7-10, quotes, Tabelle 1, measures 18 and 25, security principle (1), 'rechtlich bindenden Rahmen' and 43 measures checked in text; cabinet adoption 4.8.2026 confirmed in press release."
+   }
+  },
+  {
+   "id": "DE-MV-EINMV-2026",
+   "title": "EinMV - Gemeinsame Strategie für die digitale Verwaltung (Land and municipalities), Grundsätze 6, 8 and 11",
+   "citation": "Ministerium für Finanzen und Digitalisierung Mecklenburg-Vorpommern, Städte- und Gemeindetag Mecklenburg-Vorpommern e.V., Landkreistag Mecklenburg-Vorpommern, Stand Juni 2026 (file 'AS KV 94-26 Anlage'); adopted by the Landesregierung on 4 August 2026",
+   "type": "policy",
+   "binding": "policy",
+   "status": "in-force",
+   "in_force_from": "2026-08-04",
+   "url": "https://land-mv.de/sites/default/files/2026-08/AS%20KV%2094-26%20Anlage%20%28002%29-7.pdf",
+   "provision": "Cooperation strategy of the Land with the two municipal umbrella associations, twelve *Grundsätze*; the text itself still uses the working title 'OneMV'. *Grundsatz 6*: the *Lenkungsausschuss E-Government* becomes the strategic interface; 'Künftig beschließt er verbindliche Standards und Architekturvorgaben, die in Land und Kommunen, in allen Digitalisierungsmaßnahmen und ggf. in fachrechtlichen Bestimmungen Anwendung finden.' *Grundsatz 7/8*: an operative coordination 'überwacht Beschaffungen und Umsetzungsvorhaben'; a coordinated financing mechanism is to avoid 'Doppelbeschaffungen'. *Grundsatz 11* (IT architecture 'einheitlich, modular, cloudfähig'): follows the federal architecture and standardisation rules, in particular the *Deutschland-Architektur*; 'Bei den Anwendungen wird auf Nachnutzung statt Goldrandlösungen gesetzt und der Einsatz von Open-Source-Komponenten sowie Automatisierung ausgebaut.' According to the press release of 4 August 2026 an implementation concept is to be drawn up with the municipal associations and submitted to the Lenkungsausschuss E-Government; the municipal IT association's notice of 6 August 2026 says the official link will be published once the municipal associations have taken their decisions. Policy document; no statutory duty for municipalities results from it.",
+   "official_language": "de",
+   "consulted": "2026-12-27",
+   "level": "region",
+   "unit": "Mecklenburg-Vorpommern",
+   "verified": {
+    "date": "2026-12-28",
+    "verdict": "confirmed",
+    "note": "URL opens (PDF, 200); Stand Juni 2026, twelve Grundsaetze, working title OneMV, Grundsatz 6 and 11 quotes, operative coordination 'ueberwacht Beschaffungen und Umsetzungsvorhaben' (Grundsatz 7), Doppelbeschaffungen (Grundsatz 8) verified; cabinet adoption 4.8.2026 per press release; eGo-MV notice says official link follows municipal decisions. Title lists 6, 8, 11 but text also cites 7."
+   }
+  },
+  {
+   "id": "DE-MV-KOAV-2026",
+   "title": "Koalitionsvertrag 2026-2031 (SPD, Die Linke, BÜNDNIS 90/DIE GRÜNEN), chapter 'Digital souveräne Staatsmodernisierung gemeinsam mit den Kommunen', nos. 766-771",
+   "citation": "Koalitionsvertrag 2026-2031 von SPD, Die Linke und BÜNDNIS 90/DIE GRÜNEN für ein starkes, gerechtes und nachhaltiges Mecklenburg-Vorpommern, 'Zusammenhalt. Zuversicht. Zukunft.', November 2026, lines 5063-5146 (pp. 125-127)",
+   "type": "policy",
+   "binding": "policy",
+   "status": "in-force",
+   "in_force_from": null,
+   "url": "https://gruene-mv.de/wp-content/uploads/sites/2/2026/11/Koalitionsvertrag-2026-2031.pdf",
+   "provision": "Political agreement of the governing parties, not a legal act. No. 767: 'In der öffentlichen Verwaltung setzen wir systematisch und konsequent auf Open-Source-Lösungen.' No. 769: realisation of the 'Ein MV' strategy; 'Wir bauen die MV-Cloud auf Grundlage von Open-Source-Software als gemeinsame Infrastruktur auf und konsolidieren Fachverfahren schrittweise auf der MV-Plattform'. No. 770: 'Nutzung von funktionierenden IT-Lösungen, die sich an anderer Stelle bewährt haben, erhalten Vorrang vor Sonderentwicklungen. Open-Source-Lösungen haben bei der IT-Beschaffung grundsätzlich Vorrang. Das Digitalisierungsministerium erhält den IT-Zustimmungsvorbehalt für alle IT-Beschaffungen und IT-Ausschreibungen in der Landesregierung. Für Mecklenburg-Vorpommern gelten die mit Bund und Ländern vereinbarten Standards des D-Stacks.' No. 771: the IT service providers of Land and municipalities 'sollen zukünftig unter einem gemeinsamen Dach arbeiten'; suitable municipal tasks are to be bundled 'grundsätzlich auf Open-Source-Plattformen'. No. 768 announces a *Landesdigitalisierungsgesetz* (stated purpose: legal bases for the Once-Only principle; no open-source clause is announced for it). Text read in the copy published by one of the three signatory parties; the copy carries an undated signature line ('Schwerin, . November 2026'), so the signing date was not verified. No publication on the Land government portal was found.",
+   "official_language": "de",
+   "consulted": "2026-12-27",
+   "level": "region",
+   "unit": "Mecklenburg-Vorpommern",
+   "verified": {
+    "date": "2026-12-28",
+    "verdict": "confirmed",
+    "note": "URL opens (PDF, 200, party-published copy). Chapter heading at lines 5063ff, nos. 766-771, pp. 125-127; quotes of nos. 767, 769, 770, 771 and 768 (Landesdigitalisierungsgesetz, Once-Only, no OSS clause) verified; signature line 'Schwerin, . November 2026' undated as stated. in_force_from null is acceptable (agreement, not an act)."
+   }
+  },
+  {
+   "id": "DE-MV-EGOVG-15",
+   "title": "E-Government-Gesetz Mecklenburg-Vorpommern (EGovG M-V), §§ 14, 15, 16 (Optimierung von Verwaltungsabläufen; E-Government-Basisdienste and IT-Landesstandards; Koordinierung der Informationstechnik)",
+   "citation": "Gesetz zur Förderung der elektronischen Verwaltungstätigkeit in Mecklenburg-Vorpommern (E-Government-Gesetz Mecklenburg-Vorpommern - EGovG M-V) of 25 April 2016 (GVOBl. M-V S. 198), amended inter alia by Art. 2 of the Act of 13 December 2022 (GVOBl. M-V S. 637, 639) and, per the bill Drs. 8/2811 of 29.11.2023 and committee report Drs. 8/3480 of 1.3.2024, a further amending act of 2024 whose promulgation was not verified (that bill does not change the wording of §§ 14-16); wording read in the government bills Landtag-Drs. 6/4636 (2015) and 7/4879 (2020)",
+   "type": "statute",
+   "binding": "binding",
+   "status": "in-force",
+   "in_force_from": null,
+   "url": "https://web.archive.org/web/20240520102032/https://www.landtag-mv.de/fileadmin/media/Dokumente/Parlamentsdokumente/Drucksachen/6_Wahlperiode/D06-4000/Drs06-4636.pdf",
+   "provision": "The Act contains no open-source preference, no source-code publication duty and no software-reuse duty. Relevant rules (bill wording of 2015, with the 2020 amendments of Drs. 7/4879 where indicated): § 14 Abs. 2 (numbering after 2020): 'Verwaltungsabläufe, die künftig zu wesentlichen Teilen elektronisch unterstützt werden, sind vor Einführung der informationstechnischen Systeme zu optimieren. Dabei sollen standardisierte Methoden genutzt werden'; this also applies to substantial changes of IT systems. § 15 Abs. 1: the Landesregierung provides *E-Government-Basisdienste* for the Land authorities 'und legt IT-Landesstandards fest, um eine einheitliche, gesicherte und datenschutzgerechte elektronische Verwaltungstätigkeit zu gewährleisten'. § 15 Abs. 2: the competent supreme Land authority issues an *IT-Richtlinie* with the IT-Landesstandards, taking the IT-Planungsrat's interoperability and security standards into account. § 15 Abs. 3: 'Die Behörden des Landes sind verpflichtet, die in der IT-Richtlinie als verbindlich festgelegten IT-Landesstandards einzuhalten. Soweit aus technischen, wirtschaftlichen oder organisatorischen Gründen von den IT-Landesstandards abgewichen werden soll, ist dies zu begründen und der ... zuständigen obersten Landesbehörde zur Entscheidung vorzulegen' (a comply-or-explain rule for standards); sentence added by the 2020 bill: interoperability and information-security standards made binding by IT-Planungsrat decisions under Art. 91c Abs. 2 Satz 1 GG 'sind ... von allen Behörden im Sinne von § 1 Absatz 1 einzuhalten' (i.e. including municipal authorities). § 15 Abs. 4 (2020 bill): power to regulate the Basisdienste by *Rechtsverordnung*, including a *Nutzungspflicht* of Land authorities. § 16 Abs. 4: 'Die obersten Landesbehörden stimmen die informationstechnischen Vorhaben ihrer Geschäftsbereiche mit der für ressortübergreifende IT-Angelegenheiten zuständigen obersten Landesbehörde ab.' Caveats: the consolidated text on landesrecht-mv.de could not be read (JavaScript application; its data interface answers 'security_notAuthenticated'), so the current wording after the 2022 and 2024 amendments is not confirmed; that the 2020 amendments were enacted is inferred from the Landesrechnungshof's 2025 special report, which cites '§ 14 Abs. 2', '§ 15 Abs. 1', '§ 15 Abs. 2' and '§ 16 Abs. 3 and 4 EGovG M-V' in that sense. The Landtag's own PDF addresses returned HTTP 404 and its document database HTTP 429 on 27 December 2026; the bills were read in Internet Archive captures of the Landtag site (Drs. 7/4879: https://web.archive.org/web/20231221103320/https://www.landtag-mv.de/fileadmin/media/Dokumente/Parlamentsdokumente/Drucksachen/7_Wahlperiode/D07-4000/Drs07-4879.pdf ). The exact entry-into-force date was not verified.",
+   "official_language": "de",
+   "consulted": "2026-12-27",
+   "level": "region",
+   "unit": "Mecklenburg-Vorpommern",
+   "verified": {
+    "date": "2026-12-28",
+    "verdict": "corrected",
+    "note": "Archive capture of Drs. 6/4636 opens (PDF, 200). Verified in text: 2015 bill wording of 14, 15(1)-(4), 16(4) as quoted; 2020 bill Drs. 7/4879 (15.4.2020) changes: 14 Abs. 1/2 numbering, 15(3) Satz 3 (Art. 91c GG standards binding on all authorities of 1(1)), 15(4) Verordnungsermaechtigung incl. Nutzungspflicht; Drs. 8/2811 confirms GVOBl 2016 S. 198 and Art. 2 of Act of 13.12.2022 (S. 637, 639); Drs. 8/3480 treats 15(3) Satz 3 as existing law, supporting enactment of the 2020 amendment; LRH special report cites 14(2), 16(3)/(4). Corrections: citation no longer implies the 2024 amending act was enacted (only bill and committee report were read; they do not touch 14-16). Still unverified: current consolidated wording on landesrecht-mv.de and the entry-into-force date (stays in open_questions); the cited URL is the 2015 bill, not the statute."
+   }
+  },
+  {
+   "id": "DE-MV-EGOVG-BEGR-15",
+   "title": "Explanatory memorandum to § 15 EGovG M-V: IT-Landesstandards 'offen, hersteller- und produktneutral'; open-source and commercial products 'gleichberechtigt'",
+   "citation": "Gesetzentwurf der Landesregierung, Entwurf eines Gesetzes zur Förderung der elektronischen Verwaltungstätigkeit in Mecklenburg-Vorpommern und zur Änderung des Landesverwaltungsverfahrensgesetzes, Landtag Mecklenburg-Vorpommern, Drucksache 6/4636, Begründung zu § 15, S. 49-50",
+   "type": "other",
+   "binding": "soft-law",
+   "status": "in-force",
+   "in_force_from": null,
+   "url": "https://web.archive.org/web/20240520102032/https://www.landtag-mv.de/fileadmin/media/Dokumente/Parlamentsdokumente/Drucksachen/6_Wahlperiode/D06-4000/Drs06-4636.pdf",
+   "provision": "Legislative materials (interpretive aid, not binding). 'Unter „IT-Landesstandards“ sind grundlegende Techniken (Protokolle, Schnittstellen, Daten- und Austauschformate, Methoden) und konkrete funktionale Anforderungen ... zu verstehen. IT-Landesstandards sollen offen, hersteller- und produktneutral sein. Grundsätzlich sollte die Standardfestlegung auf der Ebene offener Protokolle, Schnittstellen und Formate stattfinden. Ist eine Standardisierung nur auf der Ebene von Produkten möglich, sind Open-Source-Produkte und kommerzielle Produkte als gleichberechtigt zu betrachten.' Purpose of the standards: to improve the *Wirtschaftlichkeit* of the IT infrastructure, security and interoperability; the standards formerly in the *IT-Strukturrahmen* move into the *IT-Richtlinie*. This is an equal-treatment statement for product-level standards, not a preference. Read in an Internet Archive capture of the Landtag's PDF (the live address returned HTTP 404). The Landesrechnungshof (special report 2025, Tz. 80-81) relies on this passage and recalls its 2020 criticism that file formats had been adopted as standards 'die nicht oder nicht uneingeschränkt offen sowie hersteller- und produktneutral waren' and that not all standards were mandatory.",
+   "official_language": "de",
+   "consulted": "2026-12-27",
+   "level": "region",
+   "unit": "Mecklenburg-Vorpommern",
+   "verified": {
+    "date": "2026-12-28",
+    "verdict": "confirmed",
+    "note": "Archive capture of Drs. 6/4636 opens (200). Quote in Begruendung zu 15 (IT-Landesstandards offen, hersteller- und produktneutral; Open-Source und kommerzielle Produkte gleichberechtigt; IT-Strukturrahmen -> IT-Richtlinie; Wirtschaftlichkeit) verified verbatim; draft dated 27.10.2015; LRH special report fn. 22 cites Drs. 6/4636 S. 49 and Tz. 80-81 text matches. Caveat: a 2015 bill rationale, enacted-text wording may differ slightly."
+   }
+  },
+  {
+   "id": "DE-MV-LT-7-5579",
+   "title": "Landtag resolution on the Landesrechnungshof's Landesfinanzbericht 2020, no. 4: examine vendor dependence and wider use of open source",
+   "citation": "Landtag Mecklenburg-Vorpommern, Beschlussempfehlung und Bericht des Finanzausschusses, Drucksache 7/5579 of 24 November 2020 (on Drs. 7/4574 and 7/5106), Entschließung no. 4",
+   "type": "other",
+   "binding": "policy",
+   "status": "in-force",
+   "in_force_from": null,
+   "url": "https://web.archive.org/web/20240521061810/https://www.landtag-mv.de/fileadmin/media/Dokumente/Parlamentsdokumente/Drucksachen/7_Wahlperiode/D07-5000/Drs07-5579.pdf",
+   "provision": "Parliamentary request to the government in the discharge procedure (politically, not legally, binding). No. 4: 'In Bezug auf die Textzahlen 127 bis 137 wird das Ministerium für Energie, Infrastruktur und Digitalisierung gebeten, die Abhängigkeit der Landesverwaltung von Softwareanbietern zu untersuchen, daraus resultierende Risiken zu bewerten sowie die Möglichkeiten einer stärkeren Nutzung von Open-Source-Lösungen zu prüfen und dem Ausschuss für Energie, Infrastruktur und Digitalisierung sowie dem Finanzausschuss bis zum 31. Dezember 2021 schriftlich über die Ergebnisse zu berichten.' No. 5 asks for a *Digitalisierungsstrategie* and an *IT-Strategie*. In the committee the ministry spoke of 'die digitale Souveränität und die Bevorzugung von Open Source, die zu Recht im Jahresbericht des Landesrechnungshofes genannt worden seien' against an architecture 'die seit Jahrzehnten gewachsen sei und auf Microsoft basiere'. That the plenary adopted the request is taken from the Landesrechnungshof's 2025 special report (Tz. 234: 'Der Landtag hat beschlossen ...'), whose Anlage 1 lists the request (renewed, 'Drs 8/1533 mit Bezug auf LFB 2020 Tzn. 127-151') as 'nicht umgesetzt'. Read in an Internet Archive capture of the Landtag's PDF; the plenary record and Drs. 8/1533 were not read.",
+   "official_language": "de",
+   "consulted": "2026-12-27",
+   "level": "region",
+   "unit": "Mecklenburg-Vorpommern",
+   "verified": {
+    "date": "2026-12-28",
+    "verdict": "confirmed",
+    "note": "Archive capture opens; Drs. 7/5579 dated 24.11.2020, Finanzausschuss Beschlussempfehlung on Drs. 7/4574 and 7/5106; Entschliessung no. 4 (Textzahlen 127-137, report by 31.12.2021) and no. 5 quoted correctly; committee remark on Bevorzugung von Open Source and Microsoft architecture present. Plenary adoption supported by LRH Tz. 234 ('Der Landtag hat beschlossen') and Anlage 1 (Drs 8/1533, nicht umgesetzt) - confirmed in the LRH PDF; plenary record itself not read."
+   }
+  },
+  {
+   "id": "DE-MV-LRH-SB-2025",
+   "title": "Landesrechnungshof Mecklenburg-Vorpommern, Sonderbericht gemäß § 99 LHO 'Herausforderungen bei der Digitalisierung der Landesverwaltung'",
+   "citation": "Landesrechnungshof Mecklenburg-Vorpommern, Sonderbericht gemäß § 99 LHO, 2025 (information as at 30 September 2024, ministry's comments of 10 February 2025); Landtag Drucksache 8/4703 according to the title of the Landtag database address (not confirmed in the PDF, which carries no Drucksache number; Landtag database returned HTTP 429); Tz. 80-81, 86-92, 167, 227-240, Anlagen 1-2",
+   "type": "audit",
+   "binding": "soft-law",
+   "status": "in-force",
+   "in_force_from": null,
+   "url": "https://www.lrh-mv.de/static/LRH/Dateien/Sonderberichte/SB_Digitalisierung.pdf",
+   "provision": "Audit findings and recommendations (not binding). (a) In-house IT company: the *DVZ M-V GmbH* is governed by the *DVZG M-V* (Gesetz über die Rechtsstellung des Datenverarbeitungszentrums, 2000), which at the time served 'eine Beauftragung der DVZ M-V GmbH ohne öffentliche Vergabeverfahren zu ermöglichen'; under Anlage A DVZG M-V it centrally procures 'IuK-Technik' according to the *IT-Strukturrahmen*, which dates from 2005 and is 'technologisch veraltet', so that 'bedarfsgerechte Beschaffungen durch die DVZ M-V GmbH derzeit rechtlich nicht abgesichert' are (Tz. 86-88); the ministry is to revise the DVZG M-V so that it allows 'eine bedarfsgerechte und standardkonforme Beschaffung' (Tz. 90). The ministry's stated aim is to handle 'die IT- und IuK-Beschaffungen möglichst im Wege der Inhouse-Vergabe über die DVZ M-V GmbH', a principle laid down in the Finance Ministry's *Bewirtschaftungserlasse* (Tz. 167). (b) Assessment before new systems: 'Bei Fachverfahren sollte soweit wie möglich auf bereits bestehende IT-Lösungen anderer Länder gesetzt werden' (Tz. 227); 'Bevor neue Fachverfahren eingeführt bzw. alte Fachverfahren abgelöst werden, sollte die Landesverwaltung prüfen, ob der Beitritt zu einem Entwicklungs- oder Betriebsverbund bzw. die Nachnutzung einer vorhandenen Lösung zweckmäßig und wirtschaftlich ist', whether the architecture can rest on nationally available standards, or whether a low-code development is sufficient and economical; these questions should be answered in the planning documents required by *VV Nr. 2 zu § 24 LHO* before budget funds are estimated, and the Finance Ministry should specify the VV accordingly (Tz. 229); the ministry considers a binding rule there unnecessary (Tz. 232), the Rechnungshof maintains its recommendation (Tz. 233). (c) Open source: the ministry should first examine open source for the modules of the IT workplace needing little integration (Tz. 236), examine openDesk and the Delos cloud 'hinsichtlich Rechtmäßigkeit und Wirtschaftlichkeit' - 'Aus Sicht der digitalen Souveränität ist die Variante openDesk vorzuziehen' (Tz. 238) - and document these examinations comprehensively (Tz. 240). Anlage 1 records the Landtag's request to analyse vendor dependence and open-source options as 'nicht umgesetzt', as well as the request to set binding IT standards for the whole Land. Anlage 2 lists older recommendations on *Wirtschaftlichkeitsuntersuchungen* for IT projects as 'umgesetzt' / 'teilweise umgesetzt'.",
+   "official_language": "de",
+   "consulted": "2026-12-27",
+   "level": "region",
+   "unit": "Mecklenburg-Vorpommern",
+   "verified": {
+    "date": "2026-12-28",
+    "verdict": "corrected",
+    "note": "PDF on lrh-mv.de opens (200) and is listed on the LRH Sonderberichte page; information as at 30.9.2024 and ministry comments of 10.2.2025 confirmed. Tz. 80-81, 86-92 (DVZG, Strukturrahmen 2005, Tz. 88 quote), 167, 227, 229, 232-233, 234-240 (openDesk preferable, Tz. 238), Anlage 1 (Drs 8/1533 requests 'nicht umgesetzt') match the provision. Correction: citation claimed submission as Drs. 8/4703, which the PDF does not state; now qualified as derived from the Landtag database address only. Tz. 232-233 and Anlage 2 detail not re-read line by line."
+   }
+  }
+ ],
+ "summary": "No statute or regulation of Mecklenburg-Vorpommern was identified that obliges authorities to prefer open-source software, to reuse existing software or to publish code: the E-Government-Gesetz (EGovG M-V) only requires process optimisation before IT systems are introduced (§ 14), compliance with binding IT-Landesstandards with a reasoned request for any deviation (§ 15 Abs. 3) and coordination of ministries' IT projects with the ministry responsible for digitalisation (§ 16 Abs. 4); its explanatory memorandum treats open-source and commercial products as equal. The preference exists at policy level: the cabinet's Rahmenstrategie Digitalisierung und IT of 4 August 2026 commits the Land administration to markedly more open-source use, reuse of proven solutions, an assessment of vendor dependencies and IT procurement under the motto 'Public Money? Public Code!' (publicly procured code under a free licence on openCoDE, exceptions to be justified verifiably), and the November 2026 coalition agreement states that open-source solutions 'haben bei der IT-Beschaffung grundsätzlich Vorrang', that proven existing solutions take priority over special developments and that the digitalisation ministry is to receive an approval reservation for all IT procurements of the Land government. None of these policy commitments had been found translated into a statute, regulation or published procurement instruction by 27 December 2026; economic assessment before purchase rests on general budget law (LHO and its administrative provisions), which could not be read in the official database.",
+ "practice": "Evidence of application is mixed. The Ministry of Finance and Digitalisation reported on 3 July 2026 (press release 'Auf dem Weg zur Digitalen Souveränität: Mecklenburg-Vorpommern setzt auf Open Source', https://land-mv.de/aktuelles/presse/pressemitteilung/auf-dem-weg-zur-digitalen-souveraenitaet-mecklenburg-vorpommern) that a collaboration platform based on open-source software (licence GNU AGPLv3) operated by the Land's own IT provider DVZ M-V GmbH had replaced the previous proprietary platform, with about 5,000 active users and a target of more than 50,000 public employees of Land and municipalities; it also names an open-source project-management tool, a locally run AI assistant built on open-source components and a cooperation agreement on digital sovereignty signed with Schleswig-Holstein in November 2025. The Rahmenstrategie lists a 'Roadmap OpenDesk' for the 'Arbeitsplattform M-V' as a 2026 measure. Against this, the Landesrechnungshof's 2025 special report found a high dependence on particular manufacturers and products, recorded the Landtag's 2020 request for an analysis of vendor dependence and open-source options as 'nicht umgesetzt', and found the legal basis of central procurement through the DVZ M-V GmbH (DVZG M-V, IT-Strukturrahmen of 2005) outdated. An earlier paper of the Land's IT commissioner (Stand Juli 2021, https://www.digitalesmv.de/media/1026/download) only says that the use of open-source products is 'kontinuierlich ... geprüft'. No published comparative assessments or Wirtschaftlichkeitsuntersuchungen for individual software purchases, no Land software catalogue or code repository of its own and no report on contributions to openCoDE were found; the indicators set in the Rahmenstrategie (licence-cost ratio, openCoDE contributions) have no published values yet. A motion of the then governing parliamentary groups of 24 February 2021 (Landtag-Drs. 7/5851, 'Digitale Souveränität stärken - Offene Daten ...') asked the government for an 'Open-Source-Konzept' and for open-source options to be examined in pending technology decisions; its adoption and any resulting concept were not verified. City level: for Rostock, a parliamentary group's own website reports that the Bürgerschaft on 30 April 2025 adopted a replacing amendment 'Digitale Souveränität der Verwaltung stärken' instructing the Oberbürgermeisterin to replace specialist and standard applications step by step with open-source solutions after the current IT transformation and to shape new purchases so as to reduce dependence on market-dominant companies; the official council information system could not be read, so this is a lead, not a verified instrument. The Rostock smart-city strategy (Stand 2023, https://www.smartesrostock.de/wp-content/uploads/Smart_City_Strategie_Rostock_Stand2023.pdf) names open source as a principle of the smart-city project but contains no rule for the city's software purchasing. Nothing was found for Schwerin.",
+ "open_questions": [
+  "Read the consolidated EGovG M-V on landesrecht-mv.de (https://www.landesrecht-mv.de/bsmv/document/jlr-EGovGMVrahmen) with a JavaScript-capable browser: confirm the current wording of §§ 14-17 after the amendments of 13 December 2022 and of 2024, the entry-into-force date, and that no open-source or reuse clause was added.",
+  "Read the DVZG M-V (2000) with its Anlagen, the ZDMVG (Landesamt Zentrum für Digitalisierung Mecklenburg-Vorpommern, bill reported in Drs. 8/1613) and the Informationssicherheitsgesetz (Drs. 8/5682): mandate of the DVZ M-V GmbH for central IT procurement and whether a revision of the DVZG M-V announced to the Landesrechnungshof is pending.",
+  "Read § 7 LHO M-V and the VV zu §§ 7 and 24 LHO (Wirtschaftlichkeitsuntersuchungen, planning documents for IT measures) and the Finance Ministry's Bewirtschaftungserlass (in-house award to the DVZ M-V GmbH): these are the general rules on economic assessment before IT purchases and were not opened.",
+  "Obtain the IT-Richtlinie and the list of IT-Landesstandards issued under § 15 Abs. 2 EGovG M-V and the Basisdienste regulation under § 15 Abs. 4: do they contain open formats, open-source or reuse requirements? No published version was found.",
+  "Has the 'IT-Zustimmungsvorbehalt' of the digitalisation ministry and the open-source priority in IT procurement announced in the 2026 coalition agreement (no. 770) been implemented by cabinet decision, Bewirtschaftungserlass or in the announced Landesdigitalisierungsgesetz? Does Handlungsgrundsatz 9 of the Rahmenstrategie ('Public Money? Public Code!') have an implementing instruction (contract clauses, criteria against 'Open-Washing')?",
+  "Was the motion Landtag-Drs. 7/5851 (24 February 2021, Open-Source-Konzept) adopted, and was a concept or the report requested by Drs. 7/5579 no. 4 ever delivered? The Landesrechnungshof lists the latter as not implemented; check the plenary records and Drs. 8/1533 in the Landtag database once it is reachable.",
+  "Rostock: verify in the official council information system (ksd.rostock.de, items 2025/AN/0659 and amendment -02) the wording and adoption on 30 April 2025 of the resolution 'Digitale Souveränität der Verwaltung stärken'; if confirmed it is a city-level instrument (open-source replacement and reduction of vendor dependence in new purchases). Check Schwerin (bis.schwerin.de), Neubrandenburg, Stralsund and Greifswald council systems for comparable resolutions.",
+  "Have the municipal umbrella associations adopted EinMV, and has the Lenkungsausschuss E-Government adopted the implementation concept and binding architecture standards (Grundsatz 6)?",
+  "The Tariftreue- und Vergabegesetz Mecklenburg-Vorpommern and its implementing rules were not opened; no indication of software-specific provisions was found in searches, which is not proof of absence."
+ ],
+ "searched": [
+  "landesrecht-mv.de (official legal database): document jlr-EGovGMVrahmen and the portal's data interface - not readable without JavaScript",
+  "landtag-mv.de and dokumentation.landtag-mv.de (parliamentary documents): Drs. 6/4636, 7/4879, 7/5475, 7/5579, 7/5851, 8/1533, 8/1613, 8/2811, 8/3480, 8/4703 - live addresses HTTP 404/429; 6/4636, 7/4879, 7/5579, 7/5851, 8/2811, 8/3480 read via web.archive.org captures",
+  "land-mv.de (new government portal, successor of regierung-mv.de): press releases of 3 July 2026 and 4 August 2026, publication page 'EinMV', topic pages 'Bürgerservices und Digitale Verwaltung', 'Digitalisierung'; Rahmenstrategie.pdf and EinMV PDF",
+  "lrh-mv.de (Landesrechnungshof): Sonderberichte page, SB_Digitalisierung.pdf",
+  "ego-mv.de (Zweckverband Elektronische Verwaltung in Mecklenburg-Vorpommern): notice of 6 August 2026 on the two strategies",
+  "digitalesmv.de: paper of the Land's IT commissioner, Stand Juli 2021",
+  "Coalition agreement 2026-2031 PDF (party publication)",
+  "ksd.rostock.de (Rostock council information system), smartesrostock.de (smart-city strategy), a Rostock council group's website (lead only)",
+  "Web searches: 'E-Government-Gesetz Mecklenburg-Vorpommern Open Source offene Standards'; 'Mecklenburg-Vorpommern Open Source Landesverwaltung Strategie digitale Souveränität Landtag Drucksache'; 'Rahmenstrategie Digitalisierung und IT Mecklenburg-Vorpommern'; 'EinMV Gemeinsame Strategie für die digitale Verwaltung'; 'Koalitionsvertrag Mecklenburg-Vorpommern 2026 Open Source'; 'Mecklenburg-Vorpommern Open-Source-Strategie Kabinett ZDMV'; 'Landesrechnungshof Sonderbericht Digitalisierung der Landesverwaltung Open Source Wirtschaftlichkeitsuntersuchung'; 'LHO M-V § 7 Wirtschaftlichkeitsuntersuchungen'; 'EGovG M-V IT-Standards ZDMV DVZ M-V GmbH Gesetz'; 'Rostock Bürgerschaft Open Source / Public Money Public Code / digitale Souveränität'; 'Schwerin Stadtvertretung Open Source digitale Souveränität'; 'Drucksache 7/5579 Open-Source'; 'Drucksache 7/5851 angenommen Open-Source-Konzept'"
+ ],
+ "could_not_read": [
+  {
+   "url": "https://www.landesrecht-mv.de/bsmv/document/jlr-EGovGMVrahmen",
+   "tried": "curl with browser User-Agent: page is a JavaScript application returning only a loader; the portal's JSON interface (/jportal/wsrest/recherche3/init) answered 'security_notAuthenticated' (HTTP 500). No headless browser used (session rule). Same obstacle for LHO M-V, DVZG M-V, ZDMVG and the Tariftreue- und Vergabegesetz on this portal."
+  },
+  {
+   "url": "https://www.dokumentation.landtag-mv.de/parldok/dokument/64110/8_4703_sonderbericht_gemaess_99_der_landeshaushaltsordnung_mecklenburg_vorpommern_herausforderungen_bei_der_digitalisierung_der_landesverwaltung",
+   "tried": "curl three times over about 40 minutes: HTTP 429 each time; WebFetch aborted. The same report was read on lrh-mv.de instead. Drs. 8/5682 (Informationssicherheitsgesetz) and Drs. 8/5138 on the same host were not retrieved either."
+  },
+  {
+   "url": "https://www.landtag-mv.de/fileadmin/media/Dokumente/Parlamentsdokumente/Drucksachen/8_Wahlperiode/D08-1000/Drs08-1613.pdf",
+   "tried": "live address HTTP 404 (curl and WebFetch); web.archive.org capture 20231221111530 returned HTTP 503 twice. Same for Drs08-1533.pdf (archive 503) and Drs07-5475.pdf (archive 429)."
+  },
+  {
+   "url": "https://www.regierung-mv.de/static/Regierungsportal/Ministerium%20f%C3%BCr%20Finanzen%20und%20Digitalisierung/Dateien/PDF/Rahmenstrategie.pdf",
+   "tried": "old government portal: HTTP 503 (curl and WebFetch); the press-release address https://www.regierung-mv.de/Landesregierung/fm/Aktuell/?id=221531 redirects to the new portal's ministry page without the release. The document was found and read at https://land-mv.de/sites/default/files/2026-08/Rahmenstrategie.pdf."
+  },
+  {
+   "url": "https://ksd.rostock.de/bi/vo020?TOLFDNR=7212542&VOLFDNR=1028434&refresh=false",
+   "tried": "curl: the council information system serves a visitor-confirmation gate (button plus cookie, JavaScript required) instead of the document; not bypassed. /bi/oparl/1.0/system.asp returns the same gate; no web.archive.org capture (HTTP 404). Also tried item TOLFDNR=7212622&VOLFDNR=1028292."
+  },
+  {
+   "url": "https://web.archive.org/cdx/search/cdx?url=regierung-mv.de/static/Regierungsportal/Ministerium*",
+   "tried": "CDX index query for archived strategy PDFs: Internet Archive answered 'Temporarily Offline'."
+  }
+ ],
+ "verification_report": "2026-12-28: 7 instruments checked against the cached/opened source texts: 5 confirmed, 2 corrected, 0 unverifiable. Corrections: (1) DE-MV-EGOVG-15 citation no longer implies the 2024 amending act was enacted (only bill Drs. 8/2811 and report 8/3480 were read; they do not touch 14-16); (2) DE-MV-LRH-SB-2025 citation: Drs. 8/4703 is not stated in the PDF, only in the Landtag database address. Not verified (kept in open_questions): consolidated EGovG text on landesrecht-mv.de and entry-into-force date; plenary records; Landtag 8/4703 page (HTTP 429). Summary and practice checked against the instruments and the 2026 press release (Nextcloud, AGPLv3, ~5,000 users, >50,000 target, Schleswig-Holstein cooperation) and the 2021 IT-commissioner paper ('kontinuierlich ... geprueft'); the Rostock lead and Drs. 7/5851 (open-source-concept motion confirmed in the text, adoption unverified) were not re-researched. File appears complete."
+}

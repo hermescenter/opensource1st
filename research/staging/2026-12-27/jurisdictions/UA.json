@@ -1,0 +1,339 @@
+{
+  "code": "UA",
+  "name": "Ukraine",
+  "status": "agent-draft",
+  "last_verified": "2026-12-28",
+  "categories": [
+    "C",
+    "D"
+  ],
+  "summary": "Ukraine has no statutory comparative assessment of software alternatives and no open-source priority. The binding layer is central ICT governance: under the Law on the National Informatization Programme (No. 2807-IX) and Resolution 119/2024, state and local bodies may take budget commitments for IT projects and purchases only after approval by the Ministry of Digital Transformation, given after an expertise from UAH 1 million (UAH 5 million for computer equipment) that looks at need, analogous projects of the last three years, standards and cost; the ministry can suspend duplicating or overpriced projects. Mandatory requirements for state IT systems (Resolution 205/2025) add an interoperability principle with open formats and protocols, IP-rights and source-code delivery clauses and a ban on percentage-based licences, and the Law on Cloud Services obliges public bodies to initiate cloud procurement. Procurement law offers only an optional preliminary market consultation; the new Law 4888-IX, aligned with Directive 2014/24/EU Arts. 40-42, applies from 24 March 2027.",
+  "existing_entry_check": {
+    "verdict": "uncertain",
+    "notes": "new jurisdiction, no matrix row yet",
+    "proposed_text": "National Informatization Programme (Law 2807-IX; Resolutions 119/2024, 205/2025): IT purchases from UAH 1 million need Ministry of Digital Transformation approval after expertise (need, analogous projects, standards) before commitments. Mandatory requirements: open formats, IP rights, source-code delivery. Cloud procurement duty (Law 2075-IX). No comparative or open-source rule; market consultation optional."
+  },
+  "instruments": [
+    {
+      "id": "UA-NPI-LAW",
+      "title": "Law on the National Informatization Programme, Arts. 1, 2, 5, 7, 9, 11-16",
+      "citation": "Закон України «Про Національну програму інформатизації» від 1 грудня 2022 р. № 2807-IX",
+      "type": "statute",
+      "binding": "binding",
+      "status": "in-force",
+      "in_force_from": "2023-03-01",
+      "url": "https://zakon.rada.gov.ua/laws/show/2807-20#Text",
+      "official_language": "uk",
+      "consulted": "2026-12-27",
+      "provision": "Read on 2026-12-27 through the Internet Archive capture of this official page (web.archive.org/web/20251207200655/https://zakon.rada.gov.ua/laws/show/2807-20/sp:dark), because zakon.rada.gov.ua answered direct requests with an AWS WAF JavaScript challenge (HTTP 202, empty body). Art. 1: *засоби інформатизації* (informatization means) include computers, software products (*програмні продукти*), information systems and networks; the *генеральний замовник* (general state customer) is the central executive body for digitalisation policy (in practice the Ministry of Digital Transformation, Мінцифри). Art. 2(3): programmes, tasks, projects and works that create, develop, integrate or support ICT systems or 'provide for the purchase of informatization means' are carried out as components of the National Informatization Programme (NIP); Art. 2(4): mandatory requirements for creating, administering and operating an informatization means are set by the Cabinet of Ministers. Art. 5(1)(10): the general customer approves (*погодження*) sectoral, regional and local self-government programmes and the tasks, projects and works submitted by customers. Art. 7(1)(2), (4), (5): customers choose contractors under public procurement law, submit their tasks/projects/works to the general customer for approval and, for national security, critical information infrastructure and cyber-protection items, also to the state cyber-protection body. Art. 9: expertise (*експертиза*) of tasks, programmes, projects and works is carried out free of charge by an organiser designated by the Cabinet; the general customer decides on approval on its results. Arts. 11-12: sectoral programmes of state bodies, regional programmes of local executive bodies and programmes of local self-government bodies 'are adopted and carried out with the approval of the general customer'. Art. 13(1): the general customer suspends a task/project after monitoring if (1) the technical and functional requirements published in the procurement differ from those approved, (3) full or partial repetition (*повторюваність*), i.e. execution or creation of tasks/projects 'analogous in their technical and functional characteristics', is established, (4) norms and standards are not observed; Art. 13(2): also on expertise where the cost is found inflated (*завищена вартість*) or the expert opinion is negative. Art. 15: only *локалізовані програмні продукти* (localised software products, i.e. brought into line with Ukrainian law and standards) are used. Art. 16(2): items financed from non-budget sources are approved at contract stage; Art. 16(4): the Accounting Chamber (*Рахункова палата*) controls the use of state budget funds. In force 1 March 2023; repealed the 1998 law. Published in Відомості Верховної Ради 2023, № 51, ст. 127. Version read: as adopted (capture of 7 December 2025 shows no amendments); later amendments not checked."
+    },
+    {
+      "id": "UA-CMU-119-2024",
+      "title": "Cabinet of Ministers Resolution No. 119 of 2 February 2024, 'Certain issues of the National Informatization Programme' (Regulation on forming and implementing the NIP; Procedure for expertise), with amending Resolution No. 1579 of 3 December 2025",
+      "citation": "Постанова Кабінету Міністрів України від 2 лютого 2024 р. № 119 «Деякі питання Національної програми інформатизації»; зміни: постанова КМУ від 3 грудня 2025 р. № 1579",
+      "type": "regulation",
+      "binding": "binding",
+      "status": "in-force",
+      "in_force_from": "2024-02-08",
+      "url": "https://zakon.rada.gov.ua/laws/show/119-2024-%D0%BF#Text",
+      "official_language": "uk",
+      "consulted": "2026-12-27",
+      "provision": "Read on 2026-12-27 through the Internet Archive capture of this official page (web.archive.org/web/20250528034936/https://zakon.rada.gov.ua/laws/show/119-2024-п and web.archive.org/web/20260111145634/https://zakon.rada.gov.ua/laws/show/1579-2025-п), because zakon.rada.gov.ua answered direct requests with an AWS WAF JavaScript challenge (HTTP 202, empty body). Regulation (*Положення*) point 8: for tasks, projects and works financed from budget funds and/or aimed at performing functions of the State or a local self-government body, customers 'take budget and/or financial commitments and make payments ... after their approval by the general customer'. As adopted, approval on the basis of expertise applied from an expected value of UAH 500,000; Resolution 1579/2025 (in force 5 December 2025, read separately) raised this to UAH 1 million, or UAH 5 million for purchases of computer equipment; other items are 'approved' by notifying the general customer of the concluded procurement contract, with tacit consent (*мовчазна згода*) if no expertise is announced within five calendar days. Grounds for refusal: incomplete documents; false information, breach of informatization law or inconsistency with scientific-technical trends; a negative or 'not fully compliant' expert opinion. Point 9: security/critical-infrastructure items also need approval of the Administration of the State Service of Special Communications (Держспецзв'язку), tacit consent after 10 days. Expertise Procedure points 7, 12: primary expertise is mandatory for budget-funded items and for sectoral, regional and local programmes; the customer files, no later than the day after publishing the procurement notice, the draft procurement contract, the technical characteristics or terms of reference and a justification form (Annex 1); term 7 calendar days, extendable to 45. Point 16: the expert checks compliance with informatization law, with copyright, software legalisation and localisation law, with information-protection rules and accessibility standard DSTU EN 301 549; 'justification of the chosen methods, standards and data-exchange protocols'; and 'the existence of analogous tasks, programmes, projects, works of the NIP carried out during the last three years'. Point 17: opinion is positive, 'not fully compliant' (returned for rework) or negative. Resolution 1579/2025 point 1-1: the resolution does not apply to the Ministry of Defence and its intelligence body, the Security Service, the Armed Forces and the State Special Transport Service during martial law and 90 days after, except for server equipment and creation or modernisation of information systems. The consolidated text after Resolution 1579/2025 was not available in a readable capture; the base text (capture of 28 May 2025) and the amending resolution (capture of 11 January 2026) were read separately. The Annex 1 justification form was not readable in the capture. Resolution 1579/2025 also cites an earlier 2025 amendment of Resolution 119 (Офіційний вісник 2025, № 64, ст. 4405) that postdates the May 2025 capture and was not read. Published in Офіційний вісник 2024, № 18, ст. 1177 (verification 28.12.2026)."
+    },
+    {
+      "id": "UA-CMU-205-2025",
+      "title": "Mandatory requirements for the creation (modernisation, modification, development), administration and operation of an informatization means (Resolution No. 205 of 21 February 2025, restated by Resolution No. 893 of 15 July 2025; amended by Nos. 1579/2025 and 373/2026)",
+      "citation": "Обов'язкові вимоги до створення (модернізації, модифікації, розвитку), адміністрування та забезпечення функціонування засобу інформатизації, затверджені постановою КМУ від 21 лютого 2025 р. № 205, в редакції постанови КМУ від 15 липня 2025 р. № 893",
+      "type": "regulation",
+      "binding": "binding",
+      "status": "in-force",
+      "in_force_from": null,
+      "url": "https://zakon.rada.gov.ua/laws/show/205-2025-%D0%BF#Text",
+      "official_language": "uk",
+      "consulted": "2026-12-27",
+      "provision": "Read on 2026-12-27 through the Internet Archive capture of this official page (web.archive.org/web/20251124155517/https://zakon.rada.gov.ua/laws/show/893-2025-п; also .../20250610185828/.../205-2025-п/print, .../20260111145634/.../1579-2025-п, .../20260412092319/.../373-2026-п), because zakon.rada.gov.ua answered direct requests with an AWS WAF JavaScript challenge (HTTP 202, empty body). Issued under Art. 2(4) of Law 2807-IX. Point 1: applies to measures 'aimed at performing functions of the State or of local self-government bodies'; excluded: sites built with the government website constructor, Ministry of Defence and (since Resolution 1579/2025) Security Service operational systems with their own life-cycle rules, and measures financed by international technical assistance unless the customer opts in. Point 3 principles include (4) *інтероперабельності*: interaction with other systems, 'use of uniform rules of electronic information interaction, open data formats and exchange protocols'; (5) efficiency (rational ratio of cost to results); (6) *уніфікації*: 'rational use of typical, unified and standardised solutions, software products, components'. Points 8, 14-16: life cycle = initiation, design, creation and implementation, operation, decommissioning; at initiation the customer establishes the need by surveying its business processes, documents the 'justification of the need' and approves technical requirements (Annex 2 template, which has a 'justification of the need' section). Point 11: the development contract must set, among others, the conditions of use of the created means as an intellectual property object and the conditions of transfer of economic IP rights (*майнові права інтелектуальної власності*). Point 21: a software-type means must include executable code and/or source code (*вихідний код*) and the data needed to run it, with the source code documented by comments; source code is not handed over where IP dispositions forbid it or where open-source (*відкритий вихідний код*) components were merely used by the contractor, 'except where open source code was taken as the basis of the software product'. Point 22: supply contracts for software must provide for transfer of economic IP rights or a permission to use, warranty and support terms; 'it is prohibited to purchase an informatization means whose licence provides for payment of royalties and/or remuneration to the right holder as a percentage of the fee for services provided on behalf of the State'. Point 38: grounds for decommissioning include expiry or termination of the licence and termination of contractor support with justified impossibility of support by another party. Annex 4 lists applicable national standards (DSTU ISO/IEC), mandatory when drafting the terms of reference (point 18 as amended by Resolution 373/2026). The text contains no duty to compare alternatives (reuse, open source, off-the-shelf, bespoke) and no open-source preference; the government news item of 24 July 2025 says the restatement 'allowed' electronic documentation and the use of open source and cloud technologies, in a sentence about documentation. Edition read: text as restated by Resolution 893/2025 (in force 24 July 2025; capture of 24 November 2025), plus the amending Resolutions 1579/2025 and 373/2026 (in force 1 April 2026) read separately; the current consolidated text was not read. Entry-into-force date of the original Resolution 205 not verified."
+    },
+    {
+      "id": "UA-PPL-922",
+      "title": "Law on Public Procurement (in force until 24 March 2027), Arts. 3, 4(4), 7, 23, 34",
+      "citation": "Закон України «Про публічні закупівлі» від 25 грудня 2015 р. № 922-VIII, редакція від 24.08.2026",
+      "type": "statute",
+      "binding": "binding",
+      "status": "in-force",
+      "in_force_from": null,
+      "url": "https://zakon.rada.gov.ua/laws/show/922-19#Text",
+      "official_language": "uk",
+      "consulted": "2026-12-27",
+      "provision": "Read on 2026-12-27 through the Internet Archive capture of this official page (web.archive.org/web/20261223123350/https://zakon.rada.gov.ua/laws/show/922-19), because zakon.rada.gov.ua answered direct requests with an AWS WAF JavaScript challenge (HTTP 202, empty body). Art. 4(4) (*попередні ринкові консультації*, preliminary market consultations): for planning and preparing procurements customers 'may' (*можуть*) hold preliminary market consultations to analyse the market, including requesting and receiving recommendations and information from economic operators, usable if they do not breach Art. 5 (principles, non-discrimination); consultations may run through the electronic procurement system or open meetings; holding them 'is not considered participation of economic operators in preparing the tender documentation'. No counterpart of Directive 2014/24/EU Art. 41 (measures for prior involvement of candidates) in this text. Art. 23: technical specifications describe all necessary characteristics; they 'may indicate information on the transfer of intellectual property rights'; may be functional/performance-based; references to international, European or national standards carry 'або еквівалент' (or equivalent); no reference to a specific make, manufacturer, process, trade mark, patent, type or origin, unless necessary, justified and with 'or equivalent'. Art. 34(2)(1): competitive dialogue is available, among others, for 'development and implementation of information systems, software products'. Art. 3: applies from UAH 200,000 for goods/services and UAH 1.5 million for works (utilities-sector customers: UAH 1 million and UAH 5 million); simplified procedures below. Art. 7(2): the State Treasury checks, before payment, the annual plan, the procurement contract and the procurement report, and blocks payment if they are missing or non-compliant. The edition read (24.08.2026) already includes amendments made by Law 4888-IX. The Rada card states that the law loses force on 24 March 2027 on the basis of Law 4888-IX. Nothing on software reuse, open source or comparative assessment."
+    },
+    {
+      "id": "UA-PPL-4888",
+      "title": "New Law on Public Procurement, Arts. 4(5), 21(1)(14), 25 (put into operation on 24 March 2027)",
+      "citation": "Закон України «Про публічні закупівлі» від 27 травня 2026 р. № 4888-IX",
+      "type": "statute",
+      "binding": "binding",
+      "status": "not-yet-in-force",
+      "in_force_from": "2027-03-24",
+      "url": "https://zakon.rada.gov.ua/laws/show/4888-20#Text",
+      "official_language": "uk",
+      "consulted": "2026-12-27",
+      "provision": "Read on 2026-12-27 through the Internet Archive capture of this official page (web.archive.org/web/20261014174040/https://zakon.rada.gov.ua/laws/show/4888-20), because zakon.rada.gov.ua answered direct requests with an AWS WAF JavaScript challenge (HTTP 202, empty body). Preamble: the law 'is aimed at adapting the legislation of Ukraine to the acquis communautaire of the European Union in implementation of the Association Agreement'. Art. 4(5) approximates Directive 2014/24/EU Arts. 40-41: customers 'may' hold preliminary market consultations to analyse the market and to inform operators of their plans and requirements, provided competition is not distorted and Art. 5 is respected; consultations held outside the electronic system (including oral ones) must be recorded in audio, video or writing; where an operator gave consultations or otherwise took part in preparing the procedure, the customer 'must take appropriate measures' against distortion, including publishing the exchanged information with the tender documentation and setting adequate time limits; exclusion only if equal treatment cannot be ensured otherwise, after the operator has had the chance to prove no distortion (also Art. 21(1)(14), ground for refusal). Art. 25 approximates Art. 42: specifications must give equal access and not create unjustified obstacles to competition; may mention transfer of IP rights; standards with 'або еквівалент'; brand, patent, type or origin references only exceptionally, justified and with 'or equivalent'. Life-cycle cost is an award criterion (Arts. on evaluation criteria; until 31 December 2027 price must weigh at least 70% in open tenders, final provisions point 3). Final provisions point 1: the law enters into force the day after publication and is put into operation (*вводиться в дію*) nine months later; the Rada card gives 24 March 2027 for *введення в дію*; procedures started earlier are completed under the old rules. Exceptions in point 1: some amendments to other laws in point 10 (subpoints 7, 9, 11 and parts of 13) operate from entry into force, others two months after it; the Law 922-VIII edition of 24.08.2026 is based on Law 4888-IX, consistent with entry into force about June 2026 (publication date not read; verification 28.12.2026). Point 10(18) (Law on Cloud Services) is not among the early exceptions. Point 10(18) amends the Law on Cloud Services Arts. 11(2) and 12. No software-specific, reuse or open-source provision found by keyword search of the full text."
+    },
+    {
+      "id": "UA-CMU-1178",
+      "title": "Specifics of public procurement during martial law (Resolution No. 1178 of 12 October 2022)",
+      "citation": "Постанова Кабінету Міністрів України від 12 жовтня 2022 р. № 1178, редакція від 29.09.2026",
+      "type": "regulation",
+      "binding": "binding",
+      "status": "in-force",
+      "in_force_from": null,
+      "url": "https://zakon.rada.gov.ua/laws/show/1178-2022-%D0%BF#Text",
+      "official_language": "uk",
+      "consulted": "2026-12-27",
+      "provision": "Read on 2026-12-27 through the Internet Archive capture of this official page (web.archive.org/web/20261019063314/https://zakon.rada.gov.ua/laws/show/1178-2022-п/print), because zakon.rada.gov.ua answered direct requests with an AWS WAF JavaScript challenge (HTTP 202, empty body). Customers bound by Law 922-VIII procure 'taking into account these specifics' during martial law and 90 days after (point 3 of the Specifics); thresholds UAH 200,000 / 1.5 million (point 10). The resolution prohibits public procurement from citizens and legal entities of the Russian Federation, Belarus and Iran (and Ukrainian entities with 10% or more such ownership) and of goods originating in the Russian Federation, Belarus or Iran, except goods of Russian or Belarusian origin needed to repair and service goods bought earlier. Point 13 (negotiated procedure), sub-point 13, allows the negotiated procedure for purchases financed from the state budget reserve fund to create and operate the recovery reserve (*відновлювальний резерв*) of an informatization means of impact category I or II (point number verified 28.12.2026). No software-specific evaluation rule. Whether software is treated as 'goods' for the origin ban was not analysed."
+    },
+    {
+      "id": "UA-CLOUD-LAW",
+      "title": "Law on Cloud Services, Arts. 2, 8, 10(3), 11",
+      "citation": "Закон України «Про хмарні послуги» від 17 лютого 2022 р. № 2075-IX, редакція від 28.06.2024",
+      "type": "statute",
+      "binding": "binding",
+      "status": "in-force",
+      "in_force_from": null,
+      "url": "https://zakon.rada.gov.ua/laws/show/2075-20#Text",
+      "official_language": "uk",
+      "consulted": "2026-12-27",
+      "provision": "Read on 2026-12-27 through the Internet Archive capture of this official page (web.archive.org/web/20250601165658/https://zakon.rada.gov.ua/laws/show/2075-20/print), because zakon.rada.gov.ua answered direct requests with an AWS WAF JavaScript challenge (HTTP 202, empty body). Art. 2: *публічний користувач хмарних послуг* = state authority, authority of the Autonomous Republic of Crimea, local self-government body, state enterprise, institution or organisation, or other holder of public powers. Art. 11(1): where a public user needs technical and/or software means to support its activity and powers, it 'is obliged to initiate the procurement of the corresponding cloud services and/or data-centre services' (*зобов'язаний ініціювати закупівлю*), a cloud-first rule in statutory form. Art. 11(2): the provider is chosen from the official list of providers under the Law on Public Procurement (to be reworded by Law 4888-IX). Art. 8(2): only providers entered in the list may serve public users and critical infrastructure. Art. 10(3): essential terms of contracts with public users include user access to data, transfer to the user of data and backups accumulated under the contract, the procedure and time limits for returning data, backups and systems on termination, deletion of data, Ukrainian governing law and jurisdiction of Ukrainian courts (exit and portability clauses); the Cabinet approves a model contract (Art. 10(2)). Art. 11(3): processing of official information and state secrets in cloud resources or data centres located abroad or in occupied territories is prohibited, with a martial-law exception for the Ministry of Defence and the Armed Forces (wording as amended by Law 3783-IX; read only in part). How Art. 11(1) is applied alongside on-premise purchases, and the remaining parts of Art. 11, were not analysed; amendments after 28 June 2024 not checked. Entry into force: six months after publication (final provisions point 1; publication date not verified). Published in Відомості Верховної Ради 2023, № 15, ст. 52 (verification 28.12.2026)."
+    },
+    {
+      "id": "UA-REGISTERS-LAW",
+      "title": "Law on Public Electronic Registers, Arts. 2, 3(4), 11, 23",
+      "citation": "Закон України «Про публічні електронні реєстри» від 18 листопада 2021 р. № 1907-IX, редакція від 05.10.2025",
+      "type": "statute",
+      "binding": "binding",
+      "status": "in-force",
+      "in_force_from": null,
+      "url": "https://zakon.rada.gov.ua/laws/show/1907-20#Text",
+      "official_language": "uk",
+      "consulted": "2026-12-27",
+      "provision": "Read on 2026-12-27 through the Internet Archive capture of this official page (web.archive.org/web/20251115110221/https://zakon.rada.gov.ua/laws/show/1907-20/print), because zakon.rada.gov.ua answered direct requests with an AWS WAF JavaScript challenge (HTTP 202, empty body). Art. 3: principles include interoperability of registers and technological neutrality. Art. 3(3)(5)-(6) lists these principles. Art. 3(4), second paragraph: registers 'and any of their components' used for permits, administrative, social and other public services, management and state regulation 'are exclusively owned by the State or the relevant territorial community, including exclusive economic rights' (*виключні майнові права*), an anti-lock-in ownership rule for register software. Arts. 2, 11(1)(6-1): the State Electronic Platform for maintaining public electronic registers (*Платформа*) is a shared system for unified creation and administration of registers; the central body ensures development of its software and 'the possibility of using the Platform software to create, maintain and administer registers' under a Cabinet procedure (a reuse building block; whether its use is mandatory was not established). Art. 23(1): mandatory use of classifiers, reference books and technical specifications for unified identification and interoperability of register data. Published in Відомості Верховної Ради 2023, № 11, ст. 27 (verification 28.12.2026)."
+    },
+    {
+      "id": "UA-CMU-162-2024",
+      "title": "Procedure for the use of the Diia mobile application software with open source code and for issuing a licence to it",
+      "citation": "Постанова Кабінету Міністрів України від 13 лютого 2024 р. № 162",
+      "type": "regulation",
+      "binding": "binding-central-only",
+      "status": "in-force",
+      "in_force_from": "2024-02-15",
+      "url": "https://zakon.rada.gov.ua/laws/show/162-2024-%D0%BF#Text",
+      "official_language": "uk",
+      "consulted": "2026-12-27",
+      "provision": "Read on 2026-12-27 through the Internet Archive capture of this official page (web.archive.org/web/20250609233429/https://zakon.rada.gov.ua/laws/show/162-2024-п/pdf), because zakon.rada.gov.ua answered direct requests with an AWS WAF JavaScript challenge (HTTP 202, empty body). Defines *відкритий вихідний код* as source code or executable 'published on openly accessible web resources and usable under a public licence'. The Ministry of Digital Transformation, as licensor, sets the terms of a public licence published on its website; the licence is irrevocable and free of charge; any person may join it except persons of states recognised as aggressor states, sanctioned states and members of their customs or military unions; licensees must keep copyright and licence notices, mark modifications and state that derivative works are based on Diia. A single-product outbound release rule ('public code' for one flagship system), not a general publication duty for publicly funded software. Licence text itself not read. Published in Офіційний вісник 2024, № 21, ст. 1354 (as cited in Resolution 205/2025); in force 15 February 2024 per the Rada card (verification 28.12.2026)."
+    },
+    {
+      "id": "UA-OSS-PROGRAMME-2011",
+      "title": "State targeted scientific and technical programme for the use of open-source software in state authorities, 2012-2015",
+      "citation": "Постанова Кабінету Міністрів України від 30 листопада 2011 р. № 1269 (редакція від 21.08.2013)",
+      "type": "policy",
+      "binding": "policy",
+      "status": "in-force",
+      "in_force_from": "2011-11-30",
+      "url": "https://zakon.rada.gov.ua/laws/show/1269-2011-%D0%BF#Text",
+      "official_language": "uk",
+      "consulted": "2026-12-27",
+      "provision": "Read on 2026-12-27 through the Internet Archive capture of this official page (web.archive.org/web/20240820074211/https://zakon.rada.gov.ua/laws/show/1269-2011-п/print), because zakon.rada.gov.ua answered direct requests with an AWS WAF JavaScript challenge (HTTP 202, empty body). Historic open-source policy. Aim: 'to create conditions for the use of open-source software in state authorities, taking into account its functional capabilities and optimisation of budget expenditure'. Of three options (stay proprietary, at UAH 400-1,500 million every four to five years; full replacement; gradual introduction) the programme chose gradual introduction, with each authority determining the advisability and economically justified timing of migration, a localised base open-source kit, a public information resource and a national fund of algorithms and open-source software, pilot project and training. The programme period ended in 2015; the Rada database still marked the resolution *чинний* (valid) in the capture of 20 August 2024, but no evidence of implementation, successor programme or evaluation was found. In-force date is the adoption date (publication date not verified)."
+    },
+    {
+      "id": "UA-CMU-1433-2003",
+      "title": "Procedure for the use of computer programs in executive authorities (repealed)",
+      "citation": "Постанова Кабінету Міністрів України від 10 вересня 2003 р. № 1433; втратила чинність 12.04.2024 згідно з постановою КМУ від 9 квітня 2024 р. № 389",
+      "type": "regulation",
+      "binding": "binding-central-only",
+      "status": "repealed",
+      "in_force_from": "2003-09-10",
+      "url": "https://zakon.rada.gov.ua/laws/show/1433-2003-%D0%BF#Text",
+      "official_language": "uk",
+      "consulted": "2026-12-27",
+      "provision": "Read on 2026-12-27 through the Internet Archive capture of this official page (web.archive.org/web/20240823054845/https://zakon.rada.gov.ua/laws/show/1433-2003-п and web.archive.org/web/20250602174940/https://zakon.rada.gov.ua/laws/show/389-2024-п), because zakon.rada.gov.ua answered direct requests with an AWS WAF JavaScript challenge (HTTP 202, empty body). Software licence-compliance and inventory rules for executive bodies (legalisation policy): the head of the IT unit proposed purchases of new programs, 'ensured obtaining the necessary computer programs distributed free of charge' and their inventory; yearly reporting to the Ministry of Economy. Repealed on 12 April 2024 by Resolution No. 389 of 9 April 2024, which also closed the register of software producers and distributors and amended the 2002 Concept on software legalisation (Order No. 247-r). Shows that the earlier Ukrainian software rules were about licence legality, not comparative evaluation. In-force date given is the adoption date."
+    },
+    {
+      "id": "UA-KMU-NEWS-2021",
+      "title": "Government portal news: Ministry of Digital Transformation approval statistics for state IT purchases (16 September 2021)",
+      "citation": "Урядовий портал, «Мінцифри заощадило 3 млрд гривень на державних IT-закупівлях за першу половину 2021 року», 16.09.2021",
+      "type": "other",
+      "binding": "policy",
+      "status": "in-force",
+      "in_force_from": null,
+      "url": "https://www.kmu.gov.ua/news/mincifri-zaoshchadilo-3-mlrd-griven-na-derzhavnih-it-zakupivlyah-za-pershu-polovinu-2021-roku",
+      "official_language": "uk",
+      "consulted": "2026-12-27",
+      "provision": "Practice evidence, self-reported by the ministry (read through a text-extraction fetch of the official page; direct curl returned a script shell). The ministry has approved all state IT purchases through the NIP since 2019: 2019, 2,755 projects filed, 166 not approved (UAH 1.8 billion); 2020, 1,578 filed, 154 not approved (UAH 1.3 billion); first half of 2021, 1,080 filed, 50 not approved, 'over UAH 3 billion' saved. Most frequent reasons: evident overpricing, purchase of prohibited software, non-compliance with technology and data-protection standards including missing information on transfer of property rights to created products, no comprehensive information-protection system. Predates Law 2807-IX and the current thresholds; duplication or lack of alternatives is not listed as a reason."
+    },
+    {
+      "id": "UA-KMU-NEWS-2025",
+      "title": "Government portal news on Resolutions 205/2025 and 893/2025 (21 February 2025 and 24 July 2025)",
+      "citation": "Урядовий портал: «Уряд ухвалив нові правила для створення та адміністрування державних ІТ-систем», 21.02.2025; «Мінцифри: Оновлено правила розробки державних цифрових продуктів», 24.07.2025",
+      "type": "other",
+      "binding": "policy",
+      "status": "in-force",
+      "in_force_from": null,
+      "url": "https://www.kmu.gov.ua/news/mintsyfry-onovleno-pravyla-rozrobky-derzhavnykh-tsyfrovykh-produktiv",
+      "official_language": "uk",
+      "consulted": "2026-12-27",
+      "provision": "Official presentation of the mandatory requirements: one standard for all customers across the life cycle of state IT systems; 'Відкриті стандарти спростять інтеграцію інформаційних систем між собою та зроблять їх адаптивними' (open standards will simplify integration); the July 2025 restatement reduced documentation to two documents (technical requirements and terms of reference), abolished mandatory working and operational documentation and, in one sentence, 'Дозволили вести документацію в електронному вигляді — використовувати відкритий код та хмарні технології' (allowed electronic documentation and the use of open source and cloud technologies; the sentence is framed around documentation). Second page: https://www.kmu.gov.ua/news/uriad-ukhvalyv-novi-pravyla-dlia-stvorennia-ta-administruvannia-derzhavnykh-it-system. Both read through a text-extraction fetch (again on 28.12.2026; direct curl meets a Radware CAPTCHA); neither states a preference or duty. Dates confirmed: 21 February 2025 and 24 July 2025."
+    }
+  ],
+  "analysis": {
+    "scope_and_addressees": "The National Informatization Programme (NIP) regime covers every 'customer' that takes part in the programme: state bodies, local executive bodies and local self-government bodies, for tasks, projects and works financed from budget funds and/or aimed at performing functions of the State or of local self-government, including plain purchases of 'informatization means' (hardware, software products, information systems; Law 2807-IX Arts. 1, 2(3); Regulation in Resolution 119/2024 point 8). Expertise-based approval applies from an expected value of UAH 1 million (UAH 5 million for computer equipment) since 5 December 2025 (previously UAH 500,000); below that, notification after the contract with tacit consent. The Ministry of Defence, the Security Service, the Armed Forces and the State Special Transport Service are outside Resolution 119 during martial law, except for servers and information systems (Resolution 1579/2025).\n\nThe Mandatory Requirements of Resolution 205/2025 apply to creation, modernisation, administration and operation of informatization means serving state or local self-government functions, with defence, security-service and donor-funded carve-outs. Procurement law (Law 922-VIII, from 24 March 2027 Law 4888-IX) binds all customers from UAH 200,000 for goods and services. The Law on Cloud Services binds 'public users' (state and local bodies, state enterprises and institutions).",
+    "core_obligation": "No Ukrainian rule requires a documented comparison of software alternatives (reuse, open source, off-the-shelf, cloud, bespoke) before purchase, and no open-source priority exists. What must be done before an IT purchase is a sequence of central ICT governance steps: (1) at the initiation stage the customer surveys its processes, documents the justification of the need and approves technical requirements (Requirements points 14-16); (2) the item is submitted to the general customer, the Ministry of Digital Transformation; for items at or above the threshold the customer files, no later than the day after publishing the procurement notice, the draft contract, technical characteristics and a justification form, and a designated expert organisation examines them (Expertise Procedure points 12, 16), including whether analogous NIP projects were carried out in the last three years, whether the chosen standards and data-exchange protocols are justified, and compliance with copyright, software legalisation and localisation law; (3) budget and financial commitments and payments are allowed only after approval (Regulation point 8).\n\nSubstantive requirements that shape the purchase: open data formats and exchange protocols as an interoperability principle, rational use of typical and standardised solutions, contract clauses on economic IP rights and conditions of use, delivery of source code for bespoke software (unless IP dispositions forbid it or open-source components were merely used), and a ban on licences paid as a percentage of fees for public services (Requirements points 3, 11, 21, 22). Separately, a public user needing technical or software means is obliged to initiate procurement of cloud or data-centre services from listed providers (Law on Cloud Services Art. 11(1)); official information and state secrets may not be processed in clouds or data centres abroad, subject to a defence exception (Art. 11(3)).",
+    "binding_force": "Binding law and Cabinet of Ministers regulations. The approval is a legal precondition for taking budget commitments and paying (Regulation point 8); the general customer may refuse approval with reasons, and may suspend an approved project if the published technical requirements differ from those approved, if repetition of analogous projects is found, if standards are not observed, if the cost is inflated or the expert opinion is negative (Law 2807-IX Art. 13). No nullity of contract or personal sanction specific to the NIP regime was identified in the texts read; the practical lever is budgetary (commitments and payments; the State Treasury checks procurement documents before payment under Law 922-VIII Art. 7(2), but whether the Treasury checks the NIP approval was not verified). The interoperability, unification and efficiency rules in the Requirements are principles, not tested conditions; open source is permitted and defined, not preferred. The 2012-2015 open-source programme was policy and has lapsed in substance.",
+    "justification_and_exceptions": "The justification documents are the need justification at initiation (Requirements point 15; Annex 2 template) and the justification of the task or project filed for expertise (Expertise Procedure Annex 1; form not readable in the capture). Exceptions: value thresholds (notification with tacit consent below UAH 1 million / 5 million); defence, security and intelligence bodies during martial law; Ministry of Defence and Security Service systems with their own life-cycle rules; projects funded by international technical assistance (outside the Requirements unless the customer opts in; probably still subject to approval at contract stage as 'other sources' under Law 2807-IX Art. 16(2), an inference not confirmed in the texts read); classified systems follow state-secret rules. Source code need not be handed over where IP dispositions prohibit it, notably off-the-shelf products supplied without transfer of rights. Under martial law, procurement follows the Specifics of Resolution 1178/2022, which also ban purchases from Russian, Belarusian and Iranian persons and of goods of that origin.",
+    "oversight_and_enforcement": "The Ministry of Digital Transformation is general customer: it approves, monitors and suspends (Law 2807-IX Arts. 5, 13, 14), assisted by a scientific-technical (expert) council and a Cabinet-designated expertise organiser; the Administration of the State Service of Special Communications co-approves security-relevant items. The Cabinet reports yearly to the Verkhovna Rada on informatization and the Rada approves the list of NIP tasks and funding (Art. 10). The Accounting Chamber controls the use of state budget funds for the NIP (Art. 16(4)). Procurement monitoring belongs to the State Audit Service and complaints to the Antimonopoly Committee under procurement law (not examined here). No published approval decisions, expert opinions, Accounting Chamber audit of the approval regime or court decision on a refused or missing approval were opened; a Supreme Court case (No. 260/3428/21, 1 February 2024) surfaced in search but its subject was not verified.",
+    "interplay_with_procurement_law": "Ukraine is an EU candidate country approximating Directive 2014/24/EU under the Association Agreement. The law in force until 24 March 2027 (Law 922-VIII) has an optional preliminary market consultation (Art. 4(4), 'may'), without the Directive's Art. 41 safeguards, and technical-specification rules close to Art. 42 (functional requirements, standards with 'or equivalent', no brand references unless justified; Art. 23), plus competitive dialogue expressly available for information systems and software. The new Law 4888-IX, adopted on 27 May 2026, in force from the day after publication but put into operation (*вводиться в дію*) on 24 March 2027 apart from some early amendments to other laws, and stated to adapt Ukrainian law to the EU acquis, restates the consultation (Art. 4(5)), adds the duty to record consultations held outside the electronic system, measures against distortion where an operator was involved in preparation, publication of exchanged information and exclusion only as a last resort (Directive Arts. 40-41), and adds the equal-access clause to technical specifications (Art. 25; Directive Art. 42). Neither law has software-specific rules.\n\nThe NIP expertise is tied to the procurement timeline: documents are filed the day after the notice is published, and the general customer may suspend a project if the published technical requirements differ from those approved. The mandatory Requirements feed the technical specification and the contract (IP rights, source code, support). The correspondence of other articles of Law 4888-IX to the Directive (Arts. 67-68 award criteria and life-cycle costing) was noted but not analysed.",
+    "regional_and_local_level": "Ukraine is a unitary state; no separate regional legislation on software procurement exists. The national regime reaches the local level directly: regional informatization programmes of local executive bodies and programmes of local self-government bodies 'are adopted and carried out with the approval of the general customer' and go through mandatory primary expertise (Law 2807-IX Arts. 11-12; Expertise Procedure point 7), and the Requirements apply to means serving local self-government functions. The Law on Cloud Services names the authorities of the Autonomous Republic of Crimea and local self-government bodies as public users. Municipal open-source or reuse policies (for example of Kyiv or regional administrations) were not searched; this is a gap.",
+    "practice_and_evidence": "The ministry reported that it has approved all state IT purchases through the NIP since 2019: 2,755 projects in 2019 (166 refused, UAH 1.8 billion), 1,578 in 2020 (154 refused, UAH 1.3 billion), 1,080 in the first half of 2021 (50 refused); the main reasons were overpricing, prohibited software, non-compliance with standards including missing information on transfer of property rights, and missing information-protection systems (government portal, 16 September 2021; self-reported, pre-dating the 2022 law). Duplication was not listed as a reason and no figures after 2021 were found. Open-source practice exists as outbound release: the Diia mobile application software is licensed under a free, irrevocable public licence set by the ministry (Resolution 162/2024), and a shared registers platform exists in statute (Law 1907-IX Art. 11). No catalogue of reusable public software with a consultation duty, no published comparative assessments and no audit findings on software choice were identified; absence of evidence, not evidence of absence. Legal texts were read through Internet Archive captures of the official database, several of them older than the current consolidated versions."
+  },
+  "open_questions": [
+    "zakon.rada.gov.ua blocked direct reading on 2026-12-27 (AWS WAF challenge, HTTP 202, header x-amzn-waf-action: challenge, for /laws/show/922-19, /print, .txt and /go/ URLs; data.rada.gov.ua did not connect). All legal texts were read through web.archive.org captures of the official pages, some dated 2024-2025. Re-read the current consolidated versions in a normal browser: Law 2807-IX (capture 7.12.2025), Resolution 119/2024 after Resolution 1579/2025 (base capture 28.5.2025), Requirements of Resolution 205/2025 after Resolutions 893/2025, 1579/2025 and 373/2026, Law 2075-IX (capture 1.6.2025, edition 28.6.2024), Law 1907-IX (edition 5.10.2025).",
+    "Not readable: Ministry of Digital Transformation Order No. 34 of 29 March 2023 (Methodology for determining which budget programmes, tasks, projects and works belong to informatization; registered 14 April 2023 as No. 625/39681 according to secondary sources), which defines by CPV-type codes (ДК 021:2015) which purchases, including software licences, need approval; its Internet Archive captures of zakon.rada.gov.ua/laws/show/z0625-23 are challenge pages (about 9 kB). Secondary sources report amendments in 2026 (an order registered on 14 July 2026 as No. 1045/46439). Read the order and confirm whether ordinary software licence purchases fall under the approval.",
+    "Not readable: the ministry's explainer on NIP approval (https://www.thedigital.gov.ua/storage/uploads/files/Погодження_НПІ.pdf returned HTTP 404) and the Annex 1 justification form of the Expertise Procedure. Check whether the form asks for alternatives considered, existing analogous systems or reuse.",
+    "Confirm the official publication date of Law 4888-IX. Verified on 28.12.2026: final provisions point 1 distinguish entry into force (day after publication; a secondary source says 24 June 2026, consistent with the Law 922-VIII edition of 24.08.2026 based on 4888-IX) from *введення в дію* (nine months later; Rada card: 24 March 2027), with early operation of some amendments to other laws and whether the transitional localisation rules affect software or ICT goods. Check the European Commission's 2026 enlargement report (Chapter 5, public procurement) for the assessed level of alignment with Directive 2014/24/EU.",
+    "Law on Cloud Services Art. 11(1): establish how the duty to initiate cloud procurement is applied in practice, its exceptions (state secrets, critical infrastructure, on-premise needs), the model contract approved by the Cabinet, and the status of the 'Concept for the development of cloud services 2026-2031' (a draft with blank approval date and number was found on the ministry's file server; approval not confirmed).",
+    "Find and read Accounting Chamber (rp.gov.ua) audits on informatization and state IT systems, State Audit Service monitoring conclusions and court decisions on NIP approval (including Supreme Court case No. 260/3428/21 of 1 February 2024, subject not verified) to test whether missing approval or duplication has consequences in practice.",
+    "Check whether any act obliges publication or sharing of publicly funded source code beyond Diia (Resolution 162/2024): the Cabinet procedure on use of the registers Platform software (Law 1907-IX Art. 11), the Diia.Engine / Trembita rules, the national interoperability framework and the digital development strategy. Check whether the 2012-2015 open-source programme (Resolution 1269/2011) had a successor or evaluation.",
+    "Verify whether the State Treasury refuses to register commitments without the general customer's approval (budget-law mechanics behind point 8 of the Regulation), and whether software counts as 'goods' for the origin ban of Resolution 1178/2022 and for sanctions-based software prohibitions ('prohibited software' in the ministry's 2021 statistics).",
+    "Municipal and regional practice (Kyiv city, regional state administrations, regional informatization programmes) and the Prozorro electronic catalogue rules for software were not searched.",
+    "Verification of 28.12.2026: the legal texts were checked against the same Internet Archive captures the draft used (the direct Rada request again returned the AWS WAF challenge). A reviewer with a normal browser should re-read the current consolidated texts, in particular Resolution 119/2024 after its 2025 amendment cited as Офіційний вісник 2025, № 64, ст. 4405, which no capture read here contains."
+  ],
+  "confidence": "medium",
+  "sources": [],
+  "new_sources": [
+    {
+      "id": "UA1",
+      "type": "Legislation",
+      "title": "Закон України «Про Національну програму інформатизації» № 2807-IX (Rada legislation database)",
+      "url": "https://zakon.rada.gov.ua/laws/show/2807-20#Text",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "UA2",
+      "type": "Regulation",
+      "title": "Постанова КМУ від 2 лютого 2024 р. № 119 «Деякі питання Національної програми інформатизації»",
+      "url": "https://zakon.rada.gov.ua/laws/show/119-2024-%D0%BF#Text",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "UA3",
+      "type": "Regulation",
+      "title": "Постанова КМУ від 3 грудня 2025 р. № 1579 (зміни до постанов № 119 і № 205)",
+      "url": "https://zakon.rada.gov.ua/laws/show/1579-2025-%D0%BF#Text",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "UA4",
+      "type": "Regulation",
+      "title": "Постанова КМУ від 21 лютого 2025 р. № 205 «Деякі питання створення, адміністрування та забезпечення функціонування засобу інформатизації»",
+      "url": "https://zakon.rada.gov.ua/laws/show/205-2025-%D0%BF#Text",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "UA5",
+      "type": "Regulation",
+      "title": "Постанова КМУ від 15 липня 2025 р. № 893 (нова редакція Обов'язкових вимог)",
+      "url": "https://zakon.rada.gov.ua/laws/show/893-2025-%D0%BF#Text",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "UA6",
+      "type": "Regulation",
+      "title": "Постанова КМУ від 25 березня 2026 р. № 373 (зміни до Обов'язкових вимог)",
+      "url": "https://zakon.rada.gov.ua/laws/show/373-2026-%D0%BF#Text",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "UA7",
+      "type": "Legislation",
+      "title": "Закон України «Про публічні закупівлі» № 922-VIII, редакція від 24.08.2026",
+      "url": "https://zakon.rada.gov.ua/laws/show/922-19#Text",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "UA8",
+      "type": "Legislation",
+      "title": "Закон України «Про публічні закупівлі» № 4888-IX від 27 травня 2026 р.",
+      "url": "https://zakon.rada.gov.ua/laws/show/4888-20#Text",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "UA9",
+      "type": "Regulation",
+      "title": "Постанова КМУ від 12 жовтня 2022 р. № 1178 (особливості публічних закупівель на період воєнного стану)",
+      "url": "https://zakon.rada.gov.ua/laws/show/1178-2022-%D0%BF#Text",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "UA10",
+      "type": "Legislation",
+      "title": "Закон України «Про хмарні послуги» № 2075-IX",
+      "url": "https://zakon.rada.gov.ua/laws/show/2075-20#Text",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "UA11",
+      "type": "Legislation",
+      "title": "Закон України «Про публічні електронні реєстри» № 1907-IX",
+      "url": "https://zakon.rada.gov.ua/laws/show/1907-20#Text",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "UA12",
+      "type": "Regulation",
+      "title": "Постанова КМУ від 13 лютого 2024 р. № 162 (відкритий вихідний код мобільного додатка Дія, публічна ліцензія)",
+      "url": "https://zakon.rada.gov.ua/laws/show/162-2024-%D0%BF#Text",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "UA13",
+      "type": "Policy",
+      "title": "Постанова КМУ від 30 листопада 2011 р. № 1269 (Державна цільова програма використання ПЗ з відкритим кодом на 2012-2015 роки)",
+      "url": "https://zakon.rada.gov.ua/laws/show/1269-2011-%D0%BF#Text",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "UA14",
+      "type": "Regulation",
+      "title": "Постанова КМУ від 10 вересня 2003 р. № 1433 (втратила чинність 12.04.2024)",
+      "url": "https://zakon.rada.gov.ua/laws/show/1433-2003-%D0%BF#Text",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "UA15",
+      "type": "Regulation",
+      "title": "Постанова КМУ від 9 квітня 2024 р. № 389 (скасування постанови № 1433, припинення реєстру виробників ПЗ)",
+      "url": "https://zakon.rada.gov.ua/laws/show/389-2024-%D0%BF#Text",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "UA16",
+      "type": "Government news",
+      "title": "Урядовий портал: Мінцифри заощадило 3 млрд гривень на державних IT-закупівлях за першу половину 2021 року (16.09.2021)",
+      "url": "https://www.kmu.gov.ua/news/mincifri-zaoshchadilo-3-mlrd-griven-na-derzhavnih-it-zakupivlyah-za-pershu-polovinu-2021-roku",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "UA17",
+      "type": "Government news",
+      "title": "Урядовий портал: Мінцифри: Оновлено правила розробки державних цифрових продуктів (24.07.2025)",
+      "url": "https://www.kmu.gov.ua/news/mintsyfry-onovleno-pravyla-rozrobky-derzhavnykh-tsyfrovykh-produktiv",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "UA18",
+      "type": "Government news",
+      "title": "Урядовий портал: Уряд ухвалив нові правила для створення та адміністрування державних ІТ-систем (21.02.2025)",
+      "url": "https://www.kmu.gov.ua/news/uriad-ukhvalyv-novi-pravyla-dlia-stvorennia-ta-administruvannia-derzhavnykh-it-system",
+      "consulted": "2026-12-27"
+    }
+  ]
+}

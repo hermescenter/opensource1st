@@ -2,40 +2,96 @@
   "code": "EU",
   "name": "European Union (institutions, bodies and agencies as buyers)",
   "status": "agent-draft",
-  "last_verified": "2026-12-05",
-  "categories": ["B", "C", "D"],
-  "summary": "EU institutions buying software are bound by the Financial Regulation (EU, Euratom) 2024/2509, which requires maximum competition, non-discriminatory technical specifications and allows (does not require) preliminary market consultation; it contains no software-specific comparative assessment or open-source priority. The only binding open-source preference found is Art. 4(6) of the Interoperable Europe Act (Reg. 2024/903), limited to interoperability solutions supporting trans-European digital public services. Commission-internal reuse-first and open-source orientation rests on policy (Digital Strategy C(2022) 4388, Open Source Strategy 2020-2023) and, since 3 June 2026, on the non-binding Communication COM(2026) 503, which announces but does not yet create new procurement or investment-approval rules.",
+  "last_verified": "2026-12-28",
+  "categories": [
+    "B",
+    "C",
+    "D"
+  ],
+  "summary": "EU institutions buying software are bound by the Financial Regulation (EU, Euratom) 2024/2509: broadest possible competition, neutral technical specifications and an optional preliminary market consultation. It contains no software-specific rule, no comparative assessment and no open-source priority. The only binding open-source preference is Art. 4(6) of the Interoperable Europe Act (Regulation 2024/903), limited to interoperability solutions for trans-European digital public services. Reuse-first ('first reuse, then buy, then build') and the preference for open source 'when equivalent' are internal Commission policy (C(2022) 4388, C(2020) 7149), checked by an IT and Cybersecurity Board set up by Decision C(2018) 7706 whose criteria and decisions are not public; Parliament has asked its own administration to report cases where open source is not chosen. Two proposals are pending: the Public Procurement Act (COM(2026) 590) adds no open-source priority, and the Cloud and AI Development Act (COM(2026) 502, Art. 41) would only oblige the Union and Member States to 'encourage' open source.",
   "existing_entry_check": {
     "verdict": "uncertain",
-    "notes": "No matrix row for EU exists in i18n/en.json (matrix.countries has 27 Member States only), so nothing could be confirmed or corrected. A row would need an editorial decision, because the EU level mixes binding procurement law (Financial Regulation), one narrow binding open-source priority (Interoperable Europe Act Art. 4(6)) and policy-only internal IT governance. Suggested text is given in proposed_text (not a correction of an existing row).",
-    "proposed_text": "Financial Regulation 2024/2509 (Art. 163, 169, Annex I points 15 and 17) requires open competition and neutral technical specifications; Interoperable Europe Act Art. 4(6) gives open-source priority for equivalent interoperability solutions; Commission IT governance (reuse-first, open source) is policy-based."
+    "notes": "Checked on 2026-12-27: i18n/en.json still has no matrix row for EU (matrix.countries holds the 27 Member States only), so there is nothing to confirm or correct. Adding a row is an editorial decision for a human reviewer (roadmap 'to plan' item 3). The text in proposed_text is a suggestion for a new row, not a correction; it was rewritten after reading the English texts on EUR-Lex and now names the internal reuse-first policy and its board. The current categories B, C, D were not changed.",
+    "proposed_text": "Financial Regulation 2024/2509 (Arts. 163, 169, Annex I points 15, 17): open competition, neutral specifications, optional market consultation; no software rule. Interoperable Europe Act Art. 4(6): priority for equivalent open-source interoperability solutions. Commission reuse-first and open-source preference are internal policy, checked by its IT and Cybersecurity Board."
   },
   "instruments": [
     {
       "id": "EU-FR-2024-2509",
-      "title": "Financial Regulation (recast), Title VII (Arts. 163-182) and Annex I points 15 and 17",
-      "citation": "Regulation (EU, Euratom) 2024/2509 of 23 September 2024 on the financial rules applicable to the general budget of the Union, OJ L, 26.9.2024",
+      "title": "Financial Regulation (recast), Title VII (Arts. 163-182) and Annex I points 11, 14, 15 and 17",
+      "citation": "Regulation (EU, Euratom) 2024/2509 of 23 September 2024 on the financial rules applicable to the general budget of the Union (recast), OJ L, 2024/2509, 26.9.2024",
       "type": "regulation",
       "binding": "binding",
       "status": "in-force",
       "in_force_from": "2024-09-30",
       "url": "https://eur-lex.europa.eu/eli/reg/2024/2509/oj",
-      "official_language": "es",
-      "consulted": "2026-12-05",
-      "provision": "Art. 163(1)-(2): contracts financed by the budget respect transparency, proportionality, equal treatment and non-discrimination and must be subject to the widest possible competition. Art. 169(1): before launching a procedure the contracting authority 'may' carry out preliminary market consultations (consultas preliminares del mercado); Annex I point 15.1-15.2: advice from experts, independent authorities or economic operators may be used in planning if competition is not distorted; an operator who advised must be handled so that competition is not distorted (Art. 143 measures). Annex I point 17: technical specifications must give equal access and not create unjustified obstacles to competition (17.1); are to be framed by reference to European standards, common technical specifications, international standards ('or equivalent') and/or performance or functional requirements (17.4); must not refer to a make, source, brand or patent unless justified by the subject-matter, with 'or equivalent' (17.9). Art. 177(1): EU institutions, executive agencies and Union bodies under Arts. 70-71 are contracting authorities for their own contracts. Applicable from 30 September 2024 (final provisions). Read in the Spanish reproduction of the Official Journal text; no software-specific rule, no open-source term found by text search of the Spanish text ('código abierto' absent)."
+      "official_language": "en",
+      "consulted": "2026-12-27",
+      "provision": "Read in English on EUR-Lex (CELEX 32024R2509). Art. 163(1)-(2): contracts financed by the budget respect transparency, proportionality, equal treatment and non-discrimination and are 'put out to competition on the broadest possible basis'. Art. 168(1): where a contract or framework contract is of interest to two or more Union institutions, executive agencies or Union bodies and efficiency gains are possible, the procedure 'may' be run on an interinstitutional basis under a lead contracting authority (the basis of the inter-institutional software and licence framework contracts). Art. 169(1): the contracting authority 'may conduct a preliminary market consultation'; Annex I point 15.1-15.2: advice from experts, authorities or economic operators may be used if it does not distort competition; an operator involved in the preparation is handled under Art. 143. Art. 177(1): Union institutions, executive agencies and Union bodies under Arts. 70-71 are contracting authorities for their own contracts. Annex I point 17: specifications give equal access and create no unjustified obstacle to competition (17.1); are framed by reference to European standards, European technical assessments, common technical specifications, international standards ('or equivalent') or by performance or functional requirements (17.4); no reference to a make, source, trade mark or patent unless justified by the subject matter, exceptionally with 'or equivalent' (17.9). Annex I point 11.1(b)(ii)-(iii): negotiated procedure without prior publication where only one operator can supply because 'competition is absent for technical reasons' or exclusive rights including intellectual property must be protected; point 11.3 limits this to cases where 'no reasonable alternative or substitute exists and the absence of competition is not the result of an artificial narrowing down of the parameters'; point 11.1(f)(i): additional deliveries where a change of supplier would cause incompatibility or disproportionate technical difficulties, for at most three years when institutions buy on their own account. Annex I point 14: very low value up to EUR 15 000, low value up to EUR 60 000, middle value above that and below the Directive thresholds (Art. 178(1)). Art. 280: entry into force on the third day after publication (29 September 2024), application from 30 September 2024. Text search of the English version: 'open source' 0 hits, 'software' 0 hits, 'lock-in' 0 hits; no software-specific rule."
     },
     {
       "id": "EU-IEA-2024-903",
-      "title": "Interoperable Europe Act, Arts. 3, 4, 9, 13 and Art. 8(4)",
-      "citation": "Regulation (EU) 2024/903 of 13 March 2024, OJ L, 22.3.2024",
+      "title": "Interoperable Europe Act, Arts. 1-4, 8, 9, 13 and 23",
+      "citation": "Regulation (EU) 2024/903 of 13 March 2024 laying down measures for a high level of public sector interoperability across the Union, OJ L, 2024/903, 22.3.2024",
       "type": "regulation",
       "binding": "binding",
       "status": "in-force",
       "in_force_from": "2024-07-12",
       "url": "https://eur-lex.europa.eu/eli/reg/2024/903/oj",
-      "official_language": "es",
-      "consulted": "2026-12-05",
-      "provision": "Art. 3(1)-(2): before deciding on new or amended 'binding requirements' with cross-border effect on trans-European digital public services, a Union entity or public sector body must carry out an interoperability assessment (evaluacion de la interoperabilidad), publish a report on an official website and share it with the Interoperable Europe Board; applicable from 12 January 2025 (Art. 23(2)). This concerns legal/organisational/semantic/technical requirements, not the choice of a software product. Art. 4(1): sharing of interoperability solutions on request between Union entities and public bodies, with exceptions (third-party IPR, security, critical infrastructure); Art. 4(6): when deciding on the implementation of interoperability solutions, Union entities and public sector bodies 'shall prioritise' to solutions not subject to restrictive licensing conditions, such as open-source solutions, provided they are equivalent in functionality, total cost, user-centricity, cybersecurity or other relevant objective criteria; the Commission supports identification (Art. 9 as referred to). Art. 8(4): portals/catalogues hosting open-source solutions must allow use of the EUPL. Art. 2(12) defines 'open source licence'. Art. 13: training incl. open-source solutions. Read in the Spanish reproduction of the OJ text; the definition of 'Union entity' was not checked."
+      "official_language": "en",
+      "consulted": "2026-12-27",
+      "provision": "Read in English on EUR-Lex (CELEX 32024R0903). Art. 1(2): applies to Union entities and public sector bodies that regulate, provide, manage or implement trans-European digital public services. Art. 2(5): 'Union entities' are the Union institutions, bodies, offices and agencies set up by or on the basis of the Treaties; Art. 2(12) defines 'open source licence'; Art. 2(15) defines 'binding requirement'. Art. 3(1)-(2): before deciding on 'new or substantially modified binding requirements', a Union entity or public sector body carries out an interoperability assessment and publishes a machine-readable report on an official website, shared with the Interoperable Europe Board; this concerns legal, organisational, semantic or technical requirements, not the choice of a software product. Art. 4(1): duty to share, on request, an interoperability solution supporting a trans-European digital public service, including documented source code where applicable; exceptions: outside the public task, third-party intellectual property rights, critical-infrastructure, defence or public-security restrictions. Art. 4(2): the reusing entity gives on request an assessment of its ability to manage the solution autonomously. Art. 4(6): when deciding on the implementation of interoperability solutions, Union entities and public sector bodies 'shall prioritise' solutions 'that do not carry restrictive licensing terms, such as open source solutions', where equivalent in functionalities, total cost, user-centricity, cybersecurity or other relevant objective criteria. Art. 8(1)(f): the portal lists best practices including guidance on public procurement; Art. 8(4): connected portals that collect open-source solutions must allow use of the European Union Public Licence. Art. 13(1): training material includes free and open-source solutions. Art. 23: in force on the twentieth day after publication (11 April 2024), applicable from 12 July 2024; Art. 3(1)-(4) and Art. 17 from 12 January 2025."
+    },
+    {
+      "id": "EU-CYBER-2023-2841",
+      "title": "Cybersecurity Regulation for Union entities, Arts. 8 and 14 and recital on open source",
+      "citation": "Regulation (EU, Euratom) 2023/2841 of 13 December 2023 laying down measures for a high common level of cybersecurity at the institutions, bodies, offices and agencies of the Union, OJ L, 2023/2841, 18.12.2023",
+      "type": "regulation",
+      "binding": "binding",
+      "status": "in-force",
+      "in_force_from": "2024-01-07",
+      "url": "https://eur-lex.europa.eu/eli/reg/2023/2841/oj",
+      "official_language": "en",
+      "consulted": "2026-12-27",
+      "provision": "Read in English on EUR-Lex (CELEX 32023R2841). Binds every Union entity. Art. 8(1): by 8 September 2025 each Union entity takes cybersecurity risk-management measures under the oversight of its highest level of management. Art. 8(2): the measures address, among others, system acquisition, development and maintenance, 'where possible, policies on the transparency of the source code' (point (l)) and supply chain security covering direct suppliers and service providers (point (m)). Art. 8(3): specific measures include software supply chain security through criteria for secure software development and evaluation (point (g)) and 'the enhancement of procurement rules' through contractual clauses on incident and vulnerability reporting (point (k)). Art. 14(2)(d)-(e): guidelines and recommendations may cover, where appropriate, the use of common technology, architecture and open source, and common procurement instruments for cybersecurity products. A recital states that Union entities 'should therefore be able to promote the use of open-source software and open standards'. No duty to prefer or assess open source before a purchase. Entry into force on the twentieth day after publication (7 January 2024, Art. 26)."
+    },
+    {
+      "id": "EU-DIR-2014-24",
+      "title": "Public Procurement Directive, Arts. 12, 32(2)(b), 40-42, 67-68 and Annex VII point 4",
+      "citation": "Directive 2014/24/EU of 26 February 2014 on public procurement, OJ L 94, 28.3.2014, p. 65; consolidated version of 1 January 2026",
+      "type": "statute",
+      "binding": "binding",
+      "status": "in-force",
+      "in_force_from": "2014-04-17",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02014L0024-20260101",
+      "official_language": "en",
+      "consulted": "2026-12-27",
+      "provision": "Addressed to the Member States (transposition by 18 April 2016, Art. 90); it does not bind EU institutions, which apply the Financial Regulation. Read in the consolidated versions of 1 January 2024 and 1 January 2026; Arts. 12, 32, 40-42 and 67-68 are word-for-word identical in both. Art. 12: contracts between public-sector entities fall outside the Directive where there is control similar to that over own departments, more than 80 % of the controlled entity's activity for the controlling authority and no direct private capital (in-house, paras 1-3), or a cooperation between contracting authorities for common public-service objectives governed solely by the public interest with less than 20 % of the activities on the open market (para. 4). Art. 40: contracting authorities 'may conduct market consultations' before launching a procedure; optional, no duty. Art. 41: where a candidate advised or was involved in the preparation, appropriate measures (communication of information, adequate time limits); exclusion only as a last resort. Art. 42: specifications give equal access (para. 2); are framed as performance or functional requirements and/or by reference to standards with 'or equivalent' (para. 3); 'may also specify whether the transfer of intellectual property rights will be required' (para. 1); no reference to a make, source, trade mark or patent unless justified, exceptionally with 'or equivalent' (para. 4). Annex VII point 4: a 'common technical specification' is an ICT technical specification laid down under Arts. 13-14 of Regulation (EU) No 1025/2012. Art. 32(2)(b): negotiated procedure without prior publication for technical reasons or exclusive rights only where no reasonable alternative or substitute exists and the absence of competition is not the result of an artificial narrowing down of the parameters. Art. 67: award to the most economically advantageous tender, on price or cost using a cost-effectiveness approach such as life-cycle costing, possibly with best price-quality ratio. Art. 68: life-cycle costing covers acquisition, use, maintenance and end-of-life costs, with the method stated in the procurement documents. The Directive contains no reference to open source, reuse or comparative assessment of software."
+    },
+    {
+      "id": "EU-PPA-2026-590",
+      "title": "Proposal for a Public Procurement Act (Regulation on public contracts and concessions), Arts. 1, 30, 47, 59, 61, 63-64, 88, 99, 132, 146, 149",
+      "citation": "COM(2026) 590 final, 2026/0265(COD), Brussels, 9.9.2026 (CELEX 52026PC0590)",
+      "type": "regulation",
+      "binding": "binding",
+      "status": "pending",
+      "in_force_from": null,
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52026PC0590",
+      "official_language": "en",
+      "consulted": "2026-12-27",
+      "provision": "Read on EUR-Lex on 2026-12-27 (first time reachable; the articles match the Commission PDF read on 2026-12-15). Proposed directly applicable regulation repealing Directives 2014/23/EU, 2014/24/EU and 2014/25/EU (Art. 146), applicable two years after entry into force (Art. 149). Addressed to national 'public buyers'; EU institutions stay under the Financial Regulation. Art. 1(3): does not affect how Member States organise their administration, 'including financial and budgetary control of public spending'. Art. 30: market consultations stay optional ('may') but must be announced. Art. 88(3)-(4): specifications in functional requirements by default, with derogations. Open source appears only as an option: an innovation objective 'including interoperability of and open-source solutions for digital systems' (Art. 59(b)); a technique, 'consider the purchase of open-source solutions or solutions with open-source elements' (Art. 61(1)(b)); and the Commission eProcurement platform, to be made available as open-source software (Art. 132(2)). Art. 63: the supplier grants non-exclusive licences to the extent necessary for the buyer's continued use, including through contractors. Art. 64(1): pre-existing intellectual property 'including software components' stays with the supplier; Art. 64(4): in innovation procedures the supplier keeps resulting rights unless overriding public-interest reasons, such as 'the need to prevent technological lock-in', are stated. Art. 47(a)(ii): direct award for technical reasons only if they 'cannot be attributed to the design of a prior procurement procedure or an artificial narrowing down of the parameters'. Art. 99: life-cycle costing. No open-source priority, reuse-first duty or comparative assessment. Procedure on 2026-12-27: ordinary legislative procedure, first reading, 'awaiting committee decision' in Parliament (lead committee Internal Market and Consumer Protection; deadline for committee amendments forecast for 6 April 2027); Council policy debate on 3 December 2026 with disagreement on regulation versus directive; nothing adopted. Annexes and staff working documents SWD(2026) 590-592 not read."
+    },
+    {
+      "id": "EU-CADA-2026-502",
+      "title": "Proposal for a Cloud and AI Development Act, Arts. 29-30, 32, 41-44",
+      "citation": "COM(2026) 502 final, 2026/0138(COD), Brussels, 3.6.2026 (CELEX 52026PC0502)",
+      "type": "regulation",
+      "binding": "binding",
+      "status": "pending",
+      "in_force_from": null,
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52026PC0502",
+      "official_language": "en",
+      "consulted": "2026-12-27",
+      "provision": "Read on EUR-Lex on 2026-12-27. Art. 29: Member States and Union entities carry out risk assessments identifying the public-sector activities using cloud services that contribute to the preservation of public order (critical sectors under Annexes I-II of Directive (EU) 2022/2555, national and internal security, border management, defence, justice, law enforcement), determine the appropriate Union assurance level, migrate within at most 12 months where required (para. 6) and consider a multi-vendor or multi-cloud strategy (para. 9). Art. 30: contracting authorities and Union entities procure cloud services with the matching Union assurance level, with justified exceptions (no recognised service available, earlier unsuccessful procedure, disproportionate cost). Art. 32: in procedures for innovative cloud computing services and AI systems, mandatory but ancillary, non-decisive non-price criteria on the tenderer's contribution to a European cloud and AI ecosystem. Art. 41, 'Promoting open source solutions and open source first': the Union and Member States 'shall take the necessary measures to encourage' Union entities and public sector bodies to use and facilitate the reuse of open standards and open-source components when building their cloud and AI stack, taking into account functionalities including security, total cost and other duly justified objective criteria. Art. 42: software released by a Union entity or public sector body under an open-source licence must go through a catalogue or repository connected to the EU OSS Catalogue (Art. 43, hosted on the Interoperable Europe portal). Art. 44: network of Open Source Programme Offices. Application one year after entry into force. Procedure on 2026-12-27: first reading, 'awaiting committee decision' (joint committee: Industry, Research and Energy with Internal Market and Consumer Protection). Not adopted; the wording of Art. 41 is a duty to encourage, not a duty to choose open source."
     },
     {
       "id": "EU-COM-2026-503",
@@ -47,8 +103,8 @@
       "in_force_from": "2026-06-03",
       "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A52026DC0503",
       "official_language": "en",
-      "consulted": "2026-12-05",
-      "provision": "A Commission Communication addressed to Parliament, Council, EESC and CoR; it creates no legal obligation. Section 4.3 (read in the EN PDF copy on the Dutch Eerste Kamer site, not on EUR-Lex): evaluates the 2020 strategy and finds uneven code publication, limited guidance, and continued dependence on proprietary solutions in strategic areas; states that tender specifications have historically been designed around proprietary vendors and that 'an open source first principle in the purchase and procurement of software by public administration could revert this trend'; notes that the CADA proposal promotes open-source components and reuse. Commission commitments: develop guidelines on drafting tenders with open standards that let open source compete, on evaluating open-source bids and on innovation partnerships (building on the upcoming review of the public procurement rules and the CADA); consolidate operational guidance; strengthen the OSPO and EU Public Sector OSPO Network; expand Open Source Labs; common security baselines for Commission open-source repositories; embed openness and sovereignty-by-design in digital investments by integrating 'structured assessment criteria into governance checks and maturity frameworks'; review the digital-ready policymaking framework. Commission will 'prioritise openness' guided by 'public money, public code', 'while not excluding the use of other solutions where security, confidentiality or legal constraints require it' (risk-based approach). Member States are encouraged to give OSPOs advisory tasks in procurement."
+      "consulted": "2026-12-27",
+      "provision": "Read in English on EUR-Lex on 2026-12-27 (previously only a copy on a national parliament site). A Commission Communication to Parliament, Council, EESC and CoR; it creates no legal obligation. Section 4.3 'Promoting open and interoperable digital ecosystems for public administrations': the evaluation of the 2020 strategy shows 'uneven code publication practices, limited operational and legal guidance' and 'continued dependence on proprietary solutions in strategic areas'; tender specifications 'have historically been designed around the characteristics of proprietary vendors', which tends 'to favour incumbent suppliers and tolerate vendor lock-in'; 'An open source first principle in the purchase and procurement of software by public administration could revert this trend'. Commitments: guidelines and best practices on drafting software tenders with open standards, on evaluating open-source bids and on innovation partnerships, building on the review of the procurement rules and the CADA; consolidated operational guidance; stronger Open Source Programme Office and EU Public Sector OSPO Network; Open Source Labs; security baselines for Commission repositories; 'integrating structured assessment criteria into governance checks and maturity frameworks' for digital investments; review of the digital-ready policymaking framework. The Commission, 'guided by the public money, public code principle', will 'prioritise openness' 'while not excluding the use of other solutions where security, confidentiality or legal constraints require it'. Member States are 'encouraged to give their OSPOs advisory tasks with regard to public procurement processes'. Footnotes confirm the references C(2020) 7149 and C(2021) 8759. The announced guidelines and assessment criteria were not found as adopted texts by 2026-12-27."
     },
     {
       "id": "EU-DEC-2021-8759",
@@ -58,10 +114,23 @@
       "binding": "binding",
       "status": "in-force",
       "in_force_from": "2021-12-08",
-      "url": "https://www.boe.es/doue/2021/495/Y00001-00005.pdf",
-      "official_language": "es",
-      "consulted": "2026-12-05",
-      "provision": "Outbound rule, not a procurement rule: it governs how the Commission licenses and shares software it owns. Art. 3: Commission services 'may choose' to make Commission software available for reuse under an open-source licence via the repository (Art. 6); recital 5 states the Decision creates no obligation to release as open source. Art. 4 exceptions (third-party IPR, security risk, confidentiality, Reg. 1049/2001 exceptions, unpublished research results). Art. 5(a): the licence is the EUPL except in cases (b) and (c). Recital 2 ties it to the 2020 Open Source Software Strategy, C(2020) 7149 final. The Decision number C(2021) 8759 is confirmed by footnote 88 of COM(2026) 503. Arts. 6-9 (repository, contribution to external projects, interservice group) only partly read."
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32021D1209(01)",
+      "official_language": "en",
+      "consulted": "2026-12-27",
+      "provision": "Read in English on EUR-Lex (CELEX 32021D1209(01)); all 13 articles. Outbound rule, not a procurement rule: it governs how the Commission licenses software it owns (Art. 1). Art. 3: Commission services 'may choose' to make Commission software available for reuse under an open-source licence through the repository; recital 5: no obligation to share and no right for third parties to require it. Art. 4: exceptions (third-party intellectual property rights, security risk, confidentiality, Regulation (EC) No 1049/2001 exceptions, unpublished research results). Art. 5: the licence is the EUPL unless a copyleft clause or community adoption requires another standard open-source licence. Art. 6: a single repository, which 'may be made available' to other EU institutions, bodies, offices and agencies at their request. Art. 7(2): no duty to maintain, update or support the software. Art. 8: procedure (software identification, verification of intellectual property rights, security verification). Art. 9: services may contribute to external open-source projects. Art. 10: proprietary licensing remains possible by Commission decision. Art. 11: inter-service group. Art. 12: first review three years after adoption (December 2024); no published review was found. No date of entry into force is stated; the adoption date is used."
+    },
+    {
+      "id": "EU-DEC-2018-7706",
+      "title": "Commission Decision on the Corporate Management Board (legal basis of the Information Technology and Cybersecurity Board)",
+      "citation": "Commission Decision C(2018) 7706 final of 21 November 2018; described in Communication C(2020) 4240 final of 24 June 2020, 'Governance in the European Commission'",
+      "type": "decree",
+      "binding": "binding",
+      "status": "in-force",
+      "in_force_from": "2018-11-21",
+      "url": "https://commission.europa.eu/system/files/2018-11/commission-decision-corporate-management-board_en.pdf",
+      "official_language": "en",
+      "consulted": "2026-12-27",
+      "provision": "Internal Commission decision, read in English on commission.europa.eu. Art. 2(1): the Corporate Management Board gives coordination, oversight, advice and strategic orientations on, among others, 'information technology governance and cybersecurity'. Art. 5(1): it is supported by 'the Information Technology and Cybersecurity Board, chaired by the Chief Operating Officer of the Commission, to support it in the governance of the security of Communication and Information Systems, as well as the governance of Information Technology in general'. Art. 9: that Board takes over the tasks given to the Information Security Steering Board by Commission Decision (EU, Euratom) 2017/46. Art. 7: the agenda and minutes of the Corporate Management Board itself are made available to Commission staff through the intranet; the decision says nothing about publication of the Information Technology and Cybersecurity Board's own papers. Art. 10: in force on adoption. Communication C(2020) 4240 (section 1.4 and risk section) confirms the structure and that the Board 'oversees risks related to information technology'. Neither text contains an approval threshold, a reuse test or an open-source criterion for IT investments; the Board's rules of procedure and decisions are not public."
     },
     {
       "id": "EU-OSS-2020",
@@ -71,10 +140,10 @@
       "binding": "policy",
       "status": "in-force",
       "in_force_from": "2020-10-21",
-      "url": "https://commission.europa.eu/about-european-commission/departments-and-executive-agencies/informatics/open-source-software-strategy_en",
+      "url": "https://commission.europa.eu/document/download/97e59978-42c0-4b4a-9406-8f1a86837530_en?filename=en_ec_open_source_strategy_2020-2023.pdf",
       "official_language": "en",
-      "consulted": "2026-12-05",
-      "provision": "Internal Commission strategy (six principles: think open, transform, share, contribute, secure, stay in control; ten actions including the Open Source Programme Office, inner-source default, revised distribution practices and 'integrate open source in internal IT governance'). Only the Commission's web page was read, not the full text of the Communication; reference C(2020) 7149 final confirmed by COM(2026) 503 footnote 87 and Decision C(2021) 8759 recital 2. The 2020-2023 period has expired; COM(2026) 503 evaluates it and builds on it. No formal successor decision beyond COM(2026) 503 was identified."
+      "consulted": "2026-12-27",
+      "provision": "Full text read in English (PDF linked from the Commission's strategy page, which now sits at commission.europa.eu/about/departments-and-executive-agencies/digital-services/open-source-software-strategy_en). Internal Commission strategy. Principle 5.1 'Think open': 'Open-source solutions will be preferred when equivalent in functionalities, total cost and cybersecurity'. Principle on sharing: the Commission will share the source code of its future IT projects 'wherever it makes sense to do so', with the EUPL preferred. Principle 'Stay in control': for all future IT developments the Commission will promote standards and specifications implemented and distributed through open-source software 'and include this in its corporate governance approach'. Action plan: Open Source Programme Office in the central IT department, enhanced repository, revised software distribution practices (delivered by Decision C(2021) 8759), open-source labs, skills, outreach, 'Integrate open source in internal IT governance', security, inner source. Monitoring 'using the existing corporate IT governance structures'. A Communication to the Commission: it binds no third party and sets no procedure or sanction. The 2020-2023 period has expired; COM(2026) 503 evaluates it and builds on it. No implementing decision on the governance action was found."
     },
     {
       "id": "EU-DIGSTRAT-2022",
@@ -84,51 +153,376 @@
       "binding": "policy",
       "status": "in-force",
       "in_force_from": "2022-06-30",
-      "url": "https://commission.europa.eu/system/files/2022-06/c_2022_4388_1_de_act.pdf",
-      "official_language": "de",
-      "consulted": "2026-12-05",
-      "provision": "Internal Communication (read in German). Footnote 9: when a new IT investment is proposed, the governance process checks whether it complies with the strategy's principles (digital by default, security, openness and transparency, interoperable and cross-border, user-centric, data-driven, agile). Section 2.4 and footnote 43: 'two-pillar' approach to digital solutions: reuse existing solutions, including enterprise building blocks, before considering ready-made market solutions; custom development is the last option. Increased use of open-source software (footnote 44) and interoperability by default with systematic interoperability assessments. Digital sovereignty section: the Commission has already expressed preferences for open-source solutions and open standards in certain areas; elsewhere an ad hoc assessment respecting procurement and data-protection law is needed. Resources section: systematic review of all IT investments against the strategy's objectives. The named bodies (e.g. the IT board) and their approval thresholds are not described in this text."
+      "url": "https://commission.europa.eu/system/files/2022-06/c_2022_4388_1_en_act.pdf",
+      "official_language": "en",
+      "consulted": "2026-12-27",
+      "provision": "Read in English (the earlier pass used the German version). Footnote 9: 'When a new IT investment is proposed, the governance process checks if it complies with' the strategy's principles (digital by default and once-only, security and privacy, openness and transparency, interoperability and cross-border, user-centric, data-driven and agile). Dual pillar approach: 'first reuse, then buy, then build'; footnote 43: reuse existing solutions, including corporate building blocks, 'before considering ready-made market solutions. Customised development is the last option'. Strategic objective 4 applies 'the reuse, buy, build (or dual pillar) approach in all decisions' and lists 'the further development of the Open-Source strategy'. Digital sovereignty: the Commission 'has already expressed its preference', 'e.g. using open source solutions and open standards for exchanging information'; in other areas 'an ad hoc assessment, taking the relevant legal framework into account (e.g. data protection and public procurement)'. Governance: the IT and Cybersecurity Board and the Corporate Management Board receive an annual report on the state of the Digital Commission; a Digital Transformation Officer role is created 'as an evolution of the current Information Resource Manager'. No approval threshold or published assessment template."
     },
     {
       "id": "EU-ITGOV-WEB",
       "title": "Commission information technology governance (DIGIT web page)",
-      "citation": "European Commission, Directorate-General for Digital Services (DIGIT), 'Information technology governance'",
+      "citation": "European Commission, Directorate-General for Digital Services, 'Information technology governance' (web page)",
       "type": "other",
       "binding": "soft-law",
       "status": "in-force",
       "in_force_from": null,
-      "url": "https://commission.europa.eu/about-european-commission/departments-and-executive-agencies/informatics/it-governance_en",
+      "url": "https://commission.europa.eu/about/departments-and-executive-agencies/digital-services/it-governance_en",
       "official_language": "en",
-      "consulted": "2026-12-05",
-      "provision": "Descriptive page only: IT is organised along federal lines (an Information Resources Manager in each DG, DIGIT providing corporate services), committees jointly prepare IT decisions, and IT planning and investment are integrated into the Commission's resource planning cycles. It does not name the boards, the legal basis, approval thresholds or any open-source criterion; the underlying Commission decision(s) were not identified."
+      "consulted": "2026-12-27",
+      "provision": "Descriptive page only (the earlier URL under '/informatics/' now redirects here). IT is organised along federal lines (an Information Resources Manager function in each Directorate-General, a central IT department for corporate services); committees jointly prepare IT decisions; 'IT planning and investment processes are integrated into the global activities and resource planning cycles of the Commission'. It names no board, legal basis, threshold or open-source criterion; the legal basis is in Decision C(2018) 7706 (see EU-DEC-2018-7706)."
+    },
+    {
+      "id": "EU-CSF-2025",
+      "title": "Cloud Sovereignty Framework (procurement criteria for sovereign cloud services of Union entities)",
+      "citation": "European Commission, Cloud Sovereignty Framework, first presented in October 2025 in a call for tenders under the Cloud III Dynamic Purchasing System; 'Implementation guidance' published 2026",
+      "type": "guideline",
+      "binding": "soft-law",
+      "status": "in-force",
+      "in_force_from": null,
+      "url": "https://commission.europa.eu/document/download/2ad80a48-166f-4c77-a513-80c53ca2a128_en",
+      "official_language": "en",
+      "consulted": "2026-12-27",
+      "provision": "Read: the Commission's implementation guidance (PDF) and its news item of 17 April 2026. Not a legal act: award and eligibility criteria used in one Commission-led tender open to Union entities, published afterwards 'to support public entities that intend to apply similar approach'. Eight sovereignty objectives (strategic, legal and jurisdictional, data and AI, operational, supply chain, technology, security and compliance, environmental sustainability); objective SOV-6 'Technology sovereignty' evaluates 'openness, transparency, and independence in the underlying technological stack, ensuring EU actors can interoperate, audit, and evolve solutions without lock-in to foreign proprietary systems', with open source as a scoring element. Sovereignty Effectiveness Assurance Levels SEAL-0 to SEAL-4; the minimum for eligibility in the tender was SEAL-2. According to the news item, four contracts were awarded in April 2026 for up to EUR 180 million over six years, 'to ensure diversification and resilience, avoiding potential lock-in by a single provider'. Cloud infrastructure only; no rule for software purchases in general. The original October 2025 tender document was not read."
+    },
+    {
+      "id": "EU-EP-DISCHARGE-OSS",
+      "title": "European Parliament discharge resolutions on its own administration (Section I), paragraphs on free and open-source software",
+      "citation": "Resolution (EU) 2021/1545 of the European Parliament of 29 April 2021 (discharge 2019, Section I), OJ L 340, 24.9.2021, p. 83, paras 88-90, 96, 98, 101; Resolution (EU) 2022/1687 of 4 May 2022 (discharge 2020, Section I), OJ L 258, 5.10.2022, p. 3, paras 121-123",
+      "type": "policy",
+      "binding": "policy",
+      "status": "in-force",
+      "in_force_from": "2021-04-29",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52021BP1545",
+      "official_language": "en",
+      "consulted": "2026-12-27",
+      "provision": "Read in English on EUR-Lex (CELEX 52021BP1545 and 52022BP1687). Parliament, as discharge authority over its own administration: 'Recalls its preference for free and open source software solutions as against proprietary ones when considering new internal applications; asks for situations to be reported to the ICT governing bodies when open source solutions are not chosen' (2021, para. 89; repeated 2022, para. 122) - a comply-or-explain request, the closest thing to a pre-purchase rule found for any EU institution. Also: open source avoids 'vendor lock-in effects' (para. 88); cloud solutions must ensure data ownership, localisation in the Union, 'no vendor lock-in effects and a multi-vendor approach', as agreed by the ICT Innovation Strategy Working Group and confirmed by the Bureau (para. 96); 'the right of Members and assistants to use free and open source office software' (para. 98); open source and open standards 'wherever possible' (para. 101); test self-hosted open-source messaging and meeting tools (2022, para. 123). Observations in a discharge resolution are political requests to the administration, not binding rules; no Bureau decision implementing them, and no published report of a case where open source was not chosen, was found. The discharge resolution for 2024 (P10_TA(2026)0126, 29 April 2026) contains no open-source paragraph; para. 26 welcomes a 'secure, sovereign cloud infrastructure' for political groups' data."
+    },
+    {
+      "id": "EU-CASE-T-345-03",
+      "title": "General Court, Case T-345/03 (CORDIS): equal treatment and the incumbent contractor's advantage in an IT services tender",
+      "citation": "Judgment of the Court of First Instance (Third Chamber) of 12 March 2008, Case T-345/03",
+      "type": "case-law",
+      "binding": "binding",
+      "status": "in-force",
+      "in_force_from": "2008-03-12",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62003TJ0345",
+      "official_language": "en",
+      "consulted": "2026-12-27",
+      "provision": "Read on EUR-Lex (CELEX 62003TJ0345). A tenderer challenged the award of a Commission contract for developing and running an information service; the incumbent's subcontractor had the technical architecture documentation and the source code, which the Commission did not make available to all tenderers from the start. Held: equal treatment does not require the contracting authority 'to neutralise absolutely all the advantages' of an existing contractor, but those advantages 'must none the less be neutralised' 'to the extent that it is technically easy to effect such neutralisation, where it is economically acceptable and where it does not infringe the rights of the existing contractor' (paras 70-76); the Court applied that test to an unpaid three-month running-in phase and rejected that part of the plea (para. 88). The annulment rests on the second part of the plea: by failing to make the documentation on the technical architecture and the source code available to all prospective tenderers from the beginning of the procedure, the Commission infringed equal treatment and this could have affected the award (paras 204-206; the Court applied Directive 92/50 and the Implementing Rules then in force). Operative part: the award decision of 16 July 2003 was annulled. Re-read on 2026-12-28 through the Publications Office Cellar (EUR-Lex itself returned an empty bot-check page). The case applies the institutions' own procurement rules to an incumbency (lock-in) situation in a software contract. Whether an appeal was brought was not checked."
+    },
+    {
+      "id": "EU-OMB-438-2007",
+      "title": "European Ombudsman, decision closing the inquiry into complaint 438/2007/(TN)RT against the European Commission (choice of collaboration software without a call for tenders)",
+      "citation": "European Ombudsman, decision of 10 November 2010, case 438/2007/(TN)RT",
+      "type": "other",
+      "binding": "soft-law",
+      "status": "in-force",
+      "in_force_from": "2010-11-10",
+      "url": "https://www.ombudsman.europa.eu/en/decision/en/5418",
+      "official_language": "en",
+      "consulted": "2026-12-27",
+      "provision": "The Ombudsman's website needs a JavaScript browser; the decision was read only through an automated page-to-text fetch, so the quotations need a manual check. Complaint: the Commission replaced its document-sharing tool with a software system presented as open source without a procurement procedure. Outcome as read: maladministration, closed with a critical remark that the Commission 'failed to put forward sufficient convincing reasons why the contract with the supplier' was not a public contract within the meaning of the Financial Regulation and 'failed to justify its decision for having selected the supplier of this software without conducting an appropriate call for tenders'; the Ombudsman found 'reasonable doubt as to whether X system was indeed distributed under an open source licence before 2007' (para. 56), held that the support services were not cost-free and 'cannot be dissociated from the licence' (paras 59-60), so products and services against payment had to be acquired through procurement procedures (para. 64, 'an instance of maladministration'); no maladministration on the second allegation (para. 69). Re-read on 2026-12-28 through the same kind of automated fetch, with the same result; the paragraph numbers come from that fetch. Ombudsman decisions are not binding. Relevance: choosing open-source software does not exempt an institution from the procurement rules where paid services are bought."
+    },
+    {
+      "id": "EU-ECA-AGENCIES-2020",
+      "title": "European Court of Auditors, annual report on EU agencies for the financial year 2020, Box 2.1 and 'Actions to be taken 1'",
+      "citation": "European Court of Auditors, Annual report on EU agencies for the financial year 2020 (2021), para. 2.23, Box 2.1",
+      "type": "audit",
+      "binding": "soft-law",
+      "status": "in-force",
+      "in_force_from": null,
+      "url": "https://www.eca.europa.eu/Lists/ECADocuments/AGENCIES_2020/AGENCIES_2020_EN.pdf",
+      "official_language": "en",
+      "consulted": "2026-12-27",
+      "provision": "Read in the PDF on eca.europa.eu (printed p. 41). Box 2.1: lack of internal controls in the implementation of 'the framework contract signed by the European Commission in 2018 on behalf of more than 60 EU bodies' for 'the acquisition of software licences and IT services', under which the contractor, 'acting as an intermediary, is entitled to add a percentage mark-up to its suppliers' prices'; one executive agency did not check prices and mark-ups. Action: under Commission framework contracts 'without pricelist for acquiring software licences and IT services, the agencies should systematically carry out market research before signing any order forms', including 'a detailed assessment of the products and services needed, an analysis of the solutions available on the market, and a price estimate'. An audit recommendation, not a rule; it is the nearest EU-level statement of a pre-purchase market analysis for software. It does not mention open source. The audit observatory of this project holds the case record (audit/data/jurisdictions/EU.json)."
+    },
+    {
+      "id": "EU-ECA-SR-03-2014",
+      "title": "European Court of Auditors, Special Report 3/2014 on the second-generation Schengen Information System, recommendation (g) on lock-in",
+      "citation": "European Court of Auditors, Special Report No 3/2014, 'Lessons from the European Commission's development of the second generation Schengen Information System (SIS II)'",
+      "type": "audit",
+      "binding": "soft-law",
+      "status": "in-force",
+      "in_force_from": null,
+      "url": "https://www.eca.europa.eu/lists/ecadocuments/sr14_03/sr14_03_en.pdf",
+      "official_language": "en",
+      "consulted": "2026-12-27",
+      "provision": "Read in the PDF on eca.europa.eu. Paras 45-47: contract amendments raised the value of the main development contract through negotiated procedures justified by a 'technical lock-in'; the tender specification 'had not planned the system as a set of building blocks which could easily be reused by another contractor'. Recommendation (g): the Commission should 'develop large-scale IT systems using interoperable building blocks which can easily be reused to prevent being locked in to a single contractor'. Recommendation (d): approve the business case before moving from initiation to planning and re-approve it after major changes to costs, benefits, risks 'or alternatives'. Audit recommendations, not binding."
+    },
+    {
+      "id": "EU-EDPS-2021-0518",
+      "title": "European Data Protection Supervisor, decision of 8 March 2024 on the Commission's use of a cloud office suite under the inter-institutional licensing agreement, and closure of 11 July 2025",
+      "citation": "EDPS, Decision of 8 March 2024, case 2021-0518; letter of 11 July 2025, D(2025) 2636, closing the enforcement proceedings; action for annulment T-262/24, OJ C, C/2024/3925, 1.7.2024",
+      "type": "other",
+      "binding": "binding",
+      "status": "in-force",
+      "in_force_from": "2024-03-08",
+      "url": "https://www.edps.europa.eu/system/files/2024-03/24-03-08-edps-investigation-ec-microsoft365_en.pdf",
+      "official_language": "en",
+      "consulted": "2026-12-27",
+      "provision": "Read: the EDPS publication pages, the closure letter in full and the structure and introduction of the decision (PDF on edps.europa.eu); the notice of the action in the Official Journal. A data-protection decision under Regulation (EU) 2018/1725, not a procurement decision, but it concerns the contract terms of the 'Inter-Institutional Licensing Agreement' signed on 7 May 2021 (preceded by a 2018 agreement): the EDPS found infringements on purpose limitation, international transfers and unauthorised disclosures and ordered corrective measures. The Commission brought an action for annulment on 17 May 2024 (Case T-262/24, thirteen pleas). By letter of 11 July 2025 the EDPS found that, after 'additional contractual, technical and organisational measures', 'the Commission is now in control of what happens' and closed the enforcement proceedings. Relevance: an independent Union supervisor reviewing the exit and control terms of an inter-institutional software licence. The outcome of T-262/24 was not found on EUR-Lex."
     }
   ],
   "analysis": {
-    "scope_and_addressees": "The Financial Regulation binds all EU institutions, executive agencies and Union bodies acting as contracting authorities (Art. 177(1)); thresholds for the procedure types are in Art. 178 and Annex I (contracts of EUR 15,000 or less are very low value, up to EUR 60,000 low value, above that medium value). The Interoperable Europe Act binds Union entities and Member State public sector bodies, but only for cross-border, trans-European digital public services. The Commission's internal strategies (2020 strategy, 2022 Digital Strategy) address Commission departments only; whether Parliament, Council, the Court or decentralised agencies have their own open-source or reuse rules was not identified.",
-    "core_obligation": "No rule was found requiring an EU institution to compare open-source and proprietary software, or to check for reusable solutions, before buying. Binding procurement duties are generic: widest possible competition, equal treatment, and technical specifications that do not favour a brand or origin unless justified (FR Art. 163, Annex I point 17). Preliminary market consultation is optional (Art. 169(1)). Policy layer: the Commission's Digital Strategy sets a reuse-first sequence (existing solutions and enterprise building blocks, then market products, custom development last) and a governance check of new IT investments against the strategy's principles. The binding exception is Interoperable Europe Act Art. 4(6): priority to equivalent non-restrictively-licensed (e.g. open-source) interoperability solutions when deciding on their implementation.",
-    "binding_force": "Mixed. Binding: Financial Regulation, Interoperable Europe Act (directly applicable), Decision C(2021) 8759 (binding on Commission services but discretionary in substance: services 'may' share code). Policy only: the 2020 Open Source Strategy, the 2022 Digital Strategy and COM(2026) 503, all Communications that bind no third party and create no enforceable open-source-first duty. COM(2026) 503 itself speaks of an 'open source first principle' only as something that 'could' revert the lock-in trend and as part of the CADA proposal, which was not read and whose legislative status is unverified.",
-    "justification_and_exceptions": "Under Annex I point 17.9 a brand or origin reference is allowed only if justified by the subject-matter or if the object cannot be described sufficiently, with 'or equivalent'. Art. 4(6) of the Interoperable Europe Act conditions the open-source priority on equivalence in functionality, total cost, user-centricity, cybersecurity or other objective criteria, and Art. 4(1) lists exceptions for sharing (third-party IPR, defence/public security, critical infrastructure). COM(2026) 503 reserves other solutions where security, confidentiality or legal constraints require it. No published template for a justification was identified.",
-    "oversight_and_enforcement": "Procurement under the Financial Regulation is subject to the usual institutional controls (internal control, Court of Auditors, review of award decisions by the EU courts); these were not examined for IT cases. Commission IT investments are checked through the Commission-wide IT governance bodies, whose names, legal basis and decisions are not public in the sources read. The Interoperable Europe Board receives published interoperability assessments (Art. 3(2)). The 2026 Communication announces integration of 'structured assessment criteria' into governance checks and maturity frameworks, so oversight criteria may change; no adopted text was found yet.",
-    "interplay_with_procurement_law": "EU institutions apply the Financial Regulation, not Directive 2014/24/EU, but its Annex I mirrors the Directive's themes: optional preliminary market consultation with a competition safeguard (point 15, cf. Directive Art. 40-41) and neutral technical specifications referring to standards with 'or equivalent' (point 17, cf. Art. 42). The Directive's Art. 42 does not name open-source or open standards expressly; point 17.4 refers to European and international standards and common technical specifications. COM(2026) 503 states that the Commission will develop guidelines on tenders including open standards and on evaluating open-source bids and links this to an upcoming review of public procurement rules; the content of that review is unknown.",
-    "regional_and_local_level": "Not applicable to EU institutions. For Member State public bodies, only the Interoperable Europe Act Art. 3 and 4 apply directly, and only for trans-European digital public services; national rules are covered by the country files.",
-    "practice_and_evidence": "COM(2026) 503 describes Commission practice: the OSPO, code.europa.eu (the Commission's platform for open-source collaboration run by the EC OSPO, described on about.code.europa.eu), the EU Open Source Solutions Catalogue, a Matrix-based communication platform, an openDesk-based collaboration environment, a planned test of laptops with alternative operating systems, and Drupal across more than 300 europa.eu sites. These are the Commission's own statements; no independent audit, published comparative assessment, or Court of Auditors report on open-source use by EU institutions was found. The Communication itself acknowledges uneven code publication and continued dependence on proprietary solutions. Practice of Parliament, Council and the agencies was not found."
+    "scope_and_addressees": "The Financial Regulation binds Union institutions, executive agencies and Union bodies under Arts. 70-71 as contracting authorities for their own contracts (Art. 177(1)). Contracts up to EUR 15 000 are very low value, up to EUR 60 000 low value, above that middle value until the Directive thresholds apply (Art. 178(1), Annex I point 14). The Interoperable Europe Act binds 'Union entities' (all institutions, bodies, offices and agencies, Art. 2(5)) and Member State public sector bodies, but only where they regulate, provide, manage or implement trans-European digital public services (Art. 1(2)). Regulation 2023/2841 binds every Union entity on cybersecurity.\n\nThe open-source and reuse-first strategies (C(2020) 7149, C(2022) 4388) and Decision C(2021) 8759 address Commission departments only. Parliament's position is in its discharge resolutions on its own administration. For the Council's General Secretariat, the Court of Justice and the decentralised agencies no own open-source, reuse or pre-purchase rule was identified; agencies buy software largely through Commission-led inter-institutional framework contracts (Financial Regulation Art. 168(1)). Directive 2014/24/EU is addressed to the Member States and does not bind the institutions.",
+    "core_obligation": "No binding rule requires an EU institution to compare open-source and proprietary software, or to look for reusable solutions, before buying. The binding duties are generic: competition on the broadest possible basis and equal treatment (Financial Regulation Art. 163), specifications that give equal access and name no brand unless justified (Annex I point 17), and a negotiated procedure without publication for technical reasons or exclusive rights only where 'no reasonable alternative or substitute exists' and the lack of competition is not self-inflicted (Annex I points 11.1(b) and 11.3). Preliminary market consultation is optional (Art. 169(1)).\n\nThe one binding open-source rule is Interoperable Europe Act Art. 4(6): Union entities 'shall prioritise' interoperability solutions without restrictive licensing terms, such as open-source solutions, when equivalent in functionalities, total cost, user-centricity, cybersecurity or other objective criteria. It covers interoperability solutions for trans-European digital public services, not software purchases in general.\n\nPolicy layer, Commission only: 'first reuse, then buy, then build' with custom development as the last option (C(2022) 4388, footnote 43); 'Open-source solutions will be preferred when equivalent in functionalities, total cost and cybersecurity' (C(2020) 7149, principle 5.1); a governance check of each new IT investment against the Digital Strategy principles (C(2022) 4388, footnote 9). Parliament has asked its administration to prefer free and open-source software for new internal applications and to report to its ICT governing bodies when it is not chosen (Resolutions 2021/1545 para. 89 and 2022/1687 para. 122).",
+    "binding_force": "Binding and directly applicable: the Financial Regulation, the Interoperable Europe Act and Regulation 2023/2841. Binding inside the Commission: Decision C(2018) 7706 (governance bodies) and Decision C(2021) 8759 (licensing of Commission software), the latter discretionary in substance since services 'may choose' to share code. Policy only: the 2020 open-source strategy, the 2022 Digital Strategy and COM(2026) 503 are Communications that bind no third party and carry no sanction; Parliament's discharge observations are political requests; the Cloud Sovereignty Framework is a set of tender criteria.\n\nPending: COM(2026) 590 (Public Procurement Act) and COM(2026) 502 (Cloud and AI Development Act) are proposals at first reading, 'awaiting committee decision' in Parliament on 2026-12-27. Even if adopted as proposed, neither creates a duty to choose open source: the first lists it as an optional innovation technique (Art. 61(1)(b)), the second obliges the Union and Member States to 'take the necessary measures to encourage' its use (Art. 41). No consequence is attached anywhere to not preferring open source; the only enforceable consequences are those of procurement law (annulment of an award by the EU courts, as in Case T-345/03).",
+    "justification_and_exceptions": "A brand or source reference in specifications needs justification by the subject matter and the words 'or equivalent' (Financial Regulation Annex I point 17.9). A direct award for technical reasons or exclusive rights must show that no reasonable alternative or substitute exists and that the absence of competition does not result from an artificial narrowing of the parameters (Annex I point 11.3). Published examples exist (see practice_and_evidence): the justification given is business continuity and exclusive rights, not a comparison with alternatives.\n\nInteroperable Europe Act Art. 4(6) conditions the open-source priority on equivalence; Art. 4(1) exempts from sharing solutions outside the public task, covered by third-party intellectual property rights or restricted for critical-infrastructure, defence or public-security reasons. The 2020 strategy applies the preference only 'when equivalent in functionalities, total cost and cybersecurity'; COM(2026) 503 keeps other solutions 'where security, confidentiality or legal constraints require it'. Decision C(2021) 8759 Art. 4 lists the exceptions to publishing Commission code. Parliament's comply-or-explain request (report when open source is not chosen) has no published template or reports. No official template for a non-reuse or non-open-source justification was identified for any institution.",
+    "oversight_and_enforcement": "Inside the Commission, IT investments are steered by the Information Technology and Cybersecurity Board, chaired by the Chief Operating Officer and reporting to the Corporate Management Board (Decision C(2018) 7706, Arts. 2 and 5; C(2020) 4240). The Corporate Management Board's agenda and minutes go to Commission staff only (Art. 7); for the Information Technology and Cybersecurity Board itself no publication rule was found, and no approval threshold, assessment template or decision is public, so compliance with reuse-first and the open-source preference cannot be verified from outside. COM(2026) 503 announces 'structured assessment criteria' in governance checks; no adopted text was found. The Interoperable Europe Board receives the interoperability assessment reports (Art. 3(2)); the Interinstitutional Cybersecurity Board oversees Regulation 2023/2841.\n\nExternal control. EU courts: award decisions of institutions are reviewable; in Case T-345/03 (2008) the award of an IT services contract was annulled because the Commission had not made the documentation on the technical architecture and the source code, held by the incumbent's subcontractor, available to all prospective tenderers from the beginning of the procedure (paras 204-206); the Court also held that an incumbent's advantages need be neutralised only where this is technically easy, economically acceptable and respects the incumbent's rights (paras 70-76). Court of Auditors: Special Report 3/2014 recommended building large IT systems from reusable interoperable building blocks 'to prevent being locked in to a single contractor'; the annual report on agencies for 2020 (Box 2.1) asked agencies to carry out market research, including 'an analysis of the solutions available on the market', before every order under the Commission's software-licence framework contracts. European Ombudsman: in case 438/2007/(TN)RT (2010) a critical remark was made because the Commission chose a collaboration system presented as open source without a call for tenders (read through an automated fetch only). European Data Protection Supervisor: decision of 8 March 2024 and closure of 11 July 2025 on the inter-institutional licensing agreement for a cloud office suite. Parliament: discharge resolutions. None of these bodies has applied an open-source priority or comparative-assessment rule, because none exists outside Art. 4(6) of the Interoperable Europe Act, on which no decision was found.",
+    "interplay_with_procurement_law": "EU institutions apply the Financial Regulation, not Directive 2014/24/EU, but Annex I mirrors the Directive: optional preliminary market consultation with a competition safeguard (Art. 169(1) and point 15; Directive Arts. 40-41), neutral specifications by reference to standards 'or equivalent' or in functional terms (point 17; Directive Art. 42), and the same limits on direct awards for technical reasons (point 11.3; Directive Art. 32(2)(b)). Thresholds are taken from the Directive (Art. 178(1)).\n\nThe Directive itself (consolidated version of 1 January 2026, re-read on EUR-Lex): Art. 12 excludes in-house awards and public-public cooperation, which is what makes sharing and joint development of software between administrations possible without a tender; Art. 40 makes market consultation a faculty ('may'), not a duty; Art. 41 handles prior involvement; Art. 42 requires equal access, allows functional requirements or standards with 'or equivalent', lets the buyer require the transfer of intellectual property rights and forbids brand references unless justified; Arts. 67-68 base the award on the most economically advantageous tender and allow life-cycle costing (acquisition, use, maintenance, end of life). It contains no reference to open source, reuse or comparative assessment of software: any such duty in a Member State comes from national law.\n\nCOM(2026) 503 links its tender guidelines to 'the upcoming review of the public procurement rules'. That review is the Public Procurement Act proposal COM(2026) 590 (9.9.2026, 2026/0265(COD), pending). It would replace Directive 2014/24/EU with a regulation but contains no open-source priority or reuse-first duty. Open source appears only as an optional innovation objective and technique (Arts. 59(b), 61(1)(b)), and the default intellectual-property rules (Arts. 63-64: pre-existing intellectual property, including software components, stays with the supplier; licences only to the extent necessary for the buyer's continued use) may limit what buyers can later share (an assessment, not a statement of the proposal). The binding open-source priority at EU level therefore remains Interoperable Europe Act Art. 4(6), plus, if adopted, CADA Art. 41 (COM(2026) 502), which the articles of the Public Procurement Act do not cross-reference (its explanatory memorandum names the CADA proposal only among related initiatives with procurement provisions; the Interoperable Europe Act is not mentioned at all; text search on 2026-12-28). See analyses/eu-procurement-reform-2026/analysis.md.",
+    "regional_and_local_level": "Not applicable: the EU institutions have no sub-national level, and no instrument with level 'region' or 'city' belongs in this file. For Member State regional and local bodies, EU law applies directly only through the Interoperable Europe Act (Arts. 3 and 4, trans-European digital public services) and, as transposed, Directive 2014/24/EU; regional and city rules are recorded in the country files. The Committee of the Regions and the European Economic and Social Committee, as Union bodies, fall under the same rules as the other institutions; no own open-source or reuse rule of theirs was searched for in this pass (research gap, not a finding of absence).",
+    "practice_and_evidence": "Published comparative assessments: none found for any EU institution. Searched on 2026-12-27: the TED notice database (API) for software contracts of the institutions, the Court of Auditors' site, the Ombudsman's site, EUR-Lex and the Commission's site.\n\nPublished non-competition justifications do exist, because award notices for negotiated procedures without prior publication carry a justification field. Three 2025 notices of the Commission's central IT department for software framework contracts used by many Union entities (TED 241597-2025, 512995-2025, 793043-2025) justify the direct award by exclusive rights and business continuity under Annex I point 11.1(b)(ii)-(iii). The first states that 'Many critical parts of the Digital Workplace (DWP) in nearly all EUIs are built largely on' one vendor's technology and that 'Business continuity and uninterrupted functioning of the IT systems of the contracting authorities require continued contracting'; the second speaks of 'a legacy captivity situation' and says the contracting authority had no 'real and reasonable means to put a halt to the situation of exclusivity'. The second and third (793043-2025, payroll software used for more than 70 Union entities) also speak of 'a legacy captivity situation' and assert that there is no reasonable alternative, without describing how alternatives were assessed; none refers to an assessment of open-source or other alternatives, to the reuse-first policy or to the 2020 strategy (justification texts read through the TED search API on 2026-12-27 and again on 2026-12-28). A Parliament award notice for an IT system (TED 795872-2026) cites the same points of Annex I. This is evidence of acknowledged lock-in, documented at the award stage rather than assessed before the purchase.\n\nCommission statements on its own practice (COM(2026) 503, not independently audited): an Open Source Programme Office; code.europa.eu with over 4500 users, 1280 repositories and 18 EU institutions, agencies and bodies at the end of May 2026; the EU Open Source Solutions Catalogue; an open-protocol real-time communication platform and an open-source collaboration environment; a planned test of laptops with alternative operating systems; an open-source content management system on more than 300 europa.eu sites. The same Communication admits uneven code publication and 'continued dependence on proprietary solutions in strategic areas'. In April 2026 the Commission awarded four sovereign-cloud contracts for Union entities using the Cloud Sovereignty Framework. Parliament: discharge resolution (EU) 2023/1830 on the Court of Auditors welcomes 'the decision to implement free open-source software as key components of the Court' (para. 65; OJ L 242, 29.9.2023, p. 111, CELEX 52023BP1830, read through the Publications Office Cellar on 2026-12-28). Council General Secretariat: the 2024 discharge resolution (P10_TA(2026)0127, paras 65-71) describes its digital projects without any open-source or reuse statement. Interoperability assessment reports under Art. 3 of the Interoperable Europe Act: a repository exists on the Interoperable Europe portal but its list page required an EU Login on 2026-12-27 and was not read."
   },
   "open_questions": [
-    "EUR-Lex could not be opened from this environment (automated access returned an empty challenge page); Regulations 2024/2509 and 2024/903 and Decision C(2021) 8759 were read in the Spanish reproduction of the Official Journal hosted at boe.es, and COM(2026) 503 in an EN PDF copy hosted by a national parliament. Re-verify the English text and article numbers on EUR-Lex.",
-    "Identify the legal basis, composition and decisions of the Commission IT governance bodies (IT board and related committees, DIGIT role) and whether a binding rule requires open-source or reuse assessment before approving an IT investment; only the Digital Strategy and a descriptive web page were read.",
-    "Read the full Communication C(2020) 7149, in particular action 8 'integrate open source in internal IT governance', and check whether any implementing Commission decision exists.",
-    "Read the CADA proposal (named in COM(2026) 503) and any proposal to revise the public procurement directives: status in the legislative procedure, and whether they contain a binding open-source preference.",
-    "Read the other parts of the Interoperable Europe Act: definition of 'Union entity' (Art. 2), the Annex to Art. 3 and Board guidelines on interoperability assessments, and check published assessments for any software-selection content.",
-    "Find rules and practice of the European Parliament, the Council, the Court of Justice, the Court of Auditors and decentralised agencies (inter-institutional framework contracts for software and licences, including the inter-institutional Microsoft licensing agreement, and the EDPS enforcement decisions on Microsoft 365 reported in 2024-2025, which were seen only in search results and not opened).",
-    "Check for Court of Auditors reports or Ombudsman decisions on vendor lock-in or IT procurement in EU institutions; none was found in a first search.",
-    "Read the Financial Regulation recitals and the interinstitutional procurement articles (Art. 168) for rules on joint or inter-institutional software purchases; also the Cloud Sovereignty Framework and the sovereign cloud tender mentioned in the Commission news item (not read in primary form)."
+    "Closed on 2026-12-27: EUR-Lex was reachable; Regulations 2024/2509, 2024/903 and 2023/2841, Decision C(2021) 8759, COM(2026) 503, COM(2026) 590, COM(2026) 502 and Directive 2014/24/EU were read in English there. Still to do on EUR-Lex: the annexes of COM(2026) 590 and SWD(2026) 590-592 (CELEX 52026SC0590 to 52026SC0592), not opened.",
+    "IT governance: the legal basis of the Information Technology and Cybersecurity Board is now identified (Decision C(2018) 7706, Arts. 5 and 9; C(2020) 4240). Still unknown: its rules of procedure, the approval thresholds for IT investments and whether the 'reuse, buy, build' check and the open-source preference are recorded per investment. No such document is public (Art. 7 of C(2018) 7706 only puts the Corporate Management Board's agenda and minutes on the staff intranet); an access-to-documents request under Regulation (EC) No 1049/2001 would be the next step. Commission Decision (EU, Euratom) 2017/46 was not read.",
+    "Follow 2026/0265(COD) (Public Procurement Act) and 2026/0138(COD) (CADA): committee amendments deadline forecast for 6 April 2027 (Legislative Observatory); track amendments to Arts. 59, 61, 63-64, 88 and 99 and any cross-reference to Interoperable Europe Act Art. 4(6) or CADA Art. 41; read the official Council outcome of 3 December 2026 (the Council meeting page returned HTTP 403 on 2026-12-27; the content is known only through Parliament's Legislative Train page updated 13 December 2026).",
+    "COM(2026) 503 commitments: check whether the Commission has adopted the tender guidelines (open standards in specifications, evaluation of open-source bids), the consolidated operational guidance and the 'structured assessment criteria' for governance checks. None was found on 2026-12-27 (searched commission.europa.eu and the Interoperable Europe portal by web search).",
+    "Interoperability assessments: read the repository of reports on the Interoperable Europe portal (https://interoperable-europe.ec.europa.eu/collection/assessments/assessment-reports returned a redirect to EU Login on 2026-12-27) and the Board guidelines of December 2024; check whether any report or Board guideline applies Art. 4(6) (open-source priority) to a concrete choice.",
+    "European Ombudsman, case 438/2007/(TN)RT: the decision page (https://www.ombudsman.europa.eu/en/decision/en/5418) is a JavaScript application that returned an empty shell to curl; it was read only through an automated fetch-and-summarise tool. Re-read it in a browser and confirm the quoted critical remark, then search the Ombudsman's case database for later decisions on software licensing or lock-in (not searched systematically). Second automated fetch on 2026-12-28 (adversarial check) gave the same case data, critical remark and paras 56-64, 69; the verbatim text still needs a browser check.",
+    "Case law: check whether an appeal was brought against the judgment in Case T-345/03 and record its ECLI; find the outcome of Cases T-262/24 and T-265/24 (actions against the EDPS decision of 8 March 2024; only the notice of action C/2024/3925 was read, the Curia search needs a browser); search Curia for further General Court judgments on software or IT service tenders of the institutions (technical specifications, incumbency, direct awards under the current Annex I point 11.1(b)).",
+    "Parliament, Council and agencies: no Bureau decision, internal rule or ICT strategy of Parliament was read in primary form (only the discharge resolutions for 2019, 2020 and 2024; the doceo pages on europarl.europa.eu returned HTTP 202 with an empty body, the texts were read on EUR-Lex and data.europarl.europa.eu). The Council General Secretariat's 'Digital Strategy priorities for 2022-2025' and any open-source or sovereignty policy of the Court of Justice, the European Central Bank or decentralised agencies were not found. Check the discharge resolutions for 2021-2023 (Section I) for the same open-source paragraphs and whether any report 'when open source solutions are not chosen' was ever produced.",
+    "Practice: sample the TED award notices of all Union entities for software (CPV 48 and 722) since 2024 and record which cite Annex I point 11.1(b) or (f) and whether any mentions a prior market analysis or alternatives; three Commission notices and one Parliament notice were read through the TED API on 2026-12-27, the Council returned none. Read the tender documents of the inter-institutional software-licence framework contract referred to in the Court of Auditors' Box 2.1.",
+    "Decision C(2021) 8759 Art. 12 required a first review by December 2024; no published review or amended decision was found. The original Cloud Sovereignty Framework document of October 2025 and the announced updated version were not read (only the implementation guidance).",
+    "Verification pass of 2026-12-28: eur-lex.europa.eu answered every curl request with HTTP 202 and an empty bot-check page; all EUR-Lex documents were re-opened through the Publications Office Cellar (publications.europa.eu/resource/celex/<CELEX>), except the EUR-Lex procedure page 2026/0265 (no Cellar equivalent; stage confirmed on OEIL instead). The 1 January 2024 consolidation of Directive 2014/24/EU was not re-opened, so the statement that the cited articles are identical in both consolidations rests on the research pass of 2026-12-27."
   ],
   "confidence": "medium",
-  "sources": ["EU2", "EU3"],
+  "sources": [
+    "EU1",
+    "EU2",
+    "EU3"
+  ],
   "new_sources": [
-    {"id": "EU7", "type": "Legislation", "title": "Regulation (EU, Euratom) 2024/2509, Financial Regulation (recast), Arts. 163, 169, 177 and Annex I points 15 and 17", "url": "https://eur-lex.europa.eu/eli/reg/2024/2509/oj", "consulted": "2026-12-05"},
-    {"id": "EU8", "type": "Policy", "title": "Commission Decision C(2021) 8759 on the open source licensing and reuse of Commission software, OJ C 495 I, 9.12.2021", "url": "https://www.boe.es/doue/2021/495/Y00001-00005.pdf", "consulted": "2026-12-05"},
-    {"id": "EU9", "type": "Policy", "title": "Commission Digital Strategy, C(2022) 4388 final, 30.6.2022", "url": "https://commission.europa.eu/system/files/2022-06/c_2022_4388_1_de_act.pdf", "consulted": "2026-12-05"},
-    {"id": "EU10", "type": "Policy", "title": "Commission Open Source Software Strategy 2020-2023 (DIGIT page)", "url": "https://commission.europa.eu/about-european-commission/departments-and-executive-agencies/informatics/open-source-software-strategy_en", "consulted": "2026-12-05"}
+    {
+      "id": "EU7",
+      "type": "Legislation",
+      "title": "Regulation (EU, Euratom) 2024/2509, Financial Regulation (recast), Arts. 163, 168, 169, 177, 178, 280 and Annex I points 11, 14, 15 and 17",
+      "url": "https://eur-lex.europa.eu/eli/reg/2024/2509/oj",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "EU8",
+      "type": "Policy",
+      "title": "Commission Decision C(2021) 8759 on the open source licensing and reuse of Commission software, OJ C 495 I, 9.12.2021",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32021D1209(01)",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "EU9",
+      "type": "Policy",
+      "title": "Commission Digital Strategy, C(2022) 4388 final, 30.6.2022 (English)",
+      "url": "https://commission.europa.eu/system/files/2022-06/c_2022_4388_1_en_act.pdf",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "EU10",
+      "type": "Policy",
+      "title": "Commission Open Source Software Strategy 2020-2023, C(2020) 7149 final (full text)",
+      "url": "https://commission.europa.eu/document/download/97e59978-42c0-4b4a-9406-8f1a86837530_en?filename=en_ec_open_source_strategy_2020-2023.pdf",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "EU11",
+      "type": "Legislation",
+      "title": "Proposal for a Public Procurement Act, COM(2026) 590 final, 2026/0265(COD)",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52026PC0590",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "EU12",
+      "type": "Legislation",
+      "title": "Proposal for a Cloud and AI Development Act, COM(2026) 502 final, 2026/0138(COD)",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52026PC0502",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "EU13",
+      "type": "Other",
+      "title": "EP Legislative Observatory, procedure 2026/0265(COD)",
+      "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2026/0265(COD)",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "EU14",
+      "type": "Other",
+      "title": "EUR-Lex procedure page 2026/0265/COD",
+      "url": "https://eur-lex.europa.eu/procedure/EN/2026_265",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "EU15",
+      "type": "Other",
+      "title": "EP Legislative Observatory, procedure 2026/0138(COD)",
+      "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2026/0138(COD)",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "EU16",
+      "type": "Legislation",
+      "title": "Directive 2014/24/EU, consolidated version of 1 January 2026",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02014L0024-20260101",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "EU17",
+      "type": "Legislation",
+      "title": "Regulation (EU, Euratom) 2023/2841 on cybersecurity at the Union institutions, bodies, offices and agencies",
+      "url": "https://eur-lex.europa.eu/eli/reg/2023/2841/oj",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "EU18",
+      "type": "Policy",
+      "title": "Commission Decision C(2018) 7706 on the Corporate Management Board",
+      "url": "https://commission.europa.eu/system/files/2018-11/commission-decision-corporate-management-board_en.pdf",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "EU19",
+      "type": "Policy",
+      "title": "Communication to the Commission C(2020) 4240 final, Governance in the European Commission",
+      "url": "https://commission.europa.eu/document/download/5faa3c57-4ec3-4b50-8e3e-3688ee394aed_en",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "EU20",
+      "type": "Policy",
+      "title": "Commission, Information technology governance (web page, new address)",
+      "url": "https://commission.europa.eu/about/departments-and-executive-agencies/digital-services/it-governance_en",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "EU21",
+      "type": "Policy",
+      "title": "Commission, Cloud Sovereignty Framework: implementation guidance",
+      "url": "https://commission.europa.eu/document/download/2ad80a48-166f-4c77-a513-80c53ca2a128_en",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "EU22",
+      "type": "Other",
+      "title": "Commission news item of 17 April 2026 on the sovereign cloud tender",
+      "url": "https://commission.europa.eu/news-and-media/news/commission-advances-cloud-sovereignty-through-strategic-procurement-2026-04-17_en",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "EU23",
+      "type": "Other",
+      "title": "Resolution (EU) 2021/1545 of the European Parliament, discharge 2019, Section I - European Parliament",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52021BP1545",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "EU24",
+      "type": "Other",
+      "title": "Resolution (EU) 2022/1687 of the European Parliament, discharge 2020, Section I - European Parliament",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52022BP1687",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "EU25",
+      "type": "Other",
+      "title": "European Parliament, P10_TA(2026)0126, discharge 2024, Section I - European Parliament",
+      "url": "https://data.europarl.europa.eu/distribution/doc/TA-10-2026-0126_en.pdf",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "EU26",
+      "type": "Other",
+      "title": "European Parliament, P10_TA(2026)0127, discharge 2024, European Council and Council",
+      "url": "https://data.europarl.europa.eu/distribution/doc/TA-10-2026-0127_en.pdf",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "EU27",
+      "type": "Other",
+      "title": "European Parliament resolution of 22 January 2026 on European technological sovereignty and digital infrastructure, P10_TA(2026)0022 (recital M: 'open-source first' and 'public money, public code'; para. 12: award criteria where critical dependencies exist)",
+      "url": "https://data.europarl.europa.eu/distribution/doc/TA-10-2026-0022_en.pdf",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "EU28",
+      "type": "Case law",
+      "title": "General Court, Case T-345/03, judgment of 12 March 2008",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62003TJ0345",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "EU29",
+      "type": "Other",
+      "title": "European Ombudsman, decision in case 438/2007/(TN)RT, 10 November 2010 (read through an automated fetch only)",
+      "url": "https://www.ombudsman.europa.eu/en/decision/en/5418",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "EU30",
+      "type": "Audit",
+      "title": "European Court of Auditors, annual report on EU agencies for the financial year 2020, Box 2.1",
+      "url": "https://www.eca.europa.eu/Lists/ECADocuments/AGENCIES_2020/AGENCIES_2020_EN.pdf",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "EU31",
+      "type": "Audit",
+      "title": "European Court of Auditors, Special Report 3/2014 (SIS II)",
+      "url": "https://www.eca.europa.eu/lists/ecadocuments/sr14_03/sr14_03_en.pdf",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "EU32",
+      "type": "Other",
+      "title": "EDPS, decision of 8 March 2024, case 2021-0518",
+      "url": "https://www.edps.europa.eu/system/files/2024-03/24-03-08-edps-investigation-ec-microsoft365_en.pdf",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "EU33",
+      "type": "Other",
+      "title": "EDPS, letter of 11 July 2025 closing the enforcement proceedings in case 2021-0518",
+      "url": "https://www.edps.europa.eu/system/files/2025-07/25-07-11_letter-to-commission_2021-0518_en.pdf",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "EU34",
+      "type": "Case law",
+      "title": "Action brought on 17 May 2024, Case T-262/24, OJ C, C/2024/3925, 1.7.2024",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62024TN0262",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "EU35",
+      "type": "Other",
+      "title": "TED contract award notice 241597-2025 (Commission, inter-institutional licensing agreement 2025, negotiated procedure without prior publication)",
+      "url": "https://ted.europa.eu/en/notice/-/detail/241597-2025",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "EU36",
+      "type": "Other",
+      "title": "TED contract award notice 512995-2025 (Commission, enterprise software framework contract, negotiated procedure without prior publication)",
+      "url": "https://ted.europa.eu/en/notice/-/detail/512995-2025",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "EU37",
+      "type": "Other",
+      "title": "TED contract award notice 793043-2025 (Commission, payroll software licences, negotiated procedure without prior publication)",
+      "url": "https://ted.europa.eu/en/notice/-/detail/793043-2025",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "EU38",
+      "type": "Other",
+      "title": "TED contract award notice 795872-2026 (European Parliament, negotiated procedure under Annex I points 11.1(b)(ii)-(iii) and 11.3)",
+      "url": "https://ted.europa.eu/en/notice/-/detail/795872-2026",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "EU39",
+      "type": "Other",
+      "title": "EP Legislative Train Schedule, Public Procurement Act (updated 13 December 2026)",
+      "url": "https://www.europarl.europa.eu/legislative-train/theme-a-new-plan-for-europe-s-sustainable-prosperity-and-competitiveness/file-public-procurement-act",
+      "consulted": "2026-12-27"
+    }
   ]
 }

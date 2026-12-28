@@ -180,6 +180,12 @@ def main() -> int:
     cands = defaultdict(list)
     for r in review("new_case_candidates.jsonl"):
         cands[r["country_code"]].append(r)
+    pend = defaultdict(list)
+    for r in review("pending_case_candidates.jsonl"):
+        pend[r["country_code"]].append(r)
+    rbod = defaultdict(list)
+    for r in review("regional_bodies.jsonl"):
+        rbod[r["country_code"]].append(r)
 
     if OUT.exists():
         for f in sorted(OUT.rglob("*"), reverse=True):
@@ -234,6 +240,7 @@ def main() -> int:
                         "institutions": idx[c["code"]]["institutions"], "audit_cases": idx[c["code"]]["audit_cases"],
                         "sources": idx[c["code"]]["sources"], "lang": "it", "iso_code": ISO.get(c["code"], c["code"]),
                         "gap_findings": gap_f.get(c["code"], []), "new_case_candidates": cands.get(c["code"], []),
+                        "pending_case_candidates": pend.get(c["code"], []), "regional_bodies": rbod.get(c["code"], []),
                         "resolutions": [x["id"] for x in res if x["target"].startswith(f"jurisdictions/{c['code']}.")]}
         (OUT / "jurisdictions" / f"{c['code']}.json").write_text(json.dumps(rec, ensure_ascii=False, indent=1) + "\n", "utf-8")
 
@@ -248,6 +255,8 @@ def main() -> int:
     jl(OUT / "gap_findings.jsonl", [x for k in sorted(gap_f) for x in gap_f[k]])
     jl(OUT / "resolutions.jsonl", res)
     jl(OUT / "new_case_candidates.jsonl", [x for k in sorted(cands) for x in cands[k]])
+    jl(OUT / "pending_case_candidates.jsonl", [x for k in sorted(pend) for x in pend[k]])
+    jl(OUT / "regional_bodies.jsonl", [x for k in sorted(rbod) for x in rbod[k]])
     texts = translatable(ds, rechecks)
     (OUT / "i18n").mkdir()
     (OUT / "i18n" / "it.json").write_text(json.dumps(texts, ensure_ascii=False, indent=0) + "\n", "utf-8")

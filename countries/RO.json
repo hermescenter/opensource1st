@@ -2,79 +2,398 @@
   "code": "RO",
   "name": "Romania",
   "status": "agent-draft",
-  "last_verified": "2026-12-05",
+  "last_verified": "2026-12-27",
   "categories": [
     "C",
     "D"
   ],
-  "summary": "Romania has no general rule requiring a comparative assessment or open-source priority before buying software. Its main pre-procurement control is the mandatory opinion (aviz) of the Comitetul Tehnico-Economic pentru Societatea Informațională (CTE) at ADR for projects with an IT component above 5 million lei excl. VAT, plus interoperability duties under Law 242/2022. Only Law 242/2022 and the ADR CTE page were read directly; HG 941/2013, HG 824/2023, Law 98/2016 and any 2025 governance act were not opened.",
+  "summary": "No rule in force was identified in Romania that orders a comparison with open-source or already-owned software, or gives them priority, before buying software (a finding on the texts read, not proof of absence). Its pre-procurement control is the binding opinion of the Technical-Economic Committee for the Information Society (CTE) at the digitalisation authority ADR for ICT components above 5 million lei excl. VAT: the file must state whether a similar solution exists, compare options in the feasibility study and show technology neutrality. Contracts for software developed to order must transfer copyright to the buyer (OUG 41/2016 art. 12). Law 119/2026, in force from 3 January 2027, adds a register of public software and licences and reuse between public bodies through ADR; a 2026 bill on public code and reuse-first is pending and is not law.",
   "existing_entry_check": {
-    "verdict": "uncertain",
-    "notes": "Law 242/2022 and the CTE role/5 million lei threshold are confirmed by primary (Law 242/2022) and official ADR text. The ADR page does not itself name HG 824/2023; the 2,000,000 to 5,000,000 lei change is attributed to HG 824/2023 only by press commentary. The current consolidated HG 941/2013 could not be opened, and the existing row's wording 'Law 242/2022: interoperability platform obligations' is accurate (Arts. 11, 17) but omits that Art. 5 sets a reuse principle. No open-source rule found.",
-    "proposed_text": null
+    "verdict": "corrected",
+    "notes": "Nothing in the current row is wrong: HG 941/2013 as amended by HG 824/2023 and Law 242/2022 were read on the official legal portal on 2026-12-27 and say what the row says; the earlier doubt (HG 824/2023 known only from press) is closed. The row is incomplete: it omits the 5,000,000 lei threshold and the content of the CTE file (options comparison in the feasibility study, similar-solution statement, neutrality matrix), the copyright-transfer rule of OUG 41/2016 art. 12, and Law 119/2026 (reuse of public digital resources, in force from 3 January 2027). The proposed text adds them. The 'evidence' cell ('CTE opinion and supporting technical file') stays accurate. Categories were not changed; if bill b429/2026 is adopted the categories will need review. A human decides.",
+    "proposed_text": "Government Decision 941/2013 (amended by 824/2023): binding CTE opinion before procurement for ICT components above 5 million lei, with options comparison and a neutrality matrix; GEO 41/2016 art. 12: copyright transfer for bespoke software; Law 242/2022: interoperability; Law 119/2026 (from 3 January 2027): register and reuse of public software via ADR."
   },
   "instruments": [
     {
-      "id": "RO-L242-2022",
-      "title": "Law on data exchange between IT systems and the National Interoperability Platform (Legea 242/2022)",
-      "citation": "Legea nr. 242 din 20 iulie 2022, M.Of. nr. 752 of 27 July 2022",
-      "type": "statute",
-      "binding": "binding",
-      "status": "in-force",
-      "in_force_from": null,
-      "url": "https://legislatie.just.ro/Public/DetaliiDocumentAfis/257856",
-      "official_language": "ro",
-      "provision": "Art. 5(1)(a): reuse principle (cooperation on common IT solutions, sharing and reuse of solution components); Art. 5(1)(j): no imposition of a specific technology; Art. 5(1)(g): open data. Art. 11 and 17: institutions must use the platform and integrate base registers, and may not ask for data obtainable through it. Art. 17(1)(i): the CTE assists ADR and approves digitisation strategies/projects for interoperability; operating approvals only for systems fully aligned with national identification/authorisation infrastructures. Art. 22(14): CTE may not issue approvals to institutions that do not integrate their base registers; Art. 22(8)-(9): fines of 10,000-25,000 lei. Art. 15(3): the national interoperability framework binds central and local institutions. No explicit open-source rule.",
-      "consulted": "2026-12-05"
-    },
-    {
       "id": "RO-HG941-2013",
-      "title": "Government Decision on organisation and functioning of the CTE, as amended (HG 941/2013, amended by HG 824/2023)",
-      "citation": "Hotărârea Guvernului nr. 941/2013; HG 824/2023 (amendment cited by press, not opened)",
+      "title": "Government Decision on the organisation and functioning of the Technical-Economic Committee for the Information Society (CTE), as amended by HG 222/2020 and HG 824/2023",
+      "citation": "Hotărârea Guvernului nr. 941 din 27 noiembrie 2013, M.Of. nr. 751 din 4 decembrie 2013; amended by HG nr. 222/2020 (M.Of. nr. 255 din 27 martie 2020) and HG nr. 824/2023 (M.Of. nr. 832 din 15 septembrie 2023)",
       "type": "decree",
       "binding": "binding",
       "status": "in-force",
-      "in_force_from": null,
-      "url": "https://www.adr.gov.ro/cte",
+      "in_force_from": "2013-12-04",
+      "url": "https://legislatie.just.ro/Public/DetaliiDocument/153270",
       "official_language": "ro",
-      "provision": "Not read directly; as described on the ADR CTE page: projects with an IT component whose nominal or cumulative value exceeds 5,000,000 lei excl. VAT, funded nationally or from EU funds, must obtain a CTE opinion (aviz). Timing: before launching the procurement procedure (national funds); feasibility study/technical project before the funding application and tender specifications before procurement (EU funds). Technological, technical, functional or economic changes need a new opinion; implementation reports at least every 6 months. The ADR page does not state the article numbers.",
-      "consulted": "2026-12-05"
+      "consulted": "2026-12-27",
+      "provision": "Art. 1(2): the CTE issues *avize conforme* (binding opinions) with *recomandări cu caracter obligatoriu* (mandatory recommendations); art. 1(3): the opinion is part of the procurement file, annexed to the tender specifications (*caiet de sarcini*). Art. 2(g): the CTE upholds *neutralitatea tehnologică* so that no producer or type of technology is favoured. Art. 3(b): it gives its opinion, to ensure interoperability and to remove multiple funding and functional overlaps, on ICT strategies and on the technical documents of projects with an ICT component, from the point of view of cybersecurity, interoperability, functionality, architecture, technologies used, *drepturi de autor* (copyright), open data and reuse of public-sector information; art. 3(d): it also rules on the *oportunitate* of projects started by public institutions as defined by Law 500/2002, national companies and majority state-owned companies, and national research institutes. Art. 4(1): feasibility studies, technical projects and tender specifications need the opinion, against a checklist set by the CTE regulation, (a) before the award procedure starts, for ICT components with a nominal or cumulative value above 5,000,000 lei excl. VAT funded nationally, and (b) before the funding application and before the award procedure, for EU-funded projects above the same value. Art. 4(1^1): solutions must be *cloud nativ* or *cloud ready* and have, where relevant, a data-exchange component under Law 242/2022. Art. 4(1^2) and Annexes 1-2: framework content of the feasibility study for projects with only ICT components, including section 3 (identification of *scenarii/opțiuni tehnico-economice*), section 4 (analysis of each option: financial, economic, cost-benefit or cost-effectiveness, risks) and section 5.1-5.2 (comparison of the options and justified choice of the recommended one). Art. 4(5): any technological, technical, functional-architectural or economic change after the opinion needs a new one. Art. 4^1: negative opinion for central institutions that hold base registers and do not integrate them with the interoperability platform. Art. 5: opinion within 15 working days. Art. 5^1: implementation report at least every 6 months. Art. 9: defence, public order and national security institutions are exempt, except for projects funded from EU structural funds or the Recovery and Resilience Plan in e-government, cybersecurity, information society and interoperability. Threshold history: 2,500,000 lei in the 2013 text, 2,000,000 lei excl. VAT under HG 222/2020, 5,000,000 lei excl. VAT under HG 824/2023. The decision contains no open-source or reuse-first rule and no fine. Read: the consolidated text on the official legal portal page (re-checked 2026-12-28), the 2013 text and HG 222/2020 and HG 824/2023; the ADR PDF (RO5) is a secondary consolidation."
+    },
+    {
+      "id": "RO-CTE-ROF-2026",
+      "title": "Regulation on the organisation and functioning of the CTE (2026 edition) and its annexes",
+      "citation": "Regulament de organizare și funcționare a Comitetului Tehnico-Economic pentru Societatea Informațională, Anexa nr. 1 la Decizia președintelui ADR nr. 531 din 29.09.2026",
+      "type": "regulation",
+      "binding": "binding",
+      "status": "in-force",
+      "in_force_from": null,
+      "url": "https://cdn.prod.website-files.com/68f2a2ddb7cf02d41bca216b/6af5869d7e982d811a64c2bd_Regulament%20CTE_2026.pdf",
+      "official_language": "ro",
+      "consulted": "2026-12-27",
+      "provision": "Adopted under art. 7(4) of HG 941/2013. Art. 22(1): the file sent for opinion contains a cover letter that must state, among other things, whether the project is new or an extension and the *specificarea existenței unei soluții similare și motivarea necesității proiectului* (whether a similar solution exists and why the project is needed); Annex 3 project sheet (asks: is there a similar project managing the same data, is there another project with similar functions); Annex 4 security; Annex 5 interoperability (checklist: cloud ready or cloud native, connection to the national interoperability platform, compliance with the NRRI of Order 21286/2023, question 1.8 'is the use of open standards foreseen', data model as an explicit deliverable, open-data export); Annex 6 *Matricea de neutralitate tehnologică*: a table in which, for each technical requirement of the tender specifications, the applicant names two products or producers (*Varianta 1*, *Varianta II*, with links) that meet it. Art. 12: a technical commission (CTS) examines the file, may issue mandatory recommendations and proposes a reasoned opinion or refusal; changes of specifications or solutions need a new opinion. Art. 24-27: the CTE secretariat has a dedicated interface in the electronic procurement system (SICAP/SEAP) and validates or invalidates award documentation above 5,000,000 lei excl. VAT with ICT procurement codes when the opinion is missing; the flow is described as configurable. Art. 23(3)(l): the secretariat keeps the register of opinions and makes it available to CTE members; the regulation does not provide for publication of opinions. No question on open-source software, licences or reuse of existing code. The date of entry into force is not stated in the copy read (decision dated 29 September 2026)."
     },
     {
       "id": "RO-ADR-CTE",
-      "title": "ADR page on the CTE: submission requirements and annexes",
-      "citation": "Autoritatea pentru Digitalizarea României, adr.gov.ro/cte",
+      "title": "ADR page on the CTE: who must apply, documents, obligations after the opinion",
+      "citation": "Autoritatea pentru Digitalizarea României, adr.gov.ro/cte (page text as of 27 December 2026)",
       "type": "guideline",
       "binding": "soft-law",
       "status": "in-force",
       "in_force_from": null,
       "url": "https://www.adr.gov.ro/cte",
       "official_language": "ro",
-      "provision": "Applicants file by e-mail with a qualified electronic signature: cover letter (name, value, funding, new/extension, security and interoperability, justification), Annexes 3-6 (project sheet, security, interoperability, 'neutrality matrix') and the project documents. The 'neutrality matrix' suggests a technology-neutrality check, but its content was not read.",
-      "consulted": "2026-12-05"
+      "consulted": "2026-12-27",
+      "provision": "Reproduces art. 3-4 of HG 941/2013 (5,000,000 lei excl. VAT threshold, timing for national and EU funds), the composition of the CTE (ADR president as chair, General Secretariat of the Government, seven ministries, the Romanian Intelligence Service, the Special Telecommunications Service, the public procurement agency ANAP, the cybersecurity directorate, the Recovery Plan coordinator) and the list of documents of art. 22 of the regulation. Links the consolidated HG 941/2013, the 2026 regulation, Annexes 3-7 and the list of procurement (CPV) codes treated as ICT. No list of opinions issued is published on the page."
+    },
+    {
+      "id": "RO-OUG41-2016",
+      "title": "Emergency Ordinance on simplification measures in public administration, art. 12 (copyright in software developed to order)",
+      "citation": "Ordonanța de urgență a Guvernului nr. 41 din 28 iunie 2016, M.Of. nr. 490 din 30 iunie 2016, approved by Legea nr. 179/2017; art. 12(1) as amended by Legea nr. 9/2023 (M.Of. nr. 14 din 5 ianuarie 2023), in force in that wording from 4 July 2023",
+      "type": "statute",
+      "binding": "binding",
+      "status": "in-force",
+      "in_force_from": "2016-06-30",
+      "url": "https://legislatie.just.ro/Public/DetaliiDocument/179586",
+      "official_language": "ro",
+      "consulted": "2026-12-27",
+      "provision": "Art. 12(1): public institutions, central and local specialised bodies of public administration and private legal persons with public-utility status or authorised to provide a public service must state explicitly, in the tender specifications and contracts of procurement procedures that include *dezvoltări de programe informatice la solicitarea instituției* (software developed to order), that all *drepturile patrimoniale de autor* (economic copyright) in all works created by the contractor for the delivered product or service are transferred to the contracting authority. Art. 12(2): the procurement agency ANAP was to approve instructions on these specifications and contracts within 60 days. Art. 12(3): for files submitted to it, the CTE checks that the clause is present. The 2016 wording covered only central institutions; Law 9/2023 extended it to local administration. The article secures ownership (an anti-lock-in clause); it does not order publication of the code, reuse or a comparison of alternatives."
+    },
+    {
+      "id": "RO-L119-2026",
+      "title": "Law on the register and administration of public digital infrastructure and the National Platform of Public Digital Infrastructure (PNIDP)",
+      "citation": "Legea nr. 119 din 3 iulie 2026, M.Of. nr. 550 din 3 iulie 2026; enters into force 6 months after publication (art. 25(1))",
+      "type": "statute",
+      "binding": "binding",
+      "status": "not-yet-in-force",
+      "in_force_from": "2027-01-03",
+      "url": "https://legislatie.just.ro/Public/DetaliiDocument/312019",
+      "official_language": "ro",
+      "consulted": "2026-12-27",
+      "provision": "Not in force on the date consulted; commencement 3 January 2027, implementing rules due within 60 days after that (art. 25). Scope: central and local authorities and institutions and entities under them; defence, public order and national security bodies and classified systems are excluded (art. 1). Art. 2(h): *resurse digitale publice* include software applications, databases, licences and source code. Art. 6(1): all resources are registered in the PNIDP, run by ADR, within 6 months of commencement; art. 6(4): modernisation of resources not registered may not be financed or procured. Art. 8(2): specialised registers, among them applications and platforms (e), software licences (f) and public digital projects (h). Art. 11(3): unused and available software licences are redistributed between public entities with the binding opinion of ADR, unless law or contract forbids it. Art. 19(1): applications, platforms and other resources developed or financed from public funds and capable of reuse are made available to other public entities; art. 19(2)-(4): the interested entity applies to the holder, which makes a preliminary assessment within 15 days and asks ADR for a binding opinion (15 days); on a favourable opinion the applicant gets access to source code, APIs, technical documentation and installation packages; art. 19(5): reasoned refusal by decision of the ADR president (technical impossibility, legal or contractual limits, cybersecurity risk, temporary unavailability or other similar objective reasons). Art. 22: yearly compliance report published by ADR on its site and sent to the specialised committees of Parliament by 15 March. Art. 24: fines of 5,000-10,000 lei for breach of art. 6(1)-(3), 12(2), 16(4) and 19(1). The law creates reuse between public bodies on request; it does not oblige a buyer to check existing solutions before procurement and does not mention open-source licences."
+    },
+    {
+      "id": "RO-L242-2022",
+      "title": "Law on data exchange between IT systems and the National Interoperability Platform",
+      "citation": "Legea nr. 242 din 20 iulie 2022, M.Of. nr. 752 din 27 iulie 2022",
+      "type": "statute",
+      "binding": "binding",
+      "status": "in-force",
+      "in_force_from": "2022-07-30",
+      "url": "https://legislatie.just.ro/Public/DetaliiDocumentAfis/257856",
+      "official_language": "ro",
+      "consulted": "2026-12-27",
+      "provision": "Art. 5(1) lists the principles to be respected in using the reference norms for interoperability (NRRI): (a) *principiul reutilizării*: institutions cooperate on common IT solutions, share and reuse components of solutions and examine existing products, services, specifications, standards, tools and components in order to reuse them; (g) open data; (h)(ii) the information-preservation principles apply when planning, designing, procuring and running IT systems; (j) *neutralitate și adaptabilitate*: define services by functional requirements, do not impose a technology or product, and make sure systems allow easy transfer of data to other systems. Art. 5(2): public authorities and institutions have the obligation to respect at least these principles when they develop IT systems (a duty stated in general terms, with no procedure and no specific sanction attached in art. 22). Art. 11 and art. 17(2): institutions must use the platform and may not ask citizens for data available through it. Art. 15(2)-(3): the NRRI, approved by order of the minister (Order 21286/2023), are mandatory for central and local administration. Art. 17(1)(i): the CTE gives operating opinions only to systems aligned with the national identification infrastructures. Art. 18(1): private suppliers of IT services or solutions to public bodies must give the beneficiaries continuous access, through standard REST API interfaces with documentation, to the databases used by the applications they manage (fine 20,000-40,000 lei, art. 22(7)). Art. 22(8)-(9): fines of 10,000-25,000 lei; art. 22(14): no CTE opinion for holders of base registers that do not integrate them. No open-source rule and no pre-purchase procedure. No amendment is shown on the portal on the date consulted. The law has no commencement clause; the date given is the third day after publication under the general rule."
+    },
+    {
+      "id": "RO-OUG89-2022",
+      "title": "Emergency Ordinance on cloud infrastructures and services used by public authorities (government cloud platform, cloud first)",
+      "citation": "Ordonanța de urgență a Guvernului nr. 89 din 27 iunie 2022, M.Of. nr. 638 din 28 iunie 2022, approved with amendments by Legea nr. 180/2023; amended by OUG nr. 130/2023 and OUG nr. 34/2026 (M.Of. nr. 376 din 5 mai 2026)",
+      "type": "statute",
+      "binding": "binding-central-only",
+      "status": "in-force",
+      "in_force_from": "2022-06-28",
+      "url": "https://legislatie.just.ro/Public/DetaliiDocument/256832",
+      "official_language": "ro",
+      "consulted": "2026-12-27",
+      "provision": "Art. 1(7): IT systems of central authorities and institutions are developed so that they can migrate to, or interconnect with, the government cloud platform; art. 1(8): central administration must migrate its electronic public services to the government private cloud. Art. 2(d): *cloud first* means considering the cloud before all other technologies for a new project or a technological update. Art. 4(5)-(6): an authority that considers a system should not use a cloud solution sends a reasoned request to the CTE, which issues a reasoned binding opinion on the exemption or refuses. Art. 8: the cloud-first policy is approved by government decision. Art. 10(2): software bought for the platform is private property of the State under the conditions of art. 12 of OUG 41/2016. Art. 13(3)(c): cloud infrastructures other than the government private cloud must provide interconnectivity between providers so that databases can be migrated and *captivitatea utilizatorilor* (lock-in of users) is avoided. Not applicable to IT systems of defence, public order and national security authorities, nor to those of the public authorities in Title III, chapters I, II and VI of the Constitution, except systems providing electronic public services, which interconnect with the government private cloud (art. 1(12)). OUG 34/2026 only adds art. 10(12^1), allowing the special telecommunications service (STS) to conclude the framework agreements and subsequent contracts of art. 10(11)-(12) before the government agreements of art. 3(5^1); it does not concern pre-purchase evaluation."
+    },
+    {
+      "id": "RO-HG112-2023",
+      "title": "Government Decision approving the Governance Guide of the government cloud platform (cloud-first policy)",
+      "citation": "Hotărârea Guvernului nr. 112 din 8 februarie 2023, M.Of. nr. 118 din 10 februarie 2023",
+      "type": "decree",
+      "binding": "binding-central-only",
+      "status": "in-force",
+      "in_force_from": "2023-02-10",
+      "url": "https://legislatie.just.ro/Public/DetaliiDocument/264731",
+      "official_language": "ro",
+      "consulted": "2026-12-27",
+      "provision": "Art. 42: the *politica cloud first* makes cloud services the priority technology; users take the platform as first option for new applications; when planning ICT investments they must give priority to cloud-native or cloud-ready options and obtain the CTE opinion under HG 941/2013; all applications developed by central authorities with public funds are cloud ready or cloud native. Art. 43(1): new applications outside the platform are allowed only with a favourable CTE opinion issued on clear technical-economic criteria. Art. 1(3): products, applications and services under an open-source licence used in the government private cloud and the API gateway are not treated as national-interest infrastructure under Law 163/2021, and their purchase, supply and use there requires the prior binding opinion of ADR. Art. 2(1)(l): definition of *licență cu sursă deschisă*. Art. 38(10): ADR sets data portability, recovery and deletion procedures. Read as published; later amendments not checked."
+    },
+    {
+      "id": "RO-L98-2016",
+      "title": "Public Procurement Law: preliminary market consultation and technical specifications",
+      "citation": "Legea nr. 98 din 19 mai 2016 privind achizițiile publice, M.Of. nr. 390 din 23 mai 2016, consolidated text (latest amendments shown: OUG nr. 52/2024, Legea nr. 283/2024)",
+      "type": "statute",
+      "binding": "binding",
+      "status": "in-force",
+      "in_force_from": "2016-05-26",
+      "url": "https://legislatie.just.ro/Public/DetaliiDocument/178667",
+      "official_language": "ro",
+      "consulted": "2026-12-27",
+      "provision": "Art. 139(1): before starting the award procedure the contracting authority *are dreptul* (has the right, not the duty) to consult the market, announcing it in the electronic procurement system (SEAP); art. 139(2)-(3): experts, authorities and economic operators may be invited and their advice used if competition, non-discrimination and transparency are not distorted. Art. 140: measures when a candidate took part in the preparation, justified in the procedure report. Art. 155(3): the technical specifications may state whether transfer of intellectual property rights is required; art. 155(6): equal access. Art. 156(1): specifications by performance or functional requirements or by reference to standards with 'or equivalent'; art. 156(2)-(3): no producer, origin, process, trade mark or patent unless justified by the subject, and then with 'or equivalent'. Transposes art. 40-42 of Directive 2014/24/EU. No software-specific rule."
+    },
+    {
+      "id": "RO-HG395-2016",
+      "title": "Implementing rules of the Public Procurement Law: contracting strategy and market consultation",
+      "citation": "Norme metodologice aprobate prin Hotărârea Guvernului nr. 395 din 2 iunie 2016, M.Of. nr. 423 din 6 iunie 2016, consolidated text (latest amendment shown: OUG nr. 7/2026)",
+      "type": "decree",
+      "binding": "binding",
+      "status": "in-force",
+      "in_force_from": "2016-06-06",
+      "url": "https://legislatie.just.ro/Public/DetaliiDocumentAfis/307053",
+      "official_language": "ro",
+      "consulted": "2026-12-27",
+      "provision": "Art. 9(2)-(3): for every procedure at or above the thresholds of art. 7(5) of the Law the authority writes a *strategie de contractare* documenting the planning decisions: relation between subject, constraints and complexity and the resources available, procedure chosen, contract type, risk allocation, justification of the estimated value and of the choice not to divide into lots, award criteria. Art. 18(1): the authority *poate* (may) run a market consultation in the planning stage, by a notice in SEAP, when it wants to buy products, services or works of high technical, financial or contractual complexity or from fields of rapid technological progress; art. 18(2): content of the notice. Art. 19(5): the result of the consultation must be published in SEAP no later than the start of the award procedure. No duty to compare existing, reusable or open-source solutions."
+    },
+    {
+      "id": "RO-HG908-2017",
+      "title": "National Interoperability Framework (CNI)",
+      "citation": "Hotărârea Guvernului nr. 908 din 14 decembrie 2017 pentru aprobarea Cadrului Național de Interoperabilitate, M.Of. nr. 1031 din 28 decembrie 2017",
+      "type": "decree",
+      "binding": "policy",
+      "status": "in-force",
+      "in_force_from": "2017-12-28",
+      "url": "https://legislatie.just.ro/Public/DetaliiDocument/196232",
+      "official_language": "ro",
+      "consulted": "2026-12-27",
+      "provision": "Annex, basic principle 10 *Reutilizarea*: reuse means that an administration facing a specific problem seeks to benefit from earlier efforts by reviewing the available solutions, assessing their usefulness and deciding to apply solutions proven elsewhere; administrations are encouraged to reuse and share solutions, data and information and to cooperate on common solutions (a description of the principle, with no procedure or duty to document the review); principle 11 *Neutralitate și adaptabilitate tehnologică*: focus on functional requirements and avoid imposing a technology or product; section 5.2 *Specificații deschise și reutilizabile*: open specifications are licensed so that both commercial software and open-source solutions can implement them; their use is encouraged, and administrations creating public services must favour them, because the resulting software can be shared and reused (other specifications may be used where open ones do not meet interoperability needs); the glossary defines open-source software by reference to the Open Source Definition. Wording of encouragement, no procedure and no sanction. Law 242/2022 art. 16(2) refers to it for the levels of interoperability."
+    },
+    {
+      "id": "RO-MCID-21286-2023",
+      "title": "Reference norms for interoperability in ICT (NRRI)",
+      "citation": "Ordinul ministrului cercetării, inovării și digitalizării nr. 21.286 din 26 octombrie 2023, M.Of. nr. 1000 din 3 noiembrie 2023 (annex in M.Of. nr. 1000 bis)",
+      "type": "regulation",
+      "binding": "binding",
+      "status": "in-force",
+      "in_force_from": "2023-11-03",
+      "url": "https://legislatie.just.ro/Public/DetaliiDocument/275976",
+      "official_language": "ro",
+      "consulted": "2026-12-27",
+      "provision": "Approves the NRRI required by art. 15(2) of Law 242/2022, mandatory for central and local administration (art. 15(3) of the Law) and used as a criterion in the CTE interoperability annex. Only the two articles of the order were read: the annex with the norms is published in M.Of. 1000 bis and its text is not on the portal page, so the content of the norms (including any reuse or open-standards rule) was not read."
+    },
+    {
+      "id": "RO-B429-2026",
+      "title": "Bill on open source code and the reuse of digital solutions and components in the public sector (not adopted)",
+      "citation": "Propunere legislativă privind codul sursă deschis și reutilizarea soluțiilor și componentelor digitale în sectorul public, Senat, b429 din 30.06.2026; unfavourable opinion of the Economic and Social Council nr. 5155 din 29.07.2026",
+      "type": "other",
+      "binding": "binding",
+      "status": "pending",
+      "in_force_from": null,
+      "url": "https://www.senat.ro/PAGINI/OPINII/2026/7/1/74c7915b-54c6-4510-b564-db5973e33bec/propunere-lege-cod-sursa.PDF",
+      "official_language": "ro",
+      "consulted": "2026-12-27",
+      "provision": "A bill, not law; its parliamentary stage on the date consulted could not be established. As tabled: art. 3(a)-(b) and (e): publication of source code as the rule, *reutilizarea cu prioritate* (reuse first) and prevention of technological dependence on suppliers; art. 4-6: an Office for Public Code and Software Reuse inside ADR, a National Repository of Public Code (DNCP) and a National Reuse Catalogue; art. 11-12: source code of solutions developed in-house or to order with public funds is published in the DNCP, at the latest at final acceptance, under open-source licences; art. 14: exceptions approved by order of the ADR president, for a fixed term, reviewed yearly; art. 15-16: duty to reuse existing solutions first and, before starting a procurement that includes software development, to check the Reuse Catalogue and to reuse an adequate solution unless non-use is justified in writing; art. 17-20: mandatory contract clauses on intellectual property, hand-over, data portability, migration and exit; art. 26: yearly public report; art. 27: fines of 5,000-100,000 lei, among others for approving award documentation without the catalogue check; art. 30: commencement 30 days after publication. Standard commercial software licensed as such is outside the publication duty (art. 1(3)). The Economic and Social Council gave an unfavourable (advisory) opinion: disproportionate duties, no impact analysis, effects on innovation, costs and security. The text was read from the text layer of the scanned PDF on the Senate site, which contains character-recognition errors."
+    },
+    {
+      "id": "RO-SENAT-H162-2026",
+      "title": "Senate Decision on the Commission Communication on European technological sovereignty and the EU open source strategy",
+      "citation": "Hotărârea Senatului nr. 162 din 16 noiembrie 2026 referitoare la COM(2026) 503 final, M.Of. nr. 961 din 18 noiembrie 2026",
+      "type": "policy",
+      "binding": "policy",
+      "status": "in-force",
+      "in_force_from": "2026-11-18",
+      "url": "https://legislatie.just.ro/Public/DetaliiDocument/316318",
+      "official_language": "ro",
+      "consulted": "2026-12-27",
+      "provision": "A parliamentary opinion sent to the EU institutions, not a rule for buyers. Art. 1 pt. 2(b): technological sovereignty means above all the capacity of the administration to control and understand the architecture of its solutions, to ensure data portability and to change supplier or technology without disproportionate cost and risk; pt. 2(c): administrations should be contributors to and managers of reusable digital assets; pt. 2(d): the *open source first* principle must be applied proportionately, on a multidimensional set of criteria including security, interoperability, portability, total cost of ownership and the risk of vendor lock-in; pt. 3: sovereignty and migration requirements proportionate to risk, taking existing contracts and investments into account."
+    },
+    {
+      "id": "RO-MJ-1554-2024",
+      "title": "Norms on the technical approval of software developed by court IT staff (sector rule, justice)",
+      "citation": "Norme din 2 iulie 2024 aprobate prin Ordinul ministrului justiției nr. 1.554/C din 2 iulie 2024, M.Of. nr. 764 din 5 august 2024",
+      "type": "regulation",
+      "binding": "binding-central-only",
+      "status": "in-force",
+      "in_force_from": "2024-08-05",
+      "url": "https://legislatie.just.ro/Public/DetaliiDocument/286525",
+      "official_language": "ro",
+      "consulted": "2026-12-27",
+      "provision": "Sector rule for software written in-house by IT specialists of the courts, not for purchases. Pt. 4.5: development, testing and maintenance use licensed commercial off-the-shelf products or open-source products, as the case may be; applications are developed, as far as possible, following the *share and reuse* and once-only principles and the cloud-native concept; pt. 4.3.1: the documentation lists the licensed and open-source products used; Annex A.3 (licence for the use of applications in the judicial system), section VI: the author must present the product and all source components in a repository permanently accessible to the beneficiary and respect the redistribution terms of open-source components. Only these passages were read, not the whole norms."
     }
   ],
   "analysis": {
-    "scope_and_addressees": "Public institutions (central and local) carrying out projects with an IT component above 5 million lei excl. VAT, national or EU funded (ADR page). Law 242/2022 binds institutions holding base registers or exchanging data and, via the national interoperability framework, central and local institutions (Art. 15(3)).",
-    "core_obligation": "Obtain the CTE opinion before the procurement procedure (or before the funding application for EU funds) on the project documentation, including interoperability and security descriptions. There is no step requiring a comparative assessment of existing or open-source solutions in the texts read; the reuse principle in Law 242/2022 Art. 5 is a principle rather than a procedure.",
-    "binding_force": "Law 242/2022 is a statute with fines (Art. 22). The CTE opinion is binding according to the older 2013 explanatory note (secondary, press-hosted) and ADR practice; the consequence of proceeding without it was not verified.",
-    "justification_and_exceptions": "Not identified in texts read. The ADR submission requires a justification of the project and security/interoperability descriptions; exemptions (e.g. classified systems) were not checked.",
-    "oversight_and_enforcement": "CTE, chaired by the ADR president with ministries and security bodies, reviews documents, checks duplicate funding and overlapping functions, and receives six-monthly implementation reports. Published opinions or audit reports were not identified.",
-    "interplay_with_procurement_law": "Legea 98/2016 (transposing Directive 2014/24/EU) was not opened in this pass, so its treatment of preliminary market consultation and technical specifications is unverified. The CTE gate is placed before launching procurement. OUG 89/2025: not verified; no 2025-2026 governance act was confirmed.",
-    "regional_and_local_level": "Local authorities are within the interoperability framework (Law 242/2022 Art. 15(3)) and the CTE threshold applies by value, not by level. No separate local rules identified.",
-    "practice_and_evidence": "ADR publishes CTE documents (opinions and files); content not reviewed. No evidence on how often alternatives or open-source options are considered. Absence of evidence is a research gap."
+    "scope_and_addressees": "The CTE opinion (HG 941/2013 art. 3-4) concerns projects with an ICT component above 5,000,000 lei excl. VAT, funded nationally or from EU funds, started by public institutions as defined by Law 500/2002 on public finance, by national companies and majority state-owned companies and by national research institutes. Defence, public order and national security institutions are exempt except for EU-funded e-government, cybersecurity and interoperability projects (art. 9). Whether local authorities, whose budgets fall under a different law, are inside the definition was not verified: the ADR project sheet repeats the Law 500/2002 wording and the regulation lets the secretariat ask ADR's legal unit whether an organisation is covered.\n\nOther rules have a wider reach. Art. 12 of OUG 41/2016 (copyright transfer) binds public institutions, central and local administration and private bodies providing a public service. Law 242/2022 and its reference norms bind central and local administration. Law 119/2026, in force from 3 January 2027, covers central and local authorities and entities under them, without defence and security bodies. The cloud-first rules (OUG 89/2022, HG 112/2023) bind central administration.",
+    "core_obligation": "In force today: before the award procedure (and, for EU funds, before the funding application) the buyer obtains the binding CTE opinion on the feasibility study, technical project and tender specifications. The file must say whether a similar solution exists and why the project is needed, state similar projects in the project sheet, answer an interoperability checklist and include a technology-neutrality matrix naming two products that meet each requirement. For projects with only ICT components the feasibility study follows a framework that requires several technical-economic options, their analysis and a justified choice (HG 941/2013 Annex 1, sections 3-5). Solutions must be cloud native or cloud ready; central bodies consider the government cloud first and need a CTE opinion to stay outside it. Contracts for software developed to order must transfer all economic copyright to the buyer (OUG 41/2016 art. 12).\n\nNone of these texts orders a comparison with open-source software or with solutions already owned by another administration, and none gives open source or reuse priority. The reuse principle of Law 242/2022 art. 5 is a principle that authorities must respect when they develop IT systems (art. 5(2)), but the law sets no procedure for it, does not require a documented check of existing solutions and attaches no fine to it; in the National Interoperability Framework reuse is only encouraged. From 3 January 2027 Law 119/2026 adds a register of public applications, licences and projects, a ban on financing the modernisation of unregistered resources, redistribution of unused licences and reuse of publicly funded applications on request with an ADR opinion (art. 6, 11, 19). A bill tabled in the Senate in June 2026 (b429) would introduce publication of publicly funded code, a reuse catalogue and a mandatory catalogue check before procuring software development; it is not law.",
+    "binding_force": "HG 941/2013 is a binding government decision: the opinion is an *aviz conform* with mandatory recommendations and belongs to the procurement file as an annex to the tender specifications (art. 1(2)-(3)). The decision sets no fine; the practical consequence described in the CTE regulation is that the secretariat invalidates, in the electronic procurement system, award documentation above the threshold that lacks the opinion (art. 26-27), a flow the regulation calls configurable. The legal effect of a contract awarded without the opinion was not found in the texts read.\n\nOUG 41/2016 art. 12 is binding but carries no sanction of its own in the article; the CTE checks it for the files it sees. Law 242/2022 has fines (art. 22), including 20,000-40,000 lei for suppliers that do not give API access to the databases of applications they run for public bodies. Law 119/2026 will have fines of 5,000-10,000 lei (art. 24). The National Interoperability Framework and the Senate decision of November 2026 are policy texts.",
+    "justification_and_exceptions": "Comply-or-explain elements exist only inside the CTE procedure: the statement on similar solutions and the necessity of the project, the reasoned request not to use a cloud solution (OUG 89/2022 art. 4(5)-(6); HG 112/2023 art. 43), and the reasoned opinion or refusal of the CTE. Exemptions: projects at or below 5,000,000 lei excl. VAT; defence, public order and national security institutions (HG 941/2013 art. 9, with the EU-funds exception); systems outside the cloud ordinance (defence, public order, national security and certain constitutional authorities, OUG 89/2022 art. 1(12)).\n\nUnder Law 119/2026 a request to reuse another body's application can be refused by reasoned decision of the ADR president for technical impossibility, legal or contractual limits, cybersecurity risk or temporary unavailability (art. 19(5)). The pending bill b429 would require a written justification for not reusing a catalogued solution and time-limited exceptions from publication approved by ADR.",
+    "oversight_and_enforcement": "The CTE sits under ADR and is chaired by its president; members are named by the General Secretariat of the Government, seven ministries, the Romanian Intelligence Service, the Special Telecommunications Service, the procurement agency ANAP and the cybersecurity directorate (HG 941/2013 art. 6). A technical commission examines each file. Holders of an opinion report on implementation at least every 6 months (art. 5^1). ADR finds and fines breaches of Law 242/2022 and, from 2027, of Law 119/2026, and will publish a yearly compliance report sent to Parliament (Law 119/2026 art. 22).\n\nOpinions are kept in a register for CTE members; neither the regulation nor the ADR page provides for their publication. No decision of the procurement review body or of a court applying the CTE rules or art. 12 of OUG 41/2016 was found; court and review-body databases were not searched directly. The Court of Accounts audited the health-insurance IT platform in 2025 (dependence on the service provider, support licences expired from 2017, components contracted without impact analysis); this rests on the reading recorded in the project's audit observatory (scanned report read by OCR on 2026-12-24), not re-read here because the Court's site refused this client. A 2018 study of the Competition Council on lock-in in public purchases of bespoke software and a 2024 inquiry into single-licence holders are known from press only: the authority's site did not answer.",
+    "interplay_with_procurement_law": "Law 98/2016 transposes art. 40 of Directive 2014/24/EU as an option: the authority has the right to consult the market before the procedure (art. 139), with safeguards when a consulted operator later bids (art. 140). The implementing rules allow the consultation for complex purchases or fields of rapid technological progress and require the result to be published in the electronic procurement system before the procedure starts (HG 395/2016 art. 18-19). Technical specifications follow art. 42 of the Directive: functional or performance requirements or standards with 'or equivalent', no brands unless justified (art. 155-156); they may require transfer of intellectual property rights (art. 155(3)), which OUG 41/2016 art. 12 makes mandatory for software developed to order.\n\nThe CTE gate sits before the procurement: the opinion is annexed to the tender specifications and checked through the procurement system. For procedures above the thresholds the authority also writes a contracting strategy justifying its planning choices (HG 395/2016 art. 9); it has no item on existing or open-source alternatives. The neutrality matrix of the CTE file is the software-specific tool that applies the 'no brand' rule.",
+    "regional_and_local_level": "Romania is a unitary state: counties, municipalities and communes have no legislative power over procurement or digital government, and the national texts apply to them (OUG 41/2016 art. 12 since 2023, Law 242/2022, Law 98/2016, Law 119/2026 from 2027). The cloud-first duty is limited to central administration.\n\nNo county or city rule, strategy or council resolution on open source, software reuse or pre-purchase software evaluation was identified. Searched: web searches in Romanian for council decisions and digital strategies mentioning open source for Bucharest, Cluj-Napoca, Iași, Timișoara and Oradea, and the full-text search of the national legal portal (which does not hold local acts). Local official gazettes (*Monitorul Oficial Local*) of individual municipalities were not searched one by one, so this is a research gap, not a negative finding. A secondary source (the EU Open Source Observatory factsheet 2025) reports open-source participatory-budgeting platforms in some municipalities, which is practice, not a rule.",
+    "practice_and_evidence": "Published comparative assessments or non-reuse justifications were not found. The CTE files (feasibility study with options, similar-solution statement, neutrality matrix) are not published by ADR, and the opinions are kept in an internal register. Market-consultation results must be published in the electronic procurement system, but its consultation section was not examined and no software example with a stable address was retrieved. ADR publishes on its CTE page only the rules and forms; its site map shows no page with opinions or CTE activity reports.\n\nSigns of practice: a 2023 funding guide of the health ministry for the health-insurance platform, published in the official journal, states that solutions financed by the Recovery Plan are to follow the Recovery Regulation and the European Interoperability Framework, which it reads as pointing to open-source solutions and reuse; the national open-data portal runs on open-source software (secondary source). The Court of Accounts' 2025 audit of the health-insurance platform (see the audit observatory) documents dependence on the service provider and expired support licences and makes no comparison with open-source or alternative products (as recorded in the audit observatory). Absence of evidence here is a research gap."
   },
   "open_questions": [
-    "Read the consolidated HG 941/2013 and HG 824/2023 on legislatie.just.ro (articles, threshold, effect of a negative opinion).",
-    "Read Legea 98/2016 on preliminary market consultation and technical specifications, and check for Romanian rules on open-source or reuse.",
-    "Verify whether OUG 89/2025 or another 2025-2026 act changed the ADR/CTE framework (ADR reorganisation, thresholds).",
-    "Examine the 'neutrality matrix' annex and published CTE opinions for any comparison or reuse check.",
-    "Confirm the effect of the RO2 ADR press page (not opened)."
+    "Stage of bill b429/2026 (open source code and reuse in the public sector): the Senate bill search (senat.ro/legis/lista.aspx with number b429 and year 2026) returned the default list instead of the bill file, and web searches found only the text and the opinion of the Economic and Social Council. Check the Senate and Chamber of Deputies bill trackers by hand; also read the explanatory memorandum and the Legislative Council and Government opinions.",
+    "Law 119/2026 enters into force on 3 January 2027: check the implementing rules (due within 60 days), the joint order on institutional cooperation (art. 3(5)) and the first registers; re-verify the status then.",
+    "Are local authorities bound to ask for the CTE opinion? HG 941/2013 art. 3(d) refers to public institutions 'as defined by Law 500/2002'; Law 500/2002 and the local public finance law were not opened in this pass.",
+    "ANAP instructions required by OUG 41/2016 art. 12(2) on specifications and contracts for software developed to order: not found. Tried the full-text search of the official legal portal (no result) and anap.gov.ro (connection timed out from this server on 2026-12-27).",
+    "Competition Council study of May 2018 on the lock-in effect in public procurement of bespoke software and its 2024 inquiry into single software-licence holders: known only from press; consiliulconcurentei.ro timed out from this server on 2026-12-27 (curl and WebFetch). Read the official texts and check for follow-up recommendations.",
+    "Court of Accounts reports on IT systems (health-insurance platform 2025, finance ministry systems 2025): curteadeconturi.ro returned HTTP 403 (Cloudflare) to this client on 2026-12-27; the 2025 platform audit was read by the audit observatory with a browser and OCR on 2026-12-24. Not re-read here.",
+    "Content of the reference norms for interoperability (annex to Order 21286/2023, M.Of. 1000 bis): the portal page gives only the order; the annex was not read.",
+    "Decisions of the procurement review body (CNSC) and of the courts of appeal on a missing or negative CTE opinion, on the neutrality matrix or on OUG 41/2016 art. 12: not searched in the official databases (cnsc.ro, the courts portal); one web search returned nothing relevant.",
+    "Published practice: examine the market-consultation section of the electronic procurement system (e-licitatie.ro, a script-driven application not readable with the tools allowed in this pass) for software consultations and their published results; ask ADR whether CTE opinions or statistics are public.",
+    "The date of entry into force of the 2026 CTE regulation (ADR president's Decision 531 of 29.09.2026) and the president's decision listing the ICT procurement codes were not found as published acts.",
+    "Sub-national level: local official gazettes of the large municipalities and county councils were not searched one by one for digital strategies mentioning open source or reuse.",
+    "HG 112/2023 and Law 98/2016: amendments after the versions read (HG 112/2023 as published; Law 98/2016 consolidated to Law 283/2024) were not checked individually."
   ],
-  "confidence": "low",
+  "confidence": "medium",
   "sources": [
     "RO1",
+    "RO2",
     "RO3"
   ],
-  "new_sources": []
+  "new_sources": [
+    {
+      "id": "RO4",
+      "type": "Legislation",
+      "title": "HG 941/2013 on the CTE - official legal portal (text as published, M.Of. 751/4.12.2013)",
+      "url": "https://legislatie.just.ro/Public/DetaliiDocument/153270",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "RO5",
+      "type": "Legislation",
+      "title": "HG 941/2013 consolidated to 15 September 2023 (commercial consolidation published by ADR on its CTE page)",
+      "url": "https://cdn.prod.website-files.com/68f2a2ddb7cf02d41bca216b/68fd16702d47fcfeb98dfbac_cte-HG-941_2013_modif-si-compl.pdf",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "RO6",
+      "type": "Legislation",
+      "title": "HG 824/2023 amending HG 941/2013 - official legal portal (M.Of. 832/15.9.2023)",
+      "url": "https://legislatie.just.ro/Public/DetaliiDocument/274486",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "RO7",
+      "type": "Legislation",
+      "title": "HG 222/2020 amending HG 941/2013 - official legal portal (M.Of. 255/27.3.2020)",
+      "url": "https://legislatie.just.ro/Public/DetaliiDocument/224454",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "RO8",
+      "type": "Official guidance",
+      "title": "CTE regulation 2026 (Annex 1 to ADR president's Decision 531/29.09.2026), PDF published by ADR",
+      "url": "https://cdn.prod.website-files.com/68f2a2ddb7cf02d41bca216b/6af5869d7e982d811a64c2bd_Regulament%20CTE_2026.pdf",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "RO9",
+      "type": "Official guidance",
+      "title": "CTE Annex 6 - technology neutrality matrix (form published by ADR)",
+      "url": "https://cdn.prod.website-files.com/68f2a2ddb7cf02d41bca216b/68fd140bdf50a4886128cbcb_cte-Anexa-nr-6-Matrice-de-neutralitate.docx",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "RO10",
+      "type": "Official guidance",
+      "title": "CTE Annex 3 - project sheet (form published by ADR)",
+      "url": "https://cdn.prod.website-files.com/68f2a2ddb7cf02d41bca216b/68fd140b5b27e8f58bd052df_cte-Anexa-nr-3-Fisa-de-proiect.docx",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "RO11",
+      "type": "Legislation",
+      "title": "OUG 41/2016 on simplification measures, consolidated - official legal portal",
+      "url": "https://legislatie.just.ro/Public/DetaliiDocument/179586",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "RO12",
+      "type": "Legislation",
+      "title": "Legea 119/2026 on public digital infrastructure and the PNIDP - official legal portal (M.Of. 550/3.7.2026)",
+      "url": "https://legislatie.just.ro/Public/DetaliiDocument/312019",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "RO13",
+      "type": "Legislation",
+      "title": "OUG 89/2022 on cloud infrastructures and services, consolidated - official legal portal",
+      "url": "https://legislatie.just.ro/Public/DetaliiDocument/256832",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "RO14",
+      "type": "Legislation",
+      "title": "OUG 34/2026 completing art. 10 of OUG 89/2022 - official legal portal (M.Of. 376/5.5.2026)",
+      "url": "https://legislatie.just.ro/Public/DetaliiDocument/310253",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "RO15",
+      "type": "Legislation",
+      "title": "HG 112/2023 Governance Guide of the government cloud platform - official legal portal",
+      "url": "https://legislatie.just.ro/Public/DetaliiDocument/264731",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "RO16",
+      "type": "Legislation",
+      "title": "Legea 98/2016 on public procurement, consolidated - official legal portal",
+      "url": "https://legislatie.just.ro/Public/DetaliiDocument/178667",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "RO17",
+      "type": "Legislation",
+      "title": "Implementing rules of Legea 98/2016 (HG 395/2016), consolidated - official legal portal",
+      "url": "https://legislatie.just.ro/Public/DetaliiDocumentAfis/307053",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "RO18",
+      "type": "Legislation",
+      "title": "HG 908/2017 National Interoperability Framework - official legal portal",
+      "url": "https://legislatie.just.ro/Public/DetaliiDocument/196232",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "RO19",
+      "type": "Legislation",
+      "title": "Order 21286/2023 approving the reference norms for interoperability (NRRI) - official legal portal (order only, annex not included)",
+      "url": "https://legislatie.just.ro/Public/DetaliiDocument/275976",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "RO20",
+      "type": "Parliamentary document",
+      "title": "Bill b429/2026 on open source code and reuse of digital solutions in the public sector - text on the Senate site (scanned PDF)",
+      "url": "https://www.senat.ro/PAGINI/OPINII/2026/7/1/74c7915b-54c6-4510-b564-db5973e33bec/propunere-lege-cod-sursa.PDF",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "RO21",
+      "type": "Official opinion",
+      "title": "Economic and Social Council, opinion nr. 5155/29.07.2026 on bill b429/2026 (unfavourable)",
+      "url": "https://www.ces.ro/newlib/PDF/avize/2026/2.10-b429-Aviz-CES-29.07.2026.pdf",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "RO22",
+      "type": "Parliamentary document",
+      "title": "Senate Decision 162/2026 on COM(2026) 503 final (technological sovereignty, EU open source strategy) - official legal portal",
+      "url": "https://legislatie.just.ro/Public/DetaliiDocument/316318",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "RO23",
+      "type": "Legislation",
+      "title": "Norms of 2 July 2024 on software developed by court IT staff (Order of the minister of justice 1554/C/2024) - official legal portal",
+      "url": "https://legislatie.just.ro/Public/DetaliiDocument/286525",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "RO24",
+      "type": "Official guidance",
+      "title": "Funding guide of 15 September 2023 for Recovery Plan investment I3.1 (health-insurance IT platform), ministry of health - official legal portal",
+      "url": "https://legislatie.just.ro/Public/DetaliiDocument/274553",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "RO25",
+      "type": "Secondary",
+      "title": "EU Open Source Observatory, Policy Factsheet Romania 2025 (secondary source)",
+      "url": "https://interoperable-europe.ec.europa.eu/sites/default/files/inline-files/osor-country-factsheet-romania-2025.pdf",
+      "consulted": "2026-12-27"
+    }
+  ]
 }

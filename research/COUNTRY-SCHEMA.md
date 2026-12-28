@@ -56,5 +56,6 @@ Validate with `python3 scripts/check_countries.py`.
 - Every legal claim in `analysis` must be traceable to an entry in `instruments` (and each instrument has an official URL) or to a source in `sources`/`new_sources`.
 - Prefer the official publication of the legal text in its original language; EUR-Lex for EU law. Secondary sources (OSOR, Commission country profiles) are labelled as such and lower `confidence`.
 - Say what is *not* known. “No equivalent identified” is a research gap, never a negative finding.
+- Sub-national instruments carry `level` (`region`, `city` or `local`) and, where known, `unit` (the Land, region or city, e.g. "München (Bayern)"); the page shows it under the citation. An instrument may carry `verified` (`date`, `verdict`: confirmed or corrected, `note`) when a second, independent agent re-read it on the source; this is provenance, not human review.
 - Do not translate legal terms; keep them in the original language with a gloss.
 - No vendor endorsement. No legal advice.

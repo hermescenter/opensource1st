@@ -2,43 +2,147 @@
   "code": "LU",
   "name": "Luxembourg",
   "status": "agent-draft",
-  "last_verified": "2026-12-05",
+  "last_verified": "2026-12-27",
   "categories": [
     "B",
     "E"
   ],
-  "summary": "No Luxembourg rule requiring a software comparison, reuse check or open-source priority before procurement was identified; this is a research gap, not a negative finding. The public procurement law of 8 April 2018 transposes the general rules (optional prior market consultation, Art. 26; technical specifications by regulation, Art. 36). Open source appears in policy: the 2019 interoperability framework and, per the 2026-2030 digital government strategy, the state GovCloud relies largely on open-source components.",
+  "summary": "No Luxembourg rule requiring a comparative software assessment, a reuse check or open-source priority before procurement was identified in the texts read (a research gap, not proof of absence). What exists is a central gate for the State administration: under Art. 6 of the Loi du 20 avril 2009 creating the CTIE, every project of a State administration to acquire IT equipment or to use external IT services or experts needs the authorisation of the minister in charge, after the opinion of the CTIE. The 2019 national interoperability framework (soft law, addressed to the State, communes and public-law bodies) recommends considering open-source software fairly on the basis of total cost of ownership and reusing existing solutions, and the 2026-2030 digital government strategy asks administrations to prefer CTIE services, says IT tools are to be chosen on objective evaluation criteria (without defining them) and favours European and open-source solutions. General procurement law adds optional prior market consultation and brand-neutral technical specifications.",
   "existing_entry_check": {
-    "verdict": "confirmed",
-    "notes": "The existing row (general procurement and CTIE central IT governance; no nationwide software comparison verified) is consistent with findings. Nothing contradicting it was found, but coverage is thin: the procurement regulation (règlement grand-ducal) and any CTIE approval rules were not read.",
-    "proposed_text": null
+    "verdict": "corrected",
+    "notes": "The row is not wrong but is thinner than the texts allow. Read today in the official Legilux publication: the CTIE law of 20 April 2009 contains a binding prior-authorisation step for IT acquisitions of State administrations (Art. 6) and gives an interministerial committee the power to authorise automation projects (Art. 7). The 2019 interoperability framework contains recommendation no. 2 on open-source software and total cost of ownership and recommendations on reuse; the 2026-2030 strategy (adopted 17 December 2025) adds a preference for CTIE services and for European and open-source solutions. The statement that no nationwide software comparison duty was verified stands. The proposed text names the instruments; 'force' could become 'Central approval gate (binding, State administration) plus soft-law open-source and reuse recommendations'. How Art. 6 is applied to software in practice was not verified, so a human reviewer should decide whether the row changes.",
+    "proposed_text": "CTIE law of 20 April 2009, Art. 6: State administrations need ministerial authorisation, after CTIE opinion, for IT equipment purchases and external IT services. 2019 interoperability framework (soft law): consider open source fairly on total cost of ownership; reuse existing solutions. 2026-2030 strategy favours CTIE services, European and open-source solutions. No mandatory software comparison found."
   },
   "instruments": [
     {
+      "id": "LU-LOI-2009-CTIE",
+      "title": "Loi du 20 avril 2009 portant création du Centre des technologies de l'information de l'État, Arts. 2, 5-8",
+      "citation": "Mémorial A - N° 81, published 27 April 2009; consolidated version applicable from 1 July 2019 (documentary value only) read in the official Legilux data store; amended in 2011, 2015, 2018 and 2019",
+      "type": "statute",
+      "binding": "binding-central-only",
+      "status": "in-force",
+      "in_force_from": "2009-05-01",
+      "url": "https://legilux.public.lu/eli/etat/leg/loi/2009/04/20/n2/jo",
+      "official_language": "fr",
+      "consulted": "2026-12-27",
+      "provision": "Art. 2: missions of the Centre des technologies de l'information de l'État (CTIE), among them the rational and coordinated organisation of the automation of State administrations (a), acquisition and management of IT and office equipment for State administrations (g), mapping of processes and their interoperability (i), search for synergies between administrations (k). Art. 5(2): the Government in council determines, on the minister's opinion, which administrations with their own IT service may carry out their automation work themselves; they must respect the quality and security standards set by the CTIE. Art. 6: 'Sont soumis à l'autorisation du ministre, l'avis du centre ayant été demandé' (b) every project of State administrations on the acquisition of IT equipment (équipements informatiques) or on recourse to the services or equipment of external IT bodies or experts, and (c) the related budget credits. Software is not named separately in the text. Art. 7: a comité interministériel des technologies de l'information et des imprimés defines the e-government master plans and authorises the automation projects of the administration (b). Art. 8(1): solutions proposed by the CTIE for IT problems common to several administrations may, after mandatory consultation of the committee, be declared of mandatory application by the Government in council. The law contains no comparison, reuse or open-source criterion for the authorisation."
+    },
+    {
       "id": "LU-LOI-2018-MP",
-      "title": "Loi du 8 avril 2018 sur les marchés publics, Arts. 26 and 36",
-      "citation": "Mémorial A - N° 243 du 8 avril 2018 (text read in a university-hosted copy of the official PDF; legilux page itself did not render for retrieval)",
+      "title": "Loi du 8 avril 2018 sur les marchés publics, Arts. 20, 26, 27, 36, 135, 159",
+      "citation": "Mémorial A - N° 243, published 16 April 2018 (original Official Journal text read in the official Legilux data store; later amending laws of 2018, 2022, 2023 and the budget law of 18 December 2026 identified but not read against these articles)",
       "type": "statute",
       "binding": "binding",
       "status": "in-force",
-      "in_force_from": null,
+      "in_force_from": "2018-04-20",
       "url": "https://legilux.public.lu/eli/etat/leg/loi/2018/04/08/a243/jo",
       "official_language": "fr",
-      "consulted": "2026-12-05",
-      "provision": "Art. 26: before starting a procedure, contracting authorities may carry out market consultations to prepare the award and inform economic operators; they may ask for or accept advice from independent experts or market actors provided competition is not distorted and non-discrimination and transparency are respected. Art. 27: measures against distortion when a candidate took part in preparation. Art. 36 para. 1: rules on determining and formulating technical specifications are set by règlement grand-ducal; where reference is made to standards, offers proving equivalent solutions may not be rejected; performance or functional requirements are possible by regulation. Art. 135 repeats market consultation for Book II (sectoral). The text of the implementing règlement grand-ducal (including any brand-neutrality rule) was not read."
+      "consulted": "2026-12-27",
+      "provision": "Art. 26 (consultations préalables du marché): before starting a procedure, contracting authorities may carry out market consultations to prepare the award and inform economic operators; they may ask for or accept advice from independent authorities or experts or market actors, provided competition is not distorted and non-discrimination and transparency are respected. Art. 27: measures against distortion when a candidate took part in preparation; exclusion only as a last resort. Art. 135 repeats market consultation for the utilities sectors. Art. 36(1): rules on technical specifications are set by règlement grand-ducal; where reference is made to standards, an offer proving an equivalent solution may not be rejected. Art. 20(1): the restricted procedure without notice or the negotiated procedure is allowed, among other cases, where for technical reasons or protection of exclusive rights only one operator can perform (e) and for additional deliveries by the initial supplier where a change of supplier would cause incompatibility or disproportionate technical difficulties (h). Art. 159: the Commission des soumissions supervises compliance, examines complaints and gives opinions; under para. 3 its prior opinion is mandatory before a restricted procedure without notice or a negotiated procedure without prior publication above EUR 50,000 at index value 100 (indexed)."
+    },
+    {
+      "id": "LU-RGD-2018-MP",
+      "title": "Règlement grand-ducal du 8 avril 2018 portant exécution de la loi du 8 avril 2018 sur les marchés publics, Arts. 14, 16, 207",
+      "citation": "Mémorial A - N° 244, published 16 April 2018 (original Official Journal text read; amending regulations of 2019, 2020, 2024 and 2026 identified, consolidated text not read)",
+      "type": "regulation",
+      "binding": "binding",
+      "status": "in-force",
+      "in_force_from": "2018-04-20",
+      "url": "https://legilux.public.lu/eli/etat/leg/rgd/2018/04/08/a244/jo",
+      "official_language": "fr",
+      "consulted": "2026-12-27",
+      "provision": "Art. 16(1): technical specifications appear in the procurement documents and 'peuvent aussi préciser si le transfert des droits de propriété intellectuelle sera exigé' (may state whether transfer of intellectual property rights is required). Art. 16(2): specifications give equal access and must not create unjustified obstacles to competition. Art. 16(3): formulation by performance or functional requirements, by reference to standards, or a combination. Art. 16(4): unless justified by the subject-matter, no reference to a specific make, source, process, trade mark, patent or type that favours or eliminates certain undertakings or products; exceptionally allowed where a sufficiently precise description is not otherwise possible, and then accompanied by 'ou équivalent'. Art. 14(2): indication of brands, patents or types with 'ou équivalent' allowed in the specifications book only where no sufficiently precise description is possible. Art. 207 repeats the rule for the utilities sectors. No software-specific rule."
+    },
+    {
+      "id": "LU-NIF-2019",
+      "title": "Cadre d'interopérabilité national (NIF), principles 'Ouverture', 'Réutilisation, réutilisabilité et partage', 'Neutralité technologique', recommendations 2, 3, 8, 10, 16, 17, 18, 32",
+      "citation": "Approved by the Gouvernement réuni en Conseil on 1 March 2019 (date on the cover); the Ministère de la Digitalisation is named in the text as the responsible ministry. The PDF carries no publication date (file metadata: created July 2019); it is the version published on the interoperability portal",
+      "type": "guideline",
+      "binding": "soft-law",
+      "status": "in-force",
+      "in_force_from": "2019-03-01",
+      "url": "https://interoperabilite.public.lu/dam-assets/documents/docs-permanents/nif-2019.pdf",
+      "official_language": "fr",
+      "consulted": "2026-12-27",
+      "provision": "Scope: all 'organismes du secteur public', defined as the State, the communes, bodies governed by public law within Art. 2(d) of the 2018 procurement law and their associations. The document says it can only set high-level principles and recommendations. Principle 'Ouverture': openness also aims to favour open technologies and open-source software, which can reduce development costs and avoid lock-in ('effet de verrouillage'); less open or closed specifications or software may be used where open alternatives do not exist, do not cover the functional needs, are not mature enough or lack sufficient market adoption. Recommendation 2: 'Assurer des conditions équitables pour les logiciels ouverts (open source) et prendre activement et équitablement en considération le recours à ces logiciels, en tenant compte du coût total de possession de la solution'. Recommendation 3: apply openness by default for new services when defining the architecture. Principle and recommendations on reuse (10, 16): bodies facing a problem 'doivent chercher à tirer le plus possible profit du travail réalisé par d'autres' by examining existing products; recommendation 8: catalogues of reusable solutions. Recommendations 17-18: avoid imposing closed technology, guarantee data portability. Recommendation 32: evaluate the effectiveness and efficiency of solutions and technology options, costs against benefits."
     },
     {
       "id": "LU-STRAT-2026",
-      "title": "Stratégie Gouvernement numérique 2026-2030",
-      "citation": "Ministère de la Digitalisation / CTIE (document of the Conseil de gouvernement; adoption date not verified from the document)",
+      "title": "Stratégie Gouvernement numérique 2026-2030, sections 4.2-4.3",
+      "citation": "Ministère de la Digitalisation and CTIE (drawn up jointly, according to the ministry's page); adopted by the Conseil de Gouvernement on 17 December 2025 (date stated on the ministry's page; the PDF itself carries no adoption date)",
       "type": "policy",
       "binding": "policy",
       "status": "in-force",
-      "in_force_from": null,
+      "in_force_from": "2025-12-17",
       "url": "https://mindigital.gouvernement.lu/dam-assets/publications/document-de-reference/strategie-gouvernement-numerique-2026-2030/strategie-gouvernement-numrique-2026-2030-.pdf",
       "official_language": "fr",
-      "consulted": "2026-12-05",
-      "provision": "Section 4.3 (souveraineté numérique et sécurité numérique): the CTIE-run on-premises infrastructure forms the sovereign state cloud 'GovCloud', which 'repose en grande partie sur des composants open source', cited as giving transparency, technological independence and reduced exposure to extraterritorial laws; the strategy also accepts a hybrid 'cloud mix' with external providers under conditions. Strategy for the period 2026-2030, succeeding 'Gouvernance électronique 2021-2025'. Searches of the text for an OSS-first or software comparison rule found none beyond this (text search of key terms, not a full read)."
+      "consulted": "2026-12-27",
+      "provision": "Succeeds 'Gouvernance électronique 2021-2025' (preface). Section 4.2.1: the digitalisation of internal flows is to continue, among other things, 'en fondant le choix des outils informatiques sur des critères d'évaluation objectifs' (basing the choice of IT tools on objective evaluation criteria), without saying what the criteria are or who applies them; critical services, business applications and sensitive data stay on-premises in the CTIE infrastructure. Section 4.2.5: administrations are to commit to 'privilégier les services proposés par le CTIE, en évitant le recours à des solutions propres' where the needed functions already exist in the CTIE offer, to use CTIE norms and standards where custom development is unavoidable, and to synchronise their IT roadmap with that of the CTIE. Section 4.3 (souveraineté numérique et sécurité numérique): repeats that critical services, business applications and sensitive data stay on-premises in the CTIE infrastructure (stated as mandatory for the CTIE and for administrations developing in autonomy); the State cloud 'GovCloud' 'repose en grande partie sur des composants open source'; a hybrid 'cloud mix' with public cloud providers is accepted for non-critical needs, preferring open and portable standards that allow migration to another provider or back to the CTIE; the government 'favorise activement le recours à des solutions européennes et open source'; 'Open by default' is applied 'autant que possible'. No procurement procedure, comparison method or justification requirement is attached to these statements."
+    },
+    {
+      "id": "LU-IOP-CAT-2023",
+      "title": "Catalogue des produits d'interopérabilité (IOP) du Comité national pour l'interopérabilité",
+      "citation": "Ministère de la Digitalisation, Comité national pour l'interopérabilité (CNI); last update 28 February 2023",
+      "type": "other",
+      "binding": "soft-law",
+      "status": "in-force",
+      "in_force_from": null,
+      "url": "https://mindigital.gouvernement.lu/dam-assets/dossiers/nif/catalogue-des-produits-iop-du-cni.pdf",
+      "official_language": "fr",
+      "consulted": "2026-12-27",
+      "provision": "Catalogue of the kind called for by NIF recommendation 8 (the catalogue itself does not cite the recommendation; the ministry's NIF page describes it as listing NIF-compliant products meant for reuse): a list of services, tools, standards and specifications that comply with the NIF and are meant to be reused across the public sector (for example the eIDAS node, API gateway, open-data portal, geoportal, public procurement portal, MyGuichet platform), each with the responsible body and a justification. It is a catalogue of shared public services and standards, not a catalogue of reusable software source code. A second catalogue exists for the central-government sector committee (not read)."
+    },
+    {
+      "id": "LU-QP-2345",
+      "title": "Réponse de la Ministre de la Digitalisation à la question parlementaire n° 2345 (open source, 'Open by default')",
+      "citation": "Chambre des Députés, question n° 2345 dated 19 May 2025 (registered 20 May 2025); answer of the Minister for Digitalisation dated 19 June 2025 (in Luxembourgish)",
+      "type": "other",
+      "binding": "policy",
+      "status": "in-force",
+      "in_force_from": null,
+      "url": "https://wdocs-pub.chd.lu/docs/exped/2025/06/QP_59204_1750322127581.pdf",
+      "official_language": "lb",
+      "consulted": "2026-12-27",
+      "provision": "Government statement of practice. The government supports the principle of openness through the NIF (adopted 1 March 2019), the 'Accelerating digital sovereignty 2030' strategies and the Digital Decade roadmap, and refers to Regulation (EU) 2024/903. 'Open by default' is applied as far as possible; open solutions are used where they offer a balanced combination of fitness for purpose, usability, compatibility with existing systems, efficiency and the same guarantees as proprietary solutions without excessive support effort. Examples given: the public-sector instant messaging platform built on an open protocol, the e-invoicing network based on open standards, the public procurement portal and the population alert system built on open-source components, the geoportal and the open-data portal (with public code repositories), and open-source operating systems, databases, development frameworks and data-analysis tools used in the public sector (the answer does not say by which body). The answer states that 'a high share' of public-sector solutions rest on open-source software, open standards or open specifications, but gives no figure and no quantified target."
+    },
+    {
+      "id": "LU-QP-2843",
+      "title": "Réponse à la question parlementaire n° 2843 (souveraineté numérique, cloud, open source)",
+      "citation": "Chambre des Députés, question n° 2843 of 9 September 2025; joint answer of the Minister for Digitalisation and the Minister Delegate for Media and Connectivity, dated 13 October 2025 (registered 14 October 2025)",
+      "type": "other",
+      "binding": "policy",
+      "status": "in-force",
+      "in_force_from": null,
+      "url": "https://wdocs-pub.chd.lu/docs/exped/2025/10/QP_60576_1760431585514.pdf",
+      "official_language": "fr",
+      "consulted": "2026-12-27",
+      "provision": "Government statement of practice. The CTIE can identify the cloud solutions used within the services it provides, but not those used by public services that rely on another IT provider. The government 'explore activement toutes les options, notamment en favorisant le recours à des solutions européennes et open source' not subject to extraterritorial legislation. Asked whether a specific strategy for general deployment of open source in the civil service exists, the answer points to the State cloud, which relies notably on open-source software, and names no strategy. On the share of open-source versus proprietary solutions and on targets, it refers back to answer n° 2345. Resources for open-source development, integration and maintenance are part of the CTIE's annual budget. The government states that it has decided to use the services of a Luxembourg-law company providing a disconnected sovereign cloud built on third-country technology, or those of European providers."
+    },
+    {
+      "id": "LU-CC-2009-EGO",
+      "title": "Cour des comptes, Rapport spécial 'Projet E-go' (electronic ticketing system for public transport)",
+      "citation": "Cour des comptes, rapport spécial, adopted in its session of 23 April 2009",
+      "type": "audit",
+      "binding": "soft-law",
+      "status": "in-force",
+      "in_force_from": null,
+      "url": "https://cour-des-comptes.public.lu/dam-assets/fr/rapports/rapports-speciaux/2009/e-go.pdf",
+      "official_language": "fr",
+      "consulted": "2026-12-27",
+      "provision": "Audit of an IT-based system bought by two direct awards (marchés de gré à gré, 2001 and 2003) under the former procurement law. Findings: no feasibility study by an independent expert; the contractor was treated as the only Luxembourg firm able to deliver, and the Cour asked why recourse to a foreign firm had been excluded; the Cour 'estime que l'attribution du marché n'aurait pas dû se faire par voie de marché de gré à gré, mais qu'une adjudication publique se serait imposée, étant donné que d'autres prestataires et solutions techniques ont existé'; the ministry should have drawn up detailed specifications; the two contracts should have been added together for the threshold requiring a special law. Part II is a guide for managing large projects, including a pre-study (étude de faisabilité). Historic: the awards were governed by Art. 36 of the law of 27 July 1936 as amended by the law of 4 April 1974 on public works and supply contracts; shown as the only audit finding located on the choice among alternative technical solutions before an IT purchase."
+    },
+    {
+      "id": "LU-CC-2005-EGOV",
+      "title": "Cour des comptes, Rapport spécial 'Contrôle du programme eGovernment'",
+      "citation": "Cour des comptes, rapport spécial, adopted in its session of 20 January 2005 (read by keyword, not in full)",
+      "type": "audit",
+      "binding": "soft-law",
+      "status": "in-force",
+      "in_force_from": null,
+      "url": "https://cour-des-comptes.public.lu/dam-assets/fr/rapports/rapports-speciaux/2005/egovernment.pdf",
+      "official_language": "fr",
+      "consulted": "2026-12-27",
+      "provision": "Historic audit of the eGovernment programme, before the CTIE existed. Passages read: project owners contacted the State IT centre (then the Centre informatique de l'État) for the standards and common-platform specifications at the start and then not again until testing, which caused extra cost and delay when standards had not been respected; project planning followed no standardised method; the Cour proposed a standardised dashboard per project. No passage on open source or on comparing software alternatives was found by keyword search."
     },
     {
       "id": "LU-OSOR-2025",
@@ -50,28 +154,33 @@
       "in_force_from": null,
       "url": "https://interoperable-europe.ec.europa.eu/sites/default/files/inline-files/osor-factsheet-lu-2025_0.pdf",
       "official_language": "en",
-      "consulted": "2026-12-05",
-      "provision": "Secondary source. States that the 2019 National Interoperability Framework's Openness principle promotes the use of open-source solutions; mentions the Law of 6 June 2025 raising R&D&I aid intensity for results shared as open source; a planned national Open Source Promotion Office (OSPO) within the CLAUSEN project, without date; LUXCHAT (Matrix-based, announced Nov 2022). It does not cover procurement rules."
+      "consulted": "2026-12-27",
+      "provision": "Secondary source. States that the 2019 National Interoperability Framework's Openness principle promotes the use of open-source solutions (confirmed today in the primary text); mentions the Law of 6 June 2025 raising R&D&I aid intensity for results shared as open source (not read); a planned national Open Source Promotion Office (OSPO) within a cybersecurity project, without date (no official confirmation found); a public-sector messaging service built on an open protocol. It does not cover procurement rules."
     }
   ],
   "analysis": {
-    "scope_and_addressees": "The 2018 law applies to 'pouvoirs adjudicateurs' (State, communes, public bodies) as defined in the law; scope and thresholds were not analysed. The digital strategy concerns the State administration and the CTIE as central IT provider.",
-    "core_obligation": "No software-specific pre-procurement duty (comparative assessment, reuse-first, OSS priority, prior ICT approval) was identified. General rules apply: optional prior market consultation (Art. 26) and technical specifications as set by règlement grand-ducal (Art. 36). Whether CTIE has to be consulted or approve State IT purchases was not established.",
-    "binding_force": "Law of 8 April 2018: binding. Digital government strategy, interoperability framework: policy; the OSOR factsheet describes the 2019 interoperability framework as promoting OSS, which suggests soft law (not verified in the primary text).",
-    "justification_and_exceptions": "Not identified for software. Under Art. 26, market consultation must not distort competition or breach non-discrimination and transparency; Art. 27 requires measures to neutralise advantages of participating candidates.",
-    "oversight_and_enforcement": "Not researched: procurement review bodies, the Commission des soumissions and the Cour des comptes were not checked. The role of CTIE as central IT service provider is stated in the strategy; formal approval powers were not identified.",
-    "interplay_with_procurement_law": "Art. 26 reflects Directive 2014/24/EU Art. 40; Art. 36 refers to the regulation for technical specifications (Directive Art. 42). Without the implementing règlement grand-ducal the interaction with brand-neutral specification and any OSS criterion cannot be assessed.",
-    "regional_and_local_level": "Not researched. Luxembourg's communes are contracting authorities under the same law; no commune-level OSS rule was identified.",
-    "practice_and_evidence": "The strategy describes GovCloud as largely open-source based, and OSOR lists open-source projects (LUXCHAT, MISP, CIRCL tools). No published software comparisons or audit findings on pre-procurement assessments were identified."
+    "scope_and_addressees": "Three circles. (1) Art. 6 of the CTIE law of 2009 refers only to projects of the 'administrations de l'État', including those authorised to run their own IT service (Art. 5(2)). Communes, public establishments and other public-law bodies are not named in Art. 6; whether any of them is covered through other provisions (Art. 3 lets special laws entrust the CTIE with needs of users other than State administrations) was not checked. (2) The 2018 procurement law and its regulation bind all 'pouvoirs adjudicateurs' (State, communes, bodies governed by public law) and, in Book III, the utilities sectors. (3) The 2019 interoperability framework addresses every 'organisme du secteur public' (State, communes, public-law bodies and their associations) but only as recommendations; the 2026-2030 strategy is a government policy addressed mainly to the State administrations and the CTIE.",
+    "core_obligation": "No duty to compare software solutions, to check reuse first or to prefer open source before procuring was identified. For State administrations the step that must happen before an IT purchase is institutional: the project to acquire IT equipment or to use external IT services or experts must be authorised by the minister in charge of State IT after the opinion of the CTIE (CTIE law, Art. 6(b)), the related budget credits follow the same route (Art. 6(c)), and automation projects are authorised by the interministerial committee (Art. 7(1)(b)). The law gives no criteria for the authorisation. Soft law adds what a buyer should consider: open-source software on equal terms and on total cost of ownership (NIF recommendation 2), reuse of existing solutions (NIF reuse principle, recommendations 10 and 16), CTIE services before own solutions, open and portable standards when using public cloud, and a choice of IT tools 'fondé sur des critères d'évaluation objectifs' (2026-2030 strategy, sections 4.2.1, 4.2.5 and 4.3); the strategy does not define those criteria or attach a procedure to them.",
+    "binding_force": "Binding law: CTIE law of 20 April 2009 (central State administration only) and the procurement law and regulation of 8 April 2018. The CTIE law states no consequence for an IT purchase made without the Art. 6 authorisation; none was identified. Soft law: the NIF describes itself as high-level principles and recommendations. Policy: the 2026-2030 strategy, adopted by the Conseil de gouvernement on 17 December 2025; it uses 'obligatoire' only for on-premises hosting of critical services and sensitive data. The two parliamentary answers of 2025 are statements of government practice, not rules.",
+    "justification_and_exceptions": "No comply-or-explain mechanism for software was identified. The NIF lists when less open or closed software may be used (no open alternative, functional needs not covered, insufficient maturity or quality, insufficient market adoption) but requires no written justification. Under Art. 5(2) of the CTIE law, administrations designated by the Government in council may carry out their own automation work, subject to CTIE quality and security standards. In procurement law, a brand, patent or type may be named only exceptionally and with 'ou équivalent' (regulation, Arts. 14(2) and 16(4)); a single-operator award for technical reasons or exclusive rights, or additional deliveries from the initial supplier to avoid incompatibility, fall under Art. 20(1)(e) and (h) of the law below EU thresholds.",
+    "oversight_and_enforcement": "Before the purchase: the minister in charge of State IT and the CTIE (Art. 6), the interministerial committee (Art. 7), and, for a restricted procedure without notice or a negotiated procedure without publication above the indexed threshold, the mandatory prior opinion of the Commission des soumissions (procurement law, Art. 159(3)). The Commission also supervises compliance and examines complaints (Art. 159(2)). Its opinions on IT purchases were not located. After the fact: the Cour des comptes. Two historic special reports were read (2005 eGovernment programme; 2009 E-go), the second criticising direct award where other providers and technical solutions existed and the absence of a feasibility study. No recent Cour des comptes report on CTIE purchasing or software choice was found; the audit-side file of this project (audit/data/jurisdictions/LU.json) reaches the same result. Case law: no decision of the administrative courts on software specifications, open source or lock-in was located in an official source; one 2026 Cour administrative decision citing the procurement law was read and does not concern software.",
+    "interplay_with_procurement_law": "Art. 26 of the 2018 law transposes Art. 40 of Directive 2014/24/EU (optional preliminary market consultation) and Art. 27 transposes Art. 41; the law's metadata on Legilux records the transposition of Directives 2014/24/EU and 2014/25/EU. Art. 36 of the law and Art. 16 of the regulation transpose Art. 42: functional or standards-based specifications, no brand reference except with 'ou équivalent', and the option to require transfer of intellectual property rights. The Art. 6 authorisation under the CTIE law is separate from and prior to the procurement procedure; the texts do not link the two. None of the soft-law recommendations is turned into an award criterion or a procurement step.",
+    "regional_and_local_level": "Luxembourg is a unitary State without regions; the sub-national level consists of communes. They are contracting authorities under the 2018 law and fall within the NIF's recommendations, but are outside the CTIE law. No commune-level rule, strategy or resolution on open source, reuse or pre-purchase software evaluation was identified. Searched today: a web search for such texts of the Ville de Luxembourg, Esch-sur-Alzette and the intercommunal IT syndicate that serves the communes, and the syndicate's home page, which describes shared solutions for communes, syndicates and social offices and mentions neither open source nor reuse rules. Its statutes and the deliberations of the city councils were not read, so this is absence of evidence only.",
+    "practice_and_evidence": "No published comparative assessment, non-reuse justification or open-source evaluation for a specific purchase was found, and nothing in the texts requires one to be published. What is documented: the government's own account of open-source use (answer to question n° 2345, 2025: State messaging platform, procurement portal, alert system, geoportal and open-data portal with public code repositories, open-source operating systems, databases and frameworks in use, and an unquantified 'high share' of solutions resting on open source or open standards); no figure or target for the share of open-source use in either answer (asked directly, the answer to question n° 2843 only refers back to n° 2345), and the statement that the CTIE cannot identify cloud use by public services that rely on another IT provider (answer to question n° 2843, 2025); the State cloud described as largely open-source based (strategy 2026-2030); a catalogue of reusable interoperability products (2023). Asked whether a specific strategy for general open-source deployment exists, the 2025 answer names none and points to the State cloud; the answers do not state that none exists; a national open-source office mentioned by a secondary source could not be confirmed."
   },
   "open_questions": [
-    "Read the current consolidated Loi du 8 avril 2018 and the implementing règlement grand-ducal on technical specifications (legilux.public.lu) including any neutrality/'ou équivalent' rule and the rules on consultation.",
-    "Check the 2019 Cadre national d'interopérabilité and 'Gouvernance électronique 2021-2025' for binding OSS or reuse principles, and the coalition agreement 2023-2028.",
-    "Establish CTIE's legal role (loi of 20 April 2009 and later) and any mandatory consultation or approval on State IT projects, and the Cour des comptes or Médiateur reports.",
-    "Verify the adoption date of the 2026-2030 strategy and read its sections on procurement and open source in full.",
-    "Follow the planned national OSPO and any 2025-2026 legislative proposals (e.g. bill 7394 amending the procurement law)."
+    "CTIE law, Art. 6: how the ministerial authorisation works in practice (form, criteria, whether software licences and cloud subscriptions are treated as 'équipements informatiques' or external services), and which administrations are designated under Art. 5(2). No procedure document or circular was found on legilux.public.lu or the ministry's site; a request to the CTIE or a search of ctie.gouvernement.lu is the next step.",
+    "Règlement grand-ducal of 8 April 2018: only the original Official Journal text was read. Amending regulations of 25 January 2019, 18 September 2020, 29 May 2024 (Art. 151) and 17 September 2026 (Art. 103) were identified through the Legilux SPARQL endpoint; confirm on the consolidated text that Arts. 14, 16 and 207 are unchanged.",
+    "Procurement law of 2018: amending laws (3 July 2018, 17 June 2022, 6 January 2023, 8 March 2023, 7 August 2023) were identified but not read; the budget law of 18 December 2026 (Art. 17) inserts a new paragraph in Art. 46 from 1 January 2027 (read: it does not touch Arts. 20, 26, 36 or 159). Three pending bills that foresee changes to the law (Legilux draft references pl/2025/179, pl/2026/275, pl/2026/375) were not read; from the directives they transpose they do not appear to concern software. The reference to 'bill 7394' in the previous version of this file could not be matched to any text.",
+    "Case law: the administrative courts' database (ja.public.lu) was not searched in full text. Two 2026 Cour administrative decisions citing the procurement law returned HTTP 404 at https://ja.public.lu/50001-55000/54680C.pdf and .../55042C.pdf; 54178C was read and is unrelated. A press report mentions an interim order of the president of the Tribunal administratif on specifications limited to a single software product; the order was not found in an official source and is therefore not cited.",
+    "Commission des soumissions: https://marches.public.lu/fr/commission-soumissions.html returned HTTP 404; its opinions or activity reports on IT purchases and on Art. 159(3) requests were not located.",
+    "Cour des comptes: no special report after 2009 on CTIE purchasing, software licences or IT project choice was found by web search; the site was slow (one timeout) and its report list was not browsed year by year. The 2005 report was read by keyword only.",
+    "Central-government interoperability catalogue and the NIF action plans (linked from the ministry's NIF page) were not read; check whether they list reusable software or source code. Check also whether the NIF is being revised after Regulation (EU) 2024/903.",
+    "National open-source office (OSPO) announced in the OSOR 2025 factsheet and any public-sector open-source strategy: no official publication found by web search on 27 December 2026.",
+    "Sub-national: read the statutes of the intercommunal IT syndicate (sigi.lu, publications page) and the digital strategies of the Ville de Luxembourg and Esch-sur-Alzette; none was opened today beyond the syndicate's home page.",
+    "The strategies 'Accélérer la souveraineté numérique 2030' (data, AI, quantum; May 2025): the data strategy was searched by keyword and contains nothing on software purchasing; the AI and quantum strategies were not opened. The expired 'Gouvernance électronique 2021-2025' PDF returned HTTP 404 at its former ministry address."
   ],
-  "confidence": "low",
+  "confidence": "medium",
   "sources": [],
   "new_sources": [
     {
@@ -79,21 +188,112 @@
       "type": "Legislation",
       "title": "Loi du 8 avril 2018 sur les marchés publics (Legilux, Mémorial A 243)",
       "url": "https://legilux.public.lu/eli/etat/leg/loi/2018/04/08/a243/jo",
-      "consulted": "2026-12-05"
+      "consulted": "2026-12-27"
     },
     {
       "id": "LU2",
       "type": "Policy",
       "title": "Stratégie Gouvernement numérique 2026-2030 (Ministère de la Digitalisation)",
       "url": "https://mindigital.gouvernement.lu/dam-assets/publications/document-de-reference/strategie-gouvernement-numerique-2026-2030/strategie-gouvernement-numrique-2026-2030-.pdf",
-      "consulted": "2026-12-05"
+      "consulted": "2026-12-27"
     },
     {
       "id": "LU3",
       "type": "Secondary",
       "title": "OSOR factsheet Luxembourg 2025",
       "url": "https://interoperable-europe.ec.europa.eu/sites/default/files/inline-files/osor-factsheet-lu-2025_0.pdf",
-      "consulted": "2026-12-05"
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "LU4",
+      "type": "Legislation",
+      "title": "Règlement grand-ducal du 8 avril 2018 portant exécution de la loi du 8 avril 2018 sur les marchés publics (Legilux, Mémorial A 244)",
+      "url": "https://legilux.public.lu/eli/etat/leg/rgd/2018/04/08/a244/jo",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "LU5",
+      "type": "Legislation",
+      "title": "Loi du 20 avril 2009 portant création du Centre des technologies de l'information de l'État (Legilux)",
+      "url": "https://legilux.public.lu/eli/etat/leg/loi/2009/04/20/n2/jo",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "LU6",
+      "type": "Legislation",
+      "title": "Loi du 20 avril 2009 (CTIE), consolidated version applicable from 1 July 2019 (Legilux official data store, HTML)",
+      "url": "https://data.legilux.public.lu/filestore/eli/etat/leg/loi/2009/04/20/n2/consolide/20190701/fr/html/eli-etat-leg-loi-2009-04-20-n2-consolide-20190701-fr-html.html",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "LU7",
+      "type": "Guidance",
+      "title": "Cadre d'interopérabilité national (NIF), 2019",
+      "url": "https://interoperabilite.public.lu/dam-assets/documents/docs-permanents/nif-2019.pdf",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "LU8",
+      "type": "Official page",
+      "title": "Ministère de la Digitalisation, dossier 'Cadre d'interopérabilité national' (adoption 1 March 2019, governance, catalogues)",
+      "url": "https://mindigital.gouvernement.lu/fr/actualites/dossiers/2019/NIF-2019.html",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "LU9",
+      "type": "Official page",
+      "title": "Ministère de la Digitalisation, dossier 'Stratégie Gouvernement numérique 2026-2030' (adoption 17 December 2025)",
+      "url": "https://mindigital.gouvernement.lu/fr/actualites/dossiers/2025/strategie-gouvernement-numerique-2026-2030.html",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "LU10",
+      "type": "Practice",
+      "title": "Catalogue des produits IOP du Comité national pour l'interopérabilité (update 28 February 2023)",
+      "url": "https://mindigital.gouvernement.lu/dam-assets/dossiers/nif/catalogue-des-produits-iop-du-cni.pdf",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "LU11",
+      "type": "Parliamentary record",
+      "title": "Chambre des Députés, answer to parliamentary question n° 2345 (open source), 19 June 2025",
+      "url": "https://wdocs-pub.chd.lu/docs/exped/2025/06/QP_59204_1750322127581.pdf",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "LU12",
+      "type": "Parliamentary record",
+      "title": "Chambre des Députés, answer to parliamentary question n° 2843 (digital sovereignty, cloud, open source), 13 October 2025",
+      "url": "https://wdocs-pub.chd.lu/docs/exped/2025/10/QP_60576_1760431585514.pdf",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "LU13",
+      "type": "Audit",
+      "title": "Cour des comptes, Rapport spécial 'Projet E-go', 2009",
+      "url": "https://cour-des-comptes.public.lu/dam-assets/fr/rapports/rapports-speciaux/2009/e-go.pdf",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "LU14",
+      "type": "Audit",
+      "title": "Cour des comptes, Rapport spécial 'Contrôle du programme eGovernment', 2005",
+      "url": "https://cour-des-comptes.public.lu/dam-assets/fr/rapports/rapports-speciaux/2005/egovernment.pdf",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "LU15",
+      "type": "Policy",
+      "title": "Accord de coalition 2023-2028 (no open-source commitment found; commitment to analyse the procurement law)",
+      "url": "https://gouvernement.lu/dam-assets/documents/dossier/formation-gouvernement-2023/accord-coalition.pdf",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "LU16",
+      "type": "Legislation",
+      "title": "Loi du 18 décembre 2026 concernant le budget des recettes et des dépenses de l'État pour l'exercice 2027 (Art. 17 amends Art. 46 of the procurement law)",
+      "url": "https://legilux.public.lu/eli/etat/leg/loi/2026/12/18/a673/jo",
+      "consulted": "2026-12-27"
     }
   ]
 }

@@ -1,0 +1,354 @@
+{
+  "code": "TR",
+  "name": "Türkiye",
+  "status": "agent-draft",
+  "last_verified": "2026-12-28",
+  "categories": [
+    "A",
+    "C",
+    "D"
+  ],
+  "summary": "Türkiye has a software-specific open-source preference with comply-or-explain, laid down not in a statute but in Presidential Circular 2023/13 (Official Gazette 29 July 2023): in every purchase that includes software, public bodies, including municipalities and state enterprises, must prefer open-source equivalents to commercially licensed software unless technically or economically unsuitable, and appropriation requests to the Strategy and Budget Presidency must explain in detail why an open-source equivalent was not chosen. The same Presidency's ICT Investment Principles add total cost of ownership, reuse of applications already used by other institutions and anti-lock-in checks, and since December 2025 the Cybersecurity Presidency gives an opinion on public IT projects. Procurement law (Law 4734, only partially aligned with the EU acquis) has no preliminary market consultation, only confidential price research and brand-neutral specifications, plus a compulsory 15% price advantage for domestic software. The circular's coordinating body, the Digital Transformation Office, was closed in March 2025; which body took over its role, the circular's methodology guide and any evidence of enforcement could not be established.",
+  "existing_entry_check": {
+    "verdict": "uncertain",
+    "notes": "new jurisdiction, no matrix row yet",
+    "proposed_text": "Presidential Circular 2023/13: in purchases that include software, open-source equivalents are preferred to commercially licensed software unless technically and/or economically unsuitable; investment proposals to the Strategy and Budget Presidency must explain in detail why open-source equivalents were not chosen. Public ICT Investment Principles add total cost of ownership, reuse and anti-lock-in checks."
+  },
+  "instruments": [
+    {
+      "id": "TR-GENELGE-2023-13",
+      "title": "Presidential Circular on the Use of Open Source Software in the Public Sector",
+      "citation": "Kamuda Açık Kaynak Kodlu Yazılım Kullanımı ile İlgili 2023/13 Sayılı Cumhurbaşkanlığı Genelgesi, 28 July 2023, Resmî Gazete 29.7.2023 no. 32263",
+      "type": "decree",
+      "binding": "binding",
+      "status": "in-force",
+      "in_force_from": "2023-07-29",
+      "url": "https://www.resmigazete.gov.tr/eskiler/2023/07/20230729-34.pdf",
+      "official_language": "tr",
+      "consulted": "2026-12-27",
+      "provision": "Purpose: spread the use of *açık kaynak kodlu yazılım* (AKKY, open source software) to save on IT spending, reduce *üretici bağımlılığı* (vendor dependence) and strengthen cyber security. Addressees: administrations in schedules I-IV of Law 5018 and their attached and related bodies, special provincial administrations, municipalities and their affiliates, unions and enterprises, state economic enterprises under Decree-Law 233 and entities more than half owned by them, private-law entities under privatisation that are more than half publicly owned, funds, revolving funds and all other public bodies. Excluded: Ministry of National Defence, National Intelligence Organisation, Presidency of Defence Industries, Secretariat-General of the National Security Council, General Directorate of Security, Gendarmerie and Coast Guard. Point 1: an inventory of commercially licensed software and an *AKKY Geçişi Analiz ve Yol Haritası Raporu* (transition analysis and roadmap report) showing which items can be replaced by open-source equivalents, drawn up on the template and the *Açık Kaynak Kodlu Yazılıma Geçiş Analiz Rehberi* published by the Digital Transformation Office and sent to that Office within nine months. Point 2: funds and staff to be allocated; the Strategy and Budget Presidency takes the reports into account in budget planning and appropriation decisions and tries to meet such requests with priority. Point 3: in goods and service purchases that include software supply, AKKY equivalents 'tercih edilecektir' (shall be preferred) to commercially licensed software 'teknik ve/veya ekonomik gerekçelerle uygun olmaması durumu hariç' (unless unsuitable on technical and/or economic grounds); project proposal forms sent to the Strategy and Budget Presidency for such appropriations must explain in detail the technical and economic reasons why AKKY equivalents were not preferred. Point 4: software developed by customising existing AKKY by software firms operating in Türkiye and staff employed in Türkiye is also considered in the transition even if not licensed as open source, and, if it meets the body's needs technically and financially, is preferred to commercially licensed software where no suitable AKKY product exists. Coordination by the Digital Transformation Office. The PDF has no machine text: read visually (agent 27.12.2026, verifier 28.12.2026). The circular states no entry-into-force date; in_force_from is the publication date."
+    },
+    {
+      "id": "TR-BIT-YATIRIM-ILKELERI-2022",
+      "title": "Public Information and Communication Technologies Investment Principles (2022)",
+      "citation": "Strateji ve Bütçe Başkanlığı, Kamu Bilgi ve İletişim Teknolojileri Yatırım İlkeleri, 2022 (published on the page 'Kamu Bilgi ve İletişim Teknolojileri Projeleri Hazırlama Rehberi')",
+      "type": "guideline",
+      "binding": "soft-law",
+      "status": "in-force",
+      "in_force_from": null,
+      "url": "https://www.sbb.gov.tr/wp-content/uploads/2023/06/Kamu-Bilgi-ve-Iletisim-Teknolojileri-Yatirim-Ilkeleri.pdf",
+      "official_language": "tr",
+      "consulted": "2026-12-27",
+      "provision": "Introduction: the guidance in the document 'esas alınacaktır' (will be the basis) for the Presidency's evaluation of ICT investment proposals. Chapter 1 (policies): roadmaps for open-source use must be prepared; priority to projects with a high domestic share that reduce dependence on foreign products, domestic equivalents to be researched and tested and specifications must not exclude them; projects must not cause *ürün ve platform bağımlılığı* (product and platform lock-in), products supporting internationally accepted standards preferred, no dependence on one operating system or browser; consolidation of data centres; priority to common platforms developed once centrally; interoperability in design. Server chapter: before deciding to acquire server software (database, virtualisation, big data, directory, identity, e-mail) 'açık kaynak kodlu alternatifler araştırılmalı ... kullanımına öncelik verilmelidir' (open-source alternatives must be researched and given priority); checklist asks whether domestic or open-source equivalents exist and whether specifications will cover them, and whether vendor and platform independence is ensured. Cyber security chapter: proof of concept before purchase; checklist on mature open-source solutions. Data centre chapter: cloud alternatives to be examined on cost-benefit. Chapter 7 (application software): five sourcing methods (in-house staff, service procurement, package software, package software with customisation, open-source software, the last with criteria: wide and active use, community size, documentation, availability of paid support); *toplam sahip olma maliyeti* (total cost of ownership: initial, maintenance, later licence costs, staff salaries, re-platforming) must be taken into account to compare options; dependence on a single contractor must be reduced for critical software; before building, check whether applications already used by other institutions can be used, and let the lead institution meet a need shared by many bodies, to avoid duplicate applications. Most items are worded as recommendations ('-malıdır', 'should'); the document has no stated legal basis, and its force comes only from the Presidency's statement that it bases its evaluation of investment proposals on it (verifier note)."
+    },
+    {
+      "id": "TR-BIT-TEKLIF-KILAVUZU-2023",
+      "title": "ICT Project Proposal Form Preparation Guide (2023)",
+      "citation": "Strateji ve Bütçe Başkanlığı, Kamu Bilgi ve İletişim Teknolojileri Proje Teklif Formu Hazırlama Kılavuzu, June 2023",
+      "type": "guideline",
+      "binding": "binding-central-only",
+      "status": "in-force",
+      "in_force_from": null,
+      "url": "https://www.sbb.gov.tr/wp-content/uploads/2023/06/ProjeTeklif-Formu-Hazirlama-Kilavuzu_2023.docx",
+      "official_language": "tr",
+      "consulted": "2026-12-27",
+      "provision": "ICT projects are defined as including consultancy, hardware, ready-made software and software development. Possible technological solution alternatives must be fully identified and then assessed with objective, current and distinguishing criteria. Compliance with the guide 'aranacaktır' (will be required) for ongoing and new ICT projects in the investment programme regardless of the source of financing. Technical analysis lists the alternative solutions; economic analysis, which the guide reserves for projects requiring a feasibility study (and two-stage projects), by cost-benefit or cost-effectiveness with a discounted net flow table over the whole life (investment plus operating and maintenance costs); the list of alternatives with total costs is compared together with scope and risks to choose the most suitable solution; if a solution other than the financially most efficient one is chosen, the reasons must be given. Risk management plan covering administrative, legal, technical and financial risks. The Presidency may require the feasibility-study form from any institution. The page also offers a software systems inventory table and an institutional ICT capacity form. No mention of open source in this guide (keyword search). Parts of the text still refer to the former Ministry of Development (abolished 2018)."
+    },
+    {
+      "id": "TR-YATIRIM-REHBERI-2027-2029",
+      "title": "2027-2029 Public Investment Programme Preparation Guide, annex to the Presidential Circular on the 2027-2029 investment programme",
+      "citation": "2027-2029 Dönemi Kamu Yatırım Programı Hazırlama Rehberi, annex to the 2027-2029 Dönemi Kamu Yatırım Programı Hazırlıkları ile İlgili 2026/10 Sayılı Cumhurbaşkanlığı Genelgesi, Resmî Gazete 12.9.2026 no. 33368 (copy published by the Strategy and Budget Presidency)",
+      "type": "decree",
+      "binding": "binding",
+      "status": "in-force",
+      "in_force_from": "2026-09-12",
+      "url": "https://www.sbb.gov.tr/wp-content/uploads/2026/09/2027-2029-Donemi-Kamu-Yatirim-Programi-Hazirlama-Rehberi.pdf",
+      "official_language": "tr",
+      "consulted": "2026-12-27",
+      "provision": "Para. 37 (last sentences, in the security-services sector paragraph): ICT projects carried out within sectors must be coordinated; functionally similar projects carried out as a whole; priority to projects that meet a need at national scale centrally. Para. 39: priority in evaluation to projects using software and hardware products with a high domestic share that reduce dependence on foreign suppliers. Para. 40: the basic goal of e-government ICT projects is information sharing, interoperability, efficiency and transparency and integrated electronic services; projects must rest on realistic economic and social analysis. Para. 41: ICT project proposals are prepared under the procedures at sbb.gov.tr/kamu-bit-projeleri-rehberi and uploaded to the KaYa public investment information system. Para. 43: every project with artificial intelligence content is proposed as a separate project. Para. 54: the general feasibility-study duty from TRY 50 million applies to projects that are not ICT projects (ICT projects follow their own forms). Para. 141: yearly ICT maintenance grouped under a 'Bilgi Sistemleri İdame ve Yenileme' project; para. 142: multi-year ICT works as separate projects. The covering circular says that, save in compulsory cases, no new project enters the 2027 programme. No mention of open source in the guide (keyword search)."
+    },
+    {
+      "id": "TR-CK-177",
+      "title": "Presidential Decree on the Cybersecurity Presidency, Art. 4",
+      "citation": "Siber Güvenlik Başkanlığı Hakkında Cumhurbaşkanlığı Kararnamesi, no. 177, Resmî Gazete 8.1.2025 no. 32776, as amended by Decrees 183 (RG 28.3.2025 no. 32855), 192 (RG 25.12.2025 no. 33118) and 203 (RG 31.10.2026 no. 33416)",
+      "type": "decree",
+      "binding": "binding",
+      "status": "in-force",
+      "in_force_from": "2025-01-08",
+      "url": "https://www.mevzuat.gov.tr/mevzuatmetin/19.5.177.pdf",
+      "official_language": "tr",
+      "consulted": "2026-12-27",
+      "provision": "Art. 4(1)(i) (added by Decree 183, reworded by Decree 192): the Presidency builds the *dijital devlet kurumsal mimarisi* (digital government enterprise architecture) and sets the principles, procedures and standards on the administrative, financial and technical characteristics of the IT products, services and systems that public bodies 'temin edeceği veya geliştireceği' (will procure or develop). Art. 4(1)(j) (added by Decree 192): sets project-management principles and standards for public IT projects and gives an opinion to the Strategy and Budget Presidency on the financial and technical dimensions of those projects. Art. 4(1)(k): develops and runs the e-Government Gateway and shared digital-government products, services and systems and sets integration standards. Art. 4(1)(a): legislation and strategies on cyber security and digital government. A Directorate-General for Digital Government was added by Decree 192. Verifier (28.12.2026): consolidated Decree no. 1 on the Organisation of the Presidency (mevzuat.gov.tr 19.5.1) shows that Decree 183 (RG 28.3.2025 no. 32855, Arts. 10-12, 21) repealed Arts. 527-527/B on the Digital Transformation Office and refers to it as 'Kapatılan Dijital Dönüşüm Ofisi' (closed Office); no clause transferring references to the Office to another body was found in Decree 1 or Decree 177."
+    },
+    {
+      "id": "TR-K7545",
+      "title": "Cybersecurity Law, Arts. 5 and 6",
+      "citation": "Siber Güvenlik Kanunu, Kanun no. 7545, adopted 12.3.2025, Resmî Gazete 19.3.2025 no. 32846 (consolidated, incl. Law 7590 of 24.7.2026)",
+      "type": "statute",
+      "binding": "binding",
+      "status": "in-force",
+      "in_force_from": "2025-03-19",
+      "url": "https://www.mevzuat.gov.tr/mevzuatmetin/1.5.7545.pdf",
+      "official_language": "tr",
+      "consulted": "2026-12-27",
+      "provision": "Art. 5(1)(ğ): the Cybersecurity Presidency runs testing and certification of cyber-security software, hardware, products, systems and services. Art. 5(1)(ı): sets technical criteria for the cyber-security products and services to be used in public bodies and critical infrastructures and for the undertakings supplying them. Art. 6(1)(h): sets criteria for software, hardware, products and services to be used in the information systems of public bodies and critical infrastructures that affect cyber security, and the notifications to be made to the Presidency. Art. 6(1)(ı): sets minimum security criteria for cyber-security software, hardware, products and services, manages certification and authorisation of their suppliers, may require them to be brought into line with standards and take measures preventing the use of non-compliant ones (this power concerns cyber-security products, not software in general). Art. 20: in force on publication. Secondary rules under these articles were not located."
+    },
+    {
+      "id": "TR-GENELGE-2019-12",
+      "title": "Presidential Circular on Information and Communication Security Measures",
+      "citation": "Bilgi ve İletişim Güvenliği Tedbirleri ile İlgili 2019/12 Sayılı Cumhurbaşkanlığı Genelgesi, 5 July 2019, Resmî Gazete 6.7.2019 no. 30823",
+      "type": "decree",
+      "binding": "binding",
+      "status": "in-force",
+      "in_force_from": "2019-07-06",
+      "url": "https://www.resmigazete.gov.tr/eskiler/2019/07/20190706-10.pdf",
+      "official_language": "tr",
+      "consulted": "2026-12-27",
+      "provision": "Point 1: critical data (population, health, communication records, genetic and biometric data) is stored securely within the country. Point 3: data of public bodies is not stored in cloud storage services, except the institutions' own private systems or domestic service providers under the institution's control. Point 6: use of domestic social media and messaging applications is preferred. Point 11: domestic and national crypto systems encouraged. Point 12: for software or hardware to be procured, a written undertaking is obtained from producers and/or suppliers, as far as possible, that it has no feature unfit for its purpose and no *arka kapı* (back door). Point 13: procured or developed software is security-tested before use. Point 18: public e-mail servers are kept in the country and under the institution's control. Closing paragraphs: compliance with the *Bilgi ve İletişim Güvenliği Rehberi* (guide) is mandatory for new information systems of all public bodies and critical-infrastructure operators; existing systems are brought into line gradually; bodies (except for duties and activities carried out for national security and confidentiality) set up audit mechanisms for the guide, audit at least once a year and report to the Digital Transformation Office. The PDF has no machine text: read visually (agent 27.12.2026, verifier 28.12.2026)."
+    },
+    {
+      "id": "TR-GENELGE-2009-4",
+      "title": "Prime Ministry Circular on Interoperability Principles in Public Information Systems",
+      "citation": "Kamu Bilgi Sistemlerinde Birlikte Çalışabilirlik Esasları ile İlgili 2009/4 Sayılı Başbakanlık Genelgesi, Resmî Gazete 28.2.2009 no. 27155",
+      "type": "decree",
+      "binding": "binding",
+      "status": "in-force",
+      "in_force_from": "2009-02-28",
+      "url": "https://www.resmigazete.gov.tr/eskiler/2009/02/20090228-14.htm",
+      "official_language": "tr",
+      "consulted": "2026-12-27",
+      "provision": "Compliance with the principles and standards of the *Birlikte Çalışabilirlik Esasları Rehberi* (interoperability framework guide) 'zorunludur' (is mandatory) for new information systems of all central and local public bodies; non-compliant existing infrastructure is brought into line as soon as budget and priorities allow; the guide is updated under the coordination of the State Planning Organisation; Circular 2005/20 is repealed. Whether this circular and its guide are still applied after the 2018 change of government system and the 2025 transfer of digital-government tasks was not verified; the guide itself was not read."
+    },
+    {
+      "id": "TR-KIK-4734",
+      "title": "Public Procurement Law, Arts. 3(e), 5, 9, 12, 13, 22, 63, Additional Arts. 9, 12 and 13",
+      "citation": "Kamu İhale Kanunu, Kanun no. 4734 of 4.1.2002, Resmî Gazete 22.1.2002 no. 24648 (consolidated text)",
+      "type": "statute",
+      "binding": "binding",
+      "status": "in-force",
+      "in_force_from": "2003-01-01",
+      "url": "https://www.mevzuat.gov.tr/mevzuatmetin/1.5.4734.pdf",
+      "official_language": "tr",
+      "consulted": "2026-12-27",
+      "provision": "Not a transposition of Directive 2014/24/EU. No provision on preliminary market consultation was found (keyword search of the whole text). Art. 9: before the tender the administration determines the *yaklaşık maliyet* (estimated cost) through every kind of price research and records it in a calculation sheet; it is not disclosed. Art. 12: technical specifications are prepared by the administration; criteria must aim at efficiency and functionality, must not hinder competition and must ensure equal opportunity; compliance with national and/or international standards; no specific brand, model, patent, origin, source or product and no features pointing to a brand or model, except with 'veya dengi' (or equivalent) where no standard exists or the technical features cannot be defined. Art. 13: optional prior notice (*ön ilan*). Art. 5: open and restricted procedures are the basic procedures. Art. 22 (last paragraph): direct procurement after price research in the market. Art. 3(e): purchases from the State Supply Office for goods and services in its statute, and research and development purchases from the national scientific research council, are outside the Law. Art. 63(c): price advantage of up to 15% for domestic goods, compulsory at 15% for listed medium and high technology industrial products, and 'Yerli yazılım ürünü teklif eden istekliler lehine de %15 oranında fiyat avantajı sağlanması mecburidir' (a 15% price advantage for tenderers offering a domestic software product is compulsory); Art. 63(d): works contracts may require that software be wholly or partly domestic. Additional Art. 9: special regime for goods purchases aimed at regional development, strategic sectors, technology-transfer-based domestic production and R&D/innovation, outside most of the Law; technical requirements, cost and performance criteria and contract terms may be negotiated and administrations and tenderers may cooperate; such purchases 'gerçekleştirilebilir' (may be carried out) open only to goods produced in the country. Additional Art. 12 (Law 7491, 2023): the State Supply Office may buy vehicles, fuel, medicines and medical devices on behalf of administrations under its own regulation. Additional Art. 13 (Law 7590 of 24.7.2026): the President may extend domestic-preference rights and advantages, partly or wholly, to tenderers established in EU member states and to goods of EU origin on a reciprocity basis. Art. 69: in force 1.1.2003."
+    },
+    {
+      "id": "TR-MAL-ALIMI-YONETMELIGI",
+      "title": "Regulation on the Implementation of Goods Procurement Tenders, Arts. 8, 14, 61",
+      "citation": "Mal Alımı İhaleleri Uygulama Yönetmeliği (Kamu İhale Kurumu), consolidated text on mevzuat.gov.tr (file 7.5.12917)",
+      "type": "regulation",
+      "binding": "binding",
+      "status": "in-force",
+      "in_force_from": null,
+      "url": "https://www.mevzuat.gov.tr/mevzuatmetin/yonetmelik/7.5.12917.pdf",
+      "official_language": "tr",
+      "consulted": "2026-12-27",
+      "provision": "Art. 8: the estimated cost is calculated from prices requested from public bodies and professional organisations, price statements or pro forma invoices from producers or sellers, official price lists, earlier contract prices updated by index, or prices published on public bodies' websites; all documents are attached to the calculation sheet. This is price research, not a consultation on the solution. Art. 14: technical specification rules repeating Art. 12 of the Law; since 20.10.2020 specifications may not contain provisions preventing domestic goods from being offered; brand or model only with 'veya dengi'; provisions on after-sales service and spare parts are allowed. Art. 61: price advantage for domestic goods; para. 6 repeats the compulsory 15% advantage for a domestic software product."
+    },
+    {
+      "id": "TR-CK-13",
+      "title": "Presidential Decree on the Organisation of the Strategy and Budget Presidency, Art. 2",
+      "citation": "Strateji ve Bütçe Başkanlığı Teşkilatı Hakkında Cumhurbaşkanlığı Kararnamesi, no. 13, Resmî Gazete 24.7.2018 no. 30488 (consolidated)",
+      "type": "decree",
+      "binding": "binding",
+      "status": "in-force",
+      "in_force_from": "2018-07-24",
+      "url": "https://www.mevzuat.gov.tr/mevzuatmetin/19.5.13.pdf",
+      "official_language": "tr",
+      "consulted": "2026-12-27",
+      "provision": "Art. 2(1)(m): the Presidency prepares the yearly public investment programme together with the Ministry of Treasury and Finance. Art. 2(1)(n): together with that Ministry it sets the procedures for implementing public investment projects and steers and monitors implementation so that projects are effective, efficient, economical and completed on time. Only these two items were read."
+    },
+    {
+      "id": "TR-KALKINMA-PLANI-12",
+      "title": "Twelfth Development Plan 2024-2028, measures 586, 587.1, 966.1-966.4",
+      "citation": "On İkinci Kalkınma Planı (2024-2028), approved by the Grand National Assembly on 31.10.2023 (decision no. 1396) under Law 3067; text published by the Strategy and Budget Presidency",
+      "type": "policy",
+      "binding": "policy",
+      "status": "in-force",
+      "in_force_from": null,
+      "url": "https://www.sbb.gov.tr/wp-content/uploads/2023/12/On-Ikinci-Kalkinma-Plani_2024-2028_11122023.pdf",
+      "official_language": "tr",
+      "consulted": "2026-12-27",
+      "provision": "Measure 966: cost-effectiveness, security, sustainability, innovation and domestic added value in public bodies' ICT product and service purchases will be increased. 966.1: mechanisms for secure use of cloud services by public bodies and cloud migration roadmaps. 966.2: 'Açık kaynak kodlu yazılım geçiş analizleri doğrultusunda kamu kurumlarının açık kaynak kodlu yazılımlara geçişi hızlandırılacaktır' (the move of public bodies to open source will be accelerated in line with the transition analyses). 966.3: accreditation and standardisation mechanisms for IT firms serving the public sector, legal and administrative rules on purchasing and audit, a public-technology cluster. 966.4: a *kamu yazılım ürün ve teknolojileri kütüphanesi* (library of public software products and technologies) and a developer and service-design portal will be set up for sharing resources and experience (continues in the right column of plan p. 235, read visually by the verifier). 586: the open-source ecosystem will be developed (586.1 the 'Türkiye Açık Kaynak Platformu' made sustainable and effective, 586.2 promotion and training, 586.3 an open-source software cluster). 587.1: meeting the software needs of small firms primarily with open-source solutions will be supported. Only these measures were read (keyword search)."
+    },
+    {
+      "id": "TR-EC-REPORT-2025",
+      "title": "European Commission, Türkiye 2025 Report, Chapter 5: Public procurement",
+      "citation": "Commission Staff Working Document SWD(2025) 756 final, Brussels, 4.11.2025",
+      "type": "other",
+      "binding": "policy",
+      "status": "in-force",
+      "in_force_from": null,
+      "url": "https://enlargement.ec.europa.eu/document/download/4bb4ddd1-4f20-4ee0-92db-926996ec8dd1_en?filename=t%C3%BCrkiye-report-2025.pdf",
+      "official_language": "en",
+      "consulted": "2026-12-27",
+      "provision": "Secondary source (EU institution, not Turkish law). The legal framework on public procurement 'remains only partially aligned with the EU acquis'; concerns over compulsory domestic price advantage and offsets; growing number of exclusions, including the possibility to require public bodies to procure specific goods and services from the State Supply Office; domestic price advantage applied in 54.39% (value) and 41.62% (number) of international tenders in 2024; negotiated procedure 31.26% of tenders by value; the Development Plan uses procurement to promote domestic production and technology transfer. The chapter does not discuss market consultation or software."
+    },
+    {
+      "id": "TR-SAYISTAY-DDO-2023",
+      "title": "Court of Accounts, 2023 regularity audit report on the Digital Transformation Office",
+      "citation": "Sayıştay Başkanlığı, Dijital Dönüşüm Ofisi Başkanlığı 2023 Yılı Sayıştay Düzenlilik Denetim Raporu, September 2024",
+      "type": "audit",
+      "binding": "policy",
+      "status": "in-force",
+      "in_force_from": null,
+      "url": "https://www.sayistay.gov.tr/reports/download/V5g6BNKgBP-dijital-donusum-ofisi-baskanligi",
+      "official_language": "tr",
+      "consulted": "2026-12-27",
+      "provision": "Financial regularity audit of the body that coordinated Circular 2023/13 in 2023. Keyword search for 'açık kaynak', 'AKKY' and '2023/13' returned nothing: the report contains no finding on the receipt or follow-up of the transition reports. Absence in this one report is not evidence about compliance."
+    }
+  ],
+  "analysis": {
+    "scope_and_addressees": "Circular 2023/13 is addressed to almost the whole public sector: central administrations in schedules I-IV of Law 5018 and their attached and related bodies, special provincial administrations, municipalities with their affiliates, unions and enterprises, state economic enterprises and their majority-owned companies, majority publicly owned entities under privatisation, funds and revolving funds. Seven defence, intelligence and security bodies are excluded by name. There is no value threshold: the preference applies to every goods or service purchase that includes software supply.\n\nThe investment-programme rules (2027-2029 Guide, ICT Investment Principles, proposal-form guide) bind bodies whose projects are financed through the yearly public investment programme prepared by the Strategy and Budget Presidency (Decree 13 Art. 2(1)(m)); their exact personal scope beyond central government was not checked. Law 4734 applies to the administrations listed in its Art. 2. Circulars 2019/12 and 2009/4 address all public bodies, 2019/12 also critical-infrastructure operators.",
+    "core_obligation": "Three steps follow from Circular 2023/13. First, a one-off inventory of commercially licensed software and an *AKKY Geçişi Analiz ve Yol Haritası Raporu* showing which products can be replaced by open-source equivalents, due nine months after 29 July 2023. Second, a standing preference rule: in purchases including software, open-source equivalents are preferred to commercially licensed software unless unsuitable on technical and/or economic grounds; software built by firms and staff in Türkiye by customising existing open-source products is preferred to commercial software too, where it meets the need and no suitable open-source product exists. Third, a documentation duty attached to budget requests: when an appropriation is requested for commercially licensed software, the project proposal form sent to the Strategy and Budget Presidency must explain in detail the technical and economic reasons why open-source equivalents were not chosen.\n\nThe ICT Investment Principles (2022), on which the Presidency says it bases its evaluation of proposals, add a broader comparison: research open-source alternatives before acquiring server software and give them priority; compare sourcing methods (in-house, contracted development, package, customised package, open source) on total cost of ownership; check whether applications already used by other institutions can be used before building; avoid product, platform and single-contractor dependence; examine cloud as an alternative on cost-benefit. The proposal-form guide requires solution alternatives to be identified and, for projects requiring a feasibility study, compared on discounted whole-life cost, scope and risk, with reasons when the financially most efficient one is not chosen.\n\nNo duty to publish the comparison, no reuse catalogue to be consulted and no 'public money, public code' release rule were identified.",
+    "binding_force": "Circular 2023/13 is, on its face, an instruction of the President to the listed administrations, published in the Official Gazette; it is not a statute and its text gives tenderers no express right. Its precise legal force as a *Cumhurbaşkanlığı Genelgesi* was not checked against a constitutional or statutory source and is listed as an open question. The wording of point 3 is mandatory ('tercih edilecektir', 'açıklanacaktır'). No sanction is stated; the practical consequence is budgetary: the Strategy and Budget Presidency decides on appropriations and takes the transition reports into account (point 2).\n\nThe ICT Investment Principles are guidance of the Strategy and Budget Presidency, mostly worded as recommendations, which the Presidency says it bases its evaluation on; the proposal-form guide states that compliance will be required for investment-programme projects. Both are referred to by the investment-programme guide (para. 41), itself the annex to Presidential Circular 2026/10 (RG 12.9.2026). The Twelfth Development Plan measures are policy. Law 4734 and its implementing regulation are binding law but contain no software-evaluation duty; the only software-specific statutory rule found is the compulsory 15% price advantage for domestic software (Art. 63(c)).",
+    "justification_and_exceptions": "Comply-or-explain: the preference yields where the open-source equivalent is unsuitable 'teknik ve/veya ekonomik gerekçelerle'. The circular does not define these grounds; it only requires that they be technical and economic and set out in detail in the proposal form. The Investment Principles supply the criteria likely to be used (total cost of ownership, wide and active use, community size, documentation, availability of paid support, institutional capacity).\n\nSeven named defence, intelligence and security bodies are outside the circular. Purchases that do not pass through an appropriation request to the Strategy and Budget Presidency are covered by the preference rule but have no stated documentation step. The methodology guide and report template referred to in point 1 could not be read (the Digital Transformation Office site did not respond).",
+    "oversight_and_enforcement": "Budget gate: the Strategy and Budget Presidency evaluates ICT investment proposals submitted through the KaYa system and prepares the investment programme (Decree 13 Art. 2(1)(m)-(n); 2027-2029 Guide para. 41). Since Decree 192 (25 December 2025) the Cybersecurity Presidency gives that Presidency an opinion on the financial and technical dimensions of public IT projects and sets the principles and standards for IT products, services and systems that public bodies procure or develop (Decree 177 Art. 4(1)(i)-(j)); under Law 7545 Arts. 5-6 it sets criteria for software, hardware, products and services affecting cyber security in public bodies' information systems (Art. 6(1)(h)) and may prevent the use of cyber-security products that do not meet its standards (Art. 6(1)(ı)).\n\nThe circular names the Digital Transformation Office as coordinator and recipient of the reports. The Office was closed by Decree 183 (RG 28.3.2025), which repealed its articles in Decree no. 1, and the consolidated Decree 177 shows that digital-government tasks went to the Cybersecurity Presidency in 2025 (reworded by Decree 192). No clause transferring the Office's references or its role under the circular was found, so which body now receives and follows up the transition reports is not established from a primary text.\n\nProcurement complaints go to the Public Procurement Authority. No decision of its Board, no court ruling and no Court of Accounts finding on the open-source preference was found; the Court of Accounts' 2023 audit report on the Digital Transformation Office does not mention it. This is a research gap, not a negative finding.",
+    "interplay_with_procurement_law": "Türkiye is a candidate country; Law 4734 of 2002 is not a transposition of Directive 2014/24/EU and the Commission's 2025 report calls the framework 'only partially aligned'. No equivalent of Art. 40 (preliminary market consultation) or Art. 41 (prior involvement of candidates) was found in the Law. What exists before the tender is price research for the confidential estimated cost (Law Art. 9; Goods Regulation Art. 8), which does not explore alternative solutions, and an optional prior notice (Art. 13).\n\nTechnical specifications (Law Art. 12; Goods Regulation Art. 14) approximate the neutrality rule of Directive Art. 42: efficiency and functionality, no obstacle to competition, standards, no brand, model, patent, origin or source except with 'veya dengi'. The circular's open-source preference therefore works upstream, at needs definition and budget request, and has to be turned into specifications that do not name products. How a preference for a licensing model is reconciled with Art. 12 is not addressed in any text read.\n\nDomestic preference is the strongest software-specific procurement rule: a compulsory 15% price advantage for domestic software (Art. 63(c)), a ban on specifications that prevent domestic goods being offered, and priority in investment evaluation for products with a high domestic share. The Commission criticises compulsory domestic price advantage as discriminatory. Since Law 7590 (24 July 2026) Additional Art. 13 lets the President extend these advantages to EU tenderers and EU-origin goods on a reciprocity basis; whether this has been used was not checked. The special regime of Additional Art. 9 (strategic, technology-transfer and innovation goods purchases) allows negotiation of technical requirements and cooperation between administration and tenderers, the closest thing to a solution dialogue found, but it is not a market consultation and is tied to domestic production. Purchases from the State Supply Office are outside the Law (Art. 3(e)). The Public Procurement General Communiqué and the service procurement regulation were not read.",
+    "regional_and_local_level": "No regional or local legislative level on procurement or ICT was identified (the constitutional allocation of powers was not read); no regional instrument was found. The national rules reach local level directly: Circular 2023/13 names special provincial administrations, municipalities, their affiliates, unions and enterprises; Circular 2009/4 covers central and local bodies; Law 4734 covers local administrations. Municipal practice (transition reports, council decisions) was not searched.",
+    "practice_and_evidence": "Evidence of application is thin in the sources read. The Twelfth Development Plan (measure 966.2) speaks of accelerating the move to open source 'in line with the transition analyses', which presupposes that analyses under the circular exist, and the investment-programme page offers a software systems inventory table. No published transition report, no statistic on justifications accepted or refused by the Strategy and Budget Presidency, and no public catalogue of reusable government software were found, although measure 966.4 of the Twelfth Development Plan plans a library of public software products and technologies for sharing resources and experience; whether it exists was not checked. The Presidency's 2026 public ICT investment report (9 pages, machine-readable) is a statistical overview of central-government ICT investment (328 projects, TRY 58.5 billion allocated in 2026) and does not mention open source or licences (verifier, 28.12.2026).\n\nThe Commission's 2025 report gives figures on domestic price advantage (54.39% of international tenders by value in 2024) but nothing on software. Press and ministry pages reporting migrations to the national Linux distribution in schools were seen in search results only and are not used as evidence."
+  },
+  "open_questions": [
+    "Read the 'Açık Kaynak Kodlu Yazılıma Geçiş Analiz Rehberi' and the report template: https://cbddo.gov.tr/ timed out (curl, 25 s and 90 s, 27.12.2026); web.archive.org answered 'Temporarily Offline'; the Cybersecurity Presidency site is a JavaScript application with no readable links. Find where the guide is hosted now.",
+    "Confirm from the Official Gazette that Circular 2023/13 has not been amended or replaced, and which body took over the Digital Transformation Office's role in it. The closure of the Office by Decree 183 (RG 28.3.2025 no. 32855) is now confirmed from the consolidated Decree no. 1 (verifier, 28.12.2026), but neither Decree 1 nor Decree 177 contains a clause transferring references to the Office; Decree 183 and Decree 192 themselves were not opened in the Official Gazette.",
+    "Check the current version of the ICT project guidance: the page https://www.sbb.gov.tr/kamu-bit-projeleri-rehberi/ still shows the 2023 forms and the text of the 2023-2025 guide; verify whether the proposal forms contain a field for the open-source justification required by point 3 of the circular (the .docx forms were not opened).",
+    "Kamu İhale Genel Tebliği (Public Procurement General Communiqué) and Hizmet Alımı İhaleleri Uygulama Yönetmeliği: not read. mevzuat.gov.tr file numbers tried for the Communiqué (9.5.13270 to 13273) returned the site shell. Check for software-specific rules (licence purchases, software service tenders, domestic software certificate).",
+    "Definition and certification of 'yerli yazılım ürünü' (domestic software product) for the compulsory 15% price advantage: the domestic goods communiqué of the industry ministry was not read.",
+    "Secondary rules under Law 7545 Arts. 5-6 and Decree 177 Art. 4(1)(i) (criteria and standards for software procured by public bodies): none located; check whether any has been issued in 2026.",
+    "Bilgi ve İletişim Güvenliği Rehberi (mandatory under Circular 2019/12) and Birlikte Çalışabilirlik Esasları Rehberi (Circular 2009/4): not read; check for supplier-exit, source-code escrow, data portability and open-standard requirements, and whether Circular 2009/4 is still applied.",
+    "Case law and audit: search Public Procurement Board decisions (ekap.kik.gov.tr) on software specifications and brand naming, Council of State rulings, and Court of Accounts reports of 2024 and 2025 for findings on Circular 2023/13 or licence spending. Only one Court of Accounts report was keyword-searched.",
+    "State Supply Office: read its statute and catalogue rules for software, and the legal basis under which bodies may be required to buy specific goods and services from it (mentioned by the Commission report).",
+    "Contract-level exit and lock-in clauses: check the standard contracts annexed to the implementing regulations and Law 4735 for source-code delivery, intellectual property and data return clauses.",
+    "Legal force of a presidential circular (Cumhurbaşkanlığı Genelgesi) under the 2017 constitutional system: check the Constitution and case law of the Council of State on whether circulars bind municipalities and state enterprises and whether breaches can be invoked in procurement complaints (added by the verifier, 28.12.2026)."
+  ],
+  "confidence": "medium",
+  "sources": [],
+  "new_sources": [
+    {
+      "id": "TR1",
+      "type": "Legislation",
+      "title": "Presidential Circular 2023/13 on the Use of Open Source Software in the Public Sector (Resmî Gazete 29.7.2023 no. 32263)",
+      "url": "https://www.resmigazete.gov.tr/eskiler/2023/07/20230729-34.pdf",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "TR2",
+      "type": "Guidance",
+      "title": "Strategy and Budget Presidency, Public ICT Investment Principles (2022)",
+      "url": "https://www.sbb.gov.tr/wp-content/uploads/2023/06/Kamu-Bilgi-ve-Iletisim-Teknolojileri-Yatirim-Ilkeleri.pdf",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "TR3",
+      "type": "Guidance",
+      "title": "Strategy and Budget Presidency, ICT Project Proposal Form Preparation Guide (2023)",
+      "url": "https://www.sbb.gov.tr/wp-content/uploads/2023/06/ProjeTeklif-Formu-Hazirlama-Kilavuzu_2023.docx",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "TR4",
+      "type": "Guidance",
+      "title": "Strategy and Budget Presidency, page 'Kamu Bilgi ve İletişim Teknolojileri Projeleri Hazırlama Rehberi'",
+      "url": "https://www.sbb.gov.tr/kamu-bit-projeleri-rehberi/",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "TR5",
+      "type": "Legislation",
+      "title": "2027-2029 Public Investment Programme Preparation Guide (annex to Presidential Circular 2026/10)",
+      "url": "https://www.sbb.gov.tr/wp-content/uploads/2026/09/2027-2029-Donemi-Kamu-Yatirim-Programi-Hazirlama-Rehberi.pdf",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "TR6",
+      "type": "Legislation",
+      "title": "Presidential Circular 2026/10 on the 2027-2029 Public Investment Programme preparations (Resmî Gazete 12.9.2026 no. 33368; copy published by the Strategy and Budget Presidency)",
+      "url": "https://www.sbb.gov.tr/wp-content/uploads/2026/09/2027-2029-Donemi-Kamu-Yatirim-Programi-Hazirliklari-Genelgesi.pdf",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "TR7",
+      "type": "Legislation",
+      "title": "Presidential Decree no. 177 on the Cybersecurity Presidency (consolidated)",
+      "url": "https://www.mevzuat.gov.tr/mevzuatmetin/19.5.177.pdf",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "TR8",
+      "type": "Legislation",
+      "title": "Cybersecurity Law no. 7545 (consolidated)",
+      "url": "https://www.mevzuat.gov.tr/mevzuatmetin/1.5.7545.pdf",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "TR9",
+      "type": "Legislation",
+      "title": "Presidential Circular 2019/12 on Information and Communication Security Measures (Resmî Gazete 6.7.2019 no. 30823)",
+      "url": "https://www.resmigazete.gov.tr/eskiler/2019/07/20190706-10.pdf",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "TR10",
+      "type": "Legislation",
+      "title": "Prime Ministry Circular 2009/4 on Interoperability Principles in Public Information Systems (Resmî Gazete 28.2.2009 no. 27155)",
+      "url": "https://www.resmigazete.gov.tr/eskiler/2009/02/20090228-14.htm",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "TR11",
+      "type": "Legislation",
+      "title": "Public Procurement Law no. 4734 (consolidated)",
+      "url": "https://www.mevzuat.gov.tr/mevzuatmetin/1.5.4734.pdf",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "TR12",
+      "type": "Legislation",
+      "title": "Regulation on the Implementation of Goods Procurement Tenders (consolidated)",
+      "url": "https://www.mevzuat.gov.tr/mevzuatmetin/yonetmelik/7.5.12917.pdf",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "TR13",
+      "type": "Legislation",
+      "title": "Presidential Decree no. 13 on the Organisation of the Strategy and Budget Presidency (consolidated)",
+      "url": "https://www.mevzuat.gov.tr/mevzuatmetin/19.5.13.pdf",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "TR14",
+      "type": "Policy",
+      "title": "Twelfth Development Plan 2024-2028",
+      "url": "https://www.sbb.gov.tr/wp-content/uploads/2023/12/On-Ikinci-Kalkinma-Plani_2024-2028_11122023.pdf",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "TR15",
+      "type": "EU report",
+      "title": "European Commission, Türkiye 2025 Report, SWD(2025) 756 final (secondary source)",
+      "url": "https://enlargement.ec.europa.eu/document/download/4bb4ddd1-4f20-4ee0-92db-926996ec8dd1_en?filename=t%C3%BCrkiye-report-2025.pdf",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "TR16",
+      "type": "Audit",
+      "title": "Court of Accounts, 2023 regularity audit report on the Digital Transformation Office (September 2024)",
+      "url": "https://www.sayistay.gov.tr/reports/download/V5g6BNKgBP-dijital-donusum-ofisi-baskanligi",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "TR17",
+      "type": "Report",
+      "title": "Strategy and Budget Presidency, Public ICT Investment Report 2026 (statistical; no mention of open source)",
+      "url": "https://www.sbb.gov.tr/wp-content/uploads/2026/12/Kamu-Bilgi-ve-Iletisim-Teknolojileri-2026-Yili-Yatirim-Raporu.pdf",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "TR18",
+      "type": "Legislation",
+      "title": "Presidential Decree no. 1 on the Organisation of the Presidency (consolidated; closure of the Digital Transformation Office by Decree 183)",
+      "url": "https://www.mevzuat.gov.tr/mevzuatmetin/19.5.1.pdf",
+      "consulted": "2026-12-28"
+    }
+  ]
+}

@@ -2,68 +2,302 @@
   "code": "IT",
   "name": "Italy",
   "status": "agent-draft",
-  "last_verified": "2026-12-24",
+  "last_verified": "2026-12-28",
   "categories": [
     "A"
   ],
-  "summary": "Italy has the most explicit statutory pre-procurement software duty in the sample: Art. 68 CAD requires every public administration to acquire software only after a technical-economic comparison of six solution types (including reuse and free/open-source software), and permits proprietary licences only if that comparison reasonedly shows no adequate public-sector or open-source solution exists. Art. 69 CAD adds a publication/reuse duty for publicly commissioned code. AgID guidelines turn this into a phased procedure, with Developers Italia as the search catalogue. Enforcement relies on general digital-transition oversight rather than a dedicated approval body, and published case law or audits were not found.",
+  "summary": "Art. 68 CAD requires every public administration to acquire software only after a technical-economic comparison of six solution types (including reuse and free/open-source software) and allows proprietary licences only if that comparison shows, with reasons, that no adequate public-sector or open-source solution exists. Art. 69 adds a duty to release publicly commissioned code. AgID guidelines of 9 May 2019 turn this into a phased procedure; the reasons are kept on file and need not be published. There is no approval of the comparison by a central body: the only ex-ante check is a mandatory, non-binding AgID opinion on the technical-economic adequacy of ICT contracts of central administrations above EUR 1 million (negotiated) or EUR 2 million (open or restricted). A reform draft before Parliament (A.G. 476) would require publication of the assessment on an AgID model.",
   "existing_entry_check": {
     "verdict": "confirmed",
-    "notes": "Art. 68(1), (1-bis) and (1-ter) CAD read in the current Normattiva text and the docs.italia copy; they match the matrix row (technical-economic comparison, reuse-first, OSS evaluation, reasoned justification before proprietary licensing). The AgID guideline phases were read on docs.italia. Minor point: the text of Art. 68(1-bis) still cites D.Lgs. 50/2016 (repealed and replaced by D.Lgs. 36/2023), so the cross-reference is stale; this does not change the duty.",
+    "notes": "Art. 68(1), (1-bis), (1-ter) and Art. 69 CAD re-read on Normattiva on 2026-12-27 (both in the wording in force since 27 January 2018); the AgID guidelines (Determinazione n. 115/2019, Gazzetta Ufficiale n. 119 of 23 May 2019) re-read on docs.italia and in the AgID PDF. They match the matrix row: technical-economic comparison, reuse-first, open-source evaluation, reasoned justification before proprietary licensing. No change to the row is proposed. Points a reviewer may want to add elsewhere, not in the row: (1) Art. 14-bis(2)(f) CAD provides a mandatory, non-binding AgID opinion for central administrations above EUR 1 million / 2 million, on technical-economic adequacy, not on the Art. 68 comparison; (2) the reference to D.Lgs. 50/2016 in Art. 68(1-bis) is redirected to D.Lgs. 36/2023 by Art. 226(5) of that code; (3) A.G. 476, pending, would add publication of the assessment and make the AgID opinion binding at EUR 10 million / 20 million. If A.G. 476 is adopted the row should be reviewed.",
     "proposed_text": null
   },
   "instruments": [
     {
       "id": "IT-CAD-68",
       "title": "Codice dell'Amministrazione Digitale, Art. 68 (Analisi comparativa delle soluzioni)",
-      "citation": "D.Lgs. 7 March 2005, n. 82, Art. 68 (as amended by D.Lgs. 179/2016 and D.Lgs. 217/2017)",
+      "citation": "D.Lgs. 7 March 2005, n. 82, Art. 68 (current wording after D.Lgs. 179/2016 and D.Lgs. 217/2017; Normattiva: text in force since 27 January 2018)",
       "type": "statute",
       "binding": "binding",
       "status": "in-force",
-      "in_force_from": null,
-      "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-03-07;82!vig=~art68",
+      "in_force_from": "2018-01-27",
+      "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-03-07;82~art68!vig=",
       "official_language": "it",
-      "consulted": "2026-12-05",
-      "provision": "Para. 1: public administrations acquire software respecting economy and efficiency, investment protection, reuse and technological neutrality, after a technical and economic *valutazione comparativa* among: (a) software developed for the administration, (b) reuse of public-sector software, (c) free/open-source software, (d) cloud software, (e) proprietary software under licence, (f) combinations. Para. 1-bis: before purchase, compare on total cost (purchase, implementation, maintenance, support), use of open data formats/interfaces and interoperability standards, and supplier guarantees on security, data protection and service levels. Para. 1-ter: proprietary licensed software is allowed only if the comparison shows, with reasons (*motivatamente*), the impossibility of using solutions already available in public administration or free/open-source software adequate to the needs; the method and criteria are set by AgID. Paras. 2, 2-bis, 3 and 4 are repealed."
+      "consulted": "2026-12-27",
+      "provision": "Para. 1: public administrations acquire software or parts of it respecting economy and efficiency, investment protection, reuse and technological neutrality, after a technical and economic *valutazione comparativa* among: (a) software developed for the administration, (b) reuse of software developed for the public administration, (c) free/open-source software, (d) software used as cloud computing, (e) proprietary software under licence, (f) combinations. Para. 1-bis: before purchasing under the procurement code, they compare the solutions on (a) total cost (purchase, implementation, maintenance, support), (b) use of open data formats and interfaces and of standards ensuring interoperability and *cooperazione applicativa*, (c) supplier guarantees on security, data-protection compliance and service levels. Para. 1-ter: proprietary licensed software is allowed only if the comparison shows, with reasons (*motivatamente*), the impossibility of using solutions already available within the public administration or free/open-source software adequate to the needs; the assessment follows the method and criteria set by AgID. Paras. 2, 2-bis, 3 and 4 are repealed. Para. 1-bis still names D.Lgs. 50/2016; Art. 226(5) D.Lgs. 36/2023 redirects that reference to the 2023 code (see IT-CCP-226). in_force_from is the date of the current wording; the comparative-assessment duty itself is older (earlier versions not re-read)."
     },
     {
       "id": "IT-CAD-69",
       "title": "Codice dell'Amministrazione Digitale, Art. 69 (Riuso delle soluzioni e standard aperti)",
-      "citation": "D.Lgs. 7 March 2005, n. 82, Art. 69",
+      "citation": "D.Lgs. 7 March 2005, n. 82, Art. 69 (Normattiva: text in force since 27 January 2018)",
       "type": "statute",
       "binding": "binding",
       "status": "in-force",
-      "in_force_from": null,
-      "url": "https://docs.italia.it/italia/piano-triennale-ict/codice-amministrazione-digitale-docs/it/stabile/_rst/capo_VI-articolo_69.html",
+      "in_force_from": "2018-01-27",
+      "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-03-07;82~art69!vig=",
       "official_language": "it",
-      "consulted": "2026-12-05",
-      "provision": "Para. 1: administrations owning software built to a public client's specifications must make the source code, with documentation, available in a public repository under an open licence, free of charge to other administrations or legal persons, except for reasoned public-order and security, national-defence or electoral reasons. Para. 2: specifications/tender documents must provide, unless excessively burdensome for proven technical-economic reasons, that the commissioning administration holds all rights in software developed for it. Para. 2-bis: source code, documentation and functional description are published on platforms identified by AgID guidelines. (Docs.italia consolidated copy; not an official journal.)"
+      "consulted": "2026-12-27",
+      "provision": "Para. 1: administrations that own solutions and software built to the public client's specifications must make the source code, complete with documentation, available in a public repository under an open licence, free of charge to other administrations or legal persons wishing to adapt it, except for reasoned public-order and security, national-defence and electoral reasons. Para. 2: specifications and project documents provide, unless excessively burdensome for proven technical-economic reasons, that the commissioning administration always holds all rights in software and ICT services developed specifically for it. Para. 2-bis: source code, documentation and technical-functional description are published through one or more platforms identified by AgID guidelines. Art. 70 (national catalogue of reusable programs) was repealed by D.Lgs. 217/2017. Verified on Normattiva on 2026-12-27; the docs.italia copy (source IT6) matches."
     },
     {
       "id": "IT-AGID-LG",
       "title": "Linee guida su acquisizione e riuso di software per le pubbliche amministrazioni (AgID)",
-      "citation": "AgID guidelines implementing Arts. 68 and 69 CAD (adoption act and date to be confirmed)",
+      "citation": "AgID, Determinazione n. 115/2019 of 9 May 2019; notice in Gazzetta Ufficiale, Serie Generale n. 119 of 23 May 2019 (notice 19A03233); adopted under Arts. 68, 69 and 71 CAD",
       "type": "guideline",
-      "binding": "soft-law",
+      "binding": "binding",
       "status": "in-force",
-      "in_force_from": null,
+      "in_force_from": "2019-05-09",
       "url": "https://docs.italia.it/italia/developers-italia/lg-acquisizione-e-riuso-software-per-pa-docs/it/stabile/acquisizione-software/valutazione-comparativa.html",
       "official_language": "it",
-      "consulted": "2026-12-05",
-      "provision": "Describe the six solution types of Art. 68(1) (OSS = OSI-certified licences; cloud treated as a delivery mode), define the Art. 68(1-bis) criteria (TCO over an adequate time window including migration cost; open formats and interfaces/APIs; interoperability standards; security; data protection; SLAs) and set a three-macro-phase process: (1) needs and constraints; (2) search and evaluation of public-sector reuse solutions first, then open-source solutions, ending with an *accertamento impossibilità* step; (3) only then proprietary solutions and new development, compared on TCO. Developers Italia is the search and publication platform replacing the repealed national catalogue (Art. 70). Addressees are the administrations of Art. 1(2) D.Lgs. 165/2001. Whether the guidelines carry binding force under Art. 71 CAD was not verified."
+      "consulted": "2026-12-27",
+      "provision": "Adopted by AgID Determinazione n. 115/2019 of 9 May 2019 (AgID transparency portal; the portal notes that the number printed on the act as 115/2018 is a clerical error) and announced in the Gazzetta Ufficiale n. 119 of 23 May 2019; they replace AgID Circolare 63/2013. They describe the six solution types of Art. 68(1) (cloud treated as a delivery mode), define the Art. 68(1-bis) criteria (TCO including migration cost; open formats and interfaces; interoperability; security; data protection; service levels) and set three macro-phases: (1) needs and constraints; (2) search and evaluation of public-sector reuse solutions, then of open-source solutions, on Developers Italia, ending with Fase 2.7 *accertamento impossibilità*: a document, with no prescribed form, stating why no reuse or open-source solution fits, to be kept in the procedure file (*da conservare agli atti del procedimento*); (3) only then proprietary solutions and new development, compared on TCO. Publication of the assessment is not required. Addressees (section 1.4): the administrations of Art. 1(2) D.Lgs. 165/2001, within the allocation of competences of Art. 117 of the Constitution, including port system authorities and the independent administrative authorities; the public-service operators and publicly controlled companies of Art. 2(2)(b)-(c) CAD are not named. Legal force: guidelines adopted under Art. 71 CAD contain *regole tecniche e di indirizzo* and take effect on publication on the AgID site; AgID supervises compliance with them under Art. 18-bis(1) CAD. The Government's report on A.G. 476 states that the Consiglio di Stato (special commission, opinion n. 2122 of 10 October 2017) qualified such guidelines as binding acts of technical regulation; that opinion itself was not read. The current statute does not say in terms that the guidelines are binding; A.G. 476 would add this (new Art. 71(1-quater))."
     },
     {
       "id": "IT-AGID-ALL-E",
       "title": "Allegato E - Tabella sinottica degli elementi necessari al percorso decisionale",
-      "citation": "Annex E to the AgID guidelines",
+      "citation": "Annex E to the AgID guidelines adopted by Determinazione n. 115/2019",
+      "type": "guideline",
+      "binding": "binding",
+      "status": "in-force",
+      "in_force_from": "2019-05-09",
+      "url": "https://docs.italia.it/italia/developers-italia/lg-acquisizione-e-riuso-software-per-pa-docs/it/stabile/attachments/allegato-e-tabella-sinottica-degli-elementi-necessari-al-percorso-decisionale.html",
+      "official_language": "it",
+      "consulted": "2026-12-27",
+      "provision": "Synoptic table mapping each of the six Art. 68(1) solution types to the duties that apply: release for reuse (Art. 69(1)), acquisition of ownership of rights (Art. 69(2)), economic assessment by TCO and technical assessment (Art. 68(1-bis) and (1-ter)), interoperability, security guarantees, privacy compliance and adequate service levels. For proprietary licensed software the release and ownership duties do not apply, except for software created to enable application interoperability (for example APIs). Same legal status as the guidelines (see IT-AGID-LG)."
+    },
+    {
+      "id": "IT-CAD-14BIS",
+      "title": "Codice dell'Amministrazione Digitale, Art. 14-bis(2)(f) and (g) (AgID opinions on ICT contracts)",
+      "citation": "D.Lgs. 7 March 2005, n. 82, Art. 14-bis(2), letters (f) and (g) (Normattiva: text in force since 17 July 2020)",
+      "type": "statute",
+      "binding": "binding-central-only",
+      "status": "in-force",
+      "in_force_from": "2020-07-17",
+      "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-03-07;82~art14bis!vig=",
+      "official_language": "it",
+      "consulted": "2026-12-27",
+      "provision": "Letter (f): AgID issues technical opinions that are mandatory but not binding (*obbligatori e non vincolanti*) on draft contracts and framework agreements of central public administrations for the acquisition of goods and services for automated information systems, as to technical-economic adequacy (*congruità tecnico-economica*), where the gross value exceeds EUR 1,000,000 in a negotiated procedure and EUR 2,000,000 in a restricted or open procedure. The opinion takes into account effectiveness, economy and spending optimisation, favours shared infrastructures and standards, and must be consistent with the approved three-year plans; it is given within 45 days; Arts. 16 and 17-bis of Law 241/1990 apply; copies relevant to ANAC are sent to it. Letter (g): mandatory and binding opinions on the essential elements of tenders launched under Art. 1(512) of Law 208/2015 by Consip and the *soggetti aggregatori* for ICT goods and services defined as strategic in the three-year plan. Neither letter mentions the Art. 68 comparison. Letter (a) gives AgID the power to issue guidelines and to supervise compliance with the Code; letter (b) the three-year ICT plan."
+    },
+    {
+      "id": "IT-AGID-CIRC-2-2022",
+      "title": "AgID Circolare n. 2 of 9 November 2022 - I pareri dell'AgID ai sensi dell'art. 14-bis comma 2 lettere f) e g) del CAD",
+      "citation": "AgID, Circolare n. 2 of 9 November 2022; updates the earlier notes, last CNIPA Circolare n. 55 of 13 February 2009 (the AgID page on opinions lists Determinazione n. 302/2022 as a related document; the circular itself does not name its adopting act)",
+      "type": "guideline",
+      "binding": "soft-law",
+      "status": "in-force",
+      "in_force_from": "2022-11-09",
+      "url": "https://www.agid.gov.it/sites/agid/files/2024-05/Circolare%20n.%202%2009%20nov%202022%20pareri.pdf",
+      "official_language": "it",
+      "consulted": "2026-12-27",
+      "provision": "Explains the two opinions. The request is a mandatory step of the acquisition procedure above the thresholds; central administrations may depart from a non-binding opinion by giving reasons, while Consip and the aggregators must follow binding ones. From 1 January 2023 tenders of aggregators for strategic ICT goods and services with a starting price above EUR 10 million (VAT included) are also treated as strategic. Annex A (structure of the explanatory report to send with the request), point 3.2 *Criteri di scelta delle soluzioni*: the administration states how the technological solutions were identified (for example through the comparative assessment under Art. 68 CAD), gives reasons for its technology choices and for how interoperability, compatibility and openness (reduction of lock-in) were considered, and says whether reuse solutions (for example in the AgID catalogue) were checked and, if found but not used, why. The AgID page on opinions reports for 2023 21 mandatory non-binding opinions and 5 mandatory binding ones."
+    },
+    {
+      "id": "IT-CAD-71",
+      "title": "Codice dell'Amministrazione Digitale, Art. 71 (Regole tecniche)",
+      "citation": "D.Lgs. 7 March 2005, n. 82, Art. 71 (Normattiva: text in force since 27 January 2018)",
+      "type": "statute",
+      "binding": "binding",
+      "status": "in-force",
+      "in_force_from": "2018-01-27",
+      "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-03-07;82~art71!vig=",
+      "official_language": "it",
+      "consulted": "2026-12-27",
+      "provision": "Para. 1: AgID, after a public consultation of thirty days, having heard the competent administrations and the data-protection authority and obtained the opinion of the *Conferenza unificata*, adopts guidelines containing the technical rules and guidance (*regole tecniche e di indirizzo*) for implementing the Code. The guidelines take effect after publication in a dedicated area of the AgID website, and notice is given in the Gazzetta Ufficiale. They are updated by the same procedure. Para. 1-ter: technical rules conform to accessibility requirements, international standardisation and EU law."
+    },
+    {
+      "id": "IT-CAD-17-18BIS",
+      "title": "Codice dell'Amministrazione Digitale, Arts. 17 and 18-bis (digital-transition officer, digital ombudsman, AgID supervision and sanctions)",
+      "citation": "D.Lgs. 7 March 2005, n. 82, Art. 17 (Normattiva: text in force since 2 March 2024) and Art. 18-bis (text in force since 30 June 2022)",
+      "type": "statute",
+      "binding": "binding",
+      "status": "in-force",
+      "in_force_from": "2022-06-30",
+      "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-03-07;82~art18bis!vig=",
+      "official_language": "it",
+      "consulted": "2026-12-27",
+      "provision": "Art. 17(1): each administration entrusts the digital transition to a single office; under letter (j-bis) that office plans and coordinates purchases of IT solutions and systems so that they are compatible with the digital agenda and the three-year plan. Art. 17(1-quater): the *difensore civico per il digitale* sits at AgID; anyone may report alleged breaches of the Code by the bodies of Art. 2(2); if a report is not manifestly unfounded it goes to the AgID Director General for the Art. 18-bis powers. Art. 18-bis(1)-(3): AgID supervises compliance with the Code, the guidelines and the three-year plan, on its own motion or on a report from the ombudsman; it may request documents, puts the breach to the body, sets a time limit to comply, reports to the disciplinary office and the independent evaluation body, and publishes these reports on its site. Para. 4: ascertained breaches count for the performance assessment of the responsible managers and entail managerial and disciplinary liability under Arts. 21 and 55 D.Lgs. 165/2001. Para. 5: the fine of EUR 10,000 to 100,000 applies, where the body does not comply within the para. 3 time limit, to breaches of a closed list of provisions (Arts. 5, 7(3), 41(2) and (2-bis), 43(1-bis), 50(3-ter), 50-ter(5), 64(3-bis), 64-bis CAD; Art. 65(1) D.Lgs. 217/2017; Art. 33-septies(4) DL 179/2012); Arts. 68 and 69 are not in the list; failure to supply requested documents is punished with that fine reduced by half (para. 1). Para. 6: for the listed breaches and for breaches of Art. 13-bis(4) the Presidency of the Council may appoint a *commissario ad acta*. URL: Art. 18-bis; Art. 17 was read at the same portal (~art17)."
+    },
+    {
+      "id": "IT-CAD-2",
+      "title": "Codice dell'Amministrazione Digitale, Art. 2 (Finalità e ambito di applicazione)",
+      "citation": "D.Lgs. 7 March 2005, n. 82, Art. 2 (Normattiva: text in force since 30 January 2025)",
+      "type": "statute",
+      "binding": "binding",
+      "status": "in-force",
+      "in_force_from": "2025-01-30",
+      "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-03-07;82~art2!vig=",
+      "official_language": "it",
+      "consulted": "2026-12-27",
+      "provision": "Para. 2: the Code applies to (a) the public administrations of Art. 1(2) D.Lgs. 165/2001, respecting the allocation of competences of Art. 117 of the Constitution, including port system authorities and the independent authorities; (b) operators of public services, including listed companies, for services of public interest; (c) publicly controlled companies as defined in D.Lgs. 175/2016, except listed ones outside letter (b). Para. 6: the Code does not apply to the exercise of public order and security, defence and national security, judicial and economic-financial police activities and electoral consultations, nor to emergency and civil-protection alert communications. Art. 68 itself speaks of *pubbliche amministrazioni*; whether it reaches the bodies of letters (b) and (c) is not settled by the text read."
+    },
+    {
+      "id": "IT-L208-2015-512",
+      "title": "Legge di stabilità 2016, Art. 1(512)-(517) (centralised purchasing of ICT goods and services)",
+      "citation": "L. 28 December 2015, n. 208, Art. 1, paras. 512-517 (Normattiva, current text)",
+      "type": "statute",
+      "binding": "binding",
+      "status": "in-force",
+      "in_force_from": null,
+      "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2015-12-28;208~art1-com512!vig=",
+      "official_language": "it",
+      "consulted": "2026-12-27",
+      "provision": "Para. 512: public administrations and companies in the ISTAT consolidated account buy IT and connectivity goods and services exclusively through the purchasing and negotiation tools of Consip or of the *soggetti aggregatori* (including regional purchasing bodies), where available there. Para. 513: AgID prepares the three-year ICT plan, which lists goods and services and those of particular strategic relevance. Para. 514-bis: for strategic goods and services, State administrations (schools and universities excluded) and national social-security bodies and tax agencies use Consip. Para. 516: purchases outside these channels are allowed only after a specific reasoned authorisation of the administration's top administrative body (*autorizzazione motivata dell'organo di vertice amministrativo*), where the good or service is not available or not suitable, or in cases of necessity and urgency; such purchases are communicated to ANAC and AgID. Para. 517: non-compliance counts for disciplinary liability and for liability for loss to the public purse (*danno erariale*). This is an internal authorisation, not a gate review by a central body. The URL opens Art. 1; paras. 512-517 are in the part 'commi 501-600' of the article. The commencement date of these paragraphs was not checked, so in_force_from is null."
+    },
+    {
+      "id": "IT-CCP-77",
+      "title": "Codice dei contratti pubblici, Art. 77 (Consultazioni preliminari di mercato) and Art. 76(1)",
+      "citation": "D.Lgs. 31 March 2023, n. 36, Arts. 77 and 76 (Normattiva: text in force since 1 April 2023)",
+      "type": "statute",
+      "binding": "binding",
+      "status": "in-force",
+      "in_force_from": "2023-04-01",
+      "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2023-03-31;36~art77!vig=",
+      "official_language": "it",
+      "consulted": "2026-12-27",
+      "provision": "National transposition of Art. 40 of Directive 2014/24/EU. Art. 77(1): contracting authorities may (*possono*) carry out market consultations to prepare the tender documents, including the choice of procedure, and to inform economic operators of planned contracts and requirements. Art. 77(2): they may obtain information, advice, reports and other documentation, including technical, from experts, market operators, independent authorities or others, and use it in planning and running the procedure provided this does not distort competition or breach non-discrimination and transparency. Optional, and not specific to software. Art. 76(1): when using the negotiated procedure without a notice (for example where competition is absent for technical reasons or exclusive rights, including intellectual property, are protected, para. 2(b)), the authority gives reasons in the first act of the procedure and takes into account the results of any market consultations, which also look at European or, where relevant, non-European markets. Art. 76(3): the technical-reasons and exclusive-rights grounds apply only where no other operators or reasonable alternative solutions exist and the lack of competition is not the result of an artificial narrowing of the parameters of the contract. Art. 79 refers technical specifications to Annex II.5 (annex not read)."
+    },
+    {
+      "id": "IT-CCP-19-30",
+      "title": "Codice dei contratti pubblici, Arts. 19 and 30 (digital principles; automated procedures and source code)",
+      "citation": "D.Lgs. 31 March 2023, n. 36, Art. 19 (Normattiva: text in force since 31 December 2024) and Art. 30",
+      "type": "statute",
+      "binding": "binding",
+      "status": "in-force",
+      "in_force_from": "2023-04-01",
+      "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2023-03-31;36~art30!vig=",
+      "official_language": "it",
+      "consulted": "2026-12-27",
+      "provision": "Art. 19(1): contracting authorities digitalise the contract life cycle in compliance with the principles and provisions of the CAD and operate under the principles of technological neutrality, transparency, data protection and IT security. Art. 30(2): when buying or developing technological solutions that automate their own procurement activities (including artificial intelligence and distributed ledgers), contracting authorities (a) ensure the availability of the source code, of the documentation and of every other element needed to understand how it works, and (b) put in the tender documents clauses ensuring the assistance and maintenance needed to correct errors and unwanted effects of automation. Art. 30(5): administrations publish on their website, in *Amministrazione trasparente*, the list of such technological solutions. Scope is limited to the tools used in the life cycle of public contracts; it is not a general source-code rule for all software."
+    },
+    {
+      "id": "IT-CCP-226",
+      "title": "Codice dei contratti pubblici, Art. 226 (Abrogazioni e disposizioni finali)",
+      "citation": "D.Lgs. 31 March 2023, n. 36, Art. 226(1), (2) and (5) (Normattiva: current wording in force since 31 December 2024; the code itself in force since 1 April 2023)",
+      "type": "statute",
+      "binding": "binding",
+      "status": "in-force",
+      "in_force_from": "2023-04-01",
+      "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2023-03-31;36~art226!vig=",
+      "official_language": "it",
+      "consulted": "2026-12-27",
+      "provision": "Para. 1: D.Lgs. 50/2016 is repealed from 1 July 2023. Para. 2: it continues to apply only to procedures under way when the new code took effect. Para. 5: every reference in laws, regulations or administrative provisions to D.Lgs. 50/2016 is read as a reference to the corresponding provisions of the 2023 code or, failing these, to the principles that can be drawn from it. This is how the stale reference in Art. 68(1-bis) CAD now works; the CAD text itself was not amended (Normattiva, 2026-12-27), and A.G. 476 would update it."
+    },
+    {
+      "id": "IT-DL179-33SEPTIES",
+      "title": "Decreto-legge 179/2012, Art. 33-septies (digital infrastructures, cloud and *autonomia tecnologica*)",
+      "citation": "D.L. 18 October 2012, n. 179, converted by L. 17 December 2012, n. 221, Art. 33-septies (Normattiva: text in force since 1 January 2022)",
+      "type": "statute",
+      "binding": "binding",
+      "status": "in-force",
+      "in_force_from": "2022-01-01",
+      "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legge:2012-10-18;179~art33septies!vig=",
+      "official_language": "it",
+      "consulted": "2026-12-27",
+      "provision": "Para. 1: to protect the country's technological autonomy (*autonomia tecnologica del Paese*) and secure public digital infrastructures, the Presidency of the Council promotes a high-reliability infrastructure on national territory; central administrations migrate data centres that do not meet the requirements of the para. 4 regulation to that infrastructure, to a compliant one of their own, or to cloud solutions compliant with the regulation. Para. 1-bis: the same for local administrations. Para. 1-ter: the three-year ICT plan sets the cloud-adoption strategy, which administrations follow. Para. 4: the national cybersecurity agency (ACN) sets by regulation the minimum levels for infrastructures and the quality, security, performance, scalability, interoperability and portability characteristics of cloud services for the public administration, the migration terms and the qualification procedure. Para. 4-quinquies: breaches are ascertained by AgID and punished under Art. 18-bis CAD. It binds the choice of infrastructure and cloud services, not the Art. 68 comparison."
+    },
+    {
+      "id": "IT-ACN-CLOUD-2024",
+      "title": "Regolamento per le infrastrutture digitali e per i servizi cloud per la pubblica amministrazione (ACN)",
+      "citation": "ACN, Decreto direttoriale n. 21007/24 of 27 June 2024, under Art. 33-septies(4) DL 179/2012; applies from 1 August 2024",
+      "type": "regulation",
+      "binding": "binding",
+      "status": "in-force",
+      "in_force_from": "2024-08-01",
+      "url": "https://www.acn.gov.it/portale/documents/d/guest/regolamentocloud",
+      "official_language": "it",
+      "consulted": "2026-12-27",
+      "provision": "Sets data and service classification, minimum levels for infrastructures, qualification of cloud services and migration terms. Art. 27: applies from 1 August 2024. Art. 26 repeals the AgID regulation adopted by Determinazione n. 628 of 15 December 2021 and earlier ACN acts. Annex on the characteristics of cloud services, point 2.1 *Interoperabilità e portabilità*: functions or APIs for bulk export and import of data in open, non-proprietary formats (IP.PO-01); policies and procedures for interoperability and portability, with access to data at the end of the contract governed by specific agreements (IP.PO-02); backward compatibility of API versions with the one available when the contract was signed. These are qualification requirements for cloud services that administrations may buy; they work as exit and portability safeguards for cloud, not as a rule on licence type."
+    },
+    {
+      "id": "IT-L90-2024-14",
+      "title": "Legge 90/2024, Art. 14 (public contracts for IT goods and services connected to strategic national interests)",
+      "citation": "L. 28 June 2024, n. 90, Art. 14 (Normattiva: text in force since 17 July 2024)",
+      "type": "statute",
+      "binding": "binding",
+      "status": "in-force",
+      "in_force_from": "2024-07-17",
+      "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2024-06-28;90~art14!vig=",
+      "official_language": "it",
+      "consulted": "2026-12-27",
+      "provision": "Para. 1: a decree of the President of the Council of Ministers, on a proposal of ACN, identifies for specific technology categories the essential cybersecurity elements that the bodies of Art. 2(2) CAD take into account when procuring IT goods and services used in a context connected to the protection of strategic national interests, and the cases in which reward criteria (*criteri di premialità*) must be provided for bids using cybersecurity technologies that are Italian, of EU or NATO countries, or of third countries identified by the decree. Para. 2: in those cases contracting authorities always weigh the cybersecurity elements in the quality assessment, cap the economic score at 10 per cent under the best price-quality ratio, treat them as minimum requirements under lowest price, and provide the reward criteria, to protect national security and achieve technological and strategic autonomy in cybersecurity. The implementing decree was not read in this pass."
+    },
+    {
+      "id": "IT-L132-2025-5",
+      "title": "Legge 132/2025 (artificial intelligence), Art. 5(1)(d)",
+      "citation": "L. 23 September 2025, n. 132, Art. 5 (Normattiva: text in force since 10 October 2025)",
+      "type": "statute",
+      "binding": "policy",
+      "status": "in-force",
+      "in_force_from": "2025-10-10",
+      "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2025-09-23;132~art5!vig=",
+      "official_language": "it",
+      "consulted": "2026-12-27",
+      "provision": "Art. 5(1)(d): the State and other public authorities steer the e-procurement platforms of the administrations of Art. 1(2) D.Lgs. 165/2001 so that, in choosing suppliers of AI systems and models, preference may be given (*possano essere privilegiate*) to solutions that guarantee localisation and processing of strategic data in data centres on national territory, with disaster recovery and business continuity also in national data centres, and to models ensuring high standards of security and transparency in training and development of generative-AI applications, respecting competition law and the principles of non-discrimination and proportionality. A statutory principle addressed to public authorities; it does not itself impose a pre-purchase test on each buyer. Letter (a) names the *sovranità tecnologica della Nazione* as an aim."
+    },
+    {
+      "id": "IT-PT-2024-2026-AGG2026",
+      "title": "Piano triennale per l'informatica nella pubblica amministrazione 2024-2026, Aggiornamento 2026",
+      "citation": "Approved by decree of the President of the Council of Ministers (signed by the delegated Under-Secretary on 4 September 2025) under Art. 14-bis(2)(b) CAD; decree file published on the AgID site in October 2025 (folder 2025-10 of the URL; exact publication day not verified)",
+      "type": "policy",
+      "binding": "policy",
+      "status": "in-force",
+      "in_force_from": null,
+      "url": "https://www.agid.gov.it/sites/agid/files/2025-10/DPCM_di_approvazione_del_Piano_Triennale_2024-2026_Aggiornamento_2026.pdf",
+      "official_language": "it",
+      "consulted": "2026-12-27",
+      "provision": "The approval decree (Art. 1) approves the 2026 update and orders its publication on the sites of the Department for digital transformation and of AgID, with a notice in the Gazzetta Ufficiale (notice not checked). The plan text (read in the PDF published on docs.italia.it) recalls the CAD duties on design, accessibility, privacy, data and reuse 'to maximise the efficiency of public money and guarantee digital sovereignty with strategic software solutions under the complete control of the public administration', lists Arts. 68, 69 and 71 CAD and the 2019 AgID guidelines among the references, and sets result RA3.2.1 (spread of the software reuse model in implementation of the guidelines): 2024 monitoring, 135 administrations releasing open-source software on Developers Italia and at least 8,045 bodies reusing software from it; targets 140 and 8,250 for 2025, at least 150 and 8,500 for 2026. It contains no indicator on how many comparative assessments are carried out. The date of entry into force was not established, so in_force_from is null."
+    },
+    {
+      "id": "IT-ANAC-LG8",
+      "title": "ANAC Linee guida n. 8 - Ricorso a procedure negoziate senza previa pubblicazione di un bando nel caso di forniture e servizi ritenuti infungibili",
+      "citation": "ANAC, Delibera n. 950 of 13 September 2017 (adopted under Art. 213(2) of the repealed D.Lgs. 50/2016)",
       "type": "guideline",
       "binding": "soft-law",
       "status": "in-force",
       "in_force_from": null,
-      "url": "https://docs.italia.it/italia/developers-italia/lg-acquisizione-e-riuso-software-per-pa-docs/it/stabile/attachments/allegato-e-tabella-sinottica-degli-elementi-necessari-al-percorso-decisionale.html",
+      "url": "https://www.anticorruzione.it/-/linee-guida-n.-8",
       "official_language": "it",
-      "consulted": "2026-12-05",
-      "provision": "Listed in data.json as IT4; summary table of the elements needed for the decision path. Not read in detail in this pass."
+      "consulted": "2026-12-27",
+      "provision": "Guidance of the anti-corruption authority on purchases treated as non-substitutable (*infungibili*), with IT supplies and services, maintenance and consumables as typical cases. The text states that the guidelines are not binding. It defines lock-in with the European Commission's definition for ICT procurement, lists its causes (migration cost of data and documents, learning costs, exclusive rights), asks authorities to plan needs over the life cycle, to run preliminary market consultations before declaring a product non-substitutable and to record the outcome in the decision to contract (section 2.3), and discusses how to prevent and leave lock-in (section 2.4: multi-sourcing, open standards, comparing the cost of leaving the existing system with medium-long-term benefits; restrictions of competition for IT-security reasons must be explained in detail). It does not refer to Art. 68 CAD in the passages read. Whether ANAC has confirmed or replaced it after D.Lgs. 36/2023 was not established; the page was still published on 2026-12-27."
+    },
+    {
+      "id": "IT-AG476",
+      "title": "Atto del Governo n. 476 - Schema di decreto legislativo di semplificazione, aggiornamento e riassetto del codice dell'amministrazione digitale",
+      "citation": "A.G. 476, XIX legislature, transmitted to Parliament on 27 November 2026 under Arts. 2(2) and 11 of L. 167/2025",
+      "type": "other",
+      "binding": "binding",
+      "status": "pending",
+      "in_force_from": null,
+      "url": "https://documenti.camera.it/apps/nuovoSito/attiGoverno/schedaLavori/getTesto.ashx?file=0476.pdf&leg=XIX",
+      "official_language": "it",
+      "consulted": "2026-12-27",
+      "provision": "Draft legislative decree, not law. Art. 6(1) would amend Art. 68 CAD: the comparative assessment is drawn up on a standard model defined by AgID and published by the administration on its website under Art. 9 D.Lgs. 33/2013; letter (d) (cloud) is deleted and the list speaks of 'solutions'; the reference in para. 1-bis becomes D.Lgs. 36/2023; *cooperazione applicativa* is dropped from criterion (b); criterion (c) adds IT security and the provisions of a new Art. 51-bis; para. 1-ter keeps the reasoned-impossibility rule. Art. 6(2) adds Art. 69(2-ter): when adoption of a solution is registered by at least three administrations, they ensure a collaborative reuse model for its evolution and maintenance under the guidelines. Art. 1(17)(c) would replace the first sentence of Art. 14-bis(2)(f): the AgID opinion becomes mandatory and binding (*obbligatori e vincolanti*) above EUR 10 million (negotiated procedure) and EUR 20 million (restricted or open). Art. 1(23) adds administrative-accounting liability to Art. 18-bis(4) and adjusts the list in para. 5 without adding Arts. 68-69. Art. 7 rewrites Art. 71: consultation cut to fifteen days, deadlines for adoption, and a new para. 1-quater stating that the guidelines are binding for the bodies of Art. 2(2). The explanatory report confirms that the 2019 guidelines (Determinazione n. 115 of 9 May 2019) are not changed. State on 27 December 2026 (Camera record, updated that day): assigned to Committee I (Constitutional Affairs) and to the Parliamentary Committee for Simplification, opinions due 11 January 2027; Committee I began on 9 December, held informal hearings on 15 December and adjourned again on 22 December; Committee V (Budget), whose remarks were due 20 December, examined it on 16 December and adjourned again on 22 December (the record does not state why; the committee bulletins were not read). No opinion appears in the record (re-read on 28 December 2026, updated that morning). The Senate side was not checked."
+    },
+    {
+      "id": "IT-L167-2025-11",
+      "title": "Legge 167/2025, Arts. 2 and 11 (delegation to simplify and update the CAD)",
+      "citation": "L. 10 November 2025, n. 167, Arts. 2 and 11 (Normattiva: in force since 29 November 2025)",
+      "type": "statute",
+      "binding": "binding",
+      "status": "in-force",
+      "in_force_from": "2025-11-29",
+      "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2025-11-10;167~art11!vig=",
+      "official_language": "it",
+      "consulted": "2026-12-27",
+      "provision": "Art. 11(1): the Government is delegated to adopt, within twelve months of the law's entry into force, one or more legislative decrees simplifying, amending and supplementing the CAD; para. 2 sets specific criteria (electronic identification and trust services; interoperability of public information systems and databases); para. 3: opinion of the *Conferenza unificata*. Art. 2(2): drafts go to the Parliamentary Committee for Simplification and the competent committees, which give their opinion within forty-five days, after which the decree may be adopted anyway; if that deadline falls within the thirty days before the delegation expires or later, the delegation deadline is extended by sixty days. A.G. 476 was transmitted on 27 November 2026, so the extension applies on the face of the text (our reading; the resulting date is not stated in any document read). Art. 2(3): corrective decrees within twenty-four months."
+    },
+    {
+      "id": "IT-CDC-REFERTO-2019",
+      "title": "Corte dei conti, Sezioni riunite in sede di controllo - Referto in materia di informatica pubblica",
+      "citation": "Corte dei conti, Sezioni riunite in sede di controllo, Referto in materia di informatica pubblica, September-October 2019",
+      "type": "audit",
+      "binding": "soft-law",
+      "status": "in-force",
+      "in_force_from": null,
+      "url": "https://www.corteconti.it/Download?id=64ba98bf-b6b5-4a67-b132-2cb87010ed36",
+      "official_language": "it",
+      "consulted": "2026-12-27",
+      "provision": "General audit report on public IT spending and governance, not a decision on a single purchase. Passages found by text search: it describes the two AgID opinions of Art. 14-bis(2)(f) and (g) CAD and lists opinions given; it records the 2013 guidelines on the Art. 68 comparative assessment and their replacement by the guidelines on acquisition and reuse; in the part on local administrations (data 2009-2015) it reports that about half of local administrations use open-source solutions and that 'the reuse mechanism is not particularly developed: for software it stands at 0.8 per cent'; it names lock-in as a common effect of contractual rigidity. No finding on compliance with the Art. 68 comparison was located in the report. The audit observatory of this project (audit/, issue #21) holds the audit-side material and the liability cases, most of which rest on secondary sources."
     },
     {
       "id": "IT-AGID-DCD-260-2020",
@@ -75,27 +309,29 @@
       "in_force_from": null,
       "url": "https://trasparenza.agid.gov.it/download/5343.html",
       "official_language": "it",
-      "consulted": "2026-12-24",
-      "provision": "Individual decision of AgID's *difensore civico per il digitale* addressed to the Autonomous Province of Bolzano, not a general rule. Two reports alleged a breach of Art. 68 CAD: the switch of school computers from the FUSS free-software project (GNU/Linux, since 2005) to Windows, announced on 29 November 2019, and the 2021-2023 Microsoft EES licence contract (CIG 8504117B58, awarded 14 December 2020), with no comparative assessment in the access-to-documents replies. The Province had stated that the Art. 68 comparison does not apply to teaching software. AgID's *Centro di Competenza Riuso e Open Source* held that the Province was required to carry out the technical-economic comparative assessment, that the guidelines require the reasons for the impossibility of a reuse or open-source solution to be kept on file, and that school autonomy and the provincial law on schools do not displace Art. 68. AgID found both reports well-founded and invited the Province to remedy *tempestivamente e comunque non oltre trenta giorni*; failing a reply, the invitation counts as a report to the disciplinary office and engages managerial and disciplinary liability under Arts. 21 and 55 D.Lgs. 165/2001 (pp. 25-30 of the published file). Whether and how the Province complied was not found."
+      "consulted": "2026-12-27",
+      "provision": "Individual decision of AgID's *difensore civico per il digitale* addressed to the Autonomous Province of Bolzano, not a general rule. Two reports alleged a breach of Art. 68 CAD: the switch of school computers from the FUSS free-software project (GNU/Linux, since 2005) to a proprietary operating system, announced on 29 November 2019, and a 2021-2023 contract for proprietary software licences (CIG 8504117B58, awarded 14 December 2020; product names omitted here under the project's neutrality rule), with no comparative assessment in the access-to-documents replies. The Province had stated that the Art. 68 comparison does not apply to teaching software. AgID's *Centro di Competenza Riuso e Open Source* held that the Province was required to carry out the technical-economic comparative assessment, that the guidelines require the reasons for the impossibility of a reuse or open-source solution to be kept on file, and that school autonomy and the provincial law on schools do not displace Art. 68. AgID found both reports well-founded and invited the Province to remedy *tempestivamente e comunque non oltre trenta giorni*; failing a reply, the invitation counts as a report to the disciplinary office and engages managerial and disciplinary liability under Arts. 21 and 55 D.Lgs. 165/2001 (pp. 25-30 of the published file). Whether and how the Province complied was not found (searched again on 2026-12-27). The act is headed 'Determinazione n. 260/2020' although it deals with a report received on 1 February 2021; the number is quoted as printed. URL re-opened on 2026-12-27 (PDF)."
     }
   ],
   "analysis": {
-    "scope_and_addressees": "Art. 68 binds *pubbliche amministrazioni* as defined by the CAD (Art. 2) and the AgID guidelines address the administrations of Art. 1(2) D.Lgs. 165/2001 (State, regions, local authorities, health service bodies, universities, independent authorities, etc.), respecting the constitutional allocation of competences. Art. 69 reuse duties do not apply for reasoned public-order, security, national-defence or electoral reasons. No value threshold appears in Arts. 68-69; whether state-owned companies are covered via the CAD's Art. 2 scope was not verified.",
-    "core_obligation": "Before buying software or parts of it, the administration performs a technical-economic comparison among six solution types on the three Art. 68(1-bis) criteria. Under the AgID process it searches public-sector reuse solutions on Developers Italia first, then open-source solutions, and only if none is adequate, with documented reasons, may it acquire proprietary licensed software (Art. 68(1-ter)). Custom development is also one of the options compared. For software it commissions, the administration should secure the full rights and publish the source under an open licence (Art. 69).",
-    "binding_force": "Arts. 68-69 are binding statute (a hard preference for reuse/OSS before proprietary licences, enforced through the justification requirement), not a mere recommendation. The AgID guidelines specify method and criteria (Art. 68(1-ter) delegates this to AgID); their legal weight was not verified in this pass. The CAD contains a provision on violations of digital-transition obligations (Art. 18-bis); its sanctions and whether it reaches Art. 68 were not read.",
-    "justification_and_exceptions": "The central justification is the reasoned finding under Art. 68(1-ter) that no adequate public-sector or free/open-source solution is available. The AgID process documents it (reuse search, open-source search, impossibility assessment). Exceptions found: public order and security, national defence, elections (Art. 69(1)); excessively burdensome rights acquisition (Art. 69(2)). Exemptions for defence/security procurement under general procurement law were not examined.",
-    "oversight_and_enforcement": "AgID (Agenzia per l'Italia Digitale) issues method and guidelines and runs Developers Italia; each administration's *Responsabile per la transizione digitale* (Art. 17 CAD) is the internal digital-transition owner. No ex-ante approval by a central body for software purchases was identified (unlike Portugal or, in part, Spain). Art. 68 can be enforced through AgID's *difensore civico per il digitale* (Art. 17(1-quater) CAD): in Determinazione n. 260/2020 it found well-founded two reports against the Autonomous Province of Bolzano for moving school computers from free software to proprietary licences without the comparative assessment, and invited it to remedy within thirty days under threat of disciplinary and managerial liability (IT-AGID-DCD-260-2020). This is an administrative route, not a court or audit decision. No court decisions, Corte dei conti audits or ANAC findings applying Art. 68 were found; this is a research gap. The public-audit knowledge base (audit/, #21) lists the related audit-side evidence.",
-    "interplay_with_procurement_law": "Art. 68(1-bis) refers to the procurement code (still citing D.Lgs. 50/2016 in the consolidated text, now replaced by D.Lgs. 36/2023). Preliminary market consultation (Directive 2014/24/EU Art. 40) and technical-specification rules (Arts. 42, 67-68) in D.Lgs. 36/2023 were not read, so articles are not cited here. The Art. 68 comparison is a pre-tender internal assessment that conditions the choice of what to tender (e.g. permitting proprietary licence only after the assessment).",
-    "regional_and_local_level": "The CAD applies to regions and local authorities within the constitutional allocation of competences (Art. 117 Cost.), as noted in the AgID guidelines. Regional laws on open source (several regions have adopted them) were not examined in this pass.",
-    "practice_and_evidence": "Developers Italia is the operating catalogue of reusable software and the guidelines supply a decision-path table (Annex E). No systematic data on how many administrations document the Art. 68 comparison, and no published sample assessments, were located; absence of evidence here reflects the limits of this pass, not a finding of non-compliance. One published enforcement case is known: AgID Determinazione n. 260/2020 (Bolzano schools, FUSS to Windows), where the access-to-documents replies contained no trace of an Art. 68 comparison."
+    "scope_and_addressees": "Art. 68 binds *pubbliche amministrazioni*. Under Art. 2(2) CAD the Code applies to the administrations of Art. 1(2) D.Lgs. 165/2001 (State, regions, local authorities, health bodies, universities and others), to independent authorities, to operators of public services for services of public interest and to publicly controlled companies other than listed ones; the AgID guidelines name as addressees the administrations of Art. 1(2) D.Lgs. 165/2001, port system authorities and independent authorities, but not public-service operators or controlled companies, so whether Art. 68 reaches public-service operators and controlled companies is not settled by the texts read (IT-CAD-2, IT-AGID-LG). The Code does not apply to public order and security, defence and national security, judicial and financial police and elections (Art. 2(6)). No value threshold appears in Arts. 68-69.\n\nThe AgID opinion of Art. 14-bis(2)(f) concerns central administrations only and only contracts above EUR 1 million (negotiated procedure) or EUR 2 million (restricted or open procedure), gross (IT-CAD-14BIS). The centralised-purchasing rules of Law 208/2015 cover administrations and companies in the ISTAT consolidated account (IT-L208-2015-512).",
+    "core_obligation": "Before buying software or parts of it, the administration carries out a technical-economic comparison among six solution types on the three criteria of Art. 68(1-bis): total cost, open formats and interfaces and interoperability standards, supplier guarantees on security, data protection and service levels. Under the AgID guidelines it first defines needs, then searches and evaluates public-sector reuse solutions and open-source solutions on Developers Italia; only if none fits, and after writing down why (Fase 2.7 *accertamento impossibilità*), does it compare proprietary solutions and new development on TCO (IT-CAD-68, IT-AGID-LG). For software it commissions, the administration secures all rights unless excessively burdensome and releases the source code under an open licence in a public repository (IT-CAD-69).\n\nSeparate steps apply around this. ICT goods and services are bought through Consip or the aggregators where available; buying elsewhere needs a reasoned authorisation of the administration's top administrative body, communicated to ANAC and AgID (IT-L208-2015-512). Central administrations above the thresholds must ask AgID for its opinion before signing (IT-CAD-14BIS). Cloud services must be qualified under the ACN regulation (IT-ACN-CLOUD-2024).",
+    "binding_force": "Arts. 68-69 are binding statute. The preference is enforced through the justification requirement of Art. 68(1-ter): proprietary licensing is lawful only after a reasoned finding of impossibility. The guidelines were adopted by AgID Determinazione n. 115/2019 under Art. 71 CAD, which makes guidelines the vehicle for the Code's technical rules and gives them effect on publication; Art. 68(1-ter) delegates method and criteria to AgID, and Art. 18-bis(1) puts compliance with the guidelines under AgID supervision. On that basis they are treated here as binding. The Government's report on A.G. 476 says the Consiglio di Stato (opinion n. 2122/2017) qualified such guidelines as binding technical regulation; that opinion was not read, and the statute in force does not say it in terms (IT-CAD-71, IT-AGID-LG, IT-AG476).\n\nConsequences of a breach: managerial and disciplinary liability and relevance for performance assessment once AgID ascertains it (Art. 18-bis(4)). The fine of EUR 10,000-100,000 and the substitute-commissioner power cover a closed list of provisions that does not include Arts. 68-69 (IT-CAD-17-18BIS). The AgID opinion of Art. 14-bis(2)(f) is mandatory to request but not binding in content.",
+    "justification_and_exceptions": "The justification is the reasoned finding under Art. 68(1-ter) that solutions already available in the public administration or free/open-source software adequate to the needs cannot be used. The guidelines ask for a document, with no prescribed form, giving the reasons, kept in the procedure file; they do not require publication (IT-AGID-LG). When an AgID opinion is requested, the explanatory report states how the solutions were chosen, for example through the Art. 68 comparison, and whether reuse solutions were checked (IT-AGID-CIRC-2-2022).\n\nExceptions in the texts: the general exclusions of Art. 2(6) CAD (public order and security, defence and national security, police, elections); for the release duty, reasoned public-order and security, national-defence and electoral reasons (Art. 69(1)); for the acquisition of rights, excessive burden for proven technical-economic reasons (Art. 69(2)). No value threshold or small-purchase exemption for the comparison was found.",
+    "oversight_and_enforcement": "No central body approves the Art. 68 comparison. The ex-ante check that exists is the AgID opinion of Art. 14-bis(2)(f) CAD: mandatory to request, not binding, for central administrations, above EUR 1 million (negotiated) or EUR 2 million (restricted or open), on technical-economic adequacy and consistency with the three-year plan, within 45 days. A second opinion, mandatory and binding, covers strategic tenders of Consip and the aggregators (letter (g)). AgID reports 21 non-binding and 5 binding opinions for 2023 (IT-CAD-14BIS, IT-AGID-CIRC-2-2022). Inside each administration the digital-transition office plans and coordinates IT purchases (Art. 17(1)(j-bis)).\n\nEx post, AgID supervises the Code and the guidelines and anyone may report a breach to the *difensore civico per il digitale* (IT-CAD-17-18BIS). In Determinazione n. 260/2020 AgID found two reports against the Autonomous Province of Bolzano well-founded (school computers moved from free software to proprietary licences without the comparison) and invited it to remedy within thirty days (IT-AGID-DCD-260-2020); the outcome is not known. AgID's published list of concluded reports (data to 6 November 2023) has no category for software acquisition, and the page listing invitations to administrations returned an access-denied error, so other Art. 68 cases could not be counted.\n\nCase law: web searches on 2026-12-27 found no administrative-court judgment and no ANAC decision applying Art. 68; the official case-law database of the administrative courts was not queried, so this is a research gap, not a negative finding. The Corte dei conti's 2019 report on public IT describes the framework and reports weak reuse (IT-CDC-REFERTO-2019); the liability cases known to the project's audit observatory (audit/, issue #21) rest mostly on secondary sources.",
+    "interplay_with_procurement_law": "Art. 68(1-bis) places the comparison before the purchase 'under the procedures of the code' of public contracts; the text still names D.Lgs. 50/2016, and Art. 226(5) D.Lgs. 36/2023 redirects the reference to the 2023 code (IT-CCP-226). The comparison is an internal pre-tender step that decides what may be tendered.\n\nArt. 40 of Directive 2014/24/EU is transposed by Art. 77 D.Lgs. 36/2023: preliminary market consultations are optional (*possono*) and general, not specific to software. Art. 76(1) requires reasons, and attention to any market consultation, before a negotiated procedure without notice, the route available where only one operator can supply for technical reasons or because of exclusive rights (Art. 76(2)(b)); under Art. 76(3) those grounds apply only where no reasonable alternative or substitute exists (IT-CCP-77). ANAC's non-binding Guidelines n. 8 ask authorities to consult the market before declaring an IT product non-substitutable and discuss how to prevent lock-in (IT-ANAC-LG8). Art. 19 makes technological neutrality and the CAD principles part of procurement digitalisation, and Art. 30(2) requires availability of the source code for automated tools used in the procurement cycle (IT-CCP-19-30). Technical specifications are in Annex II.5 (Art. 79), not read.\n\nSovereignty and security rules that touch software buying: *autonomia tecnologica* and cloud qualification with portability and open-format export requirements (IT-DL179-33SEPTIES, IT-ACN-CLOUD-2024); reward criteria for Italian, EU or NATO cybersecurity technologies in procurement linked to strategic national interests (IT-L90-2024-14); a possible preference for nationally localised AI solutions on e-procurement platforms (IT-L132-2025-5). None of them changes the Art. 68 test.",
+    "regional_and_local_level": "The CAD applies to regions and local authorities within the allocation of competences of Art. 117 of the Constitution (Art. 2(2)(a)); Art. 68 makes no distinction by level of government, and the Bolzano decision applied it to a provincial administration and its schools. Law 208/2015 includes regional purchasing bodies among the aggregators. Regional laws on open source and reuse are researched separately in this session and are not covered here.",
+    "practice_and_evidence": "Published comparative assessments: none was found. The guidelines only require the impossibility reasons to be kept on file, so absence from websites is consistent with the rule and is not evidence of non-compliance. Searches on 2026-12-27 (web search for decisions and reports citing 'valutazione comparativa' and 'art. 68', with terms such as Developers Italia, *accertamento impossibilità*, *albo pretorio*) returned the law, the guidelines and commentary, but no assessment document published by a municipality, health body or university. What was found are recitals: AgID's own Determinazione n. 292 of 27 November 2023 states that AgID had carried out an Art. 68 comparison among reuse solutions before adopting its integrated accounting and personnel system (https://trasparenza.agid.gov.it/download/6464.html). Municipal registers of acts are poorly indexed, so a targeted sample of *albi pretori* is still needed.\n\nNumbers: the three-year plan reports for 2024 135 administrations releasing open-source software on Developers Italia and at least 8,045 bodies reusing software from it (IT-PT-2024-2026-AGG2026). The Corte dei conti in 2019 reported that software reuse among local administrations stood at 0.8 per cent (older data). AgID issued 21 non-binding opinions under Art. 14-bis(2)(f) in 2023. One published enforcement case was found (Bolzano, IT-AGID-DCD-260-2020; the AgID page of invitations could not be opened), where the replies to access requests contained no trace of a comparison. No systematic data on how many administrations document the comparison exists in the sources read; the explanatory report on A.G. 476 presents publication on a standard model as building on an assessment that is already mandatory."
   },
   "open_questions": [
-    "Confirm the AgID adoption act (determination number, date, Gazzetta Ufficiale notice) and the legal effect of the guidelines under Art. 71 CAD.",
-    "Read D.Lgs. 36/2023 provisions on preliminary market consultation, technical specifications and the transitional reference in Art. 68(1-bis); check whether the CAD cross-reference was updated.",
-    "Read Art. 18-bis CAD (violations of digital-transition obligations) and AgID's enforcement practice; search for Corte dei conti, ANAC or administrative-court decisions applying Art. 68.",
-    "Survey regional open-source/reuse laws and published Art. 68 comparative assessments by administrations.",
-    "Verify Art. 69 on the official Normattiva text (read here via docs.italia.it copy).",
-    "Find whether the Autonomous Province of Bolzano remedied after AgID Determinazione n. 260/2020, and whether the *difensore civico per il digitale* has issued other decisions on Art. 68."
+    "A.G. 476: follow the opinions of Committee I and of the Parliamentary Committee for Simplification (due 11 January 2027), the Budget Committee's remarks, the Senate side (not checked on 2026-12-27) and the final decree; if adopted, re-read Arts. 14-bis, 68, 69, 71 and 18-bis and review the matrix row. The exact expiry of the delegation after the sixty-day extension of Art. 2(2) L. 167/2025 is not stated in any document read.",
+    "Consiglio di Stato, special commission, opinion n. 2122 of 10 October 2017 on the binding nature of AgID guidelines: not read. Tried https://www.giustizia-amministrativa.it (document URL returned a redirect with no content; the portal needs a browser). Until read, the binding force of the guidelines rests on Arts. 68(1-ter), 71 and 18-bis(1) CAD and on the Government's account in the A.G. 476 report.",
+    "Case law applying Art. 68: query the official database of the administrative courts (giustizia-amministrativa.it, needs a browser) and the Corte dei conti database (banchedati.corteconti.it, needs credentials). Web searches on 2026-12-27 found none. Corte costituzionale n. 122/2010 (regional free-software law) is a lead only: https://www.cortecostituzionale.it returned a CAPTCHA page and the Internet Archive was offline.",
+    "AgID enforcement on Art. 68: the page listing invitations to administrations (https://www.agid.gov.it/it/agenzia/difensore-civico-il-digitale/segnalazioni-cad/inviti-pa) returned '403 Accesso negato'; the list of concluded reports stops at 6 November 2023 and has no software category. Find whether the Autonomous Province of Bolzano remedied after Determinazione n. 260/2020 and whether other invitations concern Art. 68.",
+    "Practice: sample municipal and regional registers of acts (*albo pretorio*, *Amministrazione trasparente*) for software purchase decisions and check whether an Art. 68 comparison or impossibility document is attached or cited; no published assessment was found by web search.",
+    "Does Art. 68 bind public-service operators and publicly controlled companies (Art. 2(2)(b)-(c) CAD), given that the guidelines (section 1.4) name the administrations of Art. 1(2) D.Lgs. 165/2001, port system authorities and independent authorities, but not those bodies? No text or decision read settles it.",
+    "Not read: Annex II.5 D.Lgs. 36/2023 (technical specifications); the decree implementing Art. 14 L. 90/2024; the Gazzetta Ufficiale notice of the 2026 update of the three-year plan; the text of the Gazzetta notice 19A03233 beyond its title (the page shows the title and issue only); whether ANAC Guidelines n. 8 were confirmed after D.Lgs. 36/2023; the history of Art. 68 before 2018 (date the comparative duty first applied).",
+    "Regional open-source and reuse laws are handled by the sub-national tasks of this session; merge their results into regional_and_local_level."
   ],
   "confidence": "medium",
   "sources": [
@@ -109,22 +345,260 @@
       "id": "IT5",
       "type": "Legislation",
       "title": "CAD (D.Lgs. 82/2005), Art. 68 - Normattiva, current text",
-      "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-03-07;82!vig=~art68",
-      "consulted": "2026-12-05"
+      "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-03-07;82~art68!vig=",
+      "consulted": "2026-12-27"
     },
     {
       "id": "IT6",
       "type": "Legislation",
       "title": "CAD (D.Lgs. 82/2005), Art. 69 - Docs Italia consolidated copy",
       "url": "https://docs.italia.it/italia/piano-triennale-ict/codice-amministrazione-digitale-docs/it/stabile/_rst/capo_VI-articolo_69.html",
-      "consulted": "2026-12-05"
+      "consulted": "2026-12-27"
     },
     {
       "id": "IT7",
       "type": "Decision",
       "title": "AgID Determinazione n. 260/2020 (Difensore civico per il digitale, Provincia Autonoma di Bolzano, Art. 68 CAD)",
       "url": "https://trasparenza.agid.gov.it/download/5343.html",
-      "consulted": "2026-12-24"
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "IT8",
+      "type": "Legislation",
+      "title": "CAD (D.Lgs. 82/2005), Art. 69 - Normattiva, current text",
+      "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-03-07;82~art69!vig=",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "IT9",
+      "type": "Legislation",
+      "title": "CAD (D.Lgs. 82/2005), Art. 14-bis - Normattiva, current text",
+      "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-03-07;82~art14bis!vig=",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "IT10",
+      "type": "Legislation",
+      "title": "CAD (D.Lgs. 82/2005), Art. 71 - Normattiva, current text",
+      "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-03-07;82~art71!vig=",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "IT11",
+      "type": "Legislation",
+      "title": "CAD (D.Lgs. 82/2005), Art. 18-bis - Normattiva, current text",
+      "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-03-07;82~art18bis!vig=",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "IT12",
+      "type": "Legislation",
+      "title": "CAD (D.Lgs. 82/2005), Art. 17 - Normattiva, current text",
+      "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-03-07;82~art17!vig=",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "IT13",
+      "type": "Legislation",
+      "title": "CAD (D.Lgs. 82/2005), Art. 2 - Normattiva, current text",
+      "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-03-07;82~art2!vig=",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "IT14",
+      "type": "Decision",
+      "title": "AgID Determinazione n. 115/2019 of 9 May 2019 - adoption of the guidelines on acquisition and reuse of software (AgID transparency portal)",
+      "url": "https://trasparenza.agid.gov.it/archivio28_provvedimenti-amministrativi_0_121962_725_1.html",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "IT15",
+      "type": "Official notice",
+      "title": "Gazzetta Ufficiale, Serie Generale n. 119 of 23 May 2019 - AgID notice of adoption of the guidelines (19A03233)",
+      "url": "https://www.gazzettaufficiale.it/eli/id/2019/05/23/19A03233/sg",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "IT16",
+      "type": "Guidance",
+      "title": "AgID - Linee guida su acquisizione e riuso di software per le pubbliche amministrazioni (PDF) and AgID page on the guidelines",
+      "url": "https://www.agid.gov.it/sites/agid/files/2024-05/lg-acquisizione-e-riuso-software-per-pa-docs_pubblicata.pdf",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "IT17",
+      "type": "Guidance",
+      "title": "AgID Circolare n. 2 of 9 November 2022 on the opinions under Art. 14-bis(2)(f) and (g) CAD",
+      "url": "https://www.agid.gov.it/sites/agid/files/2024-05/Circolare%20n.%202%2009%20nov%202022%20pareri.pdf",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "IT18",
+      "type": "Official page",
+      "title": "AgID - Pareri di congruità tecnico-economica (thresholds, 2023 figures)",
+      "url": "https://www.agid.gov.it/it/ambiti-intervento/pareri",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "IT19",
+      "type": "Legislation",
+      "title": "L. 208/2015, Art. 1(512)-(517) - Normattiva, current text",
+      "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2015-12-28;208~art1-com512!vig=",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "IT20",
+      "type": "Legislation",
+      "title": "D.Lgs. 36/2023, Art. 77 (Consultazioni preliminari di mercato) - Normattiva",
+      "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2023-03-31;36~art77!vig=",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "IT21",
+      "type": "Legislation",
+      "title": "D.Lgs. 36/2023, Art. 76 (Procedura negoziata senza pubblicazione di un bando) - Normattiva",
+      "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2023-03-31;36~art76!vig=",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "IT22",
+      "type": "Legislation",
+      "title": "D.Lgs. 36/2023, Art. 19 (Principi e diritti digitali) - Normattiva",
+      "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2023-03-31;36~art19!vig=",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "IT23",
+      "type": "Legislation",
+      "title": "D.Lgs. 36/2023, Art. 30 (Uso di procedure automatizzate) - Normattiva",
+      "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2023-03-31;36~art30!vig=",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "IT24",
+      "type": "Legislation",
+      "title": "D.Lgs. 36/2023, Art. 226 (Abrogazioni e disposizioni finali) - Normattiva",
+      "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2023-03-31;36~art226!vig=",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "IT25",
+      "type": "Legislation",
+      "title": "D.Lgs. 36/2023, Art. 79 (Specifiche tecniche) - Normattiva",
+      "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2023-03-31;36~art79!vig=",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "IT26",
+      "type": "Legislation",
+      "title": "DL 179/2012, Art. 33-septies - Normattiva, current text",
+      "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legge:2012-10-18;179~art33septies!vig=",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "IT27",
+      "type": "Regulation",
+      "title": "ACN - Regolamento per le infrastrutture digitali e per i servizi cloud per la pubblica amministrazione (Decreto direttoriale n. 21007/24)",
+      "url": "https://www.acn.gov.it/portale/documents/d/guest/regolamentocloud",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "IT28",
+      "type": "Official page",
+      "title": "ACN - Regolamento Cloud per la PA (adoption and application dates)",
+      "url": "https://www.acn.gov.it/portale/cloud/regolamento-cloud-per-la-pa",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "IT29",
+      "type": "Legislation",
+      "title": "L. 90/2024, Art. 14 - Normattiva, current text",
+      "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2024-06-28;90~art14!vig=",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "IT30",
+      "type": "Legislation",
+      "title": "L. 132/2025, Art. 5 - Normattiva, current text",
+      "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2025-09-23;132~art5!vig=",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "IT31",
+      "type": "Legislation",
+      "title": "L. 167/2025, Art. 11 (delegation on the CAD) - Normattiva",
+      "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2025-11-10;167~art11!vig=",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "IT32",
+      "type": "Legislation",
+      "title": "L. 167/2025, Art. 2 (procedure for the delegated decrees) - Normattiva",
+      "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2025-11-10;167~art2!vig=",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "IT33",
+      "type": "Parliamentary document",
+      "title": "Camera dei deputati - Atto del Governo n. 476, text of the draft legislative decree",
+      "url": "https://documenti.camera.it/apps/nuovoSito/attiGoverno/schedaLavori/getTesto.ashx?file=0476.pdf&leg=XIX",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "IT34",
+      "type": "Parliamentary document",
+      "title": "Camera dei deputati - Atto del Governo n. 476, explanatory and technical reports",
+      "url": "https://documenti.camera.it/apps/nuovoSito/attiGoverno/schedaLavori/getTesto.ashx?file=0476_F001.pdf&leg=XIX",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "IT35",
+      "type": "Parliamentary record",
+      "title": "Camera dei deputati - Atto del Governo n. 476, record of the procedure (updated 27 December 2026)",
+      "url": "https://www.camera.it/leg19/682?atto=476&tipoAtto=atto&idLegislatura=19&tab=",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "IT36",
+      "type": "Policy",
+      "title": "DPCM approving the 2026 update of the Piano triennale per l'informatica nella PA 2024-2026 (AgID)",
+      "url": "https://www.agid.gov.it/sites/agid/files/2025-10/DPCM_di_approvazione_del_Piano_Triennale_2024-2026_Aggiornamento_2026.pdf",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "IT37",
+      "type": "Policy",
+      "title": "Piano triennale per l'informatica nella PA 2024-2026, Aggiornamento 2026 - full text (Docs Italia PDF)",
+      "url": "https://docs.italia.it/projects/pianotriennale-ict-doc/downloads/pdf/2024-2026-agg-2026",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "IT38",
+      "type": "Guidance",
+      "title": "ANAC - Linee guida n. 8 (Delibera n. 950 of 13 September 2017), page and PDF",
+      "url": "https://www.anticorruzione.it/-/linee-guida-n.-8",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "IT39",
+      "type": "Audit report",
+      "title": "Corte dei conti, Sezioni riunite in sede di controllo - Referto in materia di informatica pubblica (2019)",
+      "url": "https://www.corteconti.it/Download?id=64ba98bf-b6b5-4a67-b132-2cb87010ed36",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "IT40",
+      "type": "Official page",
+      "title": "AgID - Difensore civico per il digitale, segnalazioni concluse (data to 6 November 2023)",
+      "url": "https://www.agid.gov.it/it/agenzia/difensore-civico-il-digitale/segnalazioni-cad/segnalazioni-concluse",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "IT41",
+      "type": "Decision",
+      "title": "AgID Determinazione n. 292 of 27 November 2023 (recital on an Art. 68 comparison for AgID's own system)",
+      "url": "https://trasparenza.agid.gov.it/download/6464.html",
+      "consulted": "2026-12-27"
     }
   ]
 }

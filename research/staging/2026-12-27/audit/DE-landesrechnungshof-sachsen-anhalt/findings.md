@@ -1,0 +1,13 @@
+# Findings
+
+## Verification
+
+All 7 URLs and the 3 body.json URLs resolved (HTTP 200) on 2026-12-28. No duplicates in audit/data/audit_cases.jsonl or audit/review/new_case_candidates.jsonl (grep on Sachsen-Anhalt, Luca, Profiskal and the PDF names). No personal names in the records. All oss_comparison_in_text = none confirmed (no open-source mention in the relevant PDFs).
+
+- cand-0e22be744b1d: confirmed - Text on PDF pp. 92-99 matches summary, title, amounts (996.800 EUR p.92; rund 1 Mio. EUR pp.97,99); oss none correct; Dataport named only as 'public IT service provider'. No duplicate in audit_cases/new_case_candidates.
+- cand-cb8a1394b316: confirmed - PDF pp.129-138 match: Profiskal support ended 31.12.2025, move to SAP, survey Jan-Mar 2025, 3+3 foundations same supplier, finance ministry contract covers direct administration only; Tabelle 19 sum 131.040.566 on p.130. No OSS mention (grep). Slightly strong wording 'supervising ministries gave no support' is the court's criticism of lack of support, acceptable.
+- cand-64b94a857209: confirmed - PDF pp.62,69-71 match: 3 variants, no prior Wirtschaftlichkeitsuntersuchung, Dataport in-house, no cost advantage, config used up lead, ministry says assessment not written down; 15,3 Mio. EUR on p.62. Hardware, low relevance, flagged as such in summary.
+- cand-deb307749ffd: confirmed - PDF pp.32-40 match: 5,7 Mio (p.32), ca.15 Mio and 1,5 Mio (p.35), 2011 study positive Kapitalwert, VV 2.2 zu par.7 LHO, Dataport project support suggested. Chapter ends 'Eroerterungen mit der Verwaltung noch nicht abgeschlossen' (not stated in summary, minor). No OSS mention.
+- cand-c0135f604f30: confirmed - PDF p.22 Beispiel 7 (three contracts 29.750/29.334/29.750 EUR, source-code rights argument, court reply) and p.11 (165 of 259, rd. 14 Mio.) and 360 contracts Jan 2010-Dec 2013 verified. The 'supplier dependence' label is the agent's interpretation, not the court's wording; the awards were of IT concept studies, not software licences. No OSS mention.
+- cand-5c54af1ccbbd: confirmed - PDF pp.44,51-53 match: 305 programmes 2012, 273 reported / 109 (40%) office products only, efREporter and profil c/s parallel, ueber 2 Mio EUR/yr, 2007 expert opinion + 2008 state-secretaries decision; ca. 65 Mio (2012) p.44. Not captured but available: ca. 3,6 Mio EUR/yr special EDV programs (p.44). No OSS mention.
+- cand-44fd7573c604: confirmed - PDF pp.93-103 match: 2,5 Mio (p.93), ca. 545.000 EUR/yr (p.94), ca. 50.000 EUR ERP Pflichtenheft 2010 never procured (p.96), par.7(2) LHO studies missing and 'Wirtschaftlichkeit' = cheapest offer, ministry never demanded (p.101), no IT strategy (p.98). No OSS mention.

@@ -1,0 +1,41 @@
+{
+ "task": "subv-DE-mecklenburg-vorpommern",
+ "items": [
+  {
+   "id": "DE-MV-RAHMENSTRATEGIE-2026",
+   "verdict": "confirmed",
+   "note": "URL opens (PDF, HTTP 200); Stand 30 Juli 2026; HG 7-10, quotes, Tabelle 1, measures 18 and 25, security principle (1), 'rechtlich bindenden Rahmen' and 43 measures checked in text; cabinet adoption 4.8.2026 confirmed in press release."
+  },
+  {
+   "id": "DE-MV-EINMV-2026",
+   "verdict": "confirmed",
+   "note": "URL opens (PDF, 200); Stand Juni 2026, twelve Grundsaetze, working title OneMV, Grundsatz 6 and 11 quotes, operative coordination 'ueberwacht Beschaffungen und Umsetzungsvorhaben' (Grundsatz 7), Doppelbeschaffungen (Grundsatz 8) verified; cabinet adoption 4.8.2026 per press release; eGo-MV notice says official link follows municipal decisions. Title lists 6, 8, 11 but text also cites 7."
+  },
+  {
+   "id": "DE-MV-KOAV-2026",
+   "verdict": "confirmed",
+   "note": "URL opens (PDF, 200, party-published copy). Chapter heading at lines 5063ff, nos. 766-771, pp. 125-127; quotes of nos. 767, 769, 770, 771 and 768 (Landesdigitalisierungsgesetz, Once-Only, no OSS clause) verified; signature line 'Schwerin, . November 2026' undated as stated. in_force_from null is acceptable (agreement, not an act)."
+  },
+  {
+   "id": "DE-MV-EGOVG-15",
+   "verdict": "corrected",
+   "note": "Archive capture of Drs. 6/4636 opens (PDF, 200). Verified in text: 2015 bill wording of 14, 15(1)-(4), 16(4) as quoted; 2020 bill Drs. 7/4879 (15.4.2020) changes: 14 Abs. 1/2 numbering, 15(3) Satz 3 (Art. 91c GG standards binding on all authorities of 1(1)), 15(4) Verordnungsermaechtigung incl. Nutzungspflicht; Drs. 8/2811 confirms GVOBl 2016 S. 198 and Art. 2 of Act of 13.12.2022 (S. 637, 639); Drs. 8/3480 treats 15(3) Satz 3 as existing law, supporting enactment of the 2020 amendment; LRH special report cites 14(2), 16(3)/(4). Corrections: citation no longer implies the 2024 amending act was enacted (only bill and committee report were read; they do not touch 14-16). Still unverified: current consolidated wording on landesrecht-mv.de and the entry-into-force date (stays in open_questions); the cited URL is the 2015 bill, not the statute."
+  },
+  {
+   "id": "DE-MV-EGOVG-BEGR-15",
+   "verdict": "confirmed",
+   "note": "Archive capture of Drs. 6/4636 opens (200). Quote in Begruendung zu 15 (IT-Landesstandards offen, hersteller- und produktneutral; Open-Source und kommerzielle Produkte gleichberechtigt; IT-Strukturrahmen -> IT-Richtlinie; Wirtschaftlichkeit) verified verbatim; draft dated 27.10.2015; LRH special report fn. 22 cites Drs. 6/4636 S. 49 and Tz. 80-81 text matches. Caveat: a 2015 bill rationale, enacted-text wording may differ slightly."
+  },
+  {
+   "id": "DE-MV-LT-7-5579",
+   "verdict": "confirmed",
+   "note": "Archive capture opens; Drs. 7/5579 dated 24.11.2020, Finanzausschuss Beschlussempfehlung on Drs. 7/4574 and 7/5106; Entschliessung no. 4 (Textzahlen 127-137, report by 31.12.2021) and no. 5 quoted correctly; committee remark on Bevorzugung von Open Source and Microsoft architecture present. Plenary adoption supported by LRH Tz. 234 ('Der Landtag hat beschlossen') and Anlage 1 (Drs 8/1533, nicht umgesetzt) - confirmed in the LRH PDF; plenary record itself not read."
+  },
+  {
+   "id": "DE-MV-LRH-SB-2025",
+   "verdict": "corrected",
+   "note": "PDF on lrh-mv.de opens (200) and is listed on the LRH Sonderberichte page; information as at 30.9.2024 and ministry comments of 10.2.2025 confirmed. Tz. 80-81, 86-92 (DVZG, Strukturrahmen 2005, Tz. 88 quote), 167, 227, 229, 232-233, 234-240 (openDesk preferable, Tz. 238), Anlage 1 (Drs 8/1533 requests 'nicht umgesetzt') match the provision. Correction: citation claimed submission as Drs. 8/4703, which the PDF does not state; now qualified as derived from the Landtag database address only. Tz. 232-233 and Anlage 2 detail not re-read line by line."
+  }
+ ],
+ "summary": "2026-12-28: 7 instruments checked against the cached/opened source texts: 5 confirmed, 2 corrected, 0 unverifiable. Corrections: (1) DE-MV-EGOVG-15 citation no longer implies the 2024 amending act was enacted (only bill Drs. 8/2811 and report 8/3480 were read; they do not touch 14-16); (2) DE-MV-LRH-SB-2025 citation: Drs. 8/4703 is not stated in the PDF, only in the Landtag database address. Not verified (kept in open_questions): consolidated EGovG text on landesrecht-mv.de and entry-into-force date; plenary records; Landtag 8/4703 page (HTTP 429). Summary and practice checked against the instruments and the 2026 press release (Nextcloud, AGPLv3, ~5,000 users, >50,000 target, Schleswig-Holstein cooperation) and the 2021 IT-commissioner paper ('kontinuierlich ... geprueft'); the Rostock lead and Drs. 7/5851 (open-source-concept motion confirmed in the text, adoption unverified) were not re-researched. File appears complete."
+}

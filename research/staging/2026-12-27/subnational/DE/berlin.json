@@ -1,0 +1,178 @@
+{
+  "country": "DE",
+  "unit": "Berlin",
+  "consulted": "2026-12-27",
+  "instruments": [
+    {
+      "id": "DE-BE-EGOVG-20-25",
+      "title": "E-Government-Gesetz Berlin (EGovG Bln), §§ 1, 20, 21, 24, 25 (IKT-Steuerung, IKT-Architektur, ITDZ, Wirtschaftlichkeitsbetrachtungen)",
+      "citation": "Berliner E-Government-Gesetz of 30 May 2016, Art. 1 (GVBl. 2016 Nr. 14 of 9 June 2016, S. 282); later amended (a second amending act of 2021 and an amendment of 10 July 2025, GVBl. S. 270, are cited in Drs. 19/2963 and 19/2823; consolidated text not readable, see could_not_read)",
+      "type": "statute",
+      "binding": "binding",
+      "status": "in-force",
+      "in_force_from": "2016-06-10",
+      "url": "https://pardok.parlament-berlin.de/starweb/adis/citat/VT/17/gvbl/g16140282.pdf",
+      "provision": "Read in the original gazette version of 2016. The Act contains no open-source priority and no explicit open-standards duty for software purchases; the Senate itself states that 'ein derartiger Open-Source-Vorbehalt für alle Ausschreibungen und Vergaben ist bislang im E-Government Gesetz des Landes noch nicht verankert' (Drs. 19/0886, 19/1380). What it does contain is the steering frame that makes central IT standards binding. § 1 Abs. 1: applies to the whole *Berliner Verwaltung* (Senate departments and the twelve Bezirke; § 2 AZG), with limits for justice and tax administration (§ 1 Abs. 2-3, § 20 Abs. 1). § 20 Abs. 2: the *IKT-Steuerung* guarantees, by 'Festsetzen von verbindlichen Grundsätzen, Standards und Regelungen', inter alia 'die Wirtschaftlichkeit des IKT-Einsatzes' (Nr. 2) and 'die Interoperabilität der eingesetzten IKT-Komponenten' (Nr. 4). § 20 Abs. 3: when an *IT-Fachverfahren* is newly developed or changed the competent authority 'hat ... die Vorgaben der zentralen IKT-Steuerung einzuhalten'; 'Abweichungen ... bedürfen der Zustimmung des IKT-Staatssekretärs'. § 21 Abs. 2 Nr. 3: the *IKT-Staatssekretär/in* (today the Chief Digital Officer in the Senatskanzlei) sets and monitors standards and the 'zentrale IKT-Architektur'; Nr. 7: promotes a 'herstellerunabhängige Fortentwicklung der IKT-Ausstattung'; Nr. 11: central management of *verfahrensunabhängige Softwarelizenzen*; Nr. 12: supervision of the central IT provider. § 24 Abs. 1-2: the *IT-Dienstleistungszentrum Berlin (ITDZ)*, an *Anstalt des öffentlichen Rechts*, is the central provider; authorities are obliged to take its *verfahrensunabhängige IKT* and *IT-Basisdienste* (*Abnahmepflicht*, in force 1 Jan 2018 per Art. 10 Abs. 6); Abs. 3: market-level prices, yearly external benchmarking; Abs. 4: exemptions by the IKT-Staatssekretär. § 25 Abs. 1: the Senate may issue *Verwaltungsvorschriften* on principles for 'Planung, Entwicklung, Beschaffung und Finanzierung von Komponenten der IKT' (Nr. 1), standards and interoperability (Nr. 2) and on 'Methode, Umfang und Form von Wirtschaftlichkeitsbetrachtungen zu herausgehobenen E-Government-Projekten mit erheblichen finanziellen Auswirkungen' (Nr. 4); Abs. 2: before a mandatory *Basiskomponente* is imposed its 'Notwendigkeit, gesamtstädtische Bedeutung und Wirtschaftlichkeit' must be set out.",
+      "official_language": "de",
+      "consulted": "2026-12-27",
+      "level": "region",
+      "unit": "Berlin",
+      "verified": {
+        "date": "2026-12-28",
+        "verdict": "confirmed",
+        "note": "Opened the 2016 gazette PDF (GVBl. 2016 Nr. 14, 9 June 2016, S. 282): signed 30 May 2016; Art. 10 Abs. 1 entry into force the day after promulgation (10 June 2016), Abs. 6 gives 1 Jan 2018 for § 24 Abs. 2 S. 2. All quoted wording and paragraph numbers in §§ 1, 20, 21, 24, 25 match. Not verified: the 2021/2025 amendments and current consolidated status (gesetze.berlin.de unreadable); the quote from Drs. 19/0886 is not re-checked here."
+      }
+    },
+    {
+      "id": "DE-BE-IKT-ARCH",
+      "title": "IKT-Architektur der Berliner Landesverwaltung, Version 1.9 (open-source clause), continued as IKT-Architekturrichtlinie 2.0",
+      "citation": "Festsetzung by the Chief Digital Officer / Staatssekretär für Digitales und Verwaltungsmodernisierung under § 21 Abs. 2 Nr. 3 EGovG Bln, 14 September 2022 (Version 1.9); Version 1.9.5 April 2024; IKT-Architekturrichtlinie 2.0 listed with the timetable entry 'Dezember 2025: Festsetzung durch CDO' in the 7. Umsetzungsbericht of 27 March 2026 (Kap. 2.3.13; that the setting actually took place is not confirmed by the text read). Clause quoted from the Senate's Mitteilung zur Kenntnisnahme, Abgeordnetenhaus Drs. 19/1380 of 27 Dec 2023 (also Drs. 19/0886 of 6 Feb 2023)",
+      "type": "guideline",
+      "binding": "binding",
+      "status": "in-force",
+      "in_force_from": "2022-09-14",
+      "url": "https://pardok.parlament-berlin.de/starweb/adis/citat/VT/19/DruckSachen/d19-1380.pdf",
+      "provision": "The architecture document itself is not public (the berlin.de page 'Technische Standards' says the current *IKT-Architekturliste* is on an internal page); the clause is taken from the Senate's official report to parliament, which says that in Version 1.9 the following was 'verbindlich festgesetzt': 'Bei jeder zukünftigen Software-Beschaffung soll nach einer Open-Source-Alternative gesucht werden. Die Nichtbeschaffung von Open-Source muss begründet werden. Die Einführung von IT-Fachverfahren ist ebenfalls vorrangig mit Open-Source-Software zu gestalten. Bei der Neuentwicklung von IT-Fachverfahren ist dieses unter einer Open-Source-Lizenz der Allgemeinheit zur Verfügung zu stellen.' This is a search-and-justify (comply-or-explain) rule with a publication duty for newly developed *IT-Fachverfahren*; it binds the administration through § 20 Abs. 3 EGovG Bln (deviations need the consent of the IKT-Staatssekretär; the *IKT-Architekturboard* examines deviations). According to berlin.de the architecture rules also apply to authorities not subject to the *Abnahmepflicht* if they run *IT-Fachverfahren* or are connected to the *Berliner Landesnetz*. Earlier wording (Senate answer Drs. 18/25055, 2020): open-source, free and proprietary software are all admitted; 'Bei Gleichberechtigung zweier Lösungen soll die Open Source Lösung bevorzugt zum Einsatz kommen'. Whether Version 2.0 keeps the clause word for word could not be checked; the Open Source Strategie of December 2025 states that the architecture 'in ihrer aktuellen Fassung' already provides 'dass prioritär Open Source beschafft und die Nicht-Beschaffung von Open Source begründet werden soll', and the EGovG implementation report of 27 March 2026 (Kap. 2.3.13) says that Version 1.9.5 of April 2024 was the last update of the old form, that the renamed *IKT-Architekturrichtlinie* Version 2.0 is scheduled for setting by the CDO in December 2025, and that it is to be published on the internet again from Version 2.0. Addendum (28 Dec 2026 check): the Multi-Cloud-Strategie of 24 Feb 2026 (fn. 21) cites 'IKT-Staatssekretärin (2025, 4. November): IKT-Architektur für das Land Berlin, Version 2.0, vom 04. November 2025', and the berlin.de news page names the 'IKT-Architekturrichtlinie 2.0' among the documents that strengthen digital autonomy; so a Version 2.0 dated 4 Nov 2025 exists, but its text was not seen.",
+      "official_language": "de",
+      "consulted": "2026-12-27",
+      "level": "region",
+      "unit": "Berlin",
+      "verified": {
+        "date": "2026-12-28",
+        "verdict": "corrected",
+        "note": "Drs. 19/1380 (27 Dec 2023) opened: the quoted Version 1.9 clause is verbatim, set 14 Sept 2022 by the CDO under § 21 Abs. 2 Nr. 3 EGovG Bln, and the sentence on the missing statutory Open-Source-Vorbehalt is there. berlin.de Technische Standards page confirms Architekturboard deviation check, application to non-Abnahmepflicht authorities with Fachverfahren/BeLa, internal Architekturliste. Report of 27 Mar 2026 confirms 1.9.5 of April 2024 and Version 2.0 on the timetable for December 2025: corrected the claim that 2.0 was 'set' (only scheduled in the source). Not verified: Drs. 19/0886, Drs. 18/25055 earlier wording; whether 2.0 keeps the open-source clause (unreadable). Status 'in-force' is for the 1.9 clause and may be superseded by 2.0."
+      }
+    },
+    {
+      "id": "DE-BE-OSS-STRATEGIE-2025",
+      "title": "Open Source Strategie für das Land Berlin - Digitale Souveränität und Innovationskraft stärken",
+      "citation": "Senatsbeschluss of 9 December 2025 (press release of the Presse- und Informationsamt, 9 Dec 2025); text published by the Senatskanzlei (file dated 14 Jan 2026) and submitted to the Hauptausschuss as rote Nummer 2620 / UA BezPHPW 0409 (16 Jan 2026)",
+      "type": "policy",
+      "binding": "policy",
+      "status": "in-force",
+      "in_force_from": "2025-12-09",
+      "url": "https://www.berlin.de/moderne-verwaltung/_assets/02_anlage-rs_open-source-strategie-fuer-das-land-berlin_20260114.pdf",
+      "provision": "Government strategy, not a legal norm; it addresses, within the scope of the EGovG Bln, the staff of the Berlin administration and the ITDZ (Senate answer Drs. 19/25538). Seven *strategische Maßnahmen* (the PDF states seven measures; the time frame is the 2029-2032 targets below). Measure 'Optimierung von Open Source Beschaffung und Vergabe' (Teil III Anhang, document pp. 48-52): Berlin 'wird die Beschaffung von Open Source Lösungen gegenüber proprietären Lösungen priorisieren'; procurement guides and forms are to implement an '„Open Source First“-Ansatz für alle Beschaffungsprozesse', including all purchases that contain software; 'Die Nicht-Beschaffung von Open Source ist nachvollziehbar und rekonstruierbar zu begründen'; the justifications are to be collected and checked centrally, with 'randomisierte Audits im Vergabeprozess'. '„Public Money, Public Code“' is established for all commissions: software designed for the administration 'wird stets unter freien Lizenzen bereitgestellt' and developed from the start on *openCode*, which becomes the 'erster Bezugspunkt' for finding software; an exception applies only 'wenn abschließend festgestellt wurde, dass keine geeignete Open Source Lösung verfügbar ist'. *Vergabekriterien*: criteria of *Digitale Souveränität* as central award criteria; 'verpflichtende Verwendung von offenen Standards (für Datenformate und Schnittstellen)'; total cost over the whole life cycle including exit and switching costs, with a longer comparison period for the business case; source code delivered in comprehensible form so that maintenance can be re-tendered; SBOM, licence compliance and conformity with ISO/IEC 5230 and ISO/IEC 18974 as *Eignungskriterium*. Legal anchoring announced: Berlin 'wird ... den Open Source Vorrang im neuen Digitalgesetz sowie dem Berliner Ausschreibungs- und Vergabegesetz verankern' (model: § 16a EGovG of the Federation). Measure 'IT-Landschaft': guidelines are to require a 'Machbarkeitsprüfung zur Umsetzung alternativer Open Source Lösungen' also for existing procedures. Targets: by 2031 at least 50 % of yearly software procurement spending on open-source licensed software or services; by 2029 50 % of proprietary products examined for substitutes; by 2032 70 % of the components of the *IKT-Arbeitsplatz* stack based on open source. The ITDZ Berlin becomes the *Open Source Program Office (OSPO)*, building on the *Open Source Kompetenzzentrum* opened on 9 Nov 2023. The strategy itself notes that 'Open Source spezifische Vergabekriterien' are still missing.",
+      "official_language": "de",
+      "consulted": "2026-12-27",
+      "level": "region",
+      "unit": "Berlin",
+      "verified": {
+        "date": "2026-12-28",
+        "verdict": "corrected",
+        "note": "Opened the 59-page PDF (created 14 Jan 2026). Quotes, procurement measure (pp. 48-51), award criteria (offene Standards, SBOM, ISO 5230/18974 as Eignungskriterium), legal anchoring in Digitalgesetz and BerlAVG (model § 16a EGovG Bund), Machbarkeitsprüfung, random audits, central collection of justifications, targets 2029/2031/2032 and ITDZ as OSPO all match. Corrected: 'over seven years' (not in the text) and 'Anhang A' (the section is 'III. Anhang'). Adoption on 9 Dec 2025 confirmed by the 7. Umsetzungsbericht (h19-0400); the press release itself was not opened. The Kompetenzzentrum opening date 9 Nov 2023 not re-checked (strategy only says 2023)."
+      }
+    },
+    {
+      "id": "DE-BE-AGH-19-0480",
+      "title": "Beschluss des Abgeordnetenhauses „Open-Source-Strategie für Berlin“ (Drucksache 19/0480)",
+      "citation": "Antrag der Fraktionen SPD, Bündnis 90/Die Grünen und Die Linke, Drs. 19/0480 of 31 Aug 2022; Beschlussempfehlung Drs. 19/0535 of 22 Sep 2022; adopted by the Abgeordnetenhaus on 6 October 2022 (date as stated in the Senate reports Drs. 19/0886, 19/1380, 19/2136, 19/2847)",
+      "type": "other",
+      "binding": "policy",
+      "status": "in-force",
+      "in_force_from": "2022-10-06",
+      "url": "https://pardok.parlament-berlin.de/starweb/adis/citat/VT/19/DruckSachen/d19-0480.pdf",
+      "provision": "Parliamentary resolution addressed to the Senate (political mandate, not a statute). Nr. 1: 'Für Berlin und die digitale Verwaltung soll der Grundsatz „Public Money for Public Code“ gelten. Bei der Softwarebeschaffung soll der Senat sicherstellen, dass aktiv nach Open-Source-Alternativen gesucht wird. Speziell für die Verwaltung erarbeitete Software soll grundsätzlich unter freie Lizenzen gestellt werden'; state funding programmes for IT projects are to follow the same approach. Nr. 2: 'Ein grundsätzlicher Open-Source-Vorbehalt für alle Ausschreibungen und Vergaben von Software soll etabliert werden.' Nr. 3: an '„Open Source BerlinPC“' as reference for tenders. Nr. 4: assessment of innovation partnerships and pre-commercial procurement. Nr. 5: a '„Kompetenzzentrum Open-Source“ beim ITDZ' as central advisory body for operation and procurement of open-source software. Nr. 6: networking with civil society and developers. Yearly reporting duty of the Senate; reports: Drs. 19/0886 (2023), 19/1380 (Dec 2023), 19/2136 (Dec 2024), 19/2847 (17 Dec 2025). The Senate states that on the basis of this resolution it carries out 'bei Softwarebeschaffungen eine aktive Prüfung verfügbarer Open-Source-Alternativen' (Drs. 19/24300; report of 27 March 2026).",
+      "official_language": "de",
+      "consulted": "2026-12-27",
+      "level": "region",
+      "unit": "Berlin",
+      "verified": {
+        "date": "2026-12-28",
+        "verdict": "confirmed",
+        "note": "Drs. 19/0480 (31 Aug 2022, SPD/Grüne/Linke) opened: Nr. 1-6 and reporting request match verbatim; Drs. 19/1380 states adoption on 06.10.2022. Not opened: Drs. 19/0535, 19/0886, 19/2136, 19/2847, 19/24300 (the 2024/2025 report dates and the 'aktive Prüfung' quote rest on the earlier agent). Status 'in-force' is loose for a political resolution."
+      }
+    },
+    {
+      "id": "DE-BE-MULTICLOUD-2026",
+      "title": "Multi-Cloud-Strategie für Berlin - Strategische Betrachtung zum Einsatz von Cloud-Lösungen im Land Berlin",
+      "citation": "Senatsbeschluss of 24 February 2026 (date as stated on berlin.de/moderne-verwaltung/aktuelles/); published by the Senatskanzlei",
+      "type": "policy",
+      "binding": "policy",
+      "status": "in-force",
+      "in_force_from": "2026-02-24",
+      "url": "https://www.berlin.de/moderne-verwaltung/_assets/multi-cloud-strategie_land-berlinde.pdf",
+      "provision": "Government strategy implementing the *Deutsche Verwaltungscloud-Strategie* of the IT-Planungsrat. Kap. 5.3: a 'verbindlich definiertes Priorisierungsmodell' for the form of provision - 1 Private Cloud (ITDZ), 2 Community Cloud (Deutsche Verwaltungscloud), 3 Sovereign Public Cloud ('Open Source-First', providers from the European legal area), 4 Public Cloud - summarised as 'Private Cloud-First, DVC-First, Open Source-First, Public Cloud-Last'; compliance is monitored by the *IKT-Steuerung*; the choice rests on uniform criteria (technical feasibility, *Wirtschaftlichkeit*, protection needs) including an *IT-Wirtschaftlichkeitsbetrachtung (WiBe)*; the ITDZ acts as *Cloud-Service-Broker* and formulates for each form of provision an 'Exit-Strategie' to move data, applications and configurations without loss. Lock-in: 'Zur Vermeidung von Vendor-Lock-ins sind Interoperabilität und Wechselfähigkeit als vorrangige Kriterien bei der Beschaffung zu berücksichtigen'; open interfaces and technical standards are established 'als verbindliche Kriterien bei Beschaffung und Entwicklung von Cloud-Services'; 'Der vorrangige Einsatz von Cloud-Services auf Basis von Open Source-Technologien fördert offene Standards'.",
+      "official_language": "de",
+      "consulted": "2026-12-27",
+      "level": "region",
+      "unit": "Berlin",
+      "verified": {
+        "date": "2026-12-28",
+        "verdict": "confirmed",
+        "note": "PDF opened (58 pp.). Kap. 5.3 priorisation model 1-4, monitoring by the IKT-Staatssekretär, criteria incl. WiBe, ITDZ as Cloud Service Broker with Exit-Strategie per form, 'Open Source-First' for Sovereign Public Cloud, summary formula 'Private Cloud-First, DVC-First, Open Source-First, Public Cloud-Last' (Kap. 5.1), lock-in and open-standards quotes all verbatim; the lock-in/open-interface sentences sit in other chapters of Kap. 5, not strictly 5.3. Adoption on 24 Feb 2026 confirmed by the berlin.de/moderne-verwaltung/aktuelles page. Whether it is 'binding' is the document's own wording (verbindlich definiertes Priorisierungsmodell); still a Senate strategy."
+      }
+    },
+    {
+      "id": "DE-BE-RDR-2023-2026",
+      "title": "Richtlinien der Regierungspolitik 2023-2026 (passages on Open Source, Digitalgesetz and ITDZ)",
+      "citation": "Richtlinien der Regierungspolitik of the Senate of Berlin for 2023-2026, as published by the Senatskanzlei (date of adoption not checked); per the berlin.de page the Regierender Bürgermeister set them and the Abgeordnetenhaus confirmed them",
+      "type": "policy",
+      "binding": "policy",
+      "status": "in-force-until-end-of-term-successor-not-checked",
+      "in_force_from": null,
+      "url": "https://www.berlin.de/rbmskzl/politik/senat/richtlinien-der-politik/",
+      "provision": "Government programme. 'Die Verwendung von Open-Source-Lösungen stärkt die digitale Souveränität der Berliner Verwaltung. Bei der Suche nach geeigneten digitalen Lösungen für die Verwaltungsmodernisierung wird der Senat Open-Source-Lösungen einen besonderen Raum einräumen'; existing open-source cooperations are to be extended. For school software: 'Open Source-Lösungen werden vorrangig geprüft.' The Senate 'wird dem Abgeordnetenhaus den Entwurf für ein neues Digitalgesetz vorlegen, mit dem Ziel das bisherige E-Government-Gesetz Berlin abzulösen' and 'will das ITDZ-Gesetz evaluieren und qualifizieren'. The guidelines belong to the 19th electoral term; whether a later Senate has replaced them was not checked.",
+      "official_language": "de",
+      "consulted": "2026-12-27",
+      "level": "region",
+      "unit": "Berlin",
+      "verified": {
+        "date": "2026-12-28",
+        "verdict": "corrected",
+        "note": "berlin.de page opened: the three quoted passages (Open-Source-Lösungen besonderer Raum; Schulsoftware 'vorrangig geprüft'; new Digitalgesetz to replace EGovG Bln; ITDZ-Gesetz evaluate) are verbatim; it also says the guidelines were set by the Regierender Bürgermeister and confirmed by the Abgeordnetenhaus. Corrected the status: they belong to the term ending with the September 2026 election and a successor was not checked, so 'in-force' is not asserted. Adoption date still not found."
+      }
+    },
+    {
+      "id": "DE-BE-DIGITALGESETZ",
+      "title": "Planned Berliner Digitalgesetz (statutory open-source priority announced); rejected parliamentary bill „Berliner Open-Source-Gesetz“ (Drs. 19/2963)",
+      "citation": "7. Umsetzungsbericht EGovG Bln und IKT-Zukunftsbericht, Senatskanzlei, 27 March 2026 (Hauptausschuss rote Nummer 0400 J), Kap. 2.1.3 and 3.5; Antrag Bündnis 90/Die Grünen Drs. 19/2963 of 16 Feb 2026; Beschlussempfehlung Drs. 19/3265 (committee decision of 18 May 2026, document dated 21 May 2026); plenary rejection of 4 June 2026 (Beschlussprotokoll 87. Plenarsitzung) reported by the first agent, protocol not re-opened",
+      "type": "statute",
+      "binding": "binding",
+      "status": "pending",
+      "in_force_from": null,
+      "url": "https://www.parlament-berlin.de/adosservice/19/Haupt/vorgang/h19-0400.J-v.pdf",
+      "provision": "No bill text exists yet. The report of 27 March 2026 plans a new *Digitalgesetz* replacing the EGovG Bln, oriented on 'Digitale Souveränität, Nutzerzentriertheit und Agilität'; *Eckpunkte* went into internal co-signature on 11 Nov 2025, a Senate decision on them was planned for Q2 2026 and a *Referentenentwurf* afterwards. The Senate reports that it is examining 'inwieweit die Beschaffung von Open Source Lösungen durch eine gesetzliche Vorgabe im Rahmen der Weiterentwicklung des EGovG Bln hin zu einem Digitalgesetz gestärkt werden kann' (Drs. 19/2847); the Open Source Strategie announces the anchoring of the *Open Source Vorrang* in the Digitalgesetz and in the *Berliner Ausschreibungs- und Vergabegesetz*. Separately, the opposition bill Drs. 19/2963 would have inserted a § 23a 'Digitale Souveränität' into the EGovG Bln (from 1 Jan 2035 all *verfahrensunabhängige und verfahrensübergreifende* IKT measures 'sollen ... eine Software verwenden, die Quelloffenheit garantiert'; publication of further-developed code under an open-source licence, otherwise *Inner Source*; yearly report on dependencies on proprietary software). The Committee for Digitalisation and Data Protection recommended rejection on 18 May 2026 (CDU and SPD against Greens and Left, AfD abstaining; Drs. 19/3265). The plenary rejection on 4 June 2026 is taken from the Beschlussprotokoll as read by the first agent and was not re-verified; no source read shows that the bill became law. An EGovG amendment tabled by the Senate on 10 Dec 2025 (Drs. 19/2823: AI data processing, De-Mail, ITDZ reporting) contains nothing on open source.",
+      "official_language": "de",
+      "consulted": "2026-12-27",
+      "level": "region",
+      "unit": "Berlin",
+      "verified": {
+        "date": "2026-12-28",
+        "verdict": "corrected",
+        "note": "Opened h19-0400.J (27 Mar 2026, rote Nr. 0400 J): Kap. 2.1.3 and 3.5 content, Eckpunkte co-signature 11 Nov 2025, Q2 2026 Senate decision, Referentenentwurf afterwards: confirmed. Drs. 19/2963 (Greens, 16 Feb 2026): § 23a text confirmed incl. 1 Jan 2035, Inner Source, annual report; amends EGovG as last changed 10.07.2025 (GVBl. S. 270). Drs. 19/3265: committee recommendation to reject confirmed (dated 21 May 2026, decision 18 May). Drs. 19/2847 (17 Dec 2025): 'inwieweit' sentence verbatim. Drs. 19/2823 (10 Dec 2025): AI/Rechnungshof/De-Mail/ITDZ reporting, nothing on open source. Corrected: the 4 June 2026 plenary rejection could not be re-verified (protocol not opened), and the committee date wording. Whether Eckpunkte were actually adopted in Q2 2026 is unknown; this instrument is a plan plus a failed bill, not law."
+      }
+    }
+  ],
+  "summary": "Berlin has no statutory open-source priority: the E-Government-Gesetz Berlin of 2016 only empowers the central IKT-Steuerung (today the Chief Digital Officer in the Senatskanzlei) to set binding standards and the IKT-Architektur, which every authority must follow when it develops or changes an IT-Fachverfahren, and obliges authorities to take cross-cutting IT from the in-house provider ITDZ Berlin. On that basis the IKT-Architektur (Version 1.9, set 14 September 2022; a Version 2.0 dated 4 November 2025 exists but was not read) lays down a search-and-justify rule: an open-source alternative is to be sought in every software purchase, not buying open source must be justified, and newly developed Fachverfahren are to be released under an open-source licence. The Abgeordnetenhaus resolution of 6 October 2022 ('Public Money for Public Code', Open-Source-Vorbehalt) and the Senate's Open Source Strategie of 9 December 2025 (Open Source First, mandatory open standards, life-cycle cost comparison including exit costs, openCode as first place to look) and Multi-Cloud-Strategie of 24 February 2026 (interoperability and switchability as priority procurement criteria, exit strategy per cloud model, WiBe) are policy, not law; a statutory priority is announced for a future Digitalgesetz and a parliamentary bill for one (Drs. 19/2963) was recommended for rejection by the committee on 18 May 2026 and reported rejected in plenary on 4 June 2026 (plenary date not re-verified). Berlin is a city-state, so there is no separate city level: the twelve Bezirke fall under the same Act and architecture.",
+  "practice": "Evidence found is thin and mostly shows gaps. Catalogue: there is no public Berlin software catalogue; the internal IT-Bestands- und Planungsübersicht (IT-BePla) records per Fachverfahren whether source code is open: 66 of 342 active procedures (19 %) in 2024 (Drs. 19/19968), 82 in 2025, but without licences or links to the code (Drs. 19/24134); the strategy designates openCode as the platform. Published assessments: no published justification for not buying open source and no published comparative assessment was found; the Senate says it 'compared' openDesk with the incumbent office suite but published no cost-benefit analysis (Drs. 19/24300, 27 Nov 2025). Monitoring: the Senate has no overview of software tenders awarded to open-source offers because authorities procure Fachverfahren decentrally and the ITDZ kept no record of licensing type (Drs. 19/19968), and the budget does not distinguish proprietary from open-source spending (Drs. 19/25538, 31 March 2026). The strategy itself states that open-source-specific award criteria are still missing and only plans central collection of non-procurement justifications and random audits. Application of the architecture: one authority (LABO) reports that its tender specifications regularly refer to the IKT-Architektur and bidders must confirm conformity (Drs. 19/19968). Institutions: Open Source Kompetenzzentrum at the ITDZ opened 9 Nov 2023; ITDZ designated Open Source Program Office in 2025-2026; BigBlueButton is the central video-conference tool. No audit by the Rechnungshof von Berlin on open source or pre-purchase software assessment was searched for in depth. [Verification 28 Dec 2026: the figures and Drucksachen cited in this paragraph (Schriftliche Anfragen 19/19968, 19/24134, 19/24300, 19/25538, LABO example, 66 of 342 / 82 procedures, ITDZ OSPO designation, BigBlueButton, Kompetenzzentrum opening 9 Nov 2023) were NOT re-opened by the verifier and remain unchecked; only the Kompetenzzentrum founding in 2023 (Drs. 19/1380, 19/2847) and the missing statutory priority are confirmed.]",
+  "open_questions": [
+    "Consolidated current text of the EGovG Bln (amendments of 2021 and of 10 July 2025, GVBl. S. 270, and the fate of Drs. 19/2823) could not be read on gesetze.berlin.de; §§ 20-25 were read in the 2016 gazette version. Check whether the IKT-Staatssekretär has been renamed (CDO) and whether § 24 Abs. 4 or § 25 changed.",
+    "Obtain the text of the IKT-Architekturrichtlinie 2.0 (set by the CDO in December 2025, publication on the internet announced) and confirm the exact open-source clause, its exceptions and the deviation procedure; Version 1.9 is known only through the quotation in Drs. 19/0886 and 19/1380.",
+    "Did the Senate adopt the Eckpunkte for the Digitalgesetz in 2026, and does any draft contain an Open-Source-Vorrang? What happened after the September 2026 election to the Abgeordnetenhaus (new Richtlinien der Regierungspolitik, coalition agreement)? Not verified.",
+    "Have Verwaltungsvorschriften under § 25 Abs. 1 Nr. 1, 2 or 4 EGovG Bln (procurement principles, standards, Wirtschaftlichkeitsbetrachtungen) been issued, and what do § 7 Landeshaushaltsordnung Berlin and its Ausführungsvorschriften require for IT measures? Not read.",
+    "Gesetz über die Anstalt des öffentlichen Rechts IT-Dienstleistungszentrum Berlin (ITDZAöRG, 19 Nov 2004, amended 2025 by the bill Drs. 19/2642 on reserves and price control): consolidated text not read; check whether its task catalogue bears on software choice.",
+    "Berliner Ausschreibungs- und Vergabegesetz (BerlAVG) and its Ausführungsvorschriften: not read; the strategy plans to anchor the open-source priority there, which suggests none exists today, but this was not verified in the text.",
+    "Have the procurement guides, forms and award criteria announced in the Open Source Strategie been issued (first milestone: governance by end of 2026), and are the justifications for not procuring open source being collected centrally?",
+    "Reports of the Rechnungshof von Berlin on IT procurement, licences or ITDZ, and the Senate reports under § 24 Abs. 4 EGovG Bln on exemptions from the Abnahmepflicht, were not examined.",
+    "Verifier note 28 Dec 2026: the Schriftliche Anfragen and Senate answers behind 'practice' (19/19968, 19/24134, 19/24300, 19/25538), Drs. 19/0886, Drs. 18/25055, the 4 June 2026 plenary protocol and the press releases of 9 Nov 2023 and 9 Dec 2025 were not re-opened; claims resting only on them are unverified.",
+    "Read Version 2.0 of the IKT-Architektur (dated 4 Nov 2025 per the Multi-Cloud-Strategie fn. 21) once published and compare with the Version 1.9 clause; the 7. Umsetzungsbericht schedules 'Festsetzung durch CDO' for December 2025."
+  ],
+  "searched": [
+    "gesetze.berlin.de (Berliner Vorschriften- und Rechtsprechungsdatenbank): document jlr-EGovGBErahmen (JavaScript application, not readable)",
+    "pardok.parlament-berlin.de and parlament-berlin.de (Abgeordnetenhaus documentation): GVBl. 2016 S. 282; Drs. 19/0480, 19/0535, 19/0886, 19/1380, 19/2136, 19/2847, 19/2963, 19/3265, 19/2823, 19/2642, 18/3504; Schriftliche Anfragen 18/25055, 18/25352, 19/19968, 19/24134, 19/24300, 19/25538; Hauptausschuss rote Nummern 0400 J, 2620 (UA BezPHPW 0409, 0433); Beschlussprotokolle DiDat 19/72 and Plenum 19/87",
+    "berlin.de/moderne-verwaltung (aktuelles, Technische Standards, strategy PDFs), berlin.de/rbmskzl press releases of 9 Nov 2023 and 9 Dec 2025, Richtlinien der Regierungspolitik 2023-2026",
+    "Web searches: 'Berlin Open-Source-Strategie Senat Beschluss 2025'; 'EGovG Bln offene Standards Open Source IKT-Steuerung Wirtschaftlichkeit'; 'IKT-Architektur Berlin Open Source Architekturvorgaben'; 'IKT-Architekturrichtlinie Berlin 2.0'; 'Berlin Digitalgesetz Entwurf 2026 Open Source Vorrang'; 'Berliner Open-Source-Gesetz Drucksache 19/2963 Plenum'; 'Berlin Koalitionsvertrag 2026 Open Source'; 'Berlin Verwaltungsvorschrift IKT Wirtschaftlichkeitsbetrachtung EGovG Bln § 25 LHO § 7'"
+  ],
+  "could_not_read": [
+    {
+      "url": "https://gesetze.berlin.de/bsbe/document/jlr-EGovGBErahmen",
+      "tried": "curl with a browser User-Agent returns only the JavaScript shell of the juris portal; one POST to the portal's REST endpoint (/jportal/wsrest/recherche3/init) returned 'security_notAuthenticated'. No headless browser used (session rule). Affects the consolidated EGovG Bln and, by the same portal, the ITDZAöRG, the Landeshaushaltsordnung (§ 7) and the BerlAVG, which were therefore not opened."
+    },
+    {
+      "url": "https://www.berlin.de/moderne-verwaltung/sicherheit-technik/technische-standards-1509915.php",
+      "tried": "Page read (first request met a bot-protection challenge, second request with full browser headers succeeded). It states that the current IKT-Architekturliste is only on the internal page of the IKT-Architekturboard; no public PDF of the IKT-Architektur 1.9/1.9.5 or of the IKT-Architekturrichtlinie 2.0 was found by web search either."
+    }
+  ],
+  "verification_report": "Verification 2026-12-28 (task subv-DE-berlin), 7 instruments: confirmed 3 (EGOVG-20-25, AGH-19-0480, MULTICLOUD-2026), corrected 4 (IKT-ARCH: Version 2.0 only scheduled/dated 4 Nov 2025 in sources; OSS-STRATEGIE-2025: 'seven years' and 'Anhang A' removed; RDR-2023-2026: status no longer asserted in force; DIGITALGESETZ: 4 June plenary rejection unverified, committee 18 May confirmed), unverifiable 0. All quoted wording and paragraph numbers checked against the opened originals. Not re-checked: consolidated current EGovG Bln, 'practice' paragraph sources (Schriftliche Anfragen), Drs. 19/0886, 18/25055, press releases. File is not unfinished: all sections present."
+}

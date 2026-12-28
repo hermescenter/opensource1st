@@ -1,0 +1,328 @@
+{
+  "code": "LI",
+  "name": "Liechtenstein",
+  "status": "agent-draft",
+  "last_verified": "2026-12-28",
+  "categories": [
+    "E"
+  ],
+  "summary": "No Liechtenstein statute, ordinance or published government policy requiring a comparative software assessment, an open-source priority or a reuse-first check before buying software was identified; the 2021 Commission OSS country report (secondary) found no formalised policy or legal framework encouraging open-source uptake. What binds is general procurement law: the Public Procurement Act (ÖAWG) transposes Directive 2014/24/EU for the EEA and makes the prior market consultation optional (Art. 10, 'können'), with the usual neutrality rules for technical specifications (Art. 18). In practice the lever is organisational rather than legal: the Office of Information Technology (Amt für Informatik) states on its strategy page that all IT procurement is made centrally by it (legal basis not identified), and its standard ICT contract terms (AGB AI-LLV 2025) impose exit assistance, data return in a common format, transfer of rights and source code for custom software and disclosure of open-source components. On cloud and digital sovereignty the Government stated in September 2026 that it applies a risk-based case-by-case assessment, not a fixed rule.",
+  "existing_entry_check": {
+    "verdict": "uncertain",
+    "notes": "New jurisdiction, no matrix row yet. Category proposed as E (no equivalent identified), corrected on 28 December 2026 from B + E: in the live matrix B is used only where procurement law itself imposes a consultation or needs-analysis step (Croatia Art. 198, Latvia §§18/41, Lithuania Art. 27, Poland Art. 83), while jurisdictions with ordinary EU-model procurement law and an optional prior market consultation carry E alone (Belgium, Cyprus, Luxembourg, Sweden); ÖAWG Art. 10 is optional ('können'), so Liechtenstein matches the second group, and no row combines B with E. C would need an identified legal basis or approval step for the central IT purchasing role of the Office of Information Technology, which was not found (see open_questions); the reviewer may revisit both once that basis is read.",
+    "proposed_text": "Public Procurement Act (ÖAWG) Art. 10: optional prior market consultation; Art. 18: neutral technical specifications (EEA transposition of Directive 2014/24/EU); ordinary procurement rules apply. No software-specific comparison, reuse or open-source duty identified. The Office of Information Technology states that IT purchasing is centralised with it (legal basis not identified); its standard ICT terms require exit assistance and source-code transfer for custom software."
+  },
+  "instruments": [
+    {
+      "id": "LI-OEAWG",
+      "title": "Public Procurement Act (Gesetz über das Öffentliche Auftragswesen, ÖAWG), Arts. 1a, 2, 10, 10a, 18, 44, 53, 65, 67",
+      "citation": "Gesetz vom 19. Juni 1998 über das Öffentliche Auftragswesen (ÖAWG), LGBl. 1998 Nr. 135, LR 172.051; consolidated version in force from 1 February 2025 (last amendment LGBl. 2025 Nr. 45); text read in the official Lilex PDF of the consolidated version (the HTML address https://www.gesetze.li/konso/1998135000 is a frame page)",
+      "type": "statute",
+      "binding": "binding",
+      "status": "in-force",
+      "in_force_from": "1999-01-01",
+      "url": "https://www.gesetze.li/konso/pdf/1998135000",
+      "official_language": "de",
+      "consulted": "2026-12-27",
+      "provision": "Art. 1a(1)(a): the Act serves in particular to implement Directive 2014/24/EU as an EEA act (letters b-e: also Directives 89/665/EEC, 2009/33/EC, 2014/23/EU, 2014/55/EU). Art. 1(2): contracts in the water, energy, transport and postal sectors fall under the separate sector act (ÖAWSG). Art. 2(1): contracting authorities are the State (*Land Liechtenstein*), the municipalities (*Gemeinden*), bodies governed by public law, and subsidised private-law bodies as fixed by ordinance. Art. 10 (*Vorherige Marktkonsultation*, as amended by LGBl. 2017 Nr. 412): (1) contracting authorities 'können' (may), before launching a procedure, carry out a market consultation to prepare the award and inform undertakings of their plans and requirements; (2) they may seek advice from independent experts, authorities or market participants, usable for planning and conducting the procedure provided it does not distort competition or breach non-discrimination and transparency. Art. 10a: where a candidate or tenderer advised the authority or was otherwise involved in preparation, the authority takes appropriate measures (sharing the relevant information with the others, adequate time limits) so that competition is not distorted. Art. 18 (heading *Grundsatz*, in the part on technical specifications): (1) specifications must be equally accessible to all tenderers and must not unjustifiably obstruct the opening of procurement to competition; (1a, inserted by LGBl. 2017 Nr. 412) they may state whether intellectual property rights must be transferred; (2) formulation by reference to standards in a ranked order with 'oder gleichwertig', or by performance and functional requirements, or a combination; (3) no reference to a specific make, source, process, trade mark, patent or type that favours or excludes undertakings or products unless justified by the subject matter, exceptionally allowed with 'oder gleichwertig' where a sufficiently precise description is otherwise impossible; (5)-(6) equivalence must be accepted. Art. 44: award to the economically most advantageous tender on price or cost using a cost-effectiveness approach such as life-cycle costing (*Lebenszykluskostenrechnung*), optionally best price-quality ratio. Art. 22(1): contracts above the thresholds are awarded in the open or restricted procedure. Art. 53: review before the *Beschwerdekommission für Verwaltungsangelegenheiten* and the *Verwaltungsgerichtshof* (Administrative Court). Art. 65: where the State subsidises a contract of a municipality, private body or public-law body that is subject to the Act, the Government withdraws the subsidy entirely in case of serious breach (inadmissible procedure, favouring a tenderer, discriminatory criteria). Art. 67(1a) (inserted by LGBl. 2012 Nr. 270): the Government designates by ordinance the office competent for public procurement, which is independent and not bound by instructions. Art. 69: entry into force 1 January 1999. A keyword search of the consolidated text (version of 1 February 2025) found no occurrence of 'Software', 'Open Source' or 'Wiederverwendung'; no software-specific provision was identified."
+    },
+    {
+      "id": "LI-OEAWV",
+      "title": "Public Procurement Ordinance (Verordnung über das Öffentliche Auftragswesen, ÖAWV), Arts. 25-26",
+      "citation": "Verordnung vom 3. November 1998 über das Öffentliche Auftragswesen (ÖAWV), LGBl. 1998 Nr. 189, LR 172.051.1; consolidated version of 21 March 2026",
+      "type": "regulation",
+      "binding": "binding",
+      "status": "in-force",
+      "in_force_from": "1999-01-01",
+      "url": "https://www.gesetze.li/konso/pdf/1998189000",
+      "official_language": "de",
+      "consulted": "2026-12-27",
+      "provision": "Art. 26 (*Direktvergaben*): works, supply and service contracts up to a contract value of CHF 100,000 may be awarded directly, at conditions customary in the market (*marktübliche Bedingungen*). Art. 25(3): for contracts worth less than CHF 132,849 the negotiated procedure (*Verhandlungsverfahren*) may be chosen without one of the cases of Art. 24(2)-(3) and without prior notice. Art. 25(1): below the thresholds the negotiated procedure may also be chosen in the cases of Art. 24(2)-(3). Art. 25(2): in special circumstances it may be chosen in further cases; where the contract value exceeds CHF 132,849 the authority must give the Government its reasons beforehand and obtain its approval. The procurement office's page for the State as contracting authority (new_sources LI14) presents the same figures and states that above them the open or restricted procedure is as a rule to be used, citing ÖAWG Art. 22(5) (below the EEA thresholds the open or restricted procedure is 'in der Regel' the rule and the ordinance fixes the cases of negotiated procedure and direct award; above the EEA thresholds Art. 22(1) requires the open or restricted procedure save exceptional circumstances under Art. 22(2)). Entry into force 1 January 1999 (final provision). Keyword search of the ordinance text (version of 21 March 2026) found no rule on market consultation beyond the Act, no occurrence of 'Software' and no provision naming the competent procurement office; the ordinance was not read article by article."
+    },
+    {
+      "id": "LI-AGB-AI-LLV-2025",
+      "title": "General Terms and Conditions of the Office of Information Technology of the National Administration 2025 (AGB AI-LLV 2025)",
+      "citation": "Allgemeine Geschäftsbedingungen - Amt für Informatik der Liechtensteinischen Landesverwaltung 2025 (AGB AI-LLV 2025), Stand 17.04.2025; based on the Swiss public-sector general terms for ICT services, March 2025 edition (publisher Digitale Verwaltung Schweiz, formerly Schweizerische Informatikkonferenz); deviations are underlined in the document",
+      "type": "other",
+      "binding": "policy",
+      "status": "in-force",
+      "in_force_from": null,
+      "url": "https://www.llv.li/serviceportal2/amtsstellen/amt-fuer-informatik/allgemeine-geschaeftsbedingungen-vom-amt-fuer-informatik-2025-agb-ai-llv-2025-.pdf",
+      "official_language": "de",
+      "consulted": "2026-12-27",
+      "provision": "Standard contract terms that the Office refers to in requests for offers and tender documents; a supplier accepts them by submitting an offer and its own terms do not apply unless expressly made part of the contract (clause 1.2). Scope: all ICT services and products including cloud and outsourcing (1.1). Clause 7.1-7.2: unless the contract says otherwise, personal data are processed in Liechtenstein under Liechtenstein law or in a country with an adequacy decision (GDPR Art. 45) or appropriate safeguards (Art. 46); elsewhere only by express agreement with additional safeguards. Clause 24 (*Folgen der Beendigung des Vertragsverhältnisses*): the contract must regulate return, deletion or destruction of resources, data and documents (24.1); personal data and information of the Office made available to the supplier are returned in the agreed or, failing agreement, a common electronic format and then irrecoverably deleted (24.2), by default within 30 days (24.3); on termination for whatever reason the supplier supports, as far as necessary and against appropriate remuneration, the transfer of the ICT services to the Office or to a new supplier it designates, including instruction, knowledge transfer and training, return or transfer of the personal data and information processed for the Office (in the format of 24.2), and return or transfer of the hardware and software operated for the Office with current, complete, electronically editable documentation (24.4). Clause 27 (*Immaterialgüterrechte*; the sub-clause on custom software is printed as a second '27.2', between 27.2 and 27.4): rights in work results pass to the Office on creation; the exclusive rights in custom software (*Individualsoftware*) made specifically for the Office, including source code, program descriptions and documentation, pass to it on creation and the software documentation, in particular the documented source code, must be handed over before acceptance (*vor der Abnahme*); rights in standard software stay with the supplier or third parties (27.5.1). Clause 27.5.7: a supplier whose services include open-source software must say so expressly in the offer with the licence terms, reproduce licence and copyright notices correctly and ensure that no open-source component extends its licence in an unwanted way to proprietary parts. The terms treat open source as a compliance topic, not as a preference. The 2020 edition (Stand 02.04.2020, still online, new_sources LI18) had corresponding clauses on data location (20.1), custom software (24.2) and open-source disclosure (24.4.7); its exit clause was not compared in detail."
+    },
+    {
+      "id": "LI-IT-STRATEGIE-AI",
+      "title": "IT strategy of the Office of Information Technology (published overview of the IT strategy 2019-2023)",
+      "citation": "Amt für Informatik, 'Strategie' (overview of the IT-Strategie 2019-2023), page of the Liechtensteinische Landesverwaltung",
+      "type": "policy",
+      "binding": "policy",
+      "status": "in-force",
+      "in_force_from": null,
+      "url": "https://www.llv.li/de/landesverwaltung/amt-fuer-informatik/ueber-uns/strategie",
+      "official_language": "de",
+      "consulted": "2026-12-27",
+      "provision": "The page (last updated 19 December 2024) still presents the 2019-2023 strategy as 'aktuelle IT-Strategie' on the date consulted, so its present validity is uncertain; it is an overview, not the strategy document itself. It states: the Office is responsible for all IT services of its internal customers even when provided by third parties; 'Alle IT-Beschaffungen werden im Amt für Informatik zentral getätigt und die Preise werden laufend optimiert' (all IT procurement is made centrally in the Office), under the heading 'Financial Management' and without citing a legal basis; the application architecture concept follows the European Interoperability Framework (EIF) and is based on 'marktkonformen Komponenten und Bibliotheken' (market-standard components and libraries); business consultants accompany customers from advice and requirements planning to handover into operation. No mention of open source, of a comparison of alternatives or of a reuse check. A successor 'IT-Strategie 2025-2028' is cited by the 2026 AI strategy but its text was not found."
+    },
+    {
+      "id": "LI-KA-CYBER-2026",
+      "title": "Government answer of 4 September 2026 to the parliamentary question (Kleine Anfrage) on cyber-resilience of the national administration",
+      "citation": "Landtag des Fürstentums Liechtenstein, Kleine Anfrage 'Cyber-Resilienz der Landesverwaltung und Konsequenzen aus dem Hacker-Angriff', question of 2 September 2026, answer of 4 September 2026; a parliamentary answer, not a normative text (date of the answer: 2026-09-04)",
+      "type": "other",
+      "binding": "policy",
+      "status": "in-force",
+      "in_force_from": null,
+      "url": "https://www.landtag.li/printkleineanfrage/30432",
+      "official_language": "de",
+      "consulted": "2026-12-27",
+      "provision": "Question 4 asked whether data sovereignty, domestic operation and traceability of data paths are weighted award criteria in procurements of the Office of Information Technology, the Government answered that award and suitability criteria are set for each procedure with the competent office according to the subject matter, the protection needs of the data, functional and operational requirements and the legal rules, and may differ from project to project. On external cloud services (answer to question 5) the Government 'verfolgt ... weiterhin den Grundsatz, für jede Lösung eine risikobasierte Einzelfallbeurteilung vorzunehmen' (risk-based case-by-case assessment), taking into account information security, data protection, availability, *digitale Souveränität*, economy and legal requirements. The Office is in regular exchange with market participants and examines technical approaches in procurements, projects and technology evaluations; no statistics by origin of the undertakings are kept (answer to question 3). No binding rule is cited."
+    },
+    {
+      "id": "LI-KI-STRATEGIE-2026",
+      "title": "AI Strategy of the Liechtenstein National Administration, version 1.0",
+      "citation": "KI-Strategie der Liechtensteinischen Landesverwaltung, Version 1.0, Task Force KI, last changed 9 April 2026 (section 1.2: adopted by the Government; addressed to the whole national administration)",
+      "type": "policy",
+      "binding": "policy",
+      "status": "in-force",
+      "in_force_from": null,
+      "url": "https://www.regierung.li/files/attachments/ki-strategie.pdf",
+      "official_language": "de",
+      "consulted": "2026-12-27",
+      "provision": "Section 1.2: refers to the Digitale Agenda 2019, the IT-Strategie 2025-2028 and other internal strategies; 'von der Regierung verabschiedet' (adopted by the Government; the date of the Government decision is not stated in the document, whose header gives type 'Konzept' and last change 9 April 2026) and addressed to the entire national administration. Section 2.7 (*Souveräne KI*): AI sovereignty means the ability to choose deliberately between AI solutions, control data and change technological decisions, not full self-operation; the administration relies on a diversified architecture combining AI functions in productivity applications with open-source environments for connecting and testing different language models, and pays attention to model-agnostic implementation, interoperability and open standards 'um Abhängigkeiten von einzelnen Anbietern zu vermeiden' (to avoid dependence on single providers). Section 4.4.1: according to the AI strategy, the Office's IT strategy stresses a cloud-based infrastructure (SaaS, PaaS), complemented by own data centres for content that cannot be classified for the cloud. Scope limited to AI; no procurement procedure is prescribed."
+    },
+    {
+      "id": "LI-EGOV-STRATEGIE-2019",
+      "title": "E-Government Strategy Liechtenstein (April 2019)",
+      "citation": "Regierung des Fürstentums Liechtenstein, E-Government Strategie Liechtenstein, April 2019",
+      "type": "policy",
+      "binding": "policy",
+      "status": "in-force",
+      "in_force_from": null,
+      "url": "https://medienportal.regierung.li/files/attachments/ikr-egovernmentstrategie-a4-d-638354093413066255.pdf",
+      "official_language": "de",
+      "consulted": "2026-12-27",
+      "provision": "Guideline 'Interoperabilität': 'Fachanwendungen und Systeme werden nach internationalen Standards gestaltet, so dass sie wiederverwendbar und interoperabel sind' (specialist applications and systems are designed to international standards so that they are reusable and interoperable). Refers to the EIF principles (once only, openness and transparency, interoperability by default). External IT systems using interfaces to the administration must meet defined data-security requirements. No rule on software acquisition, open source or reuse of existing solutions before purchase."
+    },
+    {
+      "id": "LI-EGOVG",
+      "title": "E-Government Act (E-Government-Gesetz, E-GovG), Arts. 6b-6c and transitional provision",
+      "citation": "Gesetz vom 21. September 2011 über den elektronischen Geschäftsverkehr mit Behörden (E-Government-Gesetz; E-GovG), LGBl. 2011 Nr. 575, LR 172.018.1; consolidated version of 1 May 2024",
+      "type": "statute",
+      "binding": "binding",
+      "status": "in-force",
+      "in_force_from": "2012-01-01",
+      "url": "https://www.gesetze.li/konso/pdf/2011575000",
+      "official_language": "de",
+      "consulted": "2026-12-27",
+      "provision": "Art. 3(1)(e): *Behörden* are organs of the State, of the municipalities and of public-law corporations, foundations and institutions, and private persons performing public tasks. Art. 6b (inserted by LGBl. 2020 Nr. 359): authorities must reuse data already collected by them or another authority where the person concerned has consented, and transmit the data to each other; transitional provision: the duty applies only where technical interfaces exist, which must be created by 31 December 2026. Art. 6c (inserted by LGBl. 2020 Nr. 359): authorities must contribute to setting up and maintaining joint service portals, which are set up and operated by the national administration; the Government regulates interfaces and data formats by ordinance. The Act entrusts the Office of Information Technology with operating the eID system and with security measures for other shared systems. Art. 30: entry into force 1 January 2012. It concerns reuse of data and shared platforms, not reuse or comparative evaluation of software; no open-source or software-acquisition rule."
+    },
+    {
+      "id": "LI-FHG",
+      "title": "Financial Budget Act (Finanzhaushaltsgesetz, FHG), Arts. 2, 13, 28, 30, 32",
+      "citation": "Gesetz vom 20. Oktober 2010 über den Finanzhaushalt des Staates (Finanzhaushaltsgesetz; FHG), LGBl. 2010 Nr. 373, LR 611.0; consolidated version of 1 March 2017",
+      "type": "statute",
+      "binding": "binding-central-only",
+      "status": "in-force",
+      "in_force_from": null,
+      "url": "https://www.gesetze.li/konso/pdf/2010373000",
+      "official_language": "de",
+      "consulted": "2026-12-27",
+      "provision": "Art. 2(1): the budget is managed according to legality, urgency, economy (*Wirtschaftlichkeit*) and thrift (*Sparsamkeit*). Art. 13: a commitment credit (*Verpflichtungskredit*) authorises multi-year commitments; requests go to the Landtag in a special report that must state follow-up costs. Art. 28: Government, administration and courts are responsible for careful, economical and thrifty use of credits. Art. 30(1): within approved budget credits the Government decides on one-off new expenditure up to CHF 250,000 or recurring new expenditure up to CHF 100,000. Art. 32: delegation to Government members and offices. Art. 36: the Act entered into force together with the constitutional amendment of 20 October 2010 (date not verified, hence in_force_from null). General financial control applying to ICT spending like any other; no ICT-specific approval gate and no alternatives analysis is prescribed."
+    },
+    {
+      "id": "LI-FK-TB-2025",
+      "title": "Activity Report 2025 of the National Audit Office (Finanzkontrolle), section 3.6 Informatik-Revisionen",
+      "citation": "Finanzkontrolle des Fürstentums Liechtenstein, Tätigkeitsbericht 2025, dated Vaduz, 30 April 2026",
+      "type": "audit",
+      "binding": "soft-law",
+      "status": "in-force",
+      "in_force_from": null,
+      "url": "https://www.llv.li/serviceportal2/amtsstellen/finanzkontrolle/taetigkeitsbericht-fk-2025_website_signiert.pdf",
+      "official_language": "de",
+      "consulted": "2026-12-27",
+      "provision": "The audit office's tasks include auditing public procurement and IT systems for security, economy and functionality. Under its lead, external IT audit experts review the significant IT projects of the national administration (proper project handling, technical implementation, security, risk handling). Eleven items listed for 2025 in section 3.6 (ten IT reviews plus one expert consultation on an electronic creditor workflow) (among them the Office of Information Technology's medium-term planning, identity and access management, central master data and IT accounts, and several e-government applications); results 'grundsätzlich positiv'; recommendations concern early performance and usability testing, resource controlling, deputising for the person responsible for finance and public procurement at the Office, and a complexity analysis for a heavily delayed school administration project, together with a detailed risk analysis of the existing partnership with an external service provider for that project (the only point touching supplier dependence). No finding on lock-in, open source, reuse or comparative evaluation is reported in the summary; the individual review reports are not published in the activity report."
+    },
+    {
+      "id": "LI-IEA-INFO",
+      "title": "Information page of the Office for Digital Innovation on the Interoperable Europe Act, Regulation (EU) 2024/903",
+      "citation": "Stabsstelle für Digitale Innovation, 'Der Interoperable Europe Act (IEA) Verordnung (EU) 2024/903', page last updated 5 November 2026",
+      "type": "other",
+      "binding": "policy",
+      "status": "pending",
+      "in_force_from": null,
+      "url": "https://www.llv.li/de/landesverwaltung/stabsstelle-fuer-digitale-innovation/digitalisierung/interoperable-europe-act",
+      "official_language": "de",
+      "consulted": "2026-12-27",
+      "provision": "States that the Regulation is relevant for Liechtenstein through EEA membership and that 'nach Übernahme des Rechtsakts in den EWR' (after incorporation of the act into the EEA Agreement) its measures, including mandatory interoperability assessments (Art. 3) and sharing and reuse of interoperability solutions under open or non-restrictive licence terms (Art. 4), will in principle apply in Liechtenstein. The page describes incorporation as still to come; no date is given. The status of the EEA Joint Committee decision was not checked independently."
+    }
+  ],
+  "analysis": {
+    "scope_and_addressees": "Procurement law binds the State (*Land Liechtenstein*), the eleven municipalities (*Gemeinden*), bodies governed by public law and subsidised private bodies (ÖAWG Art. 2); contracts in the water, energy, transport and postal sectors fall under the separate sector act (ÖAWSG, ÖAWG Art. 1(2); not read). Software and IT services are ordinary supply and service contracts: direct award up to CHF 100,000 (ÖAWV Art. 26), negotiated procedure below CHF 132,849 (ÖAWV Art. 25(3)), as a rule open or restricted procedure above (ÖAWG Art. 22(5) below the EEA thresholds, as presented on the procurement office page for the State as contracting authority; Art. 22(1) above them).\n\nICT governance covers the national administration only. The Office of Information Technology (Amt für Informatik) describes itself as the central IT service provider for the national administration, bodies close to it, the schools and some municipalities, and its published strategy overview (2019-2023, page last updated December 2024) states that all IT procurement is made centrally by it; the legal basis of that role was not identified. If that statement holds, its standard contract terms (AGB AI-LLV 2025) reach most State ICT contracts; this is an inference, not a verified fact. Municipalities and public-law bodies that buy their own IT are bound only by procurement law.",
+    "core_obligation": "Not identified: no rule was found that requires a public buyer to compare alternatives (custom development, reuse of existing public software, open source, proprietary, cloud) or to look for reusable solutions before procuring software. The ÖAWG, ÖAWV, E-Government Act, the E-Government Strategy 2019, the published IT strategy overview and the 2026 AI strategy were searched (the ordinance by keyword only); none of the texts read contains such a step. This is a research gap, not proof of absence: the IT-Strategie 2025-2028 and any internal directive were not available.\n\nWhat exists is (i) an optional prior market consultation (ÖAWG Art. 10: 'können'), (ii) the general budget principles of economy and thrift (FHG Arts. 2 and 28), and (iii) internal handling by the Office of Information Technology, whose business consultants, according to its strategy page, accompany each office from requirements to operation; award and suitability criteria are set case by case with the office concerned (Government answer of 4 September 2026). For cloud services the Government applies a risk-based case-by-case assessment that includes digital sovereignty among the factors. The sequence and documentation of that assessment are not published.",
+    "binding_force": "Binding law: ÖAWG and ÖAWV (procedure, neutrality of specifications, award criteria) and the FHG (budget principles, expenditure competences). Breach of the ÖAWG is challengeable before the complaints commission and the Administrative Court, and for contracts subsidised by the State serious breaches lead to withdrawal of the subsidy (Art. 65).\n\nEverything specific to software that was found is policy or contract practice: the IT strategy and the AI strategy are government or office strategies without sanction; the AGB AI-LLV 2025 bind suppliers only by contract, can be departed from in the contract document, and do not oblige the administration to prefer any kind of software. The Interoperable Europe Act is described by the administration as applicable only after incorporation into the EEA Agreement.",
+    "justification_and_exceptions": "No comply-or-explain mechanism for software choices was identified. The only justification duties are those of procurement law: a reference to a specific make, trade mark or product in technical specifications needs justification by the subject matter and the words 'oder gleichwertig' (ÖAWG Art. 18(3)); use of the negotiated procedure in special circumstances above CHF 132,849 needs prior notification of reasons to and approval by the Government (ÖAWV Art. 25(2)). The general exclusions from the Act (ÖAWG Art. 5) were not analysed.",
+    "oversight_and_enforcement": "Procurement: ÖAWG Art. 67(1a) provides for an independent competent office; the Fachstelle öffentliches Auftragswesen describes its role as advice, supervision and control of all public procurement and reporting to the Government on breaches; review lies with the *Beschwerdekommission für Verwaltungsangelegenheiten* and the *Verwaltungsgerichtshof*; the EFTA Surveillance Authority supervises EEA compliance (the procurement office reports taking part in its package meetings; the ordinance provides for reports to it). The official case-law portal indexes decisions under ÖAWG Art. 18(2) and other articles, but no individual decision was opened, so no software-related case law is reported here.\n\nSpending and projects: the National Audit Office (Finanzkontrolle) audits public procurement and IT systems and has the significant IT projects reviewed by external experts; its 2025 activity report lists eleven IT reviews with mainly project-management recommendations and no published finding on lock-in, reuse or open source. The Landtag decides on commitment credits on the basis of a report stating follow-up costs (FHG Art. 13).",
+    "interplay_with_procurement_law": "Liechtenstein applies Directive 2014/24/EU as an EEA State; ÖAWG Art. 1a names it as an implemented act. Art. 40 of the Directive is transposed in ÖAWG Art. 10 (optional consultation, advice from experts, authorities or market participants) and Art. 41 in Art. 10a (prior involvement of candidates or tenderers); Art. 42 corresponds to Art. 18 (technical specifications: equal access, standards with 'or equivalent', functional requirements, no brand references, possible requirement to transfer intellectual property rights); Arts. 67-68 correspond to Art. 44 (most economically advantageous tender, life-cycle costing).\n\nThere is no bridge between these provisions and any software policy: the consultation is a faculty, life-cycle costing is one permitted cost approach, and Art. 18(1a) merely allows a buyer to demand transfer of intellectual property rights, which the Office's standard terms do for custom software. Award and suitability criteria on data sovereignty are, according to the Government, decided per project.",
+    "regional_and_local_level": "Liechtenstein is a unitary state with no regional tier; the eleven municipalities are the only sub-national level. They are contracting authorities under the ÖAWG and, as *Behörden* under the E-Government Act (Art. 3(1)(e)), must contribute to joint service portals (Art. 6c), and some use the Office of Information Technology as service provider. No municipal rule on software evaluation, open source or reuse was searched for or identified; this is a research gap, not a negative finding.",
+    "practice_and_evidence": "Evidence of practice is thin. The Office publishes its tenders on the national platform and on TED; a 2026 open procedure for process-management software (term of 120 months) justifies the purchase by the outdated state of the existing solution and missing support for a current open modelling standard, with no published comparison of alternatives in the notice. The published strategy overview names a proprietary desktop and office platform as the client standard; the administration's site navigation also lists a privacy notice for a proprietary cloud office suite, which was not opened. The 2026 AI strategy is the only official text found that names open-source environments and open standards as a means to avoid dependence on single providers, limited to AI.\n\nNo public software catalogue, no code-publication policy and no published assessment of alternatives were found. The Commission's 2021 OSS country intelligence report on Liechtenstein (secondary source) states that no formalised policy or legal framework encourages open-source uptake and that no body is specifically responsible for open-source policy; nothing read in 2026 contradicts this. A parliamentary interpellation dated 20 October 2025 (Landtag receipt stamp 30 October 2025) asked the Government which principles it follows to avoid vendor dependence (question 1.d: interoperability, data portability, exit plans, open standards and open source); the Government's reply was not found."
+  },
+  "open_questions": [
+    "IT-Strategie 2025-2028 of the Office of Information Technology: cited in the AI strategy (section 1.2) but no text found; the Office's strategy page (German and English) still shows the 2019-2023 overview. Tried: llv.li strategy pages, web search for the title. Ask the Office or search the Government's Rechenschaftsbericht 2025.",
+    "Government reply to the interpellation on AI, cloud computing and technological infrastructure (dated 20 October 2025, received by the Landtag on 30 October 2025; question 1.d on avoiding vendor dependence, exit plans, open standards and open source): only the interpellation text was found on landtag.li; the reply (Interpellationsbeantwortung, Bericht und Antrag) was not located by two web searches on 27 December 2026. Check the Government's Bericht-und-Antrag list directly.",
+    "Case law: the official portal gerichtsentscheidungen.li lists decisions indexed under ÖAWG Art. 18(2), Art. 44(2) and others; the index page opened (HTTP 200) but individual decisions were not opened because navigation relies on session tokens. Check whether any concerns software or brand-specific specifications.",
+    "ÖAWV was keyword-searched and Arts. 24-26 read, not the whole ordinance; the ordinance designating the procurement office under ÖAWG Art. 67(1a) (not named in the ÖAWV text searched) and any internal directive (Weisung) of the Government on IT procurement or IT project approval were not found.",
+    "Legal basis of the central IT procurement role of the Office of Information Technology: only the strategy overview page (2019-2023, last updated 19 December 2024) asserts it; the organisational ordinance or Government decision that assigns it was not identified. Until it is, category C (ICT governance / approval) is not proposed; decide between B + E and B + C once the basis is read.",
+    "Interoperable Europe Act (Regulation (EU) 2024/903): status of the Joint Committee Decision incorporating it into the EEA Agreement and the competent authority for Liechtenstein; the administration's page (updated 5 November 2026) speaks of incorporation as still to come.",
+    "Cloud policy: whether a written cloud or data-classification policy underlies the 'risk-based case-by-case assessment' and the 'non-cloud-classifiable' category mentioned in the AI strategy; Digitale Agenda 2019 and the cyber-security legislation (NIS2 transposition) were not read for supply-chain or procurement duties.",
+    "EFTA Surveillance Authority: any procurement case or package-meeting finding against Liechtenstein concerning ICT contracts was not searched.",
+    "Sector act ÖAWSG and the eleven municipalities: no check of municipal IT rules or of State-owned enterprises.",
+    "Date of the Government decision adopting the AI strategy: the document says it was adopted but gives only 'last change 9 April 2026'; a non-official business portal reports 14 April 2026 (not verified on regierung.li).",
+    "Entry into force of the Finanzhaushaltsgesetz (Art. 36 ties it to the constitutional amendment of 20 October 2010): date not verified; the Finanzkontrollgesetz (LGBl. 2009 Nr. 324, cited in the audit office's report as the basis of its mandate) was not read.",
+    "Privacy notice of the national administration on the use of a proprietary cloud office suite (listed in the llv.li navigation): not opened; it may document the scope of cloud use."
+  ],
+  "confidence": "medium",
+  "sources": [],
+  "new_sources": [
+    {
+      "id": "LI1",
+      "type": "Legislation",
+      "title": "Gesetz vom 19. Juni 1998 über das Öffentliche Auftragswesen (ÖAWG), LGBl. 1998 Nr. 135, consolidated version 1 February 2025 (Lilex, PDF)",
+      "url": "https://www.gesetze.li/konso/pdf/1998135000",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "LI2",
+      "type": "Legislation",
+      "title": "Verordnung vom 3. November 1998 über das Öffentliche Auftragswesen (ÖAWV), LGBl. 1998 Nr. 189, consolidated version 21 March 2026 (Lilex, PDF)",
+      "url": "https://www.gesetze.li/konso/pdf/1998189000",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "LI3",
+      "type": "Official guidance",
+      "title": "Allgemeine Geschäftsbedingungen - Amt für Informatik der Liechtensteinischen Landesverwaltung 2025 (AGB AI-LLV 2025), Stand 17.04.2025",
+      "url": "https://www.llv.li/serviceportal2/amtsstellen/amt-fuer-informatik/allgemeine-geschaeftsbedingungen-vom-amt-fuer-informatik-2025-agb-ai-llv-2025-.pdf",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "LI4",
+      "type": "Official guidance",
+      "title": "Amt für Informatik, Vergabewesen (page linking the AGB AI-LLV 2025 and the tender platform)",
+      "url": "https://www.llv.li/de/landesverwaltung/amt-fuer-informatik/wissenswertes/vergabewesen",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "LI5",
+      "type": "Policy",
+      "title": "Amt für Informatik, Strategie (overview of the IT strategy 2019-2023)",
+      "url": "https://www.llv.li/de/landesverwaltung/amt-fuer-informatik/ueber-uns/strategie",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "LI6",
+      "type": "Parliamentary document",
+      "title": "Landtag, Kleine Anfrage 'Cyber-Resilienz der Landesverwaltung und Konsequenzen aus dem Hacker-Angriff', answer of 4 September 2026 (the address returns a PDF)",
+      "url": "https://www.landtag.li/printkleineanfrage/30432",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "LI7",
+      "type": "Policy",
+      "title": "KI-Strategie der Liechtensteinischen Landesverwaltung, Version 1.0 (9 April 2026)",
+      "url": "https://www.regierung.li/files/attachments/ki-strategie.pdf",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "LI8",
+      "type": "Policy",
+      "title": "E-Government Strategie Liechtenstein, April 2019",
+      "url": "https://medienportal.regierung.li/files/attachments/ikr-egovernmentstrategie-a4-d-638354093413066255.pdf",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "LI9",
+      "type": "Legislation",
+      "title": "E-Government-Gesetz (E-GovG), LGBl. 2011 Nr. 575, consolidated version 1 May 2024 (Lilex, PDF)",
+      "url": "https://www.gesetze.li/konso/pdf/2011575000",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "LI10",
+      "type": "Legislation",
+      "title": "Finanzhaushaltsgesetz (FHG), LGBl. 2010 Nr. 373 (Lilex, PDF)",
+      "url": "https://www.gesetze.li/konso/pdf/2010373000",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "LI11",
+      "type": "Audit",
+      "title": "Finanzkontrolle des Fürstentums Liechtenstein, Tätigkeitsbericht 2025",
+      "url": "https://www.llv.li/serviceportal2/amtsstellen/finanzkontrolle/taetigkeitsbericht-fk-2025_website_signiert.pdf",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "LI12",
+      "type": "Official guidance",
+      "title": "Stabsstelle für Digitale Innovation, Der Interoperable Europe Act (IEA) Verordnung (EU) 2024/903",
+      "url": "https://www.llv.li/de/landesverwaltung/stabsstelle-fuer-digitale-innovation/digitalisierung/interoperable-europe-act",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "LI13",
+      "type": "Official guidance",
+      "title": "Fachstelle öffentliches Auftragswesen, Aufgabengebiet",
+      "url": "https://www.llv.li/de/landesverwaltung/fachstelle-oeffentliches-auftragswesen/grundsaetzliche-bestimmungen/aufgabengebiet",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "LI14",
+      "type": "Official guidance",
+      "title": "Fachstelle öffentliches Auftragswesen, Nationale Schwellenwerte (Auftraggeber Land)",
+      "url": "https://www.llv.li/de/landesverwaltung/fachstelle-oeffentliches-auftragswesen/bestimmungen-land/nationale-schwellenwerte",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "LI15",
+      "type": "Official guidance",
+      "title": "Amt für Informatik, Aufgaben",
+      "url": "https://www.llv.li/de/landesverwaltung/amt-fuer-informatik/ueber-uns/aufgaben",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "LI16",
+      "type": "Parliamentary document",
+      "title": "Landtag, Interpellation betreffend Künstliche Intelligenz (KI), Cloud-Computing und technologische Infrastruktur, dated 20 October 2025 (received 30 October 2025)",
+      "url": "https://www.landtag.li/files/attachments/interpellation-betreffend-kuenstliche-intelligenz-ki-o-u-.pdf",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "LI17",
+      "type": "Procurement notice",
+      "title": "TED notice 245082-2026, Amt für Informatik, Prozessmanagement Software (open procedure), OJ S 70/2026",
+      "url": "https://ted.europa.eu/de/notice/245082-2026/html",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "LI18",
+      "type": "Official guidance",
+      "title": "Allgemeine Geschäftsbedingungen - Amt für Informatik der Liechtensteinischen Landesverwaltung 2020 (AGB AI-LLV 2020), Stand 02.04.2020 (previous edition)",
+      "url": "https://www.llv.li/serviceportal2/amtsstellen/amt-fuer-informatik/03_agb_ai-llv_2020.pdf",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "LI19",
+      "type": "Secondary source",
+      "title": "European Commission (OSOR), Open Source Software Country Intelligence Report: Liechtenstein, 2021 (secondary source)",
+      "url": "https://interoperable-europe.ec.europa.eu/sites/default/files/inline-files/OSS%20Country%20Intelligence%20Report%20LI.pdf",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "LI20",
+      "type": "Case-law database",
+      "title": "Entscheidungen der liechtensteinischen Gerichte, index of decisions for LR 172.051 (ÖAWG); index only, no decision read",
+      "url": "https://www.gerichtsentscheidungen.li/dynamic_bridge.aspx?lrnr=172.051",
+      "consulted": "2026-12-27"
+    }
+  ]
+}

@@ -1,0 +1,294 @@
+{
+  "country": "DE",
+  "unit": "Hessen",
+  "consulted": "2026-12-27",
+  "instruments": [
+    {
+      "id": "DE-HE-HEGOVG-14",
+      "title": "Hessisches E-Government-Gesetz (HEGovG), §§ 1, 13-17 (Standardisierung, zentrale E-Government-Infrastrukturen der HZD, E-Government-Rat)",
+      "citation": "Hessisches Gesetz zur Förderung der elektronischen Verwaltung of 12 Sept 2018, Art. 1 (GVBl. 2018 Nr. 21 of 24 Sept 2018, S. 570); amended by Gesetz zur Änderung des Hessischen E-Government-Gesetzes und weiterer Vorschriften of 16 Feb 2023 (GVBl. 2023 Nr. 6 of 27 Feb 2023, S. 78)",
+      "type": "statute",
+      "binding": "binding",
+      "status": "in-force",
+      "in_force_from": "2018-09-25",
+      "url": "https://starweb.hessen.de/cache/GVBL/2018/00021.pdf",
+      "official_language": "de",
+      "consulted": "2026-12-27",
+      "provision": "Read in the gazette version of 2018 and in the amending act of 2023 (https://starweb.hessen.de/cache/GVBL/2023/00006.pdf); the consolidated text on the state law portal could not be read (see could_not_read), so amendments after February 2023 are not verified. The Act contains no open-source priority, no open-standards duty for purchases, no reuse or source-code-sharing duty and no rule on comparative assessment before software is bought or built; this absence was confirmed by reading every section of the 2018 text and of the 2023 amendment. What it contains: § 1 Abs. 1: applies to the public-law administrative activity of the authorities of the Land, of *Gemeinden und Gemeindeverbände* and of other public-law bodies under Land supervision. § 13 (as replaced in 2023): the *Bevollmächtigte der Landesregierung für E-Government und Informationstechnik (CIO)* is responsible for 'die Entwicklung und Umsetzung der IT-Gesamtstrategie des Landes'. § 14 Abs. 1: authorities may cooperate and 'sich wechselseitig E-Government-Infrastrukturen zur öffentlichen Aufgabenerfüllung überlassen. Vergaberechtliche Bestimmungen bleiben unberührt.' Satz 4: 'Soweit die Hessische Zentrale für Datenverarbeitung E-Government-Infrastrukturen und E-Government-Dienstleistungen als landesweiten Standard zentral bereitstellt, sind diese von den Behörden des Landes zu nutzen' (a use obligation for Land authorities only; municipalities may use them, Abs. 2). § 15: an *E-Government-Rat* of Land and municipal representatives issues recommendations, inter alia on 'Zusammenarbeit und Standardisierung nach § 14'. § 16: standardisation decisions of the IT-Planungsrat apply mutatis mutandis to data exchange between the authorities named in § 1. § 17 Abs. 2-3: details of central E-Government infrastructures are set by *Verwaltungsvorschrift*; the minister may regulate by *Rechtsverordnung* 'die Verwendung bestimmter IT-Komponenten, Standards und Sicherheitsvorgaben' for the administrative portal. § 18 (inserted 2023, *Digitaltaugliche Normen*): draft laws must be checked for digital suitability, including 'die voraussichtlichen Kosten und der voraussichtliche Nutzen einer digitalen Umsetzung'. § 20 Abs. 2 (former § 18, as amended 2023): the Act expires on 31 December 2030. Entry into force: day after promulgation (former § 18 Abs. 1), i.e. 25 Sept 2018. In the 2023 legislative procedure civil-society experts asked for a commitment to open standards and open source; none was added (committee record DDA 20/36 of 8 Feb 2023).",
+      "level": "region",
+      "unit": "Hessen",
+      "verified": {
+        "date": "2026-12-28",
+        "verdict": "confirmed",
+        "note": "Opened 2018 GVBl. Nr. 21 (S. 570) and 2023 GVBl. Nr. 6 (S. 78): citation, dates, §§ 13-17 content, Art. 1 2018 (Satz 4 of § 14 Abs. 1), 2023 amendment of § 13 (CIO), new § 18 (digitaltaugliche Normen) and expiry moved 2028->2030 (now § 20 Abs. 2) all match. No open-source/open-standard wording in either text. Post-2023 amendments not checked."
+      }
+    },
+    {
+      "id": "DE-HE-DVVERBUNDG",
+      "title": "Hessisches Datenverarbeitungsverbundgesetz (DV-VerbundG), §§ 1-4 (Hessische Zentrale für Datenverarbeitung; Kommunale Gebietsrechenzentren)",
+      "citation": "DV-VerbundG in der Fassung vom 4. April 2007, last amendment taken into account: Art. 2 of the Act of 11 Dec 2019 (GVBl. S. 416)",
+      "type": "statute",
+      "binding": "binding",
+      "status": "in-force",
+      "in_force_from": "1989-01-01",
+      "url": "https://datenschutz.hessen.de/sites/datenschutz.hessen.de/files/2023-06/HDSIG_digital.pdf",
+      "official_language": "de",
+      "consulted": "2026-12-27",
+      "provision": "Read in the statute compilation published by the Hessischer Beauftragter für Datenschutz und Informationsfreiheit (state authority; Stand April 2023, pp. 133-134), not in the gazette or the state law portal, which could not be read; any amendment after April 2023 is not verified. § 1 Abs. 1: the *Hessische Zentrale für Datenverarbeitung (HZD)* 'ist zentraler Dienstleister für Informations- und Kommunikationstechnik für alle Behörden, Gerichte und sonstigen öffentlichen Stellen des Landes Hessen. Sie arbeitet mit den Kommunalen Gebietsrechenzentren zusammen.' § 1 Abs. 2: the HZD can be mandated by the government or the competent authority to operate central or joint procedures 'verbindlich für alle beteiligten Stellen des Landes' as processor. § 2 Abs. 1: *ekom21 - Kommunales Gebietsrechenzentrum Hessen* is a *Körperschaft des öffentlichen Rechts* that carries out the ICT tasks conferred on it by law or statute; the rules on *Zweckverbände* apply; supervision by the Regierungspräsidium Gießen (Abs. 5). § 3: the municipal data centres cooperate with each other and with the Land. § 4: in force 1 Jan 1989, expires 31 Dec 2029. The Act says nothing about open source, open standards, reuse or the criteria by which the HZD or ekom21 choose software; the mandate is purely organisational.",
+      "level": "region",
+      "unit": "Hessen",
+      "verified": {
+        "date": "2026-12-28",
+        "verdict": "confirmed",
+        "note": "Opened HDSIG compilation (Stand April 2023): DV-VerbundG Fassung 4.4.2007, last amendment Art. 2 Ges. 11.12.2019 (GVBl. S. 416), §§ 1-4 text, pp. 133-134, expiry 31.12.2029 all match; no open-source wording. Secondary compilation by state authority, not gazette; in_force_from 1989-01-01 matches § 4. Later amendments not checked."
+      }
+    },
+    {
+      "id": "DE-HE-DVH41",
+      "title": "Strategie 'Digitale Verwaltung Hessen 4.1' (DVH 4.1), chapters 6-8 (Digitale Souveränität, Open Source, Lock-in)",
+      "citation": "Hessische Staatskanzlei, Ministerin für Digitale Strategie und Entwicklung, 'Digitale Verwaltung Hessen 4.1', Stand Dezember 2023",
+      "type": "policy",
+      "binding": "policy",
+      "status": "in-force",
+      "in_force_from": null,
+      "url": "https://digitales.hessen.de/sites/digitales.hessen.de/files/2023-12/dvh_4.1_barrierefrei_0.pdf",
+      "official_language": "de",
+      "consulted": "2026-12-27",
+      "provision": "Government strategy, not a legal norm; no sanction and no comply-or-explain mechanism. Ch. 7 'Technische Umsetzung' (p. 35), item 'Open Source': 'Indem Open Source Softwareprodukte (OSS) eingesetzt und weiterentwickelt werden, wird die Abhängigkeit von IT-Systemanbietern reduziert. Bei der Auswahl von Werkzeugen und IT-Produkten ist immer zu prüfen, welche OSS-Alternativen zur Beschaffung neuer Systemkomponenten bestehen. Ziel ist dabei, eine ausgewogene IT-Landschaft zu erreichen.' Where an OSS product does not meet all requirements, 'ist die eigene bzw. mit Hilfe von Dienstleistern erarbeitete Weiterentwicklung der OSS gegenüber der Beschaffung einer lizenzpflichtigen Alternative zu betrachten'; this should enable Hessen to contribute own products 'unter Open Source Lizenz' to cross-Länder use. Ch. 6 'Digitalisierung: Souverän und sicher' (pp. 24-25): critical dependencies on technologies and suppliers are to be identified and reduced; 'Risiken durch Abhängigkeiten sind zu bewerten und weitgehend zu beschränken'; technologies with 'offene und standardisierte Schnittstellen' are preferred so that the administration 'vermeidet aufwändige und kostspielige Lock-In-Effekte' (footnote 13 defines the *Lock-In-Effekt* and names 'Wechselstrategien' as the aim). Ch. 7 (p. 31 ff.): solutions already developed 'müssen für andere Einheiten oder Länder nachnutzbar gemacht werden' (reuse in the sense of IT management). Ch. 8 fact sheet 'Souverän und sicher' (pp. 42-44) lists as requirements 'Verankerung einer nachvollziehbaren Prüfung, inwieweit bei Umsetzung von Maßnahmen Open Source-basierte Produkte verwendet werden können' and sufficient resources to design, develop, maintain and operate OSS-based products, and as a measure 'Konkretisierung der in der Umsetzungsstrategie der DVH enthaltenen Open Source-Thematik mittels Definition von Architekturprinzipien und Referenzarchitekturen'. The announced architecture principles (an 'OSS first' design principle was reported to the Landtag committee as being coordinated between ministries on 8 Feb 2023) were not found as a published document.",
+      "level": "region",
+      "unit": "Hessen",
+      "verified": {
+        "date": "2026-12-28",
+        "verdict": "confirmed",
+        "note": "Opened PDF: Impressum = Hessische Staatskanzlei / Ministerin fuer Digitale Strategie und Entwicklung, Stand Dezember 2023. Open Source item on p. 35 (ch. 7 Technische Umsetzung), ch. 6 pp. 24-25, reuse sentence p. 31 (ch. 7 Dimensionen), ch. 8 Steckbrief pp. 42-44 incl. quoted lines and fn. 13: all quotes exact. Whether the strategy was later replaced was not checked; no 'OSS first' document found by this check (not searched)."
+      }
+    },
+    {
+      "id": "DE-HE-MULTICLOUD-2026",
+      "title": "Multi-Cloud-Strategie der hessischen Landesverwaltung (1. Auflage), chapters 3.1, 5 and 6",
+      "citation": "Hessische Landesregierung / Hessisches Ministerium für Digitalisierung und Innovation, 'Multi-Cloud-Strategie der hessischen Landesverwaltung', Stand August 2026 (1. Auflage)",
+      "type": "policy",
+      "binding": "binding-central-only",
+      "status": "in-force",
+      "in_force_from": null,
+      "url": "https://digitales.hessen.de/sites/digitales.hessen.de/files/2026-08/multi-cloud-strategie_rgb_260821.pdf",
+      "official_language": "de",
+      "consulted": "2026-12-27",
+      "provision": "Strategy document; its legal form (cabinet decision, Verwaltungsvorschrift) is not stated, but ch. 5 declares: 'Die Multi-Cloud-Strategie gilt für alle Ressorts der Landesverwaltung. Unter Beachtung ihrer Fachlichkeiten sind die hier definierten Rahmenbedingungen verbindlich'; it is submitted to the *Kabinettsausschuss für Staatsmodernisierung und Digitalisierung* and reviewed every three years. Municipalities are not bound. Ch. 3.1 *Technologiesouveränität*: 'Die vom Land Hessen genutzten Cloud-Services setzen auf offene Standards, interoperable Systeme und berücksichtigen Open-Source-Lösungen'; portability of workloads between providers is 'ein zentraler Aspekt' to control dependencies such as price increases. Ch. 3: in a project 'Cloud-Arbeitsplätze für die deutsche Verwaltung' with the federal ministry and the Land IT provider, 'die Eignung alternativer proprietärer sowie Open-Source-Produkte' is 'systematisch getestet'. Ch. 4: the coalition agreement's *Cloud-First* approach; the multi-cloud strategy 'soll die digitale Souveränität gewährleisten und Lock-in-Effekte vermeiden'. Ch. 6 (measures), *Beschaffung*: for cloud services outside the Deutsche Verwaltungscloud Hessen 'nutzt ... prioritär bestehende föderale Rahmenvereinbarungen' and otherwise forms purchasing communities with other Länder and the Bund. Ch. 6, *Ausweichszenarien* (exit): 'Cloud-Verträge müssen klare Regelungen zu Kündigung, Datenrückgabe, Löschung und Unterstützung bei der Migration enthalten. Zudem muss der Ausstieg organisatorisch vorbereitet sein - durch einen konkreten Exit-Plan, der Verantwortlichkeiten, Zeitrahmen und technische Schritte beschreibt'; regular 'Exit-Drills'; contractual SLAs; external providers must show C5 / ISO 27001 attestations. Ch. 6 (architecture): 'Verwendung offener Standards wie OAuth2, OpenID Connect sowie fachlicher Standards wie XÖV', container-based architectures (OCI, Kubernetes) 'und die Berücksichtigung von Open-Source-Komponenten', to ensure 'Transparenz, Prüfbarkeit und Wechselfähigkeit'. Workloads are placed by a 'transparenter Kriterienkatalog' covering inter alia *Wirtschaftlichkeit* and *Souveränität*. Open source is to be 'taken into account'; there is no priority rule and no duty to justify a proprietary choice. The strategy refers to binding internal standards that were not found published: the IT-Standard 'BaSiS' and a *Richtlinie* of the interior ministry on secure cloud use.",
+      "level": "region",
+      "unit": "Hessen",
+      "verified": {
+        "date": "2026-12-28",
+        "verdict": "confirmed",
+        "note": "Opened PDF (23 pp.): Impressum Hessisches Ministerium fuer Digitalisierung und Innovation, Stand August 2026 (1. Auflage). Quotes verified: ch. 3 (Technologiesouveraenitaet, Cloud-Arbeitsplaetze project), ch. 4.3 Cloud-First, ch. 5 (p. 12) 'fuer alle Ressorts ... verbindlich', Kabinettsausschuss, review every 3 years, ch. 6 Beschaffung (p. 17), Exit-Plan/Exit-Drills/SLAs/C5+ISO 27001 (p. 18), OAuth2/OIDC/XOeV/OCI/Open-Source-Komponenten (p. 19), BaSiS and HMdI Richtlinie referenced (p. 18). Municipalities not bound: strategy text addresses Landesverwaltung ministries only (inference, consistent). Legal form not stated in document (as claimed)."
+      }
+    },
+    {
+      "id": "DE-HE-KOAV-2024",
+      "title": "Koalitionsvertrag zwischen CDU und SPD für die 21. Legislaturperiode 2024-2029 ('Eine für alle'), section 'Multi-Cloud und IT-Dienstleister des Landes'",
+      "citation": "Koalitionsvertrag CDU Hessen / SPD Hessen for the 21st Landtag term 2024-2029 ('Eine für alle'), p. 57 (PDF of 201 pp. published on hessen.de; the text itself states no signing date)",
+      "type": "policy",
+      "binding": "policy",
+      "status": "in-force",
+      "in_force_from": null,
+      "url": "https://hessen.de/sites/hessen.hessen.de/files/2024-01/koalitionsvertrag_fuer_die_21._legislaturperiode.pdf",
+      "official_language": "de",
+      "consulted": "2026-12-27",
+      "provision": "Political agreement of the governing parties, no legal force. P. 57: 'Die Digitalisierung von Verwaltungsdienstleistungen durch Cloud Computing (\"Cloud-first\") ist die Zukunft der hessischen Verwaltung, auf Landesebene, wie auf Kommunalebene. Das Land formuliert gemeinsam mit den Kommunen eine Multi-Cloud-Strategie.' 'Dabei setzt das Land auf eine Multi-Cloud Strategie, die auch Open-Source-Anwendungen berücksichtigt, um digitale Souveränität zu gewährleisten und Lock-in-Effekte zu vermeiden.' The HZD 'soll zu einem umfassenden Digitalisierungsdienstleister transformiert werden'. This is the only occurrence of 'Open-Source' in the agreement (full-text search of the PDF); there is no open-source priority, no 'public money, public code' commitment and no announcement of a statutory rule. The coalition agreement of the 20th term (2019-2024, also on hessen.de) contains no occurrence of 'Open Source' at all (full-text search).",
+      "level": "region",
+      "unit": "Hessen",
+      "verified": {
+        "date": "2026-12-28",
+        "verdict": "corrected",
+        "note": "Opened PDF (201 pp.): p. 57 section title and both quotes exact; 'Open-Source' occurs once in the whole text (full-text grep). Corrected citation: the document carries no place or signing date, so 'Wiesbaden, 18 Dec 2023' could not be verified and was removed."
+      }
+    },
+    {
+      "id": "DE-HE-LT-21-621",
+      "title": "Antwort der Landesregierung auf die Kleine Anfrage 'Digitale Souveränität und Open-Source-Software', Hessischer Landtag Drucksache 21/621",
+      "citation": "Hessischer Landtag, 21. Wahlperiode, Drucksache 21/621 of 10 Sept 2024 (answer of the Ministerin für Digitalisierung und Innovation in agreement with all ministries)",
+      "type": "other",
+      "binding": "policy",
+      "status": "in-force",
+      "in_force_from": "2024-09-10",
+      "url": "https://starweb.hessen.de/cache/DRS/21/1/00621.pdf",
+      "official_language": "de",
+      "consulted": "2026-12-27",
+      "provision": "Official statement of government practice, not a norm. Answer to question 6: 'Grundsätzlich sollen bei der Erstellung einer neuen IT-Lösung immer auch Möglichkeiten zur Nutzung von Open Source Software bedacht und überprüft werden. Die Entscheidung für oder gegen eine OSS-Lösung steht allerdings nicht im Vordergrund bei der Entwicklung oder Ausschreibung eines neuen Verfahrens, vielmehr muss jede Lösung den Anforderungen der Fachseite genügen.' Question 1: OSS 'kann zwar ein Teilelement darstellen, ist für sich allein genommen aber kein hinreichendes Kriterium, um digitale Souveränität zu erreichen'; the government follows a 'Multi-Vendor-Strategie' to avoid 'Vendor-Lock-ins'. Question 2: the Hessen CyberCompetenceCenter (Hessen3C) checks, for IT products for its own use, 'im Wege eines standardisierten Prozesses' whether the supply chain is at risk 'und ob eine alternative Nutzung von Open Source-Produkten in Betracht kommt'; the school video-conference system was 'gezielt als Open Source Software ausgeschrieben'. Questions 3-4: no preference for EU suppliers; procurement law (GWB §§ 97, 122-124) applies unchanged; the answer announces no change. Question 9: 'Es bestehen keine Absichten, rechtliche Regelungen für das Designprinzip [\"Open Source First\"] anzupassen' (the question's preamble says an 'Open Source First' design principle was 'derzeit in Abstimmung'). Question 5: project *HessenSW 2025* examines data-protection-compliant use of the incumbent office suite and open-source alternatives; first findings: replacing one product by OSS is not enough, the office suite is deeply integrated into procedures, a change 'kann ... nicht kurzfristig erfolgen'. Questions 6 and 8: 'Derzeit werden bei Veränderungen an IT-Komponenten keine Daten zur Auswertung einer solchen Fragestellung erfasst', i.e. neither the growth of OSS use nor the reasons for rejecting OSS are recorded.",
+      "level": "region",
+      "unit": "Hessen",
+      "verified": {
+        "date": "2026-12-28",
+        "verdict": "corrected",
+        "note": "Opened PDF: Drs. 21/621 of 10.9.2024 (answer signed 31.8.2024), Kleine Anfrage by AfD, answer by Ministerin fuer Digitalisierung und Innovation in agreement with ministries; quotes Q1, Q2, Q5, Q6, Q8 exact; practice examples (HessenPC, Schulportal video conference, Linux servers, Hessen3C) match. Corrected: 'no change is planned' for Q3-4 was not stated in the answer (replaced by 'announces no change'); added Q9 statement."
+      }
+    },
+    {
+      "id": "DE-HE-LT-20-10466",
+      "title": "Antrag 'Public Money, Public Code - Für eine hessische Open Source-Initiative', Hessischer Landtag Drucksache 20/10466 (rejected)",
+      "citation": "Hessischer Landtag, 20. Wahlperiode, Drucksache 20/10466 of 31 Jan 2023 (Fraktion der Freien Demokraten); rejected by the Ausschuss für Digitales und Datenschutz, 36th session, 8 Feb 2023 (Kurzbericht DDA 20/36)",
+      "type": "other",
+      "binding": "policy",
+      "status": "repealed",
+      "in_force_from": null,
+      "url": "https://starweb.hessen.de/cache/DRS/20/6/10466.pdf",
+      "official_language": "de",
+      "consulted": "2026-12-27",
+      "provision": "NEVER ADOPTED: recorded here as the main parliamentary attempt at a Land open-source rule; the status value 'repealed' stands for 'rejected' (the schema has no such value). The motion asked the Landtag to recognise the Open Source Initiative's definition and the government to declare it 'handlungsleitend für den Einsatz offener und diskriminierungsfreier Software und Hardware in der Landesverwaltung' (no. 1); 'Mit öffentlichen Mitteln sollte verstärkt die Entwicklung von Software mit öffentlichem Code und offenen Standards unterstützt werden. Der Code sollte in der Open CoDE-Datenbank öffentlich verfügbar gemacht werden' (no. 3); 'Die Landesregierung sollte transparent und öffentlich begründen, wenn sie keine Open-Source-Lösung nutzt und warum nicht' (no. 4, a comply-or-explain rule, with an 'Innovationsvorbehalt' in the reasoning); an advisory service for the administration (no. 6). Outcome, read in the committee record https://hessischer-landtag.de/sites/default/files/dateien/2023-09/DDA-KB-36-%C3%B6ff-08.02.2023docx.pdf : 'Der Ausschuss für Digitales und Datenschutz lehnt den Antrag nach abschließender Beratung in öffentlicher Sitzung ab' (CDU and BÜNDNIS 90/DIE GRÜNEN against AfD and Freie Demokraten; SPD and DIE LINKE abstaining). In the same session the minister stated that a design principle 'OSS first' had been tabled by the digital ministry in the inter-ministerial working group on standards and 'wird derzeit intensiv mit den Ressorts abgestimmt', and would be taken up in DVH 4.1.",
+      "level": "region",
+      "unit": "Hessen",
+      "verified": {
+        "date": "2026-12-28",
+        "verdict": "confirmed",
+        "note": "Opened Drs. 20/10466 (31.1.2023, FDP) and the committee stenographic record DDA 20/36 of 8.2.2023: quoted items 1, 3, 4, 5/6 exact (motion has two items numbered 3); committee Beschluss 'lehnt den Antrag ... ab' with CDU/GRUENE against AfD/FDP, SPD/LINKE abstaining, and the minister's 'OSS first' statement match. Caveat: only the committee rejection was read; the plenary vote was not verified, so 'never adopted' rests on the committee outcome."
+      }
+    },
+    {
+      "id": "DE-HE-LT-21-3101",
+      "title": "Antrag 'Digitale Souveränität in der Landesverwaltung', Hessischer Landtag Drucksache 21/3101",
+      "citation": "Hessischer Landtag, 21. Wahlperiode, Drucksache 21/3101 of 25 Nov 2025 (Fraktion der AfD), referred to the plenary",
+      "type": "other",
+      "binding": "policy",
+      "status": "pending",
+      "in_force_from": null,
+      "url": "https://starweb.hessen.de/cache/DRS/21/1/03101.pdf",
+      "official_language": "de",
+      "consulted": "2026-12-27",
+      "provision": "Opposition motion; its outcome was not found and is not verified (see open_questions). It asks the Landtag to state that 'pro Jahr - alleine durch die HZD - mehr als 26 Millionen Euro' are spent on products of one software group criticised by the data protection commissioner (no. 4), to call on the government 'bei künftigen Beschaffungen von Soft- und Hardware deutschen bzw. europäischen Lösungen den Vorrang zu geben' (no. 6), to draw up 'einen konkreten Zeitplan unter Angabe überprüfbarer \"Meilensteine\"' for full digital sovereignty (no. 7) and to report yearly (no. 8). The reasoning refers to § 4 Abs. 3 Onlinezugangsgesetz as already requiring open-source software 'vorrangig' for IT components (that federal provision was not checked for this file). No. 6 is an origin preference, not an open-source preference; in Drucksache 21/621 (answers 3-4) the government stated that procurement law requires equal treatment of bidders from any EU Member State and announced no preference for EU suppliers.",
+      "level": "region",
+      "unit": "Hessen",
+      "verified": {
+        "date": "2026-12-28",
+        "verdict": "corrected",
+        "note": "Opened Drs. 21/3101 (25.11.2025, AfD, 'Plenum'): items 4, 6, 7, 8, the OZG paragraph in the reasoning and the 'Kleine Anfrage 21/2536' reference match. Corrected the closing sentence: Drs. 21/621 does not say procurement law 'leaves no room' for an origin preference; it says bidders from any EU state must be treated equally. Outcome of the motion and OZG § 4 Abs. 3 wording still unverified."
+      }
+    },
+    {
+      "id": "DE-HE-HRH-LEITSAETZE-2023",
+      "title": "Hessischer Rechnungshof, Leitsätze und Erläuterungen für die Zentralen Dienstleister des Landes (Wirtschaftlichkeitsuntersuchung nach § 7 LHO, Kontrahierungszwang)",
+      "citation": "Hessischer Rechnungshof, Leitsätze und Erläuterungen für die Zentralen Dienstleister des Landes, Darmstadt, 12 Sept 2023, Az. IN 9 05 02 (agreed with the Hessisches Ministerium der Finanzen)",
+      "type": "guideline",
+      "binding": "soft-law",
+      "status": "in-force",
+      "in_force_from": "2023-09-12",
+      "url": "https://rechnungshof.hessen.de/sites/rechnungshof.hessen.de/files/2023-11/leitsaetze_erlaeuterung.pdf",
+      "official_language": "de",
+      "consulted": "2026-12-27",
+      "provision": "Audit-office principles for the Land's central service providers, expressly including the *Landesbetrieb Hessische Zentrale für Datenverarbeitung (HZD)*. They do not mention software licensing models or open source, but they are the only text found that requires a comparison before a central provider delivers a service: the decision to assign a task to a central provider 'muss durch eine angemessene Wirtschaftlichkeitsuntersuchung belegt werden können (§ 7 LHO)'; services offered on the market require 'ein Vergleich mit privaten Anbietern'; if the provider is not more economical, the service 'soll ... vom Zentralen Dienstleister nicht angeboten werden'; the finance ministry's *Leitfaden für Wirtschaftlichkeitsuntersuchungen in der Hessischen Landesverwaltung* is to be used; use of the provider's services is then 'für alle im Rahmen der Wirtschaftlichkeitsuntersuchung festgelegten Nutzer verbindlich (Kontrahierungszwang)'; projects need a *Wirtschaftlichkeitsuntersuchung* that is updated during the project and at the start of operation. § 7 LHO itself and the Leitfaden were not read in an official source (see could_not_read).",
+      "level": "region",
+      "unit": "Hessen",
+      "verified": {
+        "date": "2026-12-28",
+        "verdict": "confirmed",
+        "note": "Opened PDF (14 pp. incl. Erlaeuterungen): Hessischer Rechnungshof, Darmstadt 12.9.2023, Az. IN 9 05 02, agreed with finance ministry; HZD named as central provider; quotes (Wirtschaftlichkeitsuntersuchung nach § 7 LHO, Vergleich mit privaten Anbietern, 'soll ... nicht angeboten werden', Kontrahierungszwang, Leitfaden) found. No mention of software/open source. § 7 LHO and Leitfaden not read (as stated)."
+      }
+    },
+    {
+      "id": "DE-HE-FFM-NR664",
+      "title": "Stadt Frankfurt am Main, Beschluss der Stadtverordnetenversammlung § 3438 vom 22.06.2023 'Open-Source-Software in der Stadtverwaltung' (Antrag NR 664/2023)",
+      "citation": "Stadtverordnetenversammlung Frankfurt am Main, 23. Sitzung, 22 June 2023, § 3438, on joint motion NR 664 of 10 May 2023 (GRÜNE, SPD, FDP, Volt); Magistrat report B 208 of 27 May 2024, noted ('dient zur Kenntnis') by the Ausschuss für Personal, Sicherheit und Digitalisierung on 8 July 2024 (§ 4943, committee, not plenary)",
+      "type": "other",
+      "binding": "policy",
+      "status": "in-force",
+      "in_force_from": "2023-06-22",
+      "url": "https://www.stvv.frankfurt.de/PARLISLINK/DDW?W=DOK_NAME=%27PAR_3438_2023%27",
+      "official_language": "de",
+      "consulted": "2026-12-27",
+      "provision": "Council resolution addressed to the *Magistrat* (city executive); it is a political mandate, not a bylaw (*Satzung*), and names no sanction. Text of the resolution: 'Der Magistrat wird beauftragt, bei zukünftigen Softwareanschaffungen der Stadt grundsätzlich offene Standards und freie Open Source Software zu bevorzugen und diese bei ausreichender Eignung, finanziellen Möglichkeiten und Sicherheit auszuwählen. Diese Abwägung wird als Kriterium für Ausschreibungen aufgenommen.' The Magistrat is to report who is competent for software purchases and whether bundling would help. Public code: 'Entwicklungen, die neu oder auf Basis von Open Source-Projekten mit städtischen Mitteln finanziert wurden, sollen ebenfalls der Öffentlichkeit zur Verfügung gestellt werden', unless they contain personal or confidential data. Transparency: the Magistrat is to examine how to show publicly 'welche Software bei der Stadt Frankfurt in den einzelnen Ämtern und Eigenbetrieben eingesetzt wird', with licence contracts and costs. The Beschlussausfertigung does not record the vote (it names the committee of 19 June 2023 that prepared it); the votes listed in the source are those on the Magistrat report B 208 in committee on 8 July 2024. Implementation as reported by the Magistrat (B 208/2024, https://www.stvv.frankfurt.de/PARLISLINK/DDW?W=DOK_NAME=%27B_208_2024%27): proprietary products and open-source software are 'gleichermaßen in Erwägung gezogen und auf Eignung geprüft'; 'Bei gleichwertiger Eignung ... können Open Source Produkte bei der Softwareanschaffung wie im Beschluss vorgesehen bevorzugt werden' (a tie-break, not a priority); central ('Kat 1') software is bought by the central IT office and open-source products are included in the evaluation; specialised software is bought by each department and centralisation is rejected; the city has no own development capacity and therefore no software to publish; publication of the software inventory is refused on information-security grounds. [Not re-verified on 28 Dec 2026:] In an earlier answer (F 1816/2023) the Magistrat stated that the resolution concerns only future purchases, examined 'jeweils im Einzelfall dezentral von den beschaffenden Einheiten'.",
+      "level": "city",
+      "unit": "Hessen",
+      "verified": {
+        "date": "2026-12-28",
+        "verdict": "corrected",
+        "note": "Opened PARLIS Beschlussausfertigung § 3438 (22.6.2023, NR 664 of 10.5.2023, GRUENE/SPD/FDP/Volt): resolution text, public-code and transparency parts exact. Opened B 208 (27.5.2024): 'gleichermassen in Erwaegung gezogen', tie-break wording, Kat 1/central vs departmental, centralisation rejected, security objection to publishing software list match. Corrected: the vote list 'GRUENE, CDU, SPD, FDP, LINKE, AfD, Volt, FRAKTION' for the 2023 resolution is not in the document (it is the committee vote on B 208 of 8.7.2024) and was removed; § 4943 is a committee decision, not plenary; F 1816/2023 not re-checked (marked)."
+      }
+    },
+    {
+      "id": "DE-HE-DA-VISION-2030",
+      "title": "Wissenschaftsstadt Darmstadt, 'Quo vadis, Digitalstadt? Politische Vision für ein digitales Darmstadt in 2030', Sofortmaßnahme #1 'Open Source und offene Schnittstellen'",
+      "citation": "Vision paper of the city's Dezernat für Digitalisierung, undated (text refers to events of September 2023), published on the site of the municipal Digitalstadt Darmstadt company",
+      "type": "policy",
+      "binding": "policy",
+      "status": "pending",
+      "in_force_from": null,
+      "url": "https://www.digitalstadt-darmstadt.de/wp-content/uploads/Quo-vadis-Digitalstadt-Politische-Vision-fuer-ein-digitales-Darmstadt-in-2030.pdf",
+      "official_language": "de",
+      "consulted": "2026-12-27",
+      "provision": "Political vision paper of the responsible member of the city executive, not a decision of the *Magistrat* or the *Stadtverordnetenversammlung*; the paper itself says immediate measures 'sollen über Magistratsvorlagen parlamentarisch abgestimmt werden', and no such decision on measure #1 was found, hence status 'pending'. Measure #1: 'Eine Pflicht zur Nutzung von Open Source ist deshalb zum heutigen Zeitpunkt noch nicht zielführend. Vielmehr muss bei jeder Software-Evaluation abgewogen werden, ob es eine passende Open Source Alternative gibt, die die Anforderungen der Fachabteilung erfüllt. Damit es nicht bei einer Absichtserklärung bleibt, die als nicht verbindlich wahrgenommen wird, wird die Wissenschaftsstadt Darmstadt ein Bewertungskriterium \"Open Source\" mit einer Wertigkeit von 10 % einführen. Somit wird der Grundsatz \"Public Money - Public Code\" erstmals für Software-Anschaffungen verankert'. Open standards, open source code and open interfaces are named as 'der Weg aus der Abhängigkeit' (vendor lock-in). The earlier 'Strategie der Digitalstadt Darmstadt' (Version 1.0, 30 Oct 2020, same site) contains no occurrence of 'Open Source' (full-text search).",
+      "level": "city",
+      "unit": "Hessen",
+      "verified": {
+        "date": "2026-12-28",
+        "verdict": "confirmed",
+        "note": "Opened PDF (8 pp.): Sofortmassnahme #1 quotes exact (no duty to use OSS; evaluation weighing; 10 % 'Open Source' criterion 'wird ... einfuehren'; 'Weg aus der Abhaengigkeit'); paper says immediate measures to be voted via Magistratsvorlagen; document undated, refers to events of 2023 (Behoerdenspiegel Sept 2023). Status 'pending' appropriate. Not checked: claim about the 2020 Digitalstadt strategy and any later decision."
+      }
+    },
+    {
+      "id": "DE-HE-KS-PMPC-2020",
+      "title": "Stadt Kassel, Antrag '\"Public Money - Public Code\" als Grundsatz bei der Softwarebeschaffung' (Vorlage 101.18.1330), Beschlussempfehlung des Ausschusses für Finanzen, Wirtschaft und Grundsatzfragen vom 6. Februar 2020",
+      "citation": "Stadtverordnetenversammlung Kassel, Vorlage Nr. 101.18.1330 (motion of the Fraktion FDP, Freie Wähler und Piraten; the motion date '16 May 2019' given earlier is not shown on the committee document and is unverified); amended and recommended for adoption by the committee on 6 Feb 2020",
+      "type": "other",
+      "binding": "policy",
+      "status": "pending",
+      "in_force_from": "2020-02-06",
+      "url": "https://ratsinfo.kassel.de/sdnet4/sdnetrim/UGhVM0hpd2NXNFdFcExjZTwkwpaGRHtSaLdF9Q6e26xHmmZ_a7mpS1_EeGmUz5g4/Beschlusstext_101.18.1330_-oeffentlich-_Ausschuss_fuer_Finanzen-_Wirtschaft_und_Grundsatzfragen_06.02.2020.pdf",
+      "official_language": "de",
+      "consulted": "2026-12-27",
+      "provision": "Only the committee recommendation was read; the plenary vote of the Stadtverordnetenversammlung and the Magistrat's report were not found, hence status 'pending' (the date given is that of the committee recommendation). The original motion wanted the Magistrat to follow the principle; the amended text only asks for an examination: 'Der Magistrat wird gebeten zu prüfen, ob es möglich ist bei der Entwicklung neuer Verfahren ... dem Grundsatz \"Public Money, Public Code\" zu folgen und vermehrt Freie Software einzusetzen und offene Standards zu verwenden. ... Daher soll geprüft werden, ob die Stadt verstärkt auf Open Source Software setzen kann. Auch wenn dies nicht in jedem Einzelfall möglich sein sollte, soll in der Regel von der öffentlichen Hand finanzierte Software, soweit es geht, als Freie Software auch wieder der Allgemeinheit zur Verfügung stehen.' Results are to be presented to the committee. Committee vote: CDU, B90/Grüne, AfD (1), Kasseler Linke and the movers in favour; SPD and AfD (1) against.",
+      "level": "city",
+      "unit": "Hessen",
+      "verified": {
+        "date": "2026-12-28",
+        "verdict": "corrected",
+        "note": "Opened the 1-page Beschlussempfehlung: Vorlage 101.18.1330, 6.2.2020, Ausschuss fuer Finanzen, Wirtschaft und Grundsatzfragen, amended text (Magistrat 'gebeten zu pruefen') and vote (CDU, B90/Gruene, AfD(1), Linke, FDP+FW+Piraten for; SPD, AfD(1) against) match. Corrected citation: motion date 16 May 2019 is not on this document and was marked unverified. Plenary decision not found (status pending kept)."
+      }
+    }
+  ],
+  "summary": "Hessen has no statutory open-source priority, no 'public money, public code' rule and no statutory duty to compare alternatives before software is bought or built: the Hessisches E-Government-Gesetz (2018, amended 2023) only obliges Land authorities to use the infrastructures that the state IT provider HZD supplies as a Land-wide standard, and a 2023 Landtag motion for a comply-or-explain open-source rule was rejected in committee. What exists is government policy: the strategy 'Digitale Verwaltung Hessen 4.1' (2023) says that when tools and IT products are selected it 'ist immer zu prüfen' which open-source alternatives exist, and the Multi-Cloud-Strategie (2026), declared binding for all ministries, requires open standards, consideration of open-source components and contractual exit plans for cloud services. The general budget rule on economic-efficiency assessments (§ 7 LHO), as applied by the audit office to the central IT provider, is the only comparison duty identified, and it is not software-specific. At city level Frankfurt am Main has a council resolution (2023) to prefer open standards and free open-source software in future purchases and to publish city-funded developments; Darmstadt's executive announced a 10 % open-source award criterion; Kassel has an examination mandate (committee recommendation only; plenary decision not found); Wiesbaden resolutions were not read and are not recorded as instruments.",
+  "practice": "Evidence of application is thin and mostly comes from parliamentary answers. The government told the Landtag in September 2024 (Drs. 21/621) that open-source options 'sollen ... immer auch ... bedacht und überprüft werden' for new IT solutions but that no data are recorded on the growth of open-source use or on the reasons for rejecting open-source products; no published assessment, register of decisions or reasoned justification was found. Named examples of use: open-source utilities on the standard 'HessenPC', the schools portal and its video-conference system (tendered specifically as open source), Linux servers in some ministries, the health-office software 'GA-Lotse' (described as open source with open interfaces in the 2025 government report on administrative modernisation), and a security centre that checks open-source alternatives in a standard purchasing process. The project 'HessenSW 2025' tests open-source alternatives to the incumbent office suite; its interim finding is that a change is not possible at short notice. In October 2025 (Drs. 21/2536) the government stated that Hessen has not applied to become a shareholder of ZenDiS, that use of openDesk 'wird derzeit geprüft' and that there are no plans to use openCode; no Land software catalogue or code repository was found. The Hessischer Rechnungshof's 'Bemerkungen 2023' and 'Hessen360' (Bemerkungen 2024) contain no finding on open source (full-text search; other IT findings were not analysed). Frankfurt: the Magistrat reported in 2024 (B 208) that open-source products are preferred only at equal suitability, that the city develops no software it could publish and that it will not publish its software inventory. Searched without result: a published 'OSS first' design principle or architecture principles, the IT-Standard 'BaSiS', a Land open-source strategy, a regional reuse catalogue.",
+  "open_questions": [
+    "Consolidated texts on the state law portal (rv.hessenrecht.hessen.de) could not be read: verify whether the HEGovG or the DV-VerbundG were amended after February / April 2023, and read § 7 Landeshaushaltsordnung (LHO) with its Verwaltungsvorschriften and the finance ministry's 'Leitfaden für Wirtschaftlichkeitsuntersuchungen in der Hessischen Landesverwaltung'.",
+    "Hessisches Vergabe- und Tariftreuegesetz (HVTG, 2021) and the Land procurement decrees (Gemeinsamer Runderlass zum öffentlichen Auftragswesen) were not read: check whether they contain any rule on software, open standards, innovation or lock-in.",
+    "Was the 'OSS first' design principle, reported in February 2023 as being coordinated in the inter-ministerial working group on standards, ever adopted? Find the Land IT standards (IT-Standard 'BaSiS', architecture principles and reference architectures announced in DVH 4.1, the interior ministry's Richtlinie on secure cloud use) and their legal form; they appear to be internal and unpublished.",
+    "Legal form and date of adoption of the Multi-Cloud-Strategie (decision of the Kabinettsausschuss für Staatsmodernisierung und Digitalisierung?) and whether a joint strategy with the municipalities, as announced in the coalition agreement, exists.",
+    "Outcome of Landtag motion Drs. 21/3101 (25 Nov 2025) and the government answers of 20 Dec 2021 and November 2022 on open source referred to in Drs. 21/621 and in the committee record of 8 Feb 2023 (Drucksache numbers not identified); results of project HessenSW 2025.",
+    "Wiesbaden (state capital): the council information system piwi.wiesbaden.de refused connections from this server. Search-engine snippets (not verified, not used as a source) point to Stadtverordnetenversammlung Beschluss Nr. 0060 of 17 May 2022 (open-source solutions always to be considered and examined), Beschluss Nr. 0301 of 28 Sept 2023 (an open-source file-sharing platform as city-wide standard), motion 25-F-63-0009 (2025, pilot of an open-source workplace suite) and Beschluss Nr. 0011 of 3 Feb 2026 (re-assessment of the incumbent office cloud suite and alternatives). Read the originals and add them as level 'city'.",
+    "Kassel: plenary decision of the Stadtverordnetenversammlung on Vorlage 101.18.1330 and the Magistrat's examination report. Darmstadt: was the 10 % 'Open Source' award criterion adopted by Magistrat or Stadtverordnetenversammlung (a Digitalstrategie was reportedly debated on 19 Feb 2026)? Frankfurt: a coalition agreement of June 2026 reportedly repeats the open-source preference (party document, not read).",
+    "ekom21 (municipal IT body under § 2 DV-VerbundG): its Verbandssatzung and any open-source or reuse policy were not examined; other large cities (Offenbach, Hanau, Gießen, Marburg) were not searched individually.",
+    "Verification 2026-12-28: the 'practice' statements on Drs. 21/2536 (ZenDiS shareholding, openDesk, openCode) and on the Rechnungshof 'Bemerkungen 2023' / 'Hessen360' were not re-opened; treat as unverified until checked. Frankfurt F 1816/2023 and the 2020 Darmstadt strategy were not re-checked; the plenary outcome of Drs. 20/10466 and the date of the Kassel motion were not verified."
+  ],
+  "searched": [
+    "starweb.hessen.de (Hessischer Landtag document cache): GVBl. 2018 Nr. 18-21 and GVBl. 2023 Nr. 6; Drucksachen 20/10466, 20/9369, 20/9321, 20/8039, 20/3286, 20/6272, 20/10494, 20/10495, 20/4088, 20/5527, 21/621, 21/725, 21/1030, 21/1264, 21/1265, 21/1441, 21/1493, 21/2331, 21/2536, 21/2760, 21/3101",
+    "hessischer-landtag.de: Kurzbericht Ausschuss für Digitales und Datenschutz, 36. Sitzung, 8 Feb 2023 (DDA 20/36)",
+    "rv.hessenrecht.hessen.de (state law portal; JavaScript application, not readable)",
+    "digitales.hessen.de: 'Digitale Verwaltung Hessen 4.1' (Dec 2023), 'Multi-Cloud-Strategie der hessischen Landesverwaltung' (Aug 2026), page 'Digitale Souveränität sichern'",
+    "hessen.de: Koalitionsvertrag 21. Legislaturperiode (2024-2029) and Koalitionsvertrag 20. Wahlperiode, full-text search 'Open Source'",
+    "staatskanzlei.hessen.de: 2. Bericht zum Stand der Verwaltungsmodernisierung (2025); Regierungserklärung of the digital minister of 25 March 2025 (no occurrence of 'Open Source')",
+    "rechnungshof.hessen.de: Leitsätze für die Zentralen Dienstleister (2023), Bemerkungen 2023 (Drs. 21/2252), Hessen360 with Bemerkungen 2024, full-text search 'Open Source'",
+    "datenschutz.hessen.de: statute compilation 'HDSIG und weitere Gesetzestexte' (April 2023) for the DV-VerbundG",
+    "stvv.frankfurt.de PARLIS full-text search \"Open Source\" (21 hits): NR 664/2023, § 3438, B 208/2024, § 4943, F 1816/2023",
+    "ratsinfo.kassel.de: Vorlage 101.18.1330 (motion and committee recommendation)",
+    "digitalstadt-darmstadt.de: 'Quo vadis, Digitalstadt?' and 'Strategie der Digitalstadt Darmstadt' (2020)",
+    "piwi.wiesbaden.de (connection refused), web.archive.org availability API for the same documents",
+    "Web searches (German): Hessisches E-Government-Gesetz Open Source offene Standards; Hessischer Landtag Antrag / Kleine Anfrage Open Source, openDesk, ZenDiS, digitale Souveränität; Hessen Digitalstrategie Multi-Cloud Open Source HZD; Koalitionsvertrag Hessen 2024-2029 Open Source; Datenverarbeitungsverbundgesetz HZD ekom21; Hessischer Rechnungshof Software Lizenzen Wirtschaftlichkeitsuntersuchung; Hessen IT-Standards 'OSS first' Architekturprinzipien; Frankfurt / Wiesbaden / Darmstadt / Kassel Stadtverordnetenversammlung Open Source 'Public Money Public Code'"
+  ],
+  "could_not_read": [
+    {
+      "url": "https://www.rv.hessenrecht.hessen.de/bshe/document/jlr-EGovGHErahmen",
+      "tried": "curl with browser User-Agent returns only the JavaScript shell of the state law portal (meta 'tdm-reservation'); one request to the portal's own data interface answered 'security_notAuthenticated'; not pursued further. Consequence: HEGovG read in the gazette (2018 and 2023 issues) only; consolidated HEGovG, DV-VerbundG, LHO § 7 and HVTG not read on the official portal."
+    },
+    {
+      "url": "https://piwi.wiesbaden.de/dokument/v/2939431",
+      "tried": "curl (90 s timeout, HTTP 000) and WebFetch (ECONNREFUSED 141.90.2.74:443) on 27 Dec 2026; same result for /dokument/v/2939430, /3435002, /3601004 and /3184266; web.archive.org availability API returned no snapshot (and a 'temporarily offline' page on the first call). Wiesbaden council resolutions on open source are therefore not recorded as instruments."
+    },
+    {
+      "url": "https://frankfurt.de/-/media/frankfurtde/service-und-rathaus/verwaltung/aemter-und-institutionen/stabsstelle-digitalisierung/pdf/m-81_e-government-strategie-der-stadt-frankfurt-am-main_2013.ashx",
+      "tried": "curl with browser User-Agent: HTTP 403. E-Government-Strategie der Stadt Frankfurt am Main (Magistratsvorlage M 81, 2013) not read."
+    },
+    {
+      "url": "https://www.marburg.de/allris/wicket/resource/org.apache.wicket.Application/doc454569.pdf",
+      "tried": "curl returned HTTP 200 with a 4.5 kB non-PDF body (session page); Marburg council document surfaced by a search on open source, content unknown."
+    }
+  ],
+  "verification_report": "2026-12-28, 12 instruments opened and checked against the official documents: 7 confirmed, 5 corrected, 0 unverifiable. Corrections: Koalitionsvertrag citation (date/place not in document); Drs. 21/621 and 21/3101 (statements about procurement law overstated); Frankfurt resolution (vote list not in source, committee vs plenary, F 1816/2023 flagged); Kassel motion date unverified. Summary sentence on Wiesbaden softened. Not verified: practice claims on Drs. 21/2536, Rechnungshof reports; post-2023 amendments to HEGovG and DV-VerbundG."
+}

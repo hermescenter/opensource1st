@@ -1,0 +1,362 @@
+{
+  "code": "AL",
+  "name": "Albania",
+  "status": "agent-draft",
+  "last_verified": "2026-12-27",
+  "categories": [
+    "C",
+    "D"
+  ],
+  "summary": "Albania has no statute requiring a comparative assessment of software alternatives or giving priority to open source. What it has is strong central ICT governance: the National Agency for Information Society (AKSHI) gives a mandatory opinion on public institutions' ICT projects (Law 43/2023 Art. 29(g)), approves terms of reference and technical specifications before procurement (VKM 673/2017, Instruction 2/2013), administers the source code of every state system, and the instruction requires technology neutrality, an 'open system' as minimum requirement and transfer of source-code ownership to the institution. The 2025 National Interoperability Framework, approved by Council of Ministers decision and declared mandatory, adds EIF-style recommendations: level playing field for open source with total cost of ownership, preference for open specifications, reuse analysis as the first step, data portability; no procedure or sanction is attached. Procurement law (Law 162/2020, partially approximated to Directive 2014/24/EU) offers an optional, price-oriented preliminary market study (Art. 35).",
+  "existing_entry_check": {
+    "verdict": "uncertain",
+    "notes": "new jurisdiction, no matrix row yet",
+    "proposed_text": "AKSHI gives a binding opinion on ICT projects and approves terms of reference and technical specifications before procurement (Law 43/2023, VKM 673/2017, Instruction 2/2013: source-code ownership, technology neutrality). The 2025 National Interoperability Framework adds reuse analysis and a level playing field for open source on total cost of ownership."
+  },
+  "instruments": [
+    {
+      "id": "AL-L43-2023",
+      "title": "Law on Electronic Governance, Arts. 8, 9, 11, 24-29, 42, 54, 55 (consolidated)",
+      "citation": "Ligj nr. 43/2023 'Për qeverisjen elektronike', adopted 15.6.2023, as amended by Law no. 100 of 12.9.2024 and Law no. 25/2026 of 20.2.2026 (consolidated text published by AKSHI)",
+      "type": "statute",
+      "binding": "binding",
+      "status": "in-force",
+      "in_force_from": null,
+      "url": "https://akshi.gov.al/wp-content/uploads/2026/11/ligj-43-2023-Per-qeverisjen-elektronike-i-perditesuar.pdf",
+      "official_language": "sq",
+      "consulted": "2026-12-27",
+      "provision": "Art. 8(e): the e-government infrastructure must ensure rationalisation of spending, staged development and *ripërdorimin duke shmangur dublikimin e infrastrukturave* (reuse, avoiding duplication of infrastructure); Art. 8(dh): interoperability of systems. Art. 9(2): before putting systems or e-services into operation, public authorities and private subjects providing e-services must meet at least the government ICT standards and e-service standards approved by instruction of the AKSHI director general. Art. 11(5)-(6): public authorities must keep at least one copy of state data within the territory of Albania (private subjects likewise for the data they hold); Art. 55: breach is an administrative offence, fine ALL 5-10 million, imposed by AKSHI, appeal to the administrative court (Art. 56). Art. 22: AKSHI (*Agjencia Kombëtare e Shoqërisë së Informacionit*) is the authority responsible for e-government. Art. 25(i): AKSHI *administron kodin burim të çdo sistemi si përfaqësues i pronarit shtet* (administers the source code of every system as representative of the State as owner); closing paragraph of Art. 25: ownership of systems, infrastructure, source code and data stays with the State, also where state-controlled 'ICT operator companies' (*shoqëri operatore TIK*, at least 51% state-owned, Art. 4(48), 24(1/1), 26/1, added 2026) run them. Art. 26(c): AKSHI technically administers every ICT system used by state administration bodies under the Council of Ministers. Art. 27(a): AKSHI sets government ICT standards; 27(b): administers ICT projects in all public authorities; 27(c): coordinates foreign funds and donations for ICT projects and *është përgjegjës për procedurat e prokurimit dhe lidhjen e kontratës* (is responsible for the procurement procedures and conclusion of the contract), a procurement role not touched by Law 25/2026 (verifier, 28.12.2026); 27(ë): drafts the National Interoperability Framework. Art. 29(g): AKSHI *jep mendim të detyrueshëm për institucionet publike* (gives a mandatory opinion for public institutions) for the effective implementation and coordination of ICT projects; Art. 29(gj): on request of other public administration institutions, opinion within 20 working days on technical specifications of procurements financed by the state budget, loans or donor grants and on project proposals, donations or material aid. Art. 29(j), added 2026: procurement procedures, including ICT, run under the public procurement and defence/security procurement legislation; letters dh, e, ë of Art. 29 were repealed by Law 25/2026 (their former wording was not read). Art. 42(2): systems serving citizens, business or inter-administration exchange must have business-continuity, disaster-recovery and backup, primary node hosted at the Government Data Centre. Art. 54(1): ICT projects in public administration are designed guaranteeing interoperability through the Government Interoperability Platform. Art. 58(1)-(2): repeals Law 10273/2010 on the electronic document; until new implementing acts are adopted, implementing acts of that law and existing secondary acts in the IT field stay in force insofar as they do not conflict with Law 43/2023 (this is the basis on which VKM 673/2017, VKM 710/2013 and Instruction 2/2013 can survive). Art. 59: in force 15 days after publication in the Official Gazette (law adopted 15.6.2023, promulgated by decree no. 96 of 3.7.2023; publication date not read). Transitional provision of Law 25/2026: procurement procedures begun before its entry into force continue under the law in force when they began, which suggests that the repealed Art. 29 letters concerned procurement (verifier, 28.12.2026; inference, not read in the amending text). The law contains no open-source rule and no duty of comparative assessment of software alternatives."
+    },
+    {
+      "id": "AL-VKM673-2017",
+      "title": "Council of Ministers Decision on the reorganisation of AKSHI (consolidated to 2019)",
+      "citation": "Vendim i Këshillit të Ministrave nr. 673, datë 22.11.2017 'Për riorganizimin e Agjencisë Kombëtare të Shoqërisë së Informacionit', as amended by VKM 36/2018, 448/2018 and 872/2019",
+      "type": "decree",
+      "binding": "binding-central-only",
+      "status": "in-force",
+      "in_force_from": null,
+      "url": "https://akshi.gov.al/wp-content/uploads/2026/12/VKM-Nr.-673-date-22.11.2017-e-ndryshuar-2019.pdf",
+      "official_language": "sq",
+      "consulted": "2026-12-27",
+      "provision": "Point 2: AKSHI represents the State as owner and administers every ICT system and hardware/software infrastructure of budgetary institutions under the Council of Ministers. Point 5(i): AKSHI organises and carries out the centralised procurements and concludes contracts for systems, software and hardware, maintenance and internet/intranet services above the small-value procurement threshold for institutions under the Council of Ministers; 5(k): systems for municipalities on their request. Point 6(c): sets Albanian ICT standards to be followed by the state administration; 6(f): administers the source code of every system as representative of the State as owner; 6(g): decommissions systems; 6(h): gives a mandatory opinion (*mendim të detyrueshëm*) for public institutions on ICT projects; 6(i): AKSHI organises centralised procurement of ICT equipment above the small-value threshold, and institutions send their ICT project and equipment needs for the following year to AKSHI in writing by 30 June; 6(j): opinion on request for other public administration institutions on technical specifications and donor projects within 20 working days; 6(z): for centralised procurement of ICT equipment (*pajisjet TIK*) below the small-value threshold, AKSHI's approval of the technical specifications is required (verifier, 28.12.2026: the rule is limited to equipment in centralised procurement, not a general approval of all ICT specifications). Point 18: institutions hand over to AKSHI one copy of the full documentation of every existing ICT system and infrastructure and the source code (*kodin e burimit*); systems pass to AKSHI's administration and inventory by 30 September 2018; point 19: third-party development/maintenance contracts are adjusted accordingly. Version read is the consolidation to VKM 872/2019; later amendments, and how far the centralised-procurement role in point 5(i)-(j) survives VKM 531/2023 point 13/5 and Law 25/2026, were not verified. Legal basis cited in the decision is still the repealed procurement law 9643/2006."
+    },
+    {
+      "id": "AL-UDH2-2013",
+      "title": "Ministerial Instruction on standardising the drafting of terms of reference for ICT projects in the public administration",
+      "citation": "Udhëzim i Ministrit për Inovacionin dhe Teknologjinë e Informacionit e të Komunikimit nr. 2, datë 2.9.2013 'Për standardizimin e hartimit të termave të referencës për projektet TIK në administratën publike'",
+      "type": "regulation",
+      "binding": "binding-central-only",
+      "status": "in-force",
+      "in_force_from": null,
+      "url": "https://akshi.gov.al/wp-content/uploads/2026/12/udhezim_ministrit_02_date_02_shtator_2013.pdf",
+      "official_language": "sq",
+      "consulted": "2026-12-27",
+      "provision": "Scanned PDF, read page by page as images (no machine text). Point 3: sets principles, requirements and the procedure for drafting and approving terms of reference for new ICT information systems (hardware and software), maintenance of existing systems, and requests to buy ICT hardware. Point 4: applies to central public administration (Prime Minister's office, ministries and their branches, central institutions subordinate to the Prime Minister and line ministers, the prefect's administration). Point 5: independent central institutions, the judiciary and prosecution, state universities, special funds and local government units are recommended to apply it. Point 6: not applicable to systems handling 'state secret' classified information. Point 7(j): *Neutraliteti i teknologjisë*: projects must reflect the principles of technology neutrality. Point 8: terms of reference must (a) identify an 'open system' (*sistem të hapur*) as a minimum standard requirement, (b) include data conversion and database migration, with those costs counted in total project cost, (c) security, (d) backup, business continuity and disaster recovery, (e) secure ownership of the source code and/or the right to buy the source code; ownership of source code, design analysis, source and executable programs of all developed application systems passes to the institution at no extra cost. Point 9: (a) funds for electronic equipment and any other ICT project become effective after confirmation by AKSHI (reference to a 2013 Ministry of Finance budget-implementation instruction); (b) the institution files a request with the documentation of Annex 1, 2 or 3; (c) AKSHI approves or refuses with reasons within 20 working days; (d) re-submission if documentation changes after approval; (e) any extension above 20% of the initial project value is sent for approval; (f) technical specifications approved by AKSHI are binding on the centralised procurement unit and on the requesting institution. Final clause: enters into force on publication in the Official Gazette (*Fletorja Zyrtare*; publication date not verified). Point 10 lists the annexes (not contained in the 6-page PDF): 1 terms of reference for ICT projects, 2 maintenance, 3 hardware purchase request. No market-alternatives or open-source comparison step is prescribed."
+    },
+    {
+      "id": "AL-UDH1-2026",
+      "title": "AKSHI Instruction on standardising the drafting of terms of reference for ICT projects for public authorities / private subjects",
+      "citation": "Udhëzim i Drejtorit të Përgjithshëm të AKSHI-t nr. 1, datë 12.3.2026 'Për standardizimin e hartimit të termave të referencës për projektet TIK për autoritetet publike/subjektet private'",
+      "type": "regulation",
+      "binding": "binding",
+      "status": "in-force",
+      "in_force_from": null,
+      "url": "https://akshi.gov.al/wp-content/uploads/2026/12/udhezim-nr.-1-date-12.03.2026.pdf",
+      "official_language": "sq",
+      "consulted": "2026-12-27",
+      "provision": "Two-page scanned PDF, read as images. Based on Law 43/2023 Arts. 9(2) and 27(a). Point 1: sets basic principles and harmonised standards for drafting terms of reference for maintenance of ICT projects; point 3: principles and basic requirements followed when drafting terms of reference for ICT projects 'according to the attached document' (Annex 2, maintenance of ICT projects, hardware and software); point 4: applies to public authorities and private subjects responsible for providing an electronic service, which must meet government ICT standards before putting systems into operation; point 5: not applicable to systems handling 'state secret' information; published on AKSHI's website. The instruction does not state that it repeals Instruction 2/2013; the relation between the two was not clarified. Its annex text as attached to the instruction was not read."
+    },
+    {
+      "id": "AL-AKSHI-APPROVAL",
+      "title": "AKSHI service page: approval of ICT projects (Miratimi i Projekteve TIK) and Annex 1 terms-of-reference template",
+      "citation": "AKSHI, 'Miratimi i Projekteve TIK' (official service description) and 'Aneksi 1 - Terma reference për projektet TIK' (template)",
+      "type": "guideline",
+      "binding": "binding-central-only",
+      "status": "in-force",
+      "in_force_from": null,
+      "url": "https://akshi.gov.al/sherbimet/miratimi-i-projekteve-tik/",
+      "official_language": "sq",
+      "consulted": "2026-12-27",
+      "provision": "Service page: state administration institutions obtain AKSHI's approval for information-technology projects before starting the procurement (*përpara se të nisin prokurimin*); it covers (i) technical specifications of procurements financed by the state budget, loans or donor grants and (ii) procedures for project proposals, donations or material aid, under VKM 673/2017 and Instruction 2/2013, before continuing with procurement procedures. The page text refers to ICT projects 'below the small-value procurement threshold'. Procedure: the relevant annex is sent in writing, reviewed by AKSHI staff, comments are communicated, and after they are reflected AKSHI approves by official letter; reply time 1 to 20 working days; no fee; no validity limit. Annex 1 template (docx, read): 'current situation' section asks for the existing system's hosting, business-continuity node, backup and availability of source code (*disponueshmëria e kodit burim*); section 7 requires exposure of data through the Government Interoperability Platform; section 10 budget planning; section 12 *Të drejtat e kodit të aplikacionit*: every right over the source code and all documentation of the solution built by the contractor must pass to the contracting authority/beneficiary in electronic and paper form. The template has no section on alternatives considered, reuse of existing public solutions or open-source options."
+    },
+    {
+      "id": "AL-VKM216-2025",
+      "title": "National Interoperability Framework for the Republic of Albania",
+      "citation": "Vendim i Këshillit të Ministrave nr. 216, datë 17.4.2025 'Për miratimin e Kornizës Kombëtare të Ndërveprimit për Republikën e Shqipërisë'",
+      "type": "decree",
+      "binding": "binding",
+      "status": "in-force",
+      "in_force_from": "2025-04-17",
+      "url": "https://akshi.gov.al/wp-content/uploads/2026/12/vendim-2025-04-17-216-2.pdf",
+      "official_language": "sq",
+      "consulted": "2026-12-27",
+      "provision": "Adopted under Law 43/2023 Art. 27(ë); point 2 charges AKSHI, ministries and other public institutions with implementation; in force immediately. The annexed framework follows the European Interoperability Framework and is worded as recommendations, while its introduction states that fulfilling the document *është e detyrueshme për të gjithë ata që organizojnë dhe zbatojnë sisteme TIK* (is mandatory for all who organise and implement ICT systems). Section 2.3 (openness): the administration, as far as possible, may use open-source solutions and contribute to developer communities; Recommendation 3: *Të sigurohet një terren i barabartë për software me burim të hapur dhe të dëshmohet një vlerësim aktiv dhe i paanshëm për përdorimin e tyre, duke marrë parasysh koston totale të zotërimit të zgjidhjes* (ensure a level playing field for open-source software and demonstrate active and fair consideration of its use, taking into account total cost of ownership); Recommendation 4: give preference to open specifications. Section 2.5 (reuse), Recommendation 6: reuse and share solutions and cooperate in developing joint solutions. Section 2.6 (technology neutrality and data portability): focus on functional needs and postpone technology decisions to minimise technological dependence; Recommendation 8: do not impose technology-specific solutions; Recommendation 9: ensure data portability. Section 2.13, Recommendation 19: evaluate effectiveness and efficiency of different interoperability solutions and technology options (user needs, proportionality, cost-benefit). Section 4, Recommendation 36 and following text: when designing or revising services the first step should be an analysis of whether existing services and information sources can be reused; reusable ones should be published for others. Section 4.3.5: catalogues of reusable resources (services, data, software). No sanction, no procedure and no evidence format are attached to these recommendations."
+    },
+    {
+      "id": "AL-L162-2020",
+      "title": "Law on Public Procurement, Arts. 35, 36, 53, 87-88",
+      "citation": "Ligj nr. 162/2020, datë 23.12.2020 'Për prokurimin publik', as amended by Law no. 16/2024 (the cited URL is the original 2020 text; the Law 16/2024 amendments were read from a separate file, AL9; other amendments, if any, not checked)",
+      "type": "statute",
+      "binding": "binding",
+      "status": "in-force",
+      "in_force_from": "2021-03-31",
+      "url": "https://www.app.gov.al/GetData/DownloadDoc?documentId=8031e2e4-710a-4f61-9b15-378aef3f38f9",
+      "official_language": "sq",
+      "consulted": "2026-12-27",
+      "provision": "Footnote to the title: the law is 'partially approximated' (*përafruar pjesërisht*) with Directives 2014/24/EU, 2014/25/EU, 89/665/EEC and 92/13/EEC. Art. 35 *Studimi paraprak i tregut* (preliminary market study; counterpart of Directive Arts. 40-41): before launching a procedure the contracting authority 'may' (*mund*) study the market to prepare the procurement and inform economic operators of its plans and requirements, and may consult experts, independent authorities or market operators, provided competition is not distorted and non-discrimination and transparency are respected (35(1)); any conflict of interest must be strictly avoided (35(2)); details in the procurement rules (35(3)); Art. 35(4), added by Law 16/2024 Art. 12: the market study is carried out in the Electronic Procurement System under Art. 34(11) (automated estimate of contract value from statistical, customs, fiscalisation and past-contract prices, with a request to operators in the system as fallback). Art. 36 (technical specifications; counterpart of Directive Art. 42): 36(1) specifications may state whether transfer of intellectual property rights will be required; 36(2) equal treatment, no obstacles to open competition; 36(3) functional/performance requirements or reference to standards; 36(4) no brand, source, process, trade mark, patent, type or origin unless justified by the subject-matter, exceptionally and with 'or equivalent'; breach of 36(4) is an administrative offence fined ALL 50,000-200,000 (Art. 132(1)(ç)); fines are set in proportion to the estimated contract value, appeal lies to the administrative court (Art. 132(2), (4)). Art. 53: the Council of Ministers may charge an authority to act as central purchasing body. Arts. 87-88: most economically advantageous tender on price or cost, including life-cycle costing. In force 15 days after publication, effects from 31 March 2021; repeals Law 9643/2006. Text read from the Public Procurement Agency's published copy; Law 16/2024 read separately from the same site, the consolidated version was not located."
+    },
+    {
+      "id": "AL-VKM285-2021",
+      "title": "Public Procurement Rules, Art. 13 (preliminary market study)",
+      "citation": "Vendim i Këshillit të Ministrave nr. 285, datë 19.5.2021 'Për miratimin e rregullave të prokurimit publik', as amended by VKM 710/2021, 498/2024 and 545/2024 (consolidated text published by the Public Procurement Agency)",
+      "type": "decree",
+      "binding": "binding",
+      "status": "in-force",
+      "in_force_from": null,
+      "url": "https://www.app.gov.al/GetData/DownloadDoc?documentId=678125de-a76a-431f-ba53-018316b5dcc8",
+      "official_language": "sq",
+      "consulted": "2026-12-27",
+      "provision": "Art. 13: before starting a procedure the authority may study the market to prepare the procurement, update the data used for the budget and forecast registers and inform operators (13(1)); the purpose is a realistic contract value and avoiding failed procedures (13(2)); one or more persons or a working group are charged with the study (13(3)); experts, independent authorities or operators may be consulted in writing or orally, with minutes for oral consultation; consultation should be as inclusive as possible and no preferential information may be given (13(4)); officials involved fill in a conflict-of-interest declaration (13(5)). The market study is price-oriented; nothing software-specific was found by keyword search of the rules."
+    },
+    {
+      "id": "AL-VKM531-2023",
+      "title": "Council of Ministers Decision creating the state-owned central purchasing operator (consolidated), point 13/5",
+      "citation": "Vendim i Këshillit të Ministrave nr. 531, datë 7.9.2023 'Për krijimin e shoqërisë aksionare shtetërore Operatori i Blerjeve të Përqendruara sh.a. ...', as amended by VKM 813/2023, 768/2024, 67/2025, 504/2025 and 266/2026",
+      "type": "decree",
+      "binding": "binding-central-only",
+      "status": "in-force",
+      "in_force_from": null,
+      "url": "https://www.app.gov.al/GetData/DownloadDoc?documentId=99d8397c-5eb2-4b31-badc-fd3d97b80043",
+      "official_language": "sq",
+      "consulted": "2026-12-27",
+      "provision": "Point 5 (as replaced by VKM 504 of 10.9.2025, read separately): the 100% state-owned central purchasing operator is the central purchasing body for centralised procurement of goods, works and services above the small-value threshold on behalf of the Prime Minister's office, ministries and subordinate institutions, unless a Council of Ministers decision provides otherwise. Point 13/3: it reviews the authority's documentation, technical specifications, terms of reference and limit-fund calculation and may require corrections within 10 days. Point 13/4: it standardises technical specifications and prepares catalogues of standards, which are indicative and recommendatory. Point 13/5: for procurement procedures in the field of information technology (systems, software and hardware, maintenance, internet and intranet services) above the small-value threshold, the operator, as central purchasing body, also calculates the estimated procurement value, confirmed by the contracting authority. Point 13/6: negotiated procedures without prior publication under Law 162/2020 Art. 47(1)(c) are run by the authority itself. Which amendment added point 13/5, and from what date ICT procurement moved from AKSHI to the operator, was not established."
+    },
+    {
+      "id": "AL-STD-2027",
+      "title": "AKSHI Instruction approving national ICT standard AKSHI-STD-2027-01 (minimum technical specifications for ICT equipment)",
+      "citation": "Udhëzim i Drejtorit të Përgjithshëm të AKSHI-t nr. 2, datë 15.12.2026 'Për miratimin e standardit TIK kombëtar AKSHI-STD-2027-01 ... dhe të Kartelës së Referimit KR-2027'",
+      "type": "regulation",
+      "binding": "binding-central-only",
+      "status": "in-force",
+      "in_force_from": null,
+      "url": "https://akshi.gov.al/wp-content/uploads/2026/12/Udhezim-Nr.2-date-15.12.2026.pdf",
+      "official_language": "sq",
+      "consulted": "2026-12-27",
+      "provision": "Scanned PDF of 81 pages; only the 3-page instruction and the first pages of the standard were read as images. Point 2: state administration institutions follow the standard when drafting technical specifications for ICT equipment (hardware, Annex A); it applies when a central purchasing body buys for them; for other contracting authorities it is a recommended reference; point 2(ç): the standard does not replace AKSHI's mandatory opinion under Law 43/2023 Art. 29(g) where the purchase is part of an ICT project requiring it; 2(d): for Annex A equipment bought to the standard, the AKSHI opinion under Art. 29(gj)(i) is not needed. Point 3: specifications are minimum requirements; higher levels only with a functional justification documented in the procurement file. Applies to procedures published from 1 January 2027 to 31 December 2028. Section 2 of the standard cites Directive 2014/24/EU Art. 42 as an approximation benchmark ('or equivalent', no brand reference). Point 9: the instruction enters into force on publication on AKSHI's website. Standard section 1.3 excludes data-centre infrastructure (servers, central storage), industrial/operational systems, classified systems and defence/security procurement; section 2 states that the EU acts listed are voluntary technical references, not direct legal obligations. Hardware only; no software rule seen in the pages read. Annexes A-E (including Annex B, model terms of reference) not read."
+    },
+    {
+      "id": "AL-VKM370-2022",
+      "title": "Cross-cutting strategy 'Digital Agenda of Albania' and action plan 2022-2026",
+      "citation": "Vendim i Këshillit të Ministrave nr. 370, datë 1.6.2022 'Për miratimin e strategjisë ndërsektoriale Agjenda digjitale e Shqipërisë dhe të planit të veprimit 2022-2026'",
+      "type": "policy",
+      "binding": "policy",
+      "status": "in-force",
+      "in_force_from": null,
+      "url": "https://akshi.gov.al/wp-content/uploads/2026/12/vendim-2022-06-01-370-Agjenda-Digjitale-e-Shqiperise-22-26-dhe-plani-i-veprimit-1.pdf",
+      "official_language": "sq",
+      "consulted": "2026-12-27",
+      "provision": "Read by keyword search only. The strategy states that the Government will apply a 'cloud first model' and that a policy should be created to use cloud first in all its forms (public, private, hybrid, community), favouring pre-approved, mature, large-scale public cloud providers; hybrid-cloud architecture for government and (action plan) for local government units. No occurrence of open source (*burim të hapur*, 'open source') or of source-code or lock-in terms was found in the extracted text. The strategy period ends in 2026; a successor document was not found."
+    },
+    {
+      "id": "AL-VKM710-2013",
+      "title": "Council of Ministers Decision on backup, business-continuity systems and service-level agreements",
+      "citation": "Vendim i Këshillit të Ministrave nr. 710, datë 21.8.2013, as amended by VKM 755/2016 and 287/2021",
+      "type": "decree",
+      "binding": "binding",
+      "status": "in-force",
+      "in_force_from": null,
+      "url": "https://akshi.gov.al/wp-content/uploads/2026/12/vendim-2013-08-21-710_perditesuar.pdf",
+      "official_language": "sq",
+      "consulted": "2026-12-27",
+      "provision": "Point 1: every institution that has or will develop an IT system serving citizens, business or inter-administration exchange must plan and invest in business-continuity and backup systems; the primary node is hosted at the Government Data Centre and the secondary node at the Business Continuity Centre. Largely restated in Law 43/2023 Arts. 9 and 42."
+    },
+    {
+      "id": "AL-KLSH-2016",
+      "title": "Supreme State Audit notice on the audit of AKSHI (legality and financial regularity, 2014-2015)",
+      "citation": "Kontrolli i Lartë i Shtetit, 'Njoftim mbi auditimin e ushtruar në Agjencinë Kombëtare të Shoqërisë së Informacionit' (decisions of the KLSH Chair no. 84 of 30.6.2016 and no. 129 of 30.9.2016)",
+      "type": "audit",
+      "binding": "soft-law",
+      "status": "in-force",
+      "in_force_from": null,
+      "url": "https://klsh.org.al/wp-content/uploads/2025/02/Mbi-Auditimin-e-Ushtruar-ne-Agjencine-Kombetare-te-Shoqerise-se-Informacionit.pdf",
+      "official_language": "sq",
+      "consulted": "2026-12-27",
+      "provision": "Finding 13 (read): for 2014-2015, 78 procurement objects worth about ALL 2.29 billion; in assessing the ICT standards for the state administration for 2014 and 2015, AKSHI did not refer to any international standard when approving technical specifications; there was no procedure or regulation on approving the standards, no record of meetings, and approval was described as a repeated formality. Recommendation: AKSHI to draw up a regulation with the procedures and methodologies used for ICT technical specifications for the state administration, defining all elements analysed before each approval and the documentation kept. Other findings (located by keyword, not read in full) concern negotiated procedures without prior publication and market studies for limit-fund calculation. The audit predates VKM 673/2017."
+    },
+    {
+      "id": "AL-KLSH-2023",
+      "title": "Supreme State Audit performance audit 'Performance of the provision of online services'",
+      "citation": "Kontrolli i Lartë i Shtetit, Raport përfundimtar auditimi performance 'Performanca e ofrimit të shërbimeve online', Tirana 2023",
+      "type": "audit",
+      "binding": "soft-law",
+      "status": "in-force",
+      "in_force_from": null,
+      "url": "https://klsh.org.al/wp-content/uploads/2025/02/Raport-perfundimtar-auditimi-Performanca-e-ofrimit-te-sherbimeve-online.pdf",
+      "official_language": "sq",
+      "consulted": "2026-12-27",
+      "provision": "Passage read (section on transfer of systems): in October 2023, more than five years after the 30 September 2018 deadline of VKM 673/2017 point 18, the ICT infrastructure of several bodies had still not passed to AKSHI's administration and inventory; three systems of the tax administration were not taken over 'because their source code was not handed over' (*pasi nuk është dorëzuar kodi burim i tyre*); the report notes the same finding was raised in earlier audits. Rest of the 48-page report not read."
+    }
+  ],
+  "analysis": {
+    "scope_and_addressees": "Law 43/2023 applies to 'public authorities' and private subjects providing public services electronically; 'public authority' is defined by reference to the law on the right to information (not read), and Art. 2(dh) mentions state administration institutions at central and local level. The mandatory AKSHI opinion of Art. 29(g) is addressed to 'public institutions' without a threshold. Pre-2023 secondary acts in the IT field (VKM 673/2017, VKM 710/2013, Instruction 2/2013) remain in force only insofar as they do not conflict with Law 43/2023 (Art. 58(2)). The approval procedure of Instruction 2/2013 binds the central administration (Prime Minister's office, ministries, subordinate central institutions, prefects) and is only recommended to independent institutions, the judiciary, state universities and local government units; systems handling 'state secret' information are excluded. VKM 673/2017 covers institutions and bodies of the state administration under the Council of Ministers; other public bodies get AKSHI's opinion on request.\n\nProcurement law (Law 162/2020) applies to all contracting authorities and entities. Centralised purchasing through the state-owned central purchasing operator covers the Prime Minister's office, ministries and subordinate institutions above the small-value threshold, expressly including ICT systems, software, hardware and maintenance (VKM 531/2023 point 13/5). The small-value threshold itself (VKM 291/2024 as amended in 2026) was not read.",
+    "core_obligation": "Before procuring, a central-administration institution drafts terms of reference on AKSHI's templates (Annex 1 new ICT project, Annex 2 maintenance, Annex 3 hardware) and sends them to AKSHI, which approves or refuses with reasons within 20 working days; changes after approval and extensions above 20% of project value go back for approval; the approved technical specifications are binding on the purchasing unit and on the institution (Instruction 2/2013 point 9; AKSHI service page). Institutions also report their ICT needs for the following year to AKSHI by 30 June (VKM 673/2017 point 6(i)).\n\nThe content AKSHI checks is standards-based, not comparative: technology neutrality, an 'open system' as minimum requirement, data migration costs inside total project cost, security, continuity, hosting in the Government Data Centre, interoperability through the government platform, and ownership of source code and documentation passing to the institution at no extra cost (Instruction 2/2013 points 7-8; Annex 1 section 12; Law 43/2023 Arts. 9, 42, 54). A step asking the buyer to compare reuse, open-source and proprietary options is not identified in the instruction or the template.\n\nThe National Interoperability Framework (VKM 216/2025) says such a step should exist: reuse analysis first, active and fair consideration of open source with total cost of ownership, evaluation of different technology options. It does not say how or where the buyer documents it.",
+    "binding_force": "Statute and Council of Ministers decisions are binding. The AKSHI opinion is called mandatory in Law 43/2023 Art. 29(g) and VKM 673/2017 point 6(h); the instruction makes AKSHI-approved specifications binding. No sanction for procuring without the opinion was found in the texts read (the administrative fine of Law 43/2023 Art. 55 concerns only the duty to keep a copy of data in Albania). A 2013 budget-implementation instruction of the Ministry of Finance, cited in Instruction 2/2013 point 9(a), made funds for ICT projects effective only after AKSHI confirmation; whether current annual budget instructions repeat this was not checked.\n\nThe National Interoperability Framework is approved by decision and its introduction calls compliance mandatory, but its operative content is a list of recommendations without procedure, evidence or sanction; in practice it works as soft law. The Digital Agenda 2022-2026 is policy.",
+    "justification_and_exceptions": "Not a comply-or-explain regime. Exceptions found: classified 'state secret' systems (Instruction 2/2013 point 6; Instruction 1/2026 point 5); defence and security procurement follows its own law (Law 43/2023 Art. 29(j)). For standard hardware bought to the AKSHI 2027 standard, the AKSHI opinion on specifications is not needed; higher specifications need a functional justification documented in the procurement file (Instruction 2/2026 points 2-3). In procurement law, brand or source references in technical specifications are allowed only exceptionally and with 'or equivalent' (Law 162/2020 Art. 36(4)). What a valid justification for departing from the interoperability recommendations would contain is not identified.",
+    "oversight_and_enforcement": "AKSHI is both regulator and operator: it sets standards, gives the opinion, administers systems and source code, and under VKM 673/2017 point 5(i) ran centralised ICT procurement (current status unverified, see open questions). Law 162/2020 provides administrative fines for breaches such as brand-specific technical specifications (ALL 50,000-200,000); which body imposes them, and the complaint practice of the Public Procurement Commission, were not read. The Supreme State Audit (KLSH) audits AKSHI and IT systems of institutions: in 2016 it found that AKSHI approved technical specifications without reference to international standards, without any procedure and without records, and recommended a written methodology; in 2023 it found that systems had still not been transferred to AKSHI five years after the deadline, three of them because their source code had not been handed over.\n\nCase law on these rules was not identified (courts and the Public Procurement Commission were not searched).",
+    "interplay_with_procurement_law": "Law 162/2020 declares itself partially approximated to Directive 2014/24/EU. Art. 35 (*studimi paraprak i tregut*) merges Directive Arts. 40 and 41: the market study is optional ('may'), aimed at preparing the procurement and informing operators, with consultation of experts, authorities or operators allowed if competition is not distorted; no separate provision on prior involvement of candidates (Directive Art. 41) was found by keyword search; the nearest rules are Art. 35(1)-(2) (no distortion of competition, strict avoidance of conflicts of interest) and the general conflict-of-interest rules (research gap, not a finding of absence). Since Law 16/2024 the market study runs inside the Electronic Procurement System and is tied to the automated calculation of the contract value (Art. 34(11), 35(4)); the procurement rules (VKM 285/2021 Art. 13) confirm that its purpose is a realistic contract value. It is a price tool, not an alternatives analysis.\n\nArt. 36 follows Directive Art. 42 (functional requirements or standards, 'or equivalent', no brands) and allows specifications to require transfer of intellectual property rights, which is the procurement-law hook for the source-code clause of the AKSHI template. Arts. 87-88 allow life-cycle costing. The AKSHI approval sits before the procedure; the central purchasing operator then reviews specifications and, for ICT, calculates the estimated value.",
+    "regional_and_local_level": "Albania is a unitary state; no sub-national rules on software acquisition were identified, and municipal acts were not searched. Law 43/2023 and the National Interoperability Framework apply to local government as public authorities; Instruction 2/2013 is only recommended to local government units; AKSHI builds and maintains systems for municipalities at their request (VKM 673/2017 point 5(k)); the Digital Agenda action plan lists hybrid cloud for local government units.",
+    "practice_and_evidence": "Evidence of application is thin and mostly from audits. The approval procedure exists as an AKSHI service with published templates. AKSHI's site lists a register of certified software producers/maintainers which is shown as empty ('Regjistri është bosh'). No public catalogue of reusable government software or source-code repository was found; the 'catalogues' of the interoperability framework are described, not shown to exist. No published AKSHI opinions or assessments were found. The KLSH findings show that the source-code clause is not always enforced on delivery. Absence of evidence here is a research gap, not a finding that the rules are not applied."
+  },
+  "open_questions": [
+    "Official gazette: qbz.gov.al (Qendra e Botimeve Zyrtare) serves a JavaScript application; curl on https://qbz.gov.al/eli/ligj/2020/12/23/162 returned only the empty shell (HTTP 200, 1.5 kB) and no headless browser was allowed. All texts were therefore read from the copies published by AKSHI and the Public Procurement Agency (official bodies, but not the gazette). Re-read the gazette versions and fill in_force_from for Law 43/2023, VKM 673/2017, VKM 285/2021, VKM 531/2023 and the instructions.",
+    "Law 25/2026 of 20.2.2026 amending Law 43/2023: amending text not read. It repealed Art. 29 letters dh, e, ë and added Art. 29(j); confirm whether the repealed letters were AKSHI's centralised ICT procurement powers and from when ICT procurement moved to the central purchasing operator (VKM 531/2023 point 13/5; VKM 266/2026 not read). Lead: the consolidated text carries a transitional provision of Law 25/2026 keeping procurement procedures already begun under the earlier law, which points to a procurement competence being removed; Art. 27(c) (AKSHI responsible for procurement and contract for donor/foreign-funded ICT projects) was not repealed.",
+    "VKM 673/2017: only the consolidation to VKM 872/2019 was read. Check later amendments and whether points 5(i)-(j) and 6(z) are still in force after Law 43/2023, Law 25/2026 and VKM 531/2023.",
+    "AKSHI's service page says approval is required for ICT projects 'below the small-value procurement threshold', which does not match Instruction 2/2013 (no threshold). Clarify the current scope of the pre-procurement approval and the threshold values (VKM 291/2024 as amended by VKM 331/2026, not read).",
+    "Relation between Instruction 2/2013 and AKSHI Instruction 1/2026 (the latter refers only to Annex 2, maintenance): is the 2013 instruction still the basis for new systems? Annexes 2 and 3 were not read.",
+    "Scanned sources (Instruction 2/2013, Instruction 1/2026, Instruction 2/2026) were read as page images by the agent, without OCR; quotations from them should be re-checked by a human reader. Instruction 2/2026: pages 6-81 not read.",
+    "National Interoperability Framework: is there an implementing act, checklist or AKSHI procedure that turns Recommendations 3, 4, 6, 19 and 36 into a documented step of the ICT-project approval? None found.",
+    "Annual budget-implementation instructions of the Ministry of Finance: do they still condition ICT funds on AKSHI confirmation? Not checked.",
+    "Law 162/2020 Arts. 35-36 were read; the equivalents of Directive Arts. 67-68 were read only through keyword hits (Arts. 87-88). A consolidated text after Law 16/2024 was not located on app.gov.al.",
+    "KLSH: only two reports were opened and read by keyword; IT audits of other institutions (tax administration 2023, cybersecurity 2025, universities) and the full AKSHI audit report were not read. Public Procurement Commission decisions on ICT tenders and court decisions were not searched.",
+    "Cybersecurity law and cloud rules: the cybersecurity law of 2024 and any binding government cloud policy after the Digital Agenda 2022-2026 were not read; the Digital Agenda was read by keyword only and its successor was not found.",
+    "European Commission enlargement report (chapter 5 public procurement, chapter 10 digital) not opened; it would be a secondary source on the degree of alignment with Directive 2014/24/EU.",
+    "Law 10325/2010 on state databases and VKM 945/2012 (cited in the terms-of-reference template) not read."
+  ],
+  "confidence": "medium",
+  "sources": [],
+  "new_sources": [
+    {
+      "id": "AL1",
+      "type": "Legislation",
+      "title": "Ligj nr. 43/2023 'Për qeverisjen elektronike', consolidated (AKSHI)",
+      "url": "https://akshi.gov.al/wp-content/uploads/2026/11/ligj-43-2023-Per-qeverisjen-elektronike-i-perditesuar.pdf",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "AL2",
+      "type": "Legislation",
+      "title": "VKM nr. 673, datë 22.11.2017 'Për riorganizimin e AKSHI-t', consolidated to 2019 (AKSHI)",
+      "url": "https://akshi.gov.al/wp-content/uploads/2026/12/VKM-Nr.-673-date-22.11.2017-e-ndryshuar-2019.pdf",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "AL3",
+      "type": "Legislation",
+      "title": "Udhëzim nr. 2, datë 2.9.2013 'Për standardizimin e hartimit të termave të referencës për projektet TIK në administratën publike' (AKSHI, scanned)",
+      "url": "https://akshi.gov.al/wp-content/uploads/2026/12/udhezim_ministrit_02_date_02_shtator_2013.pdf",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "AL4",
+      "type": "Legislation",
+      "title": "Udhëzim nr. 1, datë 12.3.2026 of the AKSHI director general on terms of reference for ICT projects (AKSHI, scanned)",
+      "url": "https://akshi.gov.al/wp-content/uploads/2026/12/udhezim-nr.-1-date-12.03.2026.pdf",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "AL5",
+      "type": "Guidance",
+      "title": "AKSHI, 'Miratimi i Projekteve TIK' (approval of ICT projects before procurement)",
+      "url": "https://akshi.gov.al/sherbimet/miratimi-i-projekteve-tik/",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "AL6",
+      "type": "Guidance",
+      "title": "AKSHI, Aneksi 1 - Terma reference për projektet TIK (template)",
+      "url": "https://akshi.gov.al/wp-content/uploads/2026/12/ANEKSI-1-%E2%80%93-TERMA-REFERENCE-PER-PROJEKTET-TIK-3.docx",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "AL7",
+      "type": "Legislation",
+      "title": "VKM nr. 216, datë 17.4.2025, Korniza Kombëtare e Ndërveprimit (AKSHI)",
+      "url": "https://akshi.gov.al/wp-content/uploads/2026/12/vendim-2025-04-17-216-2.pdf",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "AL8",
+      "type": "Legislation",
+      "title": "Ligj nr. 162/2020 'Për prokurimin publik' (Agjencia e Prokurimit Publik)",
+      "url": "https://www.app.gov.al/GetData/DownloadDoc?documentId=8031e2e4-710a-4f61-9b15-378aef3f38f9",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "AL9",
+      "type": "Legislation",
+      "title": "Ligj nr. 16/2024 amending Law 162/2020 (Agjencia e Prokurimit Publik)",
+      "url": "https://www.app.gov.al/GetData/DownloadDoc?documentId=95e50ea4-1d42-48ee-a9b4-92c63266be97",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "AL10",
+      "type": "Legislation",
+      "title": "VKM nr. 285, datë 19.5.2021, Rregullat e prokurimit publik, consolidated (Agjencia e Prokurimit Publik)",
+      "url": "https://www.app.gov.al/GetData/DownloadDoc?documentId=678125de-a76a-431f-ba53-018316b5dcc8",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "AL11",
+      "type": "Legislation",
+      "title": "VKM nr. 531, datë 7.9.2023, Operatori i Blerjeve të Përqendruara sh.a., consolidated (Agjencia e Prokurimit Publik)",
+      "url": "https://www.app.gov.al/GetData/DownloadDoc?documentId=99d8397c-5eb2-4b31-badc-fd3d97b80043",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "AL12",
+      "type": "Legislation",
+      "title": "VKM nr. 504, datë 10.9.2025 amending VKM 531/2023 (Agjencia e Prokurimit Publik)",
+      "url": "https://www.app.gov.al/GetData/DownloadDoc?documentId=fd22b3bb-d51a-4e13-a2bb-561ee614ca71",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "AL13",
+      "type": "Legislation",
+      "title": "Udhëzim nr. 2, datë 15.12.2026, standardi TIK kombëtar AKSHI-STD-2027-01 (AKSHI, scanned)",
+      "url": "https://akshi.gov.al/wp-content/uploads/2026/12/Udhezim-Nr.2-date-15.12.2026.pdf",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "AL14",
+      "type": "Policy",
+      "title": "VKM nr. 370, datë 1.6.2022, Agjenda Digjitale e Shqipërisë 2022-2026 (AKSHI)",
+      "url": "https://akshi.gov.al/wp-content/uploads/2026/12/vendim-2022-06-01-370-Agjenda-Digjitale-e-Shqiperise-22-26-dhe-plani-i-veprimit-1.pdf",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "AL15",
+      "type": "Legislation",
+      "title": "VKM nr. 710, datë 21.8.2013, backup and business-continuity systems, consolidated (AKSHI)",
+      "url": "https://akshi.gov.al/wp-content/uploads/2026/12/vendim-2013-08-21-710_perditesuar.pdf",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "AL16",
+      "type": "Audit",
+      "title": "Kontrolli i Lartë i Shtetit, notice on the audit of AKSHI 2014-2015 (2016)",
+      "url": "https://klsh.org.al/wp-content/uploads/2025/02/Mbi-Auditimin-e-Ushtruar-ne-Agjencine-Kombetare-te-Shoqerise-se-Informacionit.pdf",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "AL17",
+      "type": "Audit",
+      "title": "Kontrolli i Lartë i Shtetit, performance audit 'Performanca e ofrimit të shërbimeve online' (2023)",
+      "url": "https://klsh.org.al/wp-content/uploads/2025/02/Raport-perfundimtar-auditimi-Performanca-e-ofrimit-te-sherbimeve-online.pdf",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "AL18",
+      "type": "Portal",
+      "title": "AKSHI, Legjislacioni (list of 47 laws, decisions, orders and instructions)",
+      "url": "https://akshi.gov.al/category/legjislacioni/",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "AL19",
+      "type": "Portal",
+      "title": "Agjencia e Prokurimit Publik, legislation pages (law and Council of Ministers decisions)",
+      "url": "https://www.app.gov.al/legjislacioni/prokurimi-publik/vkm/",
+      "consulted": "2026-12-27"
+    }
+  ]
+}

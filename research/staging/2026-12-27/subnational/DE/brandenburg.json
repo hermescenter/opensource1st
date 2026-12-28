@@ -1,0 +1,297 @@
+{
+ "country": "DE",
+ "unit": "Brandenburg",
+ "consulted": "2026-12-27",
+ "instruments": [
+  {
+   "id": "DE-BB-SAGA-DEBB",
+   "title": "IT-Standards Land Brandenburg (SAGA-Modul Standards, Version de.bb 5.5.0), Anlage 2 zur IT-Standardisierungsrichtlinie",
+   "citation": "Runderlass der Landesregierung Az. 1793/04 of 15 June 2004, Fortschreibung durch Beschluss des RIO-Ausschusses of 20 March 2024 (ABl. 2024 Nr. 16 S. 274)",
+   "type": "guideline",
+   "binding": "binding-central-only",
+   "status": "in-force",
+   "in_force_from": "2024-03-20",
+   "url": "https://bravors.brandenburg.de/sixcms/media.php/66/Anlage%202.240664.pdf",
+   "official_language": "de",
+   "consulted": "2026-12-27",
+   "provision": "Catalogue of specifications and products with which the IT systems of the Landesverwaltung 'realisiert werden müssen', classified as 'Verbindlich', 'Empfohlen', 'Beobachtet', 'Bestandsgeschützt' (plus 'Vorgeschlagen', 'Verworfen'). Section 1.1: 'Verbindlich' standards 'MÜSSEN also bei der Einführung eines neuen IT-Systems jeder Alternative vorgezogen werden. Abweichungen ... sind deshalb nicht zugelassen'; 'Über Ausnahmen entscheidet die IT-Leitstelle'; from 'Empfohlen' standards one 'KANN in begründeten Ausnahmen' deviate. Section 2.2 Wirtschaftlichkeitsbetrachtungen: 'Verbindliche Spezifikation: WiBe 5.0 Kriterienkatalog' - 'Für Wirtschaftlichkeitsbetrachtungen MUSS der Kriterienkatalog des WiBe-Fachkonzeptes 5.0 genutzt werden'; B.5: the federal WiBe Kalkulator 'SOLL' be used. Open source appears only as observed alternative, not as preference: for the client operating system, the office suite (7.5) and the groupware client (7.6) a named proprietary product is the 'Verbindliche Implementation', while 'OpenSource als Alternative' is a 'Beobachtete (Client-)Implementation' ('Es soll hierbei OpenDesk in der von der ZenDiS GmbH veröffentlichten Version beobachtet werden'; an open-source office suite is 'beobachtet'). Document formats: OOXML is 'Verbindliche Spezifikation', Open Document Format (ODF) 'Empfohlene Spezifikation'. A.1 (E-Government-Basiskomponenten): 'Zur Stärkung des vom IT-Planungsrat beschlossenen Nachnutzungsmodells „Einer für Alle“ (EfA-Prinzip) ... SOLL auf die Verwendung von Open Source-Lizenzen für im Land zu entwickelnde Software geachtet werden' - the only open-licensing rule found, a 'SOLL' limited to software developed in the Land for OZG/EfA and base components. The date in in_force_from is the date of the RIO-Ausschuss decision; under no. 5 of the Richtlinie new standards apply from publication in the intranet of the Landesregierung, a date not visible from outside.",
+   "level": "region",
+   "unit": "Brandenburg",
+   "verified": {
+    "date": "2026-12-28",
+    "verdict": "confirmed",
+    "note": "Re-read from the 27/12 download of the PDF: Az 1793/04 of 15.6.2004, RIO-Ausschuss decision 20.3.2024, version de.bb 5.5.0; quotes in 1.1, 2.2, 7.1, 7.4-7.6, A.1, B.5, OOXML/ODF checked. OpenDesk is observed under 7.1 only; 7.5 observed is LibreOffice, 7.4/7.6 generic open source. Intranet publication date not verifiable."
+   }
+  },
+  {
+   "id": "DE-BB-IT-STDRL",
+   "title": "Richtlinie über die Anwendung der IT-Strategie und von IT-Standards in der Landesverwaltung Brandenburg (IT-Standardisierungsrichtlinie)",
+   "citation": "Richtlinie of 15 June 2004 (ABl. 2004 Nr. 30 S. 566), zuletzt geändert durch Bekanntmachung des Ausschusses der Ressort Information Officer of 20 March 2024 (ABl. 2024 Nr. 16 S. 274)",
+   "type": "guideline",
+   "binding": "binding-central-only",
+   "status": "in-force",
+   "in_force_from": null,
+   "url": "https://bravors.brandenburg.de/verwaltungsvorschriften/it_standardisierungsrichtlinie",
+   "official_language": "de",
+   "consulted": "2026-12-27",
+   "provision": "Issued by the Landesregierung on the basis of § 9 Abs. 2 VerwModG. No. 1: applies to 'die Staatskanzlei, die Landesministerien und die ihnen nachgeordneten Behörden, Einrichtungen und Landesbetriebe' (not municipalities); inter-Länder IT-Verbünde are exempt; deviation allowed 'in begründeten Einzelfällen ... wenn zur Aufgabenerfüllung notwendige Funktionalitäten anders nicht oder nur mit unverhältnismäßig hohem Aufwand oder Kosten zur Verfügung gestellt werden können'. No. 3: 'Die IT-Strategie legt verbindlich den Rahmen für den weiteren Ausbau der Informationstechnik in der Landesverwaltung fest' and is 'Bestandteil dieser Richtlinie' (Anlage 1). No. 4: cross-departmental IT-Standards (Anlage 2) aim at Wirtschaftlichkeit, security and unification. No. 5: standards 'sind jährlich fortzuschreiben' and apply from publication in the government intranet. No. 6: enters into force on publication in the Amtsblatt (exact day not shown on the page, hence in_force_from null).",
+   "level": "region",
+   "unit": "Brandenburg",
+   "verified": {
+    "date": "2026-12-28",
+    "verdict": "confirmed",
+    "note": "BRAVORS text matches: Richtlinie 15.6.2004 (ABl. Nr. 30 S. 566), amended by RIO decision 20.3.2024 (ABl. Nr. 16 S. 274); nos. 1, 3, 4, 5, 6 as claimed. Legal basis VerwModG not re-checked."
+   }
+  },
+  {
+   "id": "DE-BB-IT-STRAT-2004",
+   "title": "IT-Strategie 2004 bis 2008, Anlage 1 zur IT-Standardisierungsrichtlinie",
+   "citation": "Anlage 1 to the IT-Standardisierungsrichtlinie of 15 June 2004 (ABl. 2004 Nr. 30 S. 566)",
+   "type": "policy",
+   "binding": "binding-central-only",
+   "status": "in-force",
+   "in_force_from": "2004-06-15",
+   "url": "https://bravors.brandenburg.de/sixcms/media.php/66/Anlage%201.231847.pdf",
+   "official_language": "de",
+   "consulted": "2026-12-27",
+   "provision": "Still shown as annex of the 'Aktuelle Fassung' of the Richtlinie in BRAVORS although its planning horizon was 2004-2008 (current practical validity is an open question; in_force_from is the date of the Richtlinie, not a verified entry-into-force day). Section 4.3: 'Standards sollen möglichst offen, hersteller- und produktneutral sein. Grundsätzlich soll die Festlegung von Standards auf der Ebene offener Protokolle, Schnittstellen und Austauschformate stattfinden. Ist eine Standardisierung nur auf der Ebene von Produkten ... möglich, sind Open Source Produkte gleichberechtigt zu betrachten.' Section 4.3.3: 'Die Strategie der Landesregierung sieht im gleichberechtigten Einsatz von Open Source Software (OSS) neben Closed Source Software (CSS) einen neuen zielführenden Ansatz, Lizenz- und Betriebskosten zu senken, den Wettbewerb zu beleben und bestehende Abhängigkeiten zurückzuführen. Daher unterstützt die Landesregierung den Einsatz von Open Source Software, soweit dies wirtschaftlich und inhaltlich sinnvoll ist'; a 'Feldversuch' must precede any new product-level standard. Section 4.3.2: when concrete products are chosen as standard, 'Wirtschaftlichkeitsbetrachtungen aus Sicht der gesamten Landesverwaltung' are to be carried out. Section 4.2.4: Wirtschaftlichkeitsuntersuchungen follow the Landeshaushaltsordnung, valued 'aus der Sicht der Landesverwaltung als Ganzes'. Database chapter, migration rule 3: 'Bei der Neueinführung von Fach- oder Querschnittsverfahren ist vorrangig zu prüfen, ob ein Open Source Datenbanksystem eingesetzt werden kann. Scheidet dies aus, ist das vom zentralen IT-Dienstleister präferierte DBMS einzusetzen.' Office/groupware chapter: open-source solutions 'sind ... zu betrachten' alongside commercial ones; exchange formats are to take open-source office applications into account. Character: equal treatment ('gleichberechtigt') plus a check-first rule for databases, not a general open-source priority.",
+   "level": "region",
+   "unit": "Brandenburg",
+   "verified": {
+    "date": "2026-12-28",
+    "verdict": "confirmed",
+    "note": "Anlage 1 text: sections 4.3, 4.3.3, 4.2.4, database rule 3 (line 942) and horizon 2004-2008 verified. Current practical validity stays an open question."
+   }
+  },
+  {
+   "id": "DE-BB-EGOV-IT-ORGRL",
+   "title": "Richtlinie für die Organisation des E-Government und des Einsatzes der Informationstechnik in der Landesverwaltung Brandenburg (E-Government- und IT-Organisationsrichtlinie)",
+   "citation": "Richtlinie of 8 December 2020 (ABl. 2021 Nr. 1 S. 4)",
+   "type": "guideline",
+   "binding": "binding-central-only",
+   "status": "in-force",
+   "in_force_from": "2021-01-01",
+   "url": "https://bravors.brandenburg.de/verwaltungsvorschriften/e_gov_it_2020",
+   "official_language": "de",
+   "consulted": "2026-12-27",
+   "provision": "No. 1: applies to Staatskanzlei, Landesministerien and subordinate authorities, Einrichtungen and Landesbetriebe (with the exclusions of § 1 Abs. 2 and 3 BbgEGovG and the allgemeine untere Landesbehörden); BbgEGovG and its ordinances prevail. No. 3.1: each ministry appoints a Ressort Information Officer (RIO), to be involved early in IT planning. No. 3.2.2: the RIO-Ausschuss takes 'Beschlüsse über die IT-Standards der Landesverwaltung'; 'Ausnahmen von den IT-Standards bedürfen der Zustimmung der für E-Government zuständigen obersten Landesbehörde'; it also decides the details of the 'Kontrahierungszwang zwischen der Landesverwaltung und dem ZIT-BB', exceptions to which likewise need the consent of that ministry. No. 4: 'Der ZIT-BB ist der zentrale IT-Dienstleister für die Landesverwaltung ... Dem Kontrahierungszwang zwischen Landesverwaltung und ZIT-BB ist Rechnung zu tragen.' No. 5: in force 1 January 2021, replaces the Richtlinie of 8 December 2015 (ABl. S. 1335), to be evaluated within five years. No software-selection criterion (open source, reuse, lock-in) in the text.",
+   "level": "region",
+   "unit": "Brandenburg",
+   "verified": {
+    "date": "2026-12-28",
+    "verdict": "confirmed",
+    "note": "Text of 8.12.2020 (ABl. 2021 Nr. 1 S. 4): nos. 1, 3.1, 3.2.2, 4, 5 verified incl. in force 1.1.2021, replaces 2015 directive, five-year evaluation."
+   }
+  },
+  {
+   "id": "DE-BB-ZIT-BB",
+   "title": "Erlass zur Errichtung des Landesbetriebes „Brandenburgischer IT-Dienstleister“ (ZIT-BB) mit Betriebsanweisung",
+   "citation": "Erlass des Ministeriums des Innern of 15 December 2008 (ABl. 2008 Nr. 52 S. 2907), zuletzt geändert durch Erlass des MIK of 25 November 2020 (ABl. 2020 Nr. 50 S. 1243); Betriebsanweisung as Anlage",
+   "type": "decree",
+   "binding": "binding-central-only",
+   "status": "in-force",
+   "in_force_from": "2009-01-01",
+   "url": "https://bravors.brandenburg.de/verwaltungsvorschriften/zit_bb_2009",
+   "official_language": "de",
+   "consulted": "2026-12-27",
+   "provision": "Establishes the in-house IT provider as a Landesbetrieb (legal basis § 14 Abs. 2 Landesorganisationsgesetz). Betriebsanweisung (annex, https://bravors.brandenburg.de/sixcms/media.php/66/Anlage%20Errichtungserlass%20%C3%84nderung2020.pdf): § 2 Abs. 1: 'Der ZIT-BB ist zentraler IT-Dienstleister für die unmittelbare Landesverwaltung'; may serve third parties, in particular Gemeinden and Gemeindeverbände. § 2 Abs. 2: operates the Landesrechenzentren and the Landesverwaltungsnetz 'unter Beachtung der allgemein und innerhalb der Landesverwaltung anerkannten IT-Standards'. § 3 Abs. 1: 'Bei der Erfüllung seiner Aufgaben wählt der ZIT-BB das für das Land wirtschaftlichste Verfahren. Er befolgt dabei ... die Verwaltungsvorschriften im Bereich der Informationstechnik und des E-Government, und beachtet die Beschlüsse des RIO-Ausschusses.' § 3 Abs. 2: observes developments, 'erprobt neue Techniken und Lösungen'. § 3 Abs. 3: procurement 'grundsätzlich über die Zentralstelle für Beschaffung beim Zentraldienst der Polizei'. Supervisory approval is required for procurement and maintenance of hardware and software above 30 000 Euro (list item h). No open-source, reuse or exit clause. Since February 2025 the Landesbetrieb is assigned to the Ministerium der Justiz und für Digitalisierung (ministry press release 50/2025); the decree text in BRAVORS still names the interior ministry.",
+   "level": "region",
+   "unit": "Brandenburg",
+   "verified": {
+    "date": "2026-12-28",
+    "verdict": "confirmed",
+    "note": "Errichtungserlass 15.12.2008 (ABl. Nr. 52 S. 2907), amended 25.11.2020 (ABl. Nr. 50 S. 1243); Betriebsanweisung section 3 (1)-(3) and 30 000 Euro item h verified; press release 50/2025 (15.10.2025) states assignment to the justice/digital ministry since February 2025."
+   }
+  },
+  {
+   "id": "DE-BB-EGOVG",
+   "title": "Gesetz über die elektronische Verwaltung im Land Brandenburg (Brandenburgisches E-Government-Gesetz - BbgEGovG), §§ 1, 8, 11, 12, 14, 15",
+   "citation": "Gesetz of 23 November 2018 (GVBl. I Nr. 28), zuletzt geändert durch Gesetz of 8 December 2026 (GVBl. I Nr. 36); further amendment by Art. 5 of the Act of 26 November 2026 (GVBl. I Nr. 32 S. 3) effective 1 January 2027 (wording of § 9 Abs. 3 only)",
+   "type": "statute",
+   "binding": "binding",
+   "status": "in-force",
+   "in_force_from": null,
+   "url": "https://bravors.brandenburg.de/gesetze/bbgegovg",
+   "official_language": "de",
+   "consulted": "2026-12-27",
+   "provision": "Contains no provision on open source, source-code publication, software reuse or lock-in (full text searched for 'Open Source', 'quelloffen', 'Souveränität', 'Nachnutzung': only Open Data in § 4a). Relevant software-related rules: § 1 Abs. 1 scope: Behörden des Landes, Gemeinden, Ämter, Gemeindeverbände and other public-law bodies under Land supervision; § 1 Abs. 4: the federal EGovG applies 'nur beim Vollzug von Bundesrecht im Auftrag des Bundes'. § 8: Land authorities 'sollen' document, analyse and optimise processes 'vor Einführung der informationstechnischen Systeme'. § 11 Abs. 1: Land authorities use the common 'IT-Basiskomponenten' provided by the Land (list of eleven, e.g. Landesverwaltungsnetz, elektronische Vergabeplattform, Landesserviceportal, Landesmetadatenportal); § 11 Abs. 2: the Landesregierung regulates details by ordinance; further components are to be set up where the Land is bound by EU, federal or treaty law to provide electronic procedures or IT standards and development and operation 'wirtschaftlich ist'; § 11 Abs. 3: set-up and operation by the Brandenburgischer IT-Dienstleister, who may use third parties. § 12: 'Vom IT-Planungsrat verbindlich beschlossene fachunabhängige und fachübergreifende IT-Interoperabilitäts- oder IT-Sicherheitsstandards ... sind ... einzuhalten' by Land and municipal authorities in the IT systems they use. § 14 Abs. 1-2: Land and municipalities cooperate 'mit dem Ziel einheitlicher Infrastrukturen und Standards', may make IT-Basiskomponenten available to each other, and the Land offers its components to municipalities 'zur kostenfreien Mitnutzung' (the only statutory reuse mechanism found; it concerns shared services, not source code). § 15: IT-Rat of Land and municipalities, competent inter alia for interoperability and security standards where the IT-Planungsrat has set none. The Third Amending Act of 8 December 2026 inserted §§ 17-18 on KI-Systeme (human control, documentation of model version, data sources and 'Systemlogik'); nothing on licensing or openness of the software. § 22 Abs. 1: in force the day after promulgation (exact day not verified, hence in_force_from null).",
+   "level": "region",
+   "unit": "Brandenburg",
+   "verified": {
+    "date": "2026-12-28",
+    "verdict": "corrected",
+    "note": "Citation, §§ 1(4), 8, 11(1)-(3), 12, 14, 15, 20, 22 and the 8.12.2026 amending act (new §§ 17-18 KI, former 17-20 renumbered 19-22) verified. Corrected the paraphrase of § 11 Abs. 2: further components are to be set up only where the Land is bound by EU, federal or treaty law and development/operation is wirtschaftlich; the Ordinance power is in Abs. 2 too."
+   }
+  },
+  {
+   "id": "DE-BB-LHO-7",
+   "title": "Landeshaushaltsordnung (LHO), § 7 Wirtschaftlichkeit und Sparsamkeit, Kosten- und Leistungsrechnung",
+   "citation": "LHO in der Fassung der Bekanntmachung of 21 April 1999 (GVBl. I Nr. 7 S. 106), zuletzt geändert durch Art. 1 des Gesetzes of 18 December 2026 (GVBl. I Nr. 43)",
+   "type": "statute",
+   "binding": "binding",
+   "status": "in-force",
+   "in_force_from": null,
+   "url": "https://bravors.brandenburg.de/gesetze/lho",
+   "official_language": "de",
+   "consulted": "2026-12-27",
+   "provision": "§ 7 Abs. 1: 'Bei Aufstellung und Ausführung des Haushaltsplans sind die Grundsätze der Wirtschaftlichkeit und Sparsamkeit zu beachten.' § 7 Abs. 2: 'Für alle finanzwirksamen Maßnahmen sind angemessene Wirtschaftlichkeitsuntersuchungen durchzuführen. Dabei ist auch die mit den Maßnahmen verbundene Risikoverteilung zu berücksichtigen. In geeigneten Fällen ist privaten Anbietern die Möglichkeit zu geben, darzulegen, ob und inwieweit sie staatliche Aufgaben ... nicht ebensogut oder besser erbringen können (Interessenbekundungsverfahren).' General budget rule, not software-specific; it is the legal anchor of the IT 'Wirtschaftlichkeitsbetrachtung' that the IT-Standards (DE-BB-SAGA-DEBB, section 2.2) require to follow the WiBe 5.0 criteria catalogue. The Verwaltungsvorschriften to § 7 LHO were not read.",
+   "level": "region",
+   "unit": "Brandenburg",
+   "verified": {
+    "date": "2026-12-28",
+    "verdict": "confirmed",
+    "note": "LHO of 21.4.1999 (GVBl. I Nr. 7 S. 106), last amended by Art. 1 of the Act of 18.12.2026 (GVBl. I Nr. 43) per BRAVORS; § 7 Abs. 1-2 quotes verbatim."
+   }
+  },
+  {
+   "id": "DE-BB-CYBER-2026",
+   "title": "Cybersicherheitsstrategie des Landes Brandenburg (Cybersicherheitsstrategie BB)",
+   "citation": "Cybersicherheitsstrategie of 13 January 2026, published in BRAVORS under Verwaltungsvorschriften",
+   "type": "policy",
+   "binding": "policy",
+   "status": "in-force",
+   "in_force_from": "2026-01-13",
+   "url": "https://bravors.brandenburg.de/verwaltungsvorschriften/cybersicherheitsstrategie_bb",
+   "official_language": "de",
+   "consulted": "2026-12-27",
+   "provision": "Section 3: a cybersecurity architecture is effective if, among other things, it 'die digitale Souveränität stärkt' (objective only, no software-selection rule). Section 5.9 (Berücksichtigung von Cyber- und Informationssicherheit in allen Landesvorhaben der Digitalisierung): before Land projects with a digital component 'soll die Integration von modernen Sicherheitsprinzipien wie „Security-by-design“ oder Zero-Trust standardmäßig geprüft ... werden ... Eine Nichtumsetzung soll begründet werden'; 'Bei der Auftragsvergabe sollen Leistungsgegenstände zur erforderlichen Informationssicherheit explizit ausgewiesen und ... explizit bepreist werden. Zudem sollte eine Begründungspflicht eingeführt werden, wenn von diesem Vorgehen abgewichen wird'; framework contracts with service providers are to be adapted. Scope: mainly Landesverwaltung and Justiz. No mention of open source ('Open Source', 'quelloffen' not found in the text). in_force_from is the date of the document.",
+   "level": "region",
+   "unit": "Brandenburg",
+   "verified": {
+    "date": "2026-12-28",
+    "verdict": "confirmed",
+    "note": "Strategy dated 13.1.2026; section 3 (digitale Souveraenitaet) and 5.9 quotes verified; no open-source wording found."
+   }
+  },
+  {
+   "id": "DE-BB-LT-7-6215-B",
+   "title": "Beschluss des Landtages Brandenburg „IT-Sicherheit in Brandenburg stärken“",
+   "citation": "Landtag Brandenburg, Drucksache 7/6215-B, Beschluss of the 74th sitting on 13 October 2022",
+   "type": "other",
+   "binding": "policy",
+   "status": "in-force",
+   "in_force_from": "2022-10-13",
+   "url": "https://www.parlamentsdokumentation.brandenburg.de/starweb/LBB/ELVIS/parladoku/w7/beschlpr/anlagen/6215-B.pdf",
+   "official_language": "de",
+   "consulted": "2026-12-27",
+   "provision": "Parliamentary resolution (not law). The Landtag 'fordert die Landesregierung im Rahmen der personellen und finanziellen Gegebenheiten auf', no. 3: 'einheitliche und verbindliche Standards bei der Softwarebeschaffung und Softwareentwicklung in der Landesregierung zu etablieren und Ausschreibungskriterien für Software hinsichtlich der Sicherstellung von Wartbarkeit, Datenschutz und Verschlüsselung auf dem Stand der Technik sowie der digitalen Souveränität festzuschreiben'. Open source is not named. Whether binding software procurement standards with a digital-sovereignty criterion were subsequently issued was not established (none found in BRAVORS).",
+   "level": "region",
+   "unit": "Brandenburg",
+   "verified": {
+    "date": "2026-12-28",
+    "verdict": "confirmed",
+    "note": "Drucksache 7/6215-B, 74th sitting 13.10.2022; item 3 quoted verbatim; no open source mention."
+   }
+  },
+  {
+   "id": "DE-BB-EGOV-STRAT-2021",
+   "title": "e-Government-Strategie des Landes Brandenburg (Fassung vom 30. August 2021)",
+   "citation": "Strategy of the Landesregierung, version of 30 August 2021, published by the then competent Ministerium des Innern und für Kommunales",
+   "type": "policy",
+   "binding": "policy",
+   "status": "in-force",
+   "in_force_from": "2021-08-30",
+   "url": "http://web.archive.org/web/20260317222411/https://mik.brandenburg.de/sixcms/media.php/9/20210921_eGovStrategie_LandBB.pdf",
+   "official_language": "de",
+   "consulted": "2026-12-27",
+   "provision": "Strategic goal 2.3 ('Die Digitalisierung ist vertrauenerweckend und einfach'), last bullet: 'Soweit möglich wird der Fokus verstärkt auf Open-Source-Anwendungen liegen. Die Möglichkeit den Code einer Open-Source-Anwendung einzusehen, trägt nicht nur zur Schaffung von Vertrauen bei, zudem können auch Sicherheitslücken im Code schneller gefunden und geschlossen werden.' A non-binding orientation ('soweit möglich'), no procedure or justification duty. The strategy also relies on 'Nachnutzung' of EfA online services. Source note: the original government URL (mik.brandenburg.de/sixcms/media.php/9/20210921_eGovStrategie_LandBB.pdf) returned HTTP 404 on 2026-12-27 after the digital portfolio moved to the Ministerium der Justiz und für Digitalisierung; the text was read in the Internet Archive capture of that official URL (17 March 2026). Whether the strategy is still current or superseded by the Digitalstrategie under preparation (ministry press release 44/2026 of 1 September 2026) is open; in_force_from is the version date.",
+   "level": "region",
+   "unit": "Brandenburg",
+   "verified": {
+    "date": "2026-12-28",
+    "verdict": "confirmed",
+    "note": "Version 30.8.2021 read in the cached copy of the archived PDF; the open-source bullet exists (\"Soweit moeglich ... Open-Source-Anwendungen\"). Current validity and the original 404 not re-tested."
+   }
+  },
+  {
+   "id": "DE-BB-KOAV-2026",
+   "title": "Koalitionsvertrag 2026-2029 zwischen SPD und CDU in Brandenburg, „Verantwortung für Brandenburg“ (chapter on digitalisation of the administration)",
+   "citation": "Coalition agreement 2026-2029, PDF pages 14-15 of 72; political agreement of the governing parties, not a legal act",
+   "type": "policy",
+   "binding": "policy",
+   "status": "in-force",
+   "in_force_from": null,
+   "url": "https://spd-brandenburg.de/wp-content/uploads/sites/111/2026/06/Koalitionsvertrag-von-SPD_CDU-2026-%E2%80%93-2029-Verantwortung-fuer-Brandenburg_2.pdf",
+   "official_language": "de",
+   "consulted": "2026-12-27",
+   "provision": "'Cybersicherheit und digitale Souveränität verstehen wir als strategische Zukunftsaufgaben. Deshalb setzen wir die Cybersicherheitsstrategie des Landes um, ... testen zeitnah das Open Source Produkt OpenDesk und begleiten die Umsetzung der deutschen Verwaltungscloud-Strategie.' Also: cooperation of Digitalagentur Brandenburg GmbH, ZIT-BB, ZenIT and the Zweckverband DIKOM 'wird intensiviert', data-centre structures are consolidated, and 'Die Kommunen sollen durch gemeinsame Beschaffung und Rahmenverträge unterstützt werden.' A test commitment, no priority rule. Source note: read in the copy published by one of the signatory parties; no copy on the government portal brandenburg.de was located (that portal still hosts the previous 2024 agreement, whose only relevant sentence was 'setzen wir uns für Schritte hin zu einer digitalen Souveränität der Landesverwaltung ein', lines 1352-1353 of https://www.brandenburg.de/media/bb1.a.3780.de/20241210_Koalitionsvertrag.pdf). Signing date not verified in the text, hence in_force_from null.",
+   "level": "region",
+   "unit": "Brandenburg",
+   "verified": {
+    "date": "2026-12-28",
+    "verdict": "confirmed",
+    "note": "Quote on openDesk, cooperation and \"Die Kommunen sollen durch gemeinsame Beschaffung und Rahmenvertraege unterstuetzt werden\" found in the PDF text (broken by column layout); PDF page numbers 14-15 not re-checked. 2024 agreement sentence found in kv24 text."
+   }
+  },
+  {
+   "id": "DE-BB-EVB-IT",
+   "title": "Anwendung von Ergänzenden Vertragsbedingungen für den Bereich der Informationstechnik (EVB-IT) in der Landesverwaltung Brandenburg",
+   "citation": "Erlass of 28 November 2000 (ABl. 2001 Nr. 4 S. 75)",
+   "type": "decree",
+   "binding": "binding-central-only",
+   "status": "in-force",
+   "in_force_from": "2000-11-28",
+   "url": "https://bravors.brandenburg.de/de/verwaltungsvorschriften-216724",
+   "official_language": "de",
+   "consulted": "2026-12-27",
+   "provision": "No. 2: the EVB-IT contract types then available (Kauf, Dienstleistung, Überlassung von Standardsoftware Typ A, Instandhaltung) 'sind bei künftigen Beschaffungen von IT ... anzuwenden', with the user notes; older BVB continue where no EVB-IT type exists; application is recommended to Gemeinden and other bodies under Land supervision. No. 3: in force 28 November 2000. Relevance: standard contract terms for IT purchases of the Land administration; the decree predates and does not mention later EVB-IT types (system, cloud) or open-source clauses, and no updated Brandenburg decree was found in the BRAVORS keyword index 'Informationstechnik'.",
+   "level": "region",
+   "unit": "Brandenburg",
+   "verified": {
+    "date": "2026-12-28",
+    "verdict": "confirmed",
+    "note": "Erlass 28.11.2000 (ABl. 2001 Nr. 4): application of EVB-IT in no. 2, recommendation to municipalities, in force 28.11.2000 verified."
+   }
+  }
+ ],
+ "summary": "Brandenburg has no statutory open-source priority and no 'public money, public code' rule: the Brandenburgisches E-Government-Gesetz (last amended 8 December 2026) is silent on open source, reuse of code and lock-in, and binds purchases only through the shared IT-Basiskomponenten (§ 11) and the IT-Planungsrat interoperability standards (§ 12). For the direct Land administration only, administrative directives require an economic assessment using the WiBe 5.0 criteria catalogue (IT-Standards 2024, section 2.2, anchored in § 7 Abs. 2 LHO), compliance with the binding product and format list of the IT-Standards (which currently makes named proprietary desktop products mandatory and lists open-source alternatives, including openDesk, only as 'beobachtet'), and use of the in-house provider ZIT-BB (Kontrahierungszwang); deviations need consent of the ministry responsible for e-government. Open source figures as equal treatment ('gleichberechtigt zu betrachten') and a check-first rule for database systems in the still-annexed IT-Strategie 2004-2008, as a 'SOLL' to use open-source licences for software developed in the Land for EfA reuse, and as non-binding policy orientation (e-Government-Strategie 2021; coalition agreement 2026: test of openDesk). Municipalities are outside these directives; no city-level rule could be read for Potsdam or Cottbus.",
+ "practice": "Evidence of application is thin. The IT-Standards themselves are the main published artefact: version de.bb 5.5.0 of 20 March 2024 is published in BRAVORS and shows open-source alternatives for client operating system, office suite, PDF reader and groupware only under observation, and Linux distributions as recommended server platforms. No published Wirtschaftlichkeitsbetrachtung for a software purchase, no register of approved deviations from the IT-Standards, no Brandenburg software or code catalogue and no Land repository on a public code platform were found. The Landtag resolution 7/6215-B (2022) asked for binding software procurement and development standards including digital sovereignty; no implementing rule was found in BRAVORS, and the Cybersicherheitsstrategie of 13 January 2026 still formulates procurement duties as intentions ('sollen', 'sollte eine Begründungspflicht eingeführt werden'). ZIT-BB joined the public-sector cooperative govdigital in October 2025 (ministry press release 50/2025) and offers an open-source overview course in its 2026 training programme (search-result snippet only); the 2026 coalition agreement announces a test of openDesk. For Potsdam, search-engine snippets of the council information system indicate a Prüfauftrag on open-source software (20/SVV/0032, 2020) and a Mitteilungsvorlage 'Konzept zur Nutzung von Open-Source-Software' (21/SVV/1219, November 2021) described as a working draft, but the documents could not be opened and are therefore not recorded as instruments. No audit report of the Landesrechnungshof Brandenburg on software licensing, vendor dependence or open source was found by web search (annual reports not read in full).",
+ "open_questions": [
+  "Is the IT-Strategie 2004-2008 (Anlage 1 of the IT-Standardisierungsrichtlinie), with its 'gleichberechtigt' rule and the check-first rule for open-source databases, still applied, or treated as obsolete in practice? BRAVORS still shows it in the current version; ask the E-Government- und IT-Leitstelle.",
+  "Legal basis of the IT-Standardisierungsrichtlinie: § 9 VerwModG (Art. 2 HSichG 2003) - current status of that Act not verified (guessed BRAVORS URL https://bravors.brandenburg.de/gesetze/verwmodg redirected to the home page).",
+  "Has the Landesregierung implemented no. 3 of Landtag resolution 7/6215-B (binding software procurement and development standards, tender criteria on maintainability and digital sovereignty)? Check the government report to the Landtag and any Rundschreiben of the IT-Beauftragte.",
+  "Content of the new Digitalstrategie des Landes Brandenburg (drafting and participation phase announced 1 September 2026) and of the evaluation report under § 20 BbgEGovG (due 31 December 2025): do they propose an open-source or digital-sovereignty clause for the BbgEGovG?",
+  "Result of the openDesk test announced in the 2026 coalition agreement and of the 'Beobachtet' classification in the IT-Standards; date of the next Fortschreibung of the IT-Standards (the directive requires yearly updates; the published version is of March 2024).",
+  "Landtag documents of the 8th Wahlperiode: the Parlamentsdokumentation full-text search (StarWeb form) was not queried; web searches found no Antrag, Beschluss or Kleine Anfrage on open source or 'Public Money, Public Code'. A direct query for 'Open Source', 'quelloffen', 'digitale Souveränität' is still needed.",
+  "Potsdam (level city): open the documents 20/SVV/0032, 21/SVV/0672 and 21/SVV/1219 in the council information system and establish whether the open-source concept was adopted or updated; egov.potsdam.de refused connections from this server.",
+  "Cottbus (level city): 'Digitale Stadt Cottbus 2030' (Beschlussvorlage I-003/24) - text and vote not readable (HTTP 404 on the session.cottbus.de download URLs); open-source content unknown. Brandenburg an der Havel and Frankfurt (Oder) were not searched.",
+  "Zweckverband Digitale Kommunen Brandenburg (DIKOM): Verbandssatzung and any rule on shared or open-source software for member municipalities not located.",
+  "Verwaltungsvorschriften zu § 7 LHO and the IT-Beauftragten-Verordnung were not read; the BbgVergG (Brandenburgisches Vergabegesetz of 29 September 2016, last amended 13 April 2021, https://bravors.brandenburg.de/gesetze/bbgvergg) was opened and contains no occurrence of 'Software' or 'Informationstechnik'.",
+  "Exact entry-into-force days of the BbgEGovG (day after promulgation of GVBl. I 2018 Nr. 28), of the LHO and of the IT-Standardisierungsrichtlinie (day of publication of ABl. 2004 Nr. 30) were not verified."
+ ],
+ "searched": [
+  "bravors.brandenburg.de (official Brandenburgisches Vorschriftensystem): BbgEGovG, LHO, BbgVergG, IT-Standardisierungsrichtlinie with Anlage 1 and Anlage 2, E-Government- und IT-Organisationsrichtlinie, ZIT-BB Errichtungserlass with Betriebsanweisung, EVB-IT-Erlass, Cybersicherheitsstrategie BB; Stichwortverzeichnis Verwaltungsvorschriften: 'Informationstechnik', 'E-Government'; GVBl. I 2026 Nr. 32 and Nr. 36",
+  "Full-text keyword checks in every downloaded text: 'Open Source', 'quelloffen', 'freie Software', 'Souveränität', 'Lock-in', 'herstellerunabhängig', 'Nachnutzung', 'offene Standards', 'openDesk', 'Wirtschaftlichkeit'",
+  "parlamentsdokumentation.brandenburg.de: Drucksache 7/6215-B (direct URL)",
+  "mdjd.brandenburg.de press releases 32/2025, 50/2025, 44/2026; mik.brandenburg.de (strategy PDFs now 404); web.archive.org capture of the e-Government-Strategie; brandenburg.de (Koalitionsvertrag 2024)",
+  "potsdam.de: Digitalisierungsrat Bilanz 2022-2025 and SVV-Beschluss 25/SVV/0779 (no open-source rule in either); egov.potsdam.de and session.cottbus.de (not reachable)",
+  "WebSearch: 'Brandenburg Landesverwaltung Open Source Strategie Landtag Beschluss digitale Souveränität ZIT-BB'; 'bravors.brandenburg.de \"Open Source\" OR \"quelloffen\" Verwaltungsvorschrift IT-Standards'; 'Landtag Brandenburg Antrag \"Open Source\" Landesverwaltung Drucksache \"Public Money\"'; 'Potsdam Stadtverordnetenversammlung Beschluss \"Open Source\"; Cottbus \"Open Source\" Digitalstrategie'; 'Brandenburg \"Digitalprogramm 2025\" OR \"Digitalstrategie\" \"Open Source\" openDesk ZIT-BB 2026'; 'parlamentsdokumentation.brandenburg.de \"Open-Source\" Kleine Anfrage Drucksache 8/'; 'Koalitionsvertrag Brandenburg 2024 SPD BSW \"Open Source\"'; 'Koalitionsvertrag SPD CDU Brandenburg 2026 \"Open Source\" OR \"digitale Souveränität\"'; 'Errichtung \"Brandenburgischer IT-Dienstleister\" Betriebsanweisung Kontrahierungszwang'; 'Cottbus \"Digitale Stadt Cottbus 2030\" \"Open Source\"; Zweckverband DIKOM Open Source Satzung'; 'Landesrechnungshof Brandenburg Jahresbericht IT Software Lizenzen \"Open Source\" OR \"Herstellerabhängigkeit\"'"
+ ],
+ "could_not_read": [
+  {
+   "url": "https://egov.potsdam.de/public/wicket/resource/org.apache.wicket.Application/doc1272949.pdf",
+   "tried": "Potsdam council information system (Mitteilungsvorlage 21/SVV/1219 'Konzept zur Nutzung von Open-Source-Software' per search snippet). curl with browser User-Agent over https and http (no connection, code 000 / timeout), WebFetch (ECONNREFUSED), Wayback availability API (no capture). Same result for doc1249157.pdf (21/SVV/0672) and the host root."
+  },
+  {
+   "url": "https://session.cottbus.de/oparl/bodies/0001/downloadfiles/00011481.pdf",
+   "tried": "Cottbus Beschlussvorlage I-003/24 'Digitale Stadt Cottbus 2030': curl returned HTTP 404 (HTML error page); same for downloadfiles/00011859.pdf; the presentation PDF on www.cottbus.de (/.files/storage/file/ce75f21d-0046-45f6-8601-4b2ce4484e3f/Praesentation_Digitale_Stadt_Cottbus_2030.pdf) also returned 404."
+  },
+  {
+   "url": "https://mik.brandenburg.de/sixcms/media.php/9/BU_Bericht-des-IT-Beauftragten_220713.pdf",
+   "tried": "Report of the IT-Beauftragte (2022): HTTP 404 on mik.brandenburg.de; same for IT_Beauftragter_LandBB_Bericht.pdf; not retried on other hosts."
+  },
+  {
+   "url": "https://mik.brandenburg.de/sixcms/media.php/9/20210921_eGovStrategie_LandBB.pdf",
+   "tried": "HTTP 404 on the original host and on the same path under mdjd.brandenburg.de; read instead in the Internet Archive capture of 17 March 2026 of this official URL (recorded as such in DE-BB-EGOV-STRAT-2021)."
+  },
+  {
+   "url": "https://www.landtag.brandenburg.de/media_fast/6/DS%208_2170.pdf",
+   "tried": "Landtag Drucksache 8/2170 (search hit, subject unknown): curl returned an HTML page instead of a PDF; not pursued."
+  },
+  {
+   "url": "https://bravors.brandenburg.de/gesetze/verwmodg",
+   "tried": "Guessed URL for the Verwaltungsmodernisierungsgesetz (legal basis of the IT-Standardisierungsrichtlinie): 302 redirect to the BRAVORS home page; the Act was not located."
+  }
+ ],
+ "verification_report": "2026-12-28: 12 instruments checked against the texts downloaded 27/12 (same URLs, reused, not re-downloaded; no new requests): 11 confirmed, 1 corrected (BbgEGovG § 11 Abs. 2 paraphrase), 0 unverifiable. Not verifiable and kept in open_questions: current practical validity of IT-Strategie 2004, Potsdam/Cottbus documents, intranet publication date of IT-Standards 5.5.0, PDF page numbers of the coalition agreement. Summary and practice statements checked against the instruments; negative findings (no register, no catalogue, no audit report) are search results, not verified."
+}

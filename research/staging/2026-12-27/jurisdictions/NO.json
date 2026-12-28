@@ -1,0 +1,306 @@
+{
+  "code": "NO",
+  "name": "Norway",
+  "status": "agent-draft",
+  "last_verified": "2026-12-27",
+  "categories": [
+    "B",
+    "C",
+    "D"
+  ],
+  "summary": "Norway (EEA, not EU) has no statute requiring a comparative software assessment or an open-source preference; in March 2026 the Government told the Storting that it saw no need for further rules on public purchasing of IT solutions. What binds is split in three: for central-government bodies, the Digitalisation Circular D-2/25 (use of national common components, a sourcing strategy, cloud services to be assessed on a par with other solutions, architecture principles on a document-and-justify-deviations basis), the Utredningsinstruksen (alternatives must be identified) and the State Project Model (external quality assurance KS1/KS2 with a zero alternative and at least two other concepts for digitalisation projects above NOK 300 million); for every state and municipal body, section 14 of the IT standards regulation (assess whether relevant open standards exist when procuring or developing IT); for all contracting authorities, the procurement regulation, where preliminary market consultation is optional (FOA §§ 8-1, 12-1). Open source is soft law: a Digitaliseringsdirektoratet guide of October 2026, published for input and not final, says publicly funded code should as a main rule be open and that open source should be considered first.",
+  "existing_entry_check": {
+    "verdict": "uncertain",
+    "notes": "new jurisdiction, no matrix row yet",
+    "proposed_text": "Digitalisation Circular D-2/25 (central government): cloud assessed on a par with other solutions, common components, sourcing strategy, architecture principles (justify deviations); KS1/KS2 with alternatives analysis for digitalisation projects above NOK 300m. IT standards regulation § 14: assess open standards. Open source and market consultation (FOA §§ 8-1, 12-1) are optional."
+  },
+  "instruments": [
+    {
+      "id": "NO-DIGRUNDSKRIV-D2-25",
+      "title": "Digitalisation Circular (Digitaliseringsrundskrivet)",
+      "citation": "Digitaliserings- og forvaltningsdepartementet, Rundskriv D-2/25, 27 May 2025 (ref. 25/242-1); replaces D-1/24",
+      "type": "guideline",
+      "binding": "binding-central-only",
+      "status": "in-force",
+      "in_force_from": "2025-05-27",
+      "url": "https://www.regjeringen.no/no/dokumenter/digitaliseringsrundskrivet/id3103320/",
+      "official_language": "no",
+      "consulted": "2026-12-27",
+      "provision": "Read through the Internet Archive capture of the official page dated 14 May 2026 (https://web.archive.org/web/20260514140159/https://www.regjeringen.no/no/dokumenter/digitaliseringsrundskrivet/id3103320/), because regjeringen.no HTML pages returned HTTP 403 to this agent; whether a later circular replaced D-2/25 after May 2026 was not verified. A compilation of *pålegg og anbefalinger* (orders and recommendations) for ministries, ordinary state administrative bodies, bodies with special powers and *forvaltningsbedrifter*; it applies until a new circular is issued and separates *krav* (requirements), *anbefalinger* and *veiledning* at every point. Point 1.9: the body *skal* use the national common components (ID-porten, Altinn infrastructure 'i utgangspunktet', Digital postkasse, common registers); a body that cannot have its needs met in Altinn in the short term may use market solutions or develop itself but 'må kunne begrunne unntak'. Point 1.11: the body *skal* follow the current *overordnede arkitekturprinsipper* and 'må kunne dokumentere og begrunne eventuelle avvik'; it *skal* use the mandatory standards of the *standardiseringsforskriften*. Point 1.14: the body *skal*, to the extent relevant, draw up its own *sourcingstrategi* (what to do in-house and what to leave to external actors), taking its information-security risk assessments into account. Point 1.15: bodies that establish new or upgrade existing specialist systems or digital services, or change or renew operating agreements, *skal vurdere skytjenester på linje med andre løsninger* (must assess cloud services on a par with other solutions); recommendation: choose cloud where there are no special obstacles and it is the most appropriate and cost-effective solution. Point 3: ICT projects with an estimated total investment above NOK 10 million *skal* use a delivery model based on good practice (Prosjektveiviseren recommended); projects with a cost frame (P85) above NOK 300 million follow *Statens prosjektmodell*. Point 4.1: ministries copy IT-related budget proposals to the Ministry of Digitalisation and Public Governance, which assesses and prioritises them and gives an administrative opinion to the Ministry of Finance. The circular text read contains no requirement or recommendation on *åpen kildekode* (open source) and no software-specific comparative assessment beyond the cloud rule."
+    },
+    {
+      "id": "NO-ARKITEKTURPRINSIPPER",
+      "title": "Overarching architecture principles for digitalisation of the public sector, principle 5 'Del og gjenbruk løsninger'",
+      "citation": "Digitaliseringsdirektoratet, Overordnede arkitekturprinsipper for digitalisering av offentlig sektor; principle 5 page created 9 January 2020, last changed 21 August 2025",
+      "type": "guideline",
+      "binding": "binding-central-only",
+      "status": "in-force",
+      "in_force_from": null,
+      "url": "https://www.digdir.no/digital-samhandling/prinsipp-5-del-og-gjenbruk-losninger/1062",
+      "official_language": "no",
+      "consulted": "2026-12-27",
+      "provision": "The overview page (https://www.digdir.no/digital-samhandling/overordnede-arkitekturprinsipper/1065) states that the seven principles are 'obligatoriske for statlig sektor og anbefalte for kommunesektoren' (mandatory for the state sector, recommended for the municipal sector); the obligation comes from point 1.11 of the Digitalisation Circular, on a document-and-justify-deviations basis. Principle 5 (share and reuse solutions) lists recommendations for compliance. Minimum ('Det du minimum bør gjøre'): 5.1 map existing and planned solutions that may be reused; 5.2 use available common components and common solutions where suitable; 5.3 architecture that allows change and maintenance over time; 5.4 'Vurder anskaffelse av markeds- og skyløsninger fremfor egenutvikling av løsninger' (consider procuring market and cloud solutions rather than in-house development). Further recommendations: 5.6 'Vurder om bindinger til enkeltleverandører kan unngås for å bevare fleksibilitet og gjenbrukspotensiale' (consider whether ties to single suppliers can be avoided); 5.8 make information on own solutions available and offer them for reuse. The page links to the Digdir guide on open source as a resource. The principle is mandatory, but the items under it are worded as recommendations (*bør*)."
+    },
+    {
+      "id": "NO-FOR-IT-STANDARDER",
+      "title": "Regulation on IT standards in the public administration, section 14 (general requirement to consider open standards)",
+      "citation": "Forskrift 5. april 2013 nr. 959 om IT-standarder i offentlig forvaltning (FOR-2013-04-05-959), last amended by FOR-2021-10-08-2953",
+      "type": "regulation",
+      "binding": "binding",
+      "status": "in-force",
+      "in_force_from": "2013-04-05",
+      "url": "https://lovdata.no/dokument/SF/forskrift/2013-04-05-959",
+      "official_language": "no",
+      "consulted": "2026-12-27",
+      "provision": "Adopted by Royal Decree under *forvaltningsloven* § 15a. § 1: applies to every body of the state or a municipality (*et hvert organ for stat eller kommune*). § 2 f defines *åpen standard* (developed by a non-commercial body in a transparent process, published, free or reasonably priced, in principle no IPR, no reservation against reuse). §§ 4-13: mandatory standards for documents on public websites (HTML, PDF), e-mail attachments (PDF/A; bodies must be able to receive ODF and OOXML), multimedia, character sets, e-invoicing (EHF / Peppol BIS), encrypted communication, network standards. § 14 (added by regulation of 16 October 2020, renumbered 2021): in areas where no specific standard is prescribed, 'skal det ved anskaffelse, utvikling, oppsett, drift og bruk av IT-løsninger, vurderes om det finnes relevante åpne standarder som kan brukes' (on procurement, development, set-up, operation and use of IT solutions it must be assessed whether relevant open standards exist that can be used). § 8: a body may depart from the character-set standard where compliance is a particularly disproportionate burden, but must notify Digitaliseringsdirektoratet at once with reasons. No documentation form, sanction or supervisory body for the § 14 assessment is laid down in the text. The regulation concerns standards, not source-code licences."
+    },
+    {
+      "id": "NO-FOA",
+      "title": "Public Procurement Regulation (anskaffelsesforskriften, FOA), sections 7-1, 8-1, 8-2, 12-1, 12-2, 13-4, 15-1",
+      "citation": "Forskrift 12. august 2016 nr. 974 om offentlige anskaffelser (FOR-2016-08-12-974), last amended by FOR-2026-04-14-617 (from 1 July 2026) and FOR-2026-04-21-623",
+      "type": "regulation",
+      "binding": "binding",
+      "status": "in-force",
+      "in_force_from": "2017-01-01",
+      "url": "https://lovdata.no/dokument/SF/forskrift/2016-08-12-974",
+      "official_language": "no",
+      "consulted": "2026-12-27",
+      "provision": "Implements Directive 2014/24/EU under the EEA Agreement. § 12-1 (*Forberedende undersøkelser*, Part III, above EEA thresholds; cf. Art. 40): the contracting authority 'kan' (may) carry out market surveys to prepare the procurement and inform suppliers of its plans and needs, and may seek or receive advice from independent experts, authorities, suppliers or other market actors, provided the advice has no distorting effect and does not breach equal treatment. § 12-2 (cf. Art. 41): where a supplier advised the authority or was otherwise involved in planning, the authority *skal* take appropriate measures (sharing the relevant information with the other participants, adequate tender deadlines) so that it gains no unreasonable advantage. §§ 8-1 and 8-2 repeat both rules word for word for Part II (contracts from NOK 1.3 million up to the EEA thresholds), so the optional market consultation also covers national-threshold procurements. § 15-1 (cf. Art. 42): requirements as performance or functional requirements or by reference to standards in ranked order with 'eller tilsvarende'; (4) no reference to specific makes, processes, trade marks, patents or types that favours or excludes suppliers or products, unless necessary for the purpose of the procurement or a sufficiently precise description is otherwise impossible ('eller tilsvarende'). § 13-4 b: procurement without competition where only one supplier can deliver because competition is impossible for technical reasons or because of exclusive rights including IPR, only 'når det ikke foreligger rimelige alternativer' and the lack of competition is not caused by tailoring the documents to one supplier; § 13-4 c (supply contracts only, normally max. three years): additional deliveries from the original supplier where a change of supplier would force acquisition of technically incompatible goods. § 7-1: documentation sufficient to justify important decisions, kept at least three years above the thresholds; a protocol of material circumstances. § 5-3: EEA thresholds NOK 1.63 million (state) and NOK 2.5 million (other authorities) for supplies and services. Lovdata notes that § 13-4 is amended by regulation of 6 December 2026 no. 2703 with effect from 1 January 2027; that amending text was not read. No software-specific rule, open-source preference or mandatory comparative assessment appears in the sections read."
+    },
+    {
+      "id": "NO-LOA",
+      "title": "Public Procurement Act (anskaffelsesloven), sections 1, 2, 4, 5a, 5d, 5o",
+      "citation": "Lov 17. juni 2016 nr. 73 om offentlige anskaffelser (LOV-2016-06-17-73), as amended by lov 6. mars 2026 nr. 8 (in force 1 July 2026); last amended LOV-2026-12-21-108",
+      "type": "statute",
+      "binding": "binding",
+      "status": "in-force",
+      "in_force_from": "2017-01-01",
+      "url": "https://lovdata.no/dokument/NL/lov/2016-06-17-73",
+      "official_language": "no",
+      "consulted": "2026-12-27",
+      "provision": "Lovdata header: implements EEA Agreement Annex XVI no. 2 (Directive 2014/24/EU), no. 4 (2014/25/EU), no. 5 (89/665/EEC) and no. 6f (2014/23/EU). § 1 (as amended 2026): purpose is efficient and sustainable use of society's resources; the Act must also help the public sector to safeguard *sikkerhets- og beredskapshensyn* (security and preparedness) and act in a way that inspires trust. § 2: applies to state, county and municipal authorities, bodies governed by public law and their associations, for contracts of NOK 500,000 excl. VAT or more. § 4: principles of competition, equal treatment, predictability, verifiability and proportionality (Lovdata notes § 4 is to be repealed by the Act of 6 March 2026 from a date to be decided). § 5a: every contracting authority must have a public procurement strategy and routines for the societal considerations in §§ 5b-5p. § 5d (new 2026): the authority 'kan' set requirements or criteria at every stage to safeguard security and preparedness and 'bør vurdere' doing so where relevant. § 5o (new 2026): the authority may set requirements or criteria promoting innovation and may allow variants. §§ 8-15: remedies, the complaints board (*tvisteløsningsorgan*, KOFA) and fines (*overtredelsesgebyr*) for illegal direct awards. Nothing in the Act concerns software, open source, reuse or lock-in specifically."
+    },
+    {
+      "id": "NO-UTREDNINGSINSTRUKSEN",
+      "title": "Instructions for Official Studies and Reports (Utredningsinstruksen), points 1-1 to 2-2",
+      "citation": "Instruks om utredning av statlige tiltak, FOR-2016-02-19-184, Royal Decree 19 February 2016, reissued by decision 18 October 2024 no. 2492 (in force 1 November 2024)",
+      "type": "decree",
+      "binding": "binding-central-only",
+      "status": "in-force",
+      "in_force_from": "2016-03-01",
+      "url": "https://lovdata.no/dokument/INS/forskrift/2016-02-19-184",
+      "official_language": "no",
+      "consulted": "2026-12-27",
+      "provision": "Adopted under the King's power of instruction; managed by the Ministry of Finance. Point 1-1: purpose includes to 'identifisere alternative tiltak' (identify alternative measures). Point 1-2: applies to the preparation of decision bases for state measures carried out in or on behalf of state administrative bodies. Point 2-1: every study must answer six questions: (1) what is the problem and what do we want to achieve, (2) 'Hvilke tiltak er relevante?' (which measures are relevant), (3) which questions of principle arise, (4) positive and negative effects, duration and who is affected, (5) which measure is recommended and why, (6) preconditions for successful implementation. Point 2-2: depth proportionate to the measure; where substantial benefits or costs are expected, including substantial budget effects for the state, an analysis under the circular on socio-economic analysis is required and it must contain a *nullalternativ* (zero alternative). Point 1-4: departure only when special circumstances make it necessary, by a written, reasoned decision that follows the case. The instruction is general: it does not mention ICT, software or procurement, and it does not bind municipalities."
+    },
+    {
+      "id": "NO-R-108-2025",
+      "title": "Circular R-108/2025 State Project Model: requirements for study, planning and quality assurance of large state investment projects",
+      "citation": "Finansdepartementet, Rundskriv nr. 108/2025, 21 November 2025 (ref. 25/5903); later version of the R-108/23 circular cited in D-2/25 point 3 (the text read does not itself state which circular it replaces)",
+      "type": "guideline",
+      "binding": "binding-central-only",
+      "status": "in-force",
+      "in_force_from": "2025-11-21",
+      "url": "https://www.regjeringen.no/globalassets/upload/fin/vedlegg/okstyring/rundskriv/faste/r-108_2025.pdf",
+      "official_language": "no",
+      "consulted": "2026-12-27",
+      "provision": "Applies to state investment projects with an estimated cost frame (P85) above the threshold: 'Terskelverdien er 300 mill. kroner for digitaliseringsprosjekter og 1 mrd. kroner for øvrige prosjekter'. A *digitaliseringsprosjekt* is a development or change project in which ICT is a central part and which changes work processes, organisation, rules or technology. Such projects undergo external quality assurance at two control points before being put to the Storting: KS1 of the *konseptvalgutredning* (KVU, concept-selection study) before the Government chooses a concept, and KS2 of the management basis and cost estimate before the investment decision. Point 5.5: a *mulighetsstudie* must take a broad approach to possible alternative solutions and document why solutions are discarded early. Point 5.6: an *alternativanalyse* in which the *nullalternativ* and at least two other conceptually different alternatives are assessed by socio-economic analysis and ranked. The requirements also apply to non-state (e.g. municipal) projects that the state finances or guarantees in whole or in part. In force immediately from 21 November 2025. The text read does not mention open source, reuse of existing public software or exit costs."
+    },
+    {
+      "id": "NO-DIGDIR-VEILEDER-OSS-2026",
+      "title": "Guide on open source in the public sector (Veileder om åpen kildekode i offentlig sektor)",
+      "citation": "Digitaliseringsdirektoratet, Veileder om åpen kildekode i offentlig sektor, subpages 'Åpen kildekode som hovedregel' and 'Bruk åpen kildekode' created 28 October 2026 (the first last changed 29 October 2026; the landing page shows no date); published with a call for input, reply deadline 8 December",
+      "type": "guideline",
+      "binding": "soft-law",
+      "status": "pending",
+      "in_force_from": null,
+      "url": "https://www.digdir.no/digitalisering-og-samordning/veileder-om-apen-kildekode-i-offentlig-sektor/8461",
+      "official_language": "no",
+      "consulted": "2026-12-27",
+      "provision": "Guidance, not a rule; the directorate is collecting input, so the wording may change. Main rule (page 'Åpen kildekode som hovedregel', https://www.digdir.no/digitalisering-og-samordning/apen-kildekode-som-hovedregel/8495): 'Når offentlig sektor utvikler programvare selv eller får det utviklet for offentlige midler, bør kildekoden som hovedregel gjøres åpent tilgjengelig under en åpen lisens' (when the public sector develops software itself or has it developed with public funds, the source code should as a main rule be made openly available under an open licence); plan for openness from the start, assess what can be shared having regard to privacy, security, legal matters and third-party dependencies. Three recommendations: *Bruk* (use), *Del* (publish openly by default when code is developed for public funds), *Bidra* (contribute funding, time and maintenance). Page 'Bruk åpen kildekode' (https://www.digdir.no/digitalisering-og-samordning/bruk-apen-kildekode/8497): 'Undersøk om eksisterende åpen kildekode kan dekke behovet eller brukes som utgangspunkt før dere utvikler eller kjøper noe nytt'; checklist: examine whether existing open solutions cover the need before developing or buying, assess quality, security, maintenance, competence and whole-life costs, keep an overview of components and licences, assess control over own data, interfaces, portability and the possibility of changing supplier, set requirements that allow further development or supplier change; assess the market before building in-house. The guide states: 'Målet er ikke å velge åpen kildekode uansett, men å vurdere det først og velge det når det samlet sett er et godt og forsvarlig alternativ' (the aim is not to choose open source regardless, but to consider it first)."
+    },
+    {
+      "id": "NO-INNST-225-S",
+      "title": "Recommendation to the Storting on the private member's motion on digital sovereignty, with the minister's statement of 6 March 2026",
+      "citation": "Innst. 225 S (2025-2026), kommunal- og forvaltningskomiteen, 28 April 2026, on Dokument 8:119 S (2025-2026); annex: letter from the Minister of Digitalisation and Public Governance, ref. 26/590-12, 6 March 2026",
+      "type": "other",
+      "binding": "policy",
+      "status": "in-force",
+      "in_force_from": null,
+      "url": "https://stortinget.no/globalassets/pdf/innstillinger/stortinget/2025-2026/inns-202526-225s.pdf",
+      "official_language": "no",
+      "consulted": "2026-12-27",
+      "provision": "The motion asked, among other things (proposal 6), that the Government 'redusere leverandørlåsing ved å utarbeide regler for offentlig innkjøp av IT-løsninger som bruker åpne standarder og åpen kildekode' (reduce vendor lock-in by drafting rules for public purchasing of IT solutions that use open standards and open source). Minister's reply: lock-in effects are negative for competition and the procurement rules already counteract them (competition as the clear main rule, only narrow exceptions for existing technical solutions); the Digitalisation Circular gives state bodies guidance on IT systems and the overarching architecture principles; the European Commission is revising the procurement directives; 'Etter regjeringens vurdering er det på bakgrunn av dette ikke behov for å utarbeide ytterligere regler for offentlig innkjøp av IT-løsninger nå' (in the Government's assessment there is no need for further rules on public purchasing of IT solutions now). The Government states it wants more alternatives in cloud services and software, 'gjerne europeisk baserte løsninger og gjerne basert på åpen kildekode', that responsibility for being able to move services lies with each body, and that a cross-agency working group led by Digitaliseringsdirektoratet works on guidance on *endringsevne* in the use of cloud services, data-portability principles and exit costs. In the committee the open-standards/open-source procurement proposal was put forward only by minority parties (proposal 12; proposal 16 by another minority repeats it with open standards only, without open source); the committee's recommendation (*tilråding*, put forward by the members from three parties) was limited to asking the Government to map Norway's digital dependencies continuously, first report to the Storting by the end of 2026. The plenary vote was not verified (the Storting case page loads the decision by script)."
+    },
+    {
+      "id": "NO-SKATE-SKIFTENDE-SKYDEKKE",
+      "title": "Report 'Skiftende skydekke' on the public sector's ability to change its use of cloud services",
+      "citation": "Digitaliseringsdirektoratet / Skate working group, 'Skiftende skydekke', summary page dated 18 August 2026",
+      "type": "other",
+      "binding": "soft-law",
+      "status": "in-force",
+      "in_force_from": null,
+      "url": "https://www.digdir.no/digitalisering-og-samordning/skiftende-skydekke/8337",
+      "official_language": "no",
+      "consulted": "2026-12-27",
+      "provision": "Only the official summary page was read, not the full report. The working group was set up by Skate in December 2025 and staffed from the Skate member agencies. It states that the Norwegian public sector is closely tied to a few suppliers with strong incentives to create lock-in effects and subject to other countries' jurisdiction. It recommends measures to reduce the risk of unwanted *leverandørbinding* and to secure real control over own data, services and technology choices; that public bodies have contingency plans for loss of access to cloud services; 'Offentlige virksomheter må ha en exit-strategi for skytjenester'; exit costs should not be used as an argument for passivity but as a basis for better decisions. Advisory report, no binding effect."
+    },
+    {
+      "id": "NO-SSA",
+      "title": "State Standard Agreements for IT procurement (Statens standardavtaler, SSA): SSA-S 2026 agile development agreement, chapter 10",
+      "citation": "Direktoratet for forvaltning og økonomistyring (DFØ), SSA-S 2026 Smidigavtalen, general contract text (bokmål version, file published under the 2026-03 upload path); SSA overview page on anskaffelser.no (lists most SSA agreements as updated in 2026)",
+      "type": "other",
+      "binding": "soft-law",
+      "status": "in-force",
+      "in_force_from": null,
+      "url": "https://www.anskaffelser.no/sites/default/files/2026-03/ssa-s_generell_avtaletekst_2026-bok.docx",
+      "official_language": "no",
+      "consulted": "2026-12-27",
+      "provision": "Contract templates published by DFØ; no instrument making their use mandatory was identified. SSA-S 2026 point 10.2.1: ownership, copyright and other rights in the software developed under the agreement, with source code, documentation and specifications, pass to the customer unless otherwise agreed in annex 8, including the right to modify and transfer; point 10.2.2: the supplier keeps a non-exclusive right to exploit individual parts; point 10.2.4: on termination for any reason the rights in all material as it then stands pass to the customer; point 10.2.5: the supplier must hand over a copy of the complete source code, configuration descriptions, scripts and documentation within 10 working days after each approved acceptance test and at delivery. Point 10.4 (*Fri programvare*): defines free software by generally recognised free software licences, requires the supplier to list the free software used (annex 2) and to avoid incompatible licences, keeps the supplier responsible for overall functionality and defects of title for free software it chose, and places the risk on the customer where the customer requires specific free software (10.4.6). Point 2.7 provides an exit right before the first acceptance test. DFØ news item of 19 March 2026 (https://www.anskaffelser.no/nyhetsarkiv/styrkede-datarettigheter-i-statens-standardavtaler): the SSA data-rights clauses were revised on commission from the Ministry of Digitalisation and Public Governance (all agreements except SSA-K and SSA-R): clearer customer ownership of data, limits on the supplier's use of customer data, return of data at termination and deletion at the supplier, continuous customer access to own data."
+    },
+    {
+      "id": "NO-RIKSREVISJONEN-3-18",
+      "title": "Office of the Auditor General: investigation of the Programme for common ICT services for the ministries",
+      "citation": "Riksrevisjonen, Dokument 3:18 (2025-2026), adopted 17 June 2026, submitted to the Storting 23 June 2026",
+      "type": "audit",
+      "binding": "soft-law",
+      "status": "in-force",
+      "in_force_from": null,
+      "url": "https://www.riksrevisjonen.no/globalassets/rapporter/no-2025-2026/program-felles-ikt-tjenester-for-departementsfellesskapet.pdf",
+      "official_language": "no",
+      "consulted": "2026-12-27",
+      "provision": "Performance audit; overall assessment 'Kritikkverdig' (open to criticism). Conclusions include: important security matters were not sufficiently handled; the work on a common ICT solution has been re-planned and delayed since 2021; decisions depended on consensus and took a long time. The report describes the application of the State Project Model (KVU and KS1) to this digitalisation programme and records that the programme held *markedsdialog* with several ICT suppliers before drawing up its sourcing strategy. The report was searched by keyword, not read in full; it contains no finding specifically on open-source alternatives or on lock-in."
+    }
+  ],
+  "analysis": {
+    "scope_and_addressees": "Three circles of addressees. (1) All contracting authorities (state, county and municipal authorities, bodies governed by public law) are bound by the *anskaffelsesloven* and the *anskaffelsesforskriften* (FOA) for contracts from NOK 500,000; FOA Part II applies from NOK 1.3 million and Part III from the EEA thresholds (NOK 1.63 million for state supplies and services, NOK 2.5 million for others). (2) Every body of the state or a municipality is bound by the *forskrift om IT-standarder i offentlig forvaltning*, including § 14. (3) Only central government (ministries, ordinary state administrative bodies, bodies with special powers, *forvaltningsbedrifter*) is bound by the Digitalisation Circular D-2/25, the *Utredningsinstruksen* and Circular R-108/2025; the architecture principles are mandatory for the state sector and recommended for municipalities.\n\nState-owned companies, health trusts and municipalities are outside the circular and the instruction unless their owner or a sector rule extends them; R-108/2025 reaches non-state projects only where the state finances or guarantees them. Whether sector regimes (health, defence, education) add software-specific rules was not researched.",
+    "core_obligation": "No rule was identified that requires a documented comparison of open-source, reusable and proprietary options before software is bought. The steps that do exist for a central-government body are: follow the architecture principles and document and justify deviations (D-2/25 point 1.11), where principle 5 recommends as a minimum to map existing solutions for reuse, use common components and consider market and cloud solutions before in-house development; use the national common components, justifying exceptions for Altinn (point 1.9); have a sourcing strategy where relevant (point 1.14); assess cloud services on a par with other solutions when establishing or upgrading systems or renewing operating agreements (point 1.15); use a good-practice delivery model above NOK 10 million (point 3).\n\nFor measures in general the *Utredningsinstruksen* requires an answer to 'which measures are relevant' and a zero alternative where effects are substantial. Digitalisation projects above NOK 300 million (P85) must pass a concept-selection study with the zero alternative and at least two conceptually different alternatives, externally quality-assured (KS1) before the Government chooses a concept, and KS2 before the investment decision (R-108/2025). For all state and municipal bodies, § 14 of the IT standards regulation requires assessing whether relevant open standards can be used when procuring, developing, setting up, operating and using IT solutions.",
+    "binding_force": "The procurement Act and regulation and the IT standards regulation are binding law. The Digitalisation Circular, the *Utredningsinstruksen* and R-108/2025 are internal administrative instructions binding within central government; they create no rights for suppliers and no sanction is attached in the texts read. The architecture principles are mandatory for state bodies through the circular, but the individual items under principle 5 are worded as recommendations (*bør*). The Digitaliseringsdirektoratet open-source guide (October 2026, still collecting input), the Skate cloud report and the SSA contract templates are soft law. The minister's letter of 6 March 2026 is a statement of Government policy: no further rules on IT purchasing for now.",
+    "justification_and_exceptions": "Comply-or-explain exists in three places: deviations from the architecture principles must be documented and justified (D-2/25 point 1.11); a body that does not use Altinn must be able to justify the exception (point 1.9); departure from the *Utredningsinstruksen* requires a written, reasoned decision that follows the case (point 1-4). The cloud rule is an obligation to assess, not to choose: the recommendation to choose cloud applies when there are no special obstacles (security assessments, existing systems) and it is the most appropriate and cost-effective solution. § 14 of the IT standards regulation contains no stated exception and no documentation requirement; §§ 8 and 13 show the regulation's own exception model (disproportionate burden, immediate reasoned notice to Digitaliseringsdirektoratet), but only for the character-set and browser-based-service standards, not for § 14.\n\nIn procurement law, brand-specific specifications are allowed only if necessary for the purpose of the procurement or if no sufficiently precise description is possible ('eller tilsvarende', FOA § 15-1(4)); award without competition for technical reasons or exclusive rights requires that no reasonable alternatives exist (FOA § 13-4 b). The Act and regulation do not apply to procurements exempted under EEA Agreement Art. 123 (security).",
+    "oversight_and_enforcement": "No body approves software purchases in advance. The Ministry of Digitalisation and Public Governance assesses and prioritises IT-related budget proposals and gives an administrative opinion to the Ministry of Finance (D-2/25 point 4.1); external quality assurers review KVU and management documents above NOK 300 million. Procurement law is enforced by the complaints board KOFA and the courts, with fines for illegal direct awards (Act §§ 11-12). Riksrevisjonen audits ex post: Dokument 3:18 (2025-2026) rated the common ICT programme for the ministries 'kritikkverdig' on security handling, delays and governance, without a finding on open-source alternatives or lock-in.\n\nNo supervisory body, reporting duty or sanction for § 14 of the IT standards regulation was identified. KOFA decisions and court judgments on software lock-in or brand-specific software tenders were not retrieved (kofa.no was not searched).",
+    "interplay_with_procurement_law": "Directive 2014/24/EU is part of the EEA Agreement (Annex XVI no. 2, per the Lovdata header of the Act) and is implemented by the *anskaffelsesloven* and the FOA. Art. 40 corresponds to FOA § 12-1 (market surveys and advice: 'kan', optional), Art. 41 to § 12-2 (prior involvement: mandatory measures), Art. 42 to § 15-1 (technical specifications, functional requirements, standards with 'eller tilsvarende', no brand references). Norway goes beyond the directive by repeating the market-consultation and prior-involvement rules for contracts below the EEA thresholds (FOA §§ 8-1, 8-2). The amendments in force 1 July 2026 added a general security and preparedness provision (Act § 5d) and an innovation provision (§ 5o); neither addresses software specifically.\n\nThe Government's position in March 2026 is that the existing procurement rules (competition as the main rule, narrow exceptions for existing technical solutions) already counteract lock-in and that the revision of the EU directives should be awaited. Arts. 67-68 (award criteria, life-cycle costing) were not checked against the FOA in this pass.",
+    "regional_and_local_level": "Norway is a unitary state; counties (*fylkeskommuner*) and municipalities have no legislative power in this field, so no level-'region' instrument was identified. Municipal bodies are bound by procurement law and by the IT standards regulation (including § 14), but not by the Digitalisation Circular, the *Utredningsinstruksen* or the State Project Model; the architecture principles are only recommended for them. The circular obliges state bodies to follow the principles for coordination with and involvement of the municipal sector in national digitalisation work affecting it (D-2/25 point 2.1), with the joint co-governance bodies involved as early as possible. According to the minister's letter of 6 March 2026, KS Digital develops and manages common municipal services and uses open source and relevant standards in its development work, and it is for the municipalities themselves to frame inter-municipal cooperation; this is a description, not a rule. Policies of individual municipalities (for example Oslo) were not researched.",
+    "practice_and_evidence": "Evidence of practice is indirect. The Skate working-group report 'Skiftende skydekke' (summary of 18 August 2026) states that the public sector is closely tied to a few suppliers with strong incentives to create lock-in and recommends that every public body have an exit strategy for cloud services. In Innst. 225 S (2025-2026) the committee members from one party noted that the procurement rules and the circular have evidently not prevented the lock-in the public sector experiences. A 2012 ministry interpretive statement (NO14, on the earlier regulation) accepted that compatibility with an existing platform could justify tendering for a named vendor's licences while warning about growing dependence on one supplier; its relevance under the current FOA § 15-1(4) was not assessed.\n\nOn the contract side, the SSA templates give the customer ownership of bespoke code with source-code handover, contain a free-software chapter, and since March 2026 strengthened data-return clauses at termination. No published register of software assessments, no catalogue obligation for public code and no audit of compliance with § 14 of the IT standards regulation or with the cloud-assessment rule was identified; this is absence of evidence, not evidence of absence."
+  },
+  "open_questions": [
+    "regjeringen.no HTML pages returned HTTP 403 to curl and WebFetch from this server (PDF assets were readable). The Digitalisation Circular D-2/25 was therefore read through the Internet Archive capture of 14 May 2026 (https://web.archive.org/web/20260514140159/https://www.regjeringen.no/no/dokumenter/digitaliseringsrundskrivet/id3103320/). A human should open the official page and confirm that D-2/25 is still the current circular in December 2026 and that points 1.9, 1.11, 1.14, 1.15, 3 and 4.1 are unchanged.",
+    "Not read: the Government press release 'Digitaliseringsministeren vil styrke Norges digitale handlingsrom' (https://www.regjeringen.no/no/aktuelt/digitaliseringsministeren-vil-styrke-norges-digitale-handlingsrom/id3157046/; HTTP 403, Internet Archive returned 503 'temporarily offline'). Search-engine snippets suggest it announces a strategy for the use of open source in the state and a tightening of the IT standards regulation; this is unverified and is not used in the analysis. Check status, date and text.",
+    "Plenary outcome of Dokument 8:119 S / Innst. 225 S (2025-2026): the Storting case page (https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200036) loads the decision by script and it could not be read; confirm which request resolution (*anmodningsvedtak*) was adopted and whether the dependency-mapping report due by end 2026 was delivered.",
+    "FOA § 13-4 is amended by regulation of 6 December 2026 no. 2703 with effect from 1 January 2027, and § 4 of the Act is marked for repeal from a date to be decided; the amending texts and any wider reform of the Act (Act of 6 March 2026 no. 8, second stage) were not read.",
+    "EEA Joint Committee Decision incorporating Directive 2014/24/EU: the EFTA site returned HTTP 403 for the decision PDF; the incorporation is taken from the Lovdata header only. Add the decision number and date from an official source.",
+    "KOFA and court case law on software procurement (brand-specific licence tenders, direct awards justified by technical lock-in under FOA § 13-4, DFØ ERP licence complaint mentioned in secondary search results) was not retrieved; search kofa.no.",
+    "Is use of the SSA templates mandatory or expected for state bodies under any circular or instruction? No such rule was found on the pages read. SSA-L, SSA-T and the cloud agreements (SSA-sky) were not opened; check their exit and termination-assistance clauses.",
+    "The full 'Skiftende skydekke' report, DFØ's Skyreisen guide and Markedsplassen for skytjenester, the national cloud strategy (2016), the National Digitalisation Strategy 2024-2030 and Meld. St. 9 (2022-2023) were not read; check them for binding or recommended exit, sovereignty or open-source wording.",
+    "Final version of the Digitaliseringsdirektoratet open-source guide after the input round (deadline 8 December): will it be referenced in the next Digitalisation Circular, which would make 'consider open source first' binding on central government?",
+    "Sector rules (health, defence, education) and policies of large municipalities on open source and reuse were not researched; FOA rules corresponding to Arts. 67-68 of the directive were not checked."
+  ],
+  "confidence": "medium",
+  "sources": [],
+  "new_sources": [
+    {
+      "id": "NO1",
+      "type": "Legislation",
+      "title": "Forskrift om offentlige anskaffelser (anskaffelsesforskriften), FOR-2016-08-12-974, Lovdata consolidated text",
+      "url": "https://lovdata.no/dokument/SF/forskrift/2016-08-12-974",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "NO2",
+      "type": "Legislation",
+      "title": "Lov om offentlige anskaffelser (anskaffelsesloven), LOV-2016-06-17-73, Lovdata consolidated text",
+      "url": "https://lovdata.no/dokument/NL/lov/2016-06-17-73",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "NO3",
+      "type": "Legislation",
+      "title": "Forskrift om IT-standarder i offentlig forvaltning, FOR-2013-04-05-959, Lovdata",
+      "url": "https://lovdata.no/dokument/SF/forskrift/2013-04-05-959",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "NO4",
+      "type": "Legislation",
+      "title": "Utredningsinstruksen, FOR-2016-02-19-184, Lovdata",
+      "url": "https://lovdata.no/dokument/INS/forskrift/2016-02-19-184",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "NO5",
+      "type": "Policy",
+      "title": "Digitaliseringsrundskrivet, Rundskriv D-2/25, 27 May 2025 (official page; returned HTTP 403 to the agent, read via the Internet Archive capture of 14 May 2026)",
+      "url": "https://www.regjeringen.no/no/dokumenter/digitaliseringsrundskrivet/id3103320/",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "NO6",
+      "type": "Guidance",
+      "title": "Digitaliseringsdirektoratet, Overordnede arkitekturprinsipper, Prinsipp 5: Del og gjenbruk løsninger",
+      "url": "https://www.digdir.no/digital-samhandling/prinsipp-5-del-og-gjenbruk-losninger/1062",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "NO7",
+      "type": "Policy",
+      "title": "Finansdepartementet, Rundskriv R-108/2025 Statens prosjektmodell, 21 November 2025 (PDF)",
+      "url": "https://www.regjeringen.no/globalassets/upload/fin/vedlegg/okstyring/rundskriv/faste/r-108_2025.pdf",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "NO8",
+      "type": "Guidance",
+      "title": "Digitaliseringsdirektoratet, Veileder om åpen kildekode i offentlig sektor (October 2026, input round)",
+      "url": "https://www.digdir.no/digitalisering-og-samordning/veileder-om-apen-kildekode-i-offentlig-sektor/8461",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "NO9",
+      "type": "Parliament",
+      "title": "Innst. 225 S (2025-2026) on Dokument 8:119 S, with the minister's letter of 6 March 2026 (PDF)",
+      "url": "https://stortinget.no/globalassets/pdf/innstillinger/stortinget/2025-2026/inns-202526-225s.pdf",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "NO10",
+      "type": "Report",
+      "title": "Digitaliseringsdirektoratet / Skate, 'Skiftende skydekke', summary page, 18 August 2026",
+      "url": "https://www.digdir.no/digitalisering-og-samordning/skiftende-skydekke/8337",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "NO11",
+      "type": "Guidance",
+      "title": "DFØ, Statens standardavtaler (SSA), overview page on anskaffelser.no",
+      "url": "https://www.anskaffelser.no/anskaffelsesregelverk/statens-standardavtaler-ssa",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "NO12",
+      "type": "Guidance",
+      "title": "DFØ, SSA-S 2026 Smidigavtalen, general contract text (DOCX)",
+      "url": "https://www.anskaffelser.no/sites/default/files/2026-03/ssa-s_generell_avtaletekst_2026-bok.docx",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "NO13",
+      "type": "Audit",
+      "title": "Riksrevisjonen, Dokument 3:18 (2025-2026) Program Felles IKT-tjenester for departementsfellesskapet (PDF)",
+      "url": "https://www.riksrevisjonen.no/globalassets/rapporter/no-2025-2026/program-felles-ikt-tjenester-for-departementsfellesskapet.pdf",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "NO14",
+      "type": "Guidance",
+      "title": "Fornyings-, administrasjons- og kirkedepartementet, interpretive statement 'Anskaffelsesrettslig handlingsrom ved kjøp av Microsoft-lisenser', ref. 11/630, 6 July 2012 (PDF; concerns the repealed 2006 regulation)",
+      "url": "https://www.regjeringen.no/globalassets/upload/FAD/Vedlegg/Konkurransepolitikk/Anskaffelser/Fortolkningsuttalelse_MS_lisenser.pdf",
+      "consulted": "2026-12-27"
+    },
+    {
+      "id": "NO15",
+      "type": "Guidance",
+      "title": "DFØ news item 'Styrkede datarettigheter i statens standardavtaler', 19 March 2026",
+      "url": "https://www.anskaffelser.no/nyhetsarkiv/styrkede-datarettigheter-i-statens-standardavtaler",
+      "consulted": "2026-12-27"
+    }
+  ]
+}
