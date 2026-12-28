@@ -26,13 +26,13 @@ Category B (general procurement law) alone is not a conflict.
 | Code | KB premarket_type | OS1st categories | OS1st confidence | Check |
 |---|---|---|---|---|
 | AT | policy | BD | medium |  |
-| BE | open_question | E | low |  |
+| BE | open_question | E | medium |  |
 | BG | specification | D | medium |  |
-| CY | open_question | E | low |  |
-| CZ | conditional_governance | BC | low |  |
+| CY | open_question | E | medium |  |
+| CZ | conditional_governance | BC | medium |  |
 | DE | qualified_priority | AD | medium |  |
 | DK | governance | AC | medium |  |
-| EE | conditional_governance | CD | low |  |
+| EE | conditional_governance | CD | medium |  |
 | ES | mandatory_reuse | A | medium |  |
 | EU | conditional | BCD | medium |  |
 | FI | conditional | BC | medium |  |
@@ -40,26 +40,28 @@ Category B (general procurement law) alone is not a conflict.
 | GR | conditional_governance | C | medium |  |
 | HR | conditional | B | medium |  |
 | HU | conditional_governance | CA | medium |  |
-| IE | governance | C | low |  |
+| IE | governance | C | medium |  |
 | IT | mandatory_comparative | A | medium | resolved |
-| LT | conditional | BCD | low |  |
-| LU | open_question | BE | low | resolved |
+| LT | conditional | BCD | medium |  |
+| LU | open_question | BE | medium | resolved |
 | LV | conditional | ABCD | medium |  |
-| MT | policy | AD | low |  |
+| MT | policy | AD | medium |  |
 | NL | comply_explain | D | medium |  |
 | PL | conditional | BC | medium |  |
 | PT | conditional_comparative | AC | medium |  |
-| RO | conditional_governance | CD | low |  |
+| RO | conditional_governance | CD | medium |  |
 | SE | open_question | E | medium |  |
-| SI | policy | CD | low |  |
+| SI | policy | CD | medium |  |
 | SK | conditional | ABC | medium |  |
 
 ## Sources cited by both
 
-2 URLs registered in the knowledge base are also cited in `countries/*.json` (exact match):
+4 URLs registered in the knowledge base are also cited in `countries/*.json` (exact match):
 
 - https://njt.jog.gov.hu/jogszabaly/2018-301-20-22 (HU)
+- https://www.corteconti.it/Download?id=64ba98bf-b6b5-4a67-b132-2cb87010ed36 (IT)
 - https://www.gesetze-im-internet.de/egovg/__16a.html (DE)
+- https://www.rs-rs.si/revizije-in-revidiranje/arhiv-revizij/revizija/ucinkovitost-informacijske-podpore-delovanju-ukc-ljubljana-254/ (SI)
 
 ## Duplicates inside the knowledge base
 
